@@ -197,9 +197,12 @@ nutrition:
     iron: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 53.6
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 48.2
+    ultraProcessedPct: 1.7
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "pickled gherkins"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

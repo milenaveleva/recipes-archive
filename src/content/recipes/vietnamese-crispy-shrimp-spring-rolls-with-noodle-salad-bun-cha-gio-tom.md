@@ -227,9 +227,10 @@ nutrition:
     pantothenicAcid: 14
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 99.2
+    minimallyProcessedPct: 78.9
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

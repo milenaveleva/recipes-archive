@@ -154,9 +154,12 @@ nutrition:
   micronutrients:
     manganese: 18
   processing:
-    minimallyProcessedPct: 77.7
-    ultraProcessedPct: 19.3
-    band: minimally-processed
+    minimallyProcessedPct: 77.9
+    ultraProcessedPct: 19.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "mini semisweet chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

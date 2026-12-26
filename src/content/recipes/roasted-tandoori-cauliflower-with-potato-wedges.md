@@ -182,9 +182,10 @@ nutrition:
     thiamin: 19
     calcium: 19
   processing:
-    minimallyProcessedPct: 86.9
-    ultraProcessedPct: 10.4
+    minimallyProcessedPct: 89
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

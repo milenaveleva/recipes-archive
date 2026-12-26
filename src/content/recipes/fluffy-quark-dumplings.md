@@ -169,9 +169,13 @@ nutrition:
     riboflavin: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 50.5
+    minimallyProcessedPct: 88.1
     ultraProcessedPct: 11.9
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -277,9 +277,13 @@ nutrition:
     pantothenicAcid: 14
     niacin: 10
   processing:
-    minimallyProcessedPct: 59.1
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 49.1
+    ultraProcessedPct: 10.4
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "hot sauce"
+      - "plant-based Greek-style yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

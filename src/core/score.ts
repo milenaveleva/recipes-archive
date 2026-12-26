@@ -73,6 +73,8 @@ export interface ScoredIngredient {
   nova?: NovaGroup | null;
   /** The ingredient's original line; its processing markers can raise `nova` (processing.ts). */
   raw?: string | null;
+  /** Matched food's description: a marker naming the product that food already is defers to its reviewed `nova`. */
+  foodDescription?: string | null;
   /** The ingredient's name ("walnuts"), naming it among the dish's energy sources. */
   item?: string | null;
 }
@@ -185,22 +187,25 @@ export function computeScores(
   for (const ing of ingredients) {
     if (ing.excludeFromNutrition) continue;
     const grams = ing.grams;
-    if (grams == null || !(grams > 0)) continue;
+    const weighed = grams != null && grams > 0;
 
     // The food's absolute energy contribution (kcal), shared by the two
     // energy-weighted scores below; null when the food carries no usable energy.
     const kcalPer100 = ing.nutrients ? energyKcalOf(ing.nutrients) : null;
-    const energyKcal = kcalPer100 != null ? (kcalPer100 * grams) / 100 : null;
+    const energyKcal = weighed && kcalPer100 != null ? (kcalPer100 * grams) / 100 : null;
 
     // Processing: the food's NOVA group (raised by explicit markers in the original
     // line, e.g. "puff pastry"), energy-weighted into the recipe distribution and read by
-    // the inflammation score's ultra-processing adjustment.
-    const nova = promoteNova(ing.nova, ing.raw);
+    // the inflammation score's ultra-processing adjustment. Every line that is on is
+    // listed, weighed or not, so an energy-free ultra-processed ingredient still flags the
+    // dish and a line with no group is reported rather than dropped.
+    const nova = promoteNova(ing.nova, ing.raw, ing.foodDescription);
+    processingItems.push({ energyKcal, nova, name: ing.item || ing.raw || null });
+    if (!weighed) continue;
     // Inflammation: the dish's pooled cooked composition, read per 100 kcal (fii.ts) — the
     // per-kcal basis cancels the cooking water, so only retention losses move it.
     if (ing.nutrients) inflammationItems.push({ grams, nutrients: ing.nutrients, fdcId: ing.fdcId, prep: ing.prep, cooking: ing.cooking, nova });
 
-    if (nova != null) processingItems.push({ energyKcal, nova });
 
     const n = ing.nutrients;
     if (!n) continue;

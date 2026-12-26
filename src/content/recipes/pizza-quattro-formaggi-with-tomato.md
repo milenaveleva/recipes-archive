@@ -195,8 +195,11 @@ nutrition:
     choline: 17
   processing:
     minimallyProcessedPct: 63.8
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 9.5
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gouda"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -128,8 +128,12 @@ nutrition:
     anchors: recipes-2026-11-28
   processing:
     minimallyProcessedPct: 42.3
-    ultraProcessedPct: 32.4
+    ultraProcessedPct: 57.7
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
+      - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

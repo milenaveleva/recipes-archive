@@ -203,8 +203,11 @@ nutrition:
     potassium: 16
   processing:
     minimallyProcessedPct: 57.4
-    ultraProcessedPct: 0
+    ultraProcessedPct: 14.2
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Gouda"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

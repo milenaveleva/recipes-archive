@@ -223,6 +223,9 @@ nutrition:
     minimallyProcessedPct: 19.3
     ultraProcessedPct: 74
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gluten-free hot-dog buns"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

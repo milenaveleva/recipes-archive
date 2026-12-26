@@ -130,9 +130,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 66.9
-    ultraProcessedPct: 33.1
+    minimallyProcessedPct: 68.3
+    ultraProcessedPct: 31.7
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "milk chocolate"
+      - "white chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

@@ -163,8 +163,11 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 79.1
-    ultraProcessedPct: 2.5
-    band: minimally-processed
+    ultraProcessedPct: 18.4
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plum jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

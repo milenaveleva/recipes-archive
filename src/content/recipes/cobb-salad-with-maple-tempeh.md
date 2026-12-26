@@ -277,9 +277,12 @@ nutrition:
     zinc: 16
     calcium: 11
   processing:
-    minimallyProcessedPct: 59.7
+    minimallyProcessedPct: 79.1
     ultraProcessedPct: 17.8
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based feta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

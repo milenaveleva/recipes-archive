@@ -231,9 +231,12 @@ nutrition:
     selenium: 26
     choline: 19
   processing:
-    minimallyProcessedPct: 93.2
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 94.3
+    ultraProcessedPct: 0.8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

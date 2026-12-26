@@ -107,7 +107,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
@@ -149,8 +149,12 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 53.8
-    ultraProcessedPct: 22.9
-    band: moderately-processed
+    ultraProcessedPct: 46.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat sandwich bread"
+      - "slices Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

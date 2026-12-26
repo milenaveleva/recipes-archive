@@ -173,7 +173,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
@@ -217,9 +217,14 @@ nutrition:
     riboflavin: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 55.5
-    ultraProcessedPct: 7.4
-    band: moderately-processed
+    minimallyProcessedPct: 23.7
+    ultraProcessedPct: 76.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "seitan strips"
+      - "whole-wheat pitas"
+      - "plain plant-based yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

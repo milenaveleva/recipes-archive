@@ -196,8 +196,11 @@ nutrition:
     iron: 11
   processing:
     minimallyProcessedPct: 77.6
-    ultraProcessedPct: 16.2
-    band: minimally-processed
+    ultraProcessedPct: 13.9
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

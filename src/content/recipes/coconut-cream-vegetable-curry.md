@@ -193,7 +193,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
@@ -236,8 +236,11 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 56.7
-    ultraProcessedPct: 2.7
-    band: moderately-processed
+    ultraProcessedPct: 40.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

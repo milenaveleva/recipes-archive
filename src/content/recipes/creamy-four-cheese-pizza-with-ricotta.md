@@ -170,9 +170,12 @@ nutrition:
     vitB6: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 58.7
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 10.2
+    ultraProcessedPct: 6.3
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

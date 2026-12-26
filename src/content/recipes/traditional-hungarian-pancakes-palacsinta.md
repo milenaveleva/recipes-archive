@@ -136,8 +136,11 @@ nutrition:
     copper: 12
   processing:
     minimallyProcessedPct: 69.4
-    ultraProcessedPct: 10.3
-    band: moderately-processed
+    ultraProcessedPct: 20.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "apricot fruit spread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

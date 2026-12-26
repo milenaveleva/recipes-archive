@@ -129,9 +129,13 @@ nutrition:
     riboflavin: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 98.2
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 96.8
+    ultraProcessedPct: 2.4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "wasabi paste"
+      - "pickled sushi ginger"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

@@ -211,6 +211,10 @@ nutrition:
     minimallyProcessedPct: 61.7
     ultraProcessedPct: 37.2
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "umami seasoning"
+      - "rice-shaped chickpea pasta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

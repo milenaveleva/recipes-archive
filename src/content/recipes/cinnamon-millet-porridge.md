@@ -123,8 +123,9 @@ nutrition:
     pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 93.5
-    ultraProcessedPct: 6.5
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

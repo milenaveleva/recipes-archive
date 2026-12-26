@@ -126,8 +126,12 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 13.4
-    ultraProcessedPct: 40.3
+    ultraProcessedPct: 86.6
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
+      - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

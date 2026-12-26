@@ -138,7 +138,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
@@ -168,8 +168,13 @@ nutrition:
     riboflavin: 11
   processing:
     minimallyProcessedPct: 25.5
-    ultraProcessedPct: 9.1
-    band: moderately-processed
+    ultraProcessedPct: 55.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
+      - "plain cream cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

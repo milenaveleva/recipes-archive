@@ -110,9 +110,13 @@ nutrition:
     vitD: 11
     niacin: 11
   processing:
-    minimallyProcessedPct: 92.7
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 88.7
+    ultraProcessedPct: 7.8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "wasabi paste"
+      - "pickled ginger"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

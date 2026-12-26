@@ -182,8 +182,11 @@ nutrition:
     folate: 13
   processing:
     minimallyProcessedPct: 87.6
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 12.4
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

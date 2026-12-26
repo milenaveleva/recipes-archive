@@ -227,8 +227,11 @@ nutrition:
     vitE: 18
   processing:
     minimallyProcessedPct: 66.7
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 1.8
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gochujang"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

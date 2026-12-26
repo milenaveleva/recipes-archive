@@ -169,7 +169,11 @@ nutrition:
   processing:
     minimallyProcessedPct: 77.7
     ultraProcessedPct: 22.3
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

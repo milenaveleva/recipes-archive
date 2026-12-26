@@ -219,8 +219,12 @@ nutrition:
     folate: 10
   processing:
     minimallyProcessedPct: 73.6
-    ultraProcessedPct: 0
+    ultraProcessedPct: 4.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "black bean sauce"
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

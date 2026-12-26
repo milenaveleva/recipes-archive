@@ -79,7 +79,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.9
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
@@ -107,8 +107,12 @@ nutrition:
     manganese: 20
   processing:
     minimallyProcessedPct: 44.2
-    ultraProcessedPct: 47.5
+    ultraProcessedPct: 55.8
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

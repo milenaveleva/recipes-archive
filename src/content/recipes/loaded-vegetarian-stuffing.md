@@ -167,7 +167,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
@@ -213,8 +213,12 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 51.1
-    ultraProcessedPct: 48.1
+    ultraProcessedPct: 48.9
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

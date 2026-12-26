@@ -216,9 +216,14 @@ nutrition:
     calcium: 23
     choline: 14
   processing:
-    minimallyProcessedPct: 37.8
-    ultraProcessedPct: 23.9
-    band: moderately-processed
+    minimallyProcessedPct: 43.2
+    ultraProcessedPct: 31.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "plant-based cooking cream"
+      - "slices cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

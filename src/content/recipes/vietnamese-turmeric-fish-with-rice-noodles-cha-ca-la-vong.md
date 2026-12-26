@@ -229,9 +229,10 @@ nutrition:
     calcium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 99.2
+    minimallyProcessedPct: 90.9
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

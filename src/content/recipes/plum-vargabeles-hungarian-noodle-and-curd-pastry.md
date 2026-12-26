@@ -197,9 +197,13 @@ nutrition:
     vitB6: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 98.2
-    ultraProcessedPct: 1.8
-    band: minimally-processed
+    minimallyProcessedPct: 81.5
+    ultraProcessedPct: 18.5
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "sheets whole-wheat filo pastry"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

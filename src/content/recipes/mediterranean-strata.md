@@ -214,8 +214,11 @@ nutrition:
     vitK: 10
   processing:
     minimallyProcessedPct: 31.2
-    ultraProcessedPct: 30.9
+    ultraProcessedPct: 25.6
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices stale whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

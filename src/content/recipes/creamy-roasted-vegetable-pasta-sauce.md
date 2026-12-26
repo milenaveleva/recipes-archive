@@ -230,8 +230,12 @@ nutrition:
     niacin: 11
   processing:
     minimallyProcessedPct: 96.6
-    ultraProcessedPct: 0.9
+    ultraProcessedPct: 3.4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha"
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -186,8 +186,12 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 85
-    ultraProcessedPct: 15
-    band: minimally-processed
+    ultraProcessedPct: 14.7
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -157,8 +157,13 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 11.5
-    ultraProcessedPct: 50.7
+    ultraProcessedPct: 86
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sheet puff pastry"
+      - "cream cheese"
+      - "cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

@@ -247,9 +247,14 @@ nutrition:
     zinc: 13
     vitB6: 11
   processing:
-    minimallyProcessedPct: 86.2
-    ultraProcessedPct: 13.8
-    band: minimally-processed
+    minimallyProcessedPct: 85.9
+    ultraProcessedPct: 14.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "buttermilk"
+      - "plant-based cooking cream"
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

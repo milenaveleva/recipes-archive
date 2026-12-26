@@ -170,7 +170,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
@@ -215,9 +215,14 @@ nutrition:
     riboflavin: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 56.4
-    ultraProcessedPct: 5.1
-    band: moderately-processed
+    minimallyProcessedPct: 23.4
+    ultraProcessedPct: 76.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "seitan gyros strips"
+      - "whole-wheat pitas"
+      - "plant-based yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

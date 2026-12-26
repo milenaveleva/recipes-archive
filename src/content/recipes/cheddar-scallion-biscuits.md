@@ -161,8 +161,11 @@ nutrition:
     vitB6: 11
   processing:
     minimallyProcessedPct: 80.7
-    ultraProcessedPct: 2.9
-    band: minimally-processed
+    ultraProcessedPct: 16.4
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "extra-sharp cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

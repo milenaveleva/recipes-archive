@@ -236,9 +236,10 @@ nutrition:
     choline: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 43.7
+    minimallyProcessedPct: 42.8
     ultraProcessedPct: 0
     band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

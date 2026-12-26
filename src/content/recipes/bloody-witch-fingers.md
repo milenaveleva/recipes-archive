@@ -171,8 +171,11 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 98
-    ultraProcessedPct: 0
+    ultraProcessedPct: 2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "strawberry jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

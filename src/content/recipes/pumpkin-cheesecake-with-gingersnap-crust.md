@@ -161,7 +161,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
@@ -190,9 +190,14 @@ nutrition:
     selenium: 16
     riboflavin: 14
   processing:
-    minimallyProcessedPct: 32.9
-    ultraProcessedPct: 1.9
-    band: moderately-processed
+    minimallyProcessedPct: 17
+    ultraProcessedPct: 77.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gingersnap cookies"
+      - "cream cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

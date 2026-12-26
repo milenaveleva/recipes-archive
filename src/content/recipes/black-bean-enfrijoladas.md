@@ -161,7 +161,7 @@ nutrition:
     version: "2023"
     coverage: 0.82
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
@@ -207,8 +207,12 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 55.8
-    ultraProcessedPct: 2.6
-    band: moderately-processed
+    ultraProcessedPct: 28.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "corn tortillas"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -177,8 +177,11 @@ nutrition:
     manganese: 13
   processing:
     minimallyProcessedPct: 28.9
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 34.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gouda"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

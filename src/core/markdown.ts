@@ -97,6 +97,9 @@ export interface DraftNutrition {
     minimallyProcessedPct: number;
     ultraProcessedPct: number;
     band: 'minimally-processed' | 'moderately-processed' | 'highly-processed';
+    containsUltraProcessed?: boolean;
+    ultraProcessedIngredients?: string[];
+    unclassified?: string[];
     method?: string;
   };
   /** FODMAP estimate per serving (fodmap.ts `storedFodmap`). */

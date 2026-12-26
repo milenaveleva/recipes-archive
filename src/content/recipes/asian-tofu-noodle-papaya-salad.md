@@ -293,8 +293,11 @@ nutrition:
     potassium: 15
   processing:
     minimallyProcessedPct: 76.5
-    ultraProcessedPct: 0
+    ultraProcessedPct: 0.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sambal oelek"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

@@ -168,8 +168,12 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 71.2
-    ultraProcessedPct: 13.4
-    band: minimally-processed
+    ultraProcessedPct: 20.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

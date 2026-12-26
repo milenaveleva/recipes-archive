@@ -101,9 +101,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 84.8
+    ultraProcessedPct: 15.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "prepared horseradish"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

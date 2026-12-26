@@ -151,8 +151,12 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 75.5
-    ultraProcessedPct: 19.9
-    band: minimally-processed
+    ultraProcessedPct: 24.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

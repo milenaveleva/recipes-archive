@@ -146,6 +146,9 @@ nutrition:
     minimallyProcessedPct: 45.2
     ultraProcessedPct: 54.8
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sheets puff pastry"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

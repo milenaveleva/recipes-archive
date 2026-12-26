@@ -220,9 +220,10 @@ nutrition:
     vitA: 15
     vitC: 14
   processing:
-    minimallyProcessedPct: 93.2
-    ultraProcessedPct: 4.7
+    minimallyProcessedPct: 81.5
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

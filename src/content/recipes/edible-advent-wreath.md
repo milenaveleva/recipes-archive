@@ -287,9 +287,14 @@ nutrition:
     pantothenicAcid: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 85.6
-    ultraProcessedPct: 13.9
-    band: minimally-processed
+    minimallyProcessedPct: 86.1
+    ultraProcessedPct: 12.9
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
+      - "cannoli shells"
+      - "white chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

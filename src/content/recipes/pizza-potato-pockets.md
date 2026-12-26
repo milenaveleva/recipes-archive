@@ -275,9 +275,10 @@ nutrition:
     phosphorus: 12
     vitE: 11
   processing:
-    minimallyProcessedPct: 88.5
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

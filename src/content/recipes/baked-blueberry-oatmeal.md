@@ -190,8 +190,11 @@ nutrition:
     riboflavin: 11
   processing:
     minimallyProcessedPct: 73.4
-    ultraProcessedPct: 26.6
-    band: minimally-processed
+    ultraProcessedPct: 15.7
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "pea protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

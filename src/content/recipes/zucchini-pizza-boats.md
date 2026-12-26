@@ -226,9 +226,10 @@ nutrition:
     selenium: 14
     choline: 12
   processing:
-    minimallyProcessedPct: 55.9
+    minimallyProcessedPct: 84.4
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

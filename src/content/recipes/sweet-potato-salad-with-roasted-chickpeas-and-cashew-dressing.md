@@ -222,9 +222,10 @@ nutrition:
     selenium: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 99
-    ultraProcessedPct: 1
+    minimallyProcessedPct: 97.5
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

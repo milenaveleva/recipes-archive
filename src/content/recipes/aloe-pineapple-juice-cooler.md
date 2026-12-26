@@ -115,9 +115,10 @@ nutrition:
     thiamin: 13
     folate: 12
   processing:
-    minimallyProcessedPct: 3.2
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

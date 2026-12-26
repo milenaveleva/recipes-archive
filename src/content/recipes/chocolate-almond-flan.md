@@ -115,7 +115,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
@@ -150,8 +150,11 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 70.7
-    ultraProcessedPct: 29.3
-    band: minimally-processed
+    ultraProcessedPct: 13.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

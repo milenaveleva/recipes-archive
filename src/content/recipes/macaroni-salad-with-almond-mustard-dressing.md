@@ -209,9 +209,13 @@ nutrition:
     potassium: 13
     calcium: 12
   processing:
-    minimallyProcessedPct: 98
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 94.7
+    ultraProcessedPct: 0.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sweet pickles"
+      - "pickle juice"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

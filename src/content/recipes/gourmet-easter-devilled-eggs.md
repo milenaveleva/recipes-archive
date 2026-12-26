@@ -137,9 +137,13 @@ nutrition:
     selenium: 14
     choline: 11
   processing:
-    minimallyProcessedPct: 98.1
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 84.1
+    ultraProcessedPct: 11.5
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "lumpfish or trout roe"
+      - "gherkins"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

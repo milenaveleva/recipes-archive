@@ -148,9 +148,13 @@ nutrition:
     calcium: 18
     selenium: 10
   processing:
-    minimallyProcessedPct: 90.3
-    ultraProcessedPct: 9.7
+    minimallyProcessedPct: 86.8
+    ultraProcessedPct: 7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain soy yoghurt"
+      - "cacao nibs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

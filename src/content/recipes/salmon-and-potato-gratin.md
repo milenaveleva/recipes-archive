@@ -172,9 +172,10 @@ nutrition:
     choline: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 50
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 48.2
+    ultraProcessedPct: 0
     band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

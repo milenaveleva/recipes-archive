@@ -176,7 +176,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
@@ -223,8 +223,11 @@ nutrition:
     vitC: 10
   processing:
     minimallyProcessedPct: 51.7
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 46.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "burrito-size whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

@@ -311,9 +311,12 @@ nutrition:
     vitB12: 16
     selenium: 11
   processing:
-    minimallyProcessedPct: 97.5
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 69.4
+    ultraProcessedPct: 0.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sambal oelek"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

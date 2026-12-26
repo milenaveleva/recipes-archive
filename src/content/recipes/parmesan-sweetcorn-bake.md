@@ -205,8 +205,11 @@ nutrition:
     vitD: 10
   processing:
     minimallyProcessedPct: 56.3
-    ultraProcessedPct: 25.5
-    band: moderately-processed
+    ultraProcessedPct: 21.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

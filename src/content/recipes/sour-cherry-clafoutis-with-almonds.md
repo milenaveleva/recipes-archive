@@ -181,8 +181,11 @@ nutrition:
     vitB12: 11
   processing:
     minimallyProcessedPct: 81.6
-    ultraProcessedPct: 18.4
-    band: minimally-processed
+    ultraProcessedPct: 10.5
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

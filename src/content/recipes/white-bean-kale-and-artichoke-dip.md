@@ -183,9 +183,10 @@ nutrition:
     pantothenicAcid: 16
     niacin: 11
   processing:
-    minimallyProcessedPct: 100
+    minimallyProcessedPct: 79.1
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

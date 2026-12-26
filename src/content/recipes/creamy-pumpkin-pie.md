@@ -158,6 +158,10 @@ nutrition:
     minimallyProcessedPct: 36.7
     ultraProcessedPct: 63.3
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "whole-wheat puff pastry"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

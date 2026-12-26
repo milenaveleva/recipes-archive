@@ -141,8 +141,11 @@ nutrition:
     niacin: 12
   processing:
     minimallyProcessedPct: 21.4
-    ultraProcessedPct: 18.3
+    ultraProcessedPct: 17.1
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

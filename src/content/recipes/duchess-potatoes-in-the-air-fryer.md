@@ -152,8 +152,11 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 28.9
-    ultraProcessedPct: 66.7
+    ultraProcessedPct: 42.8
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "instant mashed potato flakes"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

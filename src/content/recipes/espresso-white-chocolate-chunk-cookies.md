@@ -157,9 +157,12 @@ nutrition:
     copper: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 78.6
-    ultraProcessedPct: 21.4
-    band: minimally-processed
+    minimallyProcessedPct: 78.8
+    ultraProcessedPct: 21.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "white chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

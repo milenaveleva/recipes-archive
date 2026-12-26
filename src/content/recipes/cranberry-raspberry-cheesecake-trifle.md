@@ -206,7 +206,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
@@ -237,8 +237,12 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 50.1
-    ultraProcessedPct: 10.6
-    band: moderately-processed
+    ultraProcessedPct: 49.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -139,9 +139,13 @@ nutrition:
     manganese: 33
     vitE: 10
   processing:
-    minimallyProcessedPct: 81
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 80.9
+    ultraProcessedPct: 19.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "xanthan gum"
+      - "strawberry jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

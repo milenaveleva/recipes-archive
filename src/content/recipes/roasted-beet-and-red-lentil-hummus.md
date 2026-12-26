@@ -208,8 +208,11 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 75.4
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 24.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat pitas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

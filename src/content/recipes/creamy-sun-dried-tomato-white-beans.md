@@ -188,9 +188,12 @@ nutrition:
     selenium: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 93
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 84.7
+    ultraProcessedPct: 2.8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "low-sodium vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

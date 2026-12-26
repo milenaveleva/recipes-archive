@@ -148,8 +148,11 @@ nutrition:
     selenium: 19
   processing:
     minimallyProcessedPct: 70.7
-    ultraProcessedPct: 0
+    ultraProcessedPct: 2.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

@@ -200,8 +200,13 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 40.6
-    ultraProcessedPct: 19.1
-    band: moderately-processed
+    ultraProcessedPct: 21.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "vegetable stock"
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

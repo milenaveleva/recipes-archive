@@ -207,7 +207,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 71
     ultraProcessedPct: 20.4
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat rosemary focaccia"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

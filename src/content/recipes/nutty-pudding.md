@@ -226,6 +226,14 @@ nutrition:
     minimallyProcessedPct: 65.9
     ultraProcessedPct: 34.1
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate drops"
+      - "sunflower lecithin"
+      - "pea protein"
+      - "collagen peptides"
+      - "creatine"
+      - "macadamia nut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

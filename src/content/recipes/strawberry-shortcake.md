@@ -143,7 +143,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
@@ -182,8 +182,11 @@ nutrition:
     folate: 12
   processing:
     minimallyProcessedPct: 69.1
-    ultraProcessedPct: 0.5
-    band: moderately-processed
+    ultraProcessedPct: 30.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "coconut cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

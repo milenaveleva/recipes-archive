@@ -219,9 +219,13 @@ nutrition:
     niacin: 12
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 90.7
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 81.4
+    ultraProcessedPct: 18.6
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain soy yogurt"
+      - "canned tomato purée"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -157,9 +157,10 @@ nutrition:
     vitD: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 15
+    minimallyProcessedPct: 34.7
     ultraProcessedPct: 0
     band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

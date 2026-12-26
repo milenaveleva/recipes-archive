@@ -150,9 +150,12 @@ nutrition:
     riboflavin: 12
     vitE: 10
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 85.7
+    ultraProcessedPct: 14.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "baby salad leaves"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

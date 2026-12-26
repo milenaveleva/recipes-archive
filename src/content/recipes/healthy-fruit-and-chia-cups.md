@@ -172,8 +172,11 @@ nutrition:
     folate: 13
   processing:
     minimallyProcessedPct: 70.5
-    ultraProcessedPct: 8.9
-    band: minimally-processed
+    ultraProcessedPct: 20.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -247,9 +247,13 @@ nutrition:
     manganese: 30
     copper: 18
   processing:
-    minimallyProcessedPct: 92.7
-    ultraProcessedPct: 7.3
-    band: minimally-processed
+    minimallyProcessedPct: 75.2
+    ultraProcessedPct: 24.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "oat graham crackers"
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

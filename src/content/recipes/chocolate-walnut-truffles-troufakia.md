@@ -149,9 +149,15 @@ nutrition:
     copper: 25
     manganese: 13
   processing:
-    minimallyProcessedPct: 56.8
-    ultraProcessedPct: 43.2
+    minimallyProcessedPct: 26.8
+    ultraProcessedPct: 73.2
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate (60–66 % cocoa)"
+      - "plant-based cream"
+      - "shortbread biscuits"
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

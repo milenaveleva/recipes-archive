@@ -170,8 +170,11 @@ nutrition:
     potassium: 14
   processing:
     minimallyProcessedPct: 88.1
-    ultraProcessedPct: 7.5
+    ultraProcessedPct: 4.4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "fruit spread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -178,9 +178,12 @@ nutrition:
     iron: 13
     thiamin: 12
   processing:
-    minimallyProcessedPct: 67.5
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 99.7
+    ultraProcessedPct: 0.3
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

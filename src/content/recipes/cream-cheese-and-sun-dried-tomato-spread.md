@@ -58,7 +58,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
@@ -91,9 +91,12 @@ nutrition:
     vitE: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 18.7
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 0
+    ultraProcessedPct: 81.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

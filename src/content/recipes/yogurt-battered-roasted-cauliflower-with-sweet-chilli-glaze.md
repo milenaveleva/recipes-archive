@@ -185,7 +185,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 82
     ultraProcessedPct: 13.7
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sweet chilli sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

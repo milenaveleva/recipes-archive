@@ -177,8 +177,11 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 79.5
-    ultraProcessedPct: 3.4
-    band: minimally-processed
+    ultraProcessedPct: 17.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "smoked gouda"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

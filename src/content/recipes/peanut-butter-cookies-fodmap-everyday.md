@@ -126,8 +126,12 @@ nutrition:
     niacin: 11
   processing:
     minimallyProcessedPct: 75.2
-    ultraProcessedPct: 17.6
-    band: minimally-processed
+    ultraProcessedPct: 24.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "strawberry jam"
+      - "mini dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

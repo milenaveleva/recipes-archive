@@ -164,9 +164,12 @@ nutrition:
     riboflavin: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 90.1
+    minimallyProcessedPct: 88.6
     ultraProcessedPct: 6.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

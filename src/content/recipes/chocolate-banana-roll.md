@@ -160,8 +160,11 @@ nutrition:
     vitB12: 10
   processing:
     minimallyProcessedPct: 62
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 38
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

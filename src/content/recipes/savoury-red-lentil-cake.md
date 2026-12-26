@@ -203,8 +203,9 @@ nutrition:
     magnesium: 11
   processing:
     minimallyProcessedPct: 90.8
-    ultraProcessedPct: 9.2
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

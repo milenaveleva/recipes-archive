@@ -149,7 +149,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
@@ -180,8 +180,11 @@ nutrition:
     vitE: 11
   processing:
     minimallyProcessedPct: 52.9
-    ultraProcessedPct: 45.3
-    band: highly-processed
+    ultraProcessedPct: 1.8
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

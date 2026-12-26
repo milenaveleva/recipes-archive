@@ -140,7 +140,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
@@ -169,9 +169,13 @@ nutrition:
     vitK: 21
     vitA: 10
   processing:
-    minimallyProcessedPct: 97.6
-    ultraProcessedPct: 2.4
-    band: minimally-processed
+    minimallyProcessedPct: 46.9
+    ultraProcessedPct: 53.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "salad dressing"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

@@ -193,9 +193,12 @@ nutrition:
     copper: 19
     manganese: 16
   processing:
-    minimallyProcessedPct: 77.8
-    ultraProcessedPct: 0.1
-    band: minimally-processed
+    minimallyProcessedPct: 78
+    ultraProcessedPct: 22
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

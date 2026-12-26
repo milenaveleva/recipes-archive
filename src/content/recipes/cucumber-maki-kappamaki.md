@@ -123,9 +123,13 @@ nutrition:
     phosphorus: 14
     manganese: 12
   processing:
-    minimallyProcessedPct: 97.6
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 95.6
+    ultraProcessedPct: 3.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "wasabi paste"
+      - "pickled sushi ginger"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

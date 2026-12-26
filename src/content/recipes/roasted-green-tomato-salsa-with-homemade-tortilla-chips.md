@@ -92,7 +92,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
@@ -129,8 +129,11 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 21.8
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 78.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

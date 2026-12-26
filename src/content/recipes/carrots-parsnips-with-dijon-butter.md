@@ -141,9 +141,10 @@ nutrition:
     niacin: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 100
+    minimallyProcessedPct: 96.8
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

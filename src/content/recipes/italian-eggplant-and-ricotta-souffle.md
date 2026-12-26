@@ -201,8 +201,13 @@ nutrition:
     niacin: 10
   processing:
     minimallyProcessedPct: 43.6
-    ultraProcessedPct: 15.5
-    band: moderately-processed
+    ultraProcessedPct: 37.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta cheese"
+      - "plant-based cooking cream"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

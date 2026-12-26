@@ -93,6 +93,9 @@ nutrition:
     minimallyProcessedPct: 28.2
     ultraProcessedPct: 71.8
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "chocolate puffed corn cereal"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

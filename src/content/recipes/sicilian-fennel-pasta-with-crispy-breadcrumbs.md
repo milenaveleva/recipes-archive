@@ -199,8 +199,12 @@ nutrition:
     potassium: 14
   processing:
     minimallyProcessedPct: 90.6
-    ultraProcessedPct: 9.1
+    ultraProcessedPct: 9.4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth with a squeeze of lemon"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -195,7 +195,7 @@ nutrition:
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.15
@@ -236,9 +236,13 @@ nutrition:
     pantothenicAcid: 13
     niacin: 11
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 32.9
+    ultraProcessedPct: 61.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegan burger patties"
+      - "whole-wheat hamburger buns"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

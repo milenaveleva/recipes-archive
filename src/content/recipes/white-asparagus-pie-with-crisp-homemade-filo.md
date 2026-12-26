@@ -197,8 +197,11 @@ nutrition:
     vitC: 17
   processing:
     minimallyProcessedPct: 80.9
-    ultraProcessedPct: 9.8
+    ultraProcessedPct: 8.6
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

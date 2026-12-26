@@ -213,8 +213,14 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 32
-    ultraProcessedPct: 65.8
+    ultraProcessedPct: 68
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sheet whole-wheat puff pastry"
+      - "vegetable broth"
+      - "vegetable stock"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

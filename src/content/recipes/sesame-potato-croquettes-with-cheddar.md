@@ -98,7 +98,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
@@ -135,8 +135,13 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 40
-    ultraProcessedPct: 33.1
+    ultraProcessedPct: 60
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
+      - "cheddar cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

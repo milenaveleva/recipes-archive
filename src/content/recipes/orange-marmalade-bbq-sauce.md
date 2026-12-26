@@ -182,8 +182,8 @@ nutrition:
     version: "2023"
     coverage: 0.74
   inflammation:
-    score: 1
-    band: mildly-pro-inflammatory
+    score: 1.1
+    band: pro-inflammatory
     method: fii v5
   balance:
     score: 1
@@ -206,9 +206,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 19.7
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 19.2
+    ultraProcessedPct: 77.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "canned tomato sauce"
+      - "Worcestershire sauce"
+      - "orange marmalade"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

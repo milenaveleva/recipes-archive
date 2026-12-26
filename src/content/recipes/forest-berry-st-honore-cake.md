@@ -198,7 +198,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
@@ -234,8 +234,12 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 49.9
-    ultraProcessedPct: 50.1
+    ultraProcessedPct: 49.3
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat puff pastry"
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

@@ -223,9 +223,12 @@ nutrition:
     vitB12: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 93.6
-    ultraProcessedPct: 5
+    minimallyProcessedPct: 93.2
+    ultraProcessedPct: 1.4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "pickled gherkins"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

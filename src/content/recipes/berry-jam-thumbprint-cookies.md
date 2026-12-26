@@ -142,9 +142,12 @@ nutrition:
     vitC: 24
     manganese: 16
   processing:
-    minimallyProcessedPct: 82.6
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 85.3
+    ultraProcessedPct: 14.7
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "fruit-only berry jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

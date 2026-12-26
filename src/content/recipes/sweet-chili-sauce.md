@@ -109,8 +109,11 @@ nutrition:
     anchors: recipes-2026-11-28
   processing:
     minimallyProcessedPct: 98.8
-    ultraProcessedPct: 0
+    ultraProcessedPct: 1.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sambal oelek"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

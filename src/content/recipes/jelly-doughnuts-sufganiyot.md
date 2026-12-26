@@ -211,8 +211,11 @@ nutrition:
     thiamin: 10
   processing:
     minimallyProcessedPct: 73.7
-    ultraProcessedPct: 2.2
-    band: minimally-processed
+    ultraProcessedPct: 24
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "strawberry jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

@@ -288,9 +288,15 @@ nutrition:
     niacin: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 62.5
-    ultraProcessedPct: 33.8
+    minimallyProcessedPct: 61.8
+    ultraProcessedPct: 38.2
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "buttermilk"
+      - "plant-based whipping cream"
+      - "dark chocolate"
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

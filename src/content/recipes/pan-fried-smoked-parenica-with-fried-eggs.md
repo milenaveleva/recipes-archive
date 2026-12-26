@@ -163,8 +163,9 @@ nutrition:
     vitD: 12
   processing:
     minimallyProcessedPct: 32.8
-    ultraProcessedPct: 25.5
+    ultraProcessedPct: 0
     band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

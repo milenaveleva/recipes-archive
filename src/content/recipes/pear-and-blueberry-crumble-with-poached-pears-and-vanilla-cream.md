@@ -373,9 +373,12 @@ nutrition:
     pantothenicAcid: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 89.8
-    ultraProcessedPct: 8.3
+    minimallyProcessedPct: 91.7
+    ultraProcessedPct: 6.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

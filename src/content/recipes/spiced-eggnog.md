@@ -141,8 +141,11 @@ nutrition:
     folate: 10
   processing:
     minimallyProcessedPct: 52.1
-    ultraProcessedPct: 47.9
+    ultraProcessedPct: 30
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

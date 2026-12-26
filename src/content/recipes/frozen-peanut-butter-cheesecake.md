@@ -170,8 +170,8 @@ nutrition:
     version: "2023"
     coverage: 0.93
   inflammation:
-    score: 0.2
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
@@ -202,9 +202,15 @@ nutrition:
     magnesium: 12
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 54.3
-    ultraProcessedPct: 12.2
-    band: moderately-processed
+    minimallyProcessedPct: 47.3
+    ultraProcessedPct: 52.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "semisweet chocolate"
+      - "chocolate cookie crumbs"
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

@@ -131,8 +131,9 @@ nutrition:
     copper: 11
   processing:
     minimallyProcessedPct: 54.5
-    ultraProcessedPct: 45.5
-    band: highly-processed
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

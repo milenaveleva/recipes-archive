@@ -156,8 +156,12 @@ nutrition:
     choline: 11
   processing:
     minimallyProcessedPct: 20.2
-    ultraProcessedPct: 65.2
+    ultraProcessedPct: 78.9
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat puff pastry"
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

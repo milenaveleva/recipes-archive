@@ -191,9 +191,13 @@ nutrition:
     selenium: 12
     zinc: 11
   processing:
-    minimallyProcessedPct: 69.1
-    ultraProcessedPct: 20
-    band: moderately-processed
+    minimallyProcessedPct: 67.8
+    ultraProcessedPct: 20.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

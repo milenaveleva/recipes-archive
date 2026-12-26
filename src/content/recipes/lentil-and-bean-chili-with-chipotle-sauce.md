@@ -245,8 +245,12 @@ nutrition:
     calcium: 12
   processing:
     minimallyProcessedPct: 82.5
-    ultraProcessedPct: 9.2
+    ultraProcessedPct: 7.5
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "pea protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

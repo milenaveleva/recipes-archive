@@ -183,9 +183,13 @@ nutrition:
     vitC: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 73.2
-    ultraProcessedPct: 11
-    band: minimally-processed
+    minimallyProcessedPct: 78.1
+    ultraProcessedPct: 11.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

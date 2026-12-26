@@ -263,9 +263,12 @@ nutrition:
     vitB6: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 82.7
+    minimallyProcessedPct: 60.6
     ultraProcessedPct: 0.5
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

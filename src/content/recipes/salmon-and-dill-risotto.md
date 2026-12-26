@@ -170,8 +170,11 @@ nutrition:
     iron: 17
   processing:
     minimallyProcessedPct: 89.1
-    ultraProcessedPct: 0
+    ultraProcessedPct: 3.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

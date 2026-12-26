@@ -164,8 +164,11 @@ nutrition:
     zinc: 11
   processing:
     minimallyProcessedPct: 80
-    ultraProcessedPct: 20
-    band: minimally-processed
+    ultraProcessedPct: 16.9
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -156,9 +156,12 @@ nutrition:
     potassium: 14
     vitB6: 11
   processing:
-    minimallyProcessedPct: 83.1
-    ultraProcessedPct: 16.9
-    band: minimally-processed
+    minimallyProcessedPct: 84
+    ultraProcessedPct: 10.9
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain coconut yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

@@ -97,7 +97,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
@@ -134,8 +134,11 @@ nutrition:
     vitB6: 12
   processing:
     minimallyProcessedPct: 47.4
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 52.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

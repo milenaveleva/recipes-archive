@@ -199,8 +199,11 @@ nutrition:
     calcium: 11
   processing:
     minimallyProcessedPct: 88
-    ultraProcessedPct: 12
-    band: minimally-processed
+    ultraProcessedPct: 10.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

@@ -143,9 +143,13 @@ nutrition:
     selenium: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 95.8
-    ultraProcessedPct: 4.2
-    band: minimally-processed
+    minimallyProcessedPct: 85.8
+    ultraProcessedPct: 14.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gluten-free wholegrain breadcrumbs"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

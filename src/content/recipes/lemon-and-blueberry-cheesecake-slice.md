@@ -147,8 +147,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
@@ -171,9 +171,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 76.9
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 35.6
+    ultraProcessedPct: 64.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain sweet biscuits"
+      - "reduced-fat cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

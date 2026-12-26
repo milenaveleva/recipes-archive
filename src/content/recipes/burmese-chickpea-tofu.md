@@ -126,8 +126,11 @@ nutrition:
     magnesium: 13
   processing:
     minimallyProcessedPct: 97.4
-    ultraProcessedPct: 0
+    ultraProcessedPct: 2.6
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "low-sodium vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

@@ -167,8 +167,11 @@ nutrition:
     manganese: 16
   processing:
     minimallyProcessedPct: 77.5
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 22.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

@@ -143,9 +143,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 85.3
-    ultraProcessedPct: 14.7
-    band: minimally-processed
+    minimallyProcessedPct: 88.6
+    ultraProcessedPct: 11.4
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

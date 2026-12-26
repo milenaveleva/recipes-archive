@@ -143,8 +143,12 @@ nutrition:
     thiamin: 12
   processing:
     minimallyProcessedPct: 74.3
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 25.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "whole-wheat bread croutons"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

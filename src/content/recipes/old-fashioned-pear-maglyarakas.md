@@ -207,8 +207,12 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 62.6
-    ultraProcessedPct: 26.7
-    band: moderately-processed
+    ultraProcessedPct: 30.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat crescent rolls"
+      - "apricot jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

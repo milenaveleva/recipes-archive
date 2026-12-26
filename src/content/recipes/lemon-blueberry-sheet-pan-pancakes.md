@@ -162,9 +162,12 @@ nutrition:
     iron: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 88.2
+    ultraProcessedPct: 11.8
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "buttermilk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

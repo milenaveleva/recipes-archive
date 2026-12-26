@@ -353,8 +353,11 @@ nutrition:
     vitB12: 12
   processing:
     minimallyProcessedPct: 76.5
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 22.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat pitas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -180,6 +180,10 @@ nutrition:
     minimallyProcessedPct: 36.3
     ultraProcessedPct: 33.1
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat milk bread"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -127,9 +127,12 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 91
+    ultraProcessedPct: 9
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "buttermilk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

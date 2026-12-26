@@ -201,8 +201,12 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 38.5
-    ultraProcessedPct: 13.2
+    ultraProcessedPct: 15.6
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

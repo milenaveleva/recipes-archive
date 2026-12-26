@@ -159,9 +159,13 @@ nutrition:
     vitC: 31
     manganese: 13
   processing:
-    minimallyProcessedPct: 73.9
-    ultraProcessedPct: 26.1
-    band: minimally-processed
+    minimallyProcessedPct: 70.3
+    ultraProcessedPct: 17.4
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "buttermilk"
+      - "plant-based cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -217,9 +217,10 @@ nutrition:
     iron: 20
     choline: 19
   processing:
-    minimallyProcessedPct: 100
+    minimallyProcessedPct: 92.7
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

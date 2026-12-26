@@ -95,7 +95,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
@@ -127,8 +127,11 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 47
-    ultraProcessedPct: 53
+    ultraProcessedPct: 44.2
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

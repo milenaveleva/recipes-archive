@@ -150,7 +150,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 24.9
     ultraProcessedPct: 26.1
-    band: moderately-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegan cheese shreds"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

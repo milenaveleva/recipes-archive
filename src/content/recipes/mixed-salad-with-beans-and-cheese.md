@@ -219,8 +219,12 @@ nutrition:
     choline: 20
   processing:
     minimallyProcessedPct: 70.5
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 26.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cheddar cheese"
+      - "smoked Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

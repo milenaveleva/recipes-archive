@@ -145,6 +145,10 @@ nutrition:
     minimallyProcessedPct: 26.3
     ultraProcessedPct: 73.7
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat sandwich bread"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

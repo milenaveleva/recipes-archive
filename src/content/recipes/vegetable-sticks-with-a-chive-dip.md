@@ -95,7 +95,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
@@ -137,8 +137,11 @@ nutrition:
     magnesium: 11
   processing:
     minimallyProcessedPct: 34.5
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 65.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

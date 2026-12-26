@@ -181,9 +181,12 @@ nutrition:
     folate: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 91
-    ultraProcessedPct: 9
-    band: minimally-processed
+    minimallyProcessedPct: 77.2
+    ultraProcessedPct: 13.8
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based Greek-style yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

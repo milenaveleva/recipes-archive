@@ -199,8 +199,12 @@ nutrition:
     niacin: 12
   processing:
     minimallyProcessedPct: 96.6
-    ultraProcessedPct: 1.5
+    ultraProcessedPct: 3.4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -167,7 +167,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 87.7
     ultraProcessedPct: 12.3
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "mini semisweet chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

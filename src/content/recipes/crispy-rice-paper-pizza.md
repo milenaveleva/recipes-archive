@@ -96,7 +96,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
@@ -132,9 +132,12 @@ nutrition:
     pantothenicAcid: 13
     zinc: 13
   processing:
-    minimallyProcessedPct: 67.7
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 55.1
+    ultraProcessedPct: 32.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "grated cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

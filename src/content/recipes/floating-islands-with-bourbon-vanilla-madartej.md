@@ -91,7 +91,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
@@ -134,8 +134,11 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 57.3
-    ultraProcessedPct: 42.7
+    ultraProcessedPct: 29.5
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -184,8 +184,11 @@ nutrition:
     potassium: 14
   processing:
     minimallyProcessedPct: 45.2
-    ultraProcessedPct: 27.8
+    ultraProcessedPct: 0.9
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

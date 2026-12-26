@@ -180,8 +180,12 @@ nutrition:
     niacin: 10
   processing:
     minimallyProcessedPct: 86.9
-    ultraProcessedPct: 13.1
+    ultraProcessedPct: 8.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

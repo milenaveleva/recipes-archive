@@ -311,7 +311,7 @@ nutrition:
     version: "2023"
     coverage: 0.93
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
@@ -351,9 +351,13 @@ nutrition:
     vitB12: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 10.3
-    ultraProcessedPct: 51.9
+    minimallyProcessedPct: 15
+    ultraProcessedPct: 32.9
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cheddar"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

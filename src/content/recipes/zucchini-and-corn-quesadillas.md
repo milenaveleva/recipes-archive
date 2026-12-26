@@ -125,7 +125,7 @@ nutrition:
     version: "2023"
     coverage: 0.88
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
@@ -172,8 +172,13 @@ nutrition:
     pantothenicAcid: 12
   processing:
     minimallyProcessedPct: 26.3
-    ultraProcessedPct: 4
-    band: moderately-processed
+    ultraProcessedPct: 73.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
+      - "cheddar"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -191,9 +191,13 @@ nutrition:
     vitK: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 73.2
-    ultraProcessedPct: 19.5
-    band: minimally-processed
+    minimallyProcessedPct: 78.1
+    ultraProcessedPct: 21.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "dark chocolate (70 %)"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

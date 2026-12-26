@@ -157,7 +157,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
@@ -184,9 +184,12 @@ nutrition:
     manganese: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 37.7
+    ultraProcessedPct: 62.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "shortcrust pastry dough"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

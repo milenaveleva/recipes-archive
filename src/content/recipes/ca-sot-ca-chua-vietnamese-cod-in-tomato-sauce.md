@@ -195,9 +195,10 @@ nutrition:
     folate: 15
     vitA: 14
   processing:
-    minimallyProcessedPct: 99.2
+    minimallyProcessedPct: 90.8
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

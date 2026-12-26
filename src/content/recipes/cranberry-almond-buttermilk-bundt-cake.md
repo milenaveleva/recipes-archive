@@ -254,9 +254,12 @@ nutrition:
     niacin: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 98.1
+    ultraProcessedPct: 1.9
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "buttermilk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -166,8 +166,13 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 27.6
-    ultraProcessedPct: 63.4
+    ultraProcessedPct: 72.4
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sheet whole-wheat puff pastry"
+      - "ricotta"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

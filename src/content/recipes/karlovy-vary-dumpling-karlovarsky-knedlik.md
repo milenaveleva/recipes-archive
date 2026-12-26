@@ -99,7 +99,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
@@ -139,9 +139,12 @@ nutrition:
     phosphorus: 13
     copper: 10
   processing:
-    minimallyProcessedPct: 93.7
-    ultraProcessedPct: 6.3
-    band: minimally-processed
+    minimallyProcessedPct: 28.4
+    ultraProcessedPct: 65.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "stale whole-wheat bread rolls"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

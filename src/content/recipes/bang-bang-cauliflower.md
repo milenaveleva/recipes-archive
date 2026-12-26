@@ -209,8 +209,11 @@ nutrition:
     iron: 13
   processing:
     minimallyProcessedPct: 61.2
-    ultraProcessedPct: 5
-    band: moderately-processed
+    ultraProcessedPct: 2.7
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "chili garlic sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -151,8 +151,11 @@ nutrition:
     vitB6: 10
   processing:
     minimallyProcessedPct: 72.9
-    ultraProcessedPct: 12.2
-    band: minimally-processed
+    ultraProcessedPct: 14.9
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "fruit jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

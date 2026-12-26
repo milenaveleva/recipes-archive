@@ -95,9 +95,12 @@ nutrition:
     vitB6: 16
     thiamin: 11
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 69.3
+    ultraProcessedPct: 30.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain unsweetened soy yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

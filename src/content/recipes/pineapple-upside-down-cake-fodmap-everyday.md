@@ -145,9 +145,10 @@ nutrition:
   micronutrients:
     manganese: 31
   processing:
-    minimallyProcessedPct: 92.3
-    ultraProcessedPct: 1.5
+    minimallyProcessedPct: 98.5
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

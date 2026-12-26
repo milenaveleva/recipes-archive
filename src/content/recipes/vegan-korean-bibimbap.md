@@ -249,8 +249,11 @@ nutrition:
     vitB12: 12
   processing:
     minimallyProcessedPct: 97.3
-    ultraProcessedPct: 0
+    ultraProcessedPct: 2.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gochujang"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

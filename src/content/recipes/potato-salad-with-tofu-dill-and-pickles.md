@@ -162,9 +162,12 @@ nutrition:
     zinc: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 63.2
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 60
+    ultraProcessedPct: 1.2
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dill pickles"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

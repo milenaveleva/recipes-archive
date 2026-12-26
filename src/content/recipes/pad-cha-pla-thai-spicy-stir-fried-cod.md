@@ -203,6 +203,9 @@ nutrition:
     minimallyProcessedPct: 97.2
     ultraProcessedPct: 1.4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "oyster sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

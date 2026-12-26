@@ -120,9 +120,10 @@ nutrition:
     vitA: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 45.2
+    minimallyProcessedPct: 12.7
     ultraProcessedPct: 0
     band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

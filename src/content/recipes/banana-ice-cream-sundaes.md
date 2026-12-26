@@ -68,7 +68,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
@@ -100,8 +100,11 @@ nutrition:
     riboflavin: 10
   processing:
     minimallyProcessedPct: 68.8
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 31.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "fruit jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

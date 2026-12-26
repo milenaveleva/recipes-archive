@@ -138,7 +138,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
@@ -183,8 +183,13 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 31.8
-    ultraProcessedPct: 33.1
+    ultraProcessedPct: 55.8
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "cheddar cheese"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

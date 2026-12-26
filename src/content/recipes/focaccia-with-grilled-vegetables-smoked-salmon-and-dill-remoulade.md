@@ -188,6 +188,10 @@ nutrition:
     minimallyProcessedPct: 38.2
     ultraProcessedPct: 40.6
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat focaccia"
+      - "plant-based crème fraîche"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

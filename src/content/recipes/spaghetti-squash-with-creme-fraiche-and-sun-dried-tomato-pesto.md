@@ -185,9 +185,12 @@ nutrition:
     folate: 18
     vitA: 11
   processing:
-    minimallyProcessedPct: 51.8
+    minimallyProcessedPct: 68.8
     ultraProcessedPct: 12.3
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based crème fraîche"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -251,9 +251,12 @@ nutrition:
     calcium: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 94.3
+    minimallyProcessedPct: 92.1
     ultraProcessedPct: 5.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cashew yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -173,9 +173,10 @@ nutrition:
     pantothenicAcid: 16
     potassium: 10
   processing:
-    minimallyProcessedPct: 100
+    minimallyProcessedPct: 91.4
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

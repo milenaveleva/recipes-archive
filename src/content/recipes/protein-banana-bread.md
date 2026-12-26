@@ -187,8 +187,12 @@ nutrition:
     thiamin: 10
   processing:
     minimallyProcessedPct: 61.1
-    ultraProcessedPct: 38.9
+    ultraProcessedPct: 36.6
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based Greek-style yogurt"
+      - "pea protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

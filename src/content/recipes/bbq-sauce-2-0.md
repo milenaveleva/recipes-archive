@@ -174,9 +174,13 @@ nutrition:
     copper: 12
     manganese: 10
   processing:
-    minimallyProcessedPct: 75
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 73.4
+    ultraProcessedPct: 24.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "canned tomato sauce"
+      - "Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

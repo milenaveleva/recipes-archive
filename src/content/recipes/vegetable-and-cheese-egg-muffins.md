@@ -135,8 +135,11 @@ nutrition:
     folate: 11
   processing:
     minimallyProcessedPct: 64.2
-    ultraProcessedPct: 8.1
-    band: moderately-processed
+    ultraProcessedPct: 23.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "grated cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

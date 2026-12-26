@@ -213,9 +213,10 @@ nutrition:
     iron: 16
     niacin: 15
   processing:
-    minimallyProcessedPct: 96.5
+    minimallyProcessedPct: 95.4
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

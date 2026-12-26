@@ -183,6 +183,10 @@ nutrition:
     minimallyProcessedPct: 90.7
     ultraProcessedPct: 9.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "almond protein powder"
+      - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

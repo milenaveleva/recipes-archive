@@ -177,7 +177,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
@@ -220,9 +220,13 @@ nutrition:
     choline: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 12.6
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 11
+    ultraProcessedPct: 43.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "slices rye bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

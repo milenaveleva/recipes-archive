@@ -124,6 +124,9 @@ nutrition:
     minimallyProcessedPct: 47.4
     ultraProcessedPct: 5.9
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "balsamic glaze"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

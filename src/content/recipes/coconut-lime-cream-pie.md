@@ -210,9 +210,13 @@ nutrition:
     manganese: 15
     choline: 13
   processing:
-    minimallyProcessedPct: 94.8
-    ultraProcessedPct: 5.2
-    band: minimally-processed
+    minimallyProcessedPct: 80.9
+    ultraProcessedPct: 19.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gingersnaps"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

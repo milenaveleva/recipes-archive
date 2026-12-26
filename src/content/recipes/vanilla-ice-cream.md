@@ -111,7 +111,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
@@ -140,8 +140,11 @@ nutrition:
     selenium: 11
   processing:
     minimallyProcessedPct: 55.4
-    ultraProcessedPct: 44.6
+    ultraProcessedPct: 31.3
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -188,8 +188,12 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 75.2
-    ultraProcessedPct: 13.6
-    band: minimally-processed
+    ultraProcessedPct: 13.4
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plum jam"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

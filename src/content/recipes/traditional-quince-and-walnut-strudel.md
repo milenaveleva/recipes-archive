@@ -172,9 +172,13 @@ nutrition:
     niacin: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 94.3
-    ultraProcessedPct: 5.7
-    band: minimally-processed
+    minimallyProcessedPct: 71.7
+    ultraProcessedPct: 28.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat filo pastry"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

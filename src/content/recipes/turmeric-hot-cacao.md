@@ -78,7 +78,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
@@ -111,8 +111,9 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 41.1
-    ultraProcessedPct: 58.9
-    band: highly-processed
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

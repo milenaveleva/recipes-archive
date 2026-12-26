@@ -265,8 +265,11 @@ nutrition:
     selenium: 13
   processing:
     minimallyProcessedPct: 98.3
-    ultraProcessedPct: 0
+    ultraProcessedPct: 0.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "chilli paste"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

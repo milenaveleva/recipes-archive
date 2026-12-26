@@ -154,7 +154,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
@@ -196,8 +196,11 @@ nutrition:
     vitK: 11
   processing:
     minimallyProcessedPct: 63.9
-    ultraProcessedPct: 32.4
-    band: highly-processed
+    ultraProcessedPct: 3.8
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

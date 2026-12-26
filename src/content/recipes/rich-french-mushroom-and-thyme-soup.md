@@ -217,9 +217,12 @@ nutrition:
     vitC: 13
     iron: 12
   processing:
-    minimallyProcessedPct: 48.9
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 50.8
+    ultraProcessedPct: 3.6
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

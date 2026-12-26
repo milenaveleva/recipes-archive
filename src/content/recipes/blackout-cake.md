@@ -235,9 +235,12 @@ nutrition:
     phosphorus: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 90.9
-    ultraProcessedPct: 9.1
+    minimallyProcessedPct: 91.1
+    ultraProcessedPct: 5.6
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

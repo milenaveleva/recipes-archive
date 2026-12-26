@@ -112,8 +112,11 @@ nutrition:
     vitE: 10
   processing:
     minimallyProcessedPct: 92.5
-    ultraProcessedPct: 0
+    ultraProcessedPct: 7.5
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "fruit-only jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

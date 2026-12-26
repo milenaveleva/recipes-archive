@@ -179,8 +179,11 @@ nutrition:
     folate: 14
   processing:
     minimallyProcessedPct: 71.3
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 28.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat pitas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

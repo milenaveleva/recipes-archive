@@ -253,7 +253,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
@@ -297,8 +297,12 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 61.5
-    ultraProcessedPct: 34.1
+    ultraProcessedPct: 20.6
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -192,9 +192,13 @@ nutrition:
     niacin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 98.2
-    ultraProcessedPct: 1.8
-    band: minimally-processed
+    minimallyProcessedPct: 68.1
+    ultraProcessedPct: 31.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "filo pastry"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

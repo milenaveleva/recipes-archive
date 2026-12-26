@@ -165,7 +165,7 @@ nutrition:
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
@@ -212,8 +212,12 @@ nutrition:
     manganese: 11
   processing:
     minimallyProcessedPct: 17
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 64.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
+      - "grated Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

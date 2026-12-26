@@ -180,9 +180,10 @@ nutrition:
     pantothenicAcid: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 90.3
-    ultraProcessedPct: 6
+    minimallyProcessedPct: 94
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

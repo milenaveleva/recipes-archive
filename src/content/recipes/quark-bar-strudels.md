@@ -77,7 +77,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 1
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
@@ -103,9 +103,13 @@ nutrition:
   micronutrients:
     manganese: 12
   processing:
-    minimallyProcessedPct: 56.9
-    ultraProcessedPct: 43.1
+    minimallyProcessedPct: 31.9
+    ultraProcessedPct: 68.1
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "filo pastry"
+      - "poppy seed quark bars"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

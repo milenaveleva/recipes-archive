@@ -121,9 +121,12 @@ nutrition:
   micronutrients:
     vitA: 10
   processing:
-    minimallyProcessedPct: 7.6
-    ultraProcessedPct: 31.6
+    minimallyProcessedPct: 9.4
+    ultraProcessedPct: 29.9
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ladyfingers"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

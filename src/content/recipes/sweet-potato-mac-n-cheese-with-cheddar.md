@@ -108,7 +108,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
@@ -152,8 +152,12 @@ nutrition:
     potassium: 12
   processing:
     minimallyProcessedPct: 71.3
-    ultraProcessedPct: 13.9
-    band: minimally-processed
+    ultraProcessedPct: 28.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

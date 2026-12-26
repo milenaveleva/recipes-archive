@@ -155,8 +155,12 @@ nutrition:
     vitA: 11
   processing:
     minimallyProcessedPct: 70.3
-    ultraProcessedPct: 14.3
-    band: minimally-processed
+    ultraProcessedPct: 29.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "grated cheese"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

@@ -335,7 +335,8 @@ const CASES: GoldenCase[] = [
     options: { servings: 6, course: 'Appetizer', isCheese: true, redMeat: false },
     expected: {
       kcal: [200, 270], giBand: ['low', 'medium'], glBand: ['low'], glBasis: 'portion',
-      nutri: ['D', 'E'], inflammation: ['neutral', 'mildly-pro-inflammatory'], processing: ['moderately-processed'], balance: [1, 3],
+      // Cheddar is NOVA 4 (most retail cheddar is coloured with annatto, a cosmetic additive), so the board can read highly processed.
+      nutri: ['D', 'E'], inflammation: ['neutral', 'mildly-pro-inflammatory'], processing: ['moderately-processed', 'highly-processed'], balance: [1, 3],
     },
   },
   {
@@ -486,7 +487,12 @@ describe('golden reference pairs', () => {
     // Excluded cooking water and an unmatched "ice" line carry no nutrients into any score.
     const base = score(LENTIL_SOUP, { servings: 4, course: 'Soup' });
     const extra = score([...LENTIL_SOUP, water(500), ing(null, 200, '200 g ice cubes')], { servings: 4, course: 'Soup' });
-    expect(extra.scores).toEqual(base.scores);
+    // The unmatched ice line is reported as unclassified in the processing block, and moves nothing else.
+    const { processing: extraProc, ...extraRest } = extra.scores;
+    const { processing: baseProc, ...baseRest } = base.scores;
+    expect(extraRest).toEqual(baseRest);
+    expect({ ...extraProc, unclassified: [] }).toEqual(baseProc);
+    expect(extraProc?.unclassified).toEqual(['200 g ice cubes']);
     expect(extra.macro.perServing).toEqual(base.macro.perServing);
   });
 

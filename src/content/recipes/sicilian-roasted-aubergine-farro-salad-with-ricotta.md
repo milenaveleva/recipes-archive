@@ -192,8 +192,11 @@ nutrition:
     vitA: 17
   processing:
     minimallyProcessedPct: 84.8
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 15.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

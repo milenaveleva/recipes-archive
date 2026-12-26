@@ -126,7 +126,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
@@ -172,9 +172,12 @@ nutrition:
     iron: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 74.3
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 45.5
+    ultraProcessedPct: 28.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat filo pastry"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

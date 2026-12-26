@@ -241,7 +241,11 @@ nutrition:
   processing:
     minimallyProcessedPct: 84.2
     ultraProcessedPct: 15.4
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "a few drops truffle oil"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

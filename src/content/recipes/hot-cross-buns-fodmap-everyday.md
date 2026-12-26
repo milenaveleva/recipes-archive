@@ -230,9 +230,12 @@ nutrition:
     thiamin: 14
     selenium: 12
   processing:
-    minimallyProcessedPct: 96.6
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 95.8
+    ultraProcessedPct: 0.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "xanthan gum"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

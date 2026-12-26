@@ -145,7 +145,7 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.12
@@ -183,9 +183,15 @@ nutrition:
     folate: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 85
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 21
+    ultraProcessedPct: 76.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based burger patties"
+      - "whole-wheat sesame burger buns"
+      - "slices vegan cheddar"
+      - "slices pickled cucumber"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

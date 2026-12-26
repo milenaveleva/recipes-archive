@@ -203,9 +203,12 @@ nutrition:
     potassium: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 55.2
+    minimallyProcessedPct: 53.1
     ultraProcessedPct: 16.8
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegan parmesan"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

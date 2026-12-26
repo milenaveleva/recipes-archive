@@ -245,8 +245,11 @@ nutrition:
     magnesium: 11
   processing:
     minimallyProcessedPct: 63.5
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 35.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

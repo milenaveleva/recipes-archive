@@ -167,8 +167,11 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 79.8
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 20.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

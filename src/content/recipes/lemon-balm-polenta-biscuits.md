@@ -134,9 +134,12 @@ nutrition:
   micronutrients:
     manganese: 22
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 88.8
+    ultraProcessedPct: 11.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "instant polenta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

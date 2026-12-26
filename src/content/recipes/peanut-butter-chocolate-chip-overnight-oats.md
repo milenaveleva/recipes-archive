@@ -161,8 +161,11 @@ nutrition:
     thiamin: 10
   processing:
     minimallyProcessedPct: 83.4
-    ultraProcessedPct: 16.6
+    ultraProcessedPct: 9.9
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -195,7 +195,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 79.9
     ultraProcessedPct: 16
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

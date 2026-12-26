@@ -193,8 +193,11 @@ nutrition:
     calcium: 11
   processing:
     minimallyProcessedPct: 70.9
-    ultraProcessedPct: 5.8
+    ultraProcessedPct: 0.6
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

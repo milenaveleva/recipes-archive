@@ -269,8 +269,12 @@ nutrition:
     selenium: 11
   processing:
     minimallyProcessedPct: 78.8
-    ultraProcessedPct: 0
+    ultraProcessedPct: 7.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gochujang"
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

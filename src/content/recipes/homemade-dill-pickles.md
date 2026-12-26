@@ -202,9 +202,12 @@ nutrition:
     vitK: 15
     vitA: 10
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 96.4
+    ultraProcessedPct: 3.6
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "horseradish root"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

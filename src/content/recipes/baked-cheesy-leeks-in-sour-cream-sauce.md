@@ -146,7 +146,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
@@ -192,8 +192,14 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 46.6
-    ultraProcessedPct: 14.4
-    band: moderately-processed
+    ultraProcessedPct: 53.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "trappista cheese"
+      - "plant-based sour cream"
+      - "vegetable broth"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

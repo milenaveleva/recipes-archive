@@ -174,9 +174,12 @@ nutrition:
     vitA: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 97.4
+    minimallyProcessedPct: 37.8
     ultraProcessedPct: 0.2
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

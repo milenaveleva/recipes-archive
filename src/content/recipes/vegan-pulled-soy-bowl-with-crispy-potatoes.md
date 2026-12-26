@@ -156,7 +156,7 @@ nutrition:
     version: "2023"
     coverage: 0.72
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
@@ -199,9 +199,13 @@ nutrition:
     calcium: 17
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 88.5
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 61.5
+    ultraProcessedPct: 37.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegan pulled soy pieces"
+      - "vegan cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

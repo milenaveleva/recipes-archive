@@ -237,9 +237,10 @@ nutrition:
     iron: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 97
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 98.8
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

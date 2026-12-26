@@ -156,7 +156,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 78
     ultraProcessedPct: 12.2
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegan parmesan"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

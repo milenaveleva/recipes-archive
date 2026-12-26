@@ -149,8 +149,11 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 61.8
-    ultraProcessedPct: 38.2
+    ultraProcessedPct: 35.3
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

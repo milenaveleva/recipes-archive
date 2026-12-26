@@ -180,9 +180,12 @@ nutrition:
     manganese: 16
     copper: 15
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 79.6
+    ultraProcessedPct: 20.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sheets filo dough"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

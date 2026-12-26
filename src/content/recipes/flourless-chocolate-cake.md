@@ -131,9 +131,12 @@ nutrition:
     phosphorus: 14
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 42.2
-    ultraProcessedPct: 57.8
+    minimallyProcessedPct: 42.8
+    ultraProcessedPct: 57.2
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

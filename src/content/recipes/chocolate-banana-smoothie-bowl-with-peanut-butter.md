@@ -139,8 +139,11 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 91.6
-    ultraProcessedPct: 8.4
+    ultraProcessedPct: 4.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate (min. 70 %)"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -123,8 +123,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
@@ -166,9 +166,13 @@ nutrition:
     potassium: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 74.4
-    ultraProcessedPct: 14.6
-    band: minimally-processed
+    minimallyProcessedPct: 23.4
+    ultraProcessedPct: 65.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat rolls"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

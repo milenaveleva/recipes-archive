@@ -156,9 +156,13 @@ nutrition:
     copper: 19
     manganese: 17
   processing:
-    minimallyProcessedPct: 63.3
-    ultraProcessedPct: 36.7
+    minimallyProcessedPct: 51.8
+    ultraProcessedPct: 48.2
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "graham cracker crumbs"
+      - "dark chocolate (about 60 %)"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

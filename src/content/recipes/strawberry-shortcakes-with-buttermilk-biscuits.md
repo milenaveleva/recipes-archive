@@ -212,8 +212,11 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 77.5
-    ultraProcessedPct: 22.5
-    band: minimally-processed
+    ultraProcessedPct: 20.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

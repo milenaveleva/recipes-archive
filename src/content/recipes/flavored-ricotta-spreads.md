@@ -266,8 +266,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
@@ -306,9 +306,13 @@ nutrition:
     vitC: 12
     copper: 10
   processing:
-    minimallyProcessedPct: 9.1
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 9.4
+    ultraProcessedPct: 88.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta cheese"
+      - "orange marmalade"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

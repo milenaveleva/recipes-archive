@@ -177,9 +177,12 @@ nutrition:
     vitB6: 11
     folate: 11
   processing:
-    minimallyProcessedPct: 91
-    ultraProcessedPct: 9
-    band: minimally-processed
+    minimallyProcessedPct: 64.8
+    ultraProcessedPct: 26.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat bread rolls"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

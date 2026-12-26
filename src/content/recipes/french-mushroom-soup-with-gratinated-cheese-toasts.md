@@ -191,8 +191,12 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 29
-    ultraProcessedPct: 0
+    ultraProcessedPct: 2.7
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

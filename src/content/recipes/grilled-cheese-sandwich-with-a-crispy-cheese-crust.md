@@ -145,9 +145,10 @@ nutrition:
     iron: 16
     potassium: 10
   processing:
-    minimallyProcessedPct: 9.4
-    ultraProcessedPct: 16.8
+    minimallyProcessedPct: 8.5
+    ultraProcessedPct: 0
     band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

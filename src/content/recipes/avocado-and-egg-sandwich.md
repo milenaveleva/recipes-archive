@@ -124,7 +124,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
@@ -172,8 +172,12 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 61.8
-    ultraProcessedPct: 25.2
-    band: moderately-processed
+    ultraProcessedPct: 38.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
+      - "slice whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

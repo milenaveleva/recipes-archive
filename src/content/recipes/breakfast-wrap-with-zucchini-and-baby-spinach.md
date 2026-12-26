@@ -109,7 +109,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
@@ -158,8 +158,12 @@ nutrition:
     vitD: 10
   processing:
     minimallyProcessedPct: 48.2
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 51.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortilla"
+      - "reduced-fat Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

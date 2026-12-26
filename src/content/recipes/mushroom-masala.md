@@ -239,8 +239,12 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 91.9
-    ultraProcessedPct: 0
+    ultraProcessedPct: 8.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
+      - "ginger-garlic paste"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

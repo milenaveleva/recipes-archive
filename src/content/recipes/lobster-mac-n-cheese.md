@@ -204,9 +204,13 @@ nutrition:
     iron: 15
     folate: 12
   processing:
-    minimallyProcessedPct: 63.9
-    ultraProcessedPct: 7.4
+    minimallyProcessedPct: 59.9
+    ultraProcessedPct: 16.4
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat panko breadcrumbs"
+      - "white cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

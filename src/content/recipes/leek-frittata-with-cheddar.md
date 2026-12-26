@@ -173,8 +173,11 @@ nutrition:
     calcium: 13
   processing:
     minimallyProcessedPct: 75
-    ultraProcessedPct: 3.4
-    band: minimally-processed
+    ultraProcessedPct: 21.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

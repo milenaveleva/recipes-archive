@@ -180,7 +180,7 @@ nutrition:
     version: "2023"
     coverage: 0.94
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
@@ -225,9 +225,15 @@ nutrition:
     pantothenicAcid: 20
     vitA: 15
   processing:
-    minimallyProcessedPct: 30.5
-    ultraProcessedPct: 12.5
-    band: moderately-processed
+    minimallyProcessedPct: 30.1
+    ultraProcessedPct: 49.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "taco seasoning"
+      - "whole-wheat tortillas"
+      - "plant-based cheese"
+      - "tomato salsa"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

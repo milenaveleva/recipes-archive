@@ -300,8 +300,12 @@ nutrition:
     choline: 15
   processing:
     minimallyProcessedPct: 85.7
-    ultraProcessedPct: 0
+    ultraProcessedPct: 2.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sambal oelek"
+      - "pickled ginger"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

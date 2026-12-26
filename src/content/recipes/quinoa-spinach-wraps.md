@@ -124,8 +124,11 @@ nutrition:
     copper: 13
   processing:
     minimallyProcessedPct: 97.7
-    ultraProcessedPct: 0
+    ultraProcessedPct: 2.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

@@ -147,7 +147,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
@@ -190,8 +190,12 @@ nutrition:
     choline: 11
   processing:
     minimallyProcessedPct: 67
-    ultraProcessedPct: 28.4
-    band: moderately-processed
+    ultraProcessedPct: 33
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

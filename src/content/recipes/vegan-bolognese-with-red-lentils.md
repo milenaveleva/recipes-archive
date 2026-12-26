@@ -210,9 +210,13 @@ nutrition:
     riboflavin: 24
     calcium: 10
   processing:
-    minimallyProcessedPct: 83.4
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 72.1
+    ultraProcessedPct: 13
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegan plant-based mince"
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

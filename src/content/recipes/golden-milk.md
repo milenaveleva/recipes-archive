@@ -104,7 +104,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.16
@@ -128,8 +128,9 @@ nutrition:
     anchors: recipes-2026-11-28
   processing:
     minimallyProcessedPct: 24.7
-    ultraProcessedPct: 75.3
-    band: highly-processed
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

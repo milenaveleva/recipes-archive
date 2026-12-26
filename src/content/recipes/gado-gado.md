@@ -271,9 +271,14 @@ nutrition:
     choline: 20
     calcium: 11
   processing:
-    minimallyProcessedPct: 75.3
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 86.7
+    ultraProcessedPct: 5.9
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
+      - "sweet soy sauce"
+      - "sambal oelek"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

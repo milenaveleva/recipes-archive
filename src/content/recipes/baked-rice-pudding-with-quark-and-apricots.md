@@ -199,9 +199,12 @@ nutrition:
     thiamin: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 66.3
-    ultraProcessedPct: 6.9
-    band: moderately-processed
+    minimallyProcessedPct: 93.1
+    ultraProcessedPct: 0.7
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

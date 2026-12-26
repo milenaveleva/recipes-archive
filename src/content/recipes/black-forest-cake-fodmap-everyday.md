@@ -210,9 +210,13 @@ nutrition:
     vitE: 20
     magnesium: 12
   processing:
-    minimallyProcessedPct: 81.4
+    minimallyProcessedPct: 83.6
     ultraProcessedPct: 16.4
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

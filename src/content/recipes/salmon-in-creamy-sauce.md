@@ -190,9 +190,13 @@ nutrition:
     iron: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 86.2
-    ultraProcessedPct: 11.7
-    band: minimally-processed
+    minimallyProcessedPct: 87.2
+    ultraProcessedPct: 12.8
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

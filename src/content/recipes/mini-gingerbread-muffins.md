@@ -233,8 +233,11 @@ nutrition:
     manganese: 26
   processing:
     minimallyProcessedPct: 84.3
-    ultraProcessedPct: 15.7
-    band: minimally-processed
+    ultraProcessedPct: 12.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "white chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

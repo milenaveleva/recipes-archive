@@ -145,8 +145,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
@@ -182,9 +182,12 @@ nutrition:
     iron: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 55
-    ultraProcessedPct: 39.9
-    band: highly-processed
+    minimallyProcessedPct: 54.1
+    ultraProcessedPct: 5.1
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

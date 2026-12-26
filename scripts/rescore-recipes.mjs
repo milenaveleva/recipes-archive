@@ -159,6 +159,15 @@ function serializeNutrition(macro, scores, computedAt, sources, nutriInputs = {}
     kv(4, 'minimallyProcessedPct', scores.processing.minimallyProcessedPct);
     kv(4, 'ultraProcessedPct', scores.processing.ultraProcessedPct);
     kv(4, 'band', scores.processing.band);
+    kv(4, 'containsUltraProcessed', scores.processing.containsUltraProcessed);
+    if (scores.processing.ultraProcessedIngredients.length) {
+      L.push('    ultraProcessedIngredients:');
+      for (const n of scores.processing.ultraProcessedIngredients) L.push(`      - ${JSON.stringify(n)}`);
+    }
+    if (scores.processing.unclassified.length) {
+      L.push('    unclassified:');
+      for (const n of scores.processing.unclassified) L.push(`      - ${JSON.stringify(n)}`);
+    }
     kv(4, 'method', 'NOVA (energy-weighted)');
   }
   if (scores.fodmap && storedFodmap) {

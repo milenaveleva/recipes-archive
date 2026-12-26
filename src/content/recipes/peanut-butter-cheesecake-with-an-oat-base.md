@@ -175,9 +175,12 @@ nutrition:
     riboflavin: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 66.5
-    ultraProcessedPct: 3.4
-    band: moderately-processed
+    minimallyProcessedPct: 70.3
+    ultraProcessedPct: 26.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

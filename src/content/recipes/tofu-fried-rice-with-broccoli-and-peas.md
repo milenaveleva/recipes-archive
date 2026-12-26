@@ -204,8 +204,11 @@ nutrition:
     folate: 15
   processing:
     minimallyProcessedPct: 76.9
-    ultraProcessedPct: 0
+    ultraProcessedPct: 0.5
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

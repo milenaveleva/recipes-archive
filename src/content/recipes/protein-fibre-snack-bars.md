@@ -141,9 +141,13 @@ nutrition:
     copper: 16
     vitE: 10
   processing:
-    minimallyProcessedPct: 91.7
-    ultraProcessedPct: 8.3
-    band: minimally-processed
+    minimallyProcessedPct: 78.9
+    ultraProcessedPct: 20.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vanilla protein powder"
+      - "mini semisweet chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

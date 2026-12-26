@@ -185,9 +185,13 @@ nutrition:
     vitC: 15
     vitE: 15
   processing:
-    minimallyProcessedPct: 64.5
-    ultraProcessedPct: 35.5
+    minimallyProcessedPct: 57.7
+    ultraProcessedPct: 42.3
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat puff pastry"
+      - "whole-wheat rusks"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

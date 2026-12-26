@@ -92,8 +92,11 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 0
-    ultraProcessedPct: 100
+    ultraProcessedPct: 75.9
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate (60-69 % cocoa)"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

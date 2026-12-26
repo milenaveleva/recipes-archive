@@ -241,9 +241,10 @@ nutrition:
     zinc: 17
     calcium: 16
   processing:
-    minimallyProcessedPct: 94
+    minimallyProcessedPct: 95.7
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -251,9 +251,12 @@ nutrition:
     thiamin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 92.2
+    minimallyProcessedPct: 50.7
     ultraProcessedPct: 1.6
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "oyster sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -174,8 +174,11 @@ nutrition:
     iron: 11
   processing:
     minimallyProcessedPct: 30.4
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 28.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

@@ -106,8 +106,11 @@ nutrition:
     iron: 11
   processing:
     minimallyProcessedPct: 79.4
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 20.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cottage cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

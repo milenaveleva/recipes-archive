@@ -147,8 +147,12 @@ nutrition:
     folate: 10
   processing:
     minimallyProcessedPct: 43.4
-    ultraProcessedPct: 29
-    band: moderately-processed
+    ultraProcessedPct: 31.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "balsamic glaze"
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

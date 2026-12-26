@@ -129,8 +129,8 @@ nutrition:
     version: "2023"
     coverage: 0.86
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
@@ -157,9 +157,13 @@ nutrition:
     copper: 14
     vitE: 12
   processing:
-    minimallyProcessedPct: 85.3
-    ultraProcessedPct: 14.7
-    band: minimally-processed
+    minimallyProcessedPct: 67.8
+    ultraProcessedPct: 32.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate chips"
+      - "chocolate sandwich cookies"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

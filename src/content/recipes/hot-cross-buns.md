@@ -256,8 +256,11 @@ nutrition:
     vitE: 10
   processing:
     minimallyProcessedPct: 92.5
-    ultraProcessedPct: 2.7
+    ultraProcessedPct: 4.8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "strawberry jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

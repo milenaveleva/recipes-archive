@@ -162,8 +162,11 @@ nutrition:
     copper: 10
   processing:
     minimallyProcessedPct: 74.9
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 25.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

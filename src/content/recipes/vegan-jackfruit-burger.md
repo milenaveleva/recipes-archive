@@ -180,7 +180,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
@@ -218,9 +218,13 @@ nutrition:
     manganese: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 88.1
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 29.6
+    ultraProcessedPct: 60.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegan Worcestershire sauce"
+      - "whole-wheat burger buns"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

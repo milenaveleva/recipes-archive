@@ -182,9 +182,13 @@ nutrition:
     thiamin: 15
     calcium: 15
   processing:
-    minimallyProcessedPct: 91
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 45.3
+    ultraProcessedPct: 3.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gochujang"
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

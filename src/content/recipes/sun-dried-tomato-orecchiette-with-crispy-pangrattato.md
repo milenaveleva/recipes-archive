@@ -171,9 +171,12 @@ nutrition:
     potassium: 17
     folate: 14
   processing:
-    minimallyProcessedPct: 83.5
+    minimallyProcessedPct: 64.7
     ultraProcessedPct: 8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

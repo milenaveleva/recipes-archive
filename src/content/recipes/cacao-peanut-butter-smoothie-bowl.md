@@ -135,8 +135,9 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 83.5
-    ultraProcessedPct: 16.5
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

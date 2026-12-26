@@ -157,9 +157,13 @@ nutrition:
     calcium: 12
     vitB12: 11
   processing:
-    minimallyProcessedPct: 74.3
-    ultraProcessedPct: 25.7
-    band: minimally-processed
+    minimallyProcessedPct: 38.4
+    ultraProcessedPct: 25.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
+      - "Old Bay seasoning"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -237,9 +237,12 @@ nutrition:
     folate: 16
     vitB12: 12
   processing:
-    minimallyProcessedPct: 97.4
+    minimallyProcessedPct: 92
     ultraProcessedPct: 0.9
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "oyster sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

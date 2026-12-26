@@ -259,8 +259,12 @@ nutrition:
     manganese: 21
   processing:
     minimallyProcessedPct: 72.4
-    ultraProcessedPct: 27.6
-    band: minimally-processed
+    ultraProcessedPct: 22
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

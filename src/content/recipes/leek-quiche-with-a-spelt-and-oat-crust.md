@@ -180,8 +180,12 @@ nutrition:
     manganese: 10
   processing:
     minimallyProcessedPct: 66
-    ultraProcessedPct: 4.4
-    band: moderately-processed
+    ultraProcessedPct: 29.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain cream cheese"
+      - "Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

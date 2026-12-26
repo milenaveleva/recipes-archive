@@ -250,8 +250,11 @@ nutrition:
     vitA: 17
   processing:
     minimallyProcessedPct: 99.3
-    ultraProcessedPct: 0
+    ultraProcessedPct: 0.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

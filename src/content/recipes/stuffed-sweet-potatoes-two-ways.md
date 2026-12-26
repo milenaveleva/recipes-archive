@@ -296,9 +296,12 @@ nutrition:
     niacin: 20
     vitE: 13
   processing:
-    minimallyProcessedPct: 73.5
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 72.3
+    ultraProcessedPct: 4.4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gochujang"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

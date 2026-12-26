@@ -118,7 +118,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 80.4
     ultraProcessedPct: 19.6
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate (55-65% cacao)"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

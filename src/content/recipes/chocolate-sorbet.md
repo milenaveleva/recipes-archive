@@ -121,6 +121,9 @@ nutrition:
     minimallyProcessedPct: 41.5
     ultraProcessedPct: 58.5
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate (at least 60 %)"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

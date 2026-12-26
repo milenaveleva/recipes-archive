@@ -144,9 +144,12 @@ nutrition:
     vitB6: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 79.1
+    ultraProcessedPct: 20.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gluten-free all-purpose flour"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

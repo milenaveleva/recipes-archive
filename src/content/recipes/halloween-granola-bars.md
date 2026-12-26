@@ -201,8 +201,13 @@ nutrition:
     vitC: 10
   processing:
     minimallyProcessedPct: 64.2
-    ultraProcessedPct: 34.9
+    ultraProcessedPct: 35.8
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "white chocolate"
+      - "dark chocolate"
+      - "strawberry fruit spread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

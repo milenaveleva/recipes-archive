@@ -141,7 +141,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
@@ -179,9 +179,12 @@ nutrition:
     thiamin: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 16.9
+    ultraProcessedPct: 83.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "potato flakes"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

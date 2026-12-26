@@ -161,8 +161,11 @@ nutrition:
     folate: 10
   processing:
     minimallyProcessedPct: 83.4
-    ultraProcessedPct: 16.6
-    band: minimally-processed
+    ultraProcessedPct: 10
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

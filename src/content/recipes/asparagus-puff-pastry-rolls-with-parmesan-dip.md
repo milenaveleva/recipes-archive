@@ -173,8 +173,12 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 22.7
-    ultraProcessedPct: 69.2
+    ultraProcessedPct: 68.9
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "puff pastry"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

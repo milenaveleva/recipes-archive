@@ -115,8 +115,11 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 32.8
-    ultraProcessedPct: 67.2
+    ultraProcessedPct: 52.4
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

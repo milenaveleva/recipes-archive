@@ -122,8 +122,12 @@ nutrition:
     calcium: 11
   processing:
     minimallyProcessedPct: 11.5
-    ultraProcessedPct: 88.5
+    ultraProcessedPct: 67.7
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "chocolate-coated quark bars"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

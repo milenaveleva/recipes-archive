@@ -243,9 +243,13 @@ nutrition:
     vitA: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 45.7
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 83
+    ultraProcessedPct: 13.7
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "aged cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

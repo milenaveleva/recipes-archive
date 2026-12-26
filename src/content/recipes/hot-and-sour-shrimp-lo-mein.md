@@ -258,9 +258,13 @@ nutrition:
     vitK: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 95.7
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 98.1
+    ultraProcessedPct: 0.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "sambal oelek"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

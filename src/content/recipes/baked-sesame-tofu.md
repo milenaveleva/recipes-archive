@@ -262,7 +262,11 @@ nutrition:
   processing:
     minimallyProcessedPct: 51.9
     ultraProcessedPct: 2.9
-    band: moderately-processed
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

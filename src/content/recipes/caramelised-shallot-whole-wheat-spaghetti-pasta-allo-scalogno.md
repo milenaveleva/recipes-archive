@@ -183,9 +183,10 @@ nutrition:
     vitC: 16
     potassium: 14
   processing:
-    minimallyProcessedPct: 86.3
+    minimallyProcessedPct: 88.9
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

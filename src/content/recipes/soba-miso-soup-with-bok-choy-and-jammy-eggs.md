@@ -203,9 +203,13 @@ nutrition:
     vitK: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 91.3
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 61.7
+    ultraProcessedPct: 4.4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

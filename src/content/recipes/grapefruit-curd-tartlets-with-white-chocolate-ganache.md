@@ -264,7 +264,11 @@ nutrition:
   processing:
     minimallyProcessedPct: 76.6
     ultraProcessedPct: 23.4
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "white chocolate"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

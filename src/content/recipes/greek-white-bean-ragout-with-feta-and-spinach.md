@@ -192,8 +192,11 @@ nutrition:
     choline: 14
   processing:
     minimallyProcessedPct: 50.6
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 30.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat pita bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

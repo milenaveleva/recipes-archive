@@ -190,7 +190,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.03
@@ -223,9 +223,14 @@ nutrition:
     folate: 14
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 94.4
-    ultraProcessedPct: 0.7
-    band: minimally-processed
+    minimallyProcessedPct: 46.9
+    ultraProcessedPct: 44
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "vital wheat gluten"
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

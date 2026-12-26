@@ -199,8 +199,12 @@ nutrition:
     magnesium: 12
   processing:
     minimallyProcessedPct: 94.9
-    ultraProcessedPct: 0
+    ultraProcessedPct: 5.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

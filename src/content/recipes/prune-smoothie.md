@@ -188,8 +188,11 @@ nutrition:
     pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 69.7
-    ultraProcessedPct: 30.3
-    band: highly-processed
+    ultraProcessedPct: 16.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "scoop unsweetened pea protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

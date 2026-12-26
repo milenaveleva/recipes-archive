@@ -127,7 +127,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
@@ -174,8 +174,13 @@ nutrition:
     choline: 17
   processing:
     minimallyProcessedPct: 42.9
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 46.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
+      - "cheddar cheese"
+      - "enchilada sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

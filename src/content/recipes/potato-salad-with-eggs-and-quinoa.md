@@ -219,9 +219,10 @@ nutrition:
     vitE: 10
     thiamin: 10
   processing:
-    minimallyProcessedPct: 100
+    minimallyProcessedPct: 98.4
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

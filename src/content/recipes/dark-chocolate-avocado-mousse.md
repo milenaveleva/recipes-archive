@@ -162,9 +162,13 @@ nutrition:
     riboflavin: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 51
-    ultraProcessedPct: 45.8
+    minimallyProcessedPct: 54.2
+    ultraProcessedPct: 41
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
+      - "squares dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

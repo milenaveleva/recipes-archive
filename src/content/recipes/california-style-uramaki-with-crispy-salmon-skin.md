@@ -184,9 +184,14 @@ nutrition:
     vitC: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 96.4
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 95
+    ultraProcessedPct: 4.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha"
+      - "wasabi paste"
+      - "pickled sushi ginger"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

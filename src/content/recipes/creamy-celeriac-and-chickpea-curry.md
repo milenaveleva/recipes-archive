@@ -220,8 +220,11 @@ nutrition:
     calcium: 11
   processing:
     minimallyProcessedPct: 83
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 12.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

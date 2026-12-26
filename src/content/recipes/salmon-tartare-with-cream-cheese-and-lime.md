@@ -129,8 +129,11 @@ nutrition:
     thiamin: 11
   processing:
     minimallyProcessedPct: 66
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 29.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

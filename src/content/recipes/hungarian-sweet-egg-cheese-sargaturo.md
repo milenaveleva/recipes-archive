@@ -98,7 +98,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
@@ -136,9 +136,12 @@ nutrition:
     copper: 12
     zinc: 11
   processing:
-    minimallyProcessedPct: 90.5
-    ultraProcessedPct: 9.5
-    band: minimally-processed
+    minimallyProcessedPct: 41.1
+    ultraProcessedPct: 49.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat braided loaf"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

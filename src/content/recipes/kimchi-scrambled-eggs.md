@@ -132,8 +132,11 @@ nutrition:
     magnesium: 11
   processing:
     minimallyProcessedPct: 59.4
-    ultraProcessedPct: 38.1
+    ultraProcessedPct: 35.5
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slice whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

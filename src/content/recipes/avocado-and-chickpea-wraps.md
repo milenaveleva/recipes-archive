@@ -114,7 +114,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
@@ -160,8 +160,11 @@ nutrition:
     choline: 14
   processing:
     minimallyProcessedPct: 60.3
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 37.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

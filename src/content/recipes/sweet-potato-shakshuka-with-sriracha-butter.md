@@ -217,8 +217,12 @@ nutrition:
     niacin: 11
   processing:
     minimallyProcessedPct: 74.3
-    ultraProcessedPct: 1.8
-    band: minimally-processed
+    ultraProcessedPct: 20.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cheddar cheese"
+      - "sriracha sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

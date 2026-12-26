@@ -143,8 +143,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
@@ -181,9 +181,14 @@ nutrition:
     phosphorus: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 85
-    ultraProcessedPct: 7.5
-    band: minimally-processed
+    minimallyProcessedPct: 57.3
+    ultraProcessedPct: 42.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
+      - "whole-wheat biscuits"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

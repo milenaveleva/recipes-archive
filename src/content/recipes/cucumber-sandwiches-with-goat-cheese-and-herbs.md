@@ -143,6 +143,9 @@ nutrition:
     minimallyProcessedPct: 24
     ultraProcessedPct: 52.3
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-grain sandwich bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

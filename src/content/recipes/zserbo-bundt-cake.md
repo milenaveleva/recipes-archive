@@ -174,8 +174,12 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 74.5
-    ultraProcessedPct: 18.2
-    band: minimally-processed
+    ultraProcessedPct: 25.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "apricot jam"
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -203,9 +203,10 @@ nutrition:
     phosphorus: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 95.9
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

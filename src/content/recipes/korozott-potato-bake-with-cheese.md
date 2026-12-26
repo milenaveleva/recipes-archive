@@ -208,8 +208,12 @@ nutrition:
     vitE: 13
   processing:
     minimallyProcessedPct: 58.9
-    ultraProcessedPct: 4.4
-    band: moderately-processed
+    ultraProcessedPct: 27.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "Trappist cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

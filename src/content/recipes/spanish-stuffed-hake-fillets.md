@@ -175,8 +175,12 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 88.7
-    ultraProcessedPct: 11
-    band: minimally-processed
+    ultraProcessedPct: 11.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

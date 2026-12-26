@@ -116,7 +116,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
@@ -138,9 +138,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 99.3
-    ultraProcessedPct: 0.7
-    band: minimally-processed
+    minimallyProcessedPct: 45
+    ultraProcessedPct: 54.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sugar-free wholemeal biscuits"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

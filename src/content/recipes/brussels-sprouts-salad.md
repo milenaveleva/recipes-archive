@@ -187,9 +187,10 @@ nutrition:
     vitA: 12
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 55.9
+    minimallyProcessedPct: 55.1
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

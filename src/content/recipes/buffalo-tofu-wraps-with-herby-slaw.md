@@ -139,7 +139,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
@@ -181,9 +181,12 @@ nutrition:
     potassium: 16
     vitE: 12
   processing:
-    minimallyProcessedPct: 17.4
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 16.7
+    ultraProcessedPct: 38.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

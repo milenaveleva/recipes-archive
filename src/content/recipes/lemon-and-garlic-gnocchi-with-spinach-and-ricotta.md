@@ -170,8 +170,11 @@ nutrition:
     copper: 11
   processing:
     minimallyProcessedPct: 23.4
-    ultraProcessedPct: 0
+    ultraProcessedPct: 17.7
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

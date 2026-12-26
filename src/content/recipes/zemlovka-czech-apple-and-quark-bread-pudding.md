@@ -174,9 +174,12 @@ nutrition:
     folate: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 58.9
-    ultraProcessedPct: 8.4
-    band: moderately-processed
+    minimallyProcessedPct: 68.2
+    ultraProcessedPct: 23.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat braided sweet bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

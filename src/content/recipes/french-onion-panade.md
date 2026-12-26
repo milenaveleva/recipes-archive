@@ -208,8 +208,11 @@ nutrition:
     vitC: 10
   processing:
     minimallyProcessedPct: 31.4
-    ultraProcessedPct: 43.3
-    band: highly-processed
+    ultraProcessedPct: 1.4
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

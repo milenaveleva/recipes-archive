@@ -231,9 +231,12 @@ nutrition:
     riboflavin: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 44.2
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 47.4
+    ultraProcessedPct: 11.5
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

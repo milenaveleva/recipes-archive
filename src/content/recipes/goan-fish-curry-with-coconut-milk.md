@@ -86,7 +86,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
@@ -127,8 +127,12 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 53.9
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 46.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "pouch (300 g) ready-made creamy curry sauce"
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

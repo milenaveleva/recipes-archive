@@ -81,7 +81,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
   balance:
@@ -114,8 +114,11 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 25.4
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 74.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "herbed cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

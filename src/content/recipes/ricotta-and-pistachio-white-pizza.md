@@ -183,8 +183,11 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 63.9
-    ultraProcessedPct: 0
+    ultraProcessedPct: 14.5
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

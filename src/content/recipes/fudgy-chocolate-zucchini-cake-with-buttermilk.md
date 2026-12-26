@@ -154,9 +154,13 @@ nutrition:
     magnesium: 11
     manganese: 10
   processing:
-    minimallyProcessedPct: 79
-    ultraProcessedPct: 21
-    band: minimally-processed
+    minimallyProcessedPct: 74.2
+    ultraProcessedPct: 25.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "buttermilk"
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

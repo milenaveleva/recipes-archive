@@ -264,9 +264,10 @@ nutrition:
     iron: 18
     vitE: 14
   processing:
-    minimallyProcessedPct: 98
+    minimallyProcessedPct: 71.6
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -168,6 +168,10 @@ nutrition:
     minimallyProcessedPct: 49.4
     ultraProcessedPct: 50.6
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "jar sun-dried tomato and cranberry vegetable spread"
+      - "vegan cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

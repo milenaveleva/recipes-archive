@@ -257,8 +257,11 @@ nutrition:
     choline: 14
   processing:
     minimallyProcessedPct: 85.9
-    ultraProcessedPct: 0
+    ultraProcessedPct: 3.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

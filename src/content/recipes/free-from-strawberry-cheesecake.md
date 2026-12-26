@@ -156,7 +156,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
@@ -188,8 +188,14 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 24.1
-    ultraProcessedPct: 50
+    ultraProcessedPct: 56.2
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based mascarpone alternative"
+      - "plant-based sour cream"
+      - "plant-based whipping cream"
+      - "strawberry fruit spread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

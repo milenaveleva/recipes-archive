@@ -168,7 +168,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 78.4
     ultraProcessedPct: 21.6
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "milk chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

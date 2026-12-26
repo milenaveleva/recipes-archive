@@ -129,7 +129,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.03
@@ -175,8 +175,13 @@ nutrition:
     vitB12: 14
   processing:
     minimallyProcessedPct: 28.6
-    ultraProcessedPct: 6.6
-    band: moderately-processed
+    ultraProcessedPct: 53.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "slices whole-wheat bread"
+      - "cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

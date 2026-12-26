@@ -238,9 +238,12 @@ nutrition:
     calcium: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 92.1
+    minimallyProcessedPct: 89.5
     ultraProcessedPct: 7.9
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based feta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

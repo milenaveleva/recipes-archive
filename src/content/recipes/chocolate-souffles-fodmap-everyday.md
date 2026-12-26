@@ -105,7 +105,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
@@ -134,8 +134,11 @@ nutrition:
     riboflavin: 12
   processing:
     minimallyProcessedPct: 59.7
-    ultraProcessedPct: 40.3
+    ultraProcessedPct: 25.7
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

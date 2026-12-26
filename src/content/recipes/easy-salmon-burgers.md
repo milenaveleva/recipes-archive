@@ -175,9 +175,12 @@ nutrition:
     copper: 13
     folate: 11
   processing:
-    minimallyProcessedPct: 91.9
+    minimallyProcessedPct: 91
     ultraProcessedPct: 8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "fresh whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

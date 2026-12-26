@@ -161,8 +161,13 @@ nutrition:
     folate: 13
   processing:
     minimallyProcessedPct: 10.7
-    ultraProcessedPct: 49
+    ultraProcessedPct: 72.5
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat bread"
+      - "Edam cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

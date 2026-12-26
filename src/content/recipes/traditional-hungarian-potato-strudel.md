@@ -149,9 +149,13 @@ nutrition:
     choline: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 97.8
-    ultraProcessedPct: 2.2
-    band: minimally-processed
+    minimallyProcessedPct: 73.5
+    ultraProcessedPct: 26.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sheets whole-wheat filo pastry"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

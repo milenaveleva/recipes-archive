@@ -184,8 +184,12 @@ nutrition:
     folate: 12
   processing:
     minimallyProcessedPct: 29.6
-    ultraProcessedPct: 1.7
+    ultraProcessedPct: 2.2
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha"
+      - "chili garlic sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

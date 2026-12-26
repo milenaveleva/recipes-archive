@@ -167,9 +167,10 @@ nutrition:
     manganese: 14
     vitA: 12
   processing:
-    minimallyProcessedPct: 100
+    minimallyProcessedPct: 89.6
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

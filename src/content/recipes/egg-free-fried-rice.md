@@ -194,9 +194,12 @@ nutrition:
     iron: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 95.3
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 86.9
+    ultraProcessedPct: 8.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dehydrated potato flakes"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

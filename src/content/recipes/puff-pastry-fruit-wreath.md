@@ -106,8 +106,12 @@ nutrition:
     vitC: 44
   processing:
     minimallyProcessedPct: 21.5
-    ultraProcessedPct: 67.7
+    ultraProcessedPct: 78.5
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat puff pastry"
+      - "fruit spread or fruit sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

@@ -199,8 +199,11 @@ nutrition:
     niacin: 17
   processing:
     minimallyProcessedPct: 33.7
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 20.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat pitas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

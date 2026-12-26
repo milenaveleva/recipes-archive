@@ -164,8 +164,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
@@ -212,8 +212,12 @@ nutrition:
     potassium: 20
   processing:
     minimallyProcessedPct: 46.8
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 52.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat pitas"
+      - "cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

@@ -196,9 +196,12 @@ nutrition:
     choline: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 69.3
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 40.5
+    ultraProcessedPct: 28.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "filo pastry"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

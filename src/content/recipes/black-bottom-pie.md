@@ -181,7 +181,7 @@ nutrition:
     version: "2023"
     coverage: 0.9
   inflammation:
-    score: 0.9
+    score: 1
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
@@ -208,9 +208,14 @@ nutrition:
     vitE: 16
     copper: 10
   processing:
-    minimallyProcessedPct: 60.7
-    ultraProcessedPct: 39.3
+    minimallyProcessedPct: 23.5
+    ultraProcessedPct: 72.2
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "crunchy chocolate chip cookies"
+      - "plant-based cooking cream"
+      - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

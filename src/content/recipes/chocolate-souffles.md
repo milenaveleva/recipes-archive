@@ -153,9 +153,13 @@ nutrition:
     zinc: 15
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 43
-    ultraProcessedPct: 57
+    minimallyProcessedPct: 43.3
+    ultraProcessedPct: 56.7
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

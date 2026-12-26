@@ -227,9 +227,13 @@ nutrition:
     zinc: 14
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 65.9
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 67.2
+    ultraProcessedPct: 25.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

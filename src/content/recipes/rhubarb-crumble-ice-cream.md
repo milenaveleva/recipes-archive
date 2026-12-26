@@ -134,7 +134,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
@@ -164,8 +164,11 @@ nutrition:
     copper: 11
   processing:
     minimallyProcessedPct: 51.9
-    ultraProcessedPct: 48.1
+    ultraProcessedPct: 43.7
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

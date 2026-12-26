@@ -216,8 +216,11 @@ nutrition:
     magnesium: 13
   processing:
     minimallyProcessedPct: 87.9
-    ultraProcessedPct: 12.1
-    band: minimally-processed
+    ultraProcessedPct: 11.7
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

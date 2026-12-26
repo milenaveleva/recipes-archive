@@ -175,8 +175,11 @@ nutrition:
     vitB12: 16
   processing:
     minimallyProcessedPct: 26.9
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 37.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -102,7 +102,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
@@ -132,8 +132,13 @@ nutrition:
     vitB12: 10
   processing:
     minimallyProcessedPct: 21.1
-    ultraProcessedPct: 19.8
-    band: moderately-processed
+    ultraProcessedPct: 78.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-milk ricotta"
+      - "orange marmalade"
+      - "dark chocolate (about 60 % cacao)"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

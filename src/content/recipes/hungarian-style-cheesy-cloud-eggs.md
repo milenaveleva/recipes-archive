@@ -116,7 +116,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
@@ -164,8 +164,12 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 36.3
-    ultraProcessedPct: 36.6
+    ultraProcessedPct: 29
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Trappist cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

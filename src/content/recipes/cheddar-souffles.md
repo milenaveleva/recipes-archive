@@ -139,8 +139,11 @@ nutrition:
     copper: 10
   processing:
     minimallyProcessedPct: 52
-    ultraProcessedPct: 8.2
-    band: moderately-processed
+    ultraProcessedPct: 39.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

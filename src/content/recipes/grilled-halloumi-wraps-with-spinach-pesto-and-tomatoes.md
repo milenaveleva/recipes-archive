@@ -183,8 +183,11 @@ nutrition:
     potassium: 17
   processing:
     minimallyProcessedPct: 32.8
-    ultraProcessedPct: 0
+    ultraProcessedPct: 17.7
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

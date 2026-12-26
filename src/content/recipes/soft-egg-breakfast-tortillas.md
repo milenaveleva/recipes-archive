@@ -150,8 +150,11 @@ nutrition:
     magnesium: 11
   processing:
     minimallyProcessedPct: 54.6
-    ultraProcessedPct: 0
+    ultraProcessedPct: 13.2
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "corn tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

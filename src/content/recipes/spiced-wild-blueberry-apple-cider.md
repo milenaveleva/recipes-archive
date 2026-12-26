@@ -135,9 +135,10 @@ nutrition:
   micronutrients:
     vitC: 10
   processing:
-    minimallyProcessedPct: 60.5
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

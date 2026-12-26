@@ -168,9 +168,12 @@ nutrition:
     magnesium: 14
     vitE: 11
   processing:
-    minimallyProcessedPct: 67.6
-    ultraProcessedPct: 32.4
+    minimallyProcessedPct: 67.7
+    ultraProcessedPct: 31
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

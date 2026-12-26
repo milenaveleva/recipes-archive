@@ -175,8 +175,13 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 41.9
-    ultraProcessedPct: 55.6
+    ultraProcessedPct: 58.1
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "plant-based cooking cream"
+      - "whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

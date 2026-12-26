@@ -192,14 +192,18 @@ const nutrition = z.object({
     .optional(),
   /** Per-serving % of the FDA Daily Value for each vitamin and mineral at 10 % or more (src/core/micronutrients.ts). */
   micronutrients: z.record(z.string(), z.number()).optional(),
-  /** Food-processing score (NOVA, energy-weighted): % of dish energy from minimally
-   *  processed foods + culinary ingredients (groups 1+2), higher = healthier, with
-   *  the ultra-processed (group 4) share shown alongside. */
+  /** Food-processing score (NOVA, energy-weighted, src/core/processing.ts): % of dish energy
+   *  from ultra-processed foods (group 4) and from minimally processed foods + culinary
+   *  ingredients (groups 1+2), the band, whether any line is ultra-processed (energy-free
+   *  ones included) with their names, and the lines that could not be classified. */
   processing: z
     .object({
       minimallyProcessedPct: z.number(),
       ultraProcessedPct: z.number(),
       band: processingBand,
+      containsUltraProcessed: z.boolean().default(false),
+      ultraProcessedIngredients: z.array(z.string()).optional(),
+      unclassified: z.array(z.string()).optional(),
       method: z.string().default('NOVA (energy-weighted)'),
     })
     .optional(),

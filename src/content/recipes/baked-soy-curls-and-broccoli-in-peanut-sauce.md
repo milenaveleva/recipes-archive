@@ -210,9 +210,13 @@ nutrition:
     copper: 13
     vitB6: 11
   processing:
-    minimallyProcessedPct: 95.5
-    ultraProcessedPct: 1.3
-    band: minimally-processed
+    minimallyProcessedPct: 66.6
+    ultraProcessedPct: 30.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "soy curls"
+      - "hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

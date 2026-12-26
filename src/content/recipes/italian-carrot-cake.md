@@ -162,8 +162,11 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 79.2
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 20.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

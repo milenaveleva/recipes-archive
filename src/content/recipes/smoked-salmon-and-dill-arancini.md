@@ -227,9 +227,13 @@ nutrition:
     choline: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 78.5
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 78.2
+    ultraProcessedPct: 1.6
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "prepared horseradish"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

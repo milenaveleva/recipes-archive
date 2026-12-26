@@ -265,8 +265,12 @@ nutrition:
     calcium: 14
   processing:
     minimallyProcessedPct: 69.4
-    ultraProcessedPct: 29.4
-    band: moderately-processed
+    ultraProcessedPct: 26.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "whole-wheat bread rolls"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -227,9 +227,13 @@ nutrition:
     calcium: 14
     vitA: 11
   processing:
-    minimallyProcessedPct: 93.4
-    ultraProcessedPct: 0.6
+    minimallyProcessedPct: 84.6
+    ultraProcessedPct: 5.8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
+      - "oyster sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

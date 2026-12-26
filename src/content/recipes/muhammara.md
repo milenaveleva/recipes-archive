@@ -211,9 +211,12 @@ nutrition:
     magnesium: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 85.7
+    minimallyProcessedPct: 86.7
     ultraProcessedPct: 2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

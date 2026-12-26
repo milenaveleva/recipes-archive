@@ -212,8 +212,11 @@ nutrition:
     folate: 14
   processing:
     minimallyProcessedPct: 73
-    ultraProcessedPct: 0
+    ultraProcessedPct: 5.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gochujang hot pepper paste"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

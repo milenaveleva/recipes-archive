@@ -132,7 +132,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
@@ -160,8 +160,11 @@ nutrition:
     copper: 10
   processing:
     minimallyProcessedPct: 60.7
-    ultraProcessedPct: 1.1
-    band: moderately-processed
+    ultraProcessedPct: 38.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plum jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

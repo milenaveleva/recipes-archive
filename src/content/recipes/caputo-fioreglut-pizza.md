@@ -179,8 +179,11 @@ nutrition:
     potassium: 18
   processing:
     minimallyProcessedPct: 67.5
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 2.7
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "tomato sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

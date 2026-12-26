@@ -257,9 +257,12 @@ nutrition:
     vitC: 17
     vitE: 12
   processing:
-    minimallyProcessedPct: 83.7
+    minimallyProcessedPct: 82.2
     ultraProcessedPct: 0.5
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

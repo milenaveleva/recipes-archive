@@ -241,9 +241,12 @@ nutrition:
     thiamin: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 94.8
+    minimallyProcessedPct: 57.4
     ultraProcessedPct: 1.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

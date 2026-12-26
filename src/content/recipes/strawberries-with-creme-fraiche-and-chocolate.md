@@ -150,9 +150,13 @@ nutrition:
     folate: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 32.6
-    ultraProcessedPct: 67.4
+    minimallyProcessedPct: 21.6
+    ultraProcessedPct: 67
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based crème fraîche"
+      - "dark baking chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

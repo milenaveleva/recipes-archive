@@ -222,8 +222,11 @@ nutrition:
     vitD: 10
   processing:
     minimallyProcessedPct: 48.5
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 32.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-grain rye bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

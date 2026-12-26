@@ -1,5 +1,18 @@
 import { describe, it, expect } from 'vitest';
-import { computeProcessing, identityText, novaFromText, promoteNova, type ProcessingItem } from './processing';
+import { readFileSync } from 'node:fs';
+import {
+  computeProcessing,
+  identityText,
+  MINIMAL_GOOD,
+  NOVA_CAPS,
+  NOVA_MARKERS,
+  novaFromText,
+  promoteNova,
+  UPF_HIGH_PCT,
+  UPF_MINIMAL_MAX_PCT,
+  type NovaGroup,
+  type ProcessingItem,
+} from './processing';
 
 describe('computeProcessing', () => {
   it('returns undefined when nothing is classifiable', () => {
@@ -39,20 +52,42 @@ describe('computeProcessing', () => {
     expect(sum).toBeCloseTo(100, 1);
   });
 
-  it('bands by NOVA 4 share first (≥30 highly), then NOVA 1+2 share (≥70 minimally), else moderately', () => {
+  it('bands by NOVA 4 share first, then needs both a sub-threshold UPF share and a NOVA 1+2 majority for minimally', () => {
     const band = (n1: number, n3: number, n4 = 0) =>
       computeProcessing([
         { energyKcal: n1, nova: 1 },
         { energyKcal: n3, nova: 3 },
         { energyKcal: n4, nova: 4 },
       ])!.band;
-    expect(band(70, 30)).toBe('minimally-processed'); // exactly 70%
-    expect(band(69, 31)).toBe('moderately-processed');
-    // Mostly NOVA 3 (canned legumes, cheese, bread) with no NOVA 4 is processed, not ultra-processed.
+    expect(band(100 - UPF_HIGH_PCT, 0, UPF_HIGH_PCT)).toBe('highly-processed'); // exactly at the cut-off
+    expect(band(100, 0, UPF_HIGH_PCT - 0.5)).toBe('moderately-processed');
+    // "Minimally processed" carries no meaningful ultra-processed energy: a 10 % UPF share is out.
+    expect(band(90, 0, UPF_MINIMAL_MAX_PCT)).toBe('moderately-processed');
+    expect(band(90.5, 0, UPF_MINIMAL_MAX_PCT - 0.5)).toBe('minimally-processed');
+    // A majority of energy from NOVA 1+2 is needed; a dish mostly NOVA 3 (canned legumes,
+    // cheese, bread) with no NOVA 4 is processed, not ultra-processed.
+    expect(band(MINIMAL_GOOD, 100 - MINIMAL_GOOD)).toBe('moderately-processed'); // a tie is not a majority
+    expect(band(MINIMAL_GOOD + 1, 100 - MINIMAL_GOOD - 1)).toBe('minimally-processed');
     expect(band(0, 100)).toBe('moderately-processed');
-    expect(band(10, 61, 29)).toBe('moderately-processed');
-    expect(band(10, 60, 30)).toBe('highly-processed'); // exactly 30% NOVA 4
-    expect(band(70, 0, 30)).toBe('highly-processed'); // a UPF share outranks a high whole-food share
+    expect(band(70, 0, UPF_HIGH_PCT)).toBe('highly-processed'); // a UPF share outranks a whole-food share
+  });
+
+  it('flags an ultra-processed line whatever its energy and lists unclassified lines', () => {
+    const r = computeProcessing([
+      { energyKcal: 500, nova: 1, name: 'chickpeas' },
+      { energyKcal: 0, nova: 4, name: 'liquid smoke' },
+      { energyKcal: null, nova: 4, name: 'stevia' },
+      { energyKcal: null, nova: null, name: 'mini marshmallows' },
+    ])!;
+    expect(r.ultraProcessedPct).toBe(0);
+    expect(r.band).toBe('minimally-processed');
+    expect(r.containsUltraProcessed).toBe(true);
+    expect(r.ultraProcessedIngredients).toEqual(['liquid smoke', 'stevia']);
+    expect(r.unclassified).toEqual(['mini marshmallows']);
+    const plain = computeProcessing([{ energyKcal: 100, nova: 1, name: 'rice' }])!;
+    expect(plain.containsUltraProcessed).toBe(false);
+    expect(plain.ultraProcessedIngredients).toEqual([]);
+    expect(plain.unclassified).toEqual([]);
   });
 
   it('excludes unclassified and energy-less items from the denominator', () => {
@@ -77,8 +112,11 @@ describe('NOVA text markers', () => {
       '200 g wonton wrappers',
       '1 vegetable stock cube',
       '2 tsp bouillon powder',
-      '2 tbsp Thai red curry paste',
       '1 pack instant noodles',
+      '1 can (400 ml) coconut milk',
+      '1/2 tsp liquid smoke',
+      '1 tsp stevia',
+      '1/4 tsp xanthan gum',
       '150 g strawberry-flavoured yoghurt',
       '50 g margarine',
       '4 pork sausages',
@@ -107,6 +145,10 @@ describe('NOVA text markers', () => {
       '1 handful roasted salted pistachios',
       '1 tbsp basil pesto',
       '2 tbsp hummus',
+      '2 tbsp Thai red curry paste', // most retail curry-paste labels carry no cosmetic additive
+      '1 can chopped tomatoes, juice reserved', // "juice" in another role keeps the can marker
+      '2 tins tomatoes with their juice',
+      'chickpeas (1 can, drained, liquid saved for the aquafaba)', // a parenthetical is read, only its use clause dropped
     ]) {
       expect(novaFromText(line), line).toBe(3);
     }
@@ -118,6 +160,15 @@ describe('NOVA text markers', () => {
       'paprika, to taste (can be smoked)',
       '20 g salted butter',
       '1 tsp instant yeast',
+      '1 tbsp instant coffee',
+      '1 can (400 g) chopped tomatoes, no salt added',
+      '400 g tomatoes in their own juice',
+      '1 cup canned pineapple juice',
+      '200 g quark (curd cheese)', // quark is soured, strained milk (NOVA 1), not a salted cheese
+      '1 tsp extra virgin olive oil, for the tin', // a use clause does not describe the ingredient
+      '11 tbsp extra virgin olive oil (plus a little for the tin)',
+      '70 g peanut butter, for the hummus',
+      '1 tsp unflavoured gelatine',
       '125 g gluten-free oat flour', // a single gluten-free grain, not a blend
       'yoghurt (optional; a plant-based alternative works too)',
       '1500 ml fish stock',
@@ -137,8 +188,77 @@ describe('NOVA text markers', () => {
     expect(promoteNova(4, '1 can chickpeas')).toBe(4); // never lowered by a weaker marker
     expect(promoteNova(3, '200 g feta cheese')).toBe(3);
     expect(promoteNova(1, '400 g chicken breast')).toBe(1);
-    expect(promoteNova(null, '300 g puff pastry')).toBeNull();
+    expect(promoteNova(null, '1 tbsp basil pesto')).toBeNull();
+    // An unmatched line is placed only when it names an ultra-processed product.
+    expect(promoteNova(null, '300 g puff pastry')).toBe(4);
     expect(promoteNova(2, undefined)).toBe(2);
+  });
+
+  it('defers to the matched food when it already is the product the marker names', () => {
+    // The reviewed canned record (no salt, 5 mg/100 g sodium) is NOVA 1; a "can" line matched
+    // to it stays 1, while the same line matched to fresh tomatoes reads as a salted can.
+    expect(promoteNova(1, '1 can (400 g) chopped tomatoes', 'Tomatoes, canned, whole contents')).toBe(1);
+    expect(promoteNova(1, '1 can (400 g) chopped tomatoes', 'Tomatoes, red, ripe, raw, year round average')).toBe(3);
+    // The reviewed curry-paste record decides a curry-paste line.
+    expect(promoteNova(3, '2 tbsp Thai red curry paste', 'Thai red curry paste')).toBe(3);
+    // A plant-based yogurt line matched to a reviewed soy yogurt keeps the record's group.
+    expect(promoteNova(4, '200 g plant-based yogurt', 'Plain fermented soy dessert (yogourt), unsweetened')).toBe(4);
+    expect(promoteNova(1, '200 g plant-based yogurt', 'Yogurt, plain, whole milk')).toBe(4);
+    // Canned coconut cream matched to the fresh pressed cream is the thickened canned product.
+    expect(promoteNova(1, '1 can coconut cream', 'Nuts, coconut cream, raw (liquid expressed from grated meat)')).toBe(4);
+  });
+
+  it('caps a sourdough bread matched to a commercial-bread record at NOVA 3', () => {
+    expect(promoteNova(4, '2 slices whole-wheat sourdough bread', 'Bread, whole-wheat, commercially prepared')).toBe(3);
+    expect(promoteNova(4, '2 slices whole-wheat bread', 'Bread, whole-wheat, commercially prepared')).toBe(4);
+    expect(promoteNova(1, '100 g sourdough starter', 'Flour, wheat, all-purpose')).toBe(1);
+    expect(NOVA_CAPS.length).toBeGreaterThan(0);
+  });
+});
+
+describe('text markers agree with the reviewed food classifications (one source of truth)', () => {
+  const overrides = JSON.parse(readFileSync(new URL('../data/food-nova-overrides.json', import.meta.url), 'utf8')) as Record<
+    string,
+    { nova: NovaGroup; reason: string }
+  >;
+  const foods = JSON.parse(readFileSync(new URL('../data/usda-foods.json', import.meta.url), 'utf8')) as {
+    fdcId: number;
+    description: string;
+    n: { sodium_mg?: number };
+  }[];
+  const reviewed = foods.filter((f) => overrides[String(f.fdcId)]?.nova != null);
+  const containerMarker = NOVA_MARKERS.find((m) => m.byAdditions)!;
+
+  it('reading a reviewed food\'s own name never puts it above its reviewed group', () => {
+    const conflicts: string[] = [];
+    for (const f of reviewed) {
+      const g = novaFromText(f.description);
+      const group = overrides[String(f.fdcId)].nova;
+      if (g == null || g <= group) continue;
+      // A canned record is grouped by what was added: no added salt (≤ 70 mg/100 g sodium) keeps it in group 1.
+      const onlyContainer = !NOVA_MARKERS.some((m) => m !== containerMarker && m.re.test(identityText(f.description)));
+      if (onlyContainer && (f.n.sodium_mg ?? Infinity) <= 70) continue;
+      conflicts.push(`${f.fdcId} ${f.description}: marker ${g} > reviewed ${group}`);
+    }
+    expect(conflicts).toEqual([]);
+  });
+
+  it('every reviewed record a marker defers to has at least that marker\'s group', () => {
+    const conflicts: string[] = [];
+    for (const m of NOVA_MARKERS) {
+      if (m.byAdditions) continue;
+      for (const f of reviewed) {
+        const group = overrides[String(f.fdcId)].nova;
+        if (m.food.test(f.description) && group < m.group) conflicts.push(`${m.re.source.slice(0, 40)} → ${f.description} (${group})`);
+      }
+    }
+    for (const m of NOVA_CAPS) {
+      for (const f of reviewed) {
+        const group = overrides[String(f.fdcId)].nova;
+        if (m.food.test(f.description) && group > m.group) conflicts.push(`cap → ${f.description} (${group})`);
+      }
+    }
+    expect(conflicts).toEqual([]);
   });
 });
 

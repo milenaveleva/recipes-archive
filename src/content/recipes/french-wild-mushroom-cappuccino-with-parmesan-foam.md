@@ -180,8 +180,12 @@ nutrition:
     vitB6: 11
   processing:
     minimallyProcessedPct: 53.3
-    ultraProcessedPct: 28.1
-    band: moderately-processed
+    ultraProcessedPct: 23
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

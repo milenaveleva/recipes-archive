@@ -267,8 +267,13 @@ nutrition:
     vitB6: 10
   processing:
     minimallyProcessedPct: 66.2
-    ultraProcessedPct: 24.6
-    band: moderately-processed
+    ultraProcessedPct: 25.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
+      - "plant-based whipping cream"
+      - "fig fruit spread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

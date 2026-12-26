@@ -136,6 +136,9 @@ nutrition:
     minimallyProcessedPct: 58.2
     ultraProcessedPct: 41.8
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat bread dumplings"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -139,9 +139,13 @@ nutrition:
     choline: 12
     vitB12: 10
   processing:
-    minimallyProcessedPct: 66.6
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 82.4
+    ultraProcessedPct: 17.6
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetables"
+      - "cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

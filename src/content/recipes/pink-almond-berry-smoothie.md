@@ -93,7 +93,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
   balance:
@@ -124,8 +124,9 @@ nutrition:
     vitE: 12
   processing:
     minimallyProcessedPct: 64.4
-    ultraProcessedPct: 35.6
-    band: highly-processed
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

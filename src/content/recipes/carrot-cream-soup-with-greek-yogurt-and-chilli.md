@@ -183,8 +183,12 @@ nutrition:
     vitB6: 11
   processing:
     minimallyProcessedPct: 93.5
-    ultraProcessedPct: 1
+    ultraProcessedPct: 6.5
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

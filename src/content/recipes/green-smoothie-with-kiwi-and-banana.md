@@ -96,8 +96,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
@@ -134,8 +134,9 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 60.2
-    ultraProcessedPct: 39.8
-    band: highly-processed
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

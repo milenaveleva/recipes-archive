@@ -179,9 +179,12 @@ nutrition:
     vitB6: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 92.6
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 97
+    ultraProcessedPct: 3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegan Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

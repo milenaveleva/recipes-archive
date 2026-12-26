@@ -164,8 +164,12 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 60.7
-    ultraProcessedPct: 15.4
-    band: moderately-processed
+    ultraProcessedPct: 39.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "edam"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

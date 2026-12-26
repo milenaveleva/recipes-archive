@@ -165,7 +165,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
@@ -211,8 +211,11 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 66.1
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 33.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat pittas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

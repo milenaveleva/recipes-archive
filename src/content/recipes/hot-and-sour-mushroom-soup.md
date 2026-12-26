@@ -224,9 +224,12 @@ nutrition:
     vitE: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 55.3
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 63.5
+    ultraProcessedPct: 4.7
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

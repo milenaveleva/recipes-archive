@@ -150,7 +150,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
@@ -190,8 +190,12 @@ nutrition:
     niacin: 10
   processing:
     minimallyProcessedPct: 14.4
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 56
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
+      - "whole-grain toast bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

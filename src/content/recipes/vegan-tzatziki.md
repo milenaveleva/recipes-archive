@@ -103,7 +103,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
@@ -126,9 +126,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 99
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 16.8
+    ultraProcessedPct: 82.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain unsweetened cashew yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

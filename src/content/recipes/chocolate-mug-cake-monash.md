@@ -154,8 +154,11 @@ nutrition:
     pantothenicAcid: 14
   processing:
     minimallyProcessedPct: 80.8
-    ultraProcessedPct: 19.2
-    band: minimally-processed
+    ultraProcessedPct: 15
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

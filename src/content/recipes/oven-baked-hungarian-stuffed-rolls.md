@@ -119,8 +119,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
@@ -168,8 +168,13 @@ nutrition:
     vitC: 10
   processing:
     minimallyProcessedPct: 36.4
-    ultraProcessedPct: 33.2
+    ultraProcessedPct: 63.6
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat rolls"
+      - "plant-based sour cream"
+      - "trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

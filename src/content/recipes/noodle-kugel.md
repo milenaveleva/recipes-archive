@@ -153,8 +153,12 @@ nutrition:
     niacin: 10
   processing:
     minimallyProcessedPct: 85
-    ultraProcessedPct: 4.7
-    band: minimally-processed
+    ultraProcessedPct: 15
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cottage cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

@@ -183,9 +183,12 @@ nutrition:
     thiamin: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 92.5
-    ultraProcessedPct: 7.5
-    band: minimally-processed
+    minimallyProcessedPct: 63.1
+    ultraProcessedPct: 29.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat bread rolls"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

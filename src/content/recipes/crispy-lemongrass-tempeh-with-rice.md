@@ -222,9 +222,13 @@ nutrition:
     calcium: 16
     potassium: 16
   processing:
-    minimallyProcessedPct: 66.2
+    minimallyProcessedPct: 84.7
     ultraProcessedPct: 15.3
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock powder"
+      - "whole-wheat panko breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

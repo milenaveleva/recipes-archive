@@ -141,9 +141,13 @@ nutrition:
     riboflavin: 14
     zinc: 11
   processing:
-    minimallyProcessedPct: 69.1
-    ultraProcessedPct: 30.9
+    minimallyProcessedPct: 53.5
+    ultraProcessedPct: 43.7
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whey protein powder"
+      - "semisweet chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

@@ -119,8 +119,11 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 74.1
-    ultraProcessedPct: 25.9
-    band: minimally-processed
+    ultraProcessedPct: 17.8
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "chocolate sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

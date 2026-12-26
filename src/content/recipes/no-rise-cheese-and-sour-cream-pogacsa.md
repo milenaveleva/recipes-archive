@@ -148,8 +148,12 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 76.5
-    ultraProcessedPct: 2.4
-    band: minimally-processed
+    ultraProcessedPct: 14.8
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "grated trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

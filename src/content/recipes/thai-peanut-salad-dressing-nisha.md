@@ -154,6 +154,10 @@ nutrition:
     minimallyProcessedPct: 96.5
     ultraProcessedPct: 2.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegan fish sauce"
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

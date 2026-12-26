@@ -204,8 +204,12 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 55.9
-    ultraProcessedPct: 26.4
-    band: moderately-processed
+    ultraProcessedPct: 24.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
+      - "dark chocolate mini eggs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

@@ -154,9 +154,13 @@ nutrition:
     vitC: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 89.6
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 76.5
+    ultraProcessedPct: 23.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plain soy yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

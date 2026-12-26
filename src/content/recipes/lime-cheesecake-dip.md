@@ -107,7 +107,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
@@ -134,8 +134,12 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 30.3
-    ultraProcessedPct: 2.3
-    band: moderately-processed
+    ultraProcessedPct: 69.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

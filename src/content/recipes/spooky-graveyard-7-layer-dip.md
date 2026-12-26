@@ -120,8 +120,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
     score: 2
@@ -145,8 +145,14 @@ nutrition:
     anchors: recipes-2026-11-28
   processing:
     minimallyProcessedPct: 1.7
-    ultraProcessedPct: 13.3
-    band: moderately-processed
+    ultraProcessedPct: 64.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
+      - "plant-based sour cream"
+      - "cheddar"
+      - "tomato salsa"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

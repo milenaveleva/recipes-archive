@@ -169,8 +169,12 @@ nutrition:
     copper: 10
   processing:
     minimallyProcessedPct: 18.2
-    ultraProcessedPct: 56.9
+    ultraProcessedPct: 74.4
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat puff pastry"
+      - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

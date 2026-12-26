@@ -142,7 +142,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 88.1
     ultraProcessedPct: 11.9
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "chocolate quark bars"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

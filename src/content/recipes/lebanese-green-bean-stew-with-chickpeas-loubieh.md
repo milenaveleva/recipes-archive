@@ -210,8 +210,11 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 72.1
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 20.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat pitas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

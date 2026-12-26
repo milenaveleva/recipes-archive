@@ -160,6 +160,9 @@ nutrition:
     minimallyProcessedPct: 29.9
     ultraProcessedPct: 13.4
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat ladyfingers"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -192,8 +192,11 @@ nutrition:
     choline: 12
   processing:
     minimallyProcessedPct: 74.5
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 25.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "corn tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

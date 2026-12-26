@@ -163,9 +163,12 @@ nutrition:
     vitK: 14
     vitC: 13
   processing:
-    minimallyProcessedPct: 74.4
+    minimallyProcessedPct: 74.9
     ultraProcessedPct: 19.6
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "soy cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

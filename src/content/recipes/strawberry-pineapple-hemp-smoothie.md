@@ -138,9 +138,12 @@ nutrition:
     potassium: 15
     calcium: 13
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 80.3
+    ultraProcessedPct: 19.7
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "fermented soy probiotic drink"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

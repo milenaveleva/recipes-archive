@@ -92,7 +92,7 @@ nutrition:
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
@@ -135,9 +135,12 @@ nutrition:
     niacin: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 49.7
+    ultraProcessedPct: 50.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat croissant"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

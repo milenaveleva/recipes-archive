@@ -181,9 +181,13 @@ nutrition:
     iron: 14
     vitK: 11
   processing:
-    minimallyProcessedPct: 42.4
-    ultraProcessedPct: 16.3
+    minimallyProcessedPct: 50.1
+    ultraProcessedPct: 17.8
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -174,8 +174,11 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 75
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 16.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

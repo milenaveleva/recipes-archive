@@ -138,8 +138,13 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 67.4
-    ultraProcessedPct: 27.2
-    band: moderately-processed
+    ultraProcessedPct: 32.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "slices whole-wheat sandwich bread"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

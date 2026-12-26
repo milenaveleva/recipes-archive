@@ -156,7 +156,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
@@ -204,8 +204,12 @@ nutrition:
     choline: 12
   processing:
     minimallyProcessedPct: 59.5
-    ultraProcessedPct: 8.5
-    band: moderately-processed
+    ultraProcessedPct: 40.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

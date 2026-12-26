@@ -165,9 +165,12 @@ nutrition:
     niacin: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 56.3
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 54.8
+    ultraProcessedPct: 3.2
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

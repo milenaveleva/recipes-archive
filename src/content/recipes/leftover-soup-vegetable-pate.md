@@ -202,8 +202,11 @@ nutrition:
     calcium: 11
   processing:
     minimallyProcessedPct: 63.8
-    ultraProcessedPct: 35.5
-    band: highly-processed
+    ultraProcessedPct: 1.9
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

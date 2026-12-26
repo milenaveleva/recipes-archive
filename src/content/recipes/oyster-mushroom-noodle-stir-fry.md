@@ -193,9 +193,12 @@ nutrition:
     vitB6: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 95.1
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 41.4
+    ultraProcessedPct: 2.8
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gochujang"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

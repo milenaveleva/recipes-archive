@@ -161,8 +161,11 @@ nutrition:
     copper: 17
   processing:
     minimallyProcessedPct: 71.8
-    ultraProcessedPct: 28.2
-    band: minimally-processed
+    ultraProcessedPct: 15.5
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whey protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

@@ -197,8 +197,11 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 93.6
-    ultraProcessedPct: 6.4
+    ultraProcessedPct: 3.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

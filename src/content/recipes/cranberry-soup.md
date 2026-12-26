@@ -117,7 +117,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
@@ -153,8 +153,11 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 49.6
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 50.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "coconut cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

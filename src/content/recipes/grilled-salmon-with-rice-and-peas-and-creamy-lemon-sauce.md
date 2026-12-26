@@ -190,9 +190,13 @@ nutrition:
     vitA: 23
     iron: 21
   processing:
-    minimallyProcessedPct: 85.7
-    ultraProcessedPct: 13.9
-    band: minimally-processed
+    minimallyProcessedPct: 85.3
+    ultraProcessedPct: 14.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "broth or water"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

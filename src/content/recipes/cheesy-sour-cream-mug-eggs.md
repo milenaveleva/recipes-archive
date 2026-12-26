@@ -111,8 +111,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
@@ -154,8 +154,12 @@ nutrition:
     vitB6: 10
   processing:
     minimallyProcessedPct: 61.2
-    ultraProcessedPct: 2.1
-    band: moderately-processed
+    ultraProcessedPct: 38.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

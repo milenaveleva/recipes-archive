@@ -165,7 +165,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
@@ -213,8 +213,12 @@ nutrition:
     niacin: 18
   processing:
     minimallyProcessedPct: 61
-    ultraProcessedPct: 7
-    band: moderately-processed
+    ultraProcessedPct: 39
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "Trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

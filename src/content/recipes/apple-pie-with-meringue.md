@@ -143,7 +143,7 @@ nutrition:
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: 0.6
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
@@ -167,9 +167,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 94.4
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 64.6
+    ultraProcessedPct: 35.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "apricot jam"
+      - "whole-wheat sponge base"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

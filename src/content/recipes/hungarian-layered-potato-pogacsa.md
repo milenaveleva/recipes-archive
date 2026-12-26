@@ -173,8 +173,12 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 89.7
-    ultraProcessedPct: 1.9
+    ultraProcessedPct: 9.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

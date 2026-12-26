@@ -157,9 +157,13 @@ nutrition:
     copper: 16
     vitB12: 14
   processing:
-    minimallyProcessedPct: 55.3
-    ultraProcessedPct: 2.2
-    band: moderately-processed
+    minimallyProcessedPct: 51.9
+    ultraProcessedPct: 33.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "mild cheddar"
+      - "whole-wheat panko breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

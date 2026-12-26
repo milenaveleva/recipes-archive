@@ -364,9 +364,13 @@ nutrition:
     phosphorus: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 80.7
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 82.7
+    ultraProcessedPct: 2.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "hot sauce, to serve"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

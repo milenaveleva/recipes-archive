@@ -216,8 +216,12 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 64.4
-    ultraProcessedPct: 21.6
-    band: moderately-processed
+    ultraProcessedPct: 35.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "clam juice"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

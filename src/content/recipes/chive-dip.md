@@ -84,7 +84,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
@@ -110,8 +110,12 @@ nutrition:
     vitK: 11
   processing:
     minimallyProcessedPct: 4
-    ultraProcessedPct: 35.1
+    ultraProcessedPct: 96
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "curd cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

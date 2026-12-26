@@ -283,9 +283,12 @@ nutrition:
     choline: 18
     calcium: 10
   processing:
-    minimallyProcessedPct: 95.8
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 88.7
+    ultraProcessedPct: 1.9
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gochujang paste"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

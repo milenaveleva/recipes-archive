@@ -151,8 +151,13 @@ nutrition:
     manganese: 16
   processing:
     minimallyProcessedPct: 10.6
-    ultraProcessedPct: 89.4
+    ultraProcessedPct: 80.2
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gluten-free flour"
+      - "vegan protein powder"
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

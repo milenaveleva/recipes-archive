@@ -230,9 +230,13 @@ nutrition:
     thiamin: 11
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 98
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 97.8
+    ultraProcessedPct: 0.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha"
+      - "xanthan gum"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

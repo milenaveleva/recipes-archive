@@ -162,8 +162,11 @@ nutrition:
     vitE: 10
   processing:
     minimallyProcessedPct: 63.4
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 3
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "tomato sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

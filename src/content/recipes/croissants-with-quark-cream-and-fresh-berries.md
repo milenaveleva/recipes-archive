@@ -205,8 +205,12 @@ nutrition:
     iron: 11
   processing:
     minimallyProcessedPct: 87.8
-    ultraProcessedPct: 8.1
+    ultraProcessedPct: 9.6
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

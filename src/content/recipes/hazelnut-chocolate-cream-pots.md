@@ -117,7 +117,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
@@ -151,8 +151,12 @@ nutrition:
     phosphorus: 11
   processing:
     minimallyProcessedPct: 49.7
-    ultraProcessedPct: 50.3
+    ultraProcessedPct: 40.4
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark baking chocolate"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

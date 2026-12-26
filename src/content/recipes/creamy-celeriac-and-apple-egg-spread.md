@@ -109,7 +109,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
@@ -142,9 +142,12 @@ nutrition:
     vitB6: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 36.7
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 36
+    ultraProcessedPct: 63.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

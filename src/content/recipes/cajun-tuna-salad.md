@@ -119,8 +119,8 @@ nutrition:
     version: "2023"
     coverage: 0.88
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
@@ -159,8 +159,11 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 15.1
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 65.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

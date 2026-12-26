@@ -159,8 +159,11 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 86.8
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 13.2
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

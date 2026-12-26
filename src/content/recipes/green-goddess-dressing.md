@@ -161,8 +161,9 @@ nutrition:
     vitB12: 10
   processing:
     minimallyProcessedPct: 70.4
-    ultraProcessedPct: 22.6
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

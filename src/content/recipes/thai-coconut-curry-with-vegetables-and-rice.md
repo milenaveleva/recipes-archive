@@ -289,8 +289,12 @@ nutrition:
     potassium: 16
   processing:
     minimallyProcessedPct: 75.8
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 12.5
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

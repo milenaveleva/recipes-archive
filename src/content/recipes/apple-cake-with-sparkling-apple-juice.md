@@ -148,9 +148,10 @@ nutrition:
     selenium: 14
     copper: 13
   processing:
-    minimallyProcessedPct: 96.6
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

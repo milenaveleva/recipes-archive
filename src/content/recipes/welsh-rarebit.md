@@ -166,8 +166,13 @@ nutrition:
     thiamin: 10
   processing:
     minimallyProcessedPct: 13.7
-    ultraProcessedPct: 37.3
+    ultraProcessedPct: 48.9
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "Worcestershire sauce"
+      - "cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

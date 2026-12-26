@@ -114,7 +114,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
@@ -154,8 +154,11 @@ nutrition:
     vitB6: 12
   processing:
     minimallyProcessedPct: 32.2
-    ultraProcessedPct: 37.5
+    ultraProcessedPct: 30.3
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slice whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

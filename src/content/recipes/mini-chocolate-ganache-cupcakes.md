@@ -238,9 +238,13 @@ nutrition:
     copper: 29
     manganese: 18
   processing:
-    minimallyProcessedPct: 43.1
-    ultraProcessedPct: 56.9
+    minimallyProcessedPct: 43.3
+    ultraProcessedPct: 55.9
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate (55 to 65 % cacao)"
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

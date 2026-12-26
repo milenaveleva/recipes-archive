@@ -199,8 +199,13 @@ nutrition:
     copper: 11
   processing:
     minimallyProcessedPct: 72.6
-    ultraProcessedPct: 5.3
-    band: minimally-processed
+    ultraProcessedPct: 27.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat ricotta"
+      - "reduced-fat cheddar"
+      - "balsamic glaze"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

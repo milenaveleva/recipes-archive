@@ -144,7 +144,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
@@ -191,9 +191,14 @@ nutrition:
     iron: 15
     folate: 14
   processing:
-    minimallyProcessedPct: 67.5
-    ultraProcessedPct: 3.3
-    band: moderately-processed
+    minimallyProcessedPct: 37.4
+    ultraProcessedPct: 62.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat filo pastry"
+      - "trappista cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

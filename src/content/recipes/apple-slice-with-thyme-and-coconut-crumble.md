@@ -198,8 +198,11 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 94.7
-    ultraProcessedPct: 0
+    ultraProcessedPct: 5.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "orange fruit spread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

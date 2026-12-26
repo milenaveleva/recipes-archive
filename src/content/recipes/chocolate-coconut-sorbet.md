@@ -126,8 +126,12 @@ nutrition:
     magnesium: 14
   processing:
     minimallyProcessedPct: 23.6
-    ultraProcessedPct: 58.3
+    ultraProcessedPct: 76.4
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegan dark chocolate (about 60 % cacao)"
+      - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

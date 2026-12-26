@@ -170,9 +170,13 @@ nutrition:
     manganese: 13
     magnesium: 10
   processing:
-    minimallyProcessedPct: 92.3
-    ultraProcessedPct: 7.7
-    band: minimally-processed
+    minimallyProcessedPct: 83.7
+    ultraProcessedPct: 16.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
+      - "whole-wheat bread roll"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

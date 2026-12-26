@@ -117,8 +117,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
@@ -159,8 +159,11 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 70.2
-    ultraProcessedPct: 29.8
-    band: minimally-processed
+    ultraProcessedPct: 22.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "stale whole-wheat crescent rolls"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

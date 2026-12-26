@@ -118,8 +118,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 2
@@ -163,9 +163,12 @@ nutrition:
     potassium: 17
     vitK: 12
   processing:
-    minimallyProcessedPct: 68.6
-    ultraProcessedPct: 29.4
-    band: moderately-processed
+    minimallyProcessedPct: 70.6
+    ultraProcessedPct: 2.3
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

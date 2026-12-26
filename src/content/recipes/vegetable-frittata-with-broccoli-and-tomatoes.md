@@ -160,8 +160,11 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 64.2
-    ultraProcessedPct: 7.2
-    band: moderately-processed
+    ultraProcessedPct: 28.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

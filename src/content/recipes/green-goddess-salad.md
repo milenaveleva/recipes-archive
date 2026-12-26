@@ -191,8 +191,11 @@ nutrition:
     calcium: 11
   processing:
     minimallyProcessedPct: 70.9
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 29.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

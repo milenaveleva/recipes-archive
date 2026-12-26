@@ -103,7 +103,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
@@ -129,8 +129,12 @@ nutrition:
     anchors: recipes-2026-11-28
   processing:
     minimallyProcessedPct: 39.5
-    ultraProcessedPct: 7.6
-    band: moderately-processed
+    ultraProcessedPct: 60.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "extra sharp cheddar cheese"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

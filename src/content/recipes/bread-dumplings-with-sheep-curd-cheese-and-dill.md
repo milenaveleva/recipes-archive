@@ -186,8 +186,12 @@ nutrition:
     vitC: 14
   processing:
     minimallyProcessedPct: 28.7
-    ultraProcessedPct: 46.1
+    ultraProcessedPct: 43.3
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "stale whole-wheat bread"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

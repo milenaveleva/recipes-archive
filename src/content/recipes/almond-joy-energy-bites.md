@@ -141,7 +141,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 89.6
     ultraProcessedPct: 10.4
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

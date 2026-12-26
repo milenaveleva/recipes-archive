@@ -145,9 +145,10 @@ nutrition:
     zinc: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 34.8
+    minimallyProcessedPct: 97.2
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

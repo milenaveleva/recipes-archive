@@ -164,9 +164,12 @@ nutrition:
     thiamin: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 37
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 87.9
+    ultraProcessedPct: 10.2
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gochujang"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

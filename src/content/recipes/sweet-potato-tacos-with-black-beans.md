@@ -288,8 +288,11 @@ nutrition:
     zinc: 13
   processing:
     minimallyProcessedPct: 75.3
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 24.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "corn tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

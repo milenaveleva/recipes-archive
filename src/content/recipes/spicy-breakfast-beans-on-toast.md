@@ -187,9 +187,12 @@ nutrition:
     vitC: 17
     choline: 11
   processing:
-    minimallyProcessedPct: 42.3
+    minimallyProcessedPct: 38.4
     ultraProcessedPct: 26.4
-    band: moderately-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-grain bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -123,9 +123,13 @@ nutrition:
     pantothenicAcid: 12
     copper: 11
   processing:
-    minimallyProcessedPct: 98.1
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 2.6
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "wasabi paste"
+      - "pickled sushi ginger"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

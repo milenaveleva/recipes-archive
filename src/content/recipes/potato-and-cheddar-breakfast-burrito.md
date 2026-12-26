@@ -101,7 +101,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
@@ -150,8 +150,12 @@ nutrition:
     manganese: 10
   processing:
     minimallyProcessedPct: 57.3
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 42.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cheddar"
+      - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

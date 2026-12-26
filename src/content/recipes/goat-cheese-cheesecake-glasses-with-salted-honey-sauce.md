@@ -146,8 +146,12 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 31.1
-    ultraProcessedPct: 15.3
-    band: moderately-processed
+    ultraProcessedPct: 38.4
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

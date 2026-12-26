@@ -173,8 +173,12 @@ nutrition:
     folate: 13
   processing:
     minimallyProcessedPct: 77.7
-    ultraProcessedPct: 4.4
-    band: minimally-processed
+    ultraProcessedPct: 17.9
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "gouda"
+      - "plain cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

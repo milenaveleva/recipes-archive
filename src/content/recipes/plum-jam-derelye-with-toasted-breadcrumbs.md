@@ -117,7 +117,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
@@ -161,8 +161,12 @@ nutrition:
     vitK: 10
   processing:
     minimallyProcessedPct: 59.9
-    ultraProcessedPct: 20.4
-    band: moderately-processed
+    ultraProcessedPct: 40.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "thick plum jam"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

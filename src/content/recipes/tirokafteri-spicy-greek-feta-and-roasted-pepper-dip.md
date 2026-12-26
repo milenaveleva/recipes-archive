@@ -124,8 +124,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
@@ -169,9 +169,12 @@ nutrition:
     magnesium: 14
     vitK: 12
   processing:
-    minimallyProcessedPct: 37.5
-    ultraProcessedPct: 0
-    band: moderately-processed
+    minimallyProcessedPct: 30.3
+    ultraProcessedPct: 33.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat pitas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

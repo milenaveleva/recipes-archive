@@ -120,9 +120,12 @@ nutrition:
   micronutrients:
     vitC: 13
   processing:
-    minimallyProcessedPct: 100
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 98.8
+    ultraProcessedPct: 1.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "wasabi paste"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

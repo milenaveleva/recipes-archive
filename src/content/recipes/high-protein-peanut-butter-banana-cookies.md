@@ -161,9 +161,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 89.4
-    ultraProcessedPct: 10.6
-    band: minimally-processed
+    minimallyProcessedPct: 80.9
+    ultraProcessedPct: 19.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whey protein powder"
+      - "semisweet chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

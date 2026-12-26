@@ -146,8 +146,11 @@ nutrition:
     calcium: 11
   processing:
     minimallyProcessedPct: 70.5
-    ultraProcessedPct: 29.5
-    band: minimally-processed
+    ultraProcessedPct: 27.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based Greek-style yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

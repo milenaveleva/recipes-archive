@@ -115,7 +115,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
@@ -160,8 +160,12 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 35.9
-    ultraProcessedPct: 28.3
-    band: moderately-processed
+    ultraProcessedPct: 64.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cream cheese"
+      - "slices whole-wheat toast bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

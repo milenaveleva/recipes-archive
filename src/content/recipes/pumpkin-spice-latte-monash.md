@@ -117,7 +117,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.08
@@ -144,9 +144,10 @@ nutrition:
     niacin: 12
     copper: 12
   processing:
-    minimallyProcessedPct: 21.8
-    ultraProcessedPct: 77.1
-    band: highly-processed
+    minimallyProcessedPct: 22.9
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

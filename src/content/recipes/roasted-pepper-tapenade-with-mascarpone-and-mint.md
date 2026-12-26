@@ -177,6 +177,9 @@ nutrition:
     minimallyProcessedPct: 63.7
     ultraProcessedPct: 19
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat ciabatta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

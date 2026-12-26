@@ -125,7 +125,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.26
@@ -164,8 +164,9 @@ nutrition:
     vitB6: 10
   processing:
     minimallyProcessedPct: 37.9
-    ultraProcessedPct: 50.7
-    band: highly-processed
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

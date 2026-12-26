@@ -198,9 +198,12 @@ nutrition:
     thiamin: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 51.3
-    ultraProcessedPct: 12.7
-    band: moderately-processed
+    minimallyProcessedPct: 52.3
+    ultraProcessedPct: 0.9
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

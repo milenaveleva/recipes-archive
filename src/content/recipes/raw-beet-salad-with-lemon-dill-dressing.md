@@ -197,9 +197,10 @@ nutrition:
     vitB6: 12
     niacin: 11
   processing:
-    minimallyProcessedPct: 99.2
+    minimallyProcessedPct: 96.5
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

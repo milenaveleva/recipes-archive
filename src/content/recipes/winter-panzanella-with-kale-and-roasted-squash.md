@@ -223,9 +223,12 @@ nutrition:
     phosphorus: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 84.9
+    minimallyProcessedPct: 82.7
     ultraProcessedPct: 15.1
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

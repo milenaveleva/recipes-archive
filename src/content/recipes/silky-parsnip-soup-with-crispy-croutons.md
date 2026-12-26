@@ -193,7 +193,7 @@ nutrition:
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
@@ -239,8 +239,11 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 64.6
-    ultraProcessedPct: 35.4
-    band: highly-processed
+    ultraProcessedPct: 8.1
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

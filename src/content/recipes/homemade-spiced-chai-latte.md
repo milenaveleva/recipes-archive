@@ -126,7 +126,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
@@ -151,8 +151,9 @@ nutrition:
     manganese: 25
   processing:
     minimallyProcessedPct: 49.2
-    ultraProcessedPct: 50.8
-    band: highly-processed
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

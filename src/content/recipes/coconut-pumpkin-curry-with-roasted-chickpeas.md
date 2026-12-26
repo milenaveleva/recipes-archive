@@ -308,9 +308,13 @@ nutrition:
     zinc: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 86.5
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 88.6
+    ultraProcessedPct: 10.9
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

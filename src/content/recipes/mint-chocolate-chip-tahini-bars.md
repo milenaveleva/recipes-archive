@@ -138,7 +138,11 @@ nutrition:
   processing:
     minimallyProcessedPct: 83.4
     ultraProcessedPct: 16.6
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "pea protein powder"
+      - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

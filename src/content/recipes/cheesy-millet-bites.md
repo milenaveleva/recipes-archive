@@ -145,8 +145,12 @@ nutrition:
     manganese: 12
   processing:
     minimallyProcessedPct: 70.7
-    ultraProcessedPct: 4.8
-    band: minimally-processed
+    ultraProcessedPct: 29.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "grated trappista cheese"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

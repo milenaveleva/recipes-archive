@@ -191,9 +191,14 @@ nutrition:
     pantothenicAcid: 13
     thiamin: 12
   processing:
-    minimallyProcessedPct: 38
-    ultraProcessedPct: 12.4
-    band: moderately-processed
+    minimallyProcessedPct: 37.8
+    ultraProcessedPct: 28.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cheddar"
+      - "plant-based cooking cream"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

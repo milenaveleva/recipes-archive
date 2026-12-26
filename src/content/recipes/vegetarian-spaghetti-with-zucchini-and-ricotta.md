@@ -172,8 +172,12 @@ nutrition:
     vitB12: 18
   processing:
     minimallyProcessedPct: 75.5
-    ultraProcessedPct: 12.3
-    band: minimally-processed
+    ultraProcessedPct: 24.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta cheese"
+      - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

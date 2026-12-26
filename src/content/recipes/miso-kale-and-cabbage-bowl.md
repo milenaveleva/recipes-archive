@@ -255,9 +255,10 @@ nutrition:
     calcium: 19
     choline: 13
   processing:
-    minimallyProcessedPct: 97.5
+    minimallyProcessedPct: 52.8
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

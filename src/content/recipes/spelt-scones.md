@@ -149,8 +149,12 @@ nutrition:
     phosphorus: 13
   processing:
     minimallyProcessedPct: 79.5
-    ultraProcessedPct: 6.6
-    band: minimally-processed
+    ultraProcessedPct: 19.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "strawberry or raspberry fruit spread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

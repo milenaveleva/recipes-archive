@@ -180,6 +180,9 @@ nutrition:
     minimallyProcessedPct: 66.2
     ultraProcessedPct: 12.1
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

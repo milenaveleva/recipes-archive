@@ -154,9 +154,10 @@ nutrition:
     thiamin: 10
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 22.1
+    minimallyProcessedPct: 20
     ultraProcessedPct: 0
     band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

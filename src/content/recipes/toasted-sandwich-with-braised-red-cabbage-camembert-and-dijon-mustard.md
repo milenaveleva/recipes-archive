@@ -131,9 +131,10 @@ nutrition:
     folate: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 15.4
+    minimallyProcessedPct: 13.7
     ultraProcessedPct: 0
     band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

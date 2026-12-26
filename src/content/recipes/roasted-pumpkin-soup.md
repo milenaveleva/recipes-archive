@@ -153,8 +153,12 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 81.9
-    ultraProcessedPct: 16.5
-    band: minimally-processed
+    ultraProcessedPct: 18.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

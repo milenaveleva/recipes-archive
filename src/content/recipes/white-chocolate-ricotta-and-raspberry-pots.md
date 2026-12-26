@@ -114,7 +114,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
@@ -155,8 +155,13 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 26.4
-    ultraProcessedPct: 49.4
+    ultraProcessedPct: 73.6
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
+      - "white chocolate"
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

@@ -167,8 +167,11 @@ nutrition:
     selenium: 12
   processing:
     minimallyProcessedPct: 78.3
-    ultraProcessedPct: 0
+    ultraProcessedPct: 2.6
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

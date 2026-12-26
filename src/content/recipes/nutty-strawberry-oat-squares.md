@@ -158,8 +158,11 @@ nutrition:
     copper: 15
   processing:
     minimallyProcessedPct: 78.1
-    ultraProcessedPct: 0.7
-    band: minimally-processed
+    ultraProcessedPct: 21.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "strawberry jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

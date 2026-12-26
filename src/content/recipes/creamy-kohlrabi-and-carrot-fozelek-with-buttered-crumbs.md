@@ -196,8 +196,13 @@ nutrition:
     riboflavin: 10
   processing:
     minimallyProcessedPct: 76.8
-    ultraProcessedPct: 20.8
-    band: minimally-processed
+    ultraProcessedPct: 23.2
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based sour cream"
+      - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

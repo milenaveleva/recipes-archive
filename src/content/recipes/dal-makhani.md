@@ -287,9 +287,12 @@ nutrition:
     niacin: 19
     calcium: 11
   processing:
-    minimallyProcessedPct: 91.5
+    minimallyProcessedPct: 92
     ultraProcessedPct: 8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

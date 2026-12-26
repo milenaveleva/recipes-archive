@@ -248,8 +248,12 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 84.2
-    ultraProcessedPct: 11.3
-    band: minimally-processed
+    ultraProcessedPct: 10.3
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

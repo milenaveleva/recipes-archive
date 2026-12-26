@@ -178,8 +178,11 @@ nutrition:
     folate: 10
   processing:
     minimallyProcessedPct: 75.3
-    ultraProcessedPct: 11.2
+    ultraProcessedPct: 5.8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "coconut yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

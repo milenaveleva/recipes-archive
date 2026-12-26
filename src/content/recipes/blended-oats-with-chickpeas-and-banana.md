@@ -168,8 +168,11 @@ nutrition:
     niacin: 10
   processing:
     minimallyProcessedPct: 77.1
-    ultraProcessedPct: 22.9
+    ultraProcessedPct: 9.2
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "scoop unsweetened pea protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

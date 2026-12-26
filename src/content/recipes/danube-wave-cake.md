@@ -228,9 +228,12 @@ nutrition:
     choline: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 80.2
-    ultraProcessedPct: 18
-    band: minimally-processed
+    minimallyProcessedPct: 82
+    ultraProcessedPct: 15.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

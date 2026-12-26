@@ -133,8 +133,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 2
@@ -172,8 +172,11 @@ nutrition:
     vitK: 10
   processing:
     minimallyProcessedPct: 33.2
-    ultraProcessedPct: 66.8
+    ultraProcessedPct: 41.2
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

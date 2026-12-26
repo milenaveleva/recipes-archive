@@ -134,7 +134,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
@@ -179,8 +179,13 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 46.9
-    ultraProcessedPct: 8.5
-    band: moderately-processed
+    ultraProcessedPct: 52.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Gouda"
+      - "plant-based crème fraîche"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

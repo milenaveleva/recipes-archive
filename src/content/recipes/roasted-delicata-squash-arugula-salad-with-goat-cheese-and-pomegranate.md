@@ -188,9 +188,10 @@ nutrition:
     copper: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 76.2
+    minimallyProcessedPct: 75.8
     ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

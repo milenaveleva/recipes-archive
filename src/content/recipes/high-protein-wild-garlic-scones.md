@@ -149,8 +149,11 @@ nutrition:
     vitA: 13
   processing:
     minimallyProcessedPct: 80.8
-    ultraProcessedPct: 0
+    ultraProcessedPct: 8.7
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain cottage cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

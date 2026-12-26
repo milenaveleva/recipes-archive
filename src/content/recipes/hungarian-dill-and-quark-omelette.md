@@ -174,8 +174,12 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 75
-    ultraProcessedPct: 2.6
-    band: minimally-processed
+    ultraProcessedPct: 25
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

@@ -154,8 +154,12 @@ nutrition:
     vitB12: 10
   processing:
     minimallyProcessedPct: 49.5
-    ultraProcessedPct: 7.4
-    band: moderately-processed
+    ultraProcessedPct: 20.1
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "ricotta"
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

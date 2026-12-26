@@ -166,7 +166,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 75.3
     ultraProcessedPct: 24.7
-    band: minimally-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vanilla plant protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

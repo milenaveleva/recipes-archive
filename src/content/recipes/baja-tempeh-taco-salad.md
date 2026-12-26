@@ -301,9 +301,10 @@ nutrition:
     pantothenicAcid: 19
     calcium: 18
   processing:
-    minimallyProcessedPct: 48.8
-    ultraProcessedPct: 20.5
-    band: moderately-processed
+    minimallyProcessedPct: 79.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

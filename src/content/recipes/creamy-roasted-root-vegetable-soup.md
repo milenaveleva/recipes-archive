@@ -195,9 +195,13 @@ nutrition:
     magnesium: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 76.2
-    ultraProcessedPct: 17.9
-    band: minimally-processed
+    minimallyProcessedPct: 77.7
+    ultraProcessedPct: 22.3
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

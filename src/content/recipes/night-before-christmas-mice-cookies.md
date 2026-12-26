@@ -148,7 +148,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 87
     ultraProcessedPct: 13
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

@@ -185,8 +185,11 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 98.9
-    ultraProcessedPct: 1.1
+    ultraProcessedPct: 0.8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

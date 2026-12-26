@@ -158,7 +158,7 @@ nutrition:
     version: "2023"
     coverage: 0.77
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
@@ -201,8 +201,12 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 48.8
-    ultraProcessedPct: 4.7
-    band: moderately-processed
+    ultraProcessedPct: 36
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "corn tortillas"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

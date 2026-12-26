@@ -184,7 +184,10 @@ nutrition:
   processing:
     minimallyProcessedPct: 20.6
     ultraProcessedPct: 20.4
-    band: moderately-processed
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based feta"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

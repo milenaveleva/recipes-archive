@@ -154,8 +154,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 1
-    band: mildly-pro-inflammatory
+    score: 1.1
+    band: pro-inflammatory
     method: fii v5
   balance:
     score: 1
@@ -196,9 +196,12 @@ nutrition:
     riboflavin: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 97.2
-    ultraProcessedPct: 1.2
-    band: minimally-processed
+    minimallyProcessedPct: 60.3
+    ultraProcessedPct: 38.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "coconut cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

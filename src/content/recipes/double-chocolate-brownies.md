@@ -163,9 +163,13 @@ nutrition:
     copper: 15
     manganese: 15
   processing:
-    minimallyProcessedPct: 88.3
-    ultraProcessedPct: 11.7
-    band: minimally-processed
+    minimallyProcessedPct: 88
+    ultraProcessedPct: 12
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "xanthan gum"
+      - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

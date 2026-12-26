@@ -146,9 +146,12 @@ nutrition:
     vitD: 14
     potassium: 11
   processing:
-    minimallyProcessedPct: 68.1
+    minimallyProcessedPct: 65.7
     ultraProcessedPct: 31.9
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

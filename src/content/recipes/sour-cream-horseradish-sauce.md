@@ -99,9 +99,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 39
-    ultraProcessedPct: 61
+    minimallyProcessedPct: 1.9
+    ultraProcessedPct: 93.8
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based sour cream"
+      - "prepared horseradish"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

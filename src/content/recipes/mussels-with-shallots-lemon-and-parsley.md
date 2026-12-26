@@ -167,8 +167,12 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 69.5
-    ultraProcessedPct: 29.6
-    band: moderately-processed
+    ultraProcessedPct: 30.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

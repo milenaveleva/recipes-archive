@@ -210,9 +210,12 @@ nutrition:
     vitB6: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 97.5
-    ultraProcessedPct: 0.5
-    band: minimally-processed
+    minimallyProcessedPct: 69.7
+    ultraProcessedPct: 29.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "coconut cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

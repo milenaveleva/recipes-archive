@@ -229,9 +229,10 @@ nutrition:
     vitK: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 98.3
-    ultraProcessedPct: 0.6
+    minimallyProcessedPct: 99.4
+    ultraProcessedPct: 0
     band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

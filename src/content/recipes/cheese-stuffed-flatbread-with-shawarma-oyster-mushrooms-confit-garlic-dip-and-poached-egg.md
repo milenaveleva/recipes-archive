@@ -285,8 +285,12 @@ nutrition:
     vitD: 11
   processing:
     minimallyProcessedPct: 88.4
-    ultraProcessedPct: 0.5
-    band: minimally-processed
+    ultraProcessedPct: 11.6
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "balsamic glaze"
+      - "gouda"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

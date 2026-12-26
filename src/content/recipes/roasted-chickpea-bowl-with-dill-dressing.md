@@ -155,8 +155,11 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 89.9
-    ultraProcessedPct: 0
-    band: minimally-processed
+    ultraProcessedPct: 10.1
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cottage cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

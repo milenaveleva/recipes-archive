@@ -211,8 +211,12 @@ nutrition:
     choline: 13
   processing:
     minimallyProcessedPct: 60.8
-    ultraProcessedPct: 2.2
-    band: moderately-processed
+    ultraProcessedPct: 20.8
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "reduced-fat coconut milk"
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

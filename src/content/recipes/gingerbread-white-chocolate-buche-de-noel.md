@@ -259,6 +259,11 @@ nutrition:
     minimallyProcessedPct: 48.8
     ultraProcessedPct: 51.2
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "white chocolate"
+      - "plant-based crème fraîche"
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

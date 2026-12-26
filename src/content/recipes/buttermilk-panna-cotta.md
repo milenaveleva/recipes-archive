@@ -173,8 +173,11 @@ nutrition:
     copper: 12
   processing:
     minimallyProcessedPct: 42.1
-    ultraProcessedPct: 57.9
+    ultraProcessedPct: 40.8
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

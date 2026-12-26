@@ -225,9 +225,12 @@ nutrition:
     selenium: 15
     niacin: 14
   processing:
-    minimallyProcessedPct: 83.7
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 80.7
+    ultraProcessedPct: 0.4
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

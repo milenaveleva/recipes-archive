@@ -235,9 +235,12 @@ nutrition:
     zinc: 17
     thiamin: 15
   processing:
-    minimallyProcessedPct: 74.9
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 74.5
+    ultraProcessedPct: 0.1
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

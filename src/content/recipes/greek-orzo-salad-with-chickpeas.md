@@ -240,9 +240,12 @@ nutrition:
     vitE: 15
     calcium: 14
   processing:
-    minimallyProcessedPct: 93.1
+    minimallyProcessedPct: 92.3
     ultraProcessedPct: 0.5
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

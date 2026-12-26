@@ -213,9 +213,12 @@ nutrition:
     choline: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 80.2
-    ultraProcessedPct: 0
-    band: minimally-processed
+    minimallyProcessedPct: 69.7
+    ultraProcessedPct: 10.5
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat bread roll"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

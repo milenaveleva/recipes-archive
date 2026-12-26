@@ -150,9 +150,12 @@ nutrition:
     folate: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 1.8
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 84.5
+    ultraProcessedPct: 15.5
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

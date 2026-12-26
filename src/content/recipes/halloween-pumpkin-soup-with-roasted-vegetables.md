@@ -222,8 +222,12 @@ nutrition:
     folate: 14
   processing:
     minimallyProcessedPct: 92
-    ultraProcessedPct: 2.6
+    ultraProcessedPct: 8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

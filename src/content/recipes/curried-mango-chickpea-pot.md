@@ -176,6 +176,9 @@ nutrition:
     minimallyProcessedPct: 95.7
     ultraProcessedPct: 4.3
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "coconut yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

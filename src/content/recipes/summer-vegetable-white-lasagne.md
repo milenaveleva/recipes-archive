@@ -265,8 +265,11 @@ nutrition:
     folate: 10
   processing:
     minimallyProcessedPct: 47.3
-    ultraProcessedPct: 7.7
+    ultraProcessedPct: 10.4
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "cottage cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

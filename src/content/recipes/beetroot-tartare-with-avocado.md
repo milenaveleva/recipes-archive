@@ -199,9 +199,13 @@ nutrition:
     phosphorus: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 72.8
-    ultraProcessedPct: 26.7
-    band: minimally-processed
+    minimallyProcessedPct: 71.2
+    ultraProcessedPct: 26.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "grated horseradish"
+      - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

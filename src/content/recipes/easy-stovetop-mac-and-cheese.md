@@ -141,8 +141,11 @@ nutrition:
     riboflavin: 14
   processing:
     minimallyProcessedPct: 69.2
-    ultraProcessedPct: 8.2
-    band: moderately-processed
+    ultraProcessedPct: 22.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sharp cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

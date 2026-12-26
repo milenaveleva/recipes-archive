@@ -99,7 +99,7 @@ nutrition:
     version: "2023"
     coverage: 0.86
   inflammation:
-    score: 0.7
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
@@ -128,9 +128,12 @@ nutrition:
     copper: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 99.5
-    ultraProcessedPct: 0.5
-    band: minimally-processed
+    minimallyProcessedPct: 58.5
+    ultraProcessedPct: 41.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sugar-free wholemeal digestive biscuits"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

@@ -287,9 +287,14 @@ nutrition:
     selenium: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 69.7
-    ultraProcessedPct: 3.7
-    band: moderately-processed
+    minimallyProcessedPct: 94.4
+    ultraProcessedPct: 4.5
+    band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
+      - "low-sodium vegetable bouillon cube"
+      - "plain cashew yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

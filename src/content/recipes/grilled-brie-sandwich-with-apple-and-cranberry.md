@@ -113,8 +113,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
@@ -156,8 +156,12 @@ nutrition:
     vitE: 10
   processing:
     minimallyProcessedPct: 16.7
-    ultraProcessedPct: 0
-    band: moderately-processed
+    ultraProcessedPct: 47.9
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat sandwich bread"
+      - "cranberry jam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

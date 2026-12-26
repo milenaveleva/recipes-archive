@@ -243,9 +243,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 77
-    ultraProcessedPct: 0.7
-    band: minimally-processed
+    minimallyProcessedPct: 75.3
+    ultraProcessedPct: 12.8
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "canned tomato sauce"
+      - "Worcestershire sauce"
+      - "hot sauce"
+      - "liquid smoke"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

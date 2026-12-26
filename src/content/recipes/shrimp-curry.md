@@ -172,8 +172,11 @@ nutrition:
     folate: 10
   processing:
     minimallyProcessedPct: 61.4
-    ultraProcessedPct: 1
-    band: moderately-processed
+    ultraProcessedPct: 37.5
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "coconut cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

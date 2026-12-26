@@ -122,9 +122,12 @@ nutrition:
     vitE: 19
     manganese: 12
   processing:
-    minimallyProcessedPct: 23.7
+    minimallyProcessedPct: 48.9
     ultraProcessedPct: 51.1
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

@@ -192,8 +192,11 @@ nutrition:
     zinc: 11
   processing:
     minimallyProcessedPct: 78.2
-    ultraProcessedPct: 2.1
-    band: minimally-processed
+    ultraProcessedPct: 19.7
+    band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

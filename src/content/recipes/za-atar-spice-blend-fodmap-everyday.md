@@ -126,9 +126,10 @@ nutrition:
     iron: 12
     vitK: 10
   processing:
-    minimallyProcessedPct: 100
+    minimallyProcessedPct: 39.4
     ultraProcessedPct: 0
-    band: minimally-processed
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

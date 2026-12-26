@@ -101,7 +101,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
@@ -142,8 +142,11 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 53.5
-    ultraProcessedPct: 46.5
+    ultraProcessedPct: 23.7
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

@@ -142,8 +142,12 @@ nutrition:
     potassium: 15
   processing:
     minimallyProcessedPct: 7.3
-    ultraProcessedPct: 70.1
+    ultraProcessedPct: 86.8
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sliced gouda"
+      - "puff pastry"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

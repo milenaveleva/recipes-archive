@@ -141,8 +141,11 @@ nutrition:
     vitB6: 11
   processing:
     minimallyProcessedPct: 75.7
-    ultraProcessedPct: 24.3
+    ultraProcessedPct: 9.8
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "plain plant-based yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

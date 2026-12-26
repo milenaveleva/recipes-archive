@@ -160,7 +160,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
@@ -207,9 +207,13 @@ nutrition:
     copper: 13
     zinc: 11
   processing:
-    minimallyProcessedPct: 39.8
-    ultraProcessedPct: 45.3
+    minimallyProcessedPct: 39.4
+    ultraProcessedPct: 60
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sheets puff pastry"
+      - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

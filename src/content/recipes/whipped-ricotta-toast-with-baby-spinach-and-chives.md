@@ -105,7 +105,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
@@ -144,8 +144,12 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 29.3
-    ultraProcessedPct: 31.6
+    ultraProcessedPct: 70.7
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat toast bread"
+      - "ricotta cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

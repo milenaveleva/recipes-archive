@@ -151,8 +151,11 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 40
-    ultraProcessedPct: 0
+    ultraProcessedPct: 1.1
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "chili garlic sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

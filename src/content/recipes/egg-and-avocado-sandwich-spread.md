@@ -169,9 +169,12 @@ nutrition:
     vitA: 17
     calcium: 14
   processing:
-    minimallyProcessedPct: 63.4
+    minimallyProcessedPct: 60.7
     ultraProcessedPct: 36.6
     band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

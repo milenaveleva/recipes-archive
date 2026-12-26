@@ -130,8 +130,11 @@ nutrition:
     manganese: 10
   processing:
     minimallyProcessedPct: 55
-    ultraProcessedPct: 14.4
-    band: moderately-processed
+    ultraProcessedPct: 30.6
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "extra-sharp cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

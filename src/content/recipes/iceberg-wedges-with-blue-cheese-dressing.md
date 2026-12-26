@@ -208,9 +208,14 @@ nutrition:
     niacin: 13
     vitE: 10
   processing:
-    minimallyProcessedPct: 32.7
-    ultraProcessedPct: 3.6
+    minimallyProcessedPct: 29.3
+    ultraProcessedPct: 19
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "slices whole-wheat sandwich bread"
+      - "plant-based sour cream"
+      - "buttermilk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

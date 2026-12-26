@@ -185,8 +185,12 @@ nutrition:
     vitK: 11
   processing:
     minimallyProcessedPct: 48.6
-    ultraProcessedPct: 24.6
-    band: moderately-processed
+    ultraProcessedPct: 32.7
+    band: highly-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "whole-wheat breadcrumbs"
+      - "reduced-fat cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

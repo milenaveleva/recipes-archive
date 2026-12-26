@@ -223,8 +223,11 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 89.3
-    ultraProcessedPct: 10.3
+    ultraProcessedPct: 7.9
     band: minimally-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "sweet chilli sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

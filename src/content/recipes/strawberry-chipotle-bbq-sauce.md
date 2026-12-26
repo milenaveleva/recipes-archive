@@ -166,8 +166,12 @@ nutrition:
     anchors: recipes-2026-11-28
   processing:
     minimallyProcessedPct: 69.5
-    ultraProcessedPct: 8.2
+    ultraProcessedPct: 10.4
     band: moderately-processed
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "chipotle chillies in adobo sauce"
+      - "Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
