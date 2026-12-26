@@ -16,10 +16,10 @@ course: Dessert
 lists:
   - Monash FODMAP
 ingredients:
-  - raw: 520 g plain yoghurt
+  - raw: 520 g lactose-free plain yoghurt
     quantity: 520
     unit: g
-    item: plain yoghurt
+    item: lactose-free plain yoghurt
     grams: 520
     fdcId: 81013025
     matchConfidence: high
@@ -92,7 +92,7 @@ nutrition:
       sodium: 1.7
     coverage: 1
     energySources:
-      - name: "plain yoghurt"
+      - name: "lactose-free plain yoghurt"
         pct: 52
       - name: "dark chocolate"
         pct: 26
@@ -117,23 +117,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.073
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.546
+    estimatedShare: 0
     ratios:
       oligos: 0.253
       fructose: 0.546
       polyols: 0
-      lactose: 3.073
+      lactose: 0
     perServing:
       fructan_g: 0.034
       gos_g: 0.042
       excessFructose_g: 0.082
-      lactose_g: 3.073
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.231
+      total_g: 0.158
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

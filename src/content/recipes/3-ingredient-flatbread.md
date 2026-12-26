@@ -24,10 +24,10 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: fried
-  - raw: 350 g plain yoghurt
+  - raw: 350 g lactose-free plain yoghurt
     quantity: 350
     unit: g
-    item: plain yoghurt
+    item: lactose-free plain yoghurt
     grams: 350
     fdcId: 81013025
     matchConfidence: high
@@ -94,7 +94,7 @@ nutrition:
     energySources:
       - name: "brown rice flour"
         pct: 78
-      - name: "plain yoghurt"
+      - name: "lactose-free plain yoghurt"
         pct: 15
       - name: "extra virgin olive oil"
         pct: 7
@@ -111,23 +111,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.862
+    load: 0.061
+    estimatedShare: 0
     ratios:
       oligos: 0.061
       fructose: 0
       polyols: 0
-      lactose: 0.862
+      lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.018
       excessFructose_g: 0
-      lactose_g: 0.862
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.88
+      total_g: 0.018
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

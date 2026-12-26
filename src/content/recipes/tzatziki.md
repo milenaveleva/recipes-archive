@@ -15,10 +15,10 @@ course: Sauce
 lists:
   - Monash FODMAP
 ingredients:
-  - raw: 1000 g plain Greek yoghurt
+  - raw: 1000 g lactose-free plain Greek yoghurt
     quantity: 1000
     unit: g
-    item: plain Greek yoghurt
+    item: lactose-free plain Greek yoghurt
     grams: 1000
     fdcId: 171304
     matchConfidence: high
@@ -92,7 +92,7 @@ nutrition:
       sodium: 1.3
     coverage: 1
     energySources:
-      - name: "plain Greek yoghurt"
+      - name: "lactose-free plain Greek yoghurt"
         pct: 79
       - name: "garlic-infused olive oil"
         pct: 15
@@ -109,20 +109,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.522
+    load: 0.077
+    estimatedShare: 0
     ratios:
       oligos: 0
       fructose: 0.077
       polyols: 0.053
-      lactose: 0.522
+      lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 0.012
-      lactose_g: 0.522
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.011
-      total_g: 0.544
+      total_g: 0.022
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

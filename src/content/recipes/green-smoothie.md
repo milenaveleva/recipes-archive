@@ -34,10 +34,10 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     prep: blended
-  - raw: 65 g plain yoghurt
+  - raw: 65 g lactose-free plain yoghurt
     quantity: 65
     unit: g
-    item: plain yoghurt
+    item: lactose-free plain yoghurt
     grams: 65
     fdcId: 81013025
     matchConfidence: high
@@ -120,7 +120,7 @@ nutrition:
     energySources:
       - name: "pineapple"
         pct: 30
-      - name: "plain yoghurt"
+      - name: "lactose-free plain yoghurt"
         pct: 21
       - name: "desiccated coconut"
         pct: 18
@@ -156,19 +156,20 @@ nutrition:
     band: high
     lowFodmap: false
     load: 3.68
+    estimatedShare: 0
     ratios:
       oligos: 2.453
       fructose: 3.68
       polyols: 0
-      lactose: 1.921
+      lactose: 0
     perServing:
       fructan_g: 0.226
       gos_g: 0.496
       excessFructose_g: 0.552
-      lactose_g: 1.921
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.194
+      total_g: 1.273
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

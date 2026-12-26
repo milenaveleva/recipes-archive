@@ -191,6 +191,7 @@ export function normalizeEn(en, house, foodById, addLib, form = {}) {
     if (line.proxyOk) entry.proxyOk = true;
     if (typeof line.eatenFraction === 'number') entry.eatenFraction = line.eatenFraction;
     if (line.canned) entry.canned = true;
+    if (orig?.infused) entry.infused = true;
     return entry;
   });
   return { en: { ...en, course: value.course ?? en.course, ingredients, steps: value.steps ?? en.steps, tips: value.tips ?? en.tips }, changes };
@@ -233,6 +234,7 @@ export function buildRows(en, addLib, units) {
     if (ing.exclude) row.excludeFromNutrition = true;
     if (ing.proxyOk) row.proxyFdcId = row.selectedFdcId;
     if (ing.canned) row.canned = true;
+    if (ing.infused) row.infused = true;
     // A line none of which is eaten (e.g. vinegar in poaching water) is left out of nutrition.
     if (ing.eatenFraction === 0) row.excludeFromNutrition = true;
     else if (typeof ing.eatenFraction === 'number') row.eatenFraction = ing.eatenFraction;

@@ -84,10 +84,10 @@ ingredients:
     fdcId: 171597
     matchConfidence: high
     cooking: baked
-  - raw: 340 g cottage cheese
+  - raw: 340 g lactose-free cottage cheese
     quantity: 340
     unit: g
-    item: cottage cheese
+    item: lactose-free cottage cheese
     grams: 340
     fdcId: 172179
     matchConfidence: high
@@ -191,19 +191,20 @@ nutrition:
     band: high
     lowFodmap: false
     load: 5.119
+    estimatedShare: 0.99
     ratios:
-      oligos: 1.318
+      oligos: 1.254
       fructose: 0.666
       polyols: 5.119
-      lactose: 1.285
+      lactose: 0.15
     perServing:
-      fructan_g: 0.268
-      gos_g: 0.052
+      fructan_g: 0.259
+      gos_g: 0.047
       excessFructose_g: 0.1
-      lactose_g: 1.285
+      lactose_g: 0.15
       sorbitol_g: 0.016
       mannitol_g: 1.024
-      total_g: 2.744
+      total_g: 1.596
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

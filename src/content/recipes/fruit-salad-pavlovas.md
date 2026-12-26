@@ -50,10 +50,10 @@ ingredients:
     excludeFromNutrition: true
     cooking: baked
     proxyOk: true
-  - raw: 170 g plain yoghurt
+  - raw: 170 g lactose-free plain yoghurt
     quantity: 170
     unit: g
-    item: plain yoghurt
+    item: lactose-free plain yoghurt
     grams: 170
     fdcId: 81013025
     matchConfidence: high
@@ -147,7 +147,7 @@ nutrition:
         pct: 55
       - name: "kiwi fruit"
         pct: 14
-      - name: "plain yoghurt"
+      - name: "lactose-free plain yoghurt"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -164,19 +164,20 @@ nutrition:
     band: moderate
     lowFodmap: false
     load: 1.568
+    estimatedShare: 0
     ratios:
       oligos: 0.025
       fructose: 1.567
       polyols: 0
-      lactose: 0.637
+      lactose: 0.009
     perServing:
       fructan_g: 0.005
       gos_g: 0
       excessFructose_g: 0.235
-      lactose_g: 0.637
+      lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.877
+      total_g: 0.249
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

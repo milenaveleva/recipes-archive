@@ -141,11 +141,11 @@ ingredients:
     matchConfidence: none
     excludeFromNutrition: true
     cooking: baked
-  - raw: 510 g plain Greek yogurt, chilled
+  - raw: 510 g lactose-free plain Greek yogurt, chilled
     group: Yogurt Cream
     quantity: 510
     unit: g
-    item: plain Greek yogurt
+    item: lactose-free plain Greek yogurt
     note: chilled
     grams: 510
     fdcId: 171304
@@ -218,7 +218,7 @@ nutrition:
         pct: 33
       - name: "plant-based whipping cream"
         pct: 15
-      - name: "plain Greek yogurt"
+      - name: "lactose-free plain Greek yogurt"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -239,19 +239,20 @@ nutrition:
     band: low
     lowFodmap: true
     load: 0.966
+    estimatedShare: 0
     ratios:
       oligos: 0.442
       fructose: 0.966
       polyols: 0
-      lactose: 0.848
+      lactose: 0.016
     perServing:
       fructan_g: 0.007
       gos_g: 0.125
       excessFructose_g: 0.145
-      lactose_g: 0.848
+      lactose_g: 0.016
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.125
+      total_g: 0.293
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

@@ -279,7 +279,9 @@ function zeroReason(f, field) {
   // and the brewing break the plant ones down).
   if ((field === 'fructan_g' || field === 'gos_g') && f.sp?.id === 'yeast') return 'fungal';
   // Koji fermentation hydrolyses the soybean's raffinose and stachyose (fermented soybeans fall
-  // below detection, Sarkar 1997), so miso and doenjang keep no GOS.
+  // below detection, Sarkar 1997; Aspergillus oryzae removes 95 % of soybean stachyose and 87 %
+  // of its raffinose in 36 h, Chen 2025), so miso, doenjang and soy sauce, brewed from the same
+  // koji over months, keep no GOS. Their wheat's fructans are not known to go, so they stay.
   if (field === 'gos_g' && FERMENTED_SOY_PASTE.test(f.name) && !/\bpickled\b/i.test(f.name)) return 'fermented';
   if (ANIMAL.test(cat) || isEgg(f) || isDairy(f)) return 'animal';
   if (/Fats and Oils/.test(cat)) return 'fat';
@@ -287,7 +289,7 @@ function zeroReason(f, field) {
   return null;
 }
 
-const FERMENTED_SOY_PASTE = /\b(miso|doenjang|soybean paste)\b/i;
+const FERMENTED_SOY_PASTE = /\b(miso|doenjang|soybean paste|soy sauce|shoyu|tamari)\b/i;
 
 const GRAIN_FAMILIES = new Set(['wheat', 'rice', 'oat', 'maize', 'millet', 'pseudocereal', 'gluten']);
 /** pasta | grain | pulse | pulse-product | nut | other (src/core/fodmap.ts FodmapFoodClass). */
@@ -598,11 +600,25 @@ for (const f of targets) {
 }
 log(`  sourdough variants: wheat × ${r4(SOURDOUGH.wheat)}, rye × ${r4(SOURDOUGH.rye)} of the yeast bread's fructans`);
 
+// A dairy food the line names lactose-free: lactase has split its lactose into glucose and
+// galactose (lactose-free products hold under 0.1 g per 100 g by EU labelling practice, so none is
+// counted), which adds the glucose share of the lactose (180 / 342 by mass) to its glucose.
+for (const f of targets) {
+  const rec = out[f.fdcId];
+  if (!isDairy(f) || !(rec.v.lactose_g > 0)) continue;
+  const v = { ...rec.v, lactose_g: 0, glucose_g: r4(rec.v.glucose_g + rec.v.lactose_g * (180.16 / 342.3)) };
+  const q = { ...rec.q, lactose_g: 'estimated', glucose_g: 'estimated' };
+  const s = { ...rec.s, lactose_g: 'none:lactose-free (lactase-treated)', glucose_g: `${rec.s.glucose_g} + lactase glucose` };
+  (rec.variants ??= {})['lactose-free'] = { v, q, s, c: rec.c };
+}
+
 // A seasoning or powder of the onion family that the line names low-FODMAP is a certified
 // onion- or garlic-free replacer (or an enzyme-treated one): it carries none of the allium's
 // fructans or GOS, its other values those of the record.
+const ALLIUM_SEASONING = /\b(powder|seasoning|granul\w*|flakes|dehydrated|replacer)\b/i;
 for (const f of targets) {
-  if (f.sp?.family !== 'allium') continue;
+  // Only a seasoning or powder: a fresh bulb the line calls low-FODMAP ("omit for low FODMAP") keeps its fructans.
+  if (f.sp?.family !== 'allium' || !ALLIUM_SEASONING.test(f.name)) continue;
   const rec = out[f.fdcId];
   const v = { ...rec.v, fructan_g: 0, gos_g: 0 };
   const q = { ...rec.q, fructan_g: 'estimated', gos_g: 'estimated' };

@@ -92,11 +92,11 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 225 g cream cheese
+  - raw: 225 g lactose-free cream cheese
     group: Cream Cheese Swirl
     quantity: 225
     unit: g
-    item: cream cheese
+    item: lactose-free cream cheese
     grams: 225
     fdcId: 173418
     matchConfidence: high
@@ -185,7 +185,7 @@ nutrition:
         pct: 29
       - name: "extra virgin olive oil"
         pct: 19
-      - name: "cream cheese"
+      - name: "lactose-free cream cheese"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -201,20 +201,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.321
+    load: 0.011
+    estimatedShare: 0.114
     ratios:
       oligos: 0.011
       fructose: 0
       polyols: 0
-      lactose: 0.321
+      lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.003
       excessFructose_g: 0
-      lactose_g: 0.321
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.324
+      total_g: 0.003
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

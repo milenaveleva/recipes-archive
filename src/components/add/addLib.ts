@@ -367,7 +367,7 @@ export function computeNutrition(
  */
 export function validateRows(
   rows: IngredientRow[],
-  fields: Pick<FormState, 'title' | 'servings' | 'course' | 'sourceKcalPerServing'> & Partial<Pick<FormState, 'lists'>>,
+  fields: Pick<FormState, 'title' | 'servings' | 'course' | 'sourceKcalPerServing'> & Partial<Pick<FormState, 'lists' | 'sourceName' | 'sourceUrl'>>,
   resolved: ResolvedIngredient[],
   macro: MacroComputation,
 ): ValidationResult {
@@ -377,7 +377,8 @@ export function validateRows(
       servings: clampServings(fields.servings),
       course: fields.course.trim() || undefined,
       lists: (fields.lists ?? '').split(',').map((l) => l.trim()).filter(Boolean),
-      source: { kcalPerServing: safeKcal(fields.sourceKcalPerServing) },
+      // The source decides whether the recipe is low FODMAP (houseRules isLowFodmapRecipe), as in normalizeRows.
+      source: { kcalPerServing: safeKcal(fields.sourceKcalPerServing), name: fields.sourceName || undefined, url: fields.sourceUrl || undefined },
       ingredients: draftIngredients(rows),
     },
     FOOD_BY_ID,

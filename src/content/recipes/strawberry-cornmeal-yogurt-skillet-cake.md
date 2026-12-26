@@ -94,10 +94,10 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 120 ml low-fat plain yogurt
+  - raw: 120 ml lactose-free low-fat plain yogurt
     quantity: 120
     unit: ml
-    item: low-fat plain yogurt
+    item: lactose-free low-fat plain yogurt
     grams: 124.3
     milliliters: 120
     fdcId: 170886
@@ -170,19 +170,20 @@ nutrition:
     band: low
     lowFodmap: true
     load: 0.849
+    estimatedShare: 0
     ratios:
       oligos: 0.04
       fructose: 0.849
       polyols: 0
-      lactose: 0.681
+      lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.012
       excessFructose_g: 0.127
-      lactose_g: 0.681
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.82
+      total_g: 0.139
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

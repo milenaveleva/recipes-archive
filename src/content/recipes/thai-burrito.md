@@ -287,6 +287,7 @@ nutrition:
     band: high
     lowFodmap: false
     load: 16.47
+    estimatedShare: 0.001
     ratios:
       oligos: 8.903
       fructose: 15.499

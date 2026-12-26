@@ -142,10 +142,10 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
-  - raw: 114 g plain yogurt
+  - raw: 114 g lactose-free plain yogurt
     quantity: 114
     unit: g
-    item: plain yogurt
+    item: lactose-free plain yogurt
     grams: 114
     fdcId: 81013025
     matchConfidence: high
@@ -231,19 +231,20 @@ nutrition:
     band: high
     lowFodmap: false
     load: 8.144
+    estimatedShare: 1
     ratios:
       oligos: 1.94
       fructose: 1.318
       polyols: 8.144
-      lactose: 0.421
+      lactose: 0
     perServing:
       fructan_g: 0.329
       gos_g: 0.164
       excessFructose_g: 0.198
-      lactose_g: 0.421
+      lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 1.629
-      total_g: 2.741
+      total_g: 2.32
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

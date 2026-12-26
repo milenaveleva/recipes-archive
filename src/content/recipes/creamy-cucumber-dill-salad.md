@@ -62,11 +62,11 @@ ingredients:
     fdcId: 82019693
     matchConfidence: medium
     cooking: raw
-  - raw: 120 ml plain yogurt
+  - raw: 120 ml lactose-free plain yogurt
     group: Creamy Dressing
     quantity: 120
     unit: ml
-    item: plain yogurt
+    item: lactose-free plain yogurt
     grams: 124.3
     milliliters: 120
     fdcId: 81013025
@@ -166,7 +166,7 @@ nutrition:
       sodium: 14.9
     coverage: 1
     energySources:
-      - name: "plain yogurt"
+      - name: "lactose-free plain yogurt"
         pct: 43
       - name: "plant-based sour cream"
         pct: 27
@@ -180,23 +180,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.648
+    load: 0.397
+    estimatedShare: 0
     ratios:
       oligos: 0.325
       fructose: 0.397
       polyols: 0.213
-      lactose: 0.648
+      lactose: 0.036
     perServing:
       fructan_g: 0.034
       gos_g: 0.047
       excessFructose_g: 0.06
-      lactose_g: 0.648
+      lactose_g: 0.036
       sorbitol_g: 0
       mannitol_g: 0.043
-      total_g: 0.832
+      total_g: 0.219
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

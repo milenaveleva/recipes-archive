@@ -16,11 +16,11 @@ course: Dessert
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 225 g cream cheese
+  - raw: 225 g lactose-free cream cheese
     group: Cream Cheese Drizzle
     quantity: 225
     unit: g
-    item: cream cheese
+    item: lactose-free cream cheese
     grams: 225
     fdcId: 173418
     matchConfidence: high
@@ -169,7 +169,7 @@ nutrition:
     energySources:
       - name: "brown rice flour"
         pct: 29
-      - name: "cream cheese"
+      - name: "lactose-free cream cheese"
         pct: 24
       - name: "olive oil"
         pct: 23
@@ -196,23 +196,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.146
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.179
+    estimatedShare: 0
     ratios:
       oligos: 0.179
       fructose: 0.011
       polyols: 0
-      lactose: 1.146
+      lactose: 0
     perServing:
       fructan_g: 0.016
       gos_g: 0.037
       excessFructose_g: 0.002
-      lactose_g: 1.146
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.201
+      total_g: 0.055
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

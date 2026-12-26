@@ -36,20 +36,20 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 250 g reduced-fat cream cheese
+  - raw: 250 g lactose-free reduced-fat cream cheese
     group: Filling
     quantity: 250
     unit: g
-    item: reduced-fat cream cheese
+    item: lactose-free reduced-fat cream cheese
     grams: 250
     fdcId: 169079
     matchConfidence: high
     cooking: baked
-  - raw: 200 g plain yoghurt
+  - raw: 200 g lactose-free plain yoghurt
     group: Filling
     quantity: 200
     unit: g
-    item: plain yoghurt
+    item: lactose-free plain yoghurt
     grams: 200
     fdcId: 81013025
     matchConfidence: high
@@ -164,7 +164,7 @@ nutrition:
     energySources:
       - name: "plain sweet biscuits"
         pct: 40
-      - name: "reduced-fat cream cheese"
+      - name: "lactose-free reduced-fat cream cheese"
         pct: 22
       - name: "caster sugar"
         pct: 14
@@ -176,23 +176,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.184
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.402
+    estimatedShare: 0.99
     ratios:
       oligos: 0.402
       fructose: 0.094
       polyols: 0
-      lactose: 1.184
+      lactose: 0.004
     perServing:
       fructan_g: 0.07
       gos_g: 0.05
       excessFructose_g: 0.014
-      lactose_g: 1.184
+      lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.318
+      total_g: 0.138
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

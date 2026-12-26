@@ -42,10 +42,10 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 240 ml buttermilk, at room temperature
+  - raw: 240 ml lactose-free buttermilk, at room temperature
     quantity: 240
     unit: ml
-    item: buttermilk
+    item: lactose-free buttermilk
     note: at room temperature
     grams: 248.5
     milliliters: 240
@@ -199,23 +199,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.555
+    load: 0.033
+    estimatedShare: 0.168
     ratios:
       oligos: 0.033
       fructose: 0.002
       polyols: 0
-      lactose: 0.555
+      lactose: 0
     perServing:
       fructan_g: 0.001
       gos_g: 0.008
       excessFructose_g: 0
-      lactose_g: 0.555
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.564
+      total_g: 0.009
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

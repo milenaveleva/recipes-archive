@@ -54,10 +54,10 @@ ingredients:
     fdcId: 173944
     matchConfidence: high
     cooking: raw
-  - raw: 50 g plain yoghurt
+  - raw: 50 g lactose-free plain yoghurt
     quantity: 50
     unit: g
-    item: plain yoghurt
+    item: lactose-free plain yoghurt
     grams: 50
     fdcId: 81013025
     matchConfidence: high
@@ -127,7 +127,7 @@ nutrition:
         pct: 47
       - name: "oat milk"
         pct: 30
-      - name: "plain yoghurt"
+      - name: "lactose-free plain yoghurt"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -156,19 +156,20 @@ nutrition:
     band: moderate
     lowFodmap: false
     load: 1.872
+    estimatedShare: 0.137
     ratios:
       oligos: 1.872
       fructose: 0.001
       polyols: 0.235
-      lactose: 1.478
+      lactose: 0
     perServing:
       fructan_g: 0.28
       gos_g: 0.222
       excessFructose_g: 0
-      lactose_g: 1.478
+      lactose_g: 0
       sorbitol_g: 0.018
       mannitol_g: 0.047
-      total_g: 2.045
+      total_g: 0.567
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

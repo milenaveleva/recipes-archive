@@ -55,11 +55,11 @@ ingredients:
     fdcId: 82011013
     matchConfidence: high
     cooking: raw
-  - raw: 123 g plain whole-milk yogurt
+  - raw: 123 g lactose-free plain whole-milk yogurt
     group: Dressing
     quantity: 123
     unit: g
-    item: plain whole-milk yogurt
+    item: lactose-free plain whole-milk yogurt
     grams: 123
     fdcId: 81013025
     matchConfidence: high
@@ -159,7 +159,7 @@ nutrition:
         pct: 68
       - name: "sugar"
         pct: 7
-      - name: "plain whole-milk yogurt"
+      - name: "lactose-free plain whole-milk yogurt"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -177,19 +177,20 @@ nutrition:
     band: low
     lowFodmap: true
     load: 0.369
+    estimatedShare: 0
     ratios:
       oligos: 0.13
       fructose: 0.302
       polyols: 0.092
-      lactose: 0.182
+      lactose: 0
     perServing:
       fructan_g: 0.023
       gos_g: 0.003
       excessFructose_g: 0.045
-      lactose_g: 0.182
+      lactose_g: 0
       sorbitol_g: 0.014
       mannitol_g: 0.018
-      total_g: 0.285
+      total_g: 0.103
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

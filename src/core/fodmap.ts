@@ -52,11 +52,13 @@ export type FodmapTable = Record<string, { v: number[]; q: string; c: FodmapFood
  * Variants of one record that the line's own words select, keyed "<fdcId>:<variant>" in the
  * table: a stock, sauce or seasoning the line names low-FODMAP (or onion- or garlic-free) takes
  * the record's values without its onion and garlic share; a bread the line names sourdough takes
- * the sourdough fermentation's values (scripts/build-fodmap.mjs).
+ * the sourdough fermentation's values; a dairy food the line names lactose-free takes the
+ * lactase-treated product's (scripts/build-fodmap.mjs).
  */
 export const FODMAP_VARIANTS: [string, RegExp][] = [
   ['low-fodmap', /\blow[- ]?fodmap\b|\b(onion|garlic)[- ]free\b/i],
   ['sourdough', /\bsourdough\b/i],
+  ['lactose-free', /\blactose[- ]free\b/i],
 ];
 
 /** The table key of a line: a variant its words name when the table has one, else the record. */
@@ -85,6 +87,11 @@ export interface FodmapLine {
   canned?: boolean;
   /** Left out of nutrition but simmered in the dish's water-based liquid and lifted out: its water-soluble FODMAPs stay. */
   infused?: boolean;
+  /**
+   * The table's quality letters, one per component in FodmapPer100 order (m measured, l lower
+   * bound, b borrowed from two or more sources, s borrowed from one, e estimated).
+   */
+  quality?: string;
 }
 
 export type FodmapGroup = 'oligos' | 'fructose' | 'polyols' | 'lactose';
@@ -101,6 +108,11 @@ export interface FodmapResult {
   band: 'low' | 'moderate' | 'high';
   /** Every group within its cut-off, and excess fructose with sorbitol within theirs. */
   lowFodmap: boolean;
+  /**
+   * The share of the leading channel's grams that rest on a single-source or estimated value
+   * (quality s or e): 0 when every gram is measured or borrowed from two or more sources.
+   */
+  estimatedShare: number;
 }
 
 export const CUTOFF = {
@@ -153,6 +165,9 @@ export function fodmapRating(load: number): number {
 export function computeFodmap(lines: FodmapLine[], servings: number): FodmapResult | null {
   const per = servings > 0 ? servings : 1;
   let oligosGrain = 0, oligosOther = 0, fructan = 0, gos = 0, excess = 0, lactose = 0, sorbitol = 0, mannitol = 0;
+  // Grams of each channel resting on a weak value (single source or estimated), and in all.
+  const weak = { oligos: 0, lactose: 0, polyols: 0, pooled: 0 };
+  const all = { oligos: 0, lactose: 0, polyols: 0, pooled: 0 };
   const foods: FodmapPer100[] = [];
   for (const l of lines) {
     if ((l.excluded && !l.infused) || !l.fodmap || !(l.rawGrams && l.rawGrams > 0)) continue;
@@ -165,10 +180,20 @@ export function computeFodmap(lines: FodmapLine[], servings: number): FodmapResu
     gos += f.gos_g * r.gos * k;
     if (l.foodClass === 'other') oligosOther += oligo;
     else oligosGrain += oligo;
-    excess += Math.max(0, f.fructose_g - f.glucose_g) * k;
+    const ex = Math.max(0, f.fructose_g - f.glucose_g) * k;
+    excess += ex;
     lactose += f.lactose_g * k;
     sorbitol += f.sorbitol_g * k;
     mannitol += f.mannitol_g * k;
+    const w = (i: number) => /[se]/.test(l.quality?.[i] ?? 'm');
+    const add = (ch: keyof typeof weak, g: number, isWeak: boolean) => { all[ch] += g; if (isWeak) weak[ch] += g; };
+    add('oligos', f.fructan_g * r.fructan * k, w(0));
+    add('oligos', f.gos_g * r.gos * k, w(1));
+    add('lactose', f.lactose_g * k, w(4));
+    add('polyols', f.sorbitol_g * k, w(5));
+    add('polyols', f.mannitol_g * k, w(6));
+    add('pooled', ex, w(2) || w(3));
+    add('pooled', f.sorbitol_g * k, w(5));
   }
   if (!foods.length) return null;
 
@@ -177,8 +202,10 @@ export function computeFodmap(lines: FodmapLine[], servings: number): FodmapResu
   const sorb = sorbitol / CUTOFF.polyolSingle;
   const polyols = Math.max(sorb, mannitol / CUTOFF.polyolSingle, (sorbitol + mannitol) / CUTOFF.polyols);
   // The 0.40 g cut-off is for a single fruit or vegetable whose only FODMAP is excess fructose,
-  // a property of the food, so it holds for a one-food dish whose food carries no other group.
-  const f0 = foods.length === 1 ? foods[0] : null;
+  // a property of the food, so it holds for a dish whose only FODMAP-carrying food carries no other group.
+  // Lines that carry no FODMAP at all (water, oil, ice, most spices) do not make it a mixed dish.
+  const carriers = foods.filter((f) => f.fructan_g > 0 || f.gos_g > 0 || f.fructose_g > 0 || f.lactose_g > 0 || f.sorbitol_g > 0 || f.mannitol_g > 0);
+  const f0 = carriers.length === 1 ? carriers[0] : null;
   const fructoseOnly = !!f0 && f0.fructan_g === 0 && f0.gos_g === 0 && f0.lactose_g === 0 && f0.sorbitol_g === 0 && f0.mannitol_g === 0;
   const fructose = excess / (fructoseOnly ? CUTOFF.fructoseSole : CUTOFF.fructose);
 
@@ -186,6 +213,9 @@ export function computeFodmap(lines: FodmapLine[], servings: number): FodmapResu
   const load = Math.max(oligos, lac, polyols, fructose + sorb);
   const lowFodmap = load <= 1;
   const rating = fodmapRating(load);
+  const channels: [keyof typeof weak, number][] = [['oligos', oligos], ['lactose', lac], ['polyols', polyols], ['pooled', fructose + sorb]];
+  const lead = channels.reduce((a, b) => (b[1] > a[1] ? b : a))[0];
+  const estimatedShare = all[lead] > 0 ? weak[lead] / all[lead] : 0;
   const r3 = (x: number) => Math.round(x * 1000) / 1000;
   return {
     perServing: {
@@ -197,6 +227,7 @@ export function computeFodmap(lines: FodmapLine[], servings: number): FodmapResu
     rating,
     band: rating <= 3 ? 'low' : rating <= 6 ? 'moderate' : 'high',
     lowFodmap,
+    estimatedShare: r3(estimatedShare),
   };
 }
 
@@ -209,6 +240,7 @@ export function storedFodmap(r: FodmapResult) {
     band: r.band,
     lowFodmap: r.lowFodmap,
     load: r.load,
+    estimatedShare: r.estimatedShare,
     ratios: r.ratios,
     perServing: r.perServing,
     method: FODMAP_METHOD,

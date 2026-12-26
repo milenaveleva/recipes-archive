@@ -161,6 +161,10 @@ export const SPECIES = [
   ['fennel', 'other-veg', /\bfennel\b/],
   ['okra', 'other-veg', /\bokra\b/],
   ['chicory-leaf', 'other-veg', /\b(radicchio|endive|chicory|witlof|whitlof)\b/],
+  // Kabocha and the other dense Cucurbita maxima squashes (Hokkaido, red kuri, Japanese pumpkin)
+  // are their own species: they hold about 75 % water against about 90 % in the watery pumpkins
+  // and butternut, so a pumpkin value scaled to their dry matter would be another variety's.
+  ['kabocha', 'squash', /\b(kabocha|hokkaido|red kuri|japanese pumpkin)\b/],
   ['butternut', 'squash', /\bbutternut\b/],
   ['bitter-gourd', 'other-veg', /\b(bitter (gourd|melon)|karela)\b/],
   ['zucchini', 'squash', /\b(zucchini|courgettes?|summer squash|squash,? summer|marrows?|chayote|pattypan)\b/],

@@ -131,11 +131,11 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
-  - raw: 680 g cream cheese
+  - raw: 680 g lactose-free cream cheese
     group: Cheesecake Filling
     quantity: 680
     unit: g
-    item: cream cheese
+    item: lactose-free cream cheese
     grams: 680
     fdcId: 173418
     matchConfidence: high
@@ -221,7 +221,7 @@ nutrition:
       sodium: 1.7
     coverage: 1
     energySources:
-      - name: "cream cheese"
+      - name: "lactose-free cream cheese"
         pct: 32
       - name: "sugar"
         pct: 28
@@ -241,23 +241,24 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.02
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.341
+    estimatedShare: 0
     ratios:
       oligos: 0.341
       fructose: 0.308
       polyols: 0.047
-      lactose: 1.02
+      lactose: 0.011
     perServing:
       fructan_g: 0.006
       gos_g: 0.097
       excessFructose_g: 0.046
-      lactose_g: 1.02
+      lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0.009
-      total_g: 1.178
+      total_g: 0.169
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

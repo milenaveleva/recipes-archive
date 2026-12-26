@@ -36,11 +36,11 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 455 g cream cheese, divided
+  - raw: 455 g lactose-free cream cheese, divided
     group: Filling
     quantity: 455
     unit: g
-    item: cream cheese
+    item: lactose-free cream cheese
     note: divided
     grams: 455
     fdcId: 173418
@@ -136,7 +136,7 @@ nutrition:
       sodium: 3.6
     coverage: 1
     energySources:
-      - name: "cream cheese"
+      - name: "lactose-free cream cheese"
         pct: 48
       - name: "whole-wheat crackers"
         pct: 20
@@ -155,23 +155,24 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.351
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.307
+    estimatedShare: 0
     ratios:
       oligos: 0.307
       fructose: 0.284
       polyols: 0
-      lactose: 1.351
+      lactose: 0
     perServing:
       fructan_g: 0.054
       gos_g: 0.037
       excessFructose_g: 0.043
-      lactose_g: 1.351
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.485
+      total_g: 0.134
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

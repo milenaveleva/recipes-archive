@@ -237,6 +237,7 @@ export function fodmapFor(
       cooking: ing.cooking ?? null,
       liquid: ing.liquid ?? null,
       canned: ing.canned === true,
+      quality: e.q,
     });
   }
   return computeFodmap(lines, servings);

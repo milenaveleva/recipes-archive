@@ -125,11 +125,11 @@ ingredients:
     fdcId: 171287
     matchConfidence: medium
     cooking: baked
-  - raw: 128 g plain Greek yogurt
+  - raw: 128 g lactose-free plain Greek yogurt
     group: Cake
     quantity: 128
     unit: g
-    item: plain Greek yogurt
+    item: lactose-free plain Greek yogurt
     grams: 128
     fdcId: 171304
     matchConfidence: high
@@ -245,20 +245,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.209
+    load: 0.063
+    estimatedShare: 0
     ratios:
       oligos: 0.063
       fructose: 0.027
       polyols: 0
-      lactose: 0.209
+      lactose: 0.001
     perServing:
       fructan_g: 0.002
       gos_g: 0.016
       excessFructose_g: 0.004
-      lactose_g: 0.209
+      lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.231
+      total_g: 0.023
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

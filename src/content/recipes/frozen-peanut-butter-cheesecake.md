@@ -66,11 +66,11 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 908 g cream cheese, at room temperature
+  - raw: 908 g lactose-free cream cheese, at room temperature
     group: Cheesecake
     quantity: 908
     unit: g
-    item: cream cheese
+    item: lactose-free cream cheese
     note: at room temperature
     grams: 908
     fdcId: 173418
@@ -186,7 +186,7 @@ nutrition:
       sodium: 1.6
     coverage: 0.87
     energySources:
-      - name: "cream cheese"
+      - name: "lactose-free cream cheese"
         pct: 32
       - name: "smooth peanut butter"
         pct: 26
@@ -208,23 +208,24 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.349
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.816
+    estimatedShare: 0.783
     ratios:
       oligos: 0.816
       fructose: 0.611
       polyols: 0
-      lactose: 1.349
+      lactose: 0.001
     perServing:
       fructan_g: 0.157
       gos_g: 0.088
       excessFructose_g: 0.092
-      lactose_g: 1.349
+      lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.686
+      total_g: 0.337
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

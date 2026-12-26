@@ -68,10 +68,10 @@ ingredients:
     fdcId: 93000498
     matchConfidence: medium
     cooking: baked
-  - raw: 245 g plain yogurt
+  - raw: 245 g lactose-free plain yogurt
     quantity: 245
     unit: g
-    item: plain yogurt
+    item: lactose-free plain yogurt
     grams: 245
     fdcId: 81013025
     matchConfidence: high
@@ -176,20 +176,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.483
+    load: 0.059
+    estimatedShare: 0.022
     ratios:
       oligos: 0.059
       fructose: 0
       polyols: 0
-      lactose: 0.483
+      lactose: 0
     perServing:
       fructan_g: 0.003
       gos_g: 0.014
       excessFructose_g: 0
-      lactose_g: 0.483
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.5
+      total_g: 0.017
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

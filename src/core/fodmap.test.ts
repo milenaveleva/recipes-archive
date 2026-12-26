@@ -38,8 +38,11 @@ describe('computeFodmap', () => {
     // The food's own other groups, however small, rule it out; so does a second food.
     const withTrace = computeFodmap([line(10, { fructose_g: 3, sorbitol_g: 0.001 })], 1)!;
     expect(withTrace.ratios.fructose).toBeCloseTo(0.3 / CUTOFF.fructose);
-    const twoFoods = computeFodmap([line(10, { fructose_g: 3 }), line(100, { glucose_g: 0 })], 1)!;
+    const twoFoods = computeFodmap([line(10, { fructose_g: 3 }), line(100, { lactose_g: 0.01 })], 1)!;
     expect(twoFoods.ratios.fructose).toBeCloseTo(0.3 / CUTOFF.fructose);
+    // A line with no FODMAP at all (water, oil, ice) leaves the fruit the dish's only one.
+    const withWater = computeFodmap([line(10, { fructose_g: 3 }), line(200, {})], 1)!;
+    expect(withWater.ratios.fructose).toBeCloseTo(0.3 / CUTOFF.fructoseSole);
   });
 
   it('reads each polyol against 0.2 g and the two together against 0.4 g', () => {
@@ -191,6 +194,7 @@ describe('infused aromatics and line variants', () => {
     expect(fodmapKey(table, 8, '2 slices sourdough bread')).toBe('8:sourdough');
     expect(fodmapKey(table, 8, '2 slices low-FODMAP bread')).toBe('8');
     expect(fodmapKey(table, 9, 'low FODMAP stock')).toBe('9');
+    expect(fodmapKey({ ...table, '7:lactose-free': table['7'] }, 7, '250 ml lactose-free milk')).toBe('7:lactose-free');
   });
 
   it('carries infused and the variant through the stored frontmatter', async () => {
@@ -213,12 +217,27 @@ describe('src/data/fodmap.json variants and fresh cheeses', () => {
     const table = (await import('../data/fodmap.json')).default as Record<string, { v: number[]; q: string }>;
     const variants = Object.keys(table).filter((k) => k.includes(':'));
     expect(variants.length).toBeGreaterThan(0);
-    expect(variants.filter((k) => !table[k.split(':')[0]] || !/^\d+:(low-fodmap|sourdough)$/.test(k))).toEqual([]);
+    expect(variants.filter((k) => !table[k.split(':')[0]] || !/^\d+:(low-fodmap|sourdough|lactose-free)$/.test(k))).toEqual([]);
+    // A lactose-free dairy line counts no lactose.
+    expect(table['171304:lactose-free']?.v[4]).toBe(0);
     // A variant never carries more oligosaccharides than its record.
     expect(variants.filter((k) => table[k].v[0] > table[k.split(':')[0]].v[0] + 1e-9)).toEqual([]);
     // Fresh mozzarella, burrata, whole-milk ricotta (Facioni 2021, Natrella 2023, Paskaš 2019).
     expect(table['83120360'].v[4]).toBeGreaterThanOrEqual(0.354);
     expect(table['9000128'].v[4]).toBeGreaterThanOrEqual(1.48);
     expect(table['170851'].v[4]).toBeGreaterThanOrEqual(4.29);
+    // A fresh bulb keeps its fructans whatever its line says; only seasonings and powders have the replacer variant.
+    for (const id of ['169230', '169246', '170000']) expect(table[`${id}:low-fodmap`]).toBeUndefined();
+  });
+});
+
+describe('estimatedShare', () => {
+  it('is the share of the leading channel resting on single-source or estimated values', () => {
+    const measured = line(100, { fructan_g: 0.3 }, { quality: 'mmmmmmm' });
+    const guessed = line(100, { fructan_g: 0.1 }, { quality: 'emmmmmm' });
+    const lactose = line(100, { lactose_g: 0.5 }, { quality: 'mmmmemm' });
+    expect(computeFodmap([measured, guessed, lactose], 1)!.estimatedShare).toBeCloseTo(0.25);
+    expect(computeFodmap([lactose], 1)!.estimatedShare).toBe(1);
+    expect(computeFodmap([line(100, { fructan_g: 0.3 })], 1)!.estimatedShare).toBe(0);
   });
 });

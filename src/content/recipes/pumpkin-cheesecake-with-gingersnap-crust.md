@@ -35,11 +35,11 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 908 g cream cheese, at room temperature
+  - raw: 908 g lactose-free cream cheese, at room temperature
     group: Cheesecake
     quantity: 908
     unit: g
-    item: cream cheese
+    item: lactose-free cream cheese
     note: at room temperature
     grams: 908
     fdcId: 173418
@@ -177,7 +177,7 @@ nutrition:
       sodium: 3
     coverage: 0.76
     energySources:
-      - name: "cream cheese"
+      - name: "lactose-free cream cheese"
         pct: 57
       - name: "gingersnap cookies"
         pct: 15
@@ -195,23 +195,24 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.821
+    load: 1.345
+    estimatedShare: 1
     ratios:
       oligos: 0.407
       fructose: 0.003
       polyols: 1.345
-      lactose: 1.821
+      lactose: 0.023
     perServing:
       fructan_g: 0.066
       gos_g: 0.04
       excessFructose_g: 0
-      lactose_g: 1.821
+      lactose_g: 0.023
       sorbitol_g: 0
       mannitol_g: 0.269
-      total_g: 2.196
+      total_g: 0.398
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

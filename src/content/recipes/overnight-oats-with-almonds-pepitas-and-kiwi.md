@@ -85,10 +85,10 @@ ingredients:
     fdcId: 168153
     matchConfidence: medium
     cooking: raw
-  - raw: 40 g plain yoghurt
+  - raw: 40 g lactose-free plain yoghurt
     quantity: 40
     unit: g
-    item: plain yoghurt
+    item: lactose-free plain yoghurt
     grams: 40
     fdcId: 81013025
     matchConfidence: high
@@ -177,19 +177,20 @@ nutrition:
     band: moderate
     lowFodmap: false
     load: 1.834
+    estimatedShare: 0.235
     ratios:
       oligos: 1.834
       fructose: 1.227
       polyols: 0.001
-      lactose: 0.591
+      lactose: 0
     perServing:
       fructan_g: 0.29
       gos_g: 0.26
       excessFructose_g: 0.184
-      lactose_g: 0.591
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.325
+      total_g: 0.734
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

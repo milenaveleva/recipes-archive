@@ -15,10 +15,10 @@ course: Sauce
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 245 g plain yogurt
+  - raw: 245 g lactose-free plain yogurt
     quantity: 245
     unit: g
-    item: plain yogurt
+    item: lactose-free plain yogurt
     grams: 245
     fdcId: 81013025
     matchConfidence: high
@@ -113,7 +113,7 @@ nutrition:
       sodium: 12
     coverage: 1
     energySources:
-      - name: "plain yogurt"
+      - name: "lactose-free plain yogurt"
         pct: 81
       - name: "plus 1 tsp Dijon mustard"
         pct: 14
@@ -125,23 +125,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.905
+    load: 0.244
+    estimatedShare: 0.976
     ratios:
       oligos: 0.244
       fructose: 0.055
       polyols: 0
-      lactose: 0.905
+      lactose: 0
     perServing:
       fructan_g: 0.048
       gos_g: 0.001
       excessFructose_g: 0.008
-      lactose_g: 0.905
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.962
+      total_g: 0.057
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

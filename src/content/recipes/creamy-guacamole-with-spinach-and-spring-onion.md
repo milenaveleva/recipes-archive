@@ -15,10 +15,10 @@ course: Sauce
 lists:
   - Monash FODMAP
 ingredients:
-  - raw: 50 g reduced-fat cream cheese
+  - raw: 50 g lactose-free reduced-fat cream cheese
     quantity: 50
     unit: g
-    item: reduced-fat cream cheese
+    item: lactose-free reduced-fat cream cheese
     grams: 50
     fdcId: 169079
     matchConfidence: high
@@ -158,7 +158,7 @@ nutrition:
     energySources:
       - name: "avocado"
         pct: 67
-      - name: "reduced-fat cream cheese"
+      - name: "lactose-free reduced-fat cream cheese"
         pct: 15
       - name: "garlic-infused olive oil"
         pct: 12
@@ -177,19 +177,20 @@ nutrition:
     band: low
     lowFodmap: true
     load: 0.197
+    estimatedShare: 0.039
     ratios:
       oligos: 0.064
       fructose: 0.191
       polyols: 0.006
-      lactose: 0.137
+      lactose: 0
     perServing:
       fructan_g: 0.011
       gos_g: 0.002
       excessFructose_g: 0.029
-      lactose_g: 0.137
+      lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.18
+      total_g: 0.043
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

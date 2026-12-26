@@ -45,10 +45,10 @@ ingredients:
     fdcId: 9000101
     matchConfidence: high
     cooking: raw
-  - raw: 60 g plain yoghurt
+  - raw: 60 g lactose-free plain yoghurt
     quantity: 60
     unit: g
-    item: plain yoghurt
+    item: lactose-free plain yoghurt
     grams: 60
     fdcId: 81013025
     matchConfidence: high
@@ -117,7 +117,7 @@ nutrition:
         pct: 52
       - name: "banana"
         pct: 24
-      - name: "plain yoghurt"
+      - name: "lactose-free plain yoghurt"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -146,19 +146,20 @@ nutrition:
     band: high
     lowFodmap: false
     load: 2.628
+    estimatedShare: 0.419
     ratios:
       oligos: 2.628
       fructose: 0
       polyols: 0
-      lactose: 1.773
+      lactose: 0
     perServing:
       fructan_g: 0.567
       gos_g: 0.051
       excessFructose_g: 0
-      lactose_g: 1.773
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.392
+      total_g: 0.619
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

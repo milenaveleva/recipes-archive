@@ -665,6 +665,14 @@ describe('validateRows (the /add live validation gate)', () => {
     const r = validateRows(rows, { title: '', servings: 4, course: 'Main Course', sourceKcalPerServing: null }, resolved, fake);
     expect(r.errors.map((e) => e.code)).toContain('KCAL_PER_SERVING');
   });
+
+  it('judges a low-FODMAP source as normalizeRows does, so the sugar it keeps is not flagged', () => {
+    const f = { title: 'Brown sugar cookies', servings: 4, course: 'Dessert', sourceKcalPerServing: null, sourceName: 'FODMAP Everyday', sourceUrl: 'https://www.fodmapeveryday.com/recipes/cookies/' };
+    const rows = normalizeRows(linesToRows('100 g brown sugar\n200 g oat flour'), { ...EMPTY_FORM, ...f }).rows;
+    const resolved = rowsToResolved(rows);
+    const r = validateRows(rows, f, resolved, computeNutrition(rows, 4, resolved));
+    expect(r.errors.filter((e) => e.code === 'FORBIDDEN_INGREDIENT')).toEqual([]);
+  });
 });
 
 describe('normalizeRows (house-rule auto-fixes on /add import, paste and manual entry)', () => {

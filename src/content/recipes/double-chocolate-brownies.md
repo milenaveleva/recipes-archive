@@ -84,10 +84,10 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 67 g plain Greek yoghurt
+  - raw: 67 g lactose-free plain Greek yoghurt
     quantity: 67
     unit: g
-    item: plain Greek yoghurt
+    item: lactose-free plain Greek yoghurt
     grams: 67
     fdcId: 171304
     matchConfidence: high
@@ -171,20 +171,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.146
+    load: 0.121
+    estimatedShare: 0
     ratios:
       oligos: 0.121
       fructose: 0
       polyols: 0
-      lactose: 0.146
+      lactose: 0
     perServing:
       fructan_g: 0.017
       gos_g: 0.019
       excessFructose_g: 0
-      lactose_g: 0.146
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.182
+      total_g: 0.036
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

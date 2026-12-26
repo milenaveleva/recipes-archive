@@ -133,11 +133,11 @@ ingredients:
     matchConfidence: medium
     cooking: baked
     proxyOk: true
-  - raw: 240 ml buttermilk
+  - raw: 240 ml lactose-free buttermilk
     group: Cake
     quantity: 240
     unit: ml
-    item: buttermilk
+    item: lactose-free buttermilk
     grams: 248.5
     milliliters: 240
     fdcId: 170874
@@ -261,23 +261,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.832
+    load: 0.177
+    estimatedShare: 0.73
     ratios:
       oligos: 0.177
       fructose: 0.003
       polyols: 0
-      lactose: 0.832
+      lactose: 0
     perServing:
       fructan_g: 0.032
       gos_g: 0.021
       excessFructose_g: 0
-      lactose_g: 0.832
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.886
+      total_g: 0.053
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

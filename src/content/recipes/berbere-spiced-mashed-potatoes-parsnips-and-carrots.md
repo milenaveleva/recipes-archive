@@ -43,10 +43,10 @@ ingredients:
     fdcId: 170029
     matchConfidence: high
     cooking: boiled
-  - raw: 123 g plain whole-milk yogurt
+  - raw: 123 g lactose-free plain whole-milk yogurt
     quantity: 123
     unit: g
-    item: plain whole-milk yogurt
+    item: lactose-free plain whole-milk yogurt
     grams: 123
     fdcId: 81013025
     matchConfidence: high
@@ -192,19 +192,20 @@ nutrition:
     band: low
     lowFodmap: true
     load: 0.772
+    estimatedShare: 0.506
     ratios:
       oligos: 0.772
       fructose: 0.009
       polyols: 0.3
-      lactose: 0.363
+      lactose: 0
     perServing:
       fructan_g: 0.148
       gos_g: 0.006
       excessFructose_g: 0.001
-      lactose_g: 0.363
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.06
-      total_g: 0.58
+      total_g: 0.216
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

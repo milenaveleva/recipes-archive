@@ -104,11 +104,11 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: baked
-  - raw: 225 g cream cheese
+  - raw: 225 g lactose-free cream cheese
     group: Dip
     quantity: 225
     unit: g
-    item: cream cheese
+    item: lactose-free cream cheese
     grams: 225
     fdcId: 173418
     matchConfidence: high
@@ -206,7 +206,7 @@ nutrition:
     energySources:
       - name: "round whole-wheat sourdough loaf"
         pct: 37
-      - name: "cream cheese"
+      - name: "lactose-free cream cheese"
         pct: 26
       - name: "garlic-infused olive oil"
         pct: 12
@@ -226,19 +226,20 @@ nutrition:
     band: high
     lowFodmap: false
     load: 3.472
+    estimatedShare: 0.749
     ratios:
       oligos: 3.472
       fructose: 0.046
       polyols: 0
-      lactose: 0.412
+      lactose: 0.125
     perServing:
       fructan_g: 0.536
       gos_g: 0.179
       excessFructose_g: 0.007
-      lactose_g: 0.412
+      lactose_g: 0.125
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.134
+      total_g: 0.848
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

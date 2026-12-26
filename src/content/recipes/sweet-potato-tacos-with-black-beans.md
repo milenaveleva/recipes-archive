@@ -97,11 +97,11 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 170 g plain yogurt
+  - raw: 170 g lactose-free plain yogurt
     group: Avocado Lime Crema
     quantity: 170
     unit: g
-    item: plain yogurt
+    item: lactose-free plain yogurt
     grams: 170
     fdcId: 81013025
     matchConfidence: high
@@ -293,23 +293,24 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.256
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.962
+    estimatedShare: 0.064
     ratios:
       oligos: 0.962
       fructose: 0.401
       polyols: 0.154
-      lactose: 1.256
+      lactose: 0
     perServing:
       fructan_g: 0.161
       gos_g: 0.081
       excessFructose_g: 0.06
-      lactose_g: 1.256
+      lactose_g: 0
       sorbitol_g: 0.031
       mannitol_g: 0
-      total_g: 1.589
+      total_g: 0.333
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

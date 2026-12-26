@@ -65,10 +65,10 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 188 g plain yoghurt
+  - raw: 188 g lactose-free plain yoghurt
     quantity: 188
     unit: g
-    item: plain yoghurt
+    item: lactose-free plain yoghurt
     grams: 188
     fdcId: 81013025
     matchConfidence: high
@@ -186,20 +186,21 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.631
+    load: 0.636
+    estimatedShare: 0.934
     ratios:
-      oligos: 0.631
+      oligos: 0.636
       fructose: 0.047
       polyols: 0.469
-      lactose: 0.463
+      lactose: 0
     perServing:
-      fructan_g: 0.15
+      fructan_g: 0.151
       gos_g: 0.033
       excessFructose_g: 0.007
-      lactose_g: 0.463
+      lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0.094
-      total_g: 0.753
+      total_g: 0.292
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -103,10 +103,10 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 210 g cottage cheese
+  - raw: 210 g lactose-free cottage cheese
     quantity: 210
     unit: g
-    item: cottage cheese
+    item: lactose-free cottage cheese
     grams: 210
     fdcId: 172179
     matchConfidence: high
@@ -209,19 +209,20 @@ nutrition:
     band: low
     lowFodmap: true
     load: 0.869
+    estimatedShare: 0.542
     ratios:
       oligos: 0.869
       fructose: 0.852
       polyols: 0
-      lactose: 0.707
+      lactose: 0.006
     perServing:
       fructan_g: 0.186
       gos_g: 0.072
       excessFructose_g: 0.128
-      lactose_g: 0.707
+      lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.093
+      total_g: 0.392
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

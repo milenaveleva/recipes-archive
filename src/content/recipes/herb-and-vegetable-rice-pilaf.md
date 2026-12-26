@@ -132,10 +132,10 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 120 g Greek yoghurt
+  - raw: 120 g lactose-free Greek yoghurt
     quantity: 120
     unit: g
-    item: Greek yoghurt
+    item: lactose-free Greek yoghurt
     grams: 120
     fdcId: 171304
     matchConfidence: medium
@@ -219,19 +219,20 @@ nutrition:
     band: high
     lowFodmap: false
     load: 3.075
+    estimatedShare: 0.857
     ratios:
       oligos: 3.075
       fructose: 1.04
       polyols: 0.265
-      lactose: 0.782
+      lactose: 0
     perServing:
       fructan_g: 0.569
       gos_g: 0.063
       excessFructose_g: 0.156
-      lactose_g: 0.782
+      lactose_g: 0
       sorbitol_g: 0.053
       mannitol_g: 0
-      total_g: 1.623
+      total_g: 0.841
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

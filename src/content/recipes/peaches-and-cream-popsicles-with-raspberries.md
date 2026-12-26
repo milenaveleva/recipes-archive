@@ -25,10 +25,10 @@ ingredients:
     matchConfidence: high
     cooking: raw
     prep: blended
-  - raw: 245 g thick plain yogurt
+  - raw: 245 g lactose-free thick plain yogurt
     quantity: 245
     unit: g
-    item: thick plain yogurt
+    item: lactose-free thick plain yogurt
     grams: 245
     fdcId: 171304
     matchConfidence: medium
@@ -113,7 +113,7 @@ nutrition:
       sodium: 0.8
     coverage: 1
     energySources:
-      - name: "thick plain yogurt"
+      - name: "lactose-free thick plain yogurt"
         pct: 52
       - name: "yellow peaches"
         pct: 20
@@ -133,19 +133,20 @@ nutrition:
     band: moderate
     lowFodmap: false
     load: 1.983
+    estimatedShare: 0
     ratios:
       oligos: 0.552
       fructose: 1.533
       polyols: 0.45
-      lactose: 0.799
+      lactose: 0
     perServing:
       fructan_g: 0.11
       gos_g: 0
       excessFructose_g: 0.23
-      lactose_g: 0.799
+      lactose_g: 0
       sorbitol_g: 0.09
       mannitol_g: 0.046
-      total_g: 1.276
+      total_g: 0.477
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

@@ -92,11 +92,11 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 55 g cream cheese
+  - raw: 55 g lactose-free cream cheese
     group: Peppermint Filling
     quantity: 55
     unit: g
-    item: cream cheese
+    item: lactose-free cream cheese
     grams: 55
     fdcId: 173418
     matchConfidence: high
@@ -215,20 +215,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.078
+    load: 0.044
+    estimatedShare: 0.861
     ratios:
       oligos: 0.044
       fructose: 0
       polyols: 0
-      lactose: 0.078
+      lactose: 0
     perServing:
       fructan_g: 0.008
       gos_g: 0.005
       excessFructose_g: 0
-      lactose_g: 0.078
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.092
+      total_g: 0.013
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

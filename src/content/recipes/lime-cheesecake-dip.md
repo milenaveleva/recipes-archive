@@ -15,10 +15,10 @@ course: Sauce
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 225 g cream cheese
+  - raw: 225 g lactose-free cream cheese
     quantity: 225
     unit: g
-    item: cream cheese
+    item: lactose-free cream cheese
     grams: 225
     fdcId: 173418
     matchConfidence: high
@@ -122,7 +122,7 @@ nutrition:
       sodium: 2.8
     coverage: 1
     energySources:
-      - name: "cream cheese"
+      - name: "lactose-free cream cheese"
         pct: 64
       - name: "olive oil"
         pct: 15
@@ -138,23 +138,24 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.016
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.071
+    estimatedShare: 0
     ratios:
       oligos: 0.071
       fructose: 0.006
       polyols: 0
-      lactose: 1.016
+      lactose: 0.014
     perServing:
       fructan_g: 0.003
       gos_g: 0.017
       excessFructose_g: 0.001
-      lactose_g: 1.016
+      lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.037
+      total_g: 0.035
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

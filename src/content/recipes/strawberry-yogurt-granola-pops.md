@@ -45,10 +45,10 @@ ingredients:
     matchConfidence: high
     cooking: raw
     prep: blended
-  - raw: 245 g plain yogurt
+  - raw: 245 g lactose-free plain yogurt
     quantity: 245
     unit: g
-    item: plain yogurt
+    item: lactose-free plain yogurt
     grams: 245
     fdcId: 81013025
     matchConfidence: high
@@ -117,7 +117,7 @@ nutrition:
         pct: 34
       - name: "granola"
         pct: 31
-      - name: "plain yogurt"
+      - name: "lactose-free plain yogurt"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -137,19 +137,20 @@ nutrition:
     band: high
     lowFodmap: false
     load: 3.417
+    estimatedShare: 0
     ratios:
       oligos: 0.121
       fructose: 3.417
       polyols: 0
-      lactose: 1.81
+      lactose: 0
     perServing:
       fructan_g: 0.019
       gos_g: 0.017
       excessFructose_g: 0.513
-      lactose_g: 1.81
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.359
+      total_g: 0.549
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

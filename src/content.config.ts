@@ -224,6 +224,8 @@ const nutrition = z.object({
       band: z.enum(['low', 'moderate', 'high']),
       lowFodmap: z.boolean(),
       load: z.number(),
+      /** Share of the leading channel's grams resting on a single-source or estimated food value. */
+      estimatedShare: z.number().min(0).max(1),
       ratios: z.object({ oligos: z.number(), fructose: z.number(), polyols: z.number(), lactose: z.number() }),
       perServing: z.object({
         fructan_g: z.number(),

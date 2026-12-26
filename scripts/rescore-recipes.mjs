@@ -168,6 +168,7 @@ function serializeNutrition(macro, scores, computedAt, sources, nutriInputs = {}
     kv(4, 'band', f.band);
     kv(4, 'lowFodmap', f.lowFodmap);
     kv(4, 'load', f.load);
+    kv(4, 'estimatedShare', f.estimatedShare);
     L.push('    ratios:');
     for (const [k, v] of Object.entries(f.ratios)) kv(6, k, v);
     L.push('    perServing:');

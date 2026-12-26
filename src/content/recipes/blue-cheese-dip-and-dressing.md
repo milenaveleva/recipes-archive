@@ -23,10 +23,10 @@ ingredients:
     fdcId: 82019693
     matchConfidence: medium
     cooking: raw
-  - raw: 80 g plain yogurt
+  - raw: 80 g lactose-free plain yogurt
     quantity: 80
     unit: g
-    item: plain yogurt
+    item: lactose-free plain yogurt
     grams: 80
     fdcId: 81013025
     matchConfidence: high
@@ -109,7 +109,7 @@ nutrition:
     energySources:
       - name: "blue cheese"
         pct: 79
-      - name: "plain yogurt"
+      - name: "lactose-free plain yogurt"
         pct: 8
       - name: "Greek yogurt"
         pct: 7
@@ -126,23 +126,24 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.658
+    load: 0.264
+    estimatedShare: 0
     ratios:
       oligos: 0.121
       fructose: 0.038
       polyols: 0
-      lactose: 0.658
+      lactose: 0.264
     perServing:
       fructan_g: 0.004
       gos_g: 0.032
       excessFructose_g: 0.006
-      lactose_g: 0.658
+      lactose_g: 0.264
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.699
+      total_g: 0.305
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

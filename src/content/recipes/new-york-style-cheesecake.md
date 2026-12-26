@@ -36,11 +36,11 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 908 g cream cheese, at room temperature
+  - raw: 908 g lactose-free cream cheese, at room temperature
     group: Filling
     quantity: 908
     unit: g
-    item: cream cheese
+    item: lactose-free cream cheese
     note: at room temperature
     grams: 908
     fdcId: 173418
@@ -196,7 +196,7 @@ nutrition:
       sodium: 3.5
     coverage: 1
     energySources:
-      - name: "cream cheese"
+      - name: "lactose-free cream cheese"
         pct: 54
       - name: "graham crackers"
         pct: 13
@@ -216,23 +216,24 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.365
+    load: 1.138
+    estimatedShare: 0
     ratios:
       oligos: 0.247
       fructose: 1.138
       polyols: 0
-      lactose: 1.365
+      lactose: 0.017
     perServing:
       fructan_g: 0.031
       gos_g: 0.043
       excessFructose_g: 0.171
-      lactose_g: 1.365
+      lactose_g: 0.017
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.61
+      total_g: 0.262
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

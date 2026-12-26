@@ -110,11 +110,11 @@ ingredients:
     fdcId: 93000498
     matchConfidence: high
     cooking: baked
-  - raw: 681 g cream cheese, at room temperature
+  - raw: 681 g lactose-free cream cheese, at room temperature
     group: Cheesecake Filling
     quantity: 681
     unit: g
-    item: cream cheese
+    item: lactose-free cream cheese
     note: at room temperature
     grams: 681
     fdcId: 173418
@@ -200,7 +200,7 @@ nutrition:
       sodium: 1.9
     coverage: 0.82
     energySources:
-      - name: "cream cheese"
+      - name: "lactose-free cream cheese"
         pct: 36
       - name: "semisweet chocolate"
         pct: 24
@@ -219,23 +219,24 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.028
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.125
+    estimatedShare: 0.284
     ratios:
       oligos: 0.125
       fructose: 0
       polyols: 0
-      lactose: 1.028
+      lactose: 0.017
     perServing:
       fructan_g: 0.012
       gos_g: 0.026
       excessFructose_g: 0
-      lactose_g: 1.028
+      lactose_g: 0.017
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.066
+      total_g: 0.055
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
