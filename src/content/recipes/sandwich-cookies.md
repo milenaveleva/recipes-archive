@@ -106,6 +106,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 228
@@ -127,8 +128,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 56
   nutriScore:
-    grade: D
-    points: 13
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.78

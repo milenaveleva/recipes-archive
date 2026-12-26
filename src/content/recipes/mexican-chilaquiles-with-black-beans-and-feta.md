@@ -87,6 +87,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 100 g feta
     group: To serve and fresh toppings
     quantity: 100

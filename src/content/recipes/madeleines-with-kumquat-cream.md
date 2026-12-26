@@ -130,6 +130,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 30 g cornstarch
     group: Kumquat cream
     quantity: 30
@@ -139,6 +140,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 38 g honey
     group: Kumquat cream
     quantity: 38
@@ -218,7 +220,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: D
-    points: 13
+    points: 12
     category: general
     version: "2023"
     coverage: 1

@@ -116,6 +116,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 500 ml water
     quantity: 500
     unit: ml
@@ -125,7 +126,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 198
@@ -148,7 +150,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

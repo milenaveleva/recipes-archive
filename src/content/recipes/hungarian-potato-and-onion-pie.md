@@ -53,6 +53,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 800 g floury potatoes
     group: Filling
     quantity: 800

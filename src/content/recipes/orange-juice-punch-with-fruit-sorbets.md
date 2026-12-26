@@ -33,6 +33,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 660 g frozen mango, diced
     group: Mango sorbet
     quantity: 660
@@ -128,6 +129,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 7.5 ml lemon juice
     group: Raspberry sorbet
     quantity: 7.5

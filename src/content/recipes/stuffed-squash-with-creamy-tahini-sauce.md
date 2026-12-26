@@ -63,6 +63,7 @@ ingredients:
     fdcId: 170685
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 10 ml red wine vinegar
     group: Ingredients
     quantity: 10

@@ -95,6 +95,7 @@ ingredients:
     excludeFromNutrition: true
     cooking: fried
     proxyOk: true
+    liquid: kept
   - raw: 1 lemon, cut into wedges
     group: Calamari
     quantity: 1

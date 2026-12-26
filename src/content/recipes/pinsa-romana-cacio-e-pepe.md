@@ -43,6 +43,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 5 g instant dried yeast
     group: Dough
     quantity: 5
@@ -112,7 +113,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 13
+    points: 11
     category: general
     version: "2023"
     coverage: 1

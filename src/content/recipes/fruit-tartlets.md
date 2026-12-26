@@ -86,6 +86,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp honey
     group: For the vanilla pudding
     quantity: 1

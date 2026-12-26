@@ -34,6 +34,7 @@ ingredients:
     fdcId: 86001724
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 200 ml water
     quantity: 200
     unit: ml
@@ -44,6 +45,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 125 g baby spinach
     quantity: 125
     unit: g

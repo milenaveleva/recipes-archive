@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 300 g mushrooms
     quantity: 300
     unit: g

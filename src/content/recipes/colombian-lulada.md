@@ -54,6 +54,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 100 g ice
     quantity: 100
     unit: g
@@ -62,6 +63,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 145
@@ -83,11 +85,10 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 73
   nutriScore:
-    grade: C
-    points: 6
+    withheld: true
     category: beverage
     version: "2023"
-    coverage: 0.68
+    coverage: 0.21
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory

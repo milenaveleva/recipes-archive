@@ -54,6 +54,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 250 g waxy potatoes
     group: Topping and seasoning
     quantity: 250
@@ -142,8 +143,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1

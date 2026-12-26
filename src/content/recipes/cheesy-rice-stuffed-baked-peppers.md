@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 4 Hungarian wax peppers
     group: Main ingredients
     quantity: 4
@@ -138,8 +139,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 77
   nutriScore:
-    grade: B
-    points: 2
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.68

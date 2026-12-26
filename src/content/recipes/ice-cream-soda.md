@@ -53,6 +53,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 198 g vanilla ice cream
     quantity: 198
     unit: g

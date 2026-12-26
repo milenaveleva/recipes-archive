@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 500 g potatoes
     group: Ingredients
     quantity: 500

@@ -53,6 +53,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tbsp sesame seeds
     quantity: 1
     unit: tbsp
@@ -84,7 +85,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1

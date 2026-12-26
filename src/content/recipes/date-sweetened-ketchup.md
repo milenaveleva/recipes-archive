@@ -68,7 +68,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 1/4 tsp ground coriander
     quantity: 0.25
     unit: tsp
@@ -114,7 +115,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 72
@@ -137,7 +139,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 8
+    points: 6
     category: general
     version: "2023"
     coverage: 1

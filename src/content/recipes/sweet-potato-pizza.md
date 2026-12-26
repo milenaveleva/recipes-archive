@@ -96,6 +96,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: black pepper, to taste
     group: Tomato sauce
     item: black pepper

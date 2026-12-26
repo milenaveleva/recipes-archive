@@ -79,6 +79,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 sprigs flat-leaf parsley, fresh
     quantity: 4
     unit: sprigs
@@ -113,6 +114,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 8 slices whole-wheat baguette
     quantity: 8
     item: slices whole-wheat baguette

@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169697
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 500 ml oat milk, unsweetened
     group: Base and vegetables
     quantity: 500
@@ -45,6 +46,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 ml water
     quantity: 250
     unit: ml
@@ -55,6 +57,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Base and vegetables
     quantity: 400
@@ -64,6 +67,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g mozzarella
     group: Base and vegetables
     quantity: 200
@@ -100,6 +104,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 1/2 tbsp extra virgin olive oil
     group: Pantry and spices
     quantity: 3.5

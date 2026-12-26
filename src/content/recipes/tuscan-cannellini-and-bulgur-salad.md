@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 ml vegetable stock
     group: Salad
     quantity: 500
@@ -45,6 +46,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 100 g sun-dried tomatoes
     group: Salad
     quantity: 100

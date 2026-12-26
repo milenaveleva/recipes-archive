@@ -20,6 +20,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 85 g white beans, dry
     quantity: 85
     unit: g
@@ -29,6 +30,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 180 g canned sweetcorn, drained
     quantity: 180
     unit: g
@@ -183,6 +185,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 327
@@ -204,8 +207,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 74
   nutriScore:
-    grade: A
-    points: -4
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.77

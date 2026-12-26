@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 40 ml sunflower oil
     group: Ingredients
     quantity: 40

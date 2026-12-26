@@ -60,6 +60,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 270 g chickpea flour
     quantity: 270
     unit: g
@@ -108,7 +109,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -6
+    points: -2
     category: general
     version: "2023"
     coverage: 1

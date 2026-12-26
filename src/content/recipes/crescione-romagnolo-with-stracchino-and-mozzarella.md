@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Dough
     quantity: 2
@@ -115,8 +116,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: A
-    points: 0
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.76

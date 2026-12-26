@@ -27,6 +27,7 @@ ingredients:
     fdcId: 94704962
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 500 ml water
     group: Millet base
     quantity: 500
@@ -38,6 +39,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 pears
     group: Roasted pears and toppings
     quantity: 2
@@ -132,8 +134,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1

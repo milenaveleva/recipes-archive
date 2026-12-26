@@ -69,6 +69,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 16 g spring onion greens, sliced
     quantity: 16
     unit: g

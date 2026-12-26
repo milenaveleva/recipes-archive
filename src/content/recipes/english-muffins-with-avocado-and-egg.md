@@ -92,6 +92,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 1 egg
     group: To serve
     quantity: 1

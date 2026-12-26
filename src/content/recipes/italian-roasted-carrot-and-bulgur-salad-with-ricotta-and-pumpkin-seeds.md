@@ -34,6 +34,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g rocket
     group: Salad base
     quantity: 100

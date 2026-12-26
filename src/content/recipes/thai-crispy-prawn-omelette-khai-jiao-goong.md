@@ -102,6 +102,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 cucumber
     group: To serve
     quantity: 1

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 shallots
     group: Ingredients
     quantity: 4
@@ -102,6 +103,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 400 ml coconut cream
     group: Ingredients
     quantity: 400
@@ -112,6 +114,7 @@ ingredients:
     fdcId: 170580
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g coriander, fresh
     group: Ingredients
     quantity: 15
@@ -229,15 +232,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.543
+    load: 27.875
     ratios:
-      oligos: 24.605
+      oligos: 25.937
       fructose: 3.851
       polyols: 0.014
       lactose: 0.012
     perServing:
-      fructan_g: 4.49
-      gos_g: 1.103
+      fructan_g: 4.634
+      gos_g: 1.359
       excessFructose_g: 0.578
       lactose_g: 0.012
       sorbitol_g: 0.003

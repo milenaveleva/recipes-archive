@@ -23,6 +23,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 70 g mushrooms, chopped (optional)
     quantity: 70
     unit: g
@@ -32,6 +33,7 @@ ingredients:
     fdcId: 169251
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 130 g carrots, chopped
     quantity: 130
     unit: g
@@ -41,6 +43,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 675 g potatoes, roughly chopped
     quantity: 675
     unit: g
@@ -50,6 +53,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2½ cups vegetable broth
     quantity: 2.5
     unit: cups
@@ -60,6 +64,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 270 g cabbage, roughly chopped
     quantity: 270
     unit: g
@@ -69,6 +74,7 @@ ingredients:
     fdcId: 169975
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 g dill, fresh, roughly chopped
     quantity: 4
     unit: g

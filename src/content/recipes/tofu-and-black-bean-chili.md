@@ -135,6 +135,7 @@ ingredients:
     fdcId: 333281
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 120 ml canned tomato sauce
     group: For the chili
     quantity: 120
@@ -145,6 +146,7 @@ ingredients:
     fdcId: 169074
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried oregano
     group: For the chili
     quantity: 1
@@ -155,6 +157,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 66 g black beans, dry
     group: For the chili
     quantity: 66
@@ -165,6 +168,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 120 ml vegetable broth
     group: For the chili
     quantity: 120
@@ -175,6 +179,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lime juice
     group: For the chili
     quantity: 15
@@ -223,8 +228,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: -3
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.69
@@ -282,15 +286,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.04
+    load: 20.612
     ratios:
-      oligos: 19.326
+      oligos: 19.898
       fructose: 1.279
       polyols: 0.148
       lactose: 0
     perServing:
-      fructan_g: 3.488
-      gos_g: 0.652
+      fructan_g: 3.579
+      gos_g: 0.734
       excessFructose_g: 0.192
       lactose_g: 0
       sorbitol_g: 0.03

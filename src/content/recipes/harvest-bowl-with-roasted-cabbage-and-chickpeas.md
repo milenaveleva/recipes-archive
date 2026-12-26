@@ -37,6 +37,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 445 g red cabbage, chopped
     group: For the Harvest Bowl
     quantity: 445

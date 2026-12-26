@@ -51,6 +51,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 40 g honey
     group: Pudding layer
     quantity: 40

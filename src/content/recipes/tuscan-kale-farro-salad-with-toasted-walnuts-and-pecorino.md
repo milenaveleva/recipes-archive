@@ -25,6 +25,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g curly kale
     group: Salad base
     quantity: 150

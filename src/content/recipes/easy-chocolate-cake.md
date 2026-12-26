@@ -59,6 +59,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 165 ml canola oil
     quantity: 165
     unit: ml
@@ -108,7 +109,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: D
-    points: 16
+    points: 11
     category: general
     version: "2023"
     coverage: 1

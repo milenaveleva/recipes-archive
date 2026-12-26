@@ -51,6 +51,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 120 g honey
     quantity: 120
     unit: g
@@ -208,7 +209,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1

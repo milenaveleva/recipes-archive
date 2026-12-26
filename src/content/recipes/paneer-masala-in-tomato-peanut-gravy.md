@@ -149,7 +149,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 5 g coriander, fresh, chopped
     quantity: 5
     unit: g
@@ -180,8 +181,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1

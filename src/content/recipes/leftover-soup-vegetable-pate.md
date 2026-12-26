@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g parsley root
     group: Vegetable spread
     quantity: 150
@@ -34,6 +35,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 100 g celeriac
     group: Vegetable spread
     quantity: 100
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170400
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 eggs, hard-boiled
     group: Vegetable spread
     quantity: 2
@@ -52,6 +55,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp extra virgin olive oil
     group: Vegetable spread
     quantity: 3

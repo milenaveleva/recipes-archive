@@ -87,6 +87,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 15 g cilantro, fresh, to serve
     quantity: 15
     unit: g

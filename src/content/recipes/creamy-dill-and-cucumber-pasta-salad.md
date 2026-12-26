@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 cucumbers
     group: Main ingredients
     quantity: 2

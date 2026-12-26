@@ -22,6 +22,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic
     quantity: 2
     unit: cloves
@@ -30,6 +31,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 g celery
     quantity: 50
     unit: g
@@ -38,6 +40,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 jalapeño
     quantity: 1
     item: jalapeño
@@ -45,6 +48,7 @@ ingredients:
     fdcId: 168576
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 g sweet potato
     quantity: 200
     unit: g
@@ -53,6 +57,7 @@ ingredients:
     fdcId: 168482
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
@@ -70,6 +75,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     quantity: 400
     unit: g
@@ -78,6 +84,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp chilli powder
     quantity: 2
     unit: tsp
@@ -87,6 +94,7 @@ ingredients:
     fdcId: 171319
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1.5 tbsp dried oregano
     quantity: 1.5
     unit: tbsp
@@ -96,6 +104,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp sweet paprika
     quantity: 2
     unit: tsp
@@ -105,6 +114,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 bay leaf
     quantity: 1
     item: bay leaf
@@ -112,6 +122,7 @@ ingredients:
     fdcId: 170917
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 250 g red bell pepper
     quantity: 250
     unit: g
@@ -120,6 +131,7 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 g green bell pepper
     quantity: 250
     unit: g
@@ -128,6 +140,7 @@ ingredients:
     fdcId: 2258588
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml water
     quantity: 800
     unit: ml
@@ -138,6 +151,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 10 g parsley or coriander, fresh
     quantity: 10
     unit: g
@@ -169,7 +183,7 @@ nutrition:
     measuredGiPct: 38
   nutriScore:
     grade: A
-    points: -4
+    points: -1
     category: general
     version: "2023"
     coverage: 0.82

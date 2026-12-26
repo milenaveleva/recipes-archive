@@ -26,6 +26,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 80 g steel-cut oats
     quantity: 80
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 2346397
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 16 g nutritional yeast
     quantity: 16
     unit: g
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 82011009
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1/2 tsp ground ginger
     quantity: 0.5
     unit: tsp
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 170926
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1/2 tsp garlic powder
     quantity: 0.5
     unit: tsp
@@ -60,6 +64,7 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1/4 tsp ground turmeric
     quantity: 0.25
     unit: tsp
@@ -69,6 +74,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp coconut aminos
     quantity: 2
     unit: tsp
@@ -78,6 +84,7 @@ ingredients:
     fdcId: 9000122
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp sriracha
     quantity: 1
     unit: tsp
@@ -96,6 +103,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 35 g shiitake mushrooms, sliced
     quantity: 35
     unit: g
@@ -105,6 +113,7 @@ ingredients:
     fdcId: 91007034
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 ml water
     quantity: 480
     unit: ml
@@ -115,6 +124,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -186,7 +196,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -7
+    points: -2
     category: general
     version: "2023"
     coverage: 0.83
@@ -240,15 +250,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.366
+    load: 7.097
     ratios:
-      oligos: 5.711
+      oligos: 6.442
       fructose: 1.148
       polyols: 0.162
       lactose: 0
     perServing:
-      fructan_g: 0.866
-      gos_g: 0.633
+      fructan_g: 0.945
+      gos_g: 0.773
       excessFructose_g: 0.172
       lactose_g: 0
       sorbitol_g: 0.004

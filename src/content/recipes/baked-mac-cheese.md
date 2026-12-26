@@ -42,6 +42,7 @@ ingredients:
     fdcId: 9000172
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 3 tbsp onion powder
     quantity: 3
     unit: tbsp

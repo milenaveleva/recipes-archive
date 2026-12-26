@@ -5,7 +5,8 @@
  * is never shipped). Three category sub-algorithms are supported, selected by
  * `category`:
  *
- *  - 'general'          — solid foods (the default; every recipe is a general food).
+ *  - 'general'          — foods that are neither drinks nor fats (most dishes, soups and
+ *                         sauces included).
  *  - 'beverage'         — drinks: stricter energy/sugar scales, a 4-point penalty
  *                         for non-nutritive sweeteners, a beverage-only protein
  *                         scale, and a grade table where plain water is the only A.
@@ -19,8 +20,10 @@
  * sweetener penalty for beverages. Positives are protein, fibre and the
  * %fruit/vegetables/legumes (FVL) share. Protein drops out of the positives once
  * the negative total reaches the category cap (general ≥ 11, except cheese; fats
- * ≥ 7; beverages have no cap); red meat may count at most 2 protein points. All
- * figures are estimates.
+ * ≥ 7; beverages have no cap); red meat may count at most 2 protein points. The FVL
+ * share is rounded to one decimal before it is banded (Nutri-Score CALC 2024). Which
+ * category and flags a dish takes is decided in nutriscoreDish.ts. All figures are
+ * estimates.
  */
 import { round } from './num';
 
@@ -120,9 +123,14 @@ function pointsForAtLeast(value: number, thresholds: number[]): number {
   return p;
 }
 
+/** The FVL share as banded: rounded to one decimal place (Nutri-Score CALC 2024). */
+export function fvlShare(pct: number): number {
+  return Number.isFinite(pct) ? Math.round(pct * 10) / 10 : 0;
+}
+
 /** General/fats FVL points: 0 (≤40%), 1 (>40%), 2 (>60%), 5 (>80%). No 3 or 4. */
-function fvlPoints(pct: number): number {
-  if (!Number.isFinite(pct)) return 0;
+function fvlPoints(raw: number): number {
+  const pct = fvlShare(raw);
   if (pct > 80) return 5;
   if (pct > 60) return 2;
   if (pct > 40) return 1;
@@ -130,8 +138,8 @@ function fvlPoints(pct: number): number {
 }
 
 /** Beverage FVL points: 0 (≤40%), 2 (>40%), 4 (>60%), 6 (>80%). */
-function fvlPointsBeverage(pct: number): number {
-  if (!Number.isFinite(pct)) return 0;
+function fvlPointsBeverage(raw: number): number {
+  const pct = fvlShare(raw);
   if (pct > 80) return 6;
   if (pct > 60) return 4;
   if (pct > 40) return 2;

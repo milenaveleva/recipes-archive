@@ -25,6 +25,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 3 red kapia peppers
     group: Salad base
     quantity: 3

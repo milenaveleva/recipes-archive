@@ -42,6 +42,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 6 celery sticks, to serve
     quantity: 6
     item: celery sticks
@@ -180,6 +181,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp arrowroot flour
     group: Hot sauce
     quantity: 1
@@ -222,7 +224,7 @@ nutrition:
     measuredGiPct: 19
   nutriScore:
     grade: A
-    points: -3
+    points: -1
     category: general
     version: "2023"
     coverage: 1

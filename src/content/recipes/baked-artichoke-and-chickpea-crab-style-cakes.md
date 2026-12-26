@@ -35,6 +35,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: ½ medium zucchini, coarsely grated
     quantity: 0.5
     unit: medium
@@ -108,8 +109,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 72
   nutriScore:
-    grade: A
-    points: 0
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.61

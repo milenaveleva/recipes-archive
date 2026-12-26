@@ -35,6 +35,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 165 g canned sweet corn, drained
     quantity: 165
     unit: g
@@ -152,8 +153,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 68
   nutriScore:
-    grade: A
-    points: -1
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.76

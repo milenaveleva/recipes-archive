@@ -99,6 +99,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 15 g parsley, fresh
     group: To serve
     quantity: 15
@@ -131,7 +132,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1

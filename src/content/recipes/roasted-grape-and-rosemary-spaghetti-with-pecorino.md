@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 350 g seedless red grapes
     group: Ingredients
     quantity: 350

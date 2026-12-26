@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 185 g brown rice, rinsed
     quantity: 185
     unit: g
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 223

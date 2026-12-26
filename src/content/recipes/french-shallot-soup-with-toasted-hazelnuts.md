@@ -26,6 +26,7 @@ ingredients:
     fdcId: 170499
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp extra virgin olive oil
     group: Ingredients
     quantity: 3
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 750 ml vegetable broth
     group: Ingredients
     quantity: 750
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: Ingredients
     quantity: 150
@@ -55,6 +58,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 g hazelnuts
     group: Ingredients
     quantity: 50
@@ -74,6 +78,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp thyme
     group: Spices
     quantity: 1
@@ -84,6 +89,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 320

@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 300 g cremini mushrooms
     group: Pasta and vegetables
     quantity: 300

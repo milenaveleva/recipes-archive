@@ -23,6 +23,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 125 g zucchini, shredded
     quantity: 125
     unit: g
@@ -123,6 +124,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 100 g tomato, sliced
     group: Topping ideas
     quantity: 100

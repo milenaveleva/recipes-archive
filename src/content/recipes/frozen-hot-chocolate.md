@@ -97,6 +97,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 120 ml plant-based cooking cream
     quantity: 120
     unit: ml
@@ -131,7 +132,7 @@ nutrition:
     points: 15
     category: beverage
     version: "2023"
-    coverage: 0.95
+    coverage: 0.92
   inflammation:
     score: 0.8
     band: mildly-pro-inflammatory

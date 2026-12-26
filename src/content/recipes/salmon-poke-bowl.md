@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 tsp honey
     group: Rice
     quantity: 2

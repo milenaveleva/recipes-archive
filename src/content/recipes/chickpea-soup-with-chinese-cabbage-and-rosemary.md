@@ -25,6 +25,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 300 g chickpeas, dry
     quantity: 300
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 150 g Chinese cabbage
     quantity: 150
     unit: g
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 169979
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g canned peeled tomatoes
     quantity: 150
     unit: g
@@ -50,6 +53,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g celery
     quantity: 100
     unit: g
@@ -58,6 +62,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g carrot
     quantity: 100
     unit: g
@@ -66,6 +71,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 60 g onion
     quantity: 60
     unit: g
@@ -119,6 +125,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -128,6 +135,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 538

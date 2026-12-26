@@ -100,6 +100,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 240 ml plant-based cooking cream
     group: Frosting
     quantity: 240

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 100 g baby spinach
     group: Salad base
     quantity: 100
@@ -130,7 +131,7 @@ nutrition:
     measuredGiPct: 70
   nutriScore:
     grade: A
-    points: -2
+    points: -5
     category: general
     version: "2023"
     coverage: 1

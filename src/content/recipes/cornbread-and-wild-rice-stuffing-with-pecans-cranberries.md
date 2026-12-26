@@ -113,6 +113,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 160 g wild rice
     group: Stuffing
     quantity: 160
@@ -122,6 +123,7 @@ ingredients:
     fdcId: 94263009
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 ml vegetable broth
     group: Stuffing
     quantity: 480
@@ -222,7 +224,7 @@ nutrition:
     measuredGiPct: 34
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1

@@ -35,6 +35,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 medium onion
     quantity: 1
     unit: medium
@@ -129,6 +130,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -218,15 +220,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.684
+    load: 12.837
     ratios:
-      oligos: 11.08
+      oligos: 11.232
       fructose: 1.908
       polyols: 1.3
       lactose: 0
     perServing:
-      fructan_g: 1.831
-      gos_g: 0.648
+      fructan_g: 1.847
+      gos_g: 0.677
       excessFructose_g: 0.286
       lactose_g: 0
       sorbitol_g: 0

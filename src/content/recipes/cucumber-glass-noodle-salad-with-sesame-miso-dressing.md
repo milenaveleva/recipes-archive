@@ -26,6 +26,7 @@ ingredients:
     fdcId: 9000163
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 small cucumber
     quantity: 1
     unit: small

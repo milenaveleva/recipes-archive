@@ -156,6 +156,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 190 ml water, for the dumpling dough
     group: Pantry and spices
     quantity: 190
@@ -168,6 +169,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 568
@@ -190,7 +192,7 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 0.95

@@ -76,6 +76,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 400 ml water
     group: Side
     quantity: 400
@@ -87,6 +88,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp oyster sauce
     group: Sauce and frying
     quantity: 2
@@ -149,7 +151,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1

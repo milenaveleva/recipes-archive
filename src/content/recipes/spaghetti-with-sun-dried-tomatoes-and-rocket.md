@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 210 ml sun-dried tomatoes in oil, drained
     quantity: 210
     unit: ml

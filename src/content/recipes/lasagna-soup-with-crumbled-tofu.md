@@ -32,6 +32,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp tomato paste
     quantity: 3
     unit: tbsp
@@ -68,6 +69,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned diced tomatoes
     quantity: 400
     unit: g
@@ -76,6 +78,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp dried thyme
     quantity: 2
     unit: tsp
@@ -85,6 +88,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried oregano
     quantity: 1
     unit: tsp
@@ -94,6 +98,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried basil
     quantity: 1
     unit: tsp
@@ -103,6 +108,7 @@ ingredients:
     fdcId: 171317
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp paprika
     quantity: 1
     unit: tsp
@@ -112,6 +118,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground cumin
     quantity: 0.5
     unit: tsp
@@ -121,6 +128,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp honey
     quantity: 2
     unit: tsp
@@ -130,6 +138,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp chilli flakes, optional
     quantity: 0.25
     unit: tsp
@@ -140,6 +149,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g whole-wheat lasagna sheets, dry
     quantity: 100
     unit: g
@@ -149,6 +159,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp nutritional yeast
     quantity: 2
     unit: tbsp
@@ -166,6 +177,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 g basil, fresh, thinly sliced
     quantity: 10
     unit: g
@@ -197,7 +209,7 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -255,15 +267,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.105
+    load: 5.192
     ratios:
-      oligos: 2.067
+      oligos: 2.241
       fructose: 4.057
       polyols: 0.014
       lactose: 0
     perServing:
-      fructan_g: 0.328
-      gos_g: 0.183
+      fructan_g: 0.371
+      gos_g: 0.192
       excessFructose_g: 0.609
       lactose_g: 0
       sorbitol_g: 0.003

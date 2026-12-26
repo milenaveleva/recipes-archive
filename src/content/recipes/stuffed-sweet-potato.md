@@ -64,6 +64,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: ½ avocado
     quantity: 0.5
     item: avocado

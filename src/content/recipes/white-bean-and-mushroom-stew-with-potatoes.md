@@ -71,6 +71,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic, minced
     quantity: 4
     unit: cloves
@@ -88,6 +89,7 @@ ingredients:
     fdcId: 790085
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1200 ml vegetable broth
     quantity: 1200
     unit: ml
@@ -97,6 +99,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 30 ml lemon juice
     quantity: 30
     unit: ml
@@ -106,6 +109,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 454 g baby potatoes, halved
     quantity: 454
     unit: g
@@ -115,6 +119,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     quantity: 2
     item: bay leaves
@@ -131,6 +136,7 @@ ingredients:
     fdcId: 171333
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp dried thyme
     quantity: 0.25
     unit: tsp
@@ -140,6 +146,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp dried oregano
     quantity: 0.5
     unit: tsp
@@ -149,6 +156,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp dried basil
     quantity: 0.5
     unit: tsp
@@ -158,6 +166,7 @@ ingredients:
     fdcId: 171317
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 81 g cannellini beans, dry
     quantity: 81
     unit: g
@@ -167,6 +176,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 90 g frozen green peas
     quantity: 90
     unit: g
@@ -175,6 +185,7 @@ ingredients:
     fdcId: 170419
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 320 ml reduced-fat coconut milk
     quantity: 320
     unit: ml
@@ -184,6 +195,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     item: black pepper
     note: to taste

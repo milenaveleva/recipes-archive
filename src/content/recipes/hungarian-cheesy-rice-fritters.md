@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 150 g trappista cheese, grated
     group: Rice fritter base
     quantity: 150

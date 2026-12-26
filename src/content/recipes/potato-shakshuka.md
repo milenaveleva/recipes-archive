@@ -107,6 +107,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp tomato paste
     quantity: 2
     unit: tbsp

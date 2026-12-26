@@ -26,6 +26,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 160 g whole-wheat udon noodles, dry
     group: Ingredients
     quantity: 160
@@ -37,6 +38,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 200 g pak choi
     group: Ingredients
     quantity: 200
@@ -46,6 +48,7 @@ ingredients:
     fdcId: 2685572
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 spring onion
     group: Ingredients
     quantity: 1
@@ -64,6 +67,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 7 tbsp mirin
     group: Ingredients
     quantity: 7
@@ -74,6 +78,7 @@ ingredients:
     fdcId: 81016025
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp canned sweetcorn, drained
     group: Ingredients
     quantity: 2
@@ -93,6 +98,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 small pieces nori
     group: Ingredients
     quantity: 4

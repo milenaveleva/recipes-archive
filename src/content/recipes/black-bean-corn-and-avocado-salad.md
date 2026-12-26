@@ -34,6 +34,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 red bell peppers, diced
     quantity: 2
     item: red bell peppers

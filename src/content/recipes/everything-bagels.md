@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 8 tbsp extra virgin olive oil
     group: Bagels
     quantity: 8
@@ -116,6 +117,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 2 tbsp onion flakes
     group: Everything seasoning
     quantity: 2
@@ -188,7 +190,7 @@ nutrition:
     measuredGiPct: 27
   nutriScore:
     grade: C
-    points: 8
+    points: 3
     category: general
     version: "2023"
     coverage: 1

@@ -23,6 +23,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 5.5 tbsp extra virgin olive oil
     quantity: 5.5
     unit: tbsp
@@ -40,6 +41,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 40 g whole-wheat flour
     quantity: 40
     unit: g
@@ -66,6 +68,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 60 ml white vinegar
     quantity: 60
     unit: ml
@@ -75,6 +78,7 @@ ingredients:
     fdcId: 172237
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 6 tbsp chopped fresh dill
     quantity: 6
     unit: tbsp
@@ -90,6 +94,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 eggs, for poaching
     quantity: 4
     item: eggs
@@ -98,6 +103,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1.1 l water
     group: Pantry staples
     quantity: 1.1
@@ -109,6 +115,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 499
@@ -131,7 +138,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1

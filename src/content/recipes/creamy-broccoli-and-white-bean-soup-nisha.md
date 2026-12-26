@@ -25,6 +25,7 @@ ingredients:
     fdcId: 170379
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 large yellow onion, chopped
     quantity: 1
     unit: large
@@ -79,6 +80,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 90 g white beans, dry
     quantity: 90
     unit: g
@@ -88,6 +90,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 100 g frozen green peas
     quantity: 100
     unit: g
@@ -96,6 +99,7 @@ ingredients:
     fdcId: 170419
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 g hemp seeds, hulled
     quantity: 30
     unit: g
@@ -105,6 +109,7 @@ ingredients:
     fdcId: 170148
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp nutritional yeast
     quantity: 3
     unit: tbsp
@@ -114,6 +119,7 @@ ingredients:
     fdcId: 82011009
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 30 ml lemon juice
     quantity: 30
     unit: ml

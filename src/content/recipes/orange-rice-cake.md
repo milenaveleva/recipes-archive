@@ -24,6 +24,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g honey
     quantity: 150
     unit: g

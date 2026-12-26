@@ -33,7 +33,6 @@ Same shape as the Monash and Desiree Nielsen rewrites, with `id` the file name a
   "cuisine": "American",
   "course": "Main Course",
   "servings": 2,
-  "nutriCategory": "general",
   "ingredients": [
     { "orig": "1 pound (455 g) large dry pack sea scallops", "en": "455 g sea scallops", "cooking": "fried" }
   ],

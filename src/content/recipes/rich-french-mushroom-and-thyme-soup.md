@@ -61,6 +61,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp red wine vinegar
     group: Soup base
     quantity: 2
@@ -71,6 +72,7 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable broth
     group: Soup base
     quantity: 800
@@ -81,6 +83,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     group: Fat and seasoning
     quantity: 1.5
@@ -111,6 +114,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     group: Fat and seasoning
     quantity: 2
@@ -119,6 +123,7 @@ ingredients:
     fdcId: 170917
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Fat and seasoning
     quantity: 1
@@ -129,6 +134,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g parsley, fresh
     group: Fat and seasoning
     quantity: 20

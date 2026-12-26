@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 55 g red onion, finely chopped
     group: Chickpea salad
     quantity: 55

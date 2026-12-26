@@ -26,6 +26,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 430 g cauliflower florets
     quantity: 430
     unit: g
@@ -43,6 +44,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 large yellow onion, roughly sliced
     quantity: 1
     unit: large

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 81004063
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 medium carrots, trimmed and cut into chunks
     quantity: 3
     unit: medium
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp garlic-infused olive oil
     quantity: 3
     unit: tbsp
@@ -69,6 +71,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground chipotle
     quantity: 1
     unit: tsp
@@ -78,6 +81,7 @@ ingredients:
     fdcId: 9000109
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp cayenne pepper
     quantity: 0.5
     unit: tsp
@@ -87,6 +91,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 ½ tsp paprika
     quantity: 1.5
     unit: tsp
@@ -96,6 +101,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 ½ tsp smoked paprika
     quantity: 1.5
     unit: tsp
@@ -105,6 +111,7 @@ ingredients:
     fdcId: 9000108
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp dried oregano
     quantity: 0.5
     unit: tsp
@@ -114,6 +121,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp black pepper
     quantity: 0.5
     unit: tsp
@@ -123,6 +131,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 720 ml water
     quantity: 720
     unit: ml
@@ -132,6 +141,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1586 g canned crushed tomatoes
     quantity: 1586
     unit: g
@@ -140,6 +150,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 141 g lentils, dry
     quantity: 141
     unit: g
@@ -149,6 +160,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 455 g butternut squash, peeled and diced
     quantity: 455
     unit: g
@@ -158,6 +170,7 @@ ingredients:
     fdcId: 169295
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 35 g fine yellow cornmeal
     quantity: 35
     unit: g
@@ -166,6 +179,7 @@ ingredients:
     fdcId: 169697
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 217
@@ -244,15 +258,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.182
+    load: 5.204
     ratios:
-      oligos: 1.599
+      oligos: 1.643
       fructose: 2.43
       polyols: 1.953
       lactose: 0
     perServing:
-      fructan_g: 0.267
-      gos_g: 0.106
+      fructan_g: 0.275
+      gos_g: 0.111
       excessFructose_g: 0.364
       lactose_g: 0
       sorbitol_g: 0.002

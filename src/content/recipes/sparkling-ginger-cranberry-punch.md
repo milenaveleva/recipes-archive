@@ -35,6 +35,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 480 ml decaffeinated black tea, brewed from 4 tea bags
     group: Punch
     quantity: 480
@@ -129,11 +130,10 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 45
   nutriScore:
-    grade: B
-    points: 2
+    withheld: true
     category: beverage
     version: "2023"
-    coverage: 0.43
+    coverage: 0.41
   inflammation:
     score: 1.3
     band: pro-inflammatory

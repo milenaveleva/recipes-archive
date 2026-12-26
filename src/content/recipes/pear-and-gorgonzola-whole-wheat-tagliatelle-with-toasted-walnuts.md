@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 pears
     quantity: 2
     item: pears

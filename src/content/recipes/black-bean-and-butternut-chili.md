@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic, minced
     quantity: 3
     unit: cloves
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 560 g butternut squash, diced
     quantity: 560
     unit: g
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 169295
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp chili powder
     quantity: 1
     unit: tbsp
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 171319
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried oregano
     quantity: 1
     unit: tsp
@@ -60,6 +64,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tsp ground cumin
     quantity: 1.5
     unit: tsp
@@ -69,6 +74,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground coriander
     quantity: 1
     unit: tsp
@@ -78,6 +84,7 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp smoked paprika
     quantity: 0.25
     unit: tsp
@@ -87,6 +94,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp cayenne pepper (optional)
     quantity: 0.5
     unit: tsp
@@ -97,6 +105,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 190 g black beans, dry, soaked and cooked
     quantity: 190
     unit: g
@@ -106,6 +115,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1½ cups jarred diced tomatoes
     quantity: 1.5
     unit: cups
@@ -115,6 +125,7 @@ ingredients:
     fdcId: 333281
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp tomato paste
     quantity: 2
     unit: tbsp
@@ -124,6 +135,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 360 ml water, plus more as needed
     quantity: 360
     unit: ml
@@ -135,6 +147,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 4 g cilantro, fresh, to serve
     quantity: 4
     unit: g
@@ -192,7 +205,7 @@ nutrition:
     measuredGiPct: 27
   nutriScore:
     grade: A
-    points: -7
+    points: -6
     category: general
     version: "2023"
     coverage: 0.82

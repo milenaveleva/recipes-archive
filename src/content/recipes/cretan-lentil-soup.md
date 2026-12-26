@@ -21,6 +21,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 red onions, chopped
     quantity: 2
     item: red onions
@@ -29,6 +30,7 @@ ingredients:
     fdcId: 89034234
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 cloves garlic, sliced
     quantity: 10
     unit: cloves
@@ -38,6 +40,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 bay leaves
     quantity: 4
     item: bay leaves
@@ -54,6 +57,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp dried oregano
     quantity: 2
     unit: tsp
@@ -63,6 +67,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp dried thyme
     quantity: 2
     unit: tsp
@@ -72,6 +77,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g black olives, drained
     quantity: 200
     unit: g
@@ -81,6 +87,7 @@ ingredients:
     fdcId: 169094
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 17 tbsp extra virgin olive oil
     quantity: 17
     unit: tbsp
@@ -90,6 +97,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 oranges, juiced
     quantity: 2
     item: oranges

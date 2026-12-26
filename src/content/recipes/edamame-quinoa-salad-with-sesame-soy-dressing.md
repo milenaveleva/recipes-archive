@@ -106,6 +106,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 60 g baby spinach, chopped
     group: For the Quinoa Salad
     quantity: 60

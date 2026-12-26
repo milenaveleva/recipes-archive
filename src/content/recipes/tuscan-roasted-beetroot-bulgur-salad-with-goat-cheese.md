@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g beetroot
     group: Salad
     quantity: 400
@@ -129,6 +130,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 639

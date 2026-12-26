@@ -70,6 +70,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 5 large apples
     group: Filling
     quantity: 5

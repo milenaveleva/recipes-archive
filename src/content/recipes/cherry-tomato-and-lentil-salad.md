@@ -76,6 +76,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1/2 medium red onion, thinly sliced
     quantity: 0.5
     unit: medium

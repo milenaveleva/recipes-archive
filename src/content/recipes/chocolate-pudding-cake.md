@@ -104,6 +104,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 296
@@ -126,7 +127,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: D
-    points: 15
+    points: 12
     category: general
     version: "2023"
     coverage: 1

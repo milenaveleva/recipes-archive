@@ -43,6 +43,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: For the soup
     quantity: 150
@@ -53,6 +54,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 sprigs thyme, fresh
     group: For the soup
     quantity: 3
@@ -114,6 +116,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 whole-wheat baguette
     group: To serve
     quantity: 1

@@ -41,6 +41,7 @@ ingredients:
     fdcId: 9000142
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g carrots
     quantity: 150
     unit: g
@@ -158,6 +159,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 753

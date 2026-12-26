@@ -135,6 +135,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 60 g black-eyed peas, dry
     group: For the salad
     quantity: 60
@@ -145,6 +146,7 @@ ingredients:
     fdcId: 173758
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 small cucumber, diced
     group: For the salad
     quantity: 1

@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 200 g frozen green peas
     quantity: 200
     unit: g

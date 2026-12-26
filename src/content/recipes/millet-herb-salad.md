@@ -60,6 +60,7 @@ ingredients:
     fdcId: 94704962
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 16 g cilantro leaves, fresh, roughly chopped
     quantity: 16
     unit: g
@@ -154,7 +155,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

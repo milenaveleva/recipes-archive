@@ -22,6 +22,7 @@ ingredients:
     fdcId: 84009039
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 red bell pepper
     quantity: 1
     item: red bell pepper
@@ -29,6 +30,7 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cups baby romaine
     quantity: 2
     unit: cups
@@ -72,6 +74,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 ml lime juice
     quantity: 30
     unit: ml
@@ -81,6 +84,7 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 6 g fresh ginger, grated
     quantity: 6
     unit: g
@@ -127,6 +131,7 @@ ingredients:
     fdcId: 9000106
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp coconut aminos (optional)
     quantity: 0.5
     unit: tsp
@@ -137,6 +142,7 @@ ingredients:
     fdcId: 9000122
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
@@ -226,15 +232,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.977
+    load: 17.568
     ratios:
-      oligos: 13.748
+      oligos: 15.34
       fructose: 4.217
       polyols: 0.24
       lactose: 0
     perServing:
-      fructan_g: 2.514
-      gos_g: 0.791
+      fructan_g: 2.769
+      gos_g: 1.014
       excessFructose_g: 0.633
       lactose_g: 0
       sorbitol_g: 0.048

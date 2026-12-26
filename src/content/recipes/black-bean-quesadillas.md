@@ -24,6 +24,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 4 whole-wheat tortillas
     quantity: 4
     item: whole-wheat tortillas

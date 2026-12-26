@@ -72,6 +72,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 40 g cream cheese
     group: To serve (optional)
     quantity: 40

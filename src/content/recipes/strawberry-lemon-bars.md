@@ -95,6 +95,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 100 g walnuts
     group: Crumb
     quantity: 100

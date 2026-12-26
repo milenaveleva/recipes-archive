@@ -49,6 +49,7 @@ ingredients:
     matchConfidence: medium
     eatenFraction: 0.25
     cooking: boiled
+    liquid: kept
   - raw: 1/4 tsp fennel seeds
     group: Assembly
     quantity: 0.25
@@ -69,6 +70,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 8 g lime wedge
     group: Assembly
     quantity: 8
@@ -102,7 +104,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: E
-    points: 13
+    points: 14
     category: beverage
     version: "2023"
     coverage: 1

@@ -106,6 +106,7 @@ ingredients:
     fdcId: 9000172
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 8 g parsley leaves, chopped, fresh, optional
     quantity: 8
     unit: g

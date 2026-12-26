@@ -26,6 +26,7 @@ ingredients:
     fdcId: 81001115
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 200 g firm tofu
     group: Rolls
     quantity: 200
@@ -164,6 +165,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 563
@@ -185,8 +187,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 49
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1

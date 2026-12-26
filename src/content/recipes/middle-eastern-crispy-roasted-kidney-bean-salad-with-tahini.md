@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp ground cumin
     group: Crispy roasted beans
     quantity: 1

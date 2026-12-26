@@ -24,6 +24,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 clove garlic, minced
     quantity: 1
     unit: clove
@@ -40,6 +41,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 79 g tahini
     quantity: 79
     unit: g
@@ -64,6 +66,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil, to serve
     quantity: 1
     unit: tbsp
@@ -147,18 +150,18 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 2.944
+    load: 3.607
     ratios:
-      oligos: 2.916
+      oligos: 3.579
       fructose: 0.055
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.462
-      gos_g: 0.378
+      fructan_g: 0.568
+      gos_g: 0.471
       excessFructose_g: 0.008
       lactose_g: 0
       sorbitol_g: 0

@@ -79,6 +79,7 @@ ingredients:
     fdcId: 89032731
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp sesame oil
     quantity: 1
     unit: tbsp

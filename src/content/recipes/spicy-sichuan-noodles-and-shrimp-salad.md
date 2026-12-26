@@ -117,6 +117,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 680 g medium raw prawns, peeled, deveined and patted dry
     group: Noodles & Shrimp
     quantity: 680

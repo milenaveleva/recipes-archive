@@ -75,6 +75,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 6 tbsp brown rice flour
     group: Pasta, Lobster & Sauce
     quantity: 6

@@ -198,6 +198,7 @@ ingredients:
     fdcId: 9000134
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 400 g silken tofu
     group: For the creamy sauce
     quantity: 400
@@ -259,7 +260,7 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1

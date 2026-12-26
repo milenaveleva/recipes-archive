@@ -44,7 +44,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: ¼ tsp Dijon mustard
     group: Roasted Red Pepper Aioli
     quantity: 0.25
@@ -122,6 +123,7 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.85
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp garlic-infused olive oil
     group: Bouillabaisse
     quantity: 4
@@ -161,6 +163,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp flat-leaf parsley, chopped
     group: Bouillabaisse
     quantity: 2
@@ -172,6 +175,7 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp orange zest
     group: Bouillabaisse
     quantity: 2
@@ -183,6 +187,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1 tsp thyme, fresh, chopped
     group: Bouillabaisse
     quantity: 1
@@ -194,6 +199,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp fennel seeds, crushed
     group: Bouillabaisse
     quantity: 0.5
@@ -205,6 +211,7 @@ ingredients:
     fdcId: 171323
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 24 small clams, scrubbed
     group: Bouillabaisse
     quantity: 24
@@ -215,6 +222,7 @@ ingredients:
     fdcId: 174214
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 680 g cod fillets, cut into chunks
     group: Bouillabaisse
     quantity: 680
@@ -225,6 +233,7 @@ ingredients:
     fdcId: 95401253
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 340 g sea scallops
     group: Bouillabaisse
     quantity: 340
@@ -234,6 +243,7 @@ ingredients:
     fdcId: 95236198
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp basil, fresh, chopped
     group: Bouillabaisse
     quantity: 1

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 149 g honey
     quantity: 149
     unit: g

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 250 g fresh spinach
     group: For the pasta and sauce
     quantity: 250

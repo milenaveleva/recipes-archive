@@ -36,6 +36,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp paprika
     quantity: 1
     unit: tsp
@@ -117,6 +118,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 50 g raisins, chopped
     quantity: 50
     unit: g

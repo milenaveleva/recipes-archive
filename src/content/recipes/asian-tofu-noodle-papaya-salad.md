@@ -132,6 +132,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 170 g ripe papaya, diced
     group: Salad
     quantity: 170
@@ -242,7 +243,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

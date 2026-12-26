@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 cucumber
     group: Roasted spiced beans and fresh vegetables
     quantity: 1
@@ -128,6 +129,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 4 tbsp extra virgin olive oil
     group: Spices and pantry
     quantity: 4

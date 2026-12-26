@@ -26,6 +26,7 @@ ingredients:
     fdcId: 172475
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp low-sodium soy sauce
     group: For the miso tofu and soup broth
     quantity: 1
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 240 ml vegetable broth
     group: For the miso tofu and soup broth
     quantity: 240
@@ -46,6 +48,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp apple cider vinegar
     group: For the miso tofu and soup broth
     quantity: 3
@@ -56,6 +59,7 @@ ingredients:
     fdcId: 173469
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp white miso
     group: For the miso tofu and soup broth
     quantity: 2
@@ -66,6 +70,7 @@ ingredients:
     fdcId: 81017044
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp Dijon mustard
     group: For the miso tofu and soup broth
     quantity: 2
@@ -76,6 +81,7 @@ ingredients:
     fdcId: 82011013
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp black pepper
     group: For the miso tofu and soup broth
     quantity: 1
@@ -86,6 +92,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground coriander
     group: For the miso tofu and soup broth
     quantity: 1
@@ -96,6 +103,7 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp paprika
     group: For the miso tofu and soup broth
     quantity: 1
@@ -106,6 +114,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp garlic powder
     group: For the miso tofu and soup broth
     quantity: 1
@@ -116,6 +125,7 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp onion powder
     group: For the miso tofu and soup broth
     quantity: 1
@@ -126,6 +136,7 @@ ingredients:
     fdcId: 171327
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 170 g whole-grain pasta, dry
     group: For the soup
     quantity: 170
@@ -136,6 +147,7 @@ ingredients:
     fdcId: 168915
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 480 ml water
     group: For the soup
     quantity: 480
@@ -147,6 +159,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 3 small leeks, sliced
     group: For the soup
     quantity: 3
@@ -157,6 +170,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp paprika
     group: For the soup
     quantity: 0.5
@@ -167,6 +181,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 42 g kale, chopped
     group: For the soup
     quantity: 42
@@ -177,6 +192,7 @@ ingredients:
     fdcId: 168421
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 268 g frozen green peas
     group: For the soup
     quantity: 268
@@ -186,6 +202,7 @@ ingredients:
     fdcId: 170419
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp nutritional yeast
     group: For the soup
     quantity: 2
@@ -196,6 +213,7 @@ ingredients:
     fdcId: 82011009
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp cornstarch
     group: For the soup
     quantity: 2
@@ -206,6 +224,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp mustard powder
     group: For the soup
     quantity: 0.5
@@ -216,6 +235,7 @@ ingredients:
     fdcId: 84005972
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 467
@@ -238,7 +258,7 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: A
-    points: -3
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -295,15 +315,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.581
+    load: 27.784
     ratios:
-      oligos: 25.781
+      oligos: 25.983
       fructose: 3.541
       polyols: 0.06
       lactose: 0
     perServing:
-      fructan_g: 4.912
-      gos_g: 0.34
+      fructan_g: 4.925
+      gos_g: 0.388
       excessFructose_g: 0.531
       lactose_g: 0
       sorbitol_g: 0.012

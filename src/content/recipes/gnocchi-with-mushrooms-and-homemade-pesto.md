@@ -25,6 +25,7 @@ ingredients:
     fdcId: 82026264
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 420 g cremini mushrooms
     group: Main ingredients
     quantity: 420

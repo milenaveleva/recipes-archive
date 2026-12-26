@@ -20,6 +20,7 @@ ingredients:
     fdcId: 82026264
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 100 g baby spinach
     quantity: 100
     unit: g

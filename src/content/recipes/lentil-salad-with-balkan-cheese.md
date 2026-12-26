@@ -25,6 +25,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 800 ml vegetable stock
     quantity: 800
     unit: ml
@@ -160,7 +161,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1

@@ -40,6 +40,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 medium cucumber, cut into sticks
     quantity: 1
     unit: medium
@@ -104,7 +105,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

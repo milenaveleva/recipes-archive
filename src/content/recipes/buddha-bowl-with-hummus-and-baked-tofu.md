@@ -26,6 +26,7 @@ ingredients:
     fdcId: 86001724
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g smoked tofu
     group: Main ingredients
     quantity: 150
@@ -138,7 +139,7 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1

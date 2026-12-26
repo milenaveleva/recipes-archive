@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 115 g fresh ginger, peeled and cut into chunks
     quantity: 115
     unit: g
@@ -102,7 +103,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 18
+    points: 13
     category: general
     version: "2023"
     coverage: 1

@@ -64,6 +64,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: ½ tsp ground chili (or sweet paprika)
     group: Main ingredients
     quantity: 0.5

@@ -63,6 +63,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 150 g baking soda, for the bath
     group: Main ingredients
     quantity: 150
@@ -96,7 +97,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1

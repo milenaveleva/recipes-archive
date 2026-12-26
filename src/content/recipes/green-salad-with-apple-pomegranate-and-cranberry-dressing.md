@@ -47,6 +47,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp Dijon mustard
     group: For the cranberry balsamic dressing
     quantity: 1

@@ -47,6 +47,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 105 g fresh cranberries
     group: Sugared Cranberries
     quantity: 105
@@ -223,7 +224,7 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1

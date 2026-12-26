@@ -51,6 +51,7 @@ ingredients:
     fdcId: 94704962
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp paprika
     quantity: 1
     unit: tsp
@@ -60,6 +61,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp thyme, fresh
     quantity: 1
     unit: tbsp
@@ -70,6 +72,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp oregano, fresh
     quantity: 1
     unit: tbsp
@@ -80,6 +83,7 @@ ingredients:
     fdcId: 9000119
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 720 ml vegetable broth, plus more as needed
     quantity: 720
     unit: ml
@@ -91,6 +95,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 30 g parsley, fresh, finely chopped
     quantity: 30
     unit: g

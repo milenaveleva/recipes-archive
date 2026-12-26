@@ -112,6 +112,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: black pepper to taste
     group: For the mayo-free dressing
     item: black pepper to taste
@@ -159,7 +160,7 @@ nutrition:
     measuredGiPct: 20
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1

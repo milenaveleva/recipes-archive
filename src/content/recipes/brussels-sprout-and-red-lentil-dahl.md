@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170383
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 g red lentils, dry
     group: Curry base and vegetables
     quantity: 250
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Curry base and vegetables
     quantity: 400
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Curry base and vegetables
     quantity: 400
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 ml vegetable broth
     group: Curry base and vegetables
     quantity: 500
@@ -63,6 +67,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Curry base and vegetables
     quantity: 1
@@ -139,6 +144,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g coriander, fresh
     group: To serve
     quantity: 15
@@ -239,15 +245,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.727
+    load: 14.679
     ratios:
-      oligos: 12.09
+      oligos: 13.042
       fructose: 2.479
       polyols: 0.796
       lactose: 0
     perServing:
-      fructan_g: 2.058
-      gos_g: 0.69
+      fructan_g: 2.161
+      gos_g: 0.872
       excessFructose_g: 0.372
       lactose_g: 0
       sorbitol_g: 0.159

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 60 ml honey
     quantity: 60
     unit: ml

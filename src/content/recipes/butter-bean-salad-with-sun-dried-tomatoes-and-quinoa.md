@@ -26,6 +26,7 @@ ingredients:
     fdcId: 86001724
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 81 g butter beans, dry
     group: Salad
     quantity: 81
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 50 g sun-dried tomatoes
     group: Salad
     quantity: 50

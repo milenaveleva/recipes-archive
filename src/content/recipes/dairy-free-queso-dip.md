@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 70 g raw cashews, soaked overnight
     group: Dip
     quantity: 70
@@ -203,7 +204,7 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1

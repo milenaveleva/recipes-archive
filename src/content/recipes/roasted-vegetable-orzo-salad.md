@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 medium-large sweet potato, peeled and cut into 1 cm pieces
     quantity: 1
     item: medium-large sweet potato
@@ -70,6 +71,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 78 g walnuts
     quantity: 78
     unit: g
@@ -195,8 +197,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 84
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1

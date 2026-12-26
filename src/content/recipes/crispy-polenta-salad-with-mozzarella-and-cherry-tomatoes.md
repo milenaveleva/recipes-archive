@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169697
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 700 ml water
     group: Salad base
     quantity: 700
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 250 g cherry tomatoes
     group: Salad base
     quantity: 250
@@ -134,8 +136,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1

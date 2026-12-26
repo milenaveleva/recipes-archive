@@ -26,6 +26,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 3 scallions, thinly sliced
     quantity: 3
     item: scallions
@@ -115,8 +116,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 38
   nutriScore:
-    grade: A
-    points: -7
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.51

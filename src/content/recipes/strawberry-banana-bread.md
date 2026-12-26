@@ -59,6 +59,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 2½ cups gluten-free oat flour
     quantity: 2.5
     unit: cups

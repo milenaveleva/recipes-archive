@@ -97,6 +97,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 150 g plant-based sour cream
     group: Main ingredients
     quantity: 150
@@ -158,6 +159,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 490
@@ -180,7 +182,7 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 0.95

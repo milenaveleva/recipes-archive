@@ -41,6 +41,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 180 ml oat milk, unsweetened
     quantity: 180
     unit: ml
@@ -59,6 +60,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 113

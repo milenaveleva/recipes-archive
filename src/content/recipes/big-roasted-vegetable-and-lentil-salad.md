@@ -116,6 +116,7 @@ ingredients:
     fdcId: 86001805
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 4 g dill, fresh, chopped
     group: Salad
     quantity: 4

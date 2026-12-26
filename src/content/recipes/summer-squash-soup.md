@@ -43,6 +43,7 @@ ingredients:
     fdcId: 169289
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 medium yellow potatoes, peeled and chopped
     quantity: 4
     unit: medium
@@ -52,6 +53,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 medium carrots, peeled and chopped
     quantity: 3
     unit: medium
@@ -61,6 +63,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cumin
     quantity: 1
     unit: tsp
@@ -70,6 +73,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground coriander
     quantity: 1
     unit: tsp
@@ -79,6 +83,7 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground turmeric
     quantity: 1
     unit: tsp
@@ -88,6 +93,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 1/4 tsp paprika, divided
     quantity: 1.25
     unit: tsp
@@ -98,6 +104,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1/4 tsp mustard powder
     quantity: 0.25
     unit: tsp
@@ -107,6 +114,7 @@ ingredients:
     fdcId: 84005972
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1/4 tsp ground cinnamon
     quantity: 0.25
     unit: tsp
@@ -116,6 +124,7 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 L vegetable stock
     quantity: 1
     unit: L
@@ -125,6 +134,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 180 ml reduced-fat coconut milk, at room temperature
     quantity: 180
     unit: ml

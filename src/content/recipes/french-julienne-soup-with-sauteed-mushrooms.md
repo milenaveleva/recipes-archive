@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 carrots
     group: Main ingredients
     quantity: 2
@@ -42,6 +43,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 celery stalks
     group: Main ingredients
     quantity: 2
@@ -50,6 +52,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic
     group: Main ingredients
     quantity: 2
@@ -59,6 +62,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 ml vegetable broth (with a squeeze of lemon juice)
     group: Main ingredients
     quantity: 100
@@ -70,6 +74,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable broth
     group: Main ingredients
     quantity: 1
@@ -80,6 +85,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 bunch fresh parsley
     group: Main ingredients
     quantity: 1
@@ -100,6 +106,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     group: Spices and pantry
     quantity: 1
@@ -109,6 +116,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp thyme
     group: Spices and pantry
     quantity: 1
@@ -119,6 +127,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Spices and pantry
     quantity: 1
@@ -129,6 +138,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 157

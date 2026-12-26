@@ -61,6 +61,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 30 g hummus
     quantity: 30
     unit: g

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: For the soup
     quantity: 2
@@ -54,6 +55,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp lemon juice
     group: For the soup
     quantity: 1.5
@@ -64,6 +66,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 750 ml vegetable broth
     group: For the soup
     quantity: 750
@@ -74,6 +77,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: For the soup
     quantity: 150
@@ -84,6 +88,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: For the soup
     quantity: 1
@@ -94,6 +99,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground nutmeg
     group: For the soup
     quantity: 1
@@ -104,6 +110,7 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 g walnuts
     group: To serve
     quantity: 40

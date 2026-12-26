@@ -25,6 +25,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 pears
     group: Risotto base
     quantity: 2
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 169118
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g gorgonzola
     group: Risotto base
     quantity: 150
@@ -69,6 +71,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: Risotto base
     quantity: 1
@@ -79,6 +82,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 900 ml vegetable broth
     group: Risotto base
     quantity: 900
@@ -89,6 +93,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 g parmesan
     group: Risotto base
     quantity: 40

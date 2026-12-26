@@ -51,6 +51,7 @@ ingredients:
     fdcId: 86001724
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 ml vegetable stock
     quantity: 250
     unit: ml

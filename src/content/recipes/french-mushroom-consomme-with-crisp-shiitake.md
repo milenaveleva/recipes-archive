@@ -75,6 +75,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: Main ingredients
     quantity: 1
@@ -85,6 +86,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable stock
     group: Main ingredients
     quantity: 1
@@ -95,6 +97,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     group: Pantry
     quantity: 1.5
@@ -136,6 +139,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 g parsley, fresh
     group: To serve
     quantity: 10

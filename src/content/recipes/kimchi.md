@@ -47,6 +47,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp sweet rice flour
     group: Porridge
     quantity: 2

@@ -63,6 +63,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 150 g ricotta
     group: Filling and topping
     quantity: 150

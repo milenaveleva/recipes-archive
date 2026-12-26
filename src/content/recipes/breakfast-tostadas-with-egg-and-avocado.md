@@ -76,6 +76,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp rapeseed oil
     quantity: 1
     unit: tbsp

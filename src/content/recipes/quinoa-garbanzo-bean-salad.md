@@ -27,6 +27,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 tsp harissa seasoning
     group: For the roasted chickpeas
     quantity: 2
@@ -57,6 +58,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 210 ml water
     group: For the quinoa
     quantity: 210
@@ -68,6 +70,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 360 g Roma tomatoes, finely diced
     group: For the salad
     quantity: 360
@@ -217,7 +220,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 245 g plain unsweetened Greek yogurt
     group: For serving
     quantity: 245

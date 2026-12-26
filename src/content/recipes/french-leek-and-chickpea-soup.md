@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 144 g chickpeas, dry
     group: Soup ingredients
     quantity: 144
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 300 g potatoes
     group: Soup ingredients
     quantity: 300
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic
     group: Soup ingredients
     quantity: 3
@@ -62,6 +65,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: Soup ingredients
     quantity: 1
@@ -72,6 +76,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable stock
     group: Soup ingredients
     quantity: 800
@@ -82,6 +87,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Pantry basics
     quantity: 2
@@ -112,6 +118,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp chopped fresh parsley
     group: To serve
     quantity: 1
@@ -201,15 +208,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.115
+    load: 30.07
     ratios:
-      oligos: 28.083
+      oligos: 29.038
       fructose: 2.065
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 5.351
-      gos_g: 0.552
+      fructan_g: 5.504
+      gos_g: 0.686
       excessFructose_g: 0.31
       lactose_g: 0
       sorbitol_g: 0

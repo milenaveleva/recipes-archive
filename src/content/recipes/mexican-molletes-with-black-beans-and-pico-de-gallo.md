@@ -33,6 +33,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g grated gouda
     group: Molletes base and topping
     quantity: 150

@@ -42,6 +42,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 125 g fresh goat cheese
     group: Filling
     quantity: 125

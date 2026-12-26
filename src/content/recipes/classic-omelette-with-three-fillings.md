@@ -111,6 +111,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 545

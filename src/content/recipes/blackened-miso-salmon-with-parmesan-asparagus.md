@@ -136,6 +136,7 @@ ingredients:
     fdcId: 2710825
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp pumpkin seeds
     group: To serve
     quantity: 1

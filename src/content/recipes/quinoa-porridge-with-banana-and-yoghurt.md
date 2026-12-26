@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 250 ml oat milk, unsweetened
     quantity: 250
     unit: ml
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 g quinoa flakes
     quantity: 50
     unit: g
@@ -45,6 +47,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 35 g banana, sliced
     quantity: 35
     unit: g

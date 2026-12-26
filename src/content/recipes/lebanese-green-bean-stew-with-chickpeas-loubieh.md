@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169961
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 86 g chickpeas, dry
     group: Ingredients
     quantity: 86
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 400 g canned chopped tomatoes
     group: Ingredients
     quantity: 400
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Ingredients
     quantity: 1
@@ -100,6 +103,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 30 ml lemon juice
     group: Seasoning and pantry
     quantity: 30

@@ -54,6 +54,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 cups chickpea flour
     quantity: 2
     unit: cups
@@ -95,7 +96,7 @@ nutrition:
     measuredGiPct: 59
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1

@@ -36,6 +36,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 1½ tbsp pea protein powder, unsweetened
     quantity: 1.5
     unit: tbsp
@@ -86,9 +87,9 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: A
-    points: 0
-    category: general
+    grade: B
+    points: -3
+    category: beverage
     version: "2023"
     coverage: 1
   inflammation:

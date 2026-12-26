@@ -106,6 +106,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 8 gluten-free hot-dog buns
     group: Carrots
     quantity: 8

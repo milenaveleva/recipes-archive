@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 tbsp olive oil
     quantity: 2
     unit: tbsp

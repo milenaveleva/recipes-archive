@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Recompute the FULL precomputed nutrition block (perServing macros + all six scores)
+ * Recompute the FULL precomputed nutrition block (perServing macros + all seven scores)
  * of every recipe from its stored ingredients and the bundled food data, using the
  * REAL compute engine (src/core, compiled to CommonJS on demand) via the shared
  * assembly in src/core/recipeScore.ts. The site is fully prerendered, so recipe scores
@@ -42,11 +42,11 @@ try {
   rmSync(outDir, { recursive: true, force: true });
 }
 
-async function rescore({ scoreRecipe, storedScoringFields, dataSourcesFor, storedFodmap }) {
+async function rescore({ scoreRecipe, storedScoringFields, dataSourcesFor, withNutriFoods, storedFodmap }) {
   log('→ loading food data…');
   const foods = read('src/data/usda-foods.json');
   const foodById = new Map(foods.map((f) => [f.fdcId, f]));
-  const foodScoring = read('src/data/food-scoring.json');
+  const foodScoring = withNutriFoods(read('src/data/food-scoring.json'), read('src/data/nutriscore-foods.json'));
   const polyphenols = read('src/data/polyphenols.json');
   const fodmapTable = read('src/data/fodmap.json');
 
@@ -60,25 +60,21 @@ async function rescore({ scoreRecipe, storedScoringFields, dataSourcesFor, store
     const data = parseYaml(fm[1]);
     if (!data?.nutrition) continue; // only recipes that carry a nutrition block
 
-    const stored = data.nutrition.nutriScore ?? {};
     // storedScoringFields carries each ingredient's `cooking` method, so the block is
     // scored on the cooked, as-eaten state (src/core/cooking.ts).
     const { macro, scores } = scoreRecipe(
       (data.ingredients ?? []).map(storedScoringFields),
       {
         servings: data.servings ?? 4,
-        nutriCategory: stored.category ?? 'general',
-        nnsPresent: stored.nnsPresent,
-        isWater: stored.isWater,
-        isCheese: stored.isCheese,
-        redMeat: stored.redMeat,
+        nutriCategory: data.nutriCategory,
         course: data.course,
+        title: data.title,
       },
       foodById, foodScoring, polyphenols, fodmapTable,
     );
 
     const sources = dataSourcesFor(scores, (data.ingredients ?? []).map(storedScoringFields), foodById);
-    const block = serializeNutrition(macro, scores, data.nutrition.computedAt, sources, stored, storedFodmap);
+    const block = serializeNutrition(macro, scores, data.nutrition.computedAt, sources, storedFodmap);
     const blockRe = /^nutrition:\n(?:  .*(?:\n|$))*/m;
     if (!blockRe.test(text)) { log(`  ${file}: ⚠ nutrition block not matched — skipped`); continue; }
     const updated = text.replace(blockRe, block);
@@ -92,7 +88,7 @@ async function rescore({ scoreRecipe, storedScoringFields, dataSourcesFor, store
 }
 
 /** Serialize the nutrition block to the committed YAML shape (2-space indent). */
-function serializeNutrition(macro, scores, computedAt, sources, nutriInputs = {}, storedFodmap = null) {
+function serializeNutrition(macro, scores, computedAt, sources, storedFodmap = null) {
   const L = ['nutrition:'];
   const kv = (indent, k, v) => L.push(`${' '.repeat(indent)}${k}: ${v}`);
 
@@ -112,19 +108,16 @@ function serializeNutrition(macro, scores, computedAt, sources, nutriInputs = {}
     kv(4, 'measuredGiPct', scores.glycemic.measuredGiPct);
   }
   if (scores.nutriScore) {
+    const ns = scores.nutriScore;
     L.push('  nutriScore:');
-    kv(4, 'grade', scores.nutriScore.grade);
-    kv(4, 'points', scores.nutriScore.points);
-    kv(4, 'category', scores.nutriScore.category);
+    if (ns.grade != null) kv(4, 'grade', ns.grade);
+    if (ns.points != null) kv(4, 'points', ns.points);
+    if (ns.withheld) kv(4, 'withheld', true);
+    kv(4, 'category', ns.category);
     kv(4, 'version', '"2023"');
-    // The retained Nutri-Score inputs are pass-through provenance — the compute result
-    // never carries them, so re-emit them from the stored inputs so a rescore preserves
-    // the exact flags that produced the grade (keeps the block reproducible + idempotent).
-    if (nutriInputs.nnsPresent != null) kv(4, 'nnsPresent', nutriInputs.nnsPresent);
-    if (nutriInputs.isWater != null) kv(4, 'isWater', nutriInputs.isWater);
-    if (nutriInputs.isCheese != null) kv(4, 'isCheese', nutriInputs.isCheese);
-    if (nutriInputs.redMeat != null) kv(4, 'redMeat', nutriInputs.redMeat);
-    if (scores.nutriScore.coverage != null) kv(4, 'coverage', scores.nutriScore.coverage);
+    // The derived flags that shaped the grade (nutriscoreDish.ts), written only when set.
+    for (const k of ['nnsPresent', 'isWater', 'isCheese', 'redMeat']) if (ns[k]) kv(4, k, true);
+    if (ns.coverage != null) kv(4, 'coverage', ns.coverage);
   }
   if (scores.inflammation) {
     L.push('  inflammation:');

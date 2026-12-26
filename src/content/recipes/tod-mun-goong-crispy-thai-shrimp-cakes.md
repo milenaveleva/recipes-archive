@@ -110,6 +110,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp sweet chilli sauce
     group: For serving and sides
     quantity: 4

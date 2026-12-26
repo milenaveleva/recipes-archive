@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     eatenFraction: 0.2
     cooking: boiled
+    liquid: kept
   - raw: 1 ripe banana, mashed
     group: Banana syrup
     quantity: 1
@@ -115,7 +116,7 @@ nutrition:
     points: 14
     category: beverage
     version: "2023"
-    coverage: 0.85
+    coverage: 0.83
   inflammation:
     score: 0.9
     band: mildly-pro-inflammatory

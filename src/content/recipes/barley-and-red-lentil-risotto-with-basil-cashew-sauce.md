@@ -83,6 +83,7 @@ ingredients:
     fdcId: 84000379
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 960 ml vegetable broth
     group: Risotto
     quantity: 960
@@ -93,6 +94,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 192 g red lentils, dry
     group: Risotto
     quantity: 192
@@ -103,6 +105,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 tsp thyme leaves, fresh
     group: Risotto
     quantity: 2
@@ -114,6 +117,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 117 g frozen chopped spinach
     group: Risotto
     quantity: 117
@@ -123,6 +127,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 140 g cashews, raw
     group: Basil cashew sauce
     quantity: 140
@@ -183,6 +188,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 759

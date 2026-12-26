@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g celery, roughly chopped
     quantity: 400
     unit: g
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 460 g radishes, roughly chopped
     quantity: 460
     unit: g
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 169276
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1.9 l water
     quantity: 1.9
     unit: l
@@ -52,6 +55,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 193
@@ -74,7 +78,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -5
+    points: -1
     category: general
     version: "2023"
     coverage: 1

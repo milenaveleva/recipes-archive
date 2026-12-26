@@ -62,6 +62,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
   - raw: 1 lemon, scrubbed and quartered lengthwise
     quantity: 1
     item: lemon

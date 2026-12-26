@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp garlic-infused olive oil
     group: Crispy Chickpeas
     quantity: 1

@@ -116,6 +116,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 tsp sriracha
     quantity: 2
     unit: tsp

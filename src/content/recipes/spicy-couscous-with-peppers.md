@@ -26,6 +26,7 @@ ingredients:
     fdcId: 84003239
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 medium red bell pepper (about 250 g)
     group: Ingredients
     quantity: 1
@@ -96,6 +97,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1

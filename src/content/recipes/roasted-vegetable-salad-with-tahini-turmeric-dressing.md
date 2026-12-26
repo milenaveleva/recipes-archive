@@ -26,6 +26,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 266 g sweet potato, peeled and cubed
     quantity: 266
     unit: g

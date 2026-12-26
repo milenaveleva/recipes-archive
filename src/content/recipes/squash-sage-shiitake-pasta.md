@@ -117,6 +117,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 4 tbsp pumpkin seeds
     quantity: 4
     unit: tbsp

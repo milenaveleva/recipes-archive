@@ -26,6 +26,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g cauliflower
     group: Main ingredients
     quantity: 400

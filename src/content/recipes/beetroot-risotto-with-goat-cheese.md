@@ -42,6 +42,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: juice of 1 lemon
     quantity: 1
     item: juice of lemon
@@ -65,6 +66,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g mascarpone
     quantity: 100
     unit: g
@@ -73,6 +75,7 @@ ingredients:
     fdcId: 82019584
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 g parmesan cheese
     quantity: 50
     unit: g
@@ -81,6 +84,7 @@ ingredients:
     fdcId: 173431
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 320 g brown arborio rice, dry
     quantity: 320
     unit: g
@@ -90,6 +94,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 l vegetable broth
     quantity: 2
     unit: l
@@ -99,6 +104,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 ml vegetable broth
     quantity: 200
     unit: ml
@@ -108,6 +114,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 5 g thyme
     quantity: 5
     unit: g
@@ -132,6 +139,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ¾ tsp black pepper
     quantity: 0.75
     unit: tsp
@@ -141,6 +149,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 873

@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1 tbsp garlic powder
     group: Batter
     quantity: 1
@@ -164,7 +165,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -7
+    points: -1
     category: general
     version: "2023"
     coverage: 1

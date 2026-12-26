@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: salmon fillets (about 200 g each)
     item: salmon fillets
     note: about 200 g each

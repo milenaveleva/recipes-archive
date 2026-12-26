@@ -24,6 +24,7 @@ ingredients:
     fdcId: 168906
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp avocado oil
     quantity: 1
     unit: tsp
@@ -129,8 +130,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 11
   nutriScore:
-    grade: C
-    points: 5
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.42

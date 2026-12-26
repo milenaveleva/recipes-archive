@@ -34,6 +34,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     cooking: raw
+    liquid: kept
   - raw: 1 tsp honey
     quantity: 1
     unit: tsp
@@ -69,6 +70,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     cooking: raw
+    liquid: kept
   - raw: 150 g ice
     quantity: 150
     unit: g
@@ -77,6 +79,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 69

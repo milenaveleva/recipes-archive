@@ -27,6 +27,7 @@ ingredients:
     fdcId: 9000133
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
     unit: tbsp
@@ -83,6 +84,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 g fresh parsley
     quantity: 10
     unit: g
@@ -170,15 +172,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.608
+    load: 8.463
     ratios:
-      oligos: 7.155
+      oligos: 8.011
       fructose: 0.772
       polyols: 0.133
       lactose: 0
     perServing:
-      fructan_g: 0.749
-      gos_g: 1.304
+      fructan_g: 0.887
+      gos_g: 1.424
       excessFructose_g: 0.116
       lactose_g: 0
       sorbitol_g: 0.027

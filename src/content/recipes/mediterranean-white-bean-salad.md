@@ -23,6 +23,7 @@ ingredients:
     fdcId: 175190
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 3 sun-dried tomatoes, diced
     quantity: 3
     item: sun-dried tomatoes

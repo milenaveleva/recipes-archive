@@ -74,6 +74,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 20 ml vinegar (10%), for the poaching water
     group: Main ingredients
     quantity: 20

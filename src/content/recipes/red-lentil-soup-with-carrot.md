@@ -26,6 +26,7 @@ ingredients:
     fdcId: 89034234
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 21 g garlic
     quantity: 21
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g potatoes
     quantity: 200
     unit: g
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g carrots
     quantity: 150
     unit: g
@@ -50,6 +53,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 g sunflower oil
     quantity: 30
     unit: g
@@ -58,6 +62,7 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 g bay leaves
     quantity: 2
     unit: g
@@ -66,6 +71,7 @@ ingredients:
     fdcId: 170917
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g red lentils, dry
     quantity: 100
     unit: g
@@ -75,6 +81,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 5 g fresh parsley
     quantity: 5
     unit: g
@@ -94,6 +101,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -101,6 +109,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 299
@@ -123,7 +132,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -3
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -177,15 +186,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.591
+    load: 14.099
     ratios:
-      oligos: 13.196
+      oligos: 13.704
       fructose: 0.29
       polyols: 0.5
       lactose: 0
     perServing:
-      fructan_g: 2.416
-      gos_g: 0.376
+      fructan_g: 2.471
+      gos_g: 0.473
       excessFructose_g: 0.044
       lactose_g: 0
       sorbitol_g: 0

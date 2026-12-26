@@ -42,6 +42,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: ¾ tbsp brown rice flour (optional)
     quantity: 0.75
     unit: tbsp

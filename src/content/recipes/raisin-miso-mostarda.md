@@ -52,6 +52,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 80 g honey
     quantity: 80
     unit: g
@@ -116,10 +117,10 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
-    coverage: 0.95
+    coverage: 0.93
   inflammation:
     score: 0.6
     band: mildly-pro-inflammatory

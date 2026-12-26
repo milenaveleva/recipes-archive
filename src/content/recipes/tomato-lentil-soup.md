@@ -33,6 +33,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 parsley root
     group: Main ingredients
     quantity: 1
@@ -42,6 +43,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 2 cloves garlic
     group: Main ingredients
     quantity: 2
@@ -61,6 +63,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 400 g canned diced tomatoes
     group: Main ingredients
     quantity: 400
@@ -70,6 +73,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp tomato paste
     group: Main ingredients
     quantity: 1
@@ -80,6 +84,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp dried oregano
     group: Main ingredients
     quantity: 0.5
@@ -90,6 +95,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp dried thyme
     group: Main ingredients
     quantity: 0.5
@@ -100,6 +106,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp paprika
     group: Main ingredients
     quantity: 0.5
@@ -110,6 +117,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground nutmeg
     group: Main ingredients
     quantity: 1
@@ -120,6 +128,7 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     group: Main ingredients
     quantity: 2
@@ -139,6 +148,7 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp balsamic vinegar
     group: Main ingredients
     quantity: 2
@@ -149,6 +159,7 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp caraway seeds
     group: Pantry staples
     quantity: 0.5
@@ -159,6 +170,7 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 l water
     group: Pantry staples
     quantity: 1
@@ -170,6 +182,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 206
@@ -192,7 +205,7 @@ nutrition:
     measuredGiPct: 56
   nutriScore:
     grade: A
-    points: -3
+    points: -1
     category: general
     version: "2023"
     coverage: 1

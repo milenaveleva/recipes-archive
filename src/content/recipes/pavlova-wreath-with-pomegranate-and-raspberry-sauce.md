@@ -100,6 +100,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: seeds of 1 pomegranate
     group: To decorate
     quantity: 1
@@ -130,7 +131,7 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: D
-    points: 13
+    points: 12
     category: general
     version: "2023"
     coverage: 1

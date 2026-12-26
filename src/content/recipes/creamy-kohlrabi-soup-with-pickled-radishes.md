@@ -25,6 +25,7 @@ ingredients:
     fdcId: 168424
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 parsley roots
     group: For the soup and the pickle
     quantity: 2
@@ -34,6 +35,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1 onion
     group: For the soup and the pickle
     quantity: 1
@@ -63,6 +65,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 120 ml plant-based cooking cream
     group: For the soup and the pickle
     quantity: 120
@@ -73,6 +76,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 25 ml red wine vinegar, for the soup
     group: For the soup and the pickle
     quantity: 25
@@ -84,6 +88,7 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 ml red wine vinegar, for the pickling liquid
     group: For the soup and the pickle
     quantity: 100
@@ -140,6 +145,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 5 g parsley, fresh
     group: For the soup and the pickle
     quantity: 5
@@ -150,6 +156,7 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: For the soup and the pickle
     quantity: 1
@@ -160,6 +167,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 bunch radishes
     group: To serve
     quantity: 1
@@ -226,6 +234,7 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 281

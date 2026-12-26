@@ -25,6 +25,7 @@ ingredients:
     fdcId: 9000142
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 200 g tofu
     quantity: 200
     unit: g

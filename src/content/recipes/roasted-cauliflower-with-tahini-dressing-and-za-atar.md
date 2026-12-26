@@ -54,6 +54,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 2 tsp tahini
     group: Dressing
     quantity: 2
@@ -104,6 +105,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 2 tbsp chopped parsley, fresh
     group: To serve
     quantity: 2
@@ -148,7 +150,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -1
     category: general
     version: "2023"
     coverage: 1

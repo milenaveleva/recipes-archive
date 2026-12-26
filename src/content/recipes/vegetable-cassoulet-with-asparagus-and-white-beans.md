@@ -35,6 +35,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g oyster mushrooms
     group: Cassoulet
     quantity: 150
@@ -53,6 +54,7 @@ ingredients:
     fdcId: 170419
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 5.5 tbsp olive oil
     group: Cassoulet
     quantity: 5.5
@@ -91,6 +93,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tbsp lemon juice
     group: Cassoulet
     quantity: 0.5
@@ -101,6 +104,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 300 ml water
     group: Cassoulet
     quantity: 300
@@ -112,6 +116,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp chopped parsley
     group: Cassoulet
     quantity: 1
@@ -182,7 +187,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1

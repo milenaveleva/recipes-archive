@@ -88,6 +88,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 ml water
     quantity: 200
     unit: ml
@@ -98,6 +99,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 160 g brown rice, dry
     quantity: 160
     unit: g
@@ -107,6 +109,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 837

@@ -213,6 +213,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tbsp garlic-infused olive oil
     group: Sticky tofu
     quantity: 1
@@ -254,6 +255,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 827
@@ -276,7 +278,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

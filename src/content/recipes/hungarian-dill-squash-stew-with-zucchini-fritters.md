@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170487
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 g zucchini
     group: For the squash stew and fritters
     quantity: 500
@@ -60,6 +61,7 @@ ingredients:
     fdcId: 172233
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g plant-based sour cream
     group: For the squash stew and fritters
     quantity: 200
@@ -69,6 +71,7 @@ ingredients:
     fdcId: 82019693
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 egg
     group: For the squash stew and fritters
     quantity: 1
@@ -86,6 +89,7 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 80 g whole-wheat breadcrumbs
     group: For the squash stew and fritters
     quantity: 80
@@ -138,6 +142,7 @@ ingredients:
     fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground black pepper
     group: Seasoning and frying
     quantity: 1
@@ -148,6 +153,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp sweet paprika
     group: Seasoning and frying
     quantity: 1
@@ -168,6 +174,7 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 ml water
     group: Seasoning and frying
     quantity: 150
@@ -179,6 +186,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 417
@@ -200,8 +208,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 56
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -261,15 +269,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.229
+    load: 14.344
     ratios:
-      oligos: 11.117
+      oligos: 11.232
       fructose: 6.122
       polyols: 0.011
       lactose: 0.09
     perServing:
-      fructan_g: 2.092
-      gos_g: 0.247
+      fructan_g: 2.094
+      gos_g: 0.28
       excessFructose_g: 0.918
       lactose_g: 0.09
       sorbitol_g: 0.002

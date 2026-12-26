@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g arugula
     quantity: 150
     unit: g

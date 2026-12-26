@@ -26,6 +26,7 @@ ingredients:
     fdcId: 2346397
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 3 tbsp chia seeds
     quantity: 3
     unit: tbsp

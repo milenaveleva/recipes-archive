@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 whole-wheat pitas
     group: Salad base and vegetables
     quantity: 2

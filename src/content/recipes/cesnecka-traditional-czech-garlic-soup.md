@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1.2 l vegetable stock
     group: Ingredients
     quantity: 1.2
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 8 cloves garlic
     group: Ingredients
     quantity: 8
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     group: Ingredients
     quantity: 1
@@ -63,6 +66,7 @@ ingredients:
     fdcId: 170928
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     group: Ingredients
     quantity: 2
@@ -80,6 +84,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 110

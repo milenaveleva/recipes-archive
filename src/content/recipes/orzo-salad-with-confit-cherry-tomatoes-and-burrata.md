@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 300 g cherry tomatoes
     group: Salad
     quantity: 300

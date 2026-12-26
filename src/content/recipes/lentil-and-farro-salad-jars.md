@@ -26,6 +26,7 @@ ingredients:
     fdcId: 84005178
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 pinch paprika
     quantity: 1
     unit: pinch
@@ -62,6 +63,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 60 ml lemon juice
     quantity: 60
     unit: ml

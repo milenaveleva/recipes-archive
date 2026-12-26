@@ -34,6 +34,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp Thai red curry paste
     group: Main ingredients
     quantity: 2
@@ -54,6 +55,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 red chilli
     group: Main ingredients
     quantity: 1
@@ -72,6 +74,7 @@ ingredients:
     fdcId: 174531
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp honey
     group: Seasoning and pantry
     quantity: 0.5
@@ -82,6 +85,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp sunflower oil
     group: Seasoning and pantry
     quantity: 2

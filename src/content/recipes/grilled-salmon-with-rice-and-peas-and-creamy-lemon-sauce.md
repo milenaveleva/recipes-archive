@@ -49,6 +49,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
@@ -138,7 +139,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1

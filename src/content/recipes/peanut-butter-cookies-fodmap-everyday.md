@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 270 g smooth natural peanut butter
     quantity: 270
     unit: g
@@ -92,7 +93,7 @@ nutrition:
     measuredGiPct: 60
   nutriScore:
     grade: E
-    points: 22
+    points: 19
     category: general
     version: "2023"
     coverage: 1

@@ -105,6 +105,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 50 g celery, finely diced
     group: For the salad
     quantity: 50

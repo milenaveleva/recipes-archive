@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1½ tbsp extra virgin olive oil
     group: Main ingredients
     quantity: 1.5
@@ -47,6 +48,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 228

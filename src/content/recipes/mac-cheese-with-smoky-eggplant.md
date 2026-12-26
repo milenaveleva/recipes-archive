@@ -25,6 +25,7 @@ ingredients:
     fdcId: 9000172
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1½ cups green peas
     group: Pasta
     quantity: 1.5

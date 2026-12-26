@@ -25,6 +25,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 4 tbsp extra virgin olive oil
     group: Salad
     quantity: 4

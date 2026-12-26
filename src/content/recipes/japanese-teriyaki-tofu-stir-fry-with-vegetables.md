@@ -135,6 +135,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tsp sesame oil
     group: Teriyaki sauce and frying
     quantity: 1
@@ -187,7 +188,7 @@ nutrition:
     measuredGiPct: 54
   nutriScore:
     grade: A
-    points: -4
+    points: 0
     category: general
     version: "2023"
     coverage: 1

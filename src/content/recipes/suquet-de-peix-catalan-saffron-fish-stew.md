@@ -24,6 +24,7 @@ ingredients:
     fdcId: 95401253
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 g potatoes
     group: Main ingredients
     quantity: 500
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g canned chopped tomatoes
     group: Main ingredients
     quantity: 200
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Main ingredients
     quantity: 1
@@ -69,6 +72,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: Main ingredients
     quantity: 1
@@ -79,6 +83,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 ml vegetable broth
     group: Main ingredients
     quantity: 500
@@ -89,6 +94,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 g almonds
     group: Main ingredients
     quantity: 40
@@ -108,6 +114,7 @@ ingredients:
     fdcId: 170934
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g parsley, fresh
     group: Main ingredients
     quantity: 20
@@ -148,6 +155,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 396

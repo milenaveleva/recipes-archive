@@ -26,6 +26,7 @@ ingredients:
     fdcId: 89034234
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 g chestnuts (cooked, peeled)
     group: Soup base
     quantity: 250
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 82015039
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 750 ml vegetable broth
     group: Soup base
     quantity: 750
@@ -46,6 +48,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 g plant-based cooking cream
     group: Soup base
     quantity: 150
@@ -55,6 +58,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Seasonings and basics
     quantity: 2
@@ -64,6 +68,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp olive oil
     group: Seasonings and basics
     quantity: 1
@@ -73,6 +78,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ground black pepper, 1 pinch
     group: Seasonings and basics
     quantity: 1
@@ -83,6 +89,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 whole-wheat baguette
     group: For serving and crunchy topping
     quantity: 1
@@ -101,6 +108,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 367

@@ -46,9 +46,9 @@ nutrition:
     sodium_mg: 5
     availableCarb_g: 0
   nutriScore:
-    grade: A
+    grade: B
     points: 0
-    category: general
+    category: beverage
     version: "2023"
     coverage: 1
   inflammation:

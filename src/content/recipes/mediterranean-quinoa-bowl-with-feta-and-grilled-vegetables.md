@@ -25,6 +25,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 zucchini
     group: Bowl
     quantity: 1

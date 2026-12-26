@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 400 g canned chopped tomatoes
     quantity: 400
     unit: g
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g feta cheese
     quantity: 100
     unit: g
@@ -74,6 +76,7 @@ ingredients:
     fdcId: 84009190
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g fresh spinach
     quantity: 200
     unit: g
@@ -82,6 +85,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 45 ml lemon juice
     quantity: 45
     unit: ml
@@ -91,6 +95,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tbsp grated lemon zest
     quantity: 0.5
     unit: tbsp
@@ -100,6 +105,7 @@ ingredients:
     fdcId: 169103
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 400 g red bell peppers
     quantity: 400
     unit: g
@@ -108,6 +114,7 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried oregano
     quantity: 1
     unit: tsp
@@ -117,6 +124,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 430

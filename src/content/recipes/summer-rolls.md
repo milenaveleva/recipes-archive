@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp sambal oelek
     group: Sweet Chili Sauce
     quantity: 2
@@ -87,7 +88,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 1/8 tsp low-sodium soy sauce
     group: Pickled Carrots
     quantity: 0.125
@@ -178,6 +180,7 @@ ingredients:
     fdcId: 81001115
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 12 rice paper wrappers (22 cm)
     group: Summer Rolls
     quantity: 12
@@ -277,7 +280,7 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1

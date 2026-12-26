@@ -83,6 +83,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 30 ml fresh lemon juice
     quantity: 30
     unit: ml

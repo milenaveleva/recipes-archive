@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 110 g canned tuna in water, drained (one 150 g can)
     group: Salad base
     quantity: 110

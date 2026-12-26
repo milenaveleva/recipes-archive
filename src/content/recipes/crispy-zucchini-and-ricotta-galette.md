@@ -55,6 +55,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 2 zucchini
     group: Pastry and filling
     quantity: 2

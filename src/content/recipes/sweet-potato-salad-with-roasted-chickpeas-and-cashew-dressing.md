@@ -35,6 +35,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp sweet paprika
     group: Main ingredients
     quantity: 1

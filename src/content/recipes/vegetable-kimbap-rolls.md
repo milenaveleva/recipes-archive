@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 nori sheets
     quantity: 2
     item: nori sheets

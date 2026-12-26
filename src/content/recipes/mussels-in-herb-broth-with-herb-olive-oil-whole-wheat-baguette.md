@@ -42,6 +42,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 45 ml lemon juice
     quantity: 45
     unit: ml
@@ -51,6 +52,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic
     quantity: 4
     unit: cloves
@@ -59,6 +61,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 11 tbsp extra virgin olive oil
     quantity: 11
     unit: tbsp
@@ -91,6 +94,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp olive oil
     quantity: 3
     unit: tbsp
@@ -100,6 +104,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -107,6 +112,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 774

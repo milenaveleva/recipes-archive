@@ -23,6 +23,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 onions
     group: Ingredients
     quantity: 2
@@ -78,6 +79,7 @@ ingredients:
     fdcId: 169986
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 ml plant-based cooking cream
     group: Ingredients
     quantity: 200
@@ -88,6 +90,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 ml lemon juice
     group: Ingredients
     quantity: 20
@@ -116,6 +119,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 ml water
     group: Ingredients
     quantity: 200
@@ -127,6 +131,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 327
@@ -149,7 +154,7 @@ nutrition:
     measuredGiPct: 24
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1

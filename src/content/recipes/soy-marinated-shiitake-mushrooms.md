@@ -58,6 +58,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 9 g fresh ginger, sliced
     quantity: 9
     unit: g
@@ -89,7 +90,7 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1

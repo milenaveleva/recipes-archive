@@ -25,6 +25,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g radicchio, thinly sliced
     group: Salad
     quantity: 150
@@ -95,6 +96,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 45 ml lemon juice
     group: Dressing
     quantity: 45

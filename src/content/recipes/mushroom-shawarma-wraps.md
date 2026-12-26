@@ -157,6 +157,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tbsp dill, fresh, chopped
     group: Zucchini-cashew sauce
     quantity: 1

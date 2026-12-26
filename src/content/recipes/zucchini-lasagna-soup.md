@@ -25,6 +25,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 6 cloves garlic, finely chopped
     group: Soup
     quantity: 6
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp tomato paste
     group: Soup
     quantity: 2
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1.2 l vegetable broth
     group: Soup
     quantity: 1.2
@@ -56,6 +59,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 3 cups crushed tomatoes
     group: Soup
     quantity: 3
@@ -66,6 +70,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 27 g dry-packed sun-dried tomatoes
     group: Soup
     quantity: 27
@@ -75,6 +80,7 @@ ingredients:
     fdcId: 168567
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp dried oregano
     group: Soup
     quantity: 1
@@ -85,6 +91,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp dried basil
     group: Soup
     quantity: 2
@@ -95,6 +102,7 @@ ingredients:
     fdcId: 171317
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp red pepper flakes
     group: Soup
     quantity: 0.5
@@ -105,6 +113,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 medium zucchini, cut into ribbons
     group: Soup
     quantity: 1
@@ -115,6 +124,7 @@ ingredients:
     fdcId: 169291
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 12 g basil leaves, fresh, to serve
     group: Soup
     quantity: 12

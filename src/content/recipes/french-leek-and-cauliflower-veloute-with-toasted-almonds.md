@@ -23,6 +23,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 g cauliflower
     quantity: 500
     unit: g
@@ -31,6 +32,7 @@ ingredients:
     fdcId: 169986
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic
     quantity: 3
     unit: cloves
@@ -57,6 +59,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     quantity: 150
     unit: ml
@@ -66,6 +69,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 g thyme, fresh
     quantity: 3
     unit: g
@@ -75,6 +79,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1/4 tsp ground nutmeg
     quantity: 0.25
     unit: tsp
@@ -84,6 +89,7 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1/4 tsp ground white pepper
     quantity: 0.25
     unit: tsp
@@ -93,6 +99,7 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 g flaked almonds
     quantity: 40
     unit: g

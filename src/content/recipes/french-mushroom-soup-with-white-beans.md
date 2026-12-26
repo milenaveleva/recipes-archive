@@ -34,6 +34,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g shallots
     group: Main ingredients
     quantity: 150
@@ -62,6 +63,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml vegetable broth
     group: Main ingredients
     quantity: 150
@@ -72,6 +74,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp lemon juice
     group: Main ingredients
     quantity: 1.5
@@ -82,6 +85,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable broth
     group: Main ingredients
     quantity: 800
@@ -92,6 +96,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1⅓ tbsp extra virgin olive oil
     group: Pantry
     quantity: 1.333
@@ -122,6 +127,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 g parsley, fresh
     group: To serve
     quantity: 10

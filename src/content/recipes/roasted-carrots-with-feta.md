@@ -105,6 +105,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -136,7 +137,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: C
-    points: 10
+    points: 9
     category: general
     version: "2023"
     coverage: 1

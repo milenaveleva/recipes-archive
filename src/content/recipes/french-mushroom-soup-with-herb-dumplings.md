@@ -51,6 +51,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: Soup
     quantity: 1
@@ -61,6 +62,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable broth
     group: Soup
     quantity: 1
@@ -71,6 +73,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 sprigs thyme, fresh
     group: Soup
     quantity: 4
@@ -81,6 +84,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     group: Soup
     quantity: 1
@@ -101,6 +105,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3¼ tbsp extra virgin olive oil
     group: Herb dumplings
     quantity: 3.25
@@ -111,6 +116,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 egg
     group: Herb dumplings
     quantity: 1
@@ -119,6 +125,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 80 g whole-wheat flour
     group: Herb dumplings
     quantity: 80
@@ -128,6 +135,7 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g parsley, fresh
     group: Herb dumplings
     quantity: 20

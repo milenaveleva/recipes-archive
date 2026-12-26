@@ -57,6 +57,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 tbsp grated lemon zest
     quantity: 2
     unit: tbsp

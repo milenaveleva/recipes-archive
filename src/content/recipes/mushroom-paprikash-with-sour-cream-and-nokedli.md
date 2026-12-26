@@ -105,6 +105,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp sunflower oil
     group: Spices and pantry
     quantity: 3

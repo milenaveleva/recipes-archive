@@ -23,6 +23,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 celery stalks, chopped
     quantity: 2
     item: celery stalks
@@ -31,6 +32,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 450 g portobello mushrooms, stems removed and chopped
     quantity: 450
     unit: g
@@ -40,6 +42,7 @@ ingredients:
     fdcId: 169255
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic, minced
     quantity: 4
     unit: cloves
@@ -49,6 +52,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 carrots, roughly chopped
     quantity: 2
     item: carrots
@@ -57,6 +61,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 680 g potatoes, quartered
     quantity: 680
     unit: g
@@ -66,6 +71,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp thyme leaves, fresh
     quantity: 2
     unit: tbsp
@@ -76,6 +82,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp rosemary, fresh, chopped
     quantity: 1
     unit: tbsp
@@ -86,6 +93,7 @@ ingredients:
     fdcId: 173473
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 720 ml water
     quantity: 720
     unit: ml
@@ -96,6 +104,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp tomato paste
     quantity: 1
     unit: tbsp
@@ -105,6 +114,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp arrowroot starch, to thicken (optional)
     quantity: 2
     unit: tbsp
@@ -115,6 +125,7 @@ ingredients:
     fdcId: 84003983
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp cold water
     quantity: 3
     unit: tbsp
@@ -124,7 +135,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 2 tbsp parsley, fresh, chopped, to garnish
     quantity: 2
     unit: tbsp
@@ -157,7 +169,7 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

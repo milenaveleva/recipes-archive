@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 86 g chickpeas, dry
     group: Pulses and vegetables
     quantity: 86
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 250 g cherry tomatoes
     group: Pulses and vegetables
     quantity: 250
@@ -160,7 +162,7 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: A
-    points: -3
+    points: -6
     category: general
     version: "2023"
     coverage: 1

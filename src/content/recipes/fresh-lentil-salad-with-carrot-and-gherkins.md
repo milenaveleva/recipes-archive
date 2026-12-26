@@ -26,6 +26,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 medium carrot
     group: Ingredients
     quantity: 1
@@ -95,6 +96,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 217
@@ -117,7 +119,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -6
+    points: -2
     category: general
     version: "2023"
     coverage: 0.81
@@ -171,15 +173,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.335
+    load: 10.093
     ratios:
-      oligos: 8.664
+      oligos: 9.422
       fructose: 1.013
       polyols: 0.33
       lactose: 0
     perServing:
-      fructan_g: 1.453
-      gos_g: 0.508
+      fructan_g: 1.535
+      gos_g: 0.653
       excessFructose_g: 0.152
       lactose_g: 0
       sorbitol_g: 0

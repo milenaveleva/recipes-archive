@@ -74,6 +74,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 140 g lacinato kale
     group: Salad
     quantity: 140

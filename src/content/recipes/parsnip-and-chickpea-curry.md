@@ -24,6 +24,7 @@ ingredients:
     fdcId: 84006328
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 144 g chickpeas, dry
     group: Curry base
     quantity: 144
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 400 g canned chopped tomatoes
     group: Curry base
     quantity: 400
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 ml reduced-fat coconut milk
     group: Curry base
     quantity: 250
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Curry base
     quantity: 1
@@ -129,6 +133,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g coriander, fresh
     group: To serve
     quantity: 20

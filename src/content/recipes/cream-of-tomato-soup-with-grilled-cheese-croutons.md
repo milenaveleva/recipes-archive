@@ -45,6 +45,7 @@ ingredients:
     fdcId: 84009222
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp black pepper
     group: Soup
     quantity: 0.25
@@ -55,6 +56,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 75 ml plant-based cooking cream
     group: Soup
     quantity: 75
@@ -65,6 +67,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 slices whole-wheat bread
     group: Grilled Cheese Croutons
     quantity: 4

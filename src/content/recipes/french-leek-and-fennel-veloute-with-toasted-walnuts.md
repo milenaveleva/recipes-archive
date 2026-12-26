@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 fennel bulb
     group: Soup base
     quantity: 1
@@ -32,6 +33,7 @@ ingredients:
     fdcId: 169385
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 ml vegetable broth
     group: Soup base
     quantity: 100
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: Soup base
     quantity: 1
@@ -52,6 +55,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 750 ml vegetable broth
     group: Soup base
     quantity: 750
@@ -62,6 +66,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: Soup base
     quantity: 150
@@ -72,6 +77,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2½ tbsp extra virgin olive oil
     group: Seasoning and fat
     quantity: 2.5
@@ -92,6 +98,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 g walnuts
     group: To serve
     quantity: 40

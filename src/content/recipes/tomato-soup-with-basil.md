@@ -24,6 +24,7 @@ ingredients:
     fdcId: 93000161
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 medium shallots
     quantity: 2
     unit: medium
@@ -58,6 +59,7 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 g vegan parmesan
     quantity: 50
     unit: g
@@ -73,6 +75,7 @@ ingredients:
     fdcId: 174091
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp honey
     quantity: 1
     unit: tsp
@@ -82,6 +85,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml water
     group: Pantry staples
     quantity: 400
@@ -93,6 +97,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 293
@@ -114,8 +119,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 26
   nutriScore:
-    grade: A
-    points: -5
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.14

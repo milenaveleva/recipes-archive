@@ -66,6 +66,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 6 tbsp extra virgin olive oil
     quantity: 6
     unit: tbsp

@@ -72,6 +72,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
   - raw: 1 pinch ground nutmeg
     group: Main ingredients
     quantity: 1

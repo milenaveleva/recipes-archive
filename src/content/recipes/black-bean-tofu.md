@@ -26,6 +26,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 840 ml water
     quantity: 840
     unit: ml
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 110
@@ -58,7 +60,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -10
+    points: -1
     category: general
     version: "2023"
     coverage: 1

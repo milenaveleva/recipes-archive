@@ -53,6 +53,7 @@ ingredients:
     fdcId: 790085
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 300 ml vegetable stock
     group: Soup base
     quantity: 300
@@ -63,6 +64,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp lemon juice
     group: Soup base
     quantity: 3
@@ -73,6 +75,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable stock
     group: Soup base
     quantity: 800
@@ -83,6 +86,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried thyme
     group: Soup base
     quantity: 1
@@ -103,6 +107,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 whole-wheat baguette
     group: Toasts and serving
     quantity: 1

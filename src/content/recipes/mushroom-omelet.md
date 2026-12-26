@@ -33,6 +33,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: black pepper, freshly ground, to taste
     item: black pepper
     note: freshly ground, to taste

@@ -27,6 +27,7 @@ ingredients:
     fdcId: 94704962
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 beetroot
     quantity: 1
     item: beetroot
@@ -72,6 +73,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp olive oil
     quantity: 1
     unit: tsp

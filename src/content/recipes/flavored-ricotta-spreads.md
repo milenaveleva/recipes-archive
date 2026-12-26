@@ -264,6 +264,7 @@ nutrition:
     points: 6
     category: general
     version: "2023"
+    isCheese: true
     coverage: 1
   inflammation:
     score: -0.3

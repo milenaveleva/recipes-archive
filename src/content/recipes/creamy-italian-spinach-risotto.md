@@ -25,6 +25,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 125 g fresh spinach
     quantity: 125
     unit: g
@@ -42,6 +43,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml vegetable broth
     quantity: 150
     unit: ml
@@ -51,6 +53,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp lemon juice
     quantity: 1.5
     unit: tbsp
@@ -60,6 +63,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 shallots
     quantity: 2
     item: shallots
@@ -102,6 +106,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
     unit: tbsp
@@ -120,6 +125,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 908

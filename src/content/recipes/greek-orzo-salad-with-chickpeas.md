@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 86 g chickpeas, dry
     quantity: 86
     unit: g
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 150 g cherry tomatoes, halved
     quantity: 150
     unit: g

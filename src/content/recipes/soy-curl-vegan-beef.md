@@ -144,6 +144,7 @@ ingredients:
     fdcId: 89032731
     matchConfidence: high
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 301
@@ -166,7 +167,7 @@ nutrition:
     measuredGiPct: 25
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 0.86

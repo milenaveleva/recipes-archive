@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 280 g artichoke hearts, drained
     quantity: 280
     unit: g
@@ -114,7 +115,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 30 g frozen petite peas
     group: Casserole
     quantity: 30
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 83130527
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp olive oil
     group: Casserole
     quantity: 3
@@ -83,6 +85,7 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 480 ml vegetable stock, warmed
     group: Casserole
     quantity: 480
@@ -94,6 +97,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 180 ml oat milk, unsweetened, at room temperature
     group: Casserole
     quantity: 180
@@ -105,6 +109,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp low-sodium soy sauce
     group: Casserole
     quantity: 2
@@ -115,6 +120,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 55 g sharp cheddar, shredded
     group: Casserole
     quantity: 55

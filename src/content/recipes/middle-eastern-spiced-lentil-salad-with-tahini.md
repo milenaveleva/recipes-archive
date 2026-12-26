@@ -25,6 +25,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 onions
     group: Salad base
     quantity: 2
@@ -109,6 +110,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 4 tbsp extra virgin olive oil
     group: Spices and pantry
     quantity: 4
@@ -227,15 +229,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.318
+    load: 17.265
     ratios:
-      oligos: 14.572
+      oligos: 15.519
       fructose: 3.491
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.496
-      gos_g: 0.79
+      fructan_g: 2.598
+      gos_g: 0.972
       excessFructose_g: 0.524
       lactose_g: 0
       sorbitol_g: 0

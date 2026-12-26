@@ -50,7 +50,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 25
@@ -72,8 +73,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 8
     category: general
     version: "2023"
     coverage: 1

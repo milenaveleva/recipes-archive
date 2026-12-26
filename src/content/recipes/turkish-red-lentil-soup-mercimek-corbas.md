@@ -51,6 +51,7 @@ ingredients:
     fdcId: 170027
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 carrots, peeled and chopped
     quantity: 2
     item: carrots
@@ -59,6 +60,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 190 g red lentils, dry
     quantity: 190
     unit: g
@@ -68,6 +70,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp tomato paste
     quantity: 2
     unit: tbsp
@@ -77,6 +80,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cumin
     quantity: 1
     unit: tsp
@@ -86,6 +90,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground coriander
     quantity: 0.5
     unit: tsp
@@ -95,6 +100,7 @@ ingredients:
     fdcId: 92006194
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp Aleppo pepper flakes
     quantity: 2
     unit: tsp
@@ -115,6 +121,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 45 ml lemon juice (1 large lemon, in wedges)
     quantity: 45
     unit: ml
@@ -147,7 +154,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -3
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -198,15 +205,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.463
+    load: 6.946
     ratios:
-      oligos: 6.206
+      oligos: 6.688
       fructose: 0.303
       polyols: 0.212
       lactose: 0
     perServing:
-      fructan_g: 1.063
-      gos_g: 0.322
+      fructan_g: 1.116
+      gos_g: 0.415
       excessFructose_g: 0.045
       lactose_g: 0
       sorbitol_g: 0.002

@@ -27,6 +27,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 310 g frozen shelled edamame, thawed
     group: Chickpeas and Edamame
     quantity: 310
@@ -198,6 +199,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 65 g pumpkin seeds, raw
     group: To Finish
     quantity: 65
@@ -239,7 +241,7 @@ nutrition:
     measuredGiPct: 55
   nutriScore:
     grade: A
-    points: -6
+    points: -7
     category: general
     version: "2023"
     coverage: 1

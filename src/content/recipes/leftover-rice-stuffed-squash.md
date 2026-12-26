@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 onion
     group: For the stuffed squash
     quantity: 1

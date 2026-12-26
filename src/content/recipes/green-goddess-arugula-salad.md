@@ -82,6 +82,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 60 ml water
     group: For the Green Goddess Dressing
     quantity: 60
@@ -93,6 +94,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 30 ml lemon juice
     group: For the Green Goddess Dressing
     quantity: 30
@@ -164,7 +166,7 @@ nutrition:
     measuredGiPct: 59
   nutriScore:
     grade: A
-    points: -6
+    points: -4
     category: general
     version: "2023"
     coverage: 1

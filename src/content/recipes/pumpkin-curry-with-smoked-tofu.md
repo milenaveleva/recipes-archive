@@ -34,6 +34,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 28 g garlic
     quantity: 28
     unit: g
@@ -42,6 +43,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 300 g smoked tofu
     quantity: 300
     unit: g
@@ -50,6 +52,7 @@ ingredients:
     fdcId: 92006866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 40 g tomato paste
     quantity: 40
     unit: g
@@ -58,6 +61,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 160 ml reduced-fat coconut milk
     quantity: 160
     unit: ml
@@ -67,6 +71,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 5 g curry paste
     quantity: 5
     unit: g
@@ -75,6 +80,7 @@ ingredients:
     fdcId: 84006469
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 5 ml low-sodium soy sauce
     quantity: 5
     unit: ml
@@ -84,6 +90,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 g Thai basil
     quantity: 10
     unit: g
@@ -119,6 +126,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 551
@@ -140,8 +148,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -198,15 +206,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.779
+    load: 19.89
     ratios:
-      oligos: 16.564
+      oligos: 16.675
       fructose: 0.301
       polyols: 6.128
       lactose: 0
     perServing:
-      fructan_g: 3.093
-      gos_g: 0.282
+      fructan_g: 3.1
+      gos_g: 0.309
       excessFructose_g: 0.045
       lactose_g: 0
       sorbitol_g: 0.003

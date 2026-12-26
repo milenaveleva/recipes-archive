@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 260 g onions
     group: Ingredients
     quantity: 260
@@ -70,6 +71,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g dried mushrooms
     group: Ingredients
     quantity: 10
@@ -80,6 +82,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 5½ tbsp extra virgin olive oil
     group: Ingredients
     quantity: 5.5
@@ -119,6 +122,7 @@ ingredients:
     fdcId: 170928
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground caraway
     group: Ingredients
     quantity: 0.5
@@ -137,6 +141,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 355

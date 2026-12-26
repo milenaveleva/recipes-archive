@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g frozen green peas
     group: Ingredients
     quantity: 200
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 170419
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Ingredients
     quantity: 400
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 ml reduced-fat coconut milk
     group: Ingredients
     quantity: 250
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Ingredients
     quantity: 1
@@ -90,6 +94,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Spices and pantry
     quantity: 2
@@ -140,6 +145,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g coriander, fresh
     group: To serve
     quantity: 20
@@ -183,7 +189,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -239,15 +245,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.602
+    load: 14.554
     ratios:
-      oligos: 11.912
+      oligos: 12.864
       fructose: 3.379
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.999
-      gos_g: 0.703
+      fructan_g: 2.102
+      gos_g: 0.886
       excessFructose_g: 0.507
       lactose_g: 0
       sorbitol_g: 0

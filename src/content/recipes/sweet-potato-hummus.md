@@ -34,6 +34,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 small clove garlic
     quantity: 1
     unit: small
@@ -122,7 +123,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 49 g lentils, dry
     group: For roasted lentil topping
     quantity: 49
@@ -133,6 +135,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp olive oil
     group: For roasted lentil topping
     quantity: 1
@@ -195,7 +198,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

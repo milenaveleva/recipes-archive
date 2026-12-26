@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g sweet potato
     group: Main ingredients
     quantity: 400
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 168482
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Main ingredients
     quantity: 400
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Main ingredients
     quantity: 400
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Aromatics and spices
     quantity: 1
@@ -130,6 +134,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 320 g brown basmati rice, dry
     group: To serve
     quantity: 320
@@ -140,6 +145,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g coriander, fresh
     group: To serve
     quantity: 20
@@ -182,8 +188,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -240,15 +246,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.933
+    load: 12.885
     ratios:
-      oligos: 10.694
+      oligos: 11.646
       fructose: 2.478
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.789
-      gos_g: 0.68
+      fructan_g: 1.892
+      gos_g: 0.862
       excessFructose_g: 0.372
       lactose_g: 0
       sorbitol_g: 0

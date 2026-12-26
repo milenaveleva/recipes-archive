@@ -89,6 +89,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 30 g almonds
     quantity: 30
     unit: g

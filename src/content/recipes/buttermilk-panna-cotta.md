@@ -48,6 +48,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1½ tsp unflavoured gelatin powder
     group: Panna Cotta
     quantity: 1.5

@@ -41,6 +41,7 @@ ingredients:
     fdcId: 169295
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 g zucchini
     quantity: 500
     unit: g
@@ -49,6 +50,7 @@ ingredients:
     fdcId: 169291
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g onion
     quantity: 100
     unit: g
@@ -57,6 +59,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic
     quantity: 2
     unit: cloves
@@ -65,6 +68,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g Greek yogurt
     quantity: 100
     unit: g
@@ -96,6 +100,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g cornmeal
     quantity: 100
     unit: g
@@ -133,6 +138,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 634

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tomatoes, chopped
     quantity: 3
     item: tomatoes

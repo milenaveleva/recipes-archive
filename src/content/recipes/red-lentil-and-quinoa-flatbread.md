@@ -46,6 +46,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: drained
   - raw: 1 tsp mustard powder
     group: For the batter
     quantity: 1
@@ -117,6 +118,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 297
@@ -139,7 +141,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1

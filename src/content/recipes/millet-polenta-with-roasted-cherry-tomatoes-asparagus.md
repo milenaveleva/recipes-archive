@@ -81,6 +81,7 @@ ingredients:
     fdcId: 94704962
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 80 g onion, diced
     group: Millet polenta
     quantity: 80
@@ -112,6 +113,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 398

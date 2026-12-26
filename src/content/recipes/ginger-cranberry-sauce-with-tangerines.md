@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 200 g honey
     quantity: 200
     unit: g

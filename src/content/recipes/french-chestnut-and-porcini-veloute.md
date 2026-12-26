@@ -33,6 +33,7 @@ ingredients:
     fdcId: 82015039
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 shallots
     group: For the soup
     quantity: 2
@@ -60,6 +61,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: For the soup
     quantity: 1
@@ -70,6 +72,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 600 ml vegetable broth
     group: For the soup
     quantity: 600
@@ -80,6 +83,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: For the soup
     quantity: 150
@@ -90,6 +94,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried thyme
     group: For the soup
     quantity: 1
@@ -120,6 +125,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 208

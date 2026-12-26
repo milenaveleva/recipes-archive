@@ -36,6 +36,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 cloves garlic
     group: Main ingredients
     quantity: 2

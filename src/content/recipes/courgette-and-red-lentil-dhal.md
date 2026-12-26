@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 courgette
     group: For the curry
     quantity: 1
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 169291
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: For the curry
     quantity: 400
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 ml reduced-fat coconut milk
     group: For the curry
     quantity: 250
@@ -52,6 +55,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: For the curry
     quantity: 1
@@ -89,6 +93,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp sunflower oil
     group: Spices and basics
     quantity: 2
@@ -139,6 +144,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml water, for cooking
     group: Side and to serve
     quantity: 800
@@ -151,6 +157,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 10 g coriander, fresh
     group: Side and to serve
     quantity: 10
@@ -194,7 +201,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1

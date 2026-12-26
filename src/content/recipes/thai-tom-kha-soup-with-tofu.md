@@ -24,6 +24,7 @@ ingredients:
     fdcId: 172475
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Soup base and vegetables
     quantity: 400
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 600 ml vegetable stock
     group: Soup base and vegetables
     quantity: 600
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 g white mushrooms
     group: Soup base and vegetables
     quantity: 200
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 169251
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 stalks lemongrass
     group: Soup base and vegetables
     quantity: 2
@@ -83,6 +87,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 spring onions
     group: Soup base and vegetables
     quantity: 3
@@ -99,6 +104,7 @@ ingredients:
     fdcId: 88143836
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 ml lime juice
     group: Seasoning and serving
     quantity: 30
@@ -119,6 +125,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g honey
     group: Seasoning and serving
     quantity: 15
@@ -128,6 +135,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g coriander, fresh
     group: Seasoning and serving
     quantity: 15
@@ -215,15 +223,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.107
+    load: 8.285
     ratios:
-      oligos: 6.142
+      oligos: 6.321
       fructose: 1.829
       polyols: 2.099
       lactose: 0
     perServing:
-      fructan_g: 1.142
-      gos_g: 0.176
+      fructan_g: 1.153
+      gos_g: 0.219
       excessFructose_g: 0.274
       lactose_g: 0
       sorbitol_g: 0.059

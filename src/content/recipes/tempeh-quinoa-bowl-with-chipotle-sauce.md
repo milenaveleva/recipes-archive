@@ -26,6 +26,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 600 ml vegetable broth
     quantity: 600
     unit: ml

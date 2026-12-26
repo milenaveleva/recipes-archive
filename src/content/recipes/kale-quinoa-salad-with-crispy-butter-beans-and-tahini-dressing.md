@@ -26,6 +26,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 170 g lacinato kale, thinly sliced
     quantity: 170
     unit: g
@@ -53,6 +54,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 large shallot, thinly sliced
     quantity: 1
     unit: large

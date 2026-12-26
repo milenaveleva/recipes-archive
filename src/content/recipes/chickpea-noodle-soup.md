@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 130 g carrot, diced
     quantity: 130
     unit: g
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g celery, diced
     quantity: 100
     unit: g
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g chickpeas, dry, soaked and cooked
     quantity: 100
     unit: g
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1.9 l water
     quantity: 1.9
     unit: l
@@ -61,6 +65,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: ½ tbsp onion powder
     quantity: 0.5
     unit: tbsp
@@ -70,6 +75,7 @@ ingredients:
     fdcId: 171327
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp garlic powder
     quantity: 1
     unit: tsp
@@ -79,6 +85,7 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground turmeric
     quantity: 0.5
     unit: tsp
@@ -88,6 +95,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried parsley
     quantity: 1
     unit: tsp
@@ -97,6 +105,7 @@ ingredients:
     fdcId: 170486
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried oregano
     quantity: 1
     unit: tsp
@@ -106,6 +115,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 225 g brown rice fusilli, dry
     quantity: 225
     unit: g
@@ -115,6 +125,7 @@ ingredients:
     fdcId: 9000172
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g parsley, fresh, chopped
     quantity: 15
     unit: g
@@ -146,7 +157,7 @@ nutrition:
     measuredGiPct: 24
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

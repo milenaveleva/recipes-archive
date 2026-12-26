@@ -98,6 +98,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 960 ml vegetable broth
     quantity: 960
     unit: ml

@@ -44,6 +44,7 @@ ingredients:
     fdcId: 169295
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 g cauliflower florets
     quantity: 480
     unit: g
@@ -52,6 +53,7 @@ ingredients:
     fdcId: 169986
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp whole-wheat pastry flour
     quantity: 2
     unit: tbsp
@@ -61,6 +63,7 @@ ingredients:
     fdcId: 790085
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 600 ml vegetable broth
     quantity: 600
     unit: ml
@@ -70,6 +73,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 360 ml oat milk, unsweetened
     quantity: 360
     unit: ml
@@ -80,6 +84,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 bay leaf
     quantity: 1
     item: bay leaf
@@ -96,6 +101,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 ½ tbsp white miso
     quantity: 1.5
     unit: tbsp
@@ -105,6 +111,7 @@ ingredients:
     fdcId: 81017044
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp low-sodium soy sauce
     quantity: 1
     unit: tbsp
@@ -114,6 +121,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 105 g frozen sweet corn
     quantity: 105
     unit: g
@@ -122,6 +130,7 @@ ingredients:
     fdcId: 169998
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 ½ tbsp lemon zest
     quantity: 1.5
     unit: tbsp

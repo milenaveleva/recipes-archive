@@ -24,6 +24,7 @@ ingredients:
     fdcId: 168389
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 320 g brown risotto rice, dry
     group: Main ingredients
     quantity: 320
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 5½ tbsp extra virgin olive oil, cold
     group: Main ingredients
     quantity: 5.5
@@ -74,6 +76,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp lemon juice
     group: Main ingredients
     quantity: 2
@@ -84,6 +87,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 70 g Parmesan, grated
     group: Main ingredients
     quantity: 70
@@ -115,6 +119,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 778
@@ -136,8 +141,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1

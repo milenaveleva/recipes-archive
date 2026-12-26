@@ -33,6 +33,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 4 tbsp extra virgin olive oil
     quantity: 4
     unit: tbsp

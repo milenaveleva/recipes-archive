@@ -52,6 +52,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: Soup
     quantity: 1
@@ -62,6 +63,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1000 ml vegetable stock
     group: Soup
     quantity: 1000
@@ -72,6 +74,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried thyme
     group: Soup
     quantity: 1
@@ -102,6 +105,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g parsley, fresh
     group: To serve
     quantity: 15

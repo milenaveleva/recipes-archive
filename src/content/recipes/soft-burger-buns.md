@@ -78,6 +78,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 338
@@ -100,7 +101,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -3
+    points: -1
     category: general
     version: "2023"
     coverage: 1

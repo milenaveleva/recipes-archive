@@ -105,6 +105,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 455 g squid, cleaned and patted very dry
     quantity: 455
     unit: g

@@ -44,6 +44,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Dough and base
     quantity: 400

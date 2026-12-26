@@ -25,6 +25,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 640 ml water
     group: Quinoa
     quantity: 640
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp garlic powder
     group: Quinoa
     quantity: 1

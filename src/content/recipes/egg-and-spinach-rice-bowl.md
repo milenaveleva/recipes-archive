@@ -74,6 +74,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g low-sodium soy sauce
     quantity: 15
     unit: g

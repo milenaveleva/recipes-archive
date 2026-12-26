@@ -94,6 +94,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 25 g green onions, chopped, to serve
     quantity: 25
     unit: g
@@ -185,6 +186,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 573
@@ -265,15 +267,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.552
+    load: 15.007
     ratios:
-      oligos: 13.478
+      oligos: 13.933
       fructose: 1.694
       polyols: 0.455
       lactose: 0
     perServing:
-      fructan_g: 2.568
-      gos_g: 0.264
+      fructan_g: 2.64
+      gos_g: 0.329
       excessFructose_g: 0.254
       lactose_g: 0
       sorbitol_g: 0.052

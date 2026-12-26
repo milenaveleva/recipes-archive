@@ -43,6 +43,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 30 g nutritional yeast
     quantity: 30
     unit: g
@@ -128,8 +129,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: C
-    points: 10
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1

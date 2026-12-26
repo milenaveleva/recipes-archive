@@ -61,6 +61,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 145 g blanched almonds, soaked
     group: For the almond cheese sauce
     quantity: 145

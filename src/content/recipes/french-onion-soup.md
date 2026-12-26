@@ -33,6 +33,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 g thyme leaves, fresh
     group: Main ingredients
     quantity: 2
@@ -43,6 +44,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp coconut aminos (optional)
     group: Main ingredients
     quantity: 2
@@ -54,6 +56,7 @@ ingredients:
     fdcId: 9000122
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 liter vegetable broth
     group: Main ingredients
     quantity: 1
@@ -64,6 +67,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 bay leaf
     group: Main ingredients
     quantity: 1
@@ -72,6 +76,7 @@ ingredients:
     fdcId: 170917
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp arrowroot starch (optional)
     group: Main ingredients
     quantity: 1.5
@@ -83,6 +88,7 @@ ingredients:
     fdcId: 84003983
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp water
     group: Main ingredients
     quantity: 3
@@ -93,7 +99,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 4 slices whole-grain gluten-free bread, toasted
     group: Topping
     quantity: 4
@@ -113,6 +120,7 @@ ingredients:
     fdcId: 170162
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp arrowroot starch
     group: Topping
     quantity: 1
@@ -123,6 +131,7 @@ ingredients:
     fdcId: 84003983
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp onion powder
     group: Topping
     quantity: 1
@@ -133,6 +142,7 @@ ingredients:
     fdcId: 171327
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp garlic powder
     group: Topping
     quantity: 1
@@ -143,6 +153,7 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lemon juice
     group: Topping
     quantity: 15
@@ -153,6 +164,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp paprika
     group: Topping
     quantity: 0.25
@@ -163,6 +175,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ cup water
     group: Topping
     quantity: 0.5
@@ -173,7 +186,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 277

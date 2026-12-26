@@ -23,6 +23,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic, minced
     quantity: 4
     unit: cloves
@@ -32,6 +33,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 45 g carrot, finely chopped
     quantity: 45
     unit: g
@@ -41,6 +43,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 75 g red bell pepper, diced
     quantity: 75
     unit: g
@@ -50,6 +53,7 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 cup crushed tomatoes
     quantity: 1
     unit: cup
@@ -59,6 +63,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1/3 cup tomato paste
     quantity: 0.333
     unit: cup
@@ -68,6 +73,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 210 g kidney beans, dry
     quantity: 210
     unit: g
@@ -77,6 +83,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 cups water
     quantity: 2
     unit: cups
@@ -87,6 +94,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp ground cumin
     quantity: 2
     unit: tsp
@@ -96,6 +104,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp smoked paprika
     quantity: 1
     unit: tsp
@@ -105,6 +114,7 @@ ingredients:
     fdcId: 9000108
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried oregano
     quantity: 1
     unit: tsp
@@ -114,6 +124,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp chili powder
     quantity: 1
     unit: tbsp
@@ -123,6 +134,7 @@ ingredients:
     fdcId: 171319
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp coconut aminos (optional)
     quantity: 1
     unit: tbsp
@@ -133,6 +145,7 @@ ingredients:
     fdcId: 9000122
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 ml fresh lime juice, to serve
     quantity: 15
     unit: ml
@@ -174,7 +187,7 @@ nutrition:
     measuredGiPct: 64
   nutriScore:
     grade: A
-    points: -6
+    points: -3
     category: general
     version: "2023"
     coverage: 1

@@ -80,6 +80,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 150 g red bell pepper, diced
     quantity: 150
     unit: g

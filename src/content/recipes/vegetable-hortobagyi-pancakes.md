@@ -50,6 +50,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 400 g mixed soup vegetables (carrot, parsley root, celeriac)
     quantity: 400
     unit: g
@@ -164,7 +165,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 0.95

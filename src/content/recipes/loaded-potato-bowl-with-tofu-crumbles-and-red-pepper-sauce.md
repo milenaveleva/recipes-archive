@@ -84,6 +84,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1½ tbsp white miso
     group: For the sauce
     quantity: 1.5
@@ -143,7 +144,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 1 Medjool date, pitted
     group: For the sauce
     quantity: 1
@@ -195,7 +197,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

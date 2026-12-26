@@ -23,6 +23,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 150 ml ginger sparkling water
     quantity: 150
     unit: ml
@@ -33,6 +34,7 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
+    liquid: kept
   - raw: 3 slices blood orange
     quantity: 3
     item: slices blood orange
@@ -64,10 +66,11 @@ nutrition:
     sodium_mg: 115
     availableCarb_g: 0
   nutriScore:
-    grade: B
+    grade: A
     points: 0
     category: beverage
     version: "2023"
+    isWater: true
     coverage: 1
   fodmap:
     rating: 1

@@ -164,6 +164,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 50 g corn tortilla chips
     group: For Salad
     quantity: 50

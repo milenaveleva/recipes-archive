@@ -25,6 +25,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 640 ml water
     group: Salad
     quantity: 640
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 130 g kale, finely sliced
     group: Salad
     quantity: 130
@@ -175,8 +177,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1

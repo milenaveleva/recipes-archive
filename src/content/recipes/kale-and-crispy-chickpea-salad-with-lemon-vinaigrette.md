@@ -27,6 +27,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp olive oil
     group: For the chickpeas
     quantity: 1

@@ -6,7 +6,7 @@
  * check/write driver of the page-source importers (`runImportBuild`).
  *
  * An importer's translated recipe (`en`) has the shape documented in scripts/kifli/README.md:
- * `{ title, description, cuisine, course, servings, nutriCategory, ingredients: [{ en, group,
+ * `{ title, description, cuisine, course, servings, nutriCategory?, ingredients: [{ en, group,
  * food, fdcId, grams, forceGrams, cooking, exclude, proxyOk, ...original-line field }], steps,
  * tips }`.
  */
@@ -253,8 +253,9 @@ export function compileRecipe(enIn, form, engine, foodById, { createdAt, replace
     cuisine: en.cuisine ?? '',
     course: en.course ?? '',
     servings,
-    nutriCategory: en.nutriCategory ?? 'general',
-    redMeat: Boolean(en.redMeat),
+    // The category derives from the course and ingredients; a translated recipe sets one only
+    // to override that (a spoonable Drink), so a plain 'general' carries no information.
+    nutriCategory: en.nutriCategory && en.nutriCategory !== 'general' ? en.nutriCategory : '',
     instructions: [...(en.steps ?? []), ...(en.tips ?? []).map((t) => t.trim()).filter(Boolean)].join('\n'),
     ...form,
   };

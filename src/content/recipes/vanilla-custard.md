@@ -68,6 +68,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 172

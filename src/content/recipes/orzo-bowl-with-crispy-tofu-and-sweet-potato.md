@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 198 g extra-firm tofu, pressed and cut into 1–2 cm cubes
     quantity: 198
     unit: g

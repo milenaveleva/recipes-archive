@@ -54,6 +54,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1/4 tsp apple cider vinegar
     group: Pie Crust
     quantity: 0.25
@@ -114,6 +115,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 ml plant-based cooking cream
     group: Pudding Pie Filling
     quantity: 480

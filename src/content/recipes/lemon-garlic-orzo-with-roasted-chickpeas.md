@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 172 g chickpeas, dry
     quantity: 172
     unit: g
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp olive oil
     quantity: 1
     unit: tbsp

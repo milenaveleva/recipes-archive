@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 g celeriac
     group: Ingredients
     quantity: 500
@@ -70,6 +71,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Ingredients
     quantity: 400
@@ -79,6 +81,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 300 ml water
     group: Ingredients
     quantity: 300
@@ -90,6 +93,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Spices and pantry
     quantity: 2
@@ -140,6 +144,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g coriander, fresh
     group: To serve
     quantity: 15
@@ -238,15 +243,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.993
+    load: 19.135
     ratios:
-      oligos: 12.522
+      oligos: 13.664
       fructose: 3.378
       polyols: 7.563
       lactose: 0
     perServing:
-      fructan_g: 2.061
-      gos_g: 0.831
+      fructan_g: 2.185
+      gos_g: 1.05
       excessFructose_g: 0.507
       lactose_g: 0
       sorbitol_g: 0.275

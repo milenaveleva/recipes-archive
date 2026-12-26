@@ -32,6 +32,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 400 g quark (túró)
     quantity: 400
     unit: g
@@ -136,7 +137,7 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1

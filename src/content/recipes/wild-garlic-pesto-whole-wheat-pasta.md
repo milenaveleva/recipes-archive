@@ -83,6 +83,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g grated cheese
     group: For the pasta
     quantity: 150

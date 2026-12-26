@@ -68,6 +68,7 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.55
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     group: Pastry Cream
     quantity: 1
@@ -227,7 +228,7 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: C
-    points: 7
+    points: 9
     category: general
     version: "2023"
     coverage: 0.91

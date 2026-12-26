@@ -27,6 +27,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 500 g parsnips
     group: Salad base and toppings
     quantity: 500

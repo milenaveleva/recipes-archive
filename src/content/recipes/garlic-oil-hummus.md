@@ -24,6 +24,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 60 ml lemon juice
     quantity: 60
     unit: ml
@@ -60,6 +61,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: black pepper, to taste
     item: black pepper
     note: to taste

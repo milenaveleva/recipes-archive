@@ -32,6 +32,7 @@ ingredients:
     fdcId: 82026264
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 30 g Parmesan
     quantity: 30
     unit: g

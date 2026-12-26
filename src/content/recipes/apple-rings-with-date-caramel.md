@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
+    liquid: drained
   - raw: 25 ml lemon juice, for the date sauce
     quantity: 25
     unit: ml
@@ -73,6 +74,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 125 g raspberries
     group: Toppings
     quantity: 125

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 86001805
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 sweet potatoes, halved lengthwise and cut into wedges
     quantity: 2
     item: sweet potatoes

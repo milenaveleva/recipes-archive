@@ -56,6 +56,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 80 g oat flour
     quantity: 80
     unit: g

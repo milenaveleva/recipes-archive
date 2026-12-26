@@ -64,6 +64,7 @@ ingredients:
     fdcId: 170392
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 450 ml vegetable broth
     quantity: 450
     unit: ml
@@ -73,6 +74,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g spinach, fresh
     quantity: 100
     unit: g
@@ -82,6 +84,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp sesame seeds
     quantity: 1
     unit: tbsp
@@ -98,6 +101,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 120 g whole-wheat udon noodles, dry
     quantity: 120
     unit: g
@@ -108,6 +112,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 445

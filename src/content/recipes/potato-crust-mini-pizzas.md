@@ -107,6 +107,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: black pepper, to taste
     group: Sauce
     item: black pepper

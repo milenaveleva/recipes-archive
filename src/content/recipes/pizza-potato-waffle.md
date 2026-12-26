@@ -106,6 +106,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: ⅓ cup thinly sliced mushrooms
     group: Toppings
     quantity: 0.333

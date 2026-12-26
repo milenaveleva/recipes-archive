@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 300 ml water
     quantity: 300
     unit: ml
@@ -37,6 +38,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 vegetable bouillon cube
     quantity: 1
     item: vegetable bouillon cube
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp low-sodium soy sauce
     quantity: 2
     unit: tsp
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp rice vinegar
     quantity: 2
     unit: tsp
@@ -62,6 +66,7 @@ ingredients:
     fdcId: 81017016
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp nutritional yeast
     quantity: 2
     unit: tbsp
@@ -71,6 +76,7 @@ ingredients:
     fdcId: 82011009
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp garlic powder
     quantity: 1
     unit: tsp
@@ -80,6 +86,7 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp onion powder
     quantity: 1
     unit: tsp
@@ -89,6 +96,7 @@ ingredients:
     fdcId: 171327
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp smoked paprika
     quantity: 0.25
     unit: tsp
@@ -98,6 +106,7 @@ ingredients:
     fdcId: 9000108
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp dried thyme
     quantity: 0.5
     unit: tsp
@@ -107,6 +116,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch white pepper
     quantity: 1
     unit: pinch
@@ -116,6 +126,7 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 227 g shiitake mushrooms
     quantity: 227
     unit: g
@@ -124,6 +135,7 @@ ingredients:
     fdcId: 91007034
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 140 g bok choy, chopped
     quantity: 140
     unit: g
@@ -133,6 +145,7 @@ ingredients:
     fdcId: 2685572
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 75 g edamame, shelled, frozen
     quantity: 75
     unit: g
@@ -142,6 +155,7 @@ ingredients:
     fdcId: 81006017
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp white miso
     quantity: 1
     unit: tsp
@@ -159,6 +173,7 @@ ingredients:
     fdcId: 82020906
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 green onions, thinly sliced
     group: Optional for serving
     quantity: 2
@@ -200,7 +215,7 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -258,15 +273,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.574
+    load: 13.101
     ratios:
-      oligos: 11.574
+      oligos: 12.101
       fructose: 1.405
       polyols: 0.595
       lactose: 0
     perServing:
-      fructan_g: 1.993
-      gos_g: 0.55
+      fructan_g: 2.003
+      gos_g: 0.699
       excessFructose_g: 0.211
       lactose_g: 0
       sorbitol_g: 0.056

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 94704962
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 400 g butternut squash
     group: Main ingredients
     quantity: 400
@@ -63,6 +64,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp extra virgin olive oil
     group: Pantry and dressing
     quantity: 4

@@ -50,6 +50,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 7 tbsp extra virgin olive oil
     group: Seasoning and pantry
     quantity: 7

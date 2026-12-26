@@ -195,6 +195,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp vanilla extract
     group: Vanilla cream
     quantity: 0.5
@@ -304,6 +305,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 837
@@ -326,7 +328,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: C
-    points: 6
+    points: 3
     category: general
     version: "2023"
     coverage: 0.98

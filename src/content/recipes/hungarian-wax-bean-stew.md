@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169320
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 potato
     group: For the base
     quantity: 1
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 carrot, grated (optional, but it enriches the flavour)
     group: For the base
     quantity: 1
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 medium onion
     group: For the base
     quantity: 1
@@ -72,6 +75,7 @@ ingredients:
     fdcId: 81013025
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp paprika
     group: For the thickening
     quantity: 1
@@ -82,6 +86,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ground black pepper, to taste
     group: Pantry staples
     item: ground black pepper
@@ -90,6 +95,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 300 ml water
     group: Pantry staples
     quantity: 300
@@ -101,6 +107,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 792
@@ -123,7 +130,7 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1

@@ -52,6 +52,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 lemon (juice and zest)
     quantity: 1
     item: lemon

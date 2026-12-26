@@ -148,6 +148,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 400 g extra-firm tofu
     group: For the Crispy Shredded Tofu (Optional)
     quantity: 400
@@ -229,7 +230,7 @@ nutrition:
     measuredGiPct: 61
   nutriScore:
     grade: A
-    points: -6
+    points: -3
     category: general
     version: "2023"
     coverage: 1

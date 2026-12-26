@@ -69,6 +69,7 @@ ingredients:
     fdcId: 170406
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1200 ml vegetable broth
     quantity: 1200
     unit: ml
@@ -78,6 +79,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 271 g white beans, dry
     quantity: 271
     unit: g
@@ -87,6 +89,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 107 g hemp hearts
     quantity: 107
     unit: g
@@ -161,6 +164,7 @@ ingredients:
     fdcId: 81006017
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 388
@@ -242,15 +246,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.862
+    load: 20.991
     ratios:
-      oligos: 20.177
+      oligos: 20.306
       fructose: 1.219
       polyols: 0.136
       lactose: 0.015
     perServing:
-      fructan_g: 3.618
-      gos_g: 0.993
+      fructan_g: 3.621
+      gos_g: 1.029
       excessFructose_g: 0.183
       lactose_g: 0.015
       sorbitol_g: 0.027

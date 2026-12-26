@@ -26,6 +26,7 @@ ingredients:
     fdcId: 86001805
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: ½ tsp garlic powder
     quantity: 0.5
     unit: tsp
@@ -129,6 +130,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 140 g red cabbage, finely shredded
     group: For the salad
     quantity: 140

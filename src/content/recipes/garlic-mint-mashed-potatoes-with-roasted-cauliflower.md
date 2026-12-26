@@ -66,6 +66,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 200 g floury potatoes
     group: Mash
     quantity: 200

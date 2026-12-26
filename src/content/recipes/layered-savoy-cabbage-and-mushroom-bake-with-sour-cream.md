@@ -39,6 +39,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 onion
     group: Base and mushroom ragout
     quantity: 1

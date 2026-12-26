@@ -33,6 +33,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 45 g tahini
     quantity: 45
     unit: g

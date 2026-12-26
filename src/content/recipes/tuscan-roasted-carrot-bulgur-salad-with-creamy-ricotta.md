@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 400 g carrots
     group: Salad
     quantity: 400

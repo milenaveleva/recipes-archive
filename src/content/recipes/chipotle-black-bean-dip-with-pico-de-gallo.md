@@ -27,6 +27,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 195 g tomato salsa
     group: For the dip
     quantity: 195

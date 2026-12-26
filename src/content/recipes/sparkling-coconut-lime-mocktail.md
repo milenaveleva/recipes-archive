@@ -32,6 +32,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 30 ml lime juice
     quantity: 30
     unit: ml

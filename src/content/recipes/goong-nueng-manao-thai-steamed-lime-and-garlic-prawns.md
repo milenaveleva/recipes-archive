@@ -98,6 +98,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 20 g coriander, fresh
     group: Rice and garnish
     quantity: 20

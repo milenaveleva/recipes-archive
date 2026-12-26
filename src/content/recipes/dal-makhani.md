@@ -26,6 +26,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 240 g red kidney beans, dry
     group: Lentils and beans
     quantity: 240
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g fresh ginger
     group: Lentils and beans
     quantity: 10
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 clove garlic
     group: Lentils and beans
     quantity: 1
@@ -54,6 +57,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1½ tsp garam masala
     group: Lentils and beans
     quantity: 1.5
@@ -64,6 +68,7 @@ ingredients:
     fdcId: 9000110
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp ground coriander
     group: Lentils and beans
     quantity: 1
@@ -74,6 +79,7 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     group: Lentils and beans
     quantity: 2
@@ -93,6 +99,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2½ tbsp extra virgin olive oil
     group: Sauce
     quantity: 2.5
@@ -188,6 +195,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     group: Sauce
     quantity: 1.5
@@ -198,6 +206,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: Sauce
     quantity: 150
@@ -208,6 +217,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: coriander, fresh, to serve
     group: Sauce
     item: coriander
@@ -295,15 +305,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.175
+    load: 20.859
     ratios:
-      oligos: 17.073
+      oligos: 19.756
       fructose: 2.202
       polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 2.686
-      gos_g: 1.534
+      fructan_g: 3.053
+      gos_g: 1.972
       excessFructose_g: 0.33
       lactose_g: 0
       sorbitol_g: 0.001

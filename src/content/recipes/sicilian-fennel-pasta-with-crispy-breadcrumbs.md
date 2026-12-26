@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 fennel bulbs
     group: Pasta and fennel sauce
     quantity: 2

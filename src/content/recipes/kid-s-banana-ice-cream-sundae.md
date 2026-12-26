@@ -44,6 +44,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: ½ cup Medjool dates, pitted
     group: Date syrup
     quantity: 0.5
@@ -67,6 +68,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: ½ tsp alcohol-free vanilla extract
     group: Date syrup
     quantity: 0.5
@@ -128,7 +130,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: C
-    points: 8
+    points: 5
     category: general
     version: "2023"
     coverage: 1

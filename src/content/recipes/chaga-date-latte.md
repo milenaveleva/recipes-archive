@@ -33,6 +33,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 2 Medjool dates, pitted
     quantity: 2
     item: Medjool dates
@@ -73,6 +74,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 1 tsp alcohol-free vanilla extract
     group: Date sauce (optional)
     quantity: 1

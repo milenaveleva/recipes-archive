@@ -107,6 +107,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 1½ tsp arrowroot flour
     group: Sauce
     quantity: 1.5

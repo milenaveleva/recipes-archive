@@ -166,6 +166,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp garlic seasoning
     quantity: 1
     unit: tsp
@@ -213,11 +214,10 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 58
   nutriScore:
-    grade: C
-    points: 7
+    withheld: true
     category: general
     version: "2023"
-    coverage: 0.82
+    coverage: 0.75
   inflammation:
     score: 0.2
     band: neutral

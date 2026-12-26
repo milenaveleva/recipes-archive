@@ -26,6 +26,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 300 g grape tomatoes, quartered
     quantity: 300
     unit: g

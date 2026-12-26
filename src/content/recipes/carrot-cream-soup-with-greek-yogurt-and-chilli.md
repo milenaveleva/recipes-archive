@@ -25,6 +25,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable broth
     group: Main ingredients
     quantity: 800
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Main ingredients
     quantity: 2
@@ -54,6 +56,7 @@ ingredients:
     fdcId: 89034635
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g onion
     group: Main ingredients
     quantity: 100
@@ -73,6 +76,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 pinches chilli (ground and flakes)
     group: Main ingredients
     quantity: 2
@@ -84,6 +88,7 @@ ingredients:
     fdcId: 9000166
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 ml lemon juice
     group: Main ingredients
     quantity: 30
@@ -94,6 +99,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp plant-based sour cream
     group: To serve
     quantity: 1
@@ -124,6 +130,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 170

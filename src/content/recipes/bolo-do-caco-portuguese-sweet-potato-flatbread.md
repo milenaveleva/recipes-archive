@@ -53,6 +53,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 2¾ tbsp extra virgin olive oil
     group: To serve
     quantity: 2.75

@@ -86,6 +86,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp sunflower oil
     group: Pantry and spices
     quantity: 2
@@ -138,6 +139,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 150 g plant-based sour cream
     group: To serve and garnish
     quantity: 150
@@ -179,7 +181,7 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: A
-    points: -4
+    points: -2
     category: general
     version: "2023"
     coverage: 0.93

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 150 g carrots
     group: Kofta and curry base
     quantity: 150
@@ -79,6 +80,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 ml reduced-fat coconut milk
     group: Kofta and curry base
     quantity: 250
@@ -89,6 +91,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp sunflower oil
     group: Spices and oil
     quantity: 2
@@ -109,6 +112,7 @@ ingredients:
     fdcId: 9000110
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 tsp ground cumin
     group: Spices and oil
     quantity: 4
@@ -119,6 +123,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp ground turmeric
     group: Spices and oil
     quantity: 2
@@ -129,6 +134,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -139,6 +145,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 640 ml water
     group: Side
     quantity: 640
@@ -150,6 +157,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 15 g coriander, fresh
     group: To serve
     quantity: 15

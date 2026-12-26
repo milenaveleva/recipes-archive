@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84000379
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 head radicchio
     group: Ingredients
     quantity: 1

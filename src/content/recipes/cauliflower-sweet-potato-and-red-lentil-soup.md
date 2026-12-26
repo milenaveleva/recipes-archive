@@ -24,6 +24,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 500 g sweet potato, cut into chunks
     quantity: 500
     unit: g
@@ -77,6 +78,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 250 ml water
     quantity: 250
     unit: ml
@@ -86,6 +88,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp ground cumin
     quantity: 2
     unit: tsp
@@ -95,6 +98,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground coriander
     quantity: 1
     unit: tsp
@@ -104,6 +108,7 @@ ingredients:
     fdcId: 92006194
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground turmeric
     quantity: 1
     unit: tsp
@@ -113,6 +118,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp extra virgin olive oil
     quantity: 4
     unit: tbsp
@@ -131,6 +137,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 461
@@ -210,15 +217,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.336
+    load: 24.697
     ratios:
-      oligos: 11.366
+      oligos: 12.089
       fructose: 1.046
       polyols: 17.607
       lactose: 0
     perServing:
-      fructan_g: 1.975
-      gos_g: 0.515
+      fructan_g: 2.053
+      gos_g: 0.654
       excessFructose_g: 0.157
       lactose_g: 0
       sorbitol_g: 0

@@ -33,6 +33,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 1
@@ -46,11 +47,10 @@ nutrition:
     sodium_mg: 7
     availableCarb_g: 0.1
   nutriScore:
-    grade: B
-    points: 0
+    withheld: true
     category: beverage
     version: "2023"
-    coverage: 0.89
+    coverage: 0
   balance:
     score: 10
     band: excellent

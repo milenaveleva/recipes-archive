@@ -78,6 +78,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: mint, fresh, to garnish
     group: Strawberry sauce
     item: mint

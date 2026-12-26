@@ -31,6 +31,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 170 g avocado (about 1)
     quantity: 170
     unit: g

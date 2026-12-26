@@ -86,6 +86,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 150 g cherry tomatoes
     group: Sweet chili sauce
     quantity: 150
@@ -106,6 +107,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 14 g sun-dried tomatoes
     group: Sweet chili sauce
     quantity: 14
@@ -186,7 +188,7 @@ nutrition:
     measuredGiPct: 48
   nutriScore:
     grade: A
-    points: -4
+    points: -1
     category: general
     version: "2023"
     coverage: 1

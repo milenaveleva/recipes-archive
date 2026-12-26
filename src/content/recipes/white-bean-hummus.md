@@ -79,6 +79,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 81 g cannellini beans, dry
     quantity: 81
     unit: g
@@ -88,6 +89,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 tsp white miso
     quantity: 2
     unit: tsp
@@ -136,7 +138,7 @@ nutrition:
     measuredGiPct: 64
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1

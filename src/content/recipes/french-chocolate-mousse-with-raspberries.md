@@ -88,8 +88,8 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: D
-    points: 12
-    category: general
+    points: 15
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:

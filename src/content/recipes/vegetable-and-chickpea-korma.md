@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 60 g sliced almonds
     group: Main ingredients
     quantity: 60
@@ -42,6 +43,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g frozen peas
     group: Main ingredients
     quantity: 150
@@ -51,6 +53,7 @@ ingredients:
     fdcId: 170419
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Main ingredients
     quantity: 400
@@ -61,6 +64,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Main ingredients
     quantity: 1
@@ -127,6 +131,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g coriander leaves, fresh
     group: To serve
     quantity: 10
@@ -148,6 +153,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 782
@@ -169,8 +175,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -228,15 +234,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.115
+    load: 15.54
     ratios:
-      oligos: 13.59
+      oligos: 15.016
       fructose: 0.748
       polyols: 0.301
       lactose: 0
     perServing:
-      fructan_g: 2.46
-      gos_g: 0.767
+      fructan_g: 2.688
+      gos_g: 0.966
       excessFructose_g: 0.112
       lactose_g: 0
       sorbitol_g: 0

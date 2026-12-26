@@ -23,6 +23,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g potatoes
     quantity: 200
     unit: g
@@ -31,6 +32,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g leek
     quantity: 200
     unit: g
@@ -39,6 +41,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp extra virgin olive oil
     quantity: 3
     unit: tbsp
@@ -57,6 +60,7 @@ ingredients:
     fdcId: 171606
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g dill, fresh
     quantity: 15
     unit: g
@@ -74,6 +78,7 @@ ingredients:
     fdcId: 175167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 ml plant-based cooking cream
     quantity: 100
     unit: ml
@@ -83,6 +88,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -92,6 +98,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 422

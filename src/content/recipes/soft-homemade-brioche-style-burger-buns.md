@@ -83,6 +83,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1 tbsp oat milk, unsweetened, for the egg wash
     quantity: 1
     unit: tbsp

@@ -69,6 +69,7 @@ ingredients:
     fdcId: 84006469
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 can coconut cream
     quantity: 1
     unit: can
@@ -77,6 +78,7 @@ ingredients:
     fdcId: 170580
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 160 g brown rice, dry
     quantity: 160
     unit: g
@@ -87,6 +89,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: lime
     group: For serving
     item: lime

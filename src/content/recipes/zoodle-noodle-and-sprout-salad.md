@@ -33,6 +33,7 @@ ingredients:
     fdcId: 9000133
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 200 g zucchini, spiralized
     group: Salad
     quantity: 200
@@ -181,8 +182,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 77
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1

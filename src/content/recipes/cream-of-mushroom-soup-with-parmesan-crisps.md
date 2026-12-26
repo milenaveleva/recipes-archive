@@ -27,6 +27,7 @@ ingredients:
     fdcId: 81008031
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable broth
     quantity: 1
     unit: l
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 5½ tbsp extra virgin olive oil
     quantity: 5.5
     unit: tbsp
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 ml plant-based cooking cream
     quantity: 200
     unit: ml
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: fresh thyme, a little
     item: thyme
     note: fresh, a little
@@ -60,6 +64,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 g parmesan cheese, grated
     quantity: 50
     unit: g
@@ -77,6 +82,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 clove garlic
     quantity: 1
     unit: clove
@@ -85,6 +91,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -92,6 +99,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 325

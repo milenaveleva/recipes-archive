@@ -23,6 +23,7 @@ ingredients:
     fdcId: 168424
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable stock
     quantity: 1
     unit: l
@@ -32,6 +33,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 ml plant-based cooking cream
     quantity: 200
     unit: ml
@@ -41,6 +43,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 120 g peeled onion
     quantity: 120
     unit: g
@@ -84,12 +87,14 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ground black pepper to taste
     item: ground black pepper to taste
     grams: 0.3
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 274

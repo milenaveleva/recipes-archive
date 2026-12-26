@@ -63,6 +63,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable broth
     group: For the soup
     quantity: 1
@@ -73,6 +74,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp dried thyme
     group: For the soup
     quantity: 2
@@ -83,6 +85,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     group: For the soup
     quantity: 2
@@ -91,6 +94,7 @@ ingredients:
     fdcId: 170917
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground black pepper
     group: For the soup
     quantity: 1

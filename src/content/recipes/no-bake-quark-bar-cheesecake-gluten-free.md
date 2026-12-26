@@ -49,6 +49,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 402

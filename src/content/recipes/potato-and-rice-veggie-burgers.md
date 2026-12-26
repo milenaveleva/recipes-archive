@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 45 g whole-wheat breadcrumbs
     quantity: 45
     unit: g

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169291
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 300 g Hungarian wax peppers
     group: For the courgette lecsó
     quantity: 300
@@ -42,6 +43,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 onions
     group: For the courgette lecsó
     quantity: 2
@@ -70,6 +72,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 640 ml water, for the tarhonya
     group: For the side
     quantity: 640
@@ -82,6 +85,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp sunflower oil
     group: Spices and pantry
     quantity: 4
@@ -102,6 +106,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground caraway
     group: Spices and pantry
     quantity: 1
@@ -112,6 +117,7 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground black pepper
     group: Spices and pantry
     quantity: 1
@@ -122,6 +128,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g parsley, fresh
     group: To serve
     quantity: 15
@@ -154,7 +161,7 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 0.9
@@ -211,15 +218,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.697
+    load: 19.254
     ratios:
-      oligos: 16.454
+      oligos: 17.01
       fructose: 4.362
       polyols: 0.124
       lactose: 0
     perServing:
-      fructan_g: 3.161
-      gos_g: 0.185
+      fructan_g: 3.301
+      gos_g: 0.212
       excessFructose_g: 0.654
       lactose_g: 0
       sorbitol_g: 0.025

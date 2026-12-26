@@ -28,6 +28,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp sesame seeds
     quantity: 1
     unit: tbsp

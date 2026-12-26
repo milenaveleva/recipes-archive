@@ -21,6 +21,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 100 g fresh cranberries
     quantity: 100
     unit: g

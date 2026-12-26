@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84000379
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 81 g white beans, dry
     group: Salad
     quantity: 81
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 100 g sun-dried tomatoes
     group: Salad
     quantity: 100
@@ -153,7 +155,7 @@ nutrition:
     measuredGiPct: 12
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

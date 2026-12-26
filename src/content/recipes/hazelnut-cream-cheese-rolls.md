@@ -112,6 +112,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 350
@@ -134,7 +135,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 9
+    points: 10
     category: general
     version: "2023"
     coverage: 1

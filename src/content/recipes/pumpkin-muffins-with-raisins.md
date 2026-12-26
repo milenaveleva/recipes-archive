@@ -31,6 +31,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 120 ml oat milk, unsweetened
     quantity: 120
     unit: ml
@@ -166,7 +167,7 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1

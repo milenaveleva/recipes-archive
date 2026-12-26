@@ -106,14 +106,16 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
   - raw: 1 bowl ice cubes
     quantity: 1
     item: bowl ice cubes
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
     proxyOk: true
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 591

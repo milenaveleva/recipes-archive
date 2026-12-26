@@ -62,6 +62,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: ½ tbsp extra virgin olive oil, for greasing the tin
     group: Pastry
     quantity: 0.5

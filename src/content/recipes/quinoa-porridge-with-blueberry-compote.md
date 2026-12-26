@@ -26,6 +26,7 @@ ingredients:
     fdcId: 9000101
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 320 g quinoa
     group: Porridge
     quantity: 320
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 40 g honey
     group: Porridge
     quantity: 40
@@ -63,6 +65,7 @@ ingredients:
     fdcId: 171711
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp water
     group: Blueberry compote
     quantity: 2
@@ -74,6 +77,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 20 g honey
     group: Blueberry compote
     quantity: 20

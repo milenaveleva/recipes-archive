@@ -62,6 +62,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 ml plant-based cooking cream
     group: Mushroom soup
     quantity: 100
@@ -72,6 +73,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp thyme leaves, fresh
     group: Mushroom soup
     quantity: 1
@@ -93,6 +95,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml oat milk, unsweetened
     group: Parmesan foam
     quantity: 150
@@ -104,6 +107,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 g Parmesan
     group: Parmesan foam
     quantity: 30
@@ -113,6 +117,7 @@ ingredients:
     fdcId: 170848
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 196

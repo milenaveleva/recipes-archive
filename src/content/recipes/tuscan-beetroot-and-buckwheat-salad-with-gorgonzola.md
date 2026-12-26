@@ -27,6 +27,7 @@ ingredients:
     fdcId: 170685
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 400 g beetroot
     group: Salad base
     quantity: 400

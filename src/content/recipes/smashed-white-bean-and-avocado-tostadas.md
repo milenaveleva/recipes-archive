@@ -33,6 +33,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 40 g red onion, diced
     quantity: 40
     unit: g

@@ -26,6 +26,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp cumin seeds
     group: For the tarka
     quantity: 1
@@ -136,6 +137,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp olive oil
     group: Other ingredients
     quantity: 1
@@ -146,6 +148,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 45 ml lemon juice
     group: Other ingredients
     quantity: 45

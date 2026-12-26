@@ -151,6 +151,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 10 g dill, fresh
     group: To serve
     quantity: 10

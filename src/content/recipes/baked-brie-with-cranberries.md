@@ -51,6 +51,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 large strip orange zest
     quantity: 1
     unit: large
@@ -102,10 +103,11 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 58
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 13
     category: general
     version: "2023"
+    isCheese: true
     coverage: 1
   inflammation:
     score: -0.1

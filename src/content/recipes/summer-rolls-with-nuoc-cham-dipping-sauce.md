@@ -41,6 +41,7 @@ ingredients:
     fdcId: 9000142
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 cucumber
     group: Rolls
     quantity: 1
@@ -126,6 +127,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 315
@@ -148,7 +150,7 @@ nutrition:
     measuredGiPct: 11
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1

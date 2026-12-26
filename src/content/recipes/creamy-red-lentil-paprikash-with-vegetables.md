@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 onion
     group: Ingredients
     quantity: 1

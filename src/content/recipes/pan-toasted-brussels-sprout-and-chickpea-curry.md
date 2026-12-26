@@ -26,6 +26,7 @@ ingredients:
     fdcId: 170383
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 136 g chickpeas, dry
     group: Main ingredients
     quantity: 136
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Main ingredients
     quantity: 1
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic
     group: Main ingredients
     quantity: 3
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g ginger
     group: Main ingredients
     quantity: 20
@@ -62,6 +66,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Main ingredients
     quantity: 400
@@ -71,6 +76,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 ml reduced-fat coconut milk
     group: Main ingredients
     quantity: 250
@@ -81,6 +87,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp garam masala
     group: Main ingredients
     quantity: 1
@@ -91,6 +98,7 @@ ingredients:
     fdcId: 9000110
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground turmeric
     group: Main ingredients
     quantity: 1
@@ -101,6 +109,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cumin
     group: Main ingredients
     quantity: 1
@@ -111,6 +120,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Pantry
     quantity: 2
@@ -120,6 +130,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -130,6 +141,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 bunch fresh coriander
     group: For serving
     quantity: 1
@@ -227,15 +239,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.31
+    load: 13.212
     ratios:
-      oligos: 10.839
+      oligos: 11.741
       fructose: 2.147
       polyols: 0.795
       lactose: 0
     perServing:
-      fructan_g: 1.97
-      gos_g: 0.503
+      fructan_g: 2.114
+      gos_g: 0.629
       excessFructose_g: 0.322
       lactose_g: 0
       sorbitol_g: 0.159

@@ -43,6 +43,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 ml vegetable broth
     group: Risotto
     quantity: 200
@@ -53,6 +54,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp lemon juice
     group: Risotto
     quantity: 2
@@ -63,6 +65,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1.5 l vegetable broth
     group: Risotto
     quantity: 1.5
@@ -73,6 +76,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 g squid ink
     group: Risotto
     quantity: 10
@@ -102,6 +106,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Risotto
     quantity: 1
@@ -112,6 +117,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground nutmeg
     group: Risotto
     quantity: 1
@@ -122,6 +128,7 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 450 g cleaned squid
     group: Seared squid and topping
     quantity: 450

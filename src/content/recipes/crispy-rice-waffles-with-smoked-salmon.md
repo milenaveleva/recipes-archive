@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 60 g whole-wheat flour
     group: For the rice waffles
     quantity: 60
@@ -155,7 +156,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1

@@ -572,7 +572,7 @@ type NutritionLike =
         glBasis?: string | null;
         measuredGiPct?: number | null;
       } | null;
-      nutriScore?: { grade?: string | null; coverage?: number | null } | null;
+      nutriScore?: { grade?: string | null; coverage?: number | null; category?: string | null; withheld?: boolean | null } | null;
       inflammation?: { score?: number | null; band?: string | null } | null;
       balance?: { score?: number | null; band?: string | null } | null;
       fodmap?: {
@@ -671,8 +671,16 @@ export function buildScoreDials(nutrition: NutritionLike, course?: string | null
       key: 'nutri',
       label: 'Nutrition Score',
       blurb:
-        'Nutri-Score 2023 (native A best … E worst): fibre, protein and fruit/vegetables/legumes weighed against energy, sugar, saturated fat and salt. Mapped to 1 (grade A) … 10 (grade E) — lower is better. Built for packaged products, applied to the dish as an estimate.' +
-        (lowData
+        'Nutri-Score 2023 (native A best … E worst): fibre, protein and fruit/vegetables/legumes weighed against energy, sugar, saturated fat and salt, per 100 g of the dish as eaten (its water included). Mapped to 1 (grade A) … 10 (grade E) — lower is better. Built for packaged products, applied to the dish as an estimate.' +
+        (nutri?.category === 'beverage'
+          ? ' Scored as a drink: stricter energy and sugar scales, a penalty for non-nutritive sweeteners, and only plain water can reach A.'
+          : nutri?.category === 'fat-oil-nut-seed'
+            ? ' Scored as a fat, oil, nut or seed product: energy is counted from the saturated fat, which is judged against the total fat.'
+            : '') +
+        (nutri?.withheld
+          ? ` No grade: only ${Math.round((nutri.coverage ?? 0) * 100)}% of the dish’s weight reports every scored nutrient.`
+          : '') +
+        (lowData && !nutri?.withheld
           ? ` Low data: only ${Math.round(nutri!.coverage! * 100)}% of the dish’s weight reports every scored nutrient, so the grade is less certain.`
           : ''),
       ...dial(nu, grade ? `Grade ${grade}${lowData ? ' · low data' : ''}` : undefined),

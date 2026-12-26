@@ -24,6 +24,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 284 g canned light tuna in water, well drained
     quantity: 284
     unit: g
@@ -115,8 +116,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: A
-    points: -4
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.75

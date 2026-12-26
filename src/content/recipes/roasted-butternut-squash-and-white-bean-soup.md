@@ -77,6 +77,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 15 g fresh ginger, peeled
     quantity: 15
     unit: g

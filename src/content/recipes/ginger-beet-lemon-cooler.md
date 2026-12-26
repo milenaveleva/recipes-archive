@@ -42,6 +42,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 23 ml beet juice
     quantity: 23
     unit: ml
@@ -57,6 +58,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 76
@@ -79,7 +81,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: E
-    points: 13
+    points: 14
     category: beverage
     version: "2023"
     coverage: 1

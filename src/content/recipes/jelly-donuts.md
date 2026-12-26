@@ -106,6 +106,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: fried
+    liquid: kept
   - raw: 140 g strawberry or raspberry jam
     quantity: 140
     unit: g
@@ -147,7 +148,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1

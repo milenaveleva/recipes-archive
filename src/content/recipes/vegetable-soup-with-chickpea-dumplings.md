@@ -25,6 +25,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 130 g carrot, diced
     group: Soup
     quantity: 130
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g celery, diced
     group: Soup
     quantity: 100
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1.9 l vegetable broth
     group: Soup
     quantity: 1.9
@@ -56,6 +59,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: ½ tbsp onion powder
     group: Soup
     quantity: 0.5
@@ -66,6 +70,7 @@ ingredients:
     fdcId: 171327
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp garlic powder
     group: Soup
     quantity: 1
@@ -76,6 +81,7 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground turmeric
     group: Soup
     quantity: 0.5
@@ -86,6 +92,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried oregano
     group: Soup
     quantity: 1
@@ -96,6 +103,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g parsley, fresh, chopped, to serve
     group: Soup
     quantity: 15
@@ -116,6 +124,7 @@ ingredients:
     fdcId: 174288
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp baking powder
     group: Dumplings
     quantity: 0.25
@@ -126,6 +135,7 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp paprika
     group: Dumplings
     quantity: 0.5
@@ -136,6 +146,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 8 g parsley, fresh, finely chopped
     group: Dumplings
     quantity: 8
@@ -146,6 +157,7 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 80 ml water
     group: Dumplings
     quantity: 80
@@ -157,6 +169,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 312
@@ -235,15 +248,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.724
+    load: 34.928
     ratios:
-      oligos: 31.999
+      oligos: 33.203
       fructose: 0.288
       polyols: 3.161
       lactose: 0
     perServing:
-      fructan_g: 5.98
-      gos_g: 0.782
+      fructan_g: 6.176
+      gos_g: 0.948
       excessFructose_g: 0.043
       lactose_g: 0
       sorbitol_g: 0.002

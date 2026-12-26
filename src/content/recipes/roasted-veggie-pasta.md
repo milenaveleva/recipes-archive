@@ -100,6 +100,7 @@ ingredients:
     fdcId: 9000172
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 80 g arugula (optional)
     quantity: 80
     unit: g

@@ -104,6 +104,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 120 g crushed tomatoes
     quantity: 120
     unit: g
@@ -149,6 +150,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 5 g parsley, fresh, to serve
     quantity: 5
     unit: g

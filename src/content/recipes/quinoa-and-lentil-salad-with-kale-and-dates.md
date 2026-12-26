@@ -24,6 +24,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 320 g quinoa, dry
     quantity: 320
     unit: g
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g kale, stems removed, thinly sliced
     quantity: 200
     unit: g

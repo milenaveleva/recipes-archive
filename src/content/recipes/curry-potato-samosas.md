@@ -54,6 +54,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp curry powder
     group: Filling
     quantity: 0.5
@@ -64,6 +65,7 @@ ingredients:
     fdcId: 170924
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp garlic powder
     group: Filling
     quantity: 0.5
@@ -74,6 +76,7 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp red pepper flakes
     group: Filling
     quantity: 0.25
@@ -84,6 +87,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¾ cup finely chopped potato
     group: Filling
     quantity: 0.75
@@ -94,6 +98,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 cup vegetable broth
     group: Filling
     quantity: 1
@@ -104,6 +109,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¼ cup fresh peas
     group: Filling
     quantity: 0.25
@@ -114,6 +120,7 @@ ingredients:
     fdcId: 170419
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 g cilantro, fresh, roughly chopped
     group: Filling
     quantity: 1
@@ -124,6 +131,7 @@ ingredients:
     fdcId: 169997
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 5 ml lemon juice
     group: Filling
     quantity: 5
@@ -134,6 +142,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 114

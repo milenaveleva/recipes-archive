@@ -25,6 +25,7 @@ ingredients:
     fdcId: 81008006
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g dried shiitake mushrooms
     group: Soup
     quantity: 20
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 168436
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: boiling water, for soaking
     group: Soup
     item: boiling water
@@ -43,6 +45,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: drained
   - raw: 2 L vegetable stock
     group: Soup
     quantity: 2
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 1/2 tbsp low-sodium soy sauce
     group: Soup
     quantity: 1.5
@@ -63,6 +67,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp toasted sesame oil
     group: Soup
     quantity: 1
@@ -73,6 +78,7 @@ ingredients:
     fdcId: 171016
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground white pepper
     group: Soup
     quantity: 1
@@ -83,6 +89,7 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp honey
     group: Soup
     quantity: 0.5
@@ -93,6 +100,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 small fresh red chilli, deseeded and chopped
     group: Soup
     quantity: 1
@@ -103,6 +111,7 @@ ingredients:
     fdcId: 170106
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 225 g firm tofu, cut into small cubes
     group: Soup
     quantity: 225
@@ -113,6 +122,7 @@ ingredients:
     fdcId: 172475
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 140 g canned bamboo shoots, drained and sliced into strips
     group: Soup
     quantity: 140
@@ -123,6 +133,7 @@ ingredients:
     fdcId: 169212
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 60 ml white vinegar
     group: Soup
     quantity: 60
@@ -133,6 +144,7 @@ ingredients:
     fdcId: 172237
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 60 ml water
     group: Thickener and garnish
     quantity: 60
@@ -144,6 +156,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 32 g cornstarch
     group: Thickener and garnish
     quantity: 32
@@ -153,6 +166,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 egg, well beaten
     group: Thickener and garnish
     quantity: 1
@@ -162,6 +176,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 16 g spring onion greens, chopped
     group: Thickener and garnish
     quantity: 16
@@ -239,15 +254,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.556
+    load: 2.606
     ratios:
-      oligos: 2.322
+      oligos: 2.372
       fructose: 0.101
       polyols: 0.367
       lactose: 0
     perServing:
-      fructan_g: 0.426
-      gos_g: 0.062
+      fructan_g: 0.429
+      gos_g: 0.074
       excessFructose_g: 0.015
       lactose_g: 0
       sorbitol_g: 0.017

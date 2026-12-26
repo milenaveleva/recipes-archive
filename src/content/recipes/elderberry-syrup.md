@@ -33,7 +33,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: ¾ cup raw honey
     quantity: 0.75
     unit: cup
@@ -92,8 +93,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 1

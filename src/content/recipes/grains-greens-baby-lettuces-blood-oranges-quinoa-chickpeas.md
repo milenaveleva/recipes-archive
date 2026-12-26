@@ -54,6 +54,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 140 g baby lettuces
     quantity: 140
     unit: g
@@ -71,6 +72,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 blood oranges
     quantity: 2
     item: blood oranges
@@ -99,8 +101,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 79
   nutriScore:
-    grade: A
-    points: 0
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.76

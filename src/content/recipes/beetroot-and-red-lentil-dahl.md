@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 300 g beetroot
     group: Base
     quantity: 300
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 169145
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Base
     quantity: 400
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Base
     quantity: 1
@@ -80,6 +83,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Spices and fat
     quantity: 2
@@ -150,6 +154,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml water
     group: Side
     quantity: 800
@@ -161,6 +166,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 717
@@ -182,8 +188,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -239,15 +245,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.256
+    load: 17.208
     ratios:
-      oligos: 15.528
+      oligos: 16.48
       fructose: 1.455
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 2.674
-      gos_g: 0.762
+      fructan_g: 2.777
+      gos_g: 0.945
       excessFructose_g: 0.218
       lactose_g: 0
       sorbitol_g: 0

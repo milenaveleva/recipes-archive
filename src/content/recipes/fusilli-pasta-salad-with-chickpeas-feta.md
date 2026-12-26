@@ -64,6 +64,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 95 g chickpeas, dry
     group: Pasta Salad
     quantity: 95
@@ -74,6 +75,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 225 g feta, drained and cubed
     group: Pasta Salad
     quantity: 225

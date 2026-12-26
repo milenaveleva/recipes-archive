@@ -63,6 +63,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 200 g mozzarella
     group: Cheese filling and seasoning
     quantity: 200
@@ -152,7 +153,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: C
-    points: 10
+    points: 9
     category: general
     version: "2023"
     coverage: 1

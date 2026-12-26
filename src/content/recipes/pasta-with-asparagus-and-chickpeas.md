@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 tbsp olive oil
     quantity: 2
     unit: tbsp
@@ -52,6 +53,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 4 large cloves garlic, minced
     quantity: 4
     unit: large

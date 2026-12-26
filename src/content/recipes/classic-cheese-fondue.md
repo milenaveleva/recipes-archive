@@ -75,6 +75,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp lime juice
     group: Main ingredients
     quantity: 1

@@ -77,6 +77,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: ½ cup tomato paste
     group: Tomato sauce
     quantity: 0.5
@@ -128,6 +129,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: black pepper, to taste
     group: Tomato sauce
     item: black pepper

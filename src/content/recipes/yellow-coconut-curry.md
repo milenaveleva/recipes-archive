@@ -20,6 +20,7 @@ ingredients:
     fdcId: 81006048
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 8 medium potatoes
     quantity: 8
     unit: medium
@@ -28,6 +29,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 8 medium carrots
     quantity: 8
     unit: medium
@@ -36,6 +38,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
@@ -88,6 +91,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp raw honey
     quantity: 2
     unit: tsp
@@ -97,6 +101,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 8 g cilantro, fresh
     quantity: 8
     unit: g
@@ -133,6 +138,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 482

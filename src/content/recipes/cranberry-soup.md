@@ -23,6 +23,7 @@ ingredients:
     fdcId: 171722
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 cups water
     quantity: 4
     unit: cups
@@ -33,6 +34,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: ¾ cup raw honey
     quantity: 0.75
     unit: cup
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ¼ cup potato starch
     quantity: 0.25
     unit: cup
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 92005020
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp cold water
     quantity: 2
     unit: tbsp
@@ -61,6 +65,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 300 g fresh blueberries, to serve
     quantity: 300
     unit: g
@@ -111,8 +116,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: E
-    points: 19
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1

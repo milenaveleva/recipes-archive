@@ -46,6 +46,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1¼ tsp apple cider vinegar
     group: Pastry
     quantity: 1.25
@@ -166,7 +167,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1

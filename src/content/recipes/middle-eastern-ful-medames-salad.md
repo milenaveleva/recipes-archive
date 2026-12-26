@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 86 g chickpeas, dry
     group: Salad base
     quantity: 86
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 200 g cherry tomatoes
     group: Salad base
     quantity: 200

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84005178
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 125 g mixed salad leaves
     quantity: 125
     unit: g

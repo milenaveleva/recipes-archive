@@ -122,6 +122,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: steamed
+    liquid: kept
   - raw: 1 tbsp sunflower oil
     group: For frying
     quantity: 1
@@ -164,7 +165,7 @@ nutrition:
     measuredGiPct: 4
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1

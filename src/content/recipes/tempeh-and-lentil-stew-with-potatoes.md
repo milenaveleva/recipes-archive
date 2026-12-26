@@ -43,6 +43,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 medium yellow onion, diced
     quantity: 1
     unit: medium
@@ -69,6 +70,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic, minced
     quantity: 4
     unit: cloves
@@ -87,6 +89,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 Yukon Gold potatoes, peeled and chopped
     quantity: 3
     item: Yukon Gold potatoes
@@ -95,6 +98,7 @@ ingredients:
     fdcId: 2346403
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 96 g green lentils, dry
     quantity: 96
     unit: g
@@ -104,6 +108,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 7 sprigs thyme, fresh
     quantity: 7
     unit: sprigs
@@ -113,6 +118,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 sprigs rosemary, fresh
     quantity: 2
     unit: sprigs
@@ -122,6 +128,7 @@ ingredients:
     fdcId: 173473
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     quantity: 2
     item: bay leaves
@@ -129,6 +136,7 @@ ingredients:
     fdcId: 170917
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 411 g canned diced tomatoes, with juice
     quantity: 411
     unit: g
@@ -138,6 +146,7 @@ ingredients:
     fdcId: 333281
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp Worcestershire sauce
     quantity: 1
     unit: tbsp
@@ -147,6 +156,7 @@ ingredients:
     fdcId: 171610
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: freshly ground black pepper to taste
     item: freshly ground black pepper to taste
     grams: 0.5
@@ -174,8 +184,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 51
   nutriScore:
-    grade: A
-    points: -3
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.63
@@ -232,15 +241,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.803
+    load: 18.288
     ratios:
-      oligos: 15.956
+      oligos: 16.441
       fructose: 1.955
       polyols: 1.74
       lactose: 0
     perServing:
-      fructan_g: 2.927
-      gos_g: 0.445
+      fructan_g: 2.98
+      gos_g: 0.538
       excessFructose_g: 0.293
       lactose_g: 0
       sorbitol_g: 0

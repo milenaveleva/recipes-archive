@@ -146,6 +146,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 300 g frozen shelled edamame, thawed
     group: Salad ingredients
     quantity: 300
@@ -228,7 +229,7 @@ nutrition:
     measuredGiPct: 43
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 0.99

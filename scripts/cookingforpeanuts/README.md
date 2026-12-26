@@ -28,7 +28,6 @@ Same shape as the Desiree Nielsen and Monash rewrites, with `id` the file name a
   "cuisine": "American",
   "course": "Condiment",
   "servings": 5,
-  "nutriCategory": "general",
   "ingredients": [
     { "orig": "1 cup raw cashews soaked in boiling water …", "en": "140 g cashews, raw", "fdcId": 170162, "cooking": "raw" }
   ],

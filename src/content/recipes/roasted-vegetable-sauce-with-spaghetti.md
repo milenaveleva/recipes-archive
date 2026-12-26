@@ -100,6 +100,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 30 g grated Parmesan
     group: Main ingredients
     quantity: 30

@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 140 g carrots, thinly sliced
     group: Main ingredients
     quantity: 140

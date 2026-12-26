@@ -26,6 +26,7 @@ ingredients:
     fdcId: 172688
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 800 g ripe tomatoes
     group: Main ingredients
     quantity: 800
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable broth
     group: Main ingredients
     quantity: 1
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic, chopped
     group: Main ingredients
     quantity: 4
@@ -94,6 +97,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 436

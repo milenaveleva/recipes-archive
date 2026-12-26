@@ -25,7 +25,6 @@ Same shape as the kifli `en/<id>.json`, with `id` the file name (a slug) and the
   "servings": 6,
   "prepMin": 15,
   "cookMin": 45,
-  "nutriCategory": "general",
   "ingredients": [
     { "orig": "4 red apples, chopped", "en": "4 red apples, chopped", "group": "Filling", "grams": 720, "cooking": "baked" }
   ],

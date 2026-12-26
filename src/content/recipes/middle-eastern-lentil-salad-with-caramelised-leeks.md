@@ -25,6 +25,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 leeks (about 300 g trimmed)
     group: Salad base
     quantity: 2

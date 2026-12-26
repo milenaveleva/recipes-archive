@@ -66,6 +66,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 235 ml vegetable broth
     group: Main ingredients
     quantity: 235

@@ -26,6 +26,7 @@ ingredients:
     fdcId: 95401253
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 500 g mixed seafood (mussels, shrimp, crab)
     quantity: 500
     unit: g
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 9000001
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 leeks
     quantity: 2
     item: leeks
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic
     quantity: 4
     unit: cloves
@@ -50,6 +53,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 tomatoes
     quantity: 4
     item: tomatoes
@@ -57,6 +61,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 bunch fresh thyme
     quantity: 1
     unit: bunch
@@ -66,6 +71,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     quantity: 2
     item: bay leaves
@@ -73,6 +79,7 @@ ingredients:
     fdcId: 170917
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2½ tbsp saffron
     quantity: 2.5
     unit: tbsp
@@ -82,6 +89,7 @@ ingredients:
     fdcId: 170934
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 ml vegetable broth (with a squeeze of lemon juice)
     quantity: 200
     unit: ml
@@ -92,6 +100,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1500 ml fish stock
     quantity: 1500
     unit: ml
@@ -101,6 +110,7 @@ ingredients:
     fdcId: 171606
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp olive oil
     quantity: 2
     unit: tbsp
@@ -109,6 +119,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g fresh parsley
     quantity: 10
     unit: g
@@ -127,6 +138,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 490

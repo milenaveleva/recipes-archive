@@ -24,6 +24,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 87 g red kidney beans, dry
     group: Main ingredients
     quantity: 87
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 cucumber
     group: Main ingredients
     quantity: 1

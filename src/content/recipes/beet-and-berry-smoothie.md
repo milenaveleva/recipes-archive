@@ -70,6 +70,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 2 tbsp chia seeds
     quantity: 2
     unit: tbsp

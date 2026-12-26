@@ -67,6 +67,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 8 g rocket (or cress)
     quantity: 8
     unit: g
@@ -108,7 +109,7 @@ nutrition:
     measuredGiPct: 60
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
     coverage: 1

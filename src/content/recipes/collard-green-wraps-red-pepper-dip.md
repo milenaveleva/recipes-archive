@@ -118,6 +118,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 897

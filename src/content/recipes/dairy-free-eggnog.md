@@ -117,7 +117,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: E
-    points: 14
+    points: 15
     category: beverage
     version: "2023"
     coverage: 1

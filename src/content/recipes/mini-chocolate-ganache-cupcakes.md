@@ -97,6 +97,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 2 eggs, at room temperature
     group: Cupcakes
     quantity: 2

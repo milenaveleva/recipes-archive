@@ -94,6 +94,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: black pepper, to taste
     item: black pepper
     note: to taste

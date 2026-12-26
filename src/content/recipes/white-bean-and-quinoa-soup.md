@@ -79,6 +79,7 @@ ingredients:
     fdcId: 9000108
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp dried thyme
     quantity: 0.5
     unit: tsp
@@ -88,6 +89,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp crushed red pepper
     quantity: 0.5
     unit: tsp
@@ -97,6 +99,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp chipotle powder
     quantity: 0.25
     unit: tsp
@@ -106,6 +109,7 @@ ingredients:
     fdcId: 9000109
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 960 ml vegetable broth, low sodium
     quantity: 960
     unit: ml
@@ -116,6 +120,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 170 g quinoa, dry, rinsed
     quantity: 170
     unit: g
@@ -125,6 +130,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 794 g canned diced tomatoes
     quantity: 794
     unit: g
@@ -133,6 +139,7 @@ ingredients:
     fdcId: 333281
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     quantity: 2
     item: bay leaves
@@ -149,6 +156,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 32 g kale, chopped, ribs removed
     quantity: 32
     unit: g
@@ -158,6 +166,7 @@ ingredients:
     fdcId: 168421
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp nutritional yeast
     quantity: 2
     unit: tbsp
@@ -167,6 +176,7 @@ ingredients:
     fdcId: 82011009
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lemon juice
     quantity: 15
     unit: ml
@@ -204,8 +214,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 72
   nutriScore:
-    grade: A
-    points: -1
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.76

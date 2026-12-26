@@ -74,6 +74,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tsp salt
     group: For the dough
     quantity: 1
@@ -179,7 +180,7 @@ nutrition:
     measuredGiPct: 2
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
     coverage: 1

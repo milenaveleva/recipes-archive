@@ -41,6 +41,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: gel food colouring (optional)
     group: Decoration
     item: gel food colouring
@@ -51,6 +52,7 @@ ingredients:
     excludeFromNutrition: true
     cooking: raw
     proxyOk: true
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 77
@@ -73,7 +75,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: D
-    points: 17
+    points: 16
     category: general
     version: "2023"
     coverage: 1

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 100 g carrots, peeled and coarsely grated
     group: Ingredients
     quantity: 100

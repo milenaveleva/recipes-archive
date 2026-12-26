@@ -109,6 +109,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 200 g white chocolate
     group: To decorate
     quantity: 200
@@ -146,6 +147,7 @@ ingredients:
     excludeFromNutrition: true
     cooking: raw
     proxyOk: true
+    liquid: kept
   - raw: 10 g pistachios, finely chopped
     group: To decorate
     quantity: 10
@@ -178,7 +180,7 @@ nutrition:
     measuredGiPct: 44
   nutriScore:
     grade: E
-    points: 23
+    points: 22
     category: general
     version: "2023"
     coverage: 1

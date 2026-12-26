@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp sesame oil
     quantity: 1
     unit: tsp
@@ -44,6 +45,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 270 g broccoli florets
     quantity: 270
     unit: g

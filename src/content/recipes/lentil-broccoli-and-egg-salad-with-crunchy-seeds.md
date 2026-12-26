@@ -87,6 +87,7 @@ ingredients:
     fdcId: 86001804
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 60 g baby kale
     quantity: 60
     unit: g

@@ -26,6 +26,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 600 ml vegetable broth
     quantity: 600
     unit: ml
@@ -227,7 +228,7 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -284,15 +285,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.234
+    load: 15.961
     ratios:
-      oligos: 12.866
+      oligos: 13.593
       fructose: 3.781
       polyols: 0.955
       lactose: 0
     perServing:
-      fructan_g: 2.263
-      gos_g: 0.615
+      fructan_g: 2.342
+      gos_g: 0.754
       excessFructose_g: 0.567
       lactose_g: 0
       sorbitol_g: 0.001

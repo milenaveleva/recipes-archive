@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 4 eggs
     group: Batter
     quantity: 4

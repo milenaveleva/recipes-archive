@@ -32,6 +32,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 cloves garlic, roughly chopped
     quantity: 2
     unit: cloves
@@ -78,6 +79,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: coriander, fresh, to serve
     item: coriander
     note: fresh, to serve

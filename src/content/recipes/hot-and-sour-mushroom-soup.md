@@ -67,6 +67,7 @@ ingredients:
     fdcId: 169212
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp low-sodium soy sauce
     quantity: 3
     unit: tbsp
@@ -76,6 +77,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp rice vinegar
     quantity: 3
     unit: tbsp
@@ -85,6 +87,7 @@ ingredients:
     fdcId: 81017016
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp balsamic vinegar
     quantity: 2
     unit: tsp
@@ -94,6 +97,7 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp honey
     quantity: 2
     unit: tsp
@@ -103,6 +107,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1000 ml vegetable stock
     quantity: 1000
     unit: ml
@@ -112,6 +117,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 25 g cornstarch
     quantity: 25
     unit: g
@@ -120,6 +126,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp warm water
     quantity: 3
     unit: tbsp
@@ -129,7 +136,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 120 g edamame
     quantity: 120
     unit: g
@@ -138,6 +146,7 @@ ingredients:
     fdcId: 81006017
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g firm tofu, cubed
     quantity: 150
     unit: g
@@ -147,6 +156,7 @@ ingredients:
     fdcId: 172475
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -154,6 +164,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 248
@@ -232,15 +243,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.735
+    load: 8.831
     ratios:
-      oligos: 2.65
+      oligos: 2.842
       fructose: 2.637
       polyols: 4.773
       lactose: 0
     perServing:
-      fructan_g: 0.423
-      gos_g: 0.186
+      fructan_g: 0.431
+      gos_g: 0.237
       excessFructose_g: 0.396
       lactose_g: 0
       sorbitol_g: 0.103

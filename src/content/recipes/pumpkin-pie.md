@@ -46,6 +46,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 425 g canned pumpkin purée
     group: Filling
     quantity: 425
@@ -161,7 +162,7 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: C
-    points: 7
+    points: 9
     category: general
     version: "2023"
     coverage: 1

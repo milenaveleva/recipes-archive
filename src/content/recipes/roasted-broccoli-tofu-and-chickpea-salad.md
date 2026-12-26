@@ -63,6 +63,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 400 g extra-firm tofu, cubed
     quantity: 400
     unit: g
@@ -217,7 +218,7 @@ nutrition:
     measuredGiPct: 36
   nutriScore:
     grade: A
-    points: -5
+    points: -2
     category: general
     version: "2023"
     coverage: 1

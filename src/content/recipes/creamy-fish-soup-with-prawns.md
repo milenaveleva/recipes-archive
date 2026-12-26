@@ -32,6 +32,7 @@ ingredients:
     fdcId: 95401253
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 medium onion
     quantity: 1
     unit: medium
@@ -55,6 +56,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 celery stalk
     quantity: 1
     item: celery stalk
@@ -62,6 +64,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     quantity: 1.5
     unit: tbsp
@@ -89,6 +92,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     quantity: 1
     unit: tbsp
@@ -98,6 +102,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 900 ml vegetable broth
     quantity: 900
     unit: ml
@@ -107,6 +112,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 ml plant-based cooking cream
     quantity: 200
     unit: ml
@@ -116,6 +122,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ground black pepper, to taste
     item: ground black pepper
     note: to taste
@@ -123,6 +130,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 sprigs thyme, fresh
     quantity: 4
     unit: sprigs

@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169145
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 medium carrots, peeled
     group: Borscht
     quantity: 4
@@ -37,6 +38,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 large yellow onion
     group: Borscht
     quantity: 1
@@ -46,6 +48,7 @@ ingredients:
     fdcId: 91000344
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 60 ml lemon juice
     group: Borscht
     quantity: 60
@@ -56,6 +59,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp honey
     group: Borscht
     quantity: 2
@@ -66,6 +70,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 960 ml vegetable broth
     group: Borscht
     quantity: 960
@@ -76,6 +81,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 144 g French lentils, dry
     group: Borscht
     quantity: 144
@@ -86,6 +92,7 @@ ingredients:
     fdcId: 84005178
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: black pepper to taste
     group: Borscht
     item: black pepper to taste
@@ -93,6 +100,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 g dill, fresh, chopped
     group: Borscht
     quantity: 3
@@ -195,7 +203,7 @@ nutrition:
     measuredGiPct: 28
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

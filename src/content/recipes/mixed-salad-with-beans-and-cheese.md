@@ -83,6 +83,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 50 g canned sweetcorn, drained
     group: Salad
     quantity: 50

@@ -36,6 +36,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 g fresh ginger
     group: Main ingredients
     quantity: 30

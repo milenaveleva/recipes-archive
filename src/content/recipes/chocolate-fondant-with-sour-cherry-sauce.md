@@ -108,6 +108,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 ml water
     group: Sour cherry sauce
     quantity: 200
@@ -119,6 +120,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 715
@@ -141,7 +143,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: D
-    points: 17
+    points: 15
     category: general
     version: "2023"
     coverage: 1

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84000379
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 300 g cremini mushrooms
     group: Salad base and vegetables
     quantity: 300

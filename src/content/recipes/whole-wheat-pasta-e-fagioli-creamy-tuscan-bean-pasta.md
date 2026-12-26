@@ -27,6 +27,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 320 g dry whole-wheat short pasta
     group: Main ingredients
     quantity: 320
@@ -37,6 +38,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 carrot
     group: Main ingredients
     quantity: 1
@@ -208,15 +210,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.686
+    load: 12.555
     ratios:
-      oligos: 11.149
+      oligos: 12.018
       fructose: 0.406
       polyols: 0.65
       lactose: 0.019
     perServing:
-      fructan_g: 2.073
-      gos_g: 0.474
+      fructan_g: 2.21
+      gos_g: 0.597
       excessFructose_g: 0.061
       lactose_g: 0.019
       sorbitol_g: 0

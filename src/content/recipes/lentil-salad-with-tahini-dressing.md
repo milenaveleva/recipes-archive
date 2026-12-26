@@ -65,6 +65,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 12 g grated fresh ginger
     group: Main ingredients
     quantity: 12

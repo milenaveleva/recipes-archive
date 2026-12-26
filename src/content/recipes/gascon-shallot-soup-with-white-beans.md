@@ -34,6 +34,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 ml vegetable broth
     group: Main ingredients
     quantity: 150
@@ -44,6 +45,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp lemon juice
     group: Main ingredients
     quantity: 1.5
@@ -54,6 +56,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable broth
     group: Main ingredients
     quantity: 800
@@ -64,6 +67,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 whole-wheat baguette (about 250 g)
     group: Main ingredients
     quantity: 1
@@ -93,6 +97,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     group: Seasoning and fat
     quantity: 2
@@ -112,6 +117,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 404
@@ -190,15 +196,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 64.792
+    load: 65.307
     ratios:
-      oligos: 63.521
+      oligos: 64.036
       fructose: 2.542
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 12.346
-      gos_g: 0.604
+      fructan_g: 12.428
+      gos_g: 0.678
       excessFructose_g: 0.381
       lactose_g: 0
       sorbitol_g: 0

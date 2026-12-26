@@ -24,6 +24,7 @@ ingredients:
     fdcId: 172449
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 ml vegetable broth
     group: Soup base
     quantity: 500
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 g white mushrooms
     group: Soup base
     quantity: 150
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 169251
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 eggs
     group: Soup base
     quantity: 2
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 spring onions
     group: Soup base
     quantity: 2
@@ -88,6 +92,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp chilli flakes
     group: Spices and seasonings
     quantity: 2
@@ -119,8 +124,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -178,15 +183,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.626
+    load: 14.257
     ratios:
-      oligos: 11.64
+      oligos: 12.27
       fructose: 0.868
       polyols: 3.105
       lactose: 0
     perServing:
-      fructan_g: 1.934
-      gos_g: 0.601
+      fructan_g: 1.943
+      gos_g: 0.781
       excessFructose_g: 0.13
       lactose_g: 0
       sorbitol_g: 0.071

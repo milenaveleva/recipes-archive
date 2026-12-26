@@ -77,6 +77,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 60 ml balsamic vinegar
     group: Balsamic glaze
     quantity: 60

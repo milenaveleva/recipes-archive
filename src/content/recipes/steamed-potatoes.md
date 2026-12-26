@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: steamed
+    liquid: drained
   - raw: 1 tbsp olive oil (optional)
     quantity: 1
     unit: tbsp

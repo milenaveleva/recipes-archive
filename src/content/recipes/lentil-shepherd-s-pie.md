@@ -64,6 +64,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 960 ml vegetable broth
     group: Filling
     quantity: 960
@@ -260,15 +261,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.662
+    load: 12.394
     ratios:
-      oligos: 10.598
+      oligos: 11.331
       fructose: 1.256
       polyols: 0.87
       lactose: 0
     perServing:
-      fructan_g: 1.839
-      gos_g: 0.501
+      fructan_g: 1.919
+      gos_g: 0.641
       excessFructose_g: 0.188
       lactose_g: 0
       sorbitol_g: 0.001

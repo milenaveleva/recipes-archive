@@ -24,6 +24,7 @@ ingredients:
     fdcId: 168448
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 86 g chickpeas, dry
     group: Main ingredients
     quantity: 86
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 onion
     group: Main ingredients
     quantity: 1
@@ -70,6 +72,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Main ingredients
     quantity: 400
@@ -79,6 +82,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     group: Spices and fat
     quantity: 1.5
@@ -129,6 +133,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g coriander, fresh
     group: Garnish
     quantity: 15

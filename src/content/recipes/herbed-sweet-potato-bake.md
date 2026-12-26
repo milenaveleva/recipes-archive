@@ -89,6 +89,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 25 g green onions, chopped, to serve
     quantity: 25
     unit: g

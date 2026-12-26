@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169291
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 lime (zest and about 20 ml juice)
     group: Soup
     quantity: 1
@@ -43,6 +44,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 750 ml vegetable stock
     group: Soup
     quantity: 750
@@ -53,6 +55,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Soup
     quantity: 1
@@ -80,6 +83,7 @@ ingredients:
     fdcId: 91000076
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 g whole-wheat semolina
     group: Quark dumplings
     quantity: 40
@@ -90,6 +94,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1 egg
     group: Quark dumplings
     quantity: 1
@@ -98,6 +103,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g dill, fresh
     group: Quark dumplings
     quantity: 20
@@ -128,6 +134,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 374

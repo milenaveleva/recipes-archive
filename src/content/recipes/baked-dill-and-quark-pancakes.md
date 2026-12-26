@@ -77,6 +77,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 3 eggs
     group: Ingredients
     quantity: 3
@@ -149,7 +150,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1

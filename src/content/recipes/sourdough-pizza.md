@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 120 g active sourdough starter, at room temperature
     group: Pizza Dough
     quantity: 120

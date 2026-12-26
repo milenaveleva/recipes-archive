@@ -23,6 +23,7 @@ ingredients:
     fdcId: 84003239
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp extra virgin olive oil
     group: Ingredients
     quantity: 1
@@ -53,6 +54,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 40 g feta
     group: Ingredients
     quantity: 40
@@ -111,6 +113,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 672
@@ -133,7 +136,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1

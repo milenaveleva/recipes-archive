@@ -51,6 +51,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 6 Medjool dates, pitted
     quantity: 6
     item: Medjool dates
@@ -79,6 +80,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 39 g walnuts, chopped
     quantity: 39
     unit: g
@@ -108,6 +110,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tbsp chia seeds
     group: Optional Raspberry Chia Topping
     quantity: 1
@@ -160,7 +163,7 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

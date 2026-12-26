@@ -53,6 +53,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 117 g walnuts, finely chopped
     quantity: 117
     unit: g

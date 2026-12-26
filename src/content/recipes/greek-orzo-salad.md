@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 160 g whole-wheat orzo
     group: Salad
     quantity: 160
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: ½ cucumber
     group: Salad
     quantity: 0.5

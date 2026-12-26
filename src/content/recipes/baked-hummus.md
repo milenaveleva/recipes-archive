@@ -24,6 +24,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 80 ml fresh lemon juice
     quantity: 80
     unit: ml
@@ -59,6 +60,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: freshly ground black pepper, to taste (optional)
     item: freshly ground black pepper, to taste
     note: optional
@@ -124,7 +126,7 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: A
-    points: -7
+    points: -4
     category: general
     version: "2023"
     coverage: 1

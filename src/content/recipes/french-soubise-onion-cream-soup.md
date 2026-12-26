@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2¾ tbsp extra virgin olive oil
     group: Ingredients
     quantity: 2.75
@@ -44,6 +45,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1000 ml vegetable stock
     group: Ingredients
     quantity: 1000
@@ -54,6 +56,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: Ingredients
     quantity: 150
@@ -64,6 +67,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground white pepper
     group: Seasoning
     quantity: 1
@@ -74,6 +78,7 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground nutmeg
     group: Seasoning
     quantity: 1
@@ -84,6 +89,7 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp chives, fresh
     group: To serve
     quantity: 1

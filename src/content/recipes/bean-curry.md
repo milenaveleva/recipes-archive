@@ -61,6 +61,7 @@ ingredients:
     fdcId: 87006987
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 large tomatoes, diced
     quantity: 2
     unit: large
@@ -114,6 +115,7 @@ ingredients:
     fdcId: 169074
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp honey
     quantity: 2
     unit: tsp
@@ -123,6 +125,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 173 g kidney beans, dry
     quantity: 173
     unit: g
@@ -132,6 +135,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 30 ml lime juice
     quantity: 30
     unit: ml
@@ -172,7 +176,7 @@ nutrition:
     measuredGiPct: 62
   nutriScore:
     grade: A
-    points: -1
+    points: -5
     category: general
     version: "2023"
     coverage: 1

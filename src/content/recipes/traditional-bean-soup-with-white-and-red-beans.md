@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g red kidney beans, dry
     quantity: 150
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g onion
     quantity: 100
     unit: g
@@ -59,6 +61,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1.2 l vegetable stock
     quantity: 1.2
     unit: l
@@ -68,6 +71,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 clove garlic
     quantity: 1
     unit: clove
@@ -103,6 +107,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     quantity: 2
     item: bay leaves
@@ -129,6 +134,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 349
@@ -208,15 +214,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.438
+    load: 16.371
     ratios:
-      oligos: 13.657
+      oligos: 15.59
       fructose: 1.459
       polyols: 0.103
       lactose: 0
     perServing:
-      fructan_g: 2.425
-      gos_g: 0.934
+      fructan_g: 2.729
+      gos_g: 1.209
       excessFructose_g: 0.219
       lactose_g: 0
       sorbitol_g: 0.021

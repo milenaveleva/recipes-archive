@@ -176,6 +176,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp sesame seeds
     group: For the salad
     quantity: 1
@@ -208,7 +209,7 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

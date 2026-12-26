@@ -135,6 +135,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 4 tbsp parsley, fresh, chopped
     group: Lentils
     quantity: 4

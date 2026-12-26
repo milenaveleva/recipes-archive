@@ -35,6 +35,7 @@ ingredients:
     fdcId: 91000344
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 large cloves garlic, minced
     quantity: 4
     unit: large
@@ -44,6 +45,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 ½ tsp dried oregano
     quantity: 1.5
     unit: tsp
@@ -53,6 +55,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 ½ tsp ground cumin
     quantity: 1.5
     unit: tsp
@@ -62,6 +65,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¾ tsp ground coriander
     quantity: 0.75
     unit: tsp
@@ -71,6 +75,7 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp crushed red pepper flakes
     quantity: 0.5
     unit: tsp
@@ -80,6 +85,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 680 g broccoli, cut into florets
     quantity: 680
     unit: g
@@ -89,6 +95,7 @@ ingredients:
     fdcId: 81006263
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 168 g white beans, dry
     quantity: 168
     unit: g
@@ -98,6 +105,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 960 ml low-sodium vegetable broth
     quantity: 960
     unit: ml
@@ -107,6 +115,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp lemon zest
     quantity: 1
     unit: tsp

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1.2 l vegetable stock
     quantity: 1.2
     unit: l
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 8 cloves garlic
     quantity: 8
     unit: cloves
@@ -59,6 +61,7 @@ ingredients:
     fdcId: 170928
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     quantity: 2
     item: bay leaves
@@ -75,6 +78,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 30 g whole-wheat bread croutons
     quantity: 30
     unit: g

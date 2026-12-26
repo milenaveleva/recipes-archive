@@ -43,6 +43,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g garlic
     quantity: 20
     unit: g
@@ -51,6 +52,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 70 g potato (waxy)
     quantity: 70
     unit: g
@@ -60,6 +62,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 7½ tbsp olive oil
     quantity: 7.5
     unit: tbsp
@@ -68,6 +71,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 ml unsweetened oat milk
     quantity: 500
     unit: ml
@@ -78,6 +82,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp fresh parsley, chopped
     quantity: 2
     unit: tbsp
@@ -105,6 +110,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 490

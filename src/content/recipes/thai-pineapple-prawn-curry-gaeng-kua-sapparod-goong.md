@@ -25,6 +25,7 @@ ingredients:
     fdcId: 96128100
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 g pineapple
     group: For the curry
     quantity: 250
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 169124
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 g Thai red curry paste
     group: For the curry
     quantity: 50
@@ -53,6 +55,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 red chilli
     group: For the curry
     quantity: 1
@@ -61,6 +64,7 @@ ingredients:
     fdcId: 88143836
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp sunflower oil
     group: For seasoning and frying
     quantity: 1
@@ -81,6 +85,7 @@ ingredients:
     fdcId: 174531
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 11.3 g honey
     group: For seasoning and frying
     quantity: 11.3
@@ -90,6 +95,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 lime (juice)
     group: For seasoning and frying
     quantity: 1
@@ -109,6 +115,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g coriander, fresh
     group: To serve
     quantity: 15

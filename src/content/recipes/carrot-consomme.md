@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1.8 kg carrots, peeled and cut into large chunks
     quantity: 1.8
     unit: kg
@@ -117,7 +118,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -4
+    points: 0
     category: general
     version: "2023"
     coverage: 1

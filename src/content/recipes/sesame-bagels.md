@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 8 tbsp extra virgin olive oil
     quantity: 8
     unit: tbsp
@@ -108,6 +109,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: ½ cup sesame seeds
     quantity: 0.5
     unit: cup
@@ -139,7 +141,7 @@ nutrition:
     measuredGiPct: 30
   nutriScore:
     grade: C
-    points: 10
+    points: 6
     category: general
     version: "2023"
     coverage: 1

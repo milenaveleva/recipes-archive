@@ -128,6 +128,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 90 g cannellini beans, dry
     group: Other
     quantity: 90
@@ -138,6 +139,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 pinch mustard powder
     group: Other
     quantity: 1
@@ -170,7 +172,7 @@ nutrition:
     measuredGiPct: 68
   nutriScore:
     grade: A
-    points: -7
+    points: -4
     category: general
     version: "2023"
     coverage: 1

@@ -98,6 +98,7 @@ ingredients:
     fdcId: 168482
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 large carrots, chopped
     quantity: 2
     unit: large
@@ -107,6 +108,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 163 g cannellini beans, dry
     quantity: 163
     unit: g
@@ -116,6 +118,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1440 ml low-sodium vegetable broth
     quantity: 1440
     unit: ml
@@ -125,6 +128,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 64 g almond butter
     quantity: 64
     unit: g
@@ -133,6 +137,7 @@ ingredients:
     fdcId: 168588
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     quantity: 400
     unit: ml
@@ -148,6 +153,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 30 g parsley, fresh, chopped
     quantity: 30
     unit: g

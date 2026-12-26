@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 86 g chickpeas, dry
     group: Salad
     quantity: 86
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 70 g broccoli sprouts
     group: Salad
     quantity: 70
@@ -193,6 +195,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: black pepper to taste
     group: Creamy lime dressing
     item: black pepper to taste
@@ -222,7 +225,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: -6
+    points: -3
     category: general
     version: "2023"
     coverage: 1

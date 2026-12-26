@@ -26,6 +26,7 @@ ingredients:
     fdcId: 86001804
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 bay leaves
     quantity: 2
     item: bay leaves

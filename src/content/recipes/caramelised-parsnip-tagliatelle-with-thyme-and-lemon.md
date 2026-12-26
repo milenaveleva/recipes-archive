@@ -32,6 +32,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 3 cloves garlic
     quantity: 3
     unit: cloves

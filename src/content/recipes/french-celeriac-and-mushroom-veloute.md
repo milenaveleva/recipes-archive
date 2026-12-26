@@ -26,6 +26,7 @@ ingredients:
     fdcId: 168434
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g celeriac
     group: Soup ingredients
     quantity: 400
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 170400
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 shallots
     group: Soup ingredients
     quantity: 3
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170499
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic
     group: Soup ingredients
     quantity: 3
@@ -52,6 +55,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 ml vegetable broth (with a squeeze of lemon juice)
     group: Soup ingredients
     quantity: 100
@@ -63,6 +67,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable broth
     group: Soup ingredients
     quantity: 800
@@ -73,6 +78,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: Soup ingredients
     quantity: 150
@@ -83,6 +89,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp extra virgin olive oil
     quantity: 4
     unit: tbsp
@@ -91,6 +98,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp thyme
     quantity: 1
     unit: tsp
@@ -100,6 +108,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -109,6 +118,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 bunch fresh parsley
     group: For serving and garnish
     quantity: 1

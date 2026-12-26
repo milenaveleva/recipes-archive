@@ -22,6 +22,7 @@ ingredients:
     fdcId: 168482
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 celery stalks, diced
     quantity: 2
     item: celery stalks
@@ -30,6 +31,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 onions, diced
     quantity: 2
     item: onions
@@ -38,6 +40,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 6 cloves garlic
     quantity: 6
     unit: cloves
@@ -46,6 +49,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g fresh turmeric root, minced
     quantity: 10
     unit: g
@@ -56,6 +60,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 10 g fresh ginger root, minced
     quantity: 10
     unit: g
@@ -65,6 +70,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 60 g parsley, fresh, finely chopped
     quantity: 60
     unit: g
@@ -74,6 +80,7 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 sprigs thyme, fresh
     quantity: 4
     unit: sprigs
@@ -93,6 +100,7 @@ ingredients:
     fdcId: 82020988
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp kelp powder
     quantity: 1
     unit: tbsp
@@ -102,6 +110,7 @@ ingredients:
     fdcId: 9000157
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1.9 l water
     quantity: 1.9
     unit: l
@@ -112,6 +121,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 429

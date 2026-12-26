@@ -33,6 +33,7 @@ ingredients:
     fdcId: 84003239
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 180 ml hot water
     group: Main ingredients
     quantity: 180
@@ -44,6 +45,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 150 g feta
     group: Main ingredients
     quantity: 150

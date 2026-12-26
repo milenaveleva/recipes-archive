@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 240 g millet flour
     quantity: 240
     unit: g
@@ -65,7 +66,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

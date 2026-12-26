@@ -25,6 +25,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 tiger prawns (about 150 g peeled)
     quantity: 10
     item: tiger prawns
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 86001548
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 lemongrass stalks
     quantity: 3
     item: lemongrass stalks
@@ -65,6 +67,7 @@ ingredients:
     fdcId: 174531
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 ml lime juice
     quantity: 30
     unit: ml
@@ -84,6 +87,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 200 g enoki mushrooms
     quantity: 200
     unit: g
@@ -92,6 +96,7 @@ ingredients:
     fdcId: 81008001
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g cherry tomatoes
     quantity: 100
     unit: g
@@ -100,6 +105,7 @@ ingredients:
     fdcId: 84009190
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g coriander, fresh
     quantity: 10
     unit: g
@@ -180,15 +186,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.038
+    load: 3.134
     ratios:
-      oligos: 2.695
+      oligos: 2.792
       fructose: 0.505
       polyols: 0.179
       lactose: 0
     perServing:
-      fructan_g: 0.482
-      gos_g: 0.086
+      fructan_g: 0.49
+      gos_g: 0.107
       excessFructose_g: 0.076
       lactose_g: 0
       sorbitol_g: 0.022

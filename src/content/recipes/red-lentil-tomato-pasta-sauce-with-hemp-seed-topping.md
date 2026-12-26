@@ -98,6 +98,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 600 ml low-sodium vegetable broth
     quantity: 600
     unit: ml
@@ -201,6 +202,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tbsp honey
     group: Optional Hemp Seed Sauce for serving
     quantity: 1
@@ -221,6 +223,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 619
@@ -300,15 +303,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.244
+    load: 16.829
     ratios:
-      oligos: 12.466
+      oligos: 13.051
       fructose: 7.548
       polyols: 0
       lactose: 0.008
     perServing:
-      fructan_g: 1.885
-      gos_g: 1.213
+      fructan_g: 1.949
+      gos_g: 1.325
       excessFructose_g: 1.132
       lactose_g: 0.008
       sorbitol_g: 0

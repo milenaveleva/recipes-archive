@@ -23,6 +23,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 225 g green cabbage, shredded
     quantity: 225
     unit: g

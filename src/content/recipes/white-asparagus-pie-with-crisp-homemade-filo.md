@@ -57,6 +57,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 500 g white asparagus
     group: Filling
     quantity: 500

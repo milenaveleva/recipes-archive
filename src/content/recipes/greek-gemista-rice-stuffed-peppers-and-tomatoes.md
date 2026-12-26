@@ -137,6 +137,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 100 g feta
     group: To serve
     quantity: 100

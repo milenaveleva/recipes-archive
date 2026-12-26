@@ -23,6 +23,7 @@ ingredients:
     fdcId: 169910
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 garlic cloves
     quantity: 2
     item: garlic cloves
@@ -30,6 +31,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
@@ -39,6 +41,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground turmeric
     quantity: 0.5
     unit: tsp
@@ -48,6 +51,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp cayenne pepper
     quantity: 0.5
     unit: tsp
@@ -57,6 +61,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp curry powder
     quantity: 1
     unit: tsp
@@ -66,6 +71,7 @@ ingredients:
     fdcId: 170924
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp ground fenugreek
     quantity: 1
     unit: tbsp
@@ -75,6 +81,7 @@ ingredients:
     fdcId: 82011077
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 240 ml water
     quantity: 240
     unit: ml
@@ -85,6 +92,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 240 ml apple cider vinegar
     quantity: 240
     unit: ml
@@ -94,6 +102,7 @@ ingredients:
     fdcId: 173469
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 51
@@ -156,15 +165,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.486
+    load: 7.503
     ratios:
-      oligos: 0.772
+      oligos: 0.806
       fructose: 7.097
       polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 0.143
-      gos_g: 0.021
+      fructan_g: 0.147
+      gos_g: 0.027
       excessFructose_g: 1.065
       lactose_g: 0
       sorbitol_g: 0

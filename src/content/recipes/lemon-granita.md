@@ -25,7 +25,8 @@ ingredients:
     milliliters: 600
     fdcId: 174158
     matchConfidence: medium
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 149 g honey
     quantity: 149
     unit: g

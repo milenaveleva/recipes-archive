@@ -74,6 +74,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 30 g zucchini, chopped
     group: Toppings
     quantity: 30

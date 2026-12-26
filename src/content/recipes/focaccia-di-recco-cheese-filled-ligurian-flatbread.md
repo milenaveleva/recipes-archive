@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 3½ tbsp extra virgin olive oil
     group: Ingredients
     quantity: 3.5

@@ -65,6 +65,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 tomatoes, peeled and roughly chopped
     group: Main ingredients
     quantity: 4

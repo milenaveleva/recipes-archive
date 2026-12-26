@@ -122,6 +122,7 @@ ingredients:
     fdcId: 86001805
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 4 green onions, thinly sliced
     quantity: 4
     item: green onions

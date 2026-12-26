@@ -43,6 +43,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 250 g strawberries, diced
     quantity: 250
     unit: g

@@ -49,6 +49,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp sunflower oil
     quantity: 3
     unit: tbsp
@@ -124,7 +125,7 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

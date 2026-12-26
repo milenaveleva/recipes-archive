@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170487
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 onions
     group: Main ingredients
     quantity: 2
@@ -77,6 +78,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground caraway
     group: Pantry and spices
     quantity: 1
@@ -87,6 +89,7 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -97,6 +100,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 ml water
     group: Pantry and spices
     quantity: 100
@@ -108,6 +112,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 20 g dill, fresh
     group: To serve and garnish
     quantity: 20
@@ -118,6 +123,7 @@ ingredients:
     fdcId: 172233
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g plant-based sour cream
     group: To serve and garnish
     quantity: 150

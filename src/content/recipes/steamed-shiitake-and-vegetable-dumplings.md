@@ -116,6 +116,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: steamed
+    liquid: kept
   - raw: 38 ml fresh lemon juice
     group: Dipping sauce
     quantity: 38
@@ -189,7 +190,7 @@ nutrition:
     measuredGiPct: 21
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1

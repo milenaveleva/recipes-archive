@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 120 g tahini
     quantity: 120
     unit: g
@@ -52,6 +53,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 large roasted red bell pepper, jarred, drained
     quantity: 1
     unit: large
@@ -119,7 +121,7 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: A
-    points: -7
+    points: -4
     category: general
     version: "2023"
     coverage: 1

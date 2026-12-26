@@ -182,6 +182,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1/8 tsp vanilla extract
     group: Glaze
     quantity: 0.125
@@ -214,7 +215,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: D
-    points: 12
+    points: 14
     category: general
     version: "2023"
     coverage: 1

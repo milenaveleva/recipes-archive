@@ -43,6 +43,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 cinnamon sticks
     quantity: 2
     item: cinnamon sticks
@@ -114,11 +115,10 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 67
   nutriScore:
-    grade: C
-    points: 5
+    withheld: true
     category: beverage
     version: "2023"
-    coverage: 0.5
+    coverage: 0.45
   inflammation:
     score: 0.3
     band: neutral

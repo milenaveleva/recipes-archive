@@ -64,6 +64,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 600 ml oat milk, unsweetened
     group: Custard
     quantity: 600
@@ -86,6 +87,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 200 g semi-fat quark (túró)
     group: Cream
     quantity: 200

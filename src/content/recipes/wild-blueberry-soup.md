@@ -24,6 +24,7 @@ ingredients:
     fdcId: 173949
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 ml water
     quantity: 480
     unit: ml
@@ -34,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 10 ml lemon juice
     quantity: 10
     unit: ml
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp lemon zest
     quantity: 0.5
     unit: tsp
@@ -52,6 +55,7 @@ ingredients:
     fdcId: 169103
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp ground cinnamon
     quantity: 0.25
     unit: tsp
@@ -61,6 +65,7 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp arrowroot starch
     quantity: 2
     unit: tsp
@@ -70,6 +75,7 @@ ingredients:
     fdcId: 84003983
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp cold water
     quantity: 2
     unit: tbsp
@@ -80,6 +86,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp raw honey, or to taste
     quantity: 3
     unit: tbsp
@@ -120,8 +127,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 54
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1

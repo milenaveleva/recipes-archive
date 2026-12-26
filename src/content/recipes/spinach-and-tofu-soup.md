@@ -22,6 +22,7 @@ ingredients:
     fdcId: 168436
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 large button mushrooms, sliced
     quantity: 3
     unit: large
@@ -31,6 +32,7 @@ ingredients:
     fdcId: 169251
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp rapeseed oil
     quantity: 1
     unit: tbsp
@@ -60,6 +62,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: ¼ tsp lemon juice
     quantity: 0.25
     unit: tsp
@@ -69,6 +72,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1.2 l vegetable broth
     quantity: 1.2
     unit: l
@@ -78,6 +82,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp low-sodium soy sauce
     quantity: 1
     unit: tsp
@@ -87,6 +92,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp honey
     quantity: 0.5
     unit: tsp
@@ -96,6 +102,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -112,6 +119,7 @@ ingredients:
     fdcId: 174290
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 55 g fresh spinach leaves
     quantity: 55
     unit: g
@@ -120,6 +128,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp toasted sesame oil
     quantity: 0.5
     unit: tsp
@@ -195,15 +204,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.302
+    load: 3.327
     ratios:
-      oligos: 2.406
+      oligos: 2.431
       fructose: 0.43
       polyols: 1.362
       lactose: 0
     perServing:
-      fructan_g: 0.453
-      gos_g: 0.037
+      fructan_g: 0.454
+      gos_g: 0.043
       excessFructose_g: 0.065
       lactose_g: 0
       sorbitol_g: 0.017

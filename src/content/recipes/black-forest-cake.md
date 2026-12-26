@@ -136,6 +136,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 650 ml plant-based whipping cream
     group: Filling
     quantity: 650
@@ -164,6 +165,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 vanilla pods
     group: Filling
     quantity: 2
@@ -211,8 +213,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 77
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 9
     category: general
     version: "2023"
     coverage: 1

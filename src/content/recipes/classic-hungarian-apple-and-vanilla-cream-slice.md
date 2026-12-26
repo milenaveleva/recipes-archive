@@ -99,6 +99,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp vanilla extract
     group: Apple and vanilla filling
     quantity: 2
@@ -178,7 +179,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1

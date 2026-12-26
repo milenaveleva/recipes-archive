@@ -46,6 +46,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 83 g white beans, dry
     group: Main ingredients
     quantity: 83
@@ -56,6 +57,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: juice of ½ lemon
     group: Main ingredients
     item: juice of ½ lemon
@@ -209,15 +211,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.572
+    load: 13.107
     ratios:
-      oligos: 10.237
+      oligos: 10.772
       fructose: 2.459
       polyols: 2
       lactose: 0.21
     perServing:
-      fructan_g: 1.801
-      gos_g: 0.499
+      fructan_g: 1.886
+      gos_g: 0.575
       excessFructose_g: 0.369
       lactose_g: 0.21
       sorbitol_g: 0.4

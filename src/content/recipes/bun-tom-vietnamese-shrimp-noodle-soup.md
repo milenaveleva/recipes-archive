@@ -25,6 +25,7 @@ ingredients:
     fdcId: 9000142
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 kg whole shell-on shrimp (about 500 g once peeled)
     quantity: 1
     unit: kg
@@ -60,6 +61,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 5 kaffir lime leaves
     quantity: 5
     item: kaffir lime leaves
@@ -85,6 +87,7 @@ ingredients:
     fdcId: 170499
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 120 ml fish sauce
     quantity: 120
     unit: ml
@@ -94,6 +97,7 @@ ingredients:
     fdcId: 174531
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 10 g honey
     quantity: 10
     unit: g
@@ -102,6 +106,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp lime juice
     quantity: 2
     unit: tbsp
@@ -156,6 +161,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 518
@@ -178,7 +184,7 @@ nutrition:
     measuredGiPct: 3
   nutriScore:
     grade: C
-    points: 6
+    points: 3
     category: general
     version: "2023"
     coverage: 1

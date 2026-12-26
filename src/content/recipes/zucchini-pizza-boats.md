@@ -75,6 +75,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 30 g onion, thinly sliced
     group: Toppings
     quantity: 30

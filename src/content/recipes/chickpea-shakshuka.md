@@ -79,6 +79,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 400 g canned whole tomatoes
     quantity: 400
     unit: g

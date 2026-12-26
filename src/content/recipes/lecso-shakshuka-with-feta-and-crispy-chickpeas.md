@@ -40,6 +40,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 100 g feta cheese
     group: Ingredients
     quantity: 100

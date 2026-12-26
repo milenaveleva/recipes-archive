@@ -125,6 +125,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 57 g butternut squash, peeled and diced
     group: Chili
     quantity: 57
@@ -146,6 +147,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1½ tsp fine cornmeal
     group: Chili
     quantity: 1.5
@@ -306,7 +308,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 0.93

@@ -41,6 +41,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 ml almond milk, unsweetened
     quantity: 480
     unit: ml

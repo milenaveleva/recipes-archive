@@ -114,6 +114,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: fried
+    liquid: kept
   - raw: 1 1/2 tbsp cornstarch
     quantity: 1.5
     unit: tbsp

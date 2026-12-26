@@ -25,6 +25,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 250 g cremini mushrooms
     group: Ingredients
     quantity: 250
@@ -87,6 +88,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp sweet paprika
     group: Spices and thickening
     quantity: 1
@@ -97,6 +99,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     group: Spices and thickening
     quantity: 2
@@ -114,6 +117,7 @@ ingredients:
     fdcId: 82019693
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g whole-wheat flour
     group: Spices and thickening
     quantity: 20
@@ -123,6 +127,7 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp black pepper
     group: Spices and thickening
     quantity: 1
@@ -133,6 +138,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g parsley, fresh
     group: To serve
     quantity: 15
@@ -221,15 +227,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.726
+    load: 13.812
     ratios:
-      oligos: 11.255
+      oligos: 11.341
       fructose: 2.077
       polyols: 2.798
       lactose: 0.068
     perServing:
-      fructan_g: 1.825
-      gos_g: 0.817
+      fructan_g: 1.826
+      gos_g: 0.842
       excessFructose_g: 0.312
       lactose_g: 0.068
       sorbitol_g: 0.07

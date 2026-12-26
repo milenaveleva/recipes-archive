@@ -117,6 +117,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp sunflower oil
     group: Sauce and frying
     quantity: 2
@@ -137,6 +138,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 spring onions
     group: To serve
     quantity: 2

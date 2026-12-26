@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: grilled
+    liquid: kept
   - raw: 7 g active dry yeast
     group: Dough
     quantity: 7
@@ -151,8 +152,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1

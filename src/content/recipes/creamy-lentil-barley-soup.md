@@ -43,6 +43,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 92 g hulled barley, dry
     quantity: 92
     unit: g
@@ -52,6 +53,7 @@ ingredients:
     fdcId: 170283
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp ground cumin
     quantity: 2
     unit: tsp
@@ -88,6 +90,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 medium carrots, roughly chopped
     quantity: 4
     unit: medium
@@ -97,6 +100,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 bay leaf
     quantity: 1
     item: bay leaf
@@ -200,15 +204,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.672
+    load: 20.768
     ratios:
-      oligos: 19.053
+      oligos: 20.149
       fructose: 0.627
       polyols: 0.61
       lactose: 0
     perServing:
-      fructan_g: 3.49
-      gos_g: 0.776
+      fructan_g: 3.609
+      gos_g: 0.986
       excessFructose_g: 0.094
       lactose_g: 0
       sorbitol_g: 0

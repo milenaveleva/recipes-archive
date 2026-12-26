@@ -58,6 +58,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp red pepper flakes
     quantity: 1
     unit: tsp
@@ -119,6 +120,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 607
@@ -141,7 +143,7 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: A
-    points: -6
+    points: -3
     category: general
     version: "2023"
     coverage: 1

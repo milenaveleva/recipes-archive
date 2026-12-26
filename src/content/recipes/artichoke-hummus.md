@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 170 g marinated artichoke hearts, drained
     quantity: 170
     unit: g
@@ -99,8 +100,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 74
   nutriScore:
-    grade: A
-    points: -6
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.63

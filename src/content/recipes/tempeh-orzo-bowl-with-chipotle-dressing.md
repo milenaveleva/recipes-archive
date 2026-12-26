@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 227 g tempeh
     quantity: 227
     unit: g
@@ -51,6 +52,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp extra-virgin olive oil
     quantity: 1
     unit: tbsp
@@ -183,6 +185,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 634

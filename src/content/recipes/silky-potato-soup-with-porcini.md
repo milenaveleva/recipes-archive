@@ -32,6 +32,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g onion
     quantity: 100
     unit: g
@@ -68,6 +69,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 ml plant-based cooking cream
     quantity: 200
     unit: ml
@@ -77,6 +79,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g chives
     quantity: 10
     unit: g
@@ -95,6 +98,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 333

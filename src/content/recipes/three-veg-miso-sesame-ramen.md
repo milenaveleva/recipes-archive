@@ -92,6 +92,7 @@ ingredients:
     fdcId: 81017044
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 ml coconut aminos
     group: Broth
     quantity: 15
@@ -102,6 +103,7 @@ ingredients:
     fdcId: 9000122
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp kelp powder
     group: Broth
     quantity: 1
@@ -113,6 +115,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1 star anise
     group: Broth
     quantity: 1
@@ -133,6 +136,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 whole-wheat noodle nests, dry
     group: Broth
     quantity: 2
@@ -142,6 +146,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 30 g spinach
     group: To serve
     quantity: 30
@@ -200,7 +205,7 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -258,15 +263,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.714
+    load: 9.923
     ratios:
-      oligos: 4.742
+      oligos: 5.16
       fructose: 2.512
       polyols: 4.831
       lactose: 0
     perServing:
-      fructan_g: 0.931
-      gos_g: 0.095
+      fructan_g: 1.036
+      gos_g: 0.115
       excessFructose_g: 0.377
       lactose_g: 0
       sorbitol_g: 0.243

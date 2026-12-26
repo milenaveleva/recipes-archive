@@ -24,6 +24,7 @@ ingredients:
     fdcId: 9000172
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 80 g shallots, sliced
     quantity: 80
     unit: g

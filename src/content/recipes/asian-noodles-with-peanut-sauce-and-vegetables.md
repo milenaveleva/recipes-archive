@@ -25,6 +25,7 @@ ingredients:
     fdcId: 9000142
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 3 tbsp peanut butter
     quantity: 3
     unit: tbsp

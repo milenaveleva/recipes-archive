@@ -88,6 +88,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 4 tomatoes
     group: Main ingredients
     quantity: 4

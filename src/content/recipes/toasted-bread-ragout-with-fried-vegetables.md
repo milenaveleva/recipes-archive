@@ -93,6 +93,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 20 g parsley, fresh
     group: To serve
     quantity: 20

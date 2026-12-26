@@ -24,6 +24,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 medium red onion
     quantity: 1
     unit: medium
@@ -110,6 +111,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 pinch freshly ground black pepper
     quantity: 1
     unit: pinch

@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169295
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic
     quantity: 2
     unit: cloves
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 small onion, finely chopped
     quantity: 1
     unit: small
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: a few spring onions
     item: a few spring onions
     grams: 30
@@ -65,6 +68,7 @@ ingredients:
     fdcId: 170106
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: fresh cilantro, a little
     item: cilantro
     note: fresh, a little
@@ -106,6 +110,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 ml vegetable broth
     quantity: 500
     unit: ml
@@ -115,6 +120,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: a few tbsp honey, to taste
     item: a few tbsp honey
     note: to taste
@@ -122,6 +128,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 503

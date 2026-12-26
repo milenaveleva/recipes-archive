@@ -26,6 +26,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 245 g Puy lentils, dry
     quantity: 245
     unit: g
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 600 g sweet potatoes, cut into 2 cm pieces
     quantity: 600
     unit: g
@@ -135,6 +137,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 2 tbsp hemp seeds
     group: Optional for serving
     quantity: 2

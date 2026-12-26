@@ -33,6 +33,7 @@ ingredients:
     fdcId: 91007034
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g carrots
     group: Vegetables and tofu
     quantity: 150
@@ -42,6 +43,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g potatoes
     group: Vegetables and tofu
     quantity: 200
@@ -51,6 +53,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable stock
     group: Vegetables and tofu
     quantity: 800
@@ -61,6 +64,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g fresh ginger
     group: Vegetables and tofu
     quantity: 15
@@ -70,6 +74,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 ml sesame oil
     group: Seasoning
     quantity: 20
@@ -90,6 +95,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 ml mirin
     group: Seasoning
     quantity: 20
@@ -100,6 +106,7 @@ ingredients:
     fdcId: 81016025
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 spring onions
     group: To serve
     quantity: 2

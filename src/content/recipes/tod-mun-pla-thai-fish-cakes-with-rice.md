@@ -112,6 +112,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 cucumber
     group: Cucumber salad and serving
     quantity: 1

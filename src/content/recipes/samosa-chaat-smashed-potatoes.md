@@ -64,6 +64,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: ½ tsp ground cumin
     group: Tandoori chickpeas
     quantity: 0.5

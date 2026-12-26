@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 300 g mixed wild mushrooms
     group: Ingredients
     quantity: 300
@@ -45,6 +46,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 ml vegetable broth
     group: Ingredients
     quantity: 200
@@ -55,6 +57,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp lemon juice
     group: Ingredients
     quantity: 2
@@ -65,6 +68,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Ingredients
     quantity: 1
@@ -112,6 +116,7 @@ ingredients:
     fdcId: 170848
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g parsley, fresh
     group: Ingredients
     quantity: 15
@@ -132,6 +137,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 589

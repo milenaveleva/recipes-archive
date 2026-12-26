@@ -78,6 +78,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 720 ml vegetable broth
     quantity: 720
     unit: ml
@@ -141,6 +142,7 @@ ingredients:
     fdcId: 9000172
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 12 g basil leaves, fresh, to serve
     quantity: 12
     unit: g
@@ -226,15 +228,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.39
+    load: 13.756
     ratios:
-      oligos: 11.65
+      oligos: 12.017
       fructose: 0.75
       polyols: 2.73
       lactose: 0
     perServing:
-      fructan_g: 2.122
-      gos_g: 0.367
+      fructan_g: 2.161
+      gos_g: 0.437
       excessFructose_g: 0.112
       lactose_g: 0
       sorbitol_g: 0.02

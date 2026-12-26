@@ -24,6 +24,7 @@ ingredients:
     fdcId: 175142
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 250 g peeled prawns
     group: Main ingredients
     quantity: 250
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 175179
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 300 g mussels, in their shells
     group: Main ingredients
     quantity: 300
@@ -69,6 +71,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 ml vegetable broth
     group: Main ingredients
     quantity: 150
@@ -79,6 +82,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp lemon juice
     group: Main ingredients
     quantity: 1.5
@@ -89,6 +93,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 300 ml vegetable broth
     group: Main ingredients
     quantity: 300
@@ -99,6 +104,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch saffron
     group: Main ingredients
     quantity: 1
@@ -109,6 +115,7 @@ ingredients:
     fdcId: 170934
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 g almonds
     group: Main ingredients
     quantity: 40
@@ -118,6 +125,7 @@ ingredients:
     fdcId: 170567
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp extra virgin olive oil
     group: Spices and pantry
     quantity: 4
@@ -148,6 +156,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g parsley, fresh
     group: To garnish
     quantity: 20

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169745
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 aubergine
     group: Salad base
     quantity: 1

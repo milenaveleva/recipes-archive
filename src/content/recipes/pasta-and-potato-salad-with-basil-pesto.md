@@ -35,6 +35,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 50 g fresh or frozen green beans
     group: Main ingredients
     quantity: 50

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 medium carrot, finely diced
     quantity: 1
     unit: medium

@@ -26,6 +26,7 @@ ingredients:
     fdcId: 86001804
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 186 g khorasan wheat (kamut), dry
     quantity: 186
     unit: g
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 2710830
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 medium bunch kale, stems removed, chopped
     quantity: 1
     unit: medium
@@ -175,6 +177,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 90 ml lemon juice
     group: For the dressing
     quantity: 90
@@ -206,8 +209,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 4
   nutriScore:
-    grade: A
-    points: -5
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.74
@@ -263,15 +265,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.414
+    load: 12.876
     ratios:
-      oligos: 11.386
+      oligos: 11.848
       fructose: 1.664
       polyols: 0.39
       lactose: 0.002
     perServing:
-      fructan_g: 2.002
-      gos_g: 0.732
+      fructan_g: 2.052
+      gos_g: 0.82
       excessFructose_g: 0.25
       lactose_g: 0.002
       sorbitol_g: 0.078

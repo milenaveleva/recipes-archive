@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 600 g cherry tomatoes
     quantity: 600
     unit: g
@@ -42,6 +43,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 6 cloves garlic
     quantity: 6
     unit: cloves

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 6 small corn tortillas
     group: Tacos and spiced chickpeas
     quantity: 6

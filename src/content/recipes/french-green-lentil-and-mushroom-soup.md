@@ -34,6 +34,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 carrots
     group: Soup base
     quantity: 2
@@ -42,6 +43,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 shallots
     group: Soup base
     quantity: 2
@@ -69,6 +71,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 sprigs thyme, fresh
     group: Soup base
     quantity: 4
@@ -79,6 +82,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1¾ tbsp extra virgin olive oil
     group: For frying and seasoning
     quantity: 1.75
@@ -109,6 +113,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g parsley, fresh
     group: To serve
     quantity: 20

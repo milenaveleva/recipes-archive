@@ -44,6 +44,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 large red bell pepper, finely diced
     quantity: 1
     unit: large
@@ -53,6 +54,7 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 5 cloves garlic, minced
     quantity: 5
     unit: cloves
@@ -71,6 +73,7 @@ ingredients:
     fdcId: 171319
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cumin
     quantity: 1
     unit: tsp
@@ -80,6 +83,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp paprika
     quantity: 1
     unit: tsp
@@ -89,6 +93,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried oregano
     quantity: 1
     unit: tsp
@@ -98,6 +103,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 454 g brown lentils, dry
     quantity: 454
     unit: g
@@ -107,6 +113,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1440 ml low-sodium vegetable broth
     quantity: 1440
     unit: ml
@@ -116,6 +123,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 822 g canned diced tomatoes
     quantity: 822
     unit: g
@@ -124,6 +132,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: freshly ground black pepper to taste
     item: freshly ground black pepper to taste
     grams: 0.5
@@ -227,15 +236,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.544
+    load: 16.691
     ratios:
-      oligos: 13.07
+      oligos: 14.217
       fructose: 4.62
       polyols: 0.329
       lactose: 0
     perServing:
-      fructan_g: 2.177
-      gos_g: 0.786
+      fructan_g: 2.301
+      gos_g: 1.005
       excessFructose_g: 0.693
       lactose_g: 0
       sorbitol_g: 0.018

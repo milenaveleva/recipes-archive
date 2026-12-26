@@ -67,6 +67,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 medium shallot, minced
     quantity: 1
     unit: medium
@@ -124,7 +125,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 0.98

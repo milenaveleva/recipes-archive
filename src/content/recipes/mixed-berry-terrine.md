@@ -61,6 +61,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lemon juice
     quantity: 15
     unit: ml
@@ -107,8 +108,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 84
   nutriScore:
-    grade: A
-    points: -2
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 0.8

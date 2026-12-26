@@ -23,6 +23,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 20 g salmon fillet
     quantity: 20
     unit: g

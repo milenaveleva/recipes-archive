@@ -116,6 +116,7 @@ ingredients:
     fdcId: 81001115
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp canola oil
     group: For the tofu noodles
     quantity: 1

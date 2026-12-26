@@ -117,6 +117,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 320 g whole-wheat flour
     group: Nokedli and thickening
     quantity: 320
@@ -156,6 +157,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 559
@@ -178,7 +180,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: -4
+    points: -1
     category: general
     version: "2023"
     coverage: 0.97

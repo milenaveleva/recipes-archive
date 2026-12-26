@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 l coconut milk drink, unsweetened
     quantity: 1
     unit: l
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 84009812
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 30 g honey
     quantity: 30
     unit: g
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 80 g fresh berries (strawberries, raspberries, blueberries, blackberries)
     quantity: 80
     unit: g

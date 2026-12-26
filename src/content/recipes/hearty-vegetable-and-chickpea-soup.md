@@ -45,6 +45,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 800 g canned diced tomatoes
     quantity: 800
     unit: g
@@ -53,6 +54,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp black pepper
     quantity: 2
     unit: tsp
@@ -62,6 +64,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 168 g swede, peeled and diced
     quantity: 168
     unit: g
@@ -71,6 +74,7 @@ ingredients:
     fdcId: 168454
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 300 g waxy potatoes, peeled and diced
     quantity: 300
     unit: g
@@ -80,6 +84,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 550 g kabocha squash, peeled and diced
     quantity: 550
     unit: g
@@ -89,6 +94,7 @@ ingredients:
     fdcId: 81006048
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g carrots, peeled and diced
     quantity: 150
     unit: g
@@ -98,6 +104,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 163 g eggplant, diced
     quantity: 163
     unit: g
@@ -107,6 +114,7 @@ ingredients:
     fdcId: 169228
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 300 g red bell pepper, diced
     quantity: 300
     unit: g
@@ -116,6 +124,7 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 86 g chickpeas, dry
     quantity: 86
     unit: g
@@ -125,6 +134,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 150 g silverbeet, chopped
     quantity: 150
     unit: g
@@ -134,6 +144,7 @@ ingredients:
     fdcId: 84008267
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 115 g cabbage, shredded
     quantity: 115
     unit: g
@@ -143,6 +154,7 @@ ingredients:
     fdcId: 169975
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 90 g parsley, fresh, chopped
     quantity: 90
     unit: g
@@ -152,6 +164,7 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 219
@@ -174,7 +187,7 @@ nutrition:
     measuredGiPct: 68
   nutriScore:
     grade: A
-    points: -4
+    points: -2
     category: general
     version: "2023"
     coverage: 1

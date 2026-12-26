@@ -135,6 +135,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 10 g coriander, fresh
     group: To serve
     quantity: 10

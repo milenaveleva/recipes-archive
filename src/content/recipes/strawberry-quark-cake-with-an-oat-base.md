@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 150 g fine rolled oats
     group: Ingredients
     quantity: 150
@@ -133,7 +134,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1

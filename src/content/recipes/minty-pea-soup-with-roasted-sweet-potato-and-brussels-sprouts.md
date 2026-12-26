@@ -27,6 +27,7 @@ ingredients:
     fdcId: 170419
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 small potatoes
     group: For the soup
     quantity: 2
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 red onion
     group: For the soup
     quantity: 1
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 89034234
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic
     group: For the soup
     quantity: 2
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 ml vegetable broth
     group: For the soup
     quantity: 500
@@ -63,6 +67,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: fresh mint, a few leaves
     group: For the soup
     item: mint
@@ -99,6 +104,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: fresh mint leaves
     group: For serving
     item: mint leaves

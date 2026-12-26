@@ -64,6 +64,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable broth
     group: For the roasted leek base
     quantity: 800
@@ -74,6 +75,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: For the roasted leek base
     quantity: 150
@@ -84,6 +86,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: For cooking and seasoning
     quantity: 2
@@ -93,6 +96,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp thyme
     group: For cooking and seasoning
     quantity: 1

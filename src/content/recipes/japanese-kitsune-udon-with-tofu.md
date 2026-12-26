@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 800 ml vegetable stock
     group: For the soup and tofu
     quantity: 800
@@ -44,6 +45,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 spring onions
     group: For the soup and tofu
     quantity: 2
@@ -71,6 +73,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 3 tbsp low-sodium soy sauce
     group: Seasonings
     quantity: 3
@@ -81,6 +84,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp mirin
     group: Seasonings
     quantity: 2
@@ -91,6 +95,7 @@ ingredients:
     fdcId: 81016025
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1½ tsp honey
     group: Seasonings
     quantity: 1.5

@@ -23,6 +23,7 @@ ingredients:
     fdcId: 170005
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic, minced
     quantity: 3
     unit: cloves
@@ -32,6 +33,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 12 g fresh ginger, finely chopped
     quantity: 12
     unit: g
@@ -41,6 +43,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 35 g shiitake mushrooms, sliced
     quantity: 35
     unit: g
@@ -50,6 +53,7 @@ ingredients:
     fdcId: 91007034
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp red curry paste
     quantity: 2
     unit: tbsp
@@ -59,6 +63,7 @@ ingredients:
     fdcId: 9000135
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground turmeric
     quantity: 1
     unit: tsp
@@ -68,6 +73,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground coriander
     quantity: 1
     unit: tsp
@@ -77,6 +83,7 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cumin
     quantity: 1
     unit: tsp
@@ -86,6 +93,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 cups vegetable broth
     quantity: 4
     unit: cups
@@ -95,6 +103,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     quantity: 400
     unit: ml
@@ -104,6 +113,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp raw honey
     quantity: 1
     unit: tbsp
@@ -113,6 +123,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp coconut aminos (optional)
     quantity: 1
     unit: tbsp
@@ -123,6 +134,7 @@ ingredients:
     fdcId: 9000122
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 ml freshly squeezed lime juice
     quantity: 15
     unit: ml
@@ -132,6 +144,7 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 stems broccolini
     quantity: 4
     item: stems broccolini
@@ -148,6 +161,7 @@ ingredients:
     fdcId: 9000161
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 5 g cilantro, fresh, chopped, to garnish
     quantity: 5
     unit: g

@@ -96,6 +96,7 @@ ingredients:
     fdcId: 168906
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g bok choy, chopped
     group: Noodles & Broth
     quantity: 150
@@ -116,6 +117,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp low-sodium soy sauce
     group: Noodles & Broth
     quantity: 2
@@ -126,6 +128,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp oyster sauce
     group: Noodles & Broth
     quantity: 1
@@ -136,6 +139,7 @@ ingredients:
     fdcId: 174529
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp fish sauce
     group: Noodles & Broth
     quantity: 1
@@ -146,6 +150,7 @@ ingredients:
     fdcId: 174531
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g spring onion greens, finely sliced
     group: To Serve
     quantity: 10

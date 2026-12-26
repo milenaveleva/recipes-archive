@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g waxy potatoes
     quantity: 200
     unit: g
@@ -32,6 +33,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 g zucchini
     quantity: 200
     unit: g
@@ -40,6 +42,7 @@ ingredients:
     fdcId: 169291
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 230 g tomatoes
     quantity: 230
     unit: g
@@ -48,6 +51,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 g onion
     quantity: 40
     unit: g
@@ -72,6 +76,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 g tomato paste
     quantity: 30
     unit: g
@@ -80,6 +85,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp olive oil
     quantity: 1
     unit: tbsp
@@ -98,6 +104,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 50 g whole-wheat pasta shells, dry
     quantity: 50
     unit: g
@@ -107,6 +114,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp dried basil
     quantity: 1
     unit: tbsp
@@ -116,6 +124,7 @@ ingredients:
     fdcId: 171317
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp dried oregano
     quantity: 1
     unit: tbsp
@@ -125,6 +134,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -134,6 +144,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 146
@@ -210,15 +221,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.855
+    load: 5.924
     ratios:
-      oligos: 4.511
+      oligos: 4.581
       fructose: 1.288
       polyols: 1.4
       lactose: 0
     perServing:
-      fructan_g: 0.867
-      gos_g: 0.042
+      fructan_g: 0.885
+      gos_g: 0.045
       excessFructose_g: 0.193
       lactose_g: 0
       sorbitol_g: 0

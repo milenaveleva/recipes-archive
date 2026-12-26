@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 shallot
     quantity: 1
     item: shallot

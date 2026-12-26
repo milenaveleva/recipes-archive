@@ -34,6 +34,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Curry base and vegetables
     quantity: 400
@@ -44,6 +45,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Curry base and vegetables
     quantity: 400
@@ -53,6 +55,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Curry base and vegetables
     quantity: 1
@@ -90,6 +93,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Spices and oil
     quantity: 2
@@ -140,6 +144,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g coriander, fresh
     group: To serve
     quantity: 10
@@ -239,15 +244,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.113
+    load: 14.874
     ratios:
-      oligos: 11.252
+      oligos: 12.013
       fructose: 2.401
       polyols: 3.321
       lactose: 0
     perServing:
-      fructan_g: 1.936
-      gos_g: 0.588
+      fructan_g: 2.018
+      gos_g: 0.733
       excessFructose_g: 0.36
       lactose_g: 0
       sorbitol_g: 0.069

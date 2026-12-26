@@ -25,6 +25,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 125 g lemongrass, bruised and cut into lengths
     quantity: 125
     unit: g
@@ -70,6 +71,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g coriander stems and leaves, fresh, roughly chopped
     quantity: 100
     unit: g
@@ -89,6 +91,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp fish sauce
     quantity: 4
     unit: tbsp
@@ -98,6 +101,7 @@ ingredients:
     fdcId: 174531
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 45 ml lime juice
     quantity: 45
     unit: ml

@@ -26,6 +26,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tomatoes
     group: Main ingredients
     quantity: 2
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 carrot
     group: Main ingredients
     quantity: 1
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 small celeriac
     group: Main ingredients
     quantity: 1
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 170400
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 red bell pepper
     group: Main ingredients
     quantity: 1
@@ -59,6 +63,7 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Main ingredients
     quantity: 1
@@ -85,6 +90,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Main ingredients
     quantity: 2
@@ -105,6 +111,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 sprigs thyme, fresh
     group: Main ingredients
     quantity: 2
@@ -115,6 +122,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 bay leaf
     group: Main ingredients
     quantity: 1
@@ -202,15 +210,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.203
+    load: 13.964
     ratios:
-      oligos: 10.596
+      oligos: 11.357
       fructose: 1.312
       polyols: 3.902
       lactose: 0
     perServing:
-      fructan_g: 1.818
-      gos_g: 0.53
+      fructan_g: 1.9
+      gos_g: 0.676
       excessFructose_g: 0.197
       lactose_g: 0
       sorbitol_g: 0.151

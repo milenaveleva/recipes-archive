@@ -107,6 +107,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 120 g curly kale, chopped
     group: For the salad
     quantity: 120

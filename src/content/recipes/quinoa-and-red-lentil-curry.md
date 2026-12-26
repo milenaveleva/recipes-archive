@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 85 g quinoa, dry
     quantity: 85
     unit: g
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 96 g red lentils, dry
     quantity: 96
     unit: g
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 small onion, diced
     quantity: 1
     unit: small
@@ -54,6 +57,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic, minced
     quantity: 3
     unit: cloves
@@ -63,6 +67,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 g fresh ginger, minced
     quantity: 3
     unit: g
@@ -72,6 +77,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 1/2 tbsp tomato paste
     quantity: 1.5
     unit: tbsp
@@ -81,6 +87,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground turmeric
     quantity: 1
     unit: tsp
@@ -90,6 +97,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3/4 tsp garam masala
     quantity: 0.75
     unit: tsp
@@ -99,6 +107,7 @@ ingredients:
     fdcId: 9000110
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1/2 tsp red chili powder
     quantity: 0.5
     unit: tsp
@@ -108,6 +117,7 @@ ingredients:
     fdcId: 171319
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1/2 tsp ground cumin
     quantity: 0.5
     unit: tsp
@@ -117,6 +127,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -126,6 +137,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 small lemon, zest and juice
     quantity: 1
     unit: small
@@ -144,6 +156,7 @@ ingredients:
     fdcId: 168421
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 47 g cashews, raw
     group: For the Yogurt Sauce
     quantity: 47
@@ -154,6 +167,7 @@ ingredients:
     fdcId: 170162
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 240 g soy yogurt, unsweetened
     group: For the Yogurt Sauce
     quantity: 240
@@ -215,7 +229,7 @@ nutrition:
     measuredGiPct: 70
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -269,15 +283,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.865
+    load: 9.23
     ratios:
-      oligos: 8.5
+      oligos: 8.865
       fructose: 0.454
       polyols: 0.276
       lactose: 0
     perServing:
-      fructan_g: 1.323
-      gos_g: 0.65
+      fructan_g: 1.363
+      gos_g: 0.72
       excessFructose_g: 0.068
       lactose_g: 0
       sorbitol_g: 0.035

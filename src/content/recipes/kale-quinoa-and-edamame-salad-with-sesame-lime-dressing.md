@@ -54,6 +54,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 40 g hemp hearts
     group: Salad
     quantity: 40

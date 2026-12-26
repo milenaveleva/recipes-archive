@@ -35,6 +35,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp cornstarch
     group: For the sauce
     quantity: 1
@@ -45,6 +46,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 ml water
     group: For the sauce
     quantity: 15
@@ -56,6 +58,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 80 ml low-sodium soy sauce
     group: For the sauce
     quantity: 80

@@ -35,6 +35,7 @@ ingredients:
     fdcId: 2710825
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 280 g red cabbage, shredded
     group: Salad
     quantity: 280

@@ -119,6 +119,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 2 tbsp sunflower oil
     group: For frying
     quantity: 2
@@ -161,7 +162,7 @@ nutrition:
     measuredGiPct: 18
   nutriScore:
     grade: A
-    points: -5
+    points: 0
     category: general
     version: "2023"
     coverage: 1

@@ -95,6 +95,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 80 ml canola oil
     group: Chocolate Cake
     quantity: 80
@@ -215,7 +216,7 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: D
-    points: 17
+    points: 16
     category: general
     version: "2023"
     coverage: 1

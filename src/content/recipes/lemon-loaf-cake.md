@@ -156,6 +156,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 15 ml lemon juice
     group: Lemon frosting (optional)
     quantity: 15
@@ -189,7 +190,7 @@ nutrition:
     measuredGiPct: 73
   nutriScore:
     grade: D
-    points: 14
+    points: 16
     category: general
     version: "2023"
     coverage: 1

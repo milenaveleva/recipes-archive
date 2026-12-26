@@ -106,6 +106,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 60 ml honey
     group: Syrup
     quantity: 60
@@ -148,7 +149,7 @@ nutrition:
     measuredGiPct: 55
   nutriScore:
     grade: D
-    points: 17
+    points: 13
     category: general
     version: "2023"
     coverage: 1

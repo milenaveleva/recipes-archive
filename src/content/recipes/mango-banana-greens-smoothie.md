@@ -41,6 +41,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 60 g spinach
     group: Add-ins
     quantity: 60
@@ -151,7 +152,7 @@ nutrition:
     points: 4
     category: beverage
     version: "2023"
-    coverage: 0.88
+    coverage: 0.85
   inflammation:
     score: -1.5
     band: anti-inflammatory

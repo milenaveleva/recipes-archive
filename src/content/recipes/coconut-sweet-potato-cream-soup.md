@@ -27,6 +27,7 @@ ingredients:
     fdcId: 168482
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 500 ml vegetable broth or water
     quantity: 500
     unit: ml
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     quantity: 400
     unit: ml
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp vegetable oil
     quantity: 1
     unit: tbsp
@@ -54,6 +57,7 @@ ingredients:
     fdcId: 171411
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion, finely chopped
     quantity: 1
     item: onion
@@ -62,6 +66,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic, crushed
     quantity: 2
     unit: cloves
@@ -71,6 +76,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp apple cider or white wine vinegar
     quantity: 1
     unit: tsp
@@ -80,6 +86,7 @@ ingredients:
     fdcId: 173469
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: paprika, to taste (can be smoked)
     item: paprika, to taste
     note: can be smoked
@@ -87,6 +94,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ground cinnamon, to taste (about 2 tsp recommended)
     item: ground cinnamon, to taste
     note: about 2 tsp recommended
@@ -94,6 +102,7 @@ ingredients:
     fdcId: 171320
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ground coriander, to taste (about 2 tsp recommended)
     item: ground coriander, to taste
     note: about 2 tsp recommended
@@ -101,6 +110,7 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 264

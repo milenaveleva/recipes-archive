@@ -60,6 +60,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1½ cups reduced-fat coconut milk
     quantity: 1.5
     unit: cups
@@ -69,6 +70,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp raw honey
     quantity: 1
     unit: tsp
@@ -78,6 +80,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 stalk lemongrass, halved and bruised
     quantity: 1
     unit: stalk
@@ -104,6 +107,7 @@ ingredients:
     fdcId: 169291
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp coconut aminos (optional)
     quantity: 1
     unit: tbsp
@@ -114,6 +118,7 @@ ingredients:
     fdcId: 9000122
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 30 ml fresh lime juice, or more to taste
     quantity: 30
     unit: ml

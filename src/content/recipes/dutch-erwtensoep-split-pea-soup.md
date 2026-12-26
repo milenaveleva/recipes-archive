@@ -24,6 +24,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 1 bay leaf
     quantity: 1
     item: bay leaf
@@ -41,6 +42,7 @@ ingredients:
     fdcId: 84006543
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 leek, thinly sliced
     quantity: 1
     item: leek
@@ -49,6 +51,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion, chopped
     quantity: 1
     item: onion
@@ -57,6 +60,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 celery stalks, chopped
     quantity: 2
     item: celery stalks
@@ -65,6 +69,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 large carrot, diced
     quantity: 1
     unit: large
@@ -74,6 +79,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 large potato, diced
     quantity: 1
     unit: large
@@ -83,6 +89,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 8 g parsley, fresh, chopped, to serve
     quantity: 8
     unit: g
@@ -170,15 +177,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.604
+    load: 14.469
     ratios:
-      oligos: 12.794
+      oligos: 13.659
       fructose: 0.833
       polyols: 0.787
       lactose: 0
     perServing:
-      fructan_g: 2.307
-      gos_g: 0.511
+      fructan_g: 2.426
+      gos_g: 0.652
       excessFructose_g: 0.125
       lactose_g: 0
       sorbitol_g: 0

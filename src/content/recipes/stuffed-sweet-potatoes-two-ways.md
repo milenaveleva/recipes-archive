@@ -85,6 +85,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 head radicchio, chopped
     group: For the salad
     quantity: 1
@@ -144,6 +145,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp tahini
     group: For the Chickpea Sweet Potatoes
     quantity: 1

@@ -68,6 +68,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: cucumber slices, fresh herbs and cracked black pepper, to garnish (optional)
     item: cucumber slices, fresh herbs and cracked black pepper, to garnish
     note: optional

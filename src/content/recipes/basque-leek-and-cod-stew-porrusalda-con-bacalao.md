@@ -33,6 +33,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g potatoes
     group: Fish and vegetables
     quantity: 400
@@ -42,6 +43,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 carrots
     group: Fish and vegetables
     quantity: 2
@@ -50,6 +52,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic
     group: Fish and vegetables
     quantity: 4
@@ -69,6 +72,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3½ tbsp extra virgin olive oil
     group: Broth and pantry
     quantity: 3.5

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 120 ml soy milk, unsweetened
     quantity: 120
     unit: ml

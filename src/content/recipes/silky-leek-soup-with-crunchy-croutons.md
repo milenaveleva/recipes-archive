@@ -23,6 +23,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable broth
     quantity: 1
     unit: l
@@ -32,6 +33,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 shallot
     quantity: 1
     item: shallot
@@ -39,6 +41,7 @@ ingredients:
     fdcId: 170499
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2¾ tbsp extra virgin olive oil
     quantity: 2.75
     unit: tbsp
@@ -64,6 +67,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -73,6 +77,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 214

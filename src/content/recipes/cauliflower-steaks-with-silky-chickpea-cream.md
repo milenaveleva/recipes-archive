@@ -78,6 +78,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp tahini
     quantity: 2
     unit: tbsp
@@ -142,7 +143,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 301
@@ -221,15 +223,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 39.991
+    load: 40.322
     ratios:
-      oligos: 12.675
+      oligos: 13.338
       fructose: 1.939
       polyols: 31.714
       lactose: 0
     perServing:
-      fructan_g: 2.367
-      gos_g: 0.426
+      fructan_g: 2.473
+      gos_g: 0.519
       excessFructose_g: 0.291
       lactose_g: 0
       sorbitol_g: 0.004

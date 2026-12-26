@@ -56,6 +56,7 @@ ingredients:
     fdcId: 82020170
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable stock
     quantity: 800
     unit: ml
@@ -65,6 +66,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 81 g white beans, dry
     quantity: 81
     unit: g
@@ -74,6 +76,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 200 ml plant-based cooking cream
     quantity: 200
     unit: ml
@@ -83,6 +86,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g basil, fresh
     quantity: 15
     unit: g
@@ -92,6 +96,7 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 0.5 tsp dried oregano
     quantity: 0.5
     unit: tsp
@@ -101,6 +106,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp rapeseed oil
     quantity: 1
     unit: tbsp
@@ -129,6 +135,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 slices cheddar cheese
     quantity: 4
     item: slices cheddar cheese

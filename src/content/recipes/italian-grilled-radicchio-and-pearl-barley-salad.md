@@ -24,6 +24,7 @@ ingredients:
     fdcId: 84000379
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g radicchio
     group: Salad base
     quantity: 150

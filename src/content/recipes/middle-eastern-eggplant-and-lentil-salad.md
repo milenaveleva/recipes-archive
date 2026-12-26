@@ -33,6 +33,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 red onion
     group: Salad base
     quantity: 1
@@ -216,15 +217,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.967
+    load: 13.915
     ratios:
-      oligos: 10.809
+      oligos: 11.756
       fructose: 3.492
       polyols: 0.825
       lactose: 0
     perServing:
-      fructan_g: 1.787
-      gos_g: 0.747
+      fructan_g: 1.889
+      gos_g: 0.928
       excessFructose_g: 0.524
       lactose_g: 0
       sorbitol_g: 0.165

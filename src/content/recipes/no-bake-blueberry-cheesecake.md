@@ -142,6 +142,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 2 g mint, fresh, to decorate
     group: To decorate
     quantity: 2

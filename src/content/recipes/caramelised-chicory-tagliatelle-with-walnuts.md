@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 3 heads chicory (Belgian endive)
     group: Ingredients
     quantity: 3

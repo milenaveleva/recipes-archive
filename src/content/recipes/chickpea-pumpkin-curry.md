@@ -51,6 +51,7 @@ ingredients:
     fdcId: 9000135
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp tomato paste
     quantity: 1
     unit: tbsp
@@ -60,6 +61,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 425 g canned pumpkin purée
     quantity: 425
     unit: g
@@ -68,6 +70,7 @@ ingredients:
     fdcId: 86000422
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 240 ml vegetable broth
     quantity: 240
     unit: ml
@@ -77,6 +80,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 300 ml oat milk, unsweetened
     quantity: 300
     unit: ml
@@ -87,6 +91,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp low-sodium soy sauce
     quantity: 1
     unit: tbsp
@@ -96,6 +101,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lime juice
     quantity: 15
     unit: ml
@@ -105,6 +111,7 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp almond butter
     quantity: 2
     unit: tbsp
@@ -114,6 +121,7 @@ ingredients:
     fdcId: 168588
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 86 g chickpeas, dry
     quantity: 86
     unit: g
@@ -123,6 +131,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 3 tbsp chopped coriander
     quantity: 3
     unit: tbsp

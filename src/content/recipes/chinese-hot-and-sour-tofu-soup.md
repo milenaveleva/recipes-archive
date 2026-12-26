@@ -26,6 +26,7 @@ ingredients:
     fdcId: 174290
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g shiitake mushrooms
     group: Main ingredients
     quantity: 150
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 91007034
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 carrot
     group: Main ingredients
     quantity: 1
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g ginger
     group: Main ingredients
     quantity: 15
@@ -52,6 +55,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 spring onions
     group: Main ingredients
     quantity: 2
@@ -60,6 +64,7 @@ ingredients:
     fdcId: 170005
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 eggs
     group: Main ingredients
     quantity: 2
@@ -68,6 +73,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1000 ml vegetable broth
     group: Seasonings and broth
     quantity: 1000
@@ -78,6 +84,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp low-sodium soy sauce
     group: Seasonings and broth
     quantity: 3
@@ -88,6 +95,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp rice vinegar
     group: Seasonings and broth
     quantity: 3
@@ -108,6 +116,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp sesame oil
     group: Seasonings and broth
     quantity: 1
@@ -202,18 +211,18 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.614
+    load: 4.693
     ratios:
-      oligos: 4.324
+      oligos: 4.402
       fructose: 0.084
       polyols: 0.497
       lactose: 0
     perServing:
-      fructan_g: 0.811
-      gos_g: 0.098
+      fructan_g: 0.816
+      gos_g: 0.117
       excessFructose_g: 0.013
       lactose_g: 0
       sorbitol_g: 0.009

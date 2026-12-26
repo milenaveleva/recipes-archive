@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 lemongrass stalks, tender part only
     group: Marinade
     quantity: 2

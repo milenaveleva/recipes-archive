@@ -156,6 +156,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 65 g pumpkin seeds, toasted
     group: For the salad
     quantity: 65
@@ -216,7 +217,7 @@ nutrition:
     measuredGiPct: 59
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

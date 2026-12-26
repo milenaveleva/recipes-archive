@@ -51,6 +51,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 850 ml vegetable stock
     group: Soup
     quantity: 850
@@ -61,6 +62,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: Soup
     quantity: 150
@@ -71,6 +73,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 80 g blue cheese
     group: Soup
     quantity: 80
@@ -110,6 +113,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 g walnuts
     group: To serve
     quantity: 40

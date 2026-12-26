@@ -59,6 +59,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 1 slice cucumber, to garnish
     quantity: 1
     item: slice cucumber
@@ -89,7 +90,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: E
-    points: 16
+    points: 18
     category: beverage
     version: "2023"
     coverage: 1

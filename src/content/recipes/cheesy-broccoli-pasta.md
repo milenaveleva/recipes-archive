@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
@@ -199,15 +200,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.578
+    load: 14.135
     ratios:
-      oligos: 12.053
+      oligos: 12.61
       fructose: 1.347
       polyols: 1.5
       lactose: 0.203
     perServing:
-      fructan_g: 1.986
-      gos_g: 0.486
+      fructan_g: 2.126
+      gos_g: 0.514
       excessFructose_g: 0.202
       lactose_g: 0.203
       sorbitol_g: 0.3

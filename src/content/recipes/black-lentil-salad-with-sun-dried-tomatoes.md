@@ -24,6 +24,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 100 g sun-dried tomatoes
     quantity: 100
     unit: g

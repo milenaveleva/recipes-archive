@@ -62,6 +62,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: For the soup
     quantity: 1
@@ -72,6 +73,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable broth
     group: For the soup
     quantity: 800
@@ -82,6 +84,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 ml plant-based cooking cream
     group: For the soup
     quantity: 200
@@ -92,6 +95,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 sprigs thyme, fresh
     group: For the soup
     quantity: 4
@@ -102,6 +106,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground black pepper
     group: For the soup
     quantity: 1
@@ -112,6 +117,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 g flaked almonds
     group: To serve and garnish
     quantity: 40

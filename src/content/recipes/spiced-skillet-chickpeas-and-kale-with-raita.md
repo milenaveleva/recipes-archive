@@ -62,6 +62,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 1/2 tsp garam masala
     quantity: 1.5
     unit: tsp

@@ -97,6 +97,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1 1/2 tsp egg replacer powder
     quantity: 1.5
     unit: tsp

@@ -70,6 +70,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: black pepper to taste
     item: black pepper to taste
     grams: 0.5
@@ -98,7 +99,7 @@ nutrition:
     measuredGiPct: 47
   nutriScore:
     grade: C
-    points: 8
+    points: 3
     category: general
     version: "2023"
     coverage: 1

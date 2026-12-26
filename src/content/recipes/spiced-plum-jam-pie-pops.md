@@ -56,6 +56,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 8 tbsp plum jam
     group: Filling and topping
     quantity: 8

@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 225 g frozen puréed spinach (most stays in the cooking water)
     group: For the monster
     quantity: 225

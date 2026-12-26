@@ -32,6 +32,7 @@ ingredients:
     fdcId: 168906
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 60 g frozen peas, thawed
     quantity: 60
     unit: g

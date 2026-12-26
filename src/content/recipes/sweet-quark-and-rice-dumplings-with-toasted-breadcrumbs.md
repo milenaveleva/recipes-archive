@@ -25,6 +25,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 250 g quark (túró)
     group: Quark and rice dumplings
     quantity: 250

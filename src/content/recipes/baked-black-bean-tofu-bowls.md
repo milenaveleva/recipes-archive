@@ -138,6 +138,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 spring onion greens, thinly sliced
     group: To serve
     quantity: 2
@@ -169,7 +170,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 0.98

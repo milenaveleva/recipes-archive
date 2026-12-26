@@ -24,6 +24,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g radicchio
     group: Main ingredients
     quantity: 150

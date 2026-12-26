@@ -31,6 +31,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: ½ tsp ground cinnamon (optional)
     quantity: 0.5
     unit: tsp

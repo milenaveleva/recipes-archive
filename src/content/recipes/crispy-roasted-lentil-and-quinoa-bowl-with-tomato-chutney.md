@@ -62,6 +62,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 tsp extra virgin olive oil
     group: For the tomato chutney
     quantity: 2

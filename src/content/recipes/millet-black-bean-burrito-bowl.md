@@ -25,6 +25,7 @@ ingredients:
     fdcId: 94704962
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 400 ml water
     group: Millet
     quantity: 400
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 150 g potato, peeled and diced
     group: Nacho cheese sauce
     quantity: 150
@@ -126,6 +128,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp ground cumin
     group: Refried beans
     quantity: 1
@@ -157,6 +160,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 large avocados
     group: Guacamole
     quantity: 2
@@ -340,7 +344,7 @@ nutrition:
     measuredGiPct: 51
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1

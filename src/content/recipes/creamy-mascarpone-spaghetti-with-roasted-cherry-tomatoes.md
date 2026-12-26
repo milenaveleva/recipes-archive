@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 large onion
     group: Main ingredients
     quantity: 1
@@ -131,7 +132,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1

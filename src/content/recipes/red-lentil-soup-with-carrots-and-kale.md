@@ -26,6 +26,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 large white onion, finely chopped
     quantity: 1
     unit: large
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 1104962
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 small carrots, finely diced
     quantity: 2
     unit: small
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 large cloves garlic, minced
     quantity: 3
     unit: large
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp curry powder
     quantity: 1
     unit: tsp
@@ -62,6 +66,7 @@ ingredients:
     fdcId: 170924
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp cayenne pepper
     quantity: 0.5
     unit: tsp
@@ -71,6 +76,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1440 ml vegetable broth
     quantity: 1440
     unit: ml
@@ -80,6 +86,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 g kale, chopped
     quantity: 40
     unit: g
@@ -89,6 +96,7 @@ ingredients:
     fdcId: 168421
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 60 ml lemon juice
     quantity: 60
     unit: ml
@@ -104,6 +112,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp dill, fresh, chopped
     quantity: 1
     unit: tbsp
@@ -187,15 +196,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.837
+    load: 14.934
     ratios:
-      oligos: 13.42
+      oligos: 14.516
       fructose: 0.539
       polyols: 0.296
       lactose: 0
     perServing:
-      fructan_g: 2.287
-      gos_g: 0.726
+      fructan_g: 2.406
+      gos_g: 0.936
       excessFructose_g: 0.081
       lactose_g: 0
       sorbitol_g: 0.009

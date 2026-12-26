@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175189
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 carrots
     group: Beans and vegetables
     quantity: 2
@@ -117,6 +118,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 348
@@ -139,7 +141,7 @@ nutrition:
     measuredGiPct: 12
   nutriScore:
     grade: A
-    points: -9
+    points: -6
     category: general
     version: "2023"
     coverage: 1

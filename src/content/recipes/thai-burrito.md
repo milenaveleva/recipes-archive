@@ -82,6 +82,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 2 tbsp potato starch
     group: Oat tortillas
     quantity: 2
@@ -133,6 +134,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 15 ml fresh lime juice
     group: Black beans
     quantity: 15
@@ -207,6 +209,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 469
@@ -229,7 +232,7 @@ nutrition:
     measuredGiPct: 47
   nutriScore:
     grade: A
-    points: -5
+    points: -2
     category: general
     version: "2023"
     coverage: 1

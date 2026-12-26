@@ -129,6 +129,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp garlic-flavour seasoning
     group: Peanut Sauce
     quantity: 2
@@ -221,7 +222,7 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1

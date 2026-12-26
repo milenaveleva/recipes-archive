@@ -67,6 +67,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp walnuts
     quantity: 3
     unit: tbsp
@@ -131,6 +132,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 806
@@ -153,7 +155,7 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: A
-    points: -5
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -212,15 +214,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 41.035
+    load: 42.49
     ratios:
-      oligos: 37.238
+      oligos: 38.693
       fructose: 7.591
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 6.704
-      gos_g: 1.205
+      fructan_g: 6.862
+      gos_g: 1.484
       excessFructose_g: 1.139
       lactose_g: 0
       sorbitol_g: 0

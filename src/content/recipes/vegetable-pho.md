@@ -119,6 +119,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 145 g fresh shiitake mushrooms, stems removed and caps thinly sliced
     group: Broth
     quantity: 145
@@ -129,6 +130,7 @@ ingredients:
     fdcId: 91007034
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dulse flakes
     group: Broth
     quantity: 1
@@ -139,6 +141,7 @@ ingredients:
     fdcId: 82020988
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp raw honey
     group: Broth
     quantity: 2
@@ -149,6 +152,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 zucchini
     group: Broth
     quantity: 1

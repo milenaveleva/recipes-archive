@@ -24,6 +24,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 120 ml almond milk, unsweetened
     quantity: 120
     unit: ml

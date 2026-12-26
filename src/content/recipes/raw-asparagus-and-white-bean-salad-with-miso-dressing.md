@@ -46,6 +46,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 4 g cilantro, fresh, chopped
     group: Salad
     quantity: 4

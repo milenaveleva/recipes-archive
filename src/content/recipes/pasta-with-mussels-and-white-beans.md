@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 100 g dry white beans, dry
     quantity: 100
     unit: g
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 16 fresh black mussels
     quantity: 16
     item: fresh black mussels

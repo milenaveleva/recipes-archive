@@ -43,6 +43,7 @@ ingredients:
     fdcId: 84003239
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 125 g mixed salad leaves
     group: Salad
     quantity: 125
@@ -109,6 +110,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch black pepper
     group: Pantry staples
     quantity: 1

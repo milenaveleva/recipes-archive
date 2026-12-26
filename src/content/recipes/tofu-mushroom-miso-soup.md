@@ -24,6 +24,7 @@ ingredients:
     fdcId: 91007034
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 large cloves garlic, minced
     quantity: 3
     unit: large
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g fresh ginger, minced
     quantity: 10
     unit: g
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 950 ml vegetable broth, low-sodium
     quantity: 950
     unit: ml
@@ -52,6 +55,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp low-sodium soy sauce
     quantity: 1.5
     unit: tbsp
@@ -61,6 +65,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tsp white miso, dissolved in 1 tbsp water
     quantity: 1.5
     unit: tsp
@@ -80,6 +85,7 @@ ingredients:
     fdcId: 174290
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 110 g napa cabbage, sliced
     quantity: 110
     unit: g
@@ -89,6 +95,7 @@ ingredients:
     fdcId: 169979
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 scallions, sliced
     quantity: 2
     item: scallions
@@ -175,15 +182,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.618
+    load: 16.723
     ratios:
-      oligos: 16.195
+      oligos: 16.299
       fructose: 0.273
       polyols: 0.574
       lactose: 0
     perServing:
-      fructan_g: 3.035
-      gos_g: 0.249
+      fructan_g: 3.041
+      gos_g: 0.274
       excessFructose_g: 0.041
       lactose_g: 0
       sorbitol_g: 0.049

@@ -27,8 +27,6 @@ Imports the owner's kifli.hu Séf favourites as English recipes in the list `Kif
   "cuisine": "Italian",
   "course": "Main Course",
   "servings": 4,
-  "nutriCategory": "general",
-  "redMeat": false,
   "ingredients": [
     { "hu": "250 g teljes kiőrlésű penne tészta", "en": "250 g dry whole-wheat penne", "group": "Main ingredients", "food": "whole-wheat pasta dry", "cooking": "boiled" },
     { "hu": "2 gerezd fokhagyma", "en": "2 cloves garlic", "grams": 6, "cooking": "fried" },

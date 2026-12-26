@@ -26,6 +26,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g parsley root
     group: Vegetable goulash base
     quantity: 200
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 150 g celery root
     group: Vegetable goulash base
     quantity: 150
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 170400
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g potatoes
     group: Vegetable goulash base
     quantity: 400
@@ -54,6 +57,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 onions
     group: Vegetable goulash base
     quantity: 2
@@ -62,6 +66,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic
     group: Vegetable goulash base
     quantity: 3
@@ -71,6 +76,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp sunflower oil
     group: Spices and pantry
     quantity: 3
@@ -81,6 +87,7 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp sweet paprika
     group: Spices and pantry
     quantity: 2
@@ -91,6 +98,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g whole-wheat flour
     group: Homemade csipetke
     quantity: 100
@@ -101,6 +109,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     starchForm: dough
+    liquid: kept
   - raw: 1 egg
     group: Homemade csipetke
     quantity: 1
@@ -109,6 +118,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g fresh parsley leaves
     group: For serving
     quantity: 10

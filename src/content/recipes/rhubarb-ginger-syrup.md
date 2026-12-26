@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 668 g honey
     quantity: 668
     unit: g
@@ -75,7 +76,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1

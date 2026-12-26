@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 250 g green beans
     group: Main ingredients
     quantity: 250
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 169961
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Main ingredients
     quantity: 400
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Main ingredients
     quantity: 400
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Main ingredients
     quantity: 1
@@ -90,6 +94,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Spices and base
     quantity: 2
@@ -229,15 +234,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.008
+    load: 11.769
     ratios:
-      oligos: 9.608
+      oligos: 10.369
       fructose: 2.402
       polyols: 0.398
       lactose: 0
     perServing:
-      fructan_g: 1.625
-      gos_g: 0.57
+      fructan_g: 1.707
+      gos_g: 0.716
       excessFructose_g: 0.36
       lactose_g: 0
       sorbitol_g: 0.096

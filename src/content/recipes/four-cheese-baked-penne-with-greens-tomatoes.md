@@ -86,6 +86,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 20 g baby arugula
     quantity: 20
     unit: g

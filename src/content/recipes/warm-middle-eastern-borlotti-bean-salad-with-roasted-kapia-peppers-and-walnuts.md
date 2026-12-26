@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175189
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 red kápia peppers
     group: For the salad
     quantity: 2

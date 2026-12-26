@@ -76,6 +76,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: baked
+    liquid: kept
   - raw: 5 tbsp extra virgin olive oil, plus extra for brushing
     group: Pizza Dough
     quantity: 5
@@ -177,7 +178,7 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: general
     version: "2023"
     coverage: 1

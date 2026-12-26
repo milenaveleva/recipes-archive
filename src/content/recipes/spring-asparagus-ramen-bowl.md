@@ -41,6 +41,7 @@ ingredients:
     fdcId: 9000162
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 4 eggs
     quantity: 4
     item: eggs
@@ -48,6 +49,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g plain tofu
     quantity: 200
     unit: g
@@ -80,6 +82,7 @@ ingredients:
     fdcId: 82020987
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 50 g dried shiitake mushrooms
     quantity: 50
     unit: g
@@ -88,6 +91,7 @@ ingredients:
     fdcId: 168436
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 45 g miso paste
     group: Dashi broth
     quantity: 45
@@ -118,6 +122,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 548
@@ -140,7 +145,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 0.9

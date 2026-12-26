@@ -21,6 +21,7 @@ ingredients:
     fdcId: 168899
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 250 g ricotta
     quantity: 250
     unit: g

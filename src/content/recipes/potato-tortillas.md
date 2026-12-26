@@ -55,6 +55,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1 tsp dried herbs, such as oregano, thyme, basil or rosemary (optional)
     quantity: 1
     unit: tsp
@@ -87,7 +88,7 @@ nutrition:
     measuredGiPct: 16
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1

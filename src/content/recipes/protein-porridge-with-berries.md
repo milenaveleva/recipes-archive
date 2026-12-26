@@ -25,6 +25,7 @@ ingredients:
     fdcId: 89000153
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 g whey protein powder
     group: Ingredients
     quantity: 30
@@ -46,6 +47,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 g strawberries
     group: Ingredients
     quantity: 50
@@ -103,6 +105,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 358
@@ -125,7 +128,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1

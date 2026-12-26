@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml oat milk, unsweetened
     group: For the rice pudding
     quantity: 800
@@ -47,6 +48,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 4½ tbsp extra virgin olive oil
     group: For the rice pudding
     quantity: 4.5

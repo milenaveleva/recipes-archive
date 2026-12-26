@@ -87,6 +87,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 6 mint leaves, fresh, thinly sliced
     quantity: 6
     item: mint leaves

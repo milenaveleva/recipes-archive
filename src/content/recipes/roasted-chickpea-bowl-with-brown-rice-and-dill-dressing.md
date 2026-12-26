@@ -21,6 +21,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 90 g chickpeas, dry
     group: Main ingredients
     quantity: 90

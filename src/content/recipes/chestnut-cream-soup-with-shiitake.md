@@ -25,6 +25,7 @@ ingredients:
     fdcId: 82015039
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 450 ml vegetable broth
     group: Main ingredients
     quantity: 450
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 leek
     group: Main ingredients
     quantity: 1
@@ -53,6 +55,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic
     group: Main ingredients
     quantity: 2

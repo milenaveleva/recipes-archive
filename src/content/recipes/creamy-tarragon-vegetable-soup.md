@@ -25,6 +25,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g parsley root
     group: Main ingredients
     quantity: 150
@@ -35,6 +36,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 100 g celeriac
     group: Main ingredients
     quantity: 100
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 170400
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g potatoes
     group: Main ingredients
     quantity: 100
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Main ingredients
     quantity: 1
@@ -72,6 +76,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 200 ml plant-based cooking cream
     group: Main ingredients
     quantity: 200
@@ -82,6 +87,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 ml lime juice
     group: Main ingredients
     quantity: 100
@@ -92,6 +98,7 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 l water
     group: Pantry staples
     quantity: 3
@@ -103,6 +110,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 179
@@ -125,7 +133,7 @@ nutrition:
     measuredGiPct: 38
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1

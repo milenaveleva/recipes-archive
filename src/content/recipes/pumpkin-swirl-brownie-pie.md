@@ -104,6 +104,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: baked
+    liquid: kept
   - raw: 244 g canned pumpkin purée
     group: Pumpkin Filling
     quantity: 244
@@ -212,8 +213,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 43
   nutriScore:
-    grade: D
-    points: 11
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.74

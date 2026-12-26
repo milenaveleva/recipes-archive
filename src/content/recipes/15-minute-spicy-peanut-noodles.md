@@ -24,6 +24,7 @@ ingredients:
     fdcId: 9000142
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 8 large cloves garlic, minced
     quantity: 8
     unit: large
@@ -78,6 +79,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 2 tbsp rice vinegar
     quantity: 2
     unit: tbsp

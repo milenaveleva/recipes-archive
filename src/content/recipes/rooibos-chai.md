@@ -32,6 +32,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 800 ml reduced-fat coconut milk
     quantity: 800
     unit: ml

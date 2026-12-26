@@ -26,6 +26,7 @@ ingredients:
     fdcId: 89000119
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 250 g cheddar
     group: Ingredients
     quantity: 250

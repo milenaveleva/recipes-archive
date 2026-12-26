@@ -52,6 +52,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 55 g cucumber, grated and squeezed dry
     quantity: 55
     unit: g
@@ -134,7 +135,7 @@ nutrition:
     measuredGiPct: 55
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1

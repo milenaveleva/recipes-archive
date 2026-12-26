@@ -25,6 +25,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 400 g red cabbage
     group: Main ingredients
     quantity: 400
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 169977
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 apples
     group: Main ingredients
     quantity: 2
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 171688
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Main ingredients
     quantity: 1
@@ -69,6 +72,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp sunflower oil
     group: Seasoning
     quantity: 2
@@ -89,6 +93,7 @@ ingredients:
     fdcId: 173469
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     group: Seasoning
     quantity: 2
@@ -118,6 +123,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp plant-based sour cream
     group: To serve
     quantity: 4

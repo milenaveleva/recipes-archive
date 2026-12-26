@@ -112,6 +112,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 4½ tbsp extra virgin olive oil (dough)
     group: Dough
     quantity: 4.5

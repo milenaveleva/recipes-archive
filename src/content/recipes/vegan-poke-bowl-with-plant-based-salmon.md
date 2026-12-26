@@ -24,6 +24,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 200 g plant-based salmon
     quantity: 200
     unit: g

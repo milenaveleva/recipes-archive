@@ -62,6 +62,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 sprigs thyme, fresh
     group: For the soup
     quantity: 3
@@ -72,6 +73,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 egg yolks
     group: For the soup
     quantity: 2
@@ -80,6 +82,7 @@ ingredients:
     fdcId: 172184
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp white wine vinegar
     group: For the soup
     quantity: 1
@@ -118,6 +121,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 334

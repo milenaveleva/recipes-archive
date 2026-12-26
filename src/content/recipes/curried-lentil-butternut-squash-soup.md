@@ -89,6 +89,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 411 g canned diced tomatoes, with juice
     quantity: 411
     unit: g
@@ -98,6 +99,7 @@ ingredients:
     fdcId: 333281
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 480 ml vegetable broth
     quantity: 480
     unit: ml
@@ -107,6 +109,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 420 g butternut squash, cut into 2 cm pieces
     quantity: 420
     unit: g
@@ -116,6 +119,7 @@ ingredients:
     fdcId: 169295
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp garam masala
     quantity: 0.25
     unit: tsp
@@ -125,6 +129,7 @@ ingredients:
     fdcId: 9000110
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: lime juice to taste
     item: lime juice to taste
     grams: 5
@@ -151,6 +156,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 4 tbsp hemp seeds, hulled
     group: Optional Nondairy Cream Substitute
     quantity: 4
@@ -260,15 +266,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.214
+    load: 23.189
     ratios:
-      oligos: 17.438
+      oligos: 18.413
       fructose: 0.529
       polyols: 9.013
       lactose: 0.009
     perServing:
-      fructan_g: 3.027
-      gos_g: 0.827
+      fructan_g: 3.132
+      gos_g: 1.014
       excessFructose_g: 0.079
       lactose_g: 0.009
       sorbitol_g: 0

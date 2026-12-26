@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 28 g ground flaxseed
     quantity: 28
     unit: g
@@ -123,7 +124,7 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: D
-    points: 17
+    points: 15
     category: general
     version: "2023"
     coverage: 1

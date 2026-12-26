@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 320 g whole-wheat pasta, dry
     quantity: 320
     unit: g
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 70 g tomato paste
     quantity: 70
     unit: g
@@ -116,7 +118,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -173,15 +175,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.72
+    load: 10.152
     ratios:
-      oligos: 8.46
+      oligos: 9.892
       fructose: 0.502
       polyols: 0.001
       lactose: 0.017
     perServing:
-      fructan_g: 1.536
-      gos_g: 0.641
+      fructan_g: 1.765
+      gos_g: 0.842
       excessFructose_g: 0.075
       lactose_g: 0.017
       sorbitol_g: 0

@@ -22,6 +22,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 2 tsp honey
     quantity: 2
     unit: tsp
@@ -55,6 +56,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 1 sprig mint, fresh, to garnish
     group: To garnish (optional)
     quantity: 1

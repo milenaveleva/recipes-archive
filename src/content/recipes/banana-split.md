@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 3 frozen bananas, roughly chopped
     group: Strawberry ice cream
     quantity: 3
@@ -68,6 +69,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 3 frozen bananas, roughly chopped
     group: Wild blueberry ice cream
     quantity: 3
@@ -100,6 +102,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 90 g Medjool dates, pitted
     group: Date sauce
     quantity: 90
@@ -122,6 +125,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tsp alcohol-free vanilla extract
     group: Date sauce
     quantity: 1
@@ -205,8 +209,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 76
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1

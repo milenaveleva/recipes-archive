@@ -23,6 +23,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g parsley root
     group: Vegetables
     quantity: 200
@@ -33,6 +34,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 150 g celeriac
     group: Vegetables
     quantity: 150
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 170400
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g potatoes
     group: Vegetables
     quantity: 200
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g green peas
     group: Vegetables
     quantity: 150
@@ -60,6 +64,7 @@ ingredients:
     fdcId: 170419
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g pickled gherkins
     group: Vegetables
     quantity: 100

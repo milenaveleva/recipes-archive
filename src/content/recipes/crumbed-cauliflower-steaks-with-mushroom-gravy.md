@@ -84,6 +84,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 120 g mixed leafy greens, to serve
     group: Cauliflower
     quantity: 120

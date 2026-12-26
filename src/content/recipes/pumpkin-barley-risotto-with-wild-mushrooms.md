@@ -25,6 +25,7 @@ ingredients:
     fdcId: 168448
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 320 g pearl barley, dry
     group: Ingredients
     quantity: 320
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 84000379
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g wild mushrooms
     group: Ingredients
     quantity: 200
@@ -72,6 +74,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 50 g parmesan
     group: Ingredients
     quantity: 50
@@ -101,6 +104,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp extra virgin olive oil
     group: Pantry and seasoning
     quantity: 4
@@ -121,6 +125,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 540

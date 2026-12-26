@@ -95,6 +95,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 170 ml water, for the dough
     group: Paprikás and nokedli
     quantity: 170
@@ -107,6 +108,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp sunflower oil
     group: Spices and fat
     quantity: 3
@@ -169,7 +171,7 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: A
-    points: -3
+    points: -1
     category: general
     version: "2023"
     coverage: 0.96

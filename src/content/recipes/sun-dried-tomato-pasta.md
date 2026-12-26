@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 70 g sunflower seeds
     quantity: 70
     unit: g
@@ -62,6 +63,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: ½ tsp crushed red pepper flakes
     quantity: 0.5
     unit: tsp

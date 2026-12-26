@@ -65,6 +65,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 70 g dried mulberries (optional)
     group: To assemble
     quantity: 70

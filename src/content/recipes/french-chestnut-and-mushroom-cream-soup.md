@@ -25,6 +25,7 @@ ingredients:
     fdcId: 168434
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 g cooked chestnuts
     quantity: 250
     unit: g
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 82015039
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 shallots
     quantity: 3
     item: shallots
@@ -40,6 +42,7 @@ ingredients:
     fdcId: 170499
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic
     quantity: 2
     unit: cloves
@@ -48,6 +51,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 ml vegetable broth (with a squeeze of lemon juice)
     quantity: 100
     unit: ml
@@ -58,6 +62,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable broth
     quantity: 800
     unit: ml
@@ -67,6 +72,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     quantity: 150
     unit: ml
@@ -76,6 +82,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
     unit: tbsp
@@ -84,6 +91,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
@@ -93,6 +101,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 sprigs fresh thyme
     quantity: 4
     unit: sprigs
@@ -102,6 +111,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -111,6 +121,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 crusty whole-wheat baguette
     group: For serving
     quantity: 1

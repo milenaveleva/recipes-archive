@@ -131,6 +131,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 5 jarred sweet piquanté peppers, chopped
     quantity: 5
     item: jarred sweet piquanté peppers
@@ -148,6 +149,7 @@ ingredients:
     fdcId: 84003239
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 360 ml vegetable broth
     quantity: 360
     unit: ml

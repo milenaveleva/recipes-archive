@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 fennel bulbs
     group: Salad base
     quantity: 2
@@ -120,7 +121,7 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1

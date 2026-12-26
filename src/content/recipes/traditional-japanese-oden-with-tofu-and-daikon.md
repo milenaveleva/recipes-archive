@@ -24,6 +24,7 @@ ingredients:
     fdcId: 172475
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g daikon
     group: Main ingredients
     quantity: 400
@@ -34,6 +35,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 150 g shiitake mushrooms
     group: Main ingredients
     quantity: 150
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 91007034
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 eggs
     group: Main ingredients
     quantity: 4
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable broth
     group: Main ingredients
     quantity: 1
@@ -61,6 +65,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 60 ml low-sodium soy sauce
     group: Seasonings
     quantity: 60
@@ -71,6 +76,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp mirin
     group: Seasonings
     quantity: 2
@@ -81,6 +87,7 @@ ingredients:
     fdcId: 81016025
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g honey
     group: Seasonings
     quantity: 15
@@ -90,6 +97,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 g spring onions
     group: To serve
     quantity: 30
@@ -130,8 +138,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 22
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -189,15 +197,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.3
+    load: 5.479
     ratios:
-      oligos: 4.441
+      oligos: 4.62
       fructose: 1.357
       polyols: 0.361
       lactose: 0
     perServing:
-      fructan_g: 0.786
-      gos_g: 0.175
+      fructan_g: 0.797
+      gos_g: 0.218
       excessFructose_g: 0.203
       lactose_g: 0
       sorbitol_g: 0.084

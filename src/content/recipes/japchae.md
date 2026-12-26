@@ -23,6 +23,7 @@ ingredients:
     fdcId: 9000163
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 60 g onion, thinly sliced
     quantity: 60
     unit: g

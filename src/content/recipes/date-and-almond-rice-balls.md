@@ -24,6 +24,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 40 g Medjool dates (about 2), pitted
     group: Main ingredients
     quantity: 40

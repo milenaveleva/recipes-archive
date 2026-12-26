@@ -44,6 +44,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2.5 tbsp extra virgin olive oil
     quantity: 2.5
     unit: tbsp
@@ -70,6 +71,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp rapeseed oil
     quantity: 3
     unit: tbsp
@@ -88,6 +90,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 80 ml vegetable broth
     quantity: 80
     unit: ml
@@ -97,6 +100,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     quantity: 1
     unit: tbsp
@@ -106,6 +110,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ground black pepper to taste
     item: ground black pepper to taste
     grams: 0.3

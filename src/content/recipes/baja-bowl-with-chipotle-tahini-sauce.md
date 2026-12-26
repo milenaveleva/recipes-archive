@@ -27,6 +27,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 46 g brown rice, dry
     group: Rice and quinoa
     quantity: 46
@@ -37,6 +38,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 tbsp red wine vinegar
     group: Chipotle sauce
     quantity: 2
@@ -115,7 +117,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 30 ml lime juice
     group: Chipotle sauce
     quantity: 30
@@ -145,6 +148,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 283 g frozen sweet corn, thawed
     group: Bowl
     quantity: 283

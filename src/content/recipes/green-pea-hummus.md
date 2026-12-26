@@ -98,6 +98,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: vegetable crudités, to serve (optional)
     item: vegetable crudités, to serve
     note: optional
@@ -126,7 +127,7 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: A
-    points: -9
+    points: -8
     category: general
     version: "2023"
     coverage: 1

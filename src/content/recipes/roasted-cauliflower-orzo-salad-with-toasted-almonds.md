@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 1 cauliflower (about 600 g florets)
     group: Salad
     quantity: 1

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 86001725
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 80 g French green lentils, dry
     group: Bowl
     quantity: 80
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 90 g small Brussels sprouts, trimmed and halved
     group: Roasted vegetables
     quantity: 90
@@ -179,7 +181,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 768
@@ -202,7 +205,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: A
-    points: -3
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -261,15 +264,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.21
+    load: 13.513
     ratios:
-      oligos: 8.031
+      oligos: 8.637
       fructose: 4.869
       polyols: 4.325
       lactose: 0
     perServing:
-      fructan_g: 1.431
-      gos_g: 0.464
+      fructan_g: 1.496
+      gos_g: 0.58
       excessFructose_g: 0.73
       lactose_g: 0
       sorbitol_g: 0.18

@@ -156,6 +156,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 116 g pomegranate seeds
     group: Salad
     quantity: 116
@@ -175,6 +176,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 30 g parsley, chopped
     group: Salad
     quantity: 30

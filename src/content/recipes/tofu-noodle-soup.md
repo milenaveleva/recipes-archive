@@ -127,6 +127,7 @@ ingredients:
     fdcId: 171331
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried thyme
     group: Noodle soup
     quantity: 1
@@ -137,6 +138,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp Italian seasoning
     group: Noodle soup
     quantity: 1
@@ -147,6 +149,7 @@ ingredients:
     fdcId: 9000107
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1440 ml vegetable broth
     group: Noodle soup
     quantity: 1440
@@ -157,6 +160,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp nutritional yeast
     group: Noodle soup
     quantity: 2
@@ -167,6 +171,7 @@ ingredients:
     fdcId: 82011009
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 227 g whole-wheat pasta, dry
     group: Noodle soup
     quantity: 227
@@ -177,6 +182,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: black pepper to taste
     group: Noodle soup
     item: black pepper to taste
@@ -184,6 +190,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lemon juice
     group: Noodle soup
     quantity: 15

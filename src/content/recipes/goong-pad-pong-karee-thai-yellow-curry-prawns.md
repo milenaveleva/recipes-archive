@@ -146,6 +146,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 spring onions
     group: To garnish
     quantity: 2

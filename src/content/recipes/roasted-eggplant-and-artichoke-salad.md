@@ -61,6 +61,7 @@ ingredients:
     fdcId: 88747894
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 43 g pumpkin seeds
     quantity: 43
     unit: g

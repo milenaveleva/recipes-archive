@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 225 g broccoli, finely chopped
     quantity: 225
     unit: g
@@ -104,6 +105,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 90 ml lemon juice
     group: Dressing
     quantity: 90
@@ -165,7 +167,7 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

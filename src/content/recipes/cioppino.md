@@ -61,6 +61,7 @@ ingredients:
     fdcId: 170928
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp red pepper flakes
     quantity: 1
     unit: tsp
@@ -70,6 +71,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp tomato paste
     quantity: 2
     unit: tbsp
@@ -79,6 +81,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 794 g canned whole peeled tomatoes, chopped
     quantity: 794
     unit: g
@@ -88,6 +91,7 @@ ingredients:
     fdcId: 83130530
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 360 ml vegetable broth
     quantity: 360
     unit: ml
@@ -97,6 +101,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3½ tbsp red wine vinegar
     quantity: 3.5
     unit: tbsp
@@ -106,6 +111,7 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 240 ml vegetable broth
     quantity: 240
     unit: ml
@@ -115,6 +121,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 240 ml fish stock
     quantity: 240
     unit: ml
@@ -124,6 +131,7 @@ ingredients:
     fdcId: 171606
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -140,6 +148,7 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 lobster tails (about 115 g each)
     quantity: 4
     item: lobster tails
@@ -149,6 +158,7 @@ ingredients:
     matchConfidence: medium
     eatenFraction: 0.7
     cooking: boiled
+    liquid: kept
   - raw: 24 mussels, scrubbed and debearded
     quantity: 24
     item: mussels
@@ -158,6 +168,7 @@ ingredients:
     matchConfidence: medium
     eatenFraction: 0.35
     cooking: boiled
+    liquid: kept
   - raw: 455 g red snapper fillets, skinned, cut into large chunks
     quantity: 455
     unit: g
@@ -167,6 +178,7 @@ ingredients:
     fdcId: 173698
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 455 g very large shrimp, deveined, tails on
     quantity: 455
     unit: g
@@ -176,6 +188,7 @@ ingredients:
     fdcId: 96128100
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 240 g whole-wheat sourdough bread, sliced, to serve
     quantity: 240
     unit: g

@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: steamed
+    liquid: kept
   - raw: 1 medium zucchini, sliced
     group: Stir fry
     quantity: 1
@@ -127,7 +128,7 @@ nutrition:
     measuredGiPct: 22
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1

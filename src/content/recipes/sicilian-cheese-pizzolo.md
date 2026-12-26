@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 7 g active dry yeast
     group: Ingredients
     quantity: 7
@@ -142,7 +143,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: C
-    points: 9
+    points: 3
     category: general
     version: "2023"
     coverage: 1

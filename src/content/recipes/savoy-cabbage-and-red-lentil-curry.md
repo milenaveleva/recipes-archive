@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 300 g savoy cabbage
     group: Curry base
     quantity: 300
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 170388
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Curry base
     quantity: 400
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Curry base
     quantity: 400
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Curry base
     quantity: 1
@@ -130,6 +134,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -140,6 +145,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g coriander, fresh
     group: To serve
     quantity: 15
@@ -236,15 +242,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.988
+    load: 11.75
     ratios:
-      oligos: 9.539
+      oligos: 10.301
       fructose: 2.41
       polyols: 0.488
       lactose: 0
     perServing:
-      fructan_g: 1.613
-      gos_g: 0.568
+      fructan_g: 1.696
+      gos_g: 0.714
       excessFructose_g: 0.361
       lactose_g: 0
       sorbitol_g: 0.098

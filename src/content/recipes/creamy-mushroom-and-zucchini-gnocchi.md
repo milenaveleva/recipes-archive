@@ -24,6 +24,7 @@ ingredients:
     fdcId: 82026264
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g white mushrooms
     group: Main ingredients
     quantity: 200

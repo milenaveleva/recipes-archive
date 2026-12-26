@@ -43,6 +43,7 @@ ingredients:
     fdcId: 9000172
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 medium red onion, finely chopped
     quantity: 1
     unit: medium
@@ -107,6 +108,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: freshly ground black pepper, to taste (optional)
     item: freshly ground black pepper, to taste
     note: optional

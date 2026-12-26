@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 1 tsp low-sodium soy sauce
     quantity: 1
     unit: tsp
@@ -101,7 +102,7 @@ nutrition:
     measuredGiPct: 77
   nutriScore:
     grade: A
-    points: -5
+    points: 0
     category: general
     version: "2023"
     coverage: 1

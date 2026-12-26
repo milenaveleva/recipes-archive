@@ -112,6 +112,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 40 g roasted peanuts
     group: To garnish and serve
     quantity: 40

@@ -87,6 +87,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 Medjool date, pitted
     quantity: 1
     item: Medjool date
@@ -117,7 +118,7 @@ nutrition:
     measuredGiPct: 42
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1

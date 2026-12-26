@@ -126,6 +126,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 50 g green onions, chopped
     group: For the salad
     quantity: 50

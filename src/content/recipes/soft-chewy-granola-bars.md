@@ -135,6 +135,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: baked
+    liquid: kept
   - raw: 1 tsp vanilla extract
     quantity: 1
     unit: tsp
@@ -166,7 +167,7 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: D
-    points: 14
+    points: 17
     category: general
     version: "2023"
     coverage: 1

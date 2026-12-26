@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 280 g red cabbage, shredded
     quantity: 280
     unit: g
@@ -130,6 +131,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 large avocado
     group: Optional Toppings
     quantity: 1

@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 tbsp garlic-infused olive oil
     group: Pasta & Filling
     quantity: 2

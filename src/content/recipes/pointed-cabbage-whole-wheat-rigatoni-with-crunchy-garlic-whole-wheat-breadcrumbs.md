@@ -36,6 +36,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 4 cloves garlic
     group: Pasta and cabbage
     quantity: 4

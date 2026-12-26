@@ -34,6 +34,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 onion
     group: Vegetables and base
     quantity: 1
@@ -69,6 +70,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 ml reduced-fat coconut milk
     group: Vegetables and base
     quantity: 200
@@ -79,6 +81,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp rapeseed oil
     group: Spices and pantry
     quantity: 3
@@ -129,6 +132,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 lime (about 30 ml juice)
     group: Sides and serving
     quantity: 1

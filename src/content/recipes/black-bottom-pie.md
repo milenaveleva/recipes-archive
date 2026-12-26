@@ -55,6 +55,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp Dutch-processed cocoa powder
     group: Pudding Filling
     quantity: 2

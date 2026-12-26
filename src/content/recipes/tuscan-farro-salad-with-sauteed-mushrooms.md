@@ -27,6 +27,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 350 g cremini (brown button) mushrooms
     group: Salad base and toppings
     quantity: 350

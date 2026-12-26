@@ -83,6 +83,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 5 g parsley leaves, fresh, to garnish
     group: To garnish
     quantity: 5

@@ -53,6 +53,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 120 ml soy milk, unsweetened
     quantity: 120
     unit: ml
@@ -127,6 +128,7 @@ ingredients:
     fdcId: 94817717
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 180 ml vegetable broth, low sodium
     group: Optional grain boost
     quantity: 180
@@ -149,6 +151,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 40 g hemp hearts
     group: Optional Hemp Cream
     quantity: 40
@@ -209,7 +212,7 @@ nutrition:
     measuredGiPct: 38
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1

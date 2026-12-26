@@ -27,6 +27,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 ml water
     group: Grits
     quantity: 480
@@ -37,6 +38,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 138 g coarse yellow cornmeal, stone-ground
     group: Grits
     quantity: 138
@@ -47,6 +49,7 @@ ingredients:
     fdcId: 169697
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp olive oil
     group: Grits
     quantity: 3
@@ -57,6 +60,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 115 g sharp cheddar cheese, finely grated
     group: Grits
     quantity: 115
@@ -67,6 +71,7 @@ ingredients:
     fdcId: 173414
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: black pepper, freshly ground, to taste
     group: Grits
     item: black pepper
@@ -75,6 +80,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp garlic-infused olive oil
     group: Shrimp
     quantity: 2
@@ -134,6 +140,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: black pepper, freshly ground, to taste
     group: Shrimp
     item: black pepper

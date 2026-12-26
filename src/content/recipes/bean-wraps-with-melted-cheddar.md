@@ -58,6 +58,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 tbsp sunflower oil
     group: Ingredients
     quantity: 2

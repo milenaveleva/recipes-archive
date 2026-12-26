@@ -43,6 +43,7 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
+    liquid: kept
   - raw: ½ tsp honey
     quantity: 0.5
     unit: tsp
@@ -81,11 +82,10 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 70
   nutriScore:
-    grade: C
-    points: 3
+    withheld: true
     category: beverage
     version: "2023"
-    coverage: 0.9
+    coverage: 0.36
   inflammation:
     score: -0.2
     band: neutral

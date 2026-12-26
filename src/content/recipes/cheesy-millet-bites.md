@@ -25,6 +25,7 @@ ingredients:
     fdcId: 94704962
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 100 g grated trappista cheese
     group: Main ingredients
     quantity: 100

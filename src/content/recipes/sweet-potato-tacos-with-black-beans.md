@@ -136,6 +136,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 38 g black beans, dry
     group: Bean Filling & Tacos
     quantity: 38
@@ -146,6 +147,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 170 g red cabbage, shredded
     group: Bean Filling & Tacos
     quantity: 170

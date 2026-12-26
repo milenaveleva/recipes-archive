@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 59 g chickpeas, dry
     quantity: 59
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 66 g green lentils, dry
     quantity: 66
     unit: g
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 133 g Persian cucumber, chopped
     quantity: 133
     unit: g
@@ -179,7 +182,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: black pepper to taste
     group: Light Smoky Lemon Tahini Dressing
     item: black pepper to taste

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp olive oil
     group: Optional for roasting chickpeas
     quantity: 1
@@ -134,6 +135,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 150 g collard green leaves, stems removed
     group: For the wraps
     quantity: 150

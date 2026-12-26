@@ -35,6 +35,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 30 g garlic
     group: Ingredients
     quantity: 30

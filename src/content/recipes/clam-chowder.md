@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     eatenFraction: 0.13
     cooking: boiled
+    liquid: kept
   - raw: 480 ml water
     group: Broth
     quantity: 480
@@ -37,6 +38,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 3½ tbsp garlic-infused olive oil
     group: Chowder
     quantity: 3.5
@@ -97,6 +99,7 @@ ingredients:
     fdcId: 170027
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 large bay leaf
     group: Chowder
     quantity: 1
@@ -117,6 +120,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     group: Chowder
     item: black pepper
@@ -168,8 +172,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1

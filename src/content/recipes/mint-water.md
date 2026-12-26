@@ -33,6 +33,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 90 ml lemon juice (optional)
     quantity: 90
     unit: ml

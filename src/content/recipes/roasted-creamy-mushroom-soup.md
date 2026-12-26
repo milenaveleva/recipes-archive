@@ -92,6 +92,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 81 g butter beans, dry
     quantity: 81
     unit: g
@@ -101,6 +102,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 ½ tbsp white miso
     quantity: 1.5
     unit: tbsp
@@ -110,6 +112,7 @@ ingredients:
     fdcId: 81017044
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 45 ml lemon juice
     quantity: 45
     unit: ml
@@ -161,7 +164,7 @@ nutrition:
     measuredGiPct: 46
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

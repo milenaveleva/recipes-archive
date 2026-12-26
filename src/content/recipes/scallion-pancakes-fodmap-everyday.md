@@ -127,6 +127,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: fried
+    liquid: kept
   - raw: 2 tsp low-sodium soy sauce
     group: Scallion Pancakes
     quantity: 2

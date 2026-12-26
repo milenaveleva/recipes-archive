@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 86 g chickpeas, dry
     quantity: 86
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 3 tbsp extra virgin olive oil
     quantity: 3
     unit: tbsp
@@ -80,6 +82,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 can (400 g) diced tomatoes
     quantity: 400
     unit: g
@@ -88,6 +91,7 @@ ingredients:
     fdcId: 333281
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ fennel bulb
     quantity: 0.5
     item: fennel bulb
@@ -95,6 +99,7 @@ ingredients:
     fdcId: 169385
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g parsley, fresh
     quantity: 15
     unit: g
@@ -104,6 +109,7 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 g basil leaves, fresh
     quantity: 10
     unit: g
@@ -113,6 +119,7 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1.3 l vegetable broth
     quantity: 1.3
     unit: l
@@ -122,6 +129,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 50 g whole-wheat orzo, dry
     quantity: 50
     unit: g
@@ -131,6 +139,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 60 g curly kale
     quantity: 60
     unit: g
@@ -139,6 +148,7 @@ ingredients:
     fdcId: 168421
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g grated Grana Padano, to serve
     quantity: 20
     unit: g
@@ -156,6 +166,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 428
@@ -237,15 +248,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.966
+    load: 13.053
     ratios:
-      oligos: 12.233
+      oligos: 12.32
       fructose: 0.074
       polyols: 1.391
       lactose: 0
     perServing:
-      fructan_g: 2.213
-      gos_g: 0.57
+      fructan_g: 2.235
+      gos_g: 0.574
       excessFructose_g: 0.011
       lactose_g: 0
       sorbitol_g: 0.012

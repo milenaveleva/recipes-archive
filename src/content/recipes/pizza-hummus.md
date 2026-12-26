@@ -23,6 +23,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 240 ml water, plus more as needed
     quantity: 240
     unit: ml
@@ -34,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 60 ml fresh lemon juice
     quantity: 60
     unit: ml
@@ -137,7 +139,7 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: A
-    points: -8
+    points: -3
     category: general
     version: "2023"
     coverage: 1

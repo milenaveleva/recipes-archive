@@ -118,6 +118,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 1 tsp extra virgin olive oil, for cooking (optional)
     group: To cook
     quantity: 1
@@ -140,6 +141,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 7 ml fresh lemon juice
     group: Dipping sauce
     quantity: 7

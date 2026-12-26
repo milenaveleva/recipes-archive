@@ -101,6 +101,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 50 g Parmesan, grated
     group: To serve
     quantity: 50

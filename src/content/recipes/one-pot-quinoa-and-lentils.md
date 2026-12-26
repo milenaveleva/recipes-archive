@@ -35,6 +35,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 192 g green lentils, dry
     quantity: 192
     unit: g
@@ -44,6 +45,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 160 g red onion, diced
     quantity: 160
     unit: g
@@ -262,15 +264,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.055
+    load: 16.783
     ratios:
-      oligos: 14.773
+      oligos: 15.501
       fructose: 1.195
       polyols: 1.343
       lactose: 0.027
     perServing:
-      fructan_g: 2.487
-      gos_g: 0.811
+      fructan_g: 2.566
+      gos_g: 0.95
       excessFructose_g: 0.179
       lactose_g: 0.027
       sorbitol_g: 0.162

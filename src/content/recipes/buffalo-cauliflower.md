@@ -75,6 +75,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 2.25 tbsp extra virgin olive oil
     group: Buffalo sauce
     quantity: 2.25

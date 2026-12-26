@@ -26,6 +26,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 480 ml water
     quantity: 480
     unit: ml
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 227 g Greek yogurt, unsweetened
     quantity: 227
     unit: g
@@ -72,7 +74,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 4 tbsp tahini
     quantity: 4
     unit: tbsp
@@ -135,7 +138,7 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: A
-    points: -5
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -191,15 +194,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.435
+    load: 6.923
     ratios:
-      oligos: 5.247
+      oligos: 5.734
       fructose: 0.399
       polyols: 0
       lactose: 1.978
     perServing:
-      fructan_g: 0.722
-      gos_g: 0.759
+      fructan_g: 0.775
+      gos_g: 0.852
       excessFructose_g: 0.06
       lactose_g: 1.978
       sorbitol_g: 0

@@ -43,6 +43,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 6 1/4 tbsp olive oil
     quantity: 6.25
     unit: tbsp

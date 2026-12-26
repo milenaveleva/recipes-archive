@@ -62,6 +62,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp low-sodium soy sauce
     quantity: 1.5
     unit: tbsp
@@ -71,6 +72,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 ½ tsp white miso
     quantity: 1.5
     unit: tsp
@@ -80,6 +82,7 @@ ingredients:
     fdcId: 81017044
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g super-firm tofu, cut into 2–3 cm cubes
     quantity: 200
     unit: g
@@ -89,6 +92,7 @@ ingredients:
     fdcId: 174290
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 115 g napa cabbage, sliced
     quantity: 115
     unit: g
@@ -98,6 +102,7 @@ ingredients:
     fdcId: 91000358
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 scallions
     quantity: 2
     item: scallions
@@ -105,6 +110,7 @@ ingredients:
     fdcId: 170005
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp chili crisp
     group: Optional for serving
     quantity: 1
@@ -191,15 +197,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.557
+    load: 16.662
     ratios:
-      oligos: 16.112
+      oligos: 16.216
       fructose: 0.303
       polyols: 0.588
       lactose: 0
     perServing:
-      fructan_g: 3.015
-      gos_g: 0.252
+      fructan_g: 3.021
+      gos_g: 0.277
       excessFructose_g: 0.045
       lactose_g: 0
       sorbitol_g: 0.053

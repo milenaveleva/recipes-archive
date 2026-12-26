@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 tsp olive oil
     quantity: 2
     unit: tsp
@@ -52,6 +53,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 small red bell pepper, diced
     quantity: 1
     unit: small
@@ -204,8 +206,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 48
   nutriScore:
-    grade: A
-    points: 0
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.69

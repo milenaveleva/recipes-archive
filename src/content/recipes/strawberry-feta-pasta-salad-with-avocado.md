@@ -92,6 +92,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 455 g strawberries, hulled and sliced
     group: Pasta Salad
     quantity: 455

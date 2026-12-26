@@ -45,6 +45,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: ¼ cup peach fruit spread, no added sugar
     group: To serve
     quantity: 0.25

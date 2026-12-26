@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 5 ml fresh lemon juice
     quantity: 5
     unit: ml
@@ -74,7 +75,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -8
+    points: -3
     category: general
     version: "2023"
     coverage: 1

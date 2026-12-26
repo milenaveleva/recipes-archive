@@ -43,6 +43,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     group: Caramel apples
     quantity: 1.5
@@ -122,7 +123,7 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1

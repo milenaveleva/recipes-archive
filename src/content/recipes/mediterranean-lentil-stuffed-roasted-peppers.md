@@ -33,6 +33,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 400 g canned chopped tomatoes
     group: Ingredients
     quantity: 400

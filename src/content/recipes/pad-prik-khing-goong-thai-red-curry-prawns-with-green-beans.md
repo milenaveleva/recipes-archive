@@ -93,6 +93,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 red chilli
     group: To serve and garnish
     quantity: 1

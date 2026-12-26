@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
     unit: tbsp
@@ -92,9 +93,9 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: D
-    points: 18
-    category: general
+    grade: C
+    points: 10
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:

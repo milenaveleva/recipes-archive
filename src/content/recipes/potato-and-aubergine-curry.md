@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169228
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp kosher salt, for salting the aubergine
     quantity: 1
     unit: tbsp
@@ -108,6 +109,7 @@ ingredients:
     fdcId: 93000161
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1.4 kg Yukon Gold potatoes, cubed
     quantity: 1.4
     unit: kg
@@ -117,6 +119,7 @@ ingredients:
     fdcId: 2346403
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 240 ml water
     quantity: 240
     unit: ml
@@ -126,6 +129,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 30 ml lime juice
     quantity: 30
     unit: ml
@@ -165,11 +169,10 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: -4
+    withheld: true
     category: general
     version: "2023"
-    coverage: 0.67
+    coverage: 0.65
   inflammation:
     score: -1.1
     band: anti-inflammatory

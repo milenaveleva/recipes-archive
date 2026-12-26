@@ -50,6 +50,7 @@ ingredients:
     fdcId: 168421
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 960 ml water
     quantity: 960
     unit: ml
@@ -60,6 +61,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 vegetable stock cube
     quantity: 1
     item: vegetable stock cube
@@ -67,6 +69,7 @@ ingredients:
     fdcId: 82011041
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp low-sodium soy sauce
     quantity: 2
     unit: tbsp
@@ -76,6 +79,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp hot sauce
     quantity: 1
     unit: tbsp
@@ -85,6 +89,7 @@ ingredients:
     fdcId: 9000165
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 225 g smoked tofu, diced
     quantity: 225
     unit: g
@@ -94,6 +99,7 @@ ingredients:
     fdcId: 92006866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 blocks brown rice ramen noodles
     quantity: 4
     item: blocks brown rice ramen noodles
@@ -101,6 +107,7 @@ ingredients:
     fdcId: 9000162
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 415
@@ -174,15 +181,15 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.407
+    load: 2.49
     ratios:
-      oligos: 2.119
+      oligos: 2.202
       fructose: 0.37
       polyols: 0.206
       lactose: 0
     perServing:
-      fructan_g: 0.335
-      gos_g: 0.137
+      fructan_g: 0.34
+      gos_g: 0.157
       excessFructose_g: 0.056
       lactose_g: 0
       sorbitol_g: 0.041

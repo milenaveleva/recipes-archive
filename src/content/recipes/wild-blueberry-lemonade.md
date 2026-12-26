@@ -52,6 +52,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 130 g ice, to serve
     quantity: 130
     unit: g
@@ -61,6 +62,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 18 g fresh blueberries, to serve
     quantity: 18
     unit: g
@@ -101,7 +103,7 @@ nutrition:
     measuredGiPct: 55
   nutriScore:
     grade: E
-    points: 10
+    points: 11
     category: beverage
     version: "2023"
     coverage: 1

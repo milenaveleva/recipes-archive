@@ -34,6 +34,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 15 ml lime juice
     group: Ingredients
     quantity: 15

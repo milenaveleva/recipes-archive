@@ -33,6 +33,7 @@ ingredients:
     fdcId: 2685572
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable broth
     group: Soup and vegetables
     quantity: 800
@@ -43,6 +44,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 60 g tahini
     group: Soup and vegetables
     quantity: 60
@@ -52,6 +54,7 @@ ingredients:
     fdcId: 169410
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp low-sodium soy sauce
     group: Soup and vegetables
     quantity: 2
@@ -62,6 +65,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp sesame oil
     group: Soup and vegetables
     quantity: 1
@@ -117,6 +121,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 544
@@ -139,7 +144,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

@@ -58,6 +58,7 @@ ingredients:
     fdcId: 169977
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ lemon, juiced
     quantity: 0.5
     item: lemon
@@ -77,6 +78,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp raw honey
     group: Sauce
     quantity: 1
@@ -87,6 +89,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 ml lemon juice
     group: Sauce
     quantity: 15
@@ -97,6 +100,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 6 g fresh ginger, grated
     group: Sauce
     quantity: 6
@@ -107,6 +111,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g parsley, fresh, minced
     group: Garnish
     quantity: 15

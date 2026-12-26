@@ -33,6 +33,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 180 g celery, chopped
     quantity: 180
     unit: g
@@ -42,6 +43,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g yellow onion, diced
     quantity: 150
     unit: g
@@ -60,6 +62,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1.5 l low-sodium vegetable stock
     quantity: 1.5
     unit: l
@@ -69,6 +72,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 225 g red lentils, dry
     quantity: 225
     unit: g
@@ -78,6 +82,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 bay leaves
     quantity: 2
     item: bay leaves
@@ -94,6 +99,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cumin
     quantity: 1
     unit: tsp
@@ -103,6 +109,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 45 ml lemon juice
     quantity: 45
     unit: ml

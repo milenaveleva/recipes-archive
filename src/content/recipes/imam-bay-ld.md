@@ -109,6 +109,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 15 g parsley, fresh
     group: To serve
     quantity: 15

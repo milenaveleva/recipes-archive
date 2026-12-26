@@ -74,6 +74,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: zest of 1 lime
     group: Cheesecake
     quantity: 1
@@ -143,7 +144,7 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1

@@ -52,6 +52,7 @@ ingredients:
     fdcId: 168899
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp olive oil
     quantity: 2
     unit: tbsp
@@ -150,15 +151,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.803
+    load: 2.805
     ratios:
-      oligos: 1.32
+      oligos: 1.324
       fructose: 0
       polyols: 2.143
       lactose: 0
     perServing:
       fructan_g: 0.051
-      gos_g: 0.214
+      gos_g: 0.215
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.045

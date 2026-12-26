@@ -23,6 +23,12 @@
  *   - exclusions: water / ice / soda-water lines must be excluded or matched to plain
  *     water; a counted line without a food or a weight is an error;
  *   - duplicate identical lines;
+ *   - Nutri-Score basis (nutriscoreDish.ts): a water line carries its fate (`liquid`), a line
+ *     named for soaking, blanching, steaming, poaching or a water / ice bath is `drained`,
+ *     uncooked kept water above 20 % of a solid dish's mass (a baked dough's water excepted) is reported for review, and a
+ *     `nutriCategory` override must fit the dish (beverage only for a Drink, fats only for a
+ *     dish at least half fats, oils, nuts and seeds); a derived fats category for a main,
+ *     soup or side is reported for review;
  *   - house rules (houseRules.ts `checkHouseRules`): forbidden ingredients and wording, meat
  *     suggested in the method, staples not stored dry, the 80 g main-course grain portion,
  *     drink water / brewed records, olive oil in spoons and eggs as a count.
@@ -39,6 +45,10 @@ import type { MacroComputation } from './nutrition';
 import type { ResolvedIngredient } from './types';
 import { checkHouseRules, isPlainWater, isWaterLike } from './houseRules';
 import JUICE_YIELDS from '../data/juice-yields.json';
+import NUTRI_FOODS from '../data/nutriscore-foods.json';
+import { dishNutriScore, isDoughFood, type NutriFoodTable } from './nutriscoreDish';
+
+const NUTRI = NUTRI_FOODS as unknown as NutriFoodTable;
 
 export { isPlainWater, isWaterLike };
 
@@ -73,7 +83,10 @@ export type IssueCode =
   | 'GINGER_UNIT'
   | 'SOY_SAUCE_SALT'
   | 'FORTIFIED_PLANT_MILK'
-  | 'FULL_FAT_COCONUT_MILK';
+  | 'FULL_FAT_COCONUT_MILK'
+  | 'LIQUID_FATE'
+  | 'KEPT_WATER_SHARE'
+  | 'NUTRI_CATEGORY';
 
 export interface Issue {
   code: IssueCode;
@@ -104,6 +117,8 @@ export interface ValidatableIngredient {
   matchConfidence?: string | null;
   /** Blended or juiced fruit/vegetable (the inflammation score's free-sugar re-classification). */
   prep?: string | null;
+  /** The line's cooking liquid is eaten (`kept`) or poured off (`drained`). */
+  liquid?: string | null;
 }
 
 /** The subset of a stored recipe the validator reads. */
@@ -117,6 +132,8 @@ export interface ValidatableRecipe {
   ingredients?: ValidatableIngredient[];
   /** The markdown body (method + tips), read by the house rules' meat-suggestion check. */
   body?: string;
+  /** Nutri-Score category override. */
+  nutriCategory?: 'general' | 'beverage' | 'fat-oil-nut-seed';
 }
 
 export interface ValidateOptions {
@@ -756,5 +773,80 @@ export function validateRecipe(
     }
   }
 
+  checkNutriBasis(recipe, resolved, foodById, push);
+
   return { errors, warnings };
+}
+
+/** A water line poured off by its own wording (soaking, blanching, steaming, a bath). */
+const POURED_OFF = /\b(for (?:the )?(?:soak(?:ing)?|blanch(?:ing)?|steam(?:ing|er)?|poach(?:ing)?)|to soak|to blanch|ice bath|water bath|bain[- ]marie)\b/i;
+
+/** The Nutri-Score basis gates: water fate, kept-water share, category override. */
+function checkNutriBasis(
+  recipe: ValidatableRecipe,
+  resolved: ResolvedIngredient[],
+  foodById: Map<number, FoodRecord>,
+  push: (sev: 'error' | 'warn', issue: Issue) => void,
+): void {
+  const ings = recipe.ingredients ?? [];
+  const course = normalizeCourse(recipe.course);
+  let foodMass = 0;
+  let rawKeptWater = 0;
+  let fatMass = 0;
+  let dough = false;
+  ings.forEach((ing, idx) => {
+    const food = ing.fdcId != null ? foodById.get(ing.fdcId) : undefined;
+    const entry = ing.fdcId != null ? NUTRI[String(ing.fdcId)] : undefined;
+    const water = entry?.class === 'water' || isWaterLike(ing.item || ing.raw);
+    const grams = resolved[idx]?.grams ?? ing.grams ?? 0;
+    if (water) {
+      if (ing.liquid == null && (ing.grams ?? 0) > 0) {
+        push('warn', { code: 'LIQUID_FATE', ingredientIndex: idx, message: `"${ing.raw}": water line without \`liquid: kept | drained\`` });
+      }
+      if (POURED_OFF.test(`${ing.raw} ${ing.note ?? ''}`) && ing.liquid !== 'drained') {
+        push('error', { code: 'LIQUID_FATE', ingredientIndex: idx, message: `"${ing.raw}" is poured off but not \`liquid: drained\`` });
+      }
+      if (ing.liquid !== 'drained' && (ing.cooking == null || ing.cooking === 'raw')) rawKeptWater += ing.grams ?? 0;
+      return;
+    }
+    if (ing.excludeFromNutrition || !food || !(grams > 0)) return;
+    foodMass += grams;
+    if (ing.cooking === 'baked' && isDoughFood(entry)) dough = true;
+    if (entry?.class === 'oil' || entry?.class === 'nut') fatMass += grams;
+  });
+  // A baked dough's water bakes off with the Bognár loss (nutriscoreDish.ts), so it is not reported.
+  if (foodMass > 0 && !dough && course !== 'drink' && course !== 'soup' && course !== 'sauce' && rawKeptWater / (foodMass + rawKeptWater) > 0.2) {
+    push('warn', {
+      code: 'KEPT_WATER_SHARE',
+      message: `uncooked kept water is ${Math.round((rawKeptWater / (foodMass + rawKeptWater)) * 100)} % of the dish: check whether it is cooked off or poured off`,
+    });
+  }
+  const override = recipe.nutriCategory;
+  if (override === 'beverage' && course !== 'drink') {
+    push('error', { code: 'NUTRI_CATEGORY', message: `nutriCategory beverage on a ${course ?? 'non-drink'} course: only drinks use the beverage algorithm` });
+  }
+  if (override === 'general' && course === 'drink') {
+    push('error', { code: 'NUTRI_CATEGORY', message: 'nutriCategory general on a Drink: drinks use the beverage algorithm' });
+  }
+  if (override === 'fat-oil-nut-seed' && !(foodMass > 0 && fatMass / foodMass >= 0.5)) {
+    push('error', { code: 'NUTRI_CATEGORY', message: `nutriCategory fat-oil-nut-seed, but fats, oils, nuts and seeds are ${foodMass > 0 ? Math.round((fatMass / foodMass) * 100) : 0} % of the dish` });
+  }
+  if (!override && (course === 'main' || course === 'soup' || course === 'side')) {
+    const ns = dishNutriScore(
+      ings.map((ing, idx) => ({
+        grams: resolved[idx]?.grams ?? null,
+        rawGrams: ing.grams ?? null,
+        excludeFromNutrition: ing.excludeFromNutrition,
+        nutrients: resolved[idx]?.nutrients ?? null,
+        nutri: ing.fdcId != null ? NUTRI[String(ing.fdcId)] ?? null : null,
+        cooking: ing.cooking ?? null,
+        liquid: ing.liquid === 'kept' || ing.liquid === 'drained' ? ing.liquid : null,
+        raw: ing.raw,
+      })),
+      { course: recipe.course, title: recipe.title },
+    );
+    if (ns?.category === 'fat-oil-nut-seed') {
+      push('warn', { code: 'NUTRI_CATEGORY', message: `a ${course} scored in the fats, oils, nuts and seeds category (more than half nuts or seeds): set \`nutriCategory\` if it is a composite dish` });
+    }
+  }
 }

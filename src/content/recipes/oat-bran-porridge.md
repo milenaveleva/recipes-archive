@@ -24,6 +24,7 @@ ingredients:
     fdcId: 168872
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g rolled oats
     quantity: 20
     unit: g
@@ -32,6 +33,7 @@ ingredients:
     fdcId: 89000153
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 360 ml water
     quantity: 360
     unit: ml
@@ -42,6 +44,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 68
@@ -64,7 +67,7 @@ nutrition:
     measuredGiPct: 50
   nutriScore:
     grade: A
-    points: -7
+    points: 0
     category: general
     version: "2023"
     coverage: 1

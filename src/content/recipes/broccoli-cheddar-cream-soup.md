@@ -26,6 +26,7 @@ ingredients:
     fdcId: 170379
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g fresh spinach
     quantity: 100
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 60 g red onion
     quantity: 60
     unit: g
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 89034234
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 14 g garlic
     quantity: 14
     unit: g
@@ -50,6 +53,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 g whole-wheat flour
     quantity: 50
     unit: g
@@ -58,6 +62,7 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 850 ml vegetable broth
     quantity: 850
     unit: ml
@@ -67,6 +72,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     quantity: 1.5
     unit: tbsp
@@ -76,6 +82,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 g cheddar cheese
     quantity: 150
     unit: g
@@ -84,6 +91,7 @@ ingredients:
     fdcId: 173414
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 ml unsweetened oat milk
     quantity: 500
     unit: ml
@@ -94,6 +102,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 g plant-based cooking cream
     quantity: 250
     unit: g
@@ -102,6 +111,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -111,6 +121,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 306

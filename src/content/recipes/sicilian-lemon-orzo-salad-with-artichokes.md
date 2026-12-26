@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 250 g artichoke hearts, drained
     group: Salad base
     quantity: 250
@@ -133,7 +134,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 0.98

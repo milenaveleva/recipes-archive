@@ -60,6 +60,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 30 g parsley, fresh
     group: Salad base
     quantity: 30

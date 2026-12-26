@@ -56,6 +56,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 800 g ice
     group: Assembly
     quantity: 800
@@ -65,6 +66,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 69
@@ -87,7 +89,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: beverage
     version: "2023"
     coverage: 1

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 200 g roasted chestnuts, peeled
     group: Ragout
     quantity: 200
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 170190
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 onions
     group: Ragout
     quantity: 2
@@ -59,6 +61,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 750 ml vegetable broth
     group: Ragout
     quantity: 750
@@ -69,6 +72,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     group: Spices and fat
     quantity: 2
@@ -89,6 +93,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     group: Spices and fat
     quantity: 2
@@ -108,6 +113,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground black pepper
     group: Spices and fat
     quantity: 1
@@ -118,6 +124,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp plant-based sour cream
     group: To serve
     quantity: 4

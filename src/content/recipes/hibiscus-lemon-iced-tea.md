@@ -52,6 +52,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 4 lemon slices, to serve
     quantity: 4
     item: lemon slices
@@ -83,7 +84,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: beverage
     version: "2023"
     coverage: 1

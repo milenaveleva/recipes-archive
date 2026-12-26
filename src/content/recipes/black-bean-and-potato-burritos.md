@@ -42,6 +42,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 120 ml water
     quantity: 120
     unit: ml
@@ -52,6 +53,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp smoked paprika
     quantity: 0.5
     unit: tsp
@@ -192,7 +194,7 @@ nutrition:
     measuredGiPct: 29
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1

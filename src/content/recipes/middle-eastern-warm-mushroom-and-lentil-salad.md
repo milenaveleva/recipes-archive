@@ -24,6 +24,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 300 g chestnut (cremini) mushrooms
     group: Salad base
     quantity: 300

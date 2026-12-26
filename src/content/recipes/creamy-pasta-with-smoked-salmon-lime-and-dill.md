@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
     unit: tbsp
@@ -93,6 +94,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 250 ml oat milk, unsweetened
     quantity: 250
     unit: ml

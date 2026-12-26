@@ -92,6 +92,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 60 g dark chocolate
     quantity: 60
     unit: g
@@ -122,7 +123,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1

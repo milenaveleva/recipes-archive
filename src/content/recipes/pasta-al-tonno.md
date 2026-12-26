@@ -43,6 +43,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 tbsp sunflower oil
     quantity: 2
     unit: tbsp
@@ -109,6 +110,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 452

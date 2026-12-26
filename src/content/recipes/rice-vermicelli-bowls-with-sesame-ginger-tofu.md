@@ -85,6 +85,7 @@ ingredients:
     fdcId: 9000142
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 110 g red leaf lettuce, roughly chopped
     group: Bowls
     quantity: 110
@@ -156,7 +157,7 @@ nutrition:
     measuredGiPct: 11
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

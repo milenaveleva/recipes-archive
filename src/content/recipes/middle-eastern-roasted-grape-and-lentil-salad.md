@@ -27,6 +27,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 300 g grapes
     quantity: 300
     unit: g

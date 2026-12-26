@@ -65,6 +65,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 38 g honey
     group: Blueberry Compote
     quantity: 38

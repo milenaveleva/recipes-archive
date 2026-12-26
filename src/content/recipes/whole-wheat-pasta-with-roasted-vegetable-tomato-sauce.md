@@ -102,6 +102,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     quantity: 150
     unit: ml
@@ -199,15 +200,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.466
+    load: 14.023
     ratios:
-      oligos: 11.976
+      oligos: 12.533
       fructose: 2.664
       polyols: 0.317
       lactose: 0
     perServing:
-      fructan_g: 2.222
-      gos_g: 0.229
+      fructan_g: 2.362
+      gos_g: 0.256
       excessFructose_g: 0.4
       lactose_g: 0
       sorbitol_g: 0.027

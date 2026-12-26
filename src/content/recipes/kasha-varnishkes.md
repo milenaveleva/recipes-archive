@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 6 tbsp olive oil
     quantity: 6
     unit: tbsp
@@ -113,6 +114,7 @@ ingredients:
     fdcId: 170685
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 480 ml vegetable stock
     quantity: 480
     unit: ml

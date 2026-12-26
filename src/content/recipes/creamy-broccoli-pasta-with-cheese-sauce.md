@@ -77,6 +77,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 30 g whole-wheat flour
     quantity: 30
     unit: g
@@ -113,6 +114,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 660

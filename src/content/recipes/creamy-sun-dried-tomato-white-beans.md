@@ -108,6 +108,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp honey
     quantity: 1
     unit: tbsp

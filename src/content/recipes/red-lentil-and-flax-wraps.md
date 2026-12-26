@@ -44,6 +44,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 1 tsp olive oil
     quantity: 1
     unit: tsp
@@ -105,7 +106,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: A
-    points: -8
+    points: -2
     category: general
     version: "2023"
     coverage: 1

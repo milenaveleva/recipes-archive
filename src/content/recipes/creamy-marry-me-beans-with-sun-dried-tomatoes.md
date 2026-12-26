@@ -21,6 +21,7 @@ ingredients:
     fdcId: 96004200
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 ml vegetable broth
     quantity: 200
     unit: ml
@@ -144,8 +145,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: -2
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.71
@@ -203,15 +203,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.218
+    load: 24.533
     ratios:
-      oligos: 21.853
+      oligos: 23.168
       fructose: 2.715
       polyols: 0
       lactose: 0.015
     perServing:
-      fructan_g: 3.993
-      gos_g: 0.772
+      fructan_g: 4.2
+      gos_g: 0.959
       excessFructose_g: 0.407
       lactose_g: 0.015
       sorbitol_g: 0

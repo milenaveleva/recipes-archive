@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170487
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g dill, fresh
     group: Stew and poached eggs
     quantity: 15
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 172233
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Stew and poached eggs
     quantity: 1
@@ -51,6 +53,7 @@ ingredients:
     fdcId: 82019693
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 30 g whole-wheat flour
     group: Stew and poached eggs
     quantity: 30
@@ -60,6 +63,7 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp sunflower oil
     group: Stew and poached eggs
     quantity: 2
@@ -88,6 +92,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp vinegar, for the stew
     group: Stew and poached eggs
     quantity: 1
@@ -99,6 +104,7 @@ ingredients:
     fdcId: 173469
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp vinegar, for the poaching water
     group: Stew and poached eggs
     quantity: 1
@@ -121,6 +127,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Stew and poached eggs
     quantity: 1
@@ -131,6 +138,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml water
     group: Stew and poached eggs
     quantity: 150
@@ -142,6 +150,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 239
@@ -222,15 +231,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.089
+    load: 9.204
     ratios:
-      oligos: 7.134
+      oligos: 7.249
       fructose: 3.808
       polyols: 0.011
       lactose: 0.09
     perServing:
-      fructan_g: 1.318
-      gos_g: 0.179
+      fructan_g: 1.319
+      gos_g: 0.212
       excessFructose_g: 0.571
       lactose_g: 0.09
       sorbitol_g: 0.002

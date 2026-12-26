@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¼ cup raw honey
     group: Rosemary syrup
     quantity: 0.25
@@ -74,6 +75,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 1 cup ice cubes
     group: Lemonade
     quantity: 1
@@ -84,6 +86,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 4 lemon slices, to serve
     group: Lemonade
     quantity: 4

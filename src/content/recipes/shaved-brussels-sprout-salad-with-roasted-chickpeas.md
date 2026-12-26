@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 ½ tsp smoked paprika
     quantity: 1.5
     unit: tsp

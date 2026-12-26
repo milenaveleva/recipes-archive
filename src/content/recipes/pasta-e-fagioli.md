@@ -26,6 +26,7 @@ ingredients:
     fdcId: 84005178
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 tbsp extra-virgin olive oil
     quantity: 2
     unit: tbsp
@@ -53,6 +54,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 ribs celery, thinly sliced
     quantity: 2
     item: ribs celery
@@ -61,6 +63,7 @@ ingredients:
     fdcId: 169988
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 4 cloves garlic, minced
     quantity: 4
     unit: cloves
@@ -79,6 +82,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried thyme
     quantity: 1
     unit: tsp
@@ -88,6 +92,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp crushed red pepper
     quantity: 0.5
     unit: tsp
@@ -97,6 +102,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 tbsp tomato paste
     quantity: 4
     unit: tbsp
@@ -106,6 +112,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 medium-large russet potato, peeled and cut into 2 cm pieces
     quantity: 1
     item: medium-large russet potato
@@ -114,6 +121,7 @@ ingredients:
     fdcId: 170027
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 794 g canned diced tomatoes
     quantity: 794
     unit: g
@@ -122,6 +130,7 @@ ingredients:
     fdcId: 333281
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 960 ml vegetable broth
     quantity: 960
     unit: ml
@@ -131,6 +140,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     quantity: 2
     item: bay leaves
@@ -147,6 +157,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 81 g great northern beans, dry
     quantity: 81
     unit: g
@@ -156,6 +167,7 @@ ingredients:
     fdcId: 175190
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 60 g baby spinach
     quantity: 60
     unit: g
@@ -164,6 +176,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp nutritional yeast
     quantity: 1
     unit: tbsp
@@ -173,6 +186,7 @@ ingredients:
     fdcId: 82011009
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: black pepper to taste
     item: black pepper to taste
     grams: 0.5
@@ -233,8 +247,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 51
   nutriScore:
-    grade: A
-    points: -1
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.76
@@ -292,15 +305,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.991
+    load: 13.137
     ratios:
-      oligos: 12.237
+      oligos: 12.383
       fructose: 0.416
       polyols: 1.092
       lactose: 0
     perServing:
-      fructan_g: 2.345
-      gos_g: 0.432
+      fructan_g: 2.382
+      gos_g: 0.44
       excessFructose_g: 0.062
       lactose_g: 0
       sorbitol_g: 0.001

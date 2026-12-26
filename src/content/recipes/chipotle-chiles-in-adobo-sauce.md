@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 600 ml canned tomato purée
     quantity: 600
     unit: ml
@@ -112,7 +113,7 @@ nutrition:
     measuredGiPct: 11
   nutriScore:
     grade: A
-    points: -5
+    points: -1
     category: general
     version: "2023"
     coverage: 0.94

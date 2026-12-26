@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84006543
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 carrots
     group: For the curry
     quantity: 2
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: For the curry
     quantity: 1
@@ -68,6 +70,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 ml reduced-fat coconut milk
     group: For the curry
     quantity: 200
@@ -78,6 +81,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 600 ml water
     group: For the curry
     quantity: 600
@@ -89,6 +93,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     group: Seasoning and pantry
     quantity: 1.5
@@ -139,6 +144,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g coriander, fresh
     group: Garnish
     quantity: 20
@@ -239,15 +245,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.794
+    load: 14.625
     ratios:
-      oligos: 12.356
+      oligos: 13.188
       fructose: 2.574
       polyols: 0.3
       lactose: 0
     perServing:
-      fructan_g: 2.198
-      gos_g: 0.554
+      fructan_g: 2.312
+      gos_g: 0.689
       excessFructose_g: 0.386
       lactose_g: 0
       sorbitol_g: 0

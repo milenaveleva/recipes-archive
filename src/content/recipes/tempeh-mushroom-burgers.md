@@ -50,6 +50,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 3 tbsp flaxseed meal
     quantity: 3
     unit: tbsp

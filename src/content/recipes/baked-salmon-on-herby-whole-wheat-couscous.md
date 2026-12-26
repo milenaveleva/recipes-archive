@@ -36,6 +36,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 300 ml boiling water
     group: Ingredients
     quantity: 300
@@ -47,6 +48,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp flat-leaf parsley, fresh, roughly chopped
     group: Ingredients
     quantity: 2

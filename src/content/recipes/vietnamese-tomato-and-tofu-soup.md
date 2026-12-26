@@ -24,6 +24,7 @@ ingredients:
     fdcId: 172475
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 300 g tomatoes
     group: Main ingredients
     quantity: 300
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 600 ml vegetable broth
     group: Main ingredients
     quantity: 600
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 shallot
     group: Main ingredients
     quantity: 1
@@ -88,6 +91,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g coriander, fresh
     group: To serve
     quantity: 15
@@ -119,8 +123,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -178,15 +182,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.145
+    load: 20.413
     ratios:
-      oligos: 19.261
+      oligos: 19.529
       fructose: 1.767
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.657
-      gos_g: 0.294
+      fructan_g: 3.673
+      gos_g: 0.358
       excessFructose_g: 0.265
       lactose_g: 0
       sorbitol_g: 0

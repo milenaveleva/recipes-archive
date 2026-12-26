@@ -26,6 +26,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp whole psyllium husk
     quantity: 2
     unit: tbsp
@@ -54,6 +55,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp olive oil
     quantity: 1
     unit: tbsp
@@ -85,7 +87,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: -10
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -125,18 +127,18 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.32
+    load: 3.051
     ratios:
-      oligos: 2.193
+      oligos: 2.924
       fructose: 0.254
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.238
-      gos_g: 0.42
+      fructan_g: 0.317
+      gos_g: 0.56
       excessFructose_g: 0.038
       lactose_g: 0
       sorbitol_g: 0

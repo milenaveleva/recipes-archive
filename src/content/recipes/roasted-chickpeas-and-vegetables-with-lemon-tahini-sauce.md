@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 large sweet potato, cut into 2.5 cm pieces
     quantity: 1
     unit: large
@@ -133,6 +134,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 2 cloves garlic
     group: For the Lemon Tahini Dressing
     quantity: 2
@@ -174,7 +176,7 @@ nutrition:
     measuredGiPct: 73
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1

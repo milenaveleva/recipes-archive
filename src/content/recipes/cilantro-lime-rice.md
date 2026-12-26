@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 30 g cilantro leaves, fresh
     quantity: 30
     unit: g

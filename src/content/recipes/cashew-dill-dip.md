@@ -32,6 +32,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 15 g dill, fresh
     quantity: 15
     unit: g
@@ -87,8 +88,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: D
-    points: 11
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1

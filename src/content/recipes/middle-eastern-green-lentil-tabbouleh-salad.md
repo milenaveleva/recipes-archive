@@ -27,6 +27,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 250 g cherry tomatoes
     group: For the salad base
     quantity: 250

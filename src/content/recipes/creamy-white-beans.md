@@ -27,6 +27,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp vegetable broth
     group: For the beans
     quantity: 1
@@ -76,6 +77,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 32 g kale, chopped
     group: For the beans
     quantity: 32

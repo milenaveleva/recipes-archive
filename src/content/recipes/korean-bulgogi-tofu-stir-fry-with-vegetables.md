@@ -124,6 +124,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 1 tbsp toasted sesame oil
     group: To finish
     quantity: 1
@@ -153,6 +154,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 922
@@ -175,7 +177,7 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

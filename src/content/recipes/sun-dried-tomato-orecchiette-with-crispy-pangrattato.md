@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 150 g sun-dried tomatoes in oil, drained
     group: Ingredients
     quantity: 150

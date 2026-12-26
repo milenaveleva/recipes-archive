@@ -26,6 +26,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 420 ml water
     quantity: 420
     unit: ml
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 large onion, finely chopped
     quantity: 1
     unit: large
@@ -211,7 +213,7 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: A
-    points: -6
+    points: -1
     category: general
     version: "2023"
     coverage: 0.81
@@ -267,15 +269,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.139
+    load: 19.87
     ratios:
-      oligos: 18.489
+      oligos: 19.22
       fructose: 0.991
       polyols: 0.309
       lactose: 0
     perServing:
-      fructan_g: 3.417
-      gos_g: 0.582
+      fructan_g: 3.496
+      gos_g: 0.722
       excessFructose_g: 0.149
       lactose_g: 0
       sorbitol_g: 0.062

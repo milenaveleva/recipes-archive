@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: drained
   - raw: 1 tbsp citric acid
     quantity: 1
     unit: tbsp
@@ -67,9 +68,9 @@ nutrition:
     sodium_mg: 0
     availableCarb_g: 0
   nutriScore:
-    grade: E
-    points: 20
-    category: general
+    grade: B
+    points: 0
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:

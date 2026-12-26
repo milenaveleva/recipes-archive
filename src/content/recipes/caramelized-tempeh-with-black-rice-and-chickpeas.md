@@ -35,6 +35,7 @@ ingredients:
     fdcId: 2710825
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 10 tbsp low-sodium soy sauce
     group: Ingredients
     quantity: 10
@@ -134,6 +135,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 tomatoes
     group: Ingredients
     quantity: 2

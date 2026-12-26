@@ -60,6 +60,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 40 g honey
     quantity: 40
     unit: g
@@ -156,7 +157,7 @@ nutrition:
     measuredGiPct: 56
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
     coverage: 1

@@ -33,6 +33,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     cooking: raw
+    liquid: kept
   - raw: 1 tsp ground turmeric
     quantity: 1
     unit: tsp

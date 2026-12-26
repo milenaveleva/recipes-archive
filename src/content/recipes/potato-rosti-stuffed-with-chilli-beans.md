@@ -66,6 +66,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 200 g tomato purée
     group: Chilli beans
     quantity: 200
@@ -75,6 +76,7 @@ ingredients:
     fdcId: 82020170
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 g plant-based sour cream
     group: To serve
     quantity: 150
@@ -128,7 +130,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1

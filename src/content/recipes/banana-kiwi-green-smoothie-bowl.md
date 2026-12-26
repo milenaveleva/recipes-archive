@@ -79,6 +79,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: ½ banana, sliced
     group: Toppings
     quantity: 0.5
@@ -130,7 +131,7 @@ nutrition:
     measuredGiPct: 66
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1

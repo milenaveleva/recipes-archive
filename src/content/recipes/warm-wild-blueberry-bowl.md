@@ -52,6 +52,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 30 g wild blueberries, to garnish (optional)
     quantity: 30
     unit: g

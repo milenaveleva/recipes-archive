@@ -93,6 +93,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: ¼ red cabbage, shredded
     group: Slaw
     quantity: 0.25

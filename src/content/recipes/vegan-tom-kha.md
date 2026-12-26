@@ -24,6 +24,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 600 ml vegetable broth
     quantity: 600
     unit: ml
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp honey
     quantity: 1
     unit: tsp
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 40 g lemongrass stalks, bruised
     quantity: 40
     unit: g
@@ -59,6 +62,7 @@ ingredients:
     fdcId: 89034234
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 parsley roots, peeled and sliced
     quantity: 4
     item: parsley roots
@@ -68,6 +72,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 2 red chilies, halved
     quantity: 2
     item: red chilies
@@ -85,6 +90,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp vegan fish sauce
     quantity: 3
     unit: tbsp
@@ -94,6 +100,7 @@ ingredients:
     fdcId: 9000137
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 6 kaffir lime leaves
     quantity: 6
     item: kaffir lime leaves
@@ -111,6 +118,7 @@ ingredients:
     fdcId: 91007034
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g cherry tomatoes, halved
     quantity: 100
     unit: g
@@ -120,6 +128,7 @@ ingredients:
     fdcId: 84009190
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 g green peas
     quantity: 50
     unit: g
@@ -128,6 +137,7 @@ ingredients:
     fdcId: 170419
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 red bell peppers, thinly sliced
     quantity: 2
     item: red bell peppers
@@ -136,6 +146,7 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g broccoli florets
     quantity: 100
     unit: g
@@ -144,6 +155,7 @@ ingredients:
     fdcId: 170379
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 red chili, thinly sliced
     quantity: 1
     item: red chili
@@ -179,6 +191,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 200
@@ -201,7 +214,7 @@ nutrition:
     measuredGiPct: 11
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -259,15 +272,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.491
+    load: 10.593
     ratios:
-      oligos: 9.252
+      oligos: 9.354
       fructose: 1.477
       polyols: 0.966
       lactose: 0.035
     perServing:
-      fructan_g: 1.688
-      gos_g: 0.211
+      fructan_g: 1.693
+      gos_g: 0.237
       excessFructose_g: 0.222
       lactose_g: 0.035
       sorbitol_g: 0.086

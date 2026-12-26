@@ -25,6 +25,7 @@ ingredients:
     fdcId: 94339113
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 960 ml boiling water
     group: For overnight oat groats
     quantity: 960
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 3 tbsp tahini
     group: For overnight oat groats
     quantity: 3
@@ -64,6 +66,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 medium bananas, mashed
     group: For stovetop oat groats
     quantity: 2
@@ -74,6 +77,7 @@ ingredients:
     fdcId: 173944
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 240 ml oat milk, unsweetened
     group: For stovetop oat groats
     quantity: 240
@@ -85,6 +89,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 302
@@ -107,7 +112,7 @@ nutrition:
     measuredGiPct: 39
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

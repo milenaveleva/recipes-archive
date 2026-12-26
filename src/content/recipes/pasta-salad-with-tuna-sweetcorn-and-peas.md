@@ -32,6 +32,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 100 g frozen green peas
     group: Ingredients
     quantity: 100

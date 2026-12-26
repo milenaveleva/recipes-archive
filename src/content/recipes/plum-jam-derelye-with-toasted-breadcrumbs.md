@@ -42,6 +42,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 200 g thick plum jam (lekvár)
     group: Filling
     quantity: 200
@@ -112,7 +113,7 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: C
-    points: 8
+    points: 4
     category: general
     version: "2023"
     coverage: 1

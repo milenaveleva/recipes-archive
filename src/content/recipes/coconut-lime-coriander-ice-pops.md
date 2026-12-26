@@ -52,6 +52,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: ½ tsp lime zest
     quantity: 0.5
     unit: tsp
@@ -83,9 +84,9 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 5
-    category: general
+    grade: D
+    points: 11
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:

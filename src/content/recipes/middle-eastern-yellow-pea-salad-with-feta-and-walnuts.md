@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84006543
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 cucumber
     group: Salad and vegetables
     quantity: 1
@@ -168,7 +169,7 @@ nutrition:
     measuredGiPct: 23
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

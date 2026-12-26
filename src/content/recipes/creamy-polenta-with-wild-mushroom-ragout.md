@@ -27,6 +27,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g whole-grain cornmeal, dry
     group: Polenta
     quantity: 200
@@ -37,6 +38,7 @@ ingredients:
     fdcId: 169697
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3.5 tbsp extra virgin olive oil
     group: Polenta
     quantity: 3.5
@@ -47,6 +49,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp chopped fresh rosemary
     group: Polenta
     quantity: 1
@@ -57,6 +60,7 @@ ingredients:
     fdcId: 173473
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 ml water
     group: Polenta
     quantity: 500
@@ -68,6 +72,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 250 g wild mushrooms
     group: Mushroom ragout
     quantity: 250
@@ -127,6 +132,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 437

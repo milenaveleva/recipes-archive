@@ -56,6 +56,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 2 tbsp raw honey
     group: Pancakes
     quantity: 2
@@ -97,6 +98,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp raw honey
     group: Berry syrup
     quantity: 2
@@ -149,7 +151,7 @@ nutrition:
     measuredGiPct: 48
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1

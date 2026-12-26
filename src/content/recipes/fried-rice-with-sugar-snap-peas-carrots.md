@@ -68,6 +68,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 60 ml oyster sauce
     quantity: 60
     unit: ml

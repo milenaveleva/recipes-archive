@@ -87,6 +87,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 360 ml vegetable broth
     quantity: 360
     unit: ml

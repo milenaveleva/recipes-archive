@@ -101,6 +101,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 30 ml lemon juice
     group: Dressing
     quantity: 30

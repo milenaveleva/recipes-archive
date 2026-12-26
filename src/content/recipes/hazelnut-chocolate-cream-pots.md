@@ -53,6 +53,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 25 g ground hazelnuts
     group: Ingredients
     quantity: 25

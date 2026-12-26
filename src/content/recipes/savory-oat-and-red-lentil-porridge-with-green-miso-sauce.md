@@ -26,6 +26,7 @@ ingredients:
     fdcId: 2346397
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 192 g split red lentils, dry, rinsed
     quantity: 192
     unit: g
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1200 ml water
     quantity: 1200
     unit: ml
@@ -45,6 +47,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 60 ml oat milk, unsweetened
     quantity: 60
     unit: ml
@@ -55,6 +58,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g walnuts, raw
     group: For the green miso vegetable sauce
     quantity: 100
@@ -133,7 +137,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 1 Medjool date, pitted
     group: For the green miso vegetable sauce
     quantity: 1
@@ -165,7 +170,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -5
+    points: 0
     category: general
     version: "2023"
     coverage: 0.84
@@ -216,15 +221,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.528
+    load: 4.015
     ratios:
-      oligos: 3.346
+      oligos: 3.833
       fructose: 0.261
       polyols: 0.103
       lactose: 0
     perServing:
-      fructan_g: 0.507
-      gos_g: 0.401
+      fructan_g: 0.56
+      gos_g: 0.494
       excessFructose_g: 0.039
       lactose_g: 0
       sorbitol_g: 0.021

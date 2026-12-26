@@ -43,6 +43,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 shallots
     group: Fish and base
     quantity: 2

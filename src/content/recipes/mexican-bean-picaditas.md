@@ -35,6 +35,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 onion
     group: For the cakes and the bean purée
     quantity: 1
@@ -72,7 +73,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 2 tsp ground cumin
     group: Seasoning
     quantity: 2
@@ -165,8 +167,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.76

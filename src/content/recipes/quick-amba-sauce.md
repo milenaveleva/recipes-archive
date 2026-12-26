@@ -103,6 +103,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp Dijon mustard
     quantity: 1
     unit: tsp

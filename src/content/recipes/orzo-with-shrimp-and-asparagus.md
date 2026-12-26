@@ -74,6 +74,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 400 g green asparagus
     group: Ingredients
     quantity: 400

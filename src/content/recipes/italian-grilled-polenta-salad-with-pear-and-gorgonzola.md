@@ -26,6 +26,7 @@ ingredients:
     fdcId: 172015
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 750 ml vegetable broth
     group: Salad base and toppings
     quantity: 750
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 pears
     group: Salad base and toppings
     quantity: 2

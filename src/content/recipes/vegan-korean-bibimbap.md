@@ -95,6 +95,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 red bell pepper, sliced
     group: Bowls
     quantity: 1

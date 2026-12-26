@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 340 g ketchup
     quantity: 340
     unit: g
@@ -127,7 +128,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: D
-    points: 14
+    points: 12
     category: general
     version: "2023"
     coverage: 1

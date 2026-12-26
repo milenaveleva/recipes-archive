@@ -25,6 +25,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 500 ml low-sodium vegetable stock
     quantity: 500
     unit: ml

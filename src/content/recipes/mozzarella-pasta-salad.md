@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 100 g cherry tomatoes
     quantity: 100
     unit: g
@@ -85,6 +86,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 364

@@ -50,6 +50,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 190 g plant-based sour cream
     group: Filling
     quantity: 190

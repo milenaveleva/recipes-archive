@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 40 g red onion, finely diced
     quantity: 40
     unit: g
@@ -162,7 +163,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 0.9

@@ -93,6 +93,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 60 g pickled jalapeños (optional)
     quantity: 60
     unit: g

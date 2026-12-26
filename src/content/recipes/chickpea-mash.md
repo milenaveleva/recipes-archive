@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 50 g red bell pepper, finely chopped
     quantity: 50
     unit: g

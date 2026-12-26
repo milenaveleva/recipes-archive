@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 red bell pepper
     group: Fresh ingredients
     quantity: 1
@@ -118,6 +119,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp sunflower oil
     group: Sauce and frying
     quantity: 3

@@ -24,7 +24,6 @@ Same shape as the Monash and Medical Medium rewrites, with `id` the file name an
   "cuisine": "American",
   "course": "Dessert",
   "servings": 18,
-  "nutriCategory": "general",
   "ingredients": [
     { "orig": "1 cup creamy natural peanut butter", "en": "1 cup natural peanut butter", "fdcId": 2758989, "grams": 258, "cooking": "baked" }
   ],

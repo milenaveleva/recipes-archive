@@ -85,6 +85,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 100 g dried beans, as baking weights
     group: Pastry
     quantity: 100

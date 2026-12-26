@@ -26,6 +26,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g brown rice
     quantity: 100
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp honey
     quantity: 1
     unit: tbsp
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground cinnamon, to serve
     quantity: 0.5
     unit: tsp

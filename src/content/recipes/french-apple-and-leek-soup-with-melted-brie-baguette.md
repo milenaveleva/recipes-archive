@@ -23,6 +23,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tart apples
     group: For the soup
     quantity: 2
@@ -31,6 +32,7 @@ ingredients:
     fdcId: 171688
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic
     group: For the soup
     quantity: 2
@@ -50,6 +52,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 ml plant-based cooking cream
     group: For the soup
     quantity: 100
@@ -60,6 +63,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     group: Seasoning and fat
     quantity: 1.5
@@ -80,6 +84,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp dried thyme
     group: Seasoning and fat
     quantity: 1
@@ -90,6 +95,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 whole-wheat baguette (250 g)
     group: For the cheese toasts
     quantity: 1

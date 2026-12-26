@@ -31,6 +31,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 200 g fresh red tuna fillet
     quantity: 200
     unit: g

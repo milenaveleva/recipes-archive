@@ -28,6 +28,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 200 ml plant-based cooking cream (rice-based)
     group: Main ingredients
     quantity: 200
@@ -71,6 +72,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1

@@ -103,7 +103,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 1 small red onion, finely diced
     group: For the salad
     quantity: 1
@@ -175,6 +176,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g frozen shelled edamame, thawed
     group: For the salad
     quantity: 150
@@ -195,6 +197,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 medium cucumber, finely diced
     group: For the salad
     quantity: 1

@@ -117,6 +117,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 2 tbsp potato starch
     group: Oat wraps
     quantity: 2
@@ -266,7 +267,7 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

@@ -52,6 +52,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 16 g cocoa powder
     group: Pudding
     quantity: 16

@@ -63,6 +63,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 99 g brown lentils, dry
     quantity: 99
     unit: g
@@ -72,6 +73,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 60 g baby spinach, chopped
     quantity: 60
     unit: g
@@ -158,7 +160,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     group: For the vegan ricotta
     item: black pepper
@@ -209,7 +212,7 @@ nutrition:
     measuredGiPct: 66
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 20 ml lime juice
     quantity: 20
     unit: ml
@@ -101,7 +102,7 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: D
-    points: 14
+    points: 11
     category: general
     version: "2023"
     coverage: 1

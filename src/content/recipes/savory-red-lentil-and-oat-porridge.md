@@ -79,6 +79,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 160 g steel-cut oats
     quantity: 160
     unit: g
@@ -87,6 +88,7 @@ ingredients:
     fdcId: 2346397
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 960 ml water
     quantity: 960
     unit: ml
@@ -97,6 +99,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 60 ml oat milk, unsweetened
     quantity: 60
     unit: ml
@@ -107,6 +110,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g kale, finely chopped
     quantity: 100
     unit: g
@@ -165,7 +169,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -6
+    points: -1
     category: general
     version: "2023"
     coverage: 0.83
@@ -216,15 +220,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.116
+    load: 9.847
     ratios:
-      oligos: 8.866
+      oligos: 9.597
       fructose: 0.367
       polyols: 0.134
       lactose: 0
     perServing:
-      fructan_g: 1.484
-      gos_g: 0.598
+      fructan_g: 1.563
+      gos_g: 0.738
       excessFructose_g: 0.055
       lactose_g: 0
       sorbitol_g: 0.027

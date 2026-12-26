@@ -48,6 +48,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 120 ml apple cider vinegar
     quantity: 120
     unit: ml

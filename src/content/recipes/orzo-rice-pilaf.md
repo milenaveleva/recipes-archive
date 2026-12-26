@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 185 g brown jasmine rice, dry, rinsed
     quantity: 185
     unit: g
@@ -43,6 +44,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 540 ml vegetable broth
     quantity: 540
     unit: ml

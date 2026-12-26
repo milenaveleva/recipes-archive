@@ -72,6 +72,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 5½ tbsp extra virgin olive oil
     group: Seasoning
     quantity: 5.5

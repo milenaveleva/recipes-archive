@@ -54,6 +54,7 @@ ingredients:
     fdcId: 170151
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp toasted sesame oil
     group: Broth
     quantity: 1
@@ -85,6 +86,7 @@ ingredients:
     fdcId: 81017004
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp miso
     group: Broth
     quantity: 3
@@ -95,6 +97,7 @@ ingredients:
     fdcId: 172442
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp sake
     group: Broth
     quantity: 1
@@ -105,6 +108,7 @@ ingredients:
     fdcId: 81016001
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 960 ml vegetable broth
     group: Broth
     quantity: 960
@@ -115,6 +119,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp ground white pepper
     group: Broth
     quantity: 0.25
@@ -125,6 +130,7 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 180 g whole-wheat ramen noodles, dry
     group: Noodles
     quantity: 180
@@ -136,6 +142,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 100 g bean sprouts
     group: Toppings
     quantity: 100
@@ -153,6 +160,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 60 g canned sweet corn, drained
     group: Toppings
     quantity: 60

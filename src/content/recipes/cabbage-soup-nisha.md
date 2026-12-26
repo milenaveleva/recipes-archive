@@ -116,6 +116,7 @@ ingredients:
     fdcId: 9000130
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned diced tomatoes
     quantity: 400
     unit: g
@@ -124,6 +125,7 @@ ingredients:
     fdcId: 333281
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 192 g red lentils, dry
     quantity: 192
     unit: g
@@ -133,6 +135,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 700 g green cabbage, shredded
     quantity: 700
     unit: g
@@ -142,6 +145,7 @@ ingredients:
     fdcId: 169975
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 ml lemon juice, plus zest of ½ lemon
     quantity: 20
     unit: ml
@@ -246,15 +250,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.959
+    load: 16.69
     ratios:
-      oligos: 15.12
+      oligos: 15.851
       fructose: 0.458
       polyols: 1.221
       lactose: 0
     perServing:
-      fructan_g: 2.629
-      gos_g: 0.614
+      fructan_g: 2.708
+      gos_g: 0.754
       excessFructose_g: 0.069
       lactose_g: 0
       sorbitol_g: 0.097

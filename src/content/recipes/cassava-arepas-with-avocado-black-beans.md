@@ -87,6 +87,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 60 g tomatoes, chopped
     group: To serve
     quantity: 60

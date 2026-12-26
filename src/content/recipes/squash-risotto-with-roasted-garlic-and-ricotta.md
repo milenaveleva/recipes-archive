@@ -93,6 +93,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 ml vegetable broth
     group: Main ingredients
     quantity: 100
@@ -103,6 +104,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     group: Main ingredients
     quantity: 1
@@ -113,6 +115,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 l vegetable broth
     group: Main ingredients
     quantity: 1
@@ -123,6 +126,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 50 g Parmesan, finely grated
     group: Main ingredients
     quantity: 50

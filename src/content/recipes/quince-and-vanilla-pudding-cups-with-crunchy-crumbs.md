@@ -25,6 +25,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 500 ml oat milk, unsweetened
     group: Ingredients
     quantity: 500

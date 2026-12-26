@@ -51,6 +51,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 3 tbsp tomato paste
     group: Ingredients
     quantity: 3

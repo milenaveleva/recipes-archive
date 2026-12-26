@@ -27,6 +27,7 @@ ingredients:
     fdcId: 333281
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic, minced
     group: For the chili
     quantity: 3
@@ -37,6 +38,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     group: For the chili
     quantity: 2
@@ -55,6 +57,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp dried thyme
     group: For the chili
     quantity: 0.5
@@ -65,6 +68,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp cayenne pepper
     group: For the chili
     quantity: 0.5
@@ -75,6 +79,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp chili powder
     group: For the chili
     quantity: 1
@@ -85,6 +90,7 @@ ingredients:
     fdcId: 171319
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp garlic powder
     group: For the chili
     quantity: 1
@@ -95,6 +101,7 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 131 g black beans, dry
     group: For the chili
     quantity: 131
@@ -105,6 +112,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 86 g smooth peanut butter
     group: For the chili
     quantity: 86
@@ -114,6 +122,7 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     group: For the chili
     item: black pepper
@@ -163,8 +172,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: -6
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.52
@@ -215,15 +223,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.048
+    load: 8.028
     ratios:
-      oligos: 6.961
+      oligos: 7.941
       fructose: 0.156
       polyols: 0.018
       lactose: 0
     perServing:
-      fructan_g: 1.292
-      gos_g: 0.394
+      fructan_g: 1.459
+      gos_g: 0.521
       excessFructose_g: 0.023
       lactose_g: 0
       sorbitol_g: 0.004

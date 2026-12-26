@@ -25,6 +25,7 @@ ingredients:
     fdcId: 81006048
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 240 g carrots, roughly chopped
     quantity: 240
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 165 g eggplant, cut into 2 cm pieces
     quantity: 165
     unit: g
@@ -70,6 +72,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp olive oil
     group: Spice paste
     quantity: 1
@@ -158,6 +161,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 ml vegetable stock
     quantity: 250
     unit: ml
@@ -167,6 +171,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 dried bay leaf
     quantity: 1
     item: dried bay leaf
@@ -184,6 +189,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 g tomato paste
     quantity: 40
     unit: g
@@ -192,6 +198,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 30 ml lime juice
     quantity: 30
     unit: ml
@@ -220,6 +227,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp honey
     quantity: 1
     unit: tsp
@@ -229,6 +237,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 96 g brown rice, dry
     quantity: 96
     unit: g
@@ -238,6 +247,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 392

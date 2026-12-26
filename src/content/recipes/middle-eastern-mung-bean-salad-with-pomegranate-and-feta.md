@@ -27,6 +27,7 @@ ingredients:
     fdcId: 174256
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 150 g feta cheese
     group: Salad base
     quantity: 150

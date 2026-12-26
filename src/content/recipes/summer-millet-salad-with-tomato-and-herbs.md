@@ -25,6 +25,7 @@ ingredients:
     fdcId: 91000827
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 500 ml vegetable stock
     quantity: 500
     unit: ml

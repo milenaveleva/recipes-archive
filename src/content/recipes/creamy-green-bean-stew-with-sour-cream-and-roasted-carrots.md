@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169961
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 300 g carrots
     quantity: 300
     unit: g
@@ -40,6 +41,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 cloves garlic
     quantity: 3
     unit: cloves
@@ -48,6 +50,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 ml vegetable broth
     quantity: 500
     unit: ml
@@ -57,6 +60,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 g plant-based sour cream
     quantity: 200
     unit: g
@@ -65,6 +69,7 @@ ingredients:
     fdcId: 82019693
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 g whole-wheat flour
     quantity: 30
     unit: g
@@ -73,6 +78,7 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     quantity: 1.5
     unit: tbsp
@@ -82,6 +88,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 ml sunflower oil
     quantity: 20
     unit: ml
@@ -91,6 +98,7 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp sweet paprika
     quantity: 1
     unit: tsp
@@ -100,6 +108,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 bay leaves
     quantity: 2
     item: bay leaves
@@ -107,6 +116,7 @@ ingredients:
     fdcId: 170917
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp apple cider vinegar
     quantity: 1
     unit: tsp
@@ -116,6 +126,7 @@ ingredients:
     fdcId: 173469
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground black pepper
     quantity: 0.5
     unit: tsp
@@ -125,6 +136,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 bunch fresh dill
     group: For garnish and serving
     quantity: 1
@@ -212,15 +224,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.126
+    load: 10.241
     ratios:
-      oligos: 9.388
+      oligos: 9.503
       fructose: 0.21
       polyols: 1.177
       lactose: 0.09
     perServing:
-      fructan_g: 1.741
-      gos_g: 0.207
+      fructan_g: 1.743
+      gos_g: 0.239
       excessFructose_g: 0.031
       lactose_g: 0.09
       sorbitol_g: 0.193

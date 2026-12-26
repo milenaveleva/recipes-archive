@@ -88,6 +88,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 75 g cherry tomatoes, halved
     quantity: 75
     unit: g
@@ -97,6 +98,7 @@ ingredients:
     fdcId: 84009190
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     quantity: 400
     unit: ml
@@ -106,6 +108,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 59 g chickpeas, dry
     quantity: 59
     unit: g
@@ -115,6 +118,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 66 g green lentils, dry
     quantity: 66
     unit: g
@@ -124,6 +128,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: black pepper to taste
     item: black pepper to taste
     grams: 0.5

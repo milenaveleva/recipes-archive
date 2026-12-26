@@ -21,6 +21,7 @@ ingredients:
     fdcId: 169706
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 350 g fresh porcini mushrooms
     quantity: 350
     unit: g
@@ -29,6 +30,7 @@ ingredients:
     fdcId: 82020160
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 80 ml vegetable broth
     quantity: 80
     unit: ml
@@ -38,6 +40,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp lemon juice
     quantity: 1
     unit: tbsp
@@ -47,6 +50,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 5½ tbsp extra virgin olive oil
     quantity: 5.5
     unit: tbsp
@@ -100,6 +104,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 794
@@ -121,8 +126,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1

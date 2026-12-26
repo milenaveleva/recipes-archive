@@ -26,6 +26,7 @@ ingredients:
     fdcId: 174290
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g tomatoes
     group: Main ingredients
     quantity: 400
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 eggs
     group: Main ingredients
     quantity: 2
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 171287
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 spring onions
     group: Main ingredients
     quantity: 3
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 170005
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic
     group: Main ingredients
     quantity: 2
@@ -60,6 +64,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 g ginger
     group: Main ingredients
     quantity: 15
@@ -69,6 +74,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 ml vegetable broth
     group: Main ingredients
     quantity: 800
@@ -79,6 +85,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g cornstarch
     group: Main ingredients
     quantity: 15
@@ -88,6 +95,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 ml low-sodium soy sauce
     group: Seasonings and flavourings
     quantity: 20
@@ -98,6 +106,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 10 ml sesame oil
     group: Seasonings and flavourings
     quantity: 10
@@ -118,6 +127,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: vegetable oil, for frying
     item: vegetable oil
     note: for frying
@@ -125,6 +135,7 @@ ingredients:
     fdcId: 171411
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 195
@@ -146,8 +157,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -203,15 +214,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.448
+    load: 6.526
     ratios:
-      oligos: 5.979
+      oligos: 6.057
       fructose: 0.938
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.137
-      gos_g: 0.095
+      fructan_g: 1.141
+      gos_g: 0.114
       excessFructose_g: 0.141
       lactose_g: 0
       sorbitol_g: 0

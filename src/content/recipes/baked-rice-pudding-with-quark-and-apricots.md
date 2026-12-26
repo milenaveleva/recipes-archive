@@ -24,6 +24,7 @@ ingredients:
     fdcId: 86000076
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 ml oat milk, unsweetened
     quantity: 500
     unit: ml
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 500 g quark (curd cheese)
     quantity: 500
     unit: g

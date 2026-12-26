@@ -44,6 +44,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 medium carrots, peeled
     quantity: 2
     unit: medium
@@ -53,6 +54,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 large tomato
     quantity: 1
     unit: large
@@ -61,6 +63,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 medium onion, peeled
     quantity: 1
     unit: medium
@@ -70,6 +73,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 4 bay leaves
     quantity: 4
     item: bay leaves
@@ -86,6 +90,7 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 45 ml lemon juice
     quantity: 45
     unit: ml

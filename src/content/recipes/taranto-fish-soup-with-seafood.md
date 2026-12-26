@@ -25,6 +25,7 @@ ingredients:
     fdcId: 95401253
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 300 g prawns, peeled
     group: Main ingredients
     quantity: 300
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 96128100
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 g mussels in their shells
     group: Main ingredients
     quantity: 250
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 174216
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 180 g cherry tomatoes
     group: Main ingredients
     quantity: 180
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 84009190
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 60 g passata
     group: Main ingredients
     quantity: 60
@@ -62,6 +66,7 @@ ingredients:
     fdcId: 82020170
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 clove garlic, whole
     group: Main ingredients
     quantity: 1
@@ -84,6 +89,7 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp parsley, fresh, chopped
     group: Main ingredients
     quantity: 1
@@ -95,6 +101,7 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3 tbsp extra virgin olive oil
     group: Main ingredients
     quantity: 3
@@ -116,6 +123,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -126,6 +134,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 537

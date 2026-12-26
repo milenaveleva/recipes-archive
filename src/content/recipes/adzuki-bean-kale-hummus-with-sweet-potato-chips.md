@@ -63,6 +63,7 @@ ingredients:
     fdcId: 88969732
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 garlic cloves
     group: Hummus
     quantity: 2
@@ -133,6 +134,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: ½ tbsp extra virgin olive oil
     group: Crispy garlic beans
     quantity: 0.5
@@ -230,15 +232,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.73
+    load: 4.973
     ratios:
-      oligos: 4.162
+      oligos: 4.406
       fructose: 1.028
       polyols: 0.108
       lactose: 0
     perServing:
-      fructan_g: 0.625
-      gos_g: 0.369
+      fructan_g: 0.628
+      gos_g: 0.439
       excessFructose_g: 0.154
       lactose_g: 0
       sorbitol_g: 0.022

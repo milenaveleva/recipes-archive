@@ -36,6 +36,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: steamed
+    liquid: kept
   - raw: 1 pinch mustard powder
     quantity: 1
     unit: pinch
@@ -146,6 +147,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 2 tbsp pumpkin seeds, raw
     group: Optional for serving
     quantity: 2
@@ -179,7 +181,7 @@ nutrition:
     measuredGiPct: 59
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 150 g cherry tomatoes, halved
     quantity: 150
     unit: g
@@ -138,6 +139,7 @@ ingredients:
     fdcId: 9000123
     matchConfidence: high
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 365

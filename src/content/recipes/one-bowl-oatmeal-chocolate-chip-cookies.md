@@ -131,7 +131,7 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: D
-    points: 14
+    points: 17
     category: general
     version: "2023"
     coverage: 0.86

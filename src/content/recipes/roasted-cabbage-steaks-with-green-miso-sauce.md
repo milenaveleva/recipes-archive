@@ -200,6 +200,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 Medjool date, pitted
     group: Optional for the Green Miso Sauce
     quantity: 1

@@ -95,6 +95,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 55 g Pecorino Romano, freshly grated
     quantity: 55
     unit: g

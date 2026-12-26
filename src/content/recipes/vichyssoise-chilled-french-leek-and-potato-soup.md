@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g potatoes
     group: Soup base
     quantity: 400
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g shallots
     group: Soup base
     quantity: 100
@@ -53,6 +55,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 ml plant-based cooking cream
     group: Soup base
     quantity: 150
@@ -83,6 +86,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g chives, fresh
     group: To serve
     quantity: 15

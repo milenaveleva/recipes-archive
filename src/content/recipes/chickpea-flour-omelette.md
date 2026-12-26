@@ -35,6 +35,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
   - raw: 1 tbsp nutritional yeast
     quantity: 1
     unit: tbsp
@@ -135,7 +136,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -11
+    points: -2
     category: general
     version: "2023"
     coverage: 1

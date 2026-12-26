@@ -25,6 +25,7 @@ ingredients:
     fdcId: 89000119
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 200 g cheddar, grated
     quantity: 200
     unit: g

@@ -32,6 +32,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 20 g honey
     quantity: 20
     unit: g
@@ -84,6 +85,7 @@ ingredients:
     fdcId: 82032140
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 25 g pecan halves
     quantity: 25
     unit: g
@@ -130,7 +132,7 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: D
-    points: 16
+    points: 12
     category: general
     version: "2023"
     coverage: 1

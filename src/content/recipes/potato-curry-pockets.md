@@ -63,6 +63,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 105 g cauliflower, finely chopped
     group: Curry filling
     quantity: 105

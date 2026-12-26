@@ -25,6 +25,7 @@ ingredients:
     fdcId: 9000172
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 160 ml water
     quantity: 160
     unit: ml
@@ -35,6 +36,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 250 g zucchini, grated
     quantity: 250
     unit: g

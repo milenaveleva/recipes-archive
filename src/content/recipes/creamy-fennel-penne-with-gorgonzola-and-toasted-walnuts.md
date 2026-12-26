@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 fennel bulbs (about 500 g)
     group: Ingredients
     quantity: 2

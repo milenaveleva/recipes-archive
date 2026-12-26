@@ -113,6 +113,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp tomato paste
     quantity: 1
     unit: tbsp
@@ -180,8 +181,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 54
   nutriScore:
-    grade: A
-    points: -1
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.78
@@ -235,15 +235,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.697
+    load: 23.061
     ratios:
-      oligos: 13.608
+      oligos: 14.337
       fructose: 0.749
       polyols: 15.144
       lactose: 0
     perServing:
-      fructan_g: 2.531
-      gos_g: 0.43
+      fructan_g: 2.648
+      gos_g: 0.532
       excessFructose_g: 0.112
       lactose_g: 0
       sorbitol_g: 0.001

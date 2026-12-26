@@ -21,6 +21,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 70 g peanut butter, for the hummus
     quantity: 70
     unit: g

@@ -56,6 +56,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 30 ml lime juice
     quantity: 30
     unit: ml

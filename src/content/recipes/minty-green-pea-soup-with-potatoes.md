@@ -34,6 +34,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 ml sunflower oil
     group: Ingredients
     quantity: 20
@@ -64,6 +65,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 350 g frozen green peas
     group: Ingredients
     quantity: 350
@@ -73,6 +75,7 @@ ingredients:
     fdcId: 170419
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 20 g mint, fresh
     group: Ingredients
     quantity: 20
@@ -83,6 +86,7 @@ ingredients:
     fdcId: 173475
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 ml oat milk, unsweetened
     group: Ingredients
     quantity: 100
@@ -94,6 +98,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -104,6 +109,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 275

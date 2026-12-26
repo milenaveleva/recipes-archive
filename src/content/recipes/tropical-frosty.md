@@ -50,6 +50,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 1 tbsp honey
     quantity: 1
     unit: tbsp
@@ -89,7 +90,7 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: E
-    points: 13
+    points: 14
     category: beverage
     version: "2023"
     coverage: 1

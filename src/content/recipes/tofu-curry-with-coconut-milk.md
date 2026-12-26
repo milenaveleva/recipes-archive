@@ -59,6 +59,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp curry powder
     quantity: 1
     unit: tsp
@@ -104,6 +105,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tsp ground cumin
     group: Pantry staples
     quantity: 1

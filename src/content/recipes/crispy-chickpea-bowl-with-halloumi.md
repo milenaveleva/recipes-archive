@@ -22,6 +22,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 225 g halloumi
     group: Main ingredients
     quantity: 225

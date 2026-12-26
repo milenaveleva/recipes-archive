@@ -51,6 +51,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp olive oil
     quantity: 1
     unit: tbsp
@@ -105,6 +106,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 60 ml apple cider vinegar
     group: For the dressing
     quantity: 60

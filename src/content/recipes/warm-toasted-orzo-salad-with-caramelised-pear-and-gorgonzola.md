@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 pears
     group: Ingredients
     quantity: 2
@@ -187,15 +188,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.826
+    load: 37.104
     ratios:
-      oligos: 1.779
+      oligos: 2.335
       fructose: 25.586
       polyols: 10.35
       lactose: 0
     perServing:
-      fructan_g: 0.361
-      gos_g: 0.071
+      fructan_g: 0.501
+      gos_g: 0.098
       excessFructose_g: 3.838
       lactose_g: 0
       sorbitol_g: 2.07

@@ -21,6 +21,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     group: Ingredients
     quantity: 1
@@ -52,6 +53,7 @@ ingredients:
     fdcId: 82011013
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp dried thyme
     group: Ingredients
     quantity: 2
@@ -62,6 +64,7 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp honey
     group: Ingredients
     quantity: 2
@@ -72,6 +75,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp white wine vinegar
     group: Ingredients
     quantity: 1
@@ -82,6 +86,7 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 900 ml vegetable stock
     group: Ingredients
     quantity: 900
@@ -92,6 +97,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: black pepper, to taste
     group: Ingredients
     item: black pepper
@@ -100,6 +106,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g spring onions
     group: To serve
     quantity: 20

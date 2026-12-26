@@ -217,7 +217,7 @@ export default function AddRecipe() {
   const macro = useMemo(() => computeNutrition(prepped, form.servings, resolved), [prepped, form.servings, resolved]);
   const today = useMemo(() => new Date().toISOString().slice(0, 10), []);
   const draft = useMemo(() => buildDraft(form, rows, macro, today), [form, rows, macro, today]);
-  // Live validation gate (src/core/validate.ts). It reads only the rows and five form
+  // Live validation gate (src/core/validate.ts). It reads only the rows and six form
   // fields (the title decides which ingredient is expected to dominate), so typing a method
   // step never re-runs it, and it reuses the macros computed above instead of resolving the
   // recipe again.
@@ -225,11 +225,11 @@ export default function AddRecipe() {
     () =>
       validateRows(
         rows,
-        { title: form.title, servings: form.servings, course: form.course, sourceKcalPerServing: form.sourceKcalPerServing, lists: form.lists },
+        { title: form.title, servings: form.servings, course: form.course, sourceKcalPerServing: form.sourceKcalPerServing, lists: form.lists, nutriCategory: form.nutriCategory },
         resolved,
         macro,
       ),
-    [rows, form.title, form.servings, form.course, form.sourceKcalPerServing, form.lists, resolved, macro],
+    [rows, form.title, form.servings, form.course, form.sourceKcalPerServing, form.lists, form.nutriCategory, resolved, macro],
   );
   // House rules on the method and tips text (meat suggestions), merged into the gate's list.
   const methodValidation = useMemo(
@@ -541,47 +541,21 @@ export default function AddRecipe() {
           <Field label="Nutri-Score category">
             <select
               value={form.nutriCategory}
-              onChange={(e) => setField('nutriCategory', e.target.value as NutriCategory)}
+              onChange={(e) => setField('nutriCategory', e.target.value as NutriCategory | '')}
               className={inputCls}
             >
-              <option value="general">General food — most recipes (incl. soups &amp; composite dishes)</option>
+              <option value="">Automatic — from the course and the ingredients</option>
+              <option value="general">General food (incl. soups, sauces &amp; composite dishes)</option>
               <option value="beverage">Beverage — drinks, incl. milk &amp; plant-based drinks</option>
               <option value="fat-oil-nut-seed">Fats, oils, nuts &amp; seeds</option>
             </select>
           </Field>
           <p className="-mt-2 text-xs text-ink-faint">
-            Nutri-Score grades drinks and fats with stricter, category-specific rules. Match it to the finished
-            dish; leave it on “general” unless the recipe really is a drink or a fat/oil/nut product. (Alcoholic
-            drinks over 1.2% are outside Nutri-Score.)
+            Automatic grades a Drink as a beverage, and a dish more than half nuts or seeds (a nut butter, tahini) or
+            at least 80% oil (an infused oil) as a fat; everything else is a general food. The sweetener, water,
+            cheese and red-meat rules follow from the ingredients. (Alcoholic drinks over 1.2% are outside
+            Nutri-Score.)
           </p>
-          {form.nutriCategory === 'beverage' && (
-            <div className="flex flex-col gap-2">
-              <label className="flex items-center gap-2 font-ui text-sm text-ink-soft">
-                <input
-                  type="checkbox"
-                  checked={form.nnsPresent}
-                  onChange={(e) => setField('nnsPresent', e.target.checked)}
-                />
-                Contains a non-nutritive sweetener (stevia, sucralose, aspartame, …)
-              </label>
-              <label className="flex items-center gap-2 font-ui text-sm text-ink-soft">
-                <input type="checkbox" checked={form.isWater} onChange={(e) => setField('isWater', e.target.checked)} />
-                This drink is plain water (Nutri-Score grades it A)
-              </label>
-            </div>
-          )}
-          {form.nutriCategory === 'general' && (
-            <div className="flex flex-col gap-2">
-              <label className="flex items-center gap-2 font-ui text-sm text-ink-soft">
-                <input type="checkbox" checked={form.isCheese} onChange={(e) => setField('isCheese', e.target.checked)} />
-                The dish itself is a cheese (Nutri-Score keeps its protein score)
-              </label>
-              <label className="flex items-center gap-2 font-ui text-sm text-ink-soft">
-                <input type="checkbox" checked={form.redMeat} onChange={(e) => setField('redMeat', e.target.checked)} />
-                Red or processed meat is the main protein (caps the protein score)
-              </label>
-            </div>
-          )}
           <Field label="Image URL">
             <input value={form.imageUrl} onChange={(e) => setField('imageUrl', e.target.value)} placeholder="https://…" className={inputCls} />
           </Field>

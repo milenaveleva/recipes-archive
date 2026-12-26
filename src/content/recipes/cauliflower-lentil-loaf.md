@@ -24,6 +24,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 300 g riced cauliflower
     quantity: 300
     unit: g

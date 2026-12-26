@@ -61,6 +61,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 60 g baby spinach
     quantity: 60
     unit: g
@@ -106,7 +107,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 10
+    points: 3
     category: general
     version: "2023"
     coverage: 1

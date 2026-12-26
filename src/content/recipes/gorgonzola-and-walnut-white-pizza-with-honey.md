@@ -54,6 +54,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 80 g mascarpone
     group: Topping
     quantity: 80
@@ -132,7 +133,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 13
+    points: 12
     category: general
     version: "2023"
     coverage: 1

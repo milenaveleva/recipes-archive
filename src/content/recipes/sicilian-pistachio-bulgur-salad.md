@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g cherry tomatoes
     group: Salad base
     quantity: 200
@@ -82,6 +83,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 50 g shelled unsalted pistachios
     group: Dressing and crunchy topping
     quantity: 50

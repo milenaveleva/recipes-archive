@@ -43,6 +43,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 480 g whole-wheat fusilli
     quantity: 480
     unit: g
@@ -51,6 +52,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 115 g pattypan squash, trimmed and grated
     quantity: 115
     unit: g

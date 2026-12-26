@@ -61,6 +61,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 6 medium carrots, peeled and coarsely chopped
     quantity: 6
     unit: medium
@@ -70,6 +71,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 medium yellow potatoes, coarsely chopped
     quantity: 2
     unit: medium
@@ -79,6 +81,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp black pepper
     quantity: 0.25
     unit: tsp
@@ -88,6 +91,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 120 g plain soy yogurt
     quantity: 120
     unit: g

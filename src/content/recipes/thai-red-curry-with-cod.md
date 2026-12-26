@@ -24,6 +24,7 @@ ingredients:
     fdcId: 95401253
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 160 g brown jasmine rice, dry
     group: Curry base
     quantity: 160
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Curry base
     quantity: 400
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp Thai red curry paste
     group: Curry base
     quantity: 2
@@ -92,6 +95,7 @@ ingredients:
     fdcId: 174531
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp honey
     group: Seasoning and oil
     quantity: 1
@@ -102,6 +106,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 red chilli
     group: Garnish
     quantity: 1

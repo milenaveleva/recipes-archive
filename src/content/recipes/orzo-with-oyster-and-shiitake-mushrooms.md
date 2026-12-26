@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 300 g oyster mushrooms
     quantity: 300
     unit: g
@@ -181,15 +182,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.823
+    load: 25.38
     ratios:
-      oligos: 23.929
+      oligos: 24.486
       fructose: 1.151
       polyols: 0.562
       lactose: 0.075
     perServing:
-      fructan_g: 4.711
-      gos_g: 0.13
+      fructan_g: 4.851
+      gos_g: 0.158
       excessFructose_g: 0.173
       lactose_g: 0.075
       sorbitol_g: 0.041

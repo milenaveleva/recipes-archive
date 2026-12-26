@@ -25,6 +25,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g sweet potatoes
     group: Ingredients
     quantity: 400
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 168482
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g baby spinach
     group: Ingredients
     quantity: 100
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml reduced-fat coconut milk
     group: Ingredients
     quantity: 400
@@ -53,6 +56,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 g canned chopped tomatoes
     group: Ingredients
     quantity: 400
@@ -62,6 +66,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     group: Spices and fat
     quantity: 1
@@ -128,6 +133,7 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 790
@@ -209,15 +215,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.412
+    load: 13.36
     ratios:
-      oligos: 10.748
+      oligos: 11.695
       fructose: 3.328
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.804
-      gos_g: 0.675
+      fructan_g: 1.907
+      gos_g: 0.856
       excessFructose_g: 0.499
       lactose_g: 0
       sorbitol_g: 0

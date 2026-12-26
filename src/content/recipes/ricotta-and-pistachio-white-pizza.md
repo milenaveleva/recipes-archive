@@ -53,6 +53,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1½ tbsp extra virgin olive oil
     group: Pizza dough
     quantity: 1.5
@@ -132,7 +133,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 9
+    points: 3
     category: general
     version: "2023"
     coverage: 1

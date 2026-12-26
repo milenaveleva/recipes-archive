@@ -54,6 +54,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     group: Pan pizza dough
     quantity: 1

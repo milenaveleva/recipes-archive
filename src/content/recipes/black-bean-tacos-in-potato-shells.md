@@ -65,6 +65,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: ½ tsp garlic powder
     group: Filling
     quantity: 0.5
@@ -237,8 +238,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 12
   nutriScore:
-    grade: A
-    points: -8
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.66

@@ -144,6 +144,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1 1/2 tsp ground cinnamon
     group: Cake
     quantity: 1.5
@@ -206,7 +207,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 16
+    points: 15
     category: general
     version: "2023"
     coverage: 1

@@ -53,6 +53,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 6 ice cubes
     quantity: 6
     item: ice cubes
@@ -60,6 +61,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 186
@@ -82,7 +84,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: beverage
     version: "2023"
     coverage: 1

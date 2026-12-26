@@ -44,6 +44,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 400 g white cabbage
     group: Ingredients
     quantity: 400
@@ -157,7 +158,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1

@@ -58,6 +58,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 tbsp extra virgin olive oil
     group: Ingredients
     quantity: 2

@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 1 1/2 tbsp garlic-infused olive oil
     quantity: 1.5
     unit: tbsp
@@ -78,6 +79,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: fried
+    liquid: kept
   - raw: 2 tsp toasted sesame oil
     quantity: 2
     unit: tsp

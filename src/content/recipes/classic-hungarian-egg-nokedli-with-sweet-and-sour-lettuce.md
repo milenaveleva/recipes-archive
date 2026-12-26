@@ -54,6 +54,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 head butterhead lettuce
     group: Sweet-and-sour lettuce
     quantity: 1
@@ -98,6 +99,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 15 g chives, fresh
     group: To serve
     quantity: 15
@@ -130,7 +132,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1

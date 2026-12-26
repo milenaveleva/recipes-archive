@@ -147,9 +147,9 @@ nutrition:
     sodium_mg: 0
     availableCarb_g: 0
   nutriScore:
-    grade: E
-    points: 20
-    category: general
+    grade: C
+    points: 4
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:

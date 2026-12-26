@@ -35,6 +35,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 tbsp olive oil
     quantity: 2
     unit: tbsp
@@ -89,6 +90,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 15 g nutritional yeast
     quantity: 15
     unit: g

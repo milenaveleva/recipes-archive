@@ -26,6 +26,7 @@ ingredients:
     fdcId: 94263009
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp olive oil
     quantity: 1
     unit: tbsp

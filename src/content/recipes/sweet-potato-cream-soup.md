@@ -26,6 +26,7 @@ ingredients:
     fdcId: 168482
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 onion
     quantity: 1
     item: onion
@@ -33,6 +34,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2-3 cloves garlic
     quantity: 2
     quantity2: 3
@@ -42,6 +44,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 carton plant-based cooking cream
     quantity: 1
     unit: carton
@@ -50,6 +53,7 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g aged cheese
     quantity: 200
     unit: g
@@ -66,6 +70,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: nutmeg, a pinch
     item: nutmeg
     note: a pinch
@@ -73,6 +78,7 @@ ingredients:
     fdcId: 171326
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 508

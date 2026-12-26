@@ -34,6 +34,7 @@ ingredients:
     fdcId: 9000142
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g sugar snap peas
     group: Main ingredients
     quantity: 150

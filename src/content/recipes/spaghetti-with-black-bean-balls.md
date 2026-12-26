@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: ¾ cup rolled oats
     group: Bean balls
     quantity: 0.75
@@ -217,6 +218,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 5 g basil, fresh, to garnish
     group: To serve
     quantity: 5

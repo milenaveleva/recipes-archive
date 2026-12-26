@@ -34,6 +34,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp sambal oelek
     quantity: 2
     unit: tsp
@@ -82,8 +83,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 17
     category: general
     version: "2023"
     coverage: 1

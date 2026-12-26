@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g fresh spinach
     group: Ingredients
     quantity: 100
@@ -203,15 +204,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.84
+    load: 7.397
     ratios:
-      oligos: 6.516
+      oligos: 7.072
       fructose: 0.619
       polyols: 0
       lactose: 0.03
     perServing:
-      fructan_g: 1.052
-      gos_g: 0.306
+      fructan_g: 1.192
+      gos_g: 0.334
       excessFructose_g: 0.093
       lactose_g: 0.03
       sorbitol_g: 0

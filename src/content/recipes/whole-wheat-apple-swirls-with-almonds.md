@@ -118,6 +118,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: drained
   - raw: 40 g honey
     group: Filling
     quantity: 40

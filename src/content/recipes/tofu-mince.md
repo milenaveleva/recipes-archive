@@ -106,6 +106,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp water
     quantity: 1
     unit: tbsp
@@ -116,6 +117,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 50 g scallions, chopped
     quantity: 50
     unit: g
@@ -135,6 +137,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 310 g shelled edamame, frozen, thawed
     group: Optional for serving
     quantity: 310
@@ -206,7 +209,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1

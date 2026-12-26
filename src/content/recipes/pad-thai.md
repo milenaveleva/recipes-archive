@@ -27,6 +27,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 4 g coriander leaves, roughly chopped
     group: Garnishes
     quantity: 4
@@ -97,6 +98,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: fried
+    liquid: kept
   - raw: ½ tbsp honey
     group: Sauce
     quantity: 0.5

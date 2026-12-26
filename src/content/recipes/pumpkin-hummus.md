@@ -75,7 +75,8 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     excludeFromNutrition: true
-    cooking: raw
+    cooking: boiled
+    liquid: kept
   - raw: 1½ tsp ground cumin
     quantity: 1.5
     unit: tsp

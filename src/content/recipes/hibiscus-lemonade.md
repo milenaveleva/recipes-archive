@@ -33,6 +33,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 120 ml lemon juice, freshly squeezed
     quantity: 120
     unit: ml

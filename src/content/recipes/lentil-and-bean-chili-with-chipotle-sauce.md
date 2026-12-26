@@ -71,6 +71,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 173 g kidney beans, dry
     quantity: 173
     unit: g
@@ -80,6 +81,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 480 g canned diced tomatoes
     quantity: 480
     unit: g
@@ -195,8 +197,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 82
   nutriScore:
-    grade: A
-    points: -3
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.79
@@ -252,15 +253,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.371
+    load: 15.098
     ratios:
-      oligos: 13.655
+      oligos: 14.382
       fructose: 1.337
       polyols: 0.095
       lactose: 0
     perServing:
-      fructan_g: 2.305
-      gos_g: 0.986
+      fructan_g: 2.384
+      gos_g: 1.125
       excessFructose_g: 0.2
       lactose_g: 0
       sorbitol_g: 0.019

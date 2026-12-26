@@ -32,6 +32,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 240 g red peppers, sliced 1 cm thick
     quantity: 240
     unit: g

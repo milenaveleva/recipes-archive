@@ -51,6 +51,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tsp baking soda
     quantity: 1
     unit: tsp
@@ -110,6 +111,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 154
@@ -132,7 +134,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: E
-    points: 21
+    points: 24
     category: general
     version: "2023"
     coverage: 1

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 5½ tbsp garlic-infused olive oil
     quantity: 5.5
     unit: tbsp

@@ -35,6 +35,7 @@ ingredients:
     fdcId: 84003239
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 320 ml boiling water
     group: Ingredients
     quantity: 320
@@ -46,6 +47,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp extra virgin olive oil
     group: Ingredients
     quantity: 1

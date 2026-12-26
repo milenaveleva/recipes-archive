@@ -26,6 +26,7 @@ ingredients:
     fdcId: 174284
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 27 g rolled oats
     quantity: 27
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 89000153
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 80 ml water
     quantity: 80
     unit: ml
@@ -44,6 +46,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 apple, grated
     quantity: 1
     item: apple
@@ -52,6 +55,7 @@ ingredients:
     fdcId: 171688
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp honey
     quantity: 1
     unit: tbsp
@@ -61,6 +65,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1/4 tsp ground cinnamon (Ceylon)
     quantity: 0.25
     unit: tsp
@@ -71,6 +76,7 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3/4 tsp vanilla extract
     quantity: 0.75
     unit: tsp
@@ -80,6 +86,7 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp peanut butter, unsweetened
     quantity: 1
     unit: tsp
@@ -132,7 +139,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -186,15 +193,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 65.216
+    load: 65.703
     ratios:
-      oligos: 3.645
+      oligos: 4.62
       fructose: 59.265
       polyols: 3.346
       lactose: 1.565
     perServing:
-      fructan_g: 0.444
-      gos_g: 0.649
+      fructan_g: 0.55
+      gos_g: 0.836
       excessFructose_g: 8.89
       lactose_g: 1.565
       sorbitol_g: 0.669

@@ -46,6 +46,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 120 ml coconut aminos
     group: Sauce
     quantity: 120
@@ -147,6 +148,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp sesame seeds
     group: Sauce
     quantity: 2
@@ -190,7 +192,7 @@ nutrition:
     measuredGiPct: 13
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1

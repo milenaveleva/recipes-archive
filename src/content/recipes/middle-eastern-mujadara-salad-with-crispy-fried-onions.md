@@ -25,6 +25,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g bulgur, dry
     group: Salad base
     quantity: 150
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 84001929
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 3 onions
     group: Salad base
     quantity: 3

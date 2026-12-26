@@ -112,6 +112,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 150 g mixed salad leaves
     group: Salad bed and sides
     quantity: 150

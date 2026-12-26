@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 50 g Indian broad beans (valor)
     quantity: 50
     unit: g
@@ -36,6 +37,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 75 g drumstick pods (moringa)
     quantity: 75
     unit: g
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 170483
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 50 g ivy gourd (tindora)
     quantity: 50
     unit: g
@@ -55,6 +58,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 50 g yam
     quantity: 50
     unit: g
@@ -64,6 +68,7 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 50 g potato
     quantity: 50
     unit: g
@@ -72,6 +77,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 green chillies
     quantity: 2
     item: green chillies
@@ -79,6 +85,7 @@ ingredients:
     fdcId: 170497
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 110 g fresh coconut
     quantity: 110
     unit: g
@@ -87,6 +94,7 @@ ingredients:
     fdcId: 170169
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 3 curry leaves
     quantity: 3
     item: curry leaves
@@ -111,6 +119,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ¼ tsp mustard seeds
     quantity: 0.25
     unit: tsp
@@ -129,6 +138,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 40 g plain yoghurt
     quantity: 40
     unit: g
@@ -137,6 +147,7 @@ ingredients:
     fdcId: 81013025
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
     unit: tbsp
@@ -167,8 +178,7 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 55
   nutriScore:
-    grade: C
-    points: 7
+    withheld: true
     category: general
     version: "2023"
     coverage: 0.67

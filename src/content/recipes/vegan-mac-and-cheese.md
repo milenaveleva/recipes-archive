@@ -26,6 +26,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 150 g potatoes, peeled and cut into 2 cm pieces
     quantity: 150
     unit: g
@@ -62,6 +63,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 4 tbsp nutritional yeast
     quantity: 4
     unit: tbsp

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 169745
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 150 g roasted chestnuts, peeled
     group: Salad base
     quantity: 150

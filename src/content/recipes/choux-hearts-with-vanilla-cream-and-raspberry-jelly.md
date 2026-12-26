@@ -75,6 +75,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 200 g frozen raspberries
     group: Raspberry jelly
     quantity: 200
@@ -115,6 +116,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 80 g honey, for the custard
     group: Vanilla cream
     quantity: 80

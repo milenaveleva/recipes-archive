@@ -69,6 +69,7 @@ ingredients:
     excludeFromNutrition: true
     cooking: raw
     proxyOk: true
+    liquid: kept
   - raw: 20 g chives, finely chopped
     group: Main ingredients
     quantity: 20
@@ -165,6 +166,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 507

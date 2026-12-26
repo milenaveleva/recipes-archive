@@ -24,6 +24,7 @@ ingredients:
     fdcId: 9000172
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 320 g red onion, finely diced
     group: Arrabbiata sauce
     quantity: 320

@@ -84,6 +84,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 480 ml water
     group: Lentil salad
     quantity: 480
@@ -95,6 +96,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp red wine vinegar
     group: Lentil salad
     quantity: 1
@@ -197,7 +199,7 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: A
-    points: -4
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -256,15 +258,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.265
+    load: 18.276
     ratios:
-      oligos: 13.381
+      oligos: 14.391
       fructose: 6.753
       polyols: 1.015
       lactose: 0
     perServing:
-      fructan_g: 2.33
-      gos_g: 0.912
+      fructan_g: 2.44
+      gos_g: 1.106
       excessFructose_g: 1.013
       lactose_g: 0
       sorbitol_g: 0.003

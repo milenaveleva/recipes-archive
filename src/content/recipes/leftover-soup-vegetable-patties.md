@@ -24,6 +24,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g parsley root
     group: For the patties
     quantity: 200
@@ -34,6 +35,7 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
+    liquid: kept
   - raw: 2 eggs
     group: For the patties
     quantity: 2

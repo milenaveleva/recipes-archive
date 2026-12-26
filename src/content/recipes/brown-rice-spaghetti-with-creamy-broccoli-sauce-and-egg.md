@@ -22,6 +22,7 @@ ingredients:
     fdcId: 168899
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 200 g fresh broccoli
     group: Main ingredients
     quantity: 200
@@ -90,6 +91,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 453
@@ -112,7 +114,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1

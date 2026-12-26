@@ -26,6 +26,7 @@ ingredients:
     fdcId: 174290
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp vegetable oil
     quantity: 1
     unit: tbsp
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 171411
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 small red onion
     quantity: 1
     unit: small
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 89034234
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic
     quantity: 2
     unit: cloves
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 6 g fresh ginger, grated
     quantity: 6
     unit: g
@@ -60,6 +64,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp red curry paste
     quantity: 2
     unit: tbsp
@@ -69,6 +74,7 @@ ingredients:
     fdcId: 9000135
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp peanut butter
     quantity: 2
     unit: tbsp
@@ -78,6 +84,7 @@ ingredients:
     fdcId: 172470
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 250 ml reduced-fat coconut milk
     quantity: 250
     unit: ml
@@ -87,6 +94,7 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 ml vegetable broth
     quantity: 100
     unit: ml
@@ -96,6 +104,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 100 g spinach
     quantity: 100
     unit: g
@@ -104,6 +113,7 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp lime juice
     quantity: 1
     unit: tsp
@@ -113,6 +123,7 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 320 g brown basmati or jasmine rice, dry
     quantity: 320
     unit: g
@@ -122,6 +133,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: drained
 nutrition:
   perServing:
     energyKcal: 490
@@ -201,15 +213,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.447
+    load: 7.547
     ratios:
-      oligos: 7.392
+      oligos: 7.492
       fructose: 0.11
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.384
-      gos_g: 0.159
+      fructan_g: 1.399
+      gos_g: 0.173
       excessFructose_g: 0.016
       lactose_g: 0
       sorbitol_g: 0

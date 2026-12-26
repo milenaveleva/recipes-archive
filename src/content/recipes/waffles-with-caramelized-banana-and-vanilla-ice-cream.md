@@ -143,6 +143,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tsp extra virgin olive oil, for the bananas
     group: Ingredients
     quantity: 1

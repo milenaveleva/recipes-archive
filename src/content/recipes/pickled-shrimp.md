@@ -26,6 +26,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: drained
   - raw: 1 tbsp black peppercorns, cracked
     group: Shrimp
     quantity: 1

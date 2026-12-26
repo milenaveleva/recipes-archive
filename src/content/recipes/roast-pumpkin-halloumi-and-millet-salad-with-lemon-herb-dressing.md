@@ -76,6 +76,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 41 g millet, dry
     group: Salad
     quantity: 41
@@ -86,6 +87,7 @@ ingredients:
     fdcId: 94704962
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 15 g dried currants
     group: Salad
     quantity: 15

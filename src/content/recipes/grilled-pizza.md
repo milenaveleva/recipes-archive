@@ -104,6 +104,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: grilled
+    liquid: kept
   - raw: 1 tbsp extra-virgin olive oil
     group: Dough
     quantity: 1
@@ -176,7 +177,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1

@@ -43,6 +43,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 2 tsp baking powder
     quantity: 2
     unit: tsp
@@ -119,7 +120,7 @@ nutrition:
     measuredGiPct: 56
   nutriScore:
     grade: C
-    points: 9
+    points: 6
     category: general
     version: "2023"
     coverage: 1

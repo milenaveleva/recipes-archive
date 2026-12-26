@@ -25,6 +25,7 @@ ingredients:
     fdcId: 170685
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 480 ml almond milk, unsweetened
     group: Porridge
     quantity: 480
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 9000101
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 240 ml water
     group: Porridge
     quantity: 240
@@ -47,6 +49,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp almond butter
     group: Porridge
     quantity: 2
@@ -67,6 +70,7 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 firm pears, sliced
     group: Spiced pears
     quantity: 2

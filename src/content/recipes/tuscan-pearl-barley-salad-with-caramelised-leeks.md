@@ -26,6 +26,7 @@ ingredients:
     fdcId: 84000379
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 2 leeks
     quantity: 2
     item: leeks

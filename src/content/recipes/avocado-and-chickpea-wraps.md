@@ -24,6 +24,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 ripe avocado
     group: Ingredients
     quantity: 1
@@ -109,7 +110,7 @@ nutrition:
     measuredGiPct: 52
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1

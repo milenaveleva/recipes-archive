@@ -120,6 +120,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: kept
   - raw: 1 tbsp rice vinegar
     group: Dipping sauce
     quantity: 1
@@ -182,7 +183,7 @@ nutrition:
     measuredGiPct: 8
   nutriScore:
     grade: A
-    points: -6
+    points: -1
     category: general
     version: "2023"
     coverage: 1

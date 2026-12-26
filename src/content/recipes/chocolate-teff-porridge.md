@@ -27,6 +27,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 Medjool dates, pitted
     quantity: 2
     item: Medjool dates
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 168191
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 96 g teff, dry
     quantity: 96
     unit: g
@@ -44,6 +46,7 @@ ingredients:
     fdcId: 169747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp cocoa powder, unsweetened
     quantity: 2
     unit: tbsp
@@ -54,6 +57,7 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: ½ tsp ground cinnamon
     quantity: 0.5
     unit: tsp
@@ -63,6 +67,7 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: pinch of cayenne pepper
     quantity: 1
     unit: pinch
@@ -72,6 +77,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 120 g plant-based Greek-style yogurt, unsweetened
     quantity: 120
     unit: g

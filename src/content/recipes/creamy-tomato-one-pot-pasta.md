@@ -58,6 +58,7 @@ ingredients:
     fdcId: 9000134
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 6 g basil leaves, fresh, to serve
     quantity: 6
     unit: g
@@ -136,6 +137,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 318
@@ -158,7 +160,7 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: A
-    points: -4
+    points: -2
     category: general
     version: "2023"
     coverage: 1

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 172475
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 g kimchi
     group: Ingredients
     quantity: 200
@@ -42,6 +43,7 @@ ingredients:
     fdcId: 91007034
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 spring onions
     group: Ingredients
     quantity: 2
@@ -69,6 +71,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp sesame oil
     group: Ingredients
     quantity: 1
@@ -89,6 +92,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp chilli flakes
     group: Ingredients
     quantity: 1
@@ -99,6 +103,7 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp honey
     group: Ingredients
     quantity: 1
@@ -109,6 +114,7 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 347
@@ -130,8 +136,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 30
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -184,15 +190,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.871
+    load: 12.138
     ratios:
-      oligos: 10.988
+      oligos: 11.256
       fructose: 1.426
       polyols: 0.338
       lactose: 0
     perServing:
-      fructan_g: 2.032
-      gos_g: 0.266
+      fructan_g: 2.049
+      gos_g: 0.33
       excessFructose_g: 0.214
       lactose_g: 0
       sorbitol_g: 0.055

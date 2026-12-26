@@ -4,29 +4,26 @@
  * block stored in recipe frontmatter and shown by the score medallions.
  *
  * GI/GL is carb-weighted and protein-adjusted, with GL banded on the course's basis
- * (gi.ts, course.ts); Nutri-Score is the general-foods 2023 algorithm computed per 100 g (nutriscore.ts); inflammation scores the dish's
- * pooled cooked composition per 100 kcal (fii.ts + inflammation.ts) plus a bounded
- * aromatic adjustment (aromatics.ts). All figures are estimates.
+ * (gi.ts, course.ts); Nutri-Score is the 2023 algorithm in its general, beverage or fats/oils/
+ * nuts/seeds variant, on the dish's per-100 g composition as eaten (nutriscoreDish.ts,
+ * nutriscore.ts); inflammation scores the dish's pooled cooked composition per 100 kcal
+ * (fii.ts + inflammation.ts) plus a bounded aromatic adjustment (aromatics.ts). All figures
+ * are estimates.
  *
- * Nutri-Score and NRF9.3 both profile the finished dish as one per-100 g
- * composition over the full nutrition-contributing mass (`basisGrams`, the cooked,
- * as-eaten mass of foods carrying a usable energy value) — the single-basis model Nutri-Score
- * applies to a labelled product. A food that omits a field contributes 0 to that
- * field's sum but still counts in the basis, so its concentration is diluted
- * rather than re-based per nutrient. The one exception is NRF's nutrients-to-limit
- * (sat fat, sugar, sodium): those read a seen-mass concentration (over only the
- * mass that reported them) so a food omitting a limit datum imputes the typical
- * amount instead of a 0 that would flatter the score. `nutriScore.coverage` records
- * how much of the basis actually reported the profiling nutrients, or provably holds
- * a negligible amount of them (see `negligibleZero`). Foods flagged
- * excludeFromNutrition (water, stock) are left out entirely; this slightly
- * concentrates brothy recipes versus an as-consumed basis, acceptable for an estimate.
+ * Nutri-Score's basis is the whole dish as eaten, retained water included (nutriscoreDish.ts).
+ * NRF9.3 reads ratios per 100 kcal over the nutrition-contributing mass (`basisGrams`, the
+ * cooked mass of foods carrying a usable energy value), so water never moves it. A food that
+ * omits an encouraged nutrient contributes 0 to that sum; NRF's nutrients-to-limit (sat fat,
+ * sugar, sodium) read a seen-mass concentration (over only the mass that reported them) so a
+ * food omitting a limit datum imputes the typical amount instead of a 0 that would flatter the
+ * score.
  */
-import { availableCarbOf, energyKcalOf, KJ_PER_KCAL } from './nutrition';
+import { availableCarbOf, energyKcalOf } from './nutrition';
 import { round } from './num';
 import { computeGlycemics, CARB_EPSILON_G, type Glycemics, type GiCarbSource } from './gi';
 import { glBasisForCourse } from './course';
-import { computeNutriScore, type NutriResult, type NutriCategory } from './nutriscore';
+import type { NutriCategory, NutriGrade } from './nutriscore';
+import { dishNutriScore, MIN_COVERAGE, negligibleZero, type NutriDishResult, type NutriFood } from './nutriscoreDish';
 import { computeInflammation, type Inflammation } from './inflammation';
 import { freeSugarFraction, type FiiItem, type Prep } from './fii';
 import { aromaticAdjustment } from './aromatics';
@@ -35,9 +32,6 @@ import { computeProcessing, promoteNova, type ProcessingItem, type ProcessingRes
 import type { NutrientVector } from './types';
 import type { FodmapResult } from './fodmap';
 import { addMicronutrients, emptyMicronutrientTotals, micronutrientHighlights } from './micronutrients';
-
-/** Sodium (g) → salt (g) conversion used by Nutri-Score. */
-const SALT_PER_SODIUM = 2.5;
 
 /** GI source citation for the composite estimate (all GI values cite this). */
 export const GI_SOURCE = 'Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)';
@@ -62,8 +56,10 @@ export interface ScoredIngredient {
   gi?: number | null;
   /** Whether that GI is a measured table match (giConfidence high|medium), not an estimate. */
   giMeasured?: boolean;
-  /** Whether the matched food is a fruit/vegetable/legume (Nutri-Score FVL). */
-  fvl?: boolean;
+  /** The matched food's Nutri-Score entry (src/data/nutriscore-foods.json): FVL factor, class. */
+  nutri?: NutriFood | null;
+  /** Whether the line's cooking liquid stays in the dish (`kept`, the default for water) or is poured off. */
+  liquid?: 'kept' | 'drained' | null;
   /**
    * The ingredient's weight as written, before any cooking yield (`grams` is the cooked,
    * as-eaten mass). The aromatic adjustment's culinary doses read it. Defaults to `grams`.
@@ -94,8 +90,8 @@ export type BalanceDetail = BalanceResult & {
 
 export interface ScoreResult {
   glycemic?: Glycemics & { gi_source: string };
-  /** Nutri-Score plus `coverage`: the least-reported share of the profiling basis. */
-  nutriScore?: NutriResult & { coverage?: number };
+  /** Nutri-Score plus `coverage`; no grade (`withheld`) when coverage is under MIN_COVERAGE. */
+  nutriScore?: NutriScoreBlock;
   inflammation?: Inflammation;
   balance?: BalanceDetail;
   processing?: ProcessingResult;
@@ -105,35 +101,33 @@ export interface ScoreResult {
   fodmap?: FodmapResult;
 }
 
+/** The stored Nutri-Score block: the dish result, or a withheld grade on too little data. */
+export type NutriScoreBlock = Omit<NutriDishResult, 'grade' | 'points'> & {
+  grade?: NutriGrade;
+  points?: number;
+  withheld?: boolean;
+};
+
 /**
- * Nutri-Score options for the recipe. Nutri-Score is a per-product model, so the
- * category is a property of the *finished* dish, declared by the author (most
- * recipes are general foods; beverages and fats/oils/nuts/seeds score under their
- * own 2023 sub-algorithms). Defaults to general.
+ * Scoring options for the recipe. The Nutri-Score category and flags are derived from the
+ * course and the ingredients (nutriscoreDish.ts); `nutriCategory` overrides the category.
  */
 export interface ScoreOptions {
+  /** Nutri-Score category override (frontmatter `nutriCategory`); absent = derived. */
   nutriCategory?: NutriCategory;
-  /** Beverages: a non-nutritive sweetener is present. */
-  nnsPresent?: boolean;
-  /** Beverages: the dish is plain water (graded A). */
-  isWater?: boolean;
-  /** General foods: the dish is a cheese (keeps protein past the negative cap). */
-  isCheese?: boolean;
-  /** General foods: the dish is red meat (protein points capped at 2, 2023 rule). */
-  redMeat?: boolean;
-  /** The recipe's course (free text); picks the GL banding basis (course.ts). */
+  /** The recipe's course (free text); picks the GL banding basis and the Nutri-Score category. */
   course?: string | null;
+  /** The recipe's title; picks the Bognár baking loss of a baked dough (nutriscoreDish.ts). */
+  title?: string | null;
 }
 
 /**
- * Per-100g nutrient fields aggregated once and read by both sub-scores: the
- * Nutri-Score basis (energy, sugar, satFat, total fat, salt, protein, fibre) and
- * the NRF9.3 nutrient-balance basis (which also needs raw sodium and the 7
- * encouraged micronutrients). One accumulation, one seen-mass treatment. The
- * array is the single source; `Field` is derived from it so the two can't drift.
+ * Per-100g nutrient fields of the NRF9.3 nutrient-balance basis (energy, protein, fibre, the
+ * limits and the 7 encouraged micronutrients). The array is the single source; `Field` is
+ * derived from it.
  */
 const FIELDS = [
-  'energyKcal', 'sugar', 'freeSugar', 'satFat', 'fat', 'salt', 'protein', 'fiber',
+  'energyKcal', 'sugar', 'freeSugar', 'satFat', 'protein', 'fiber',
   'sodium', 'vitA', 'vitC', 'vitE', 'calcium', 'iron', 'potassium', 'magnesium',
 ] as const;
 type Field = (typeof FIELDS)[number];
@@ -176,8 +170,7 @@ export function computeScores(
   // field is excluded rather than counted as zero).
   const sum = Object.fromEntries(FIELDS.map((f) => [f, 0])) as Record<Field, number>;
   const mass = Object.fromEntries(FIELDS.map((f) => [f, 0])) as Record<Field, number>;
-  let basisGrams = 0; // mass of foods in the Nutri-Score basis (those with energy)
-  let fvlGrams = 0;
+  let basisGrams = 0; // mass of foods in the NRF basis (those with energy)
   const micros = emptyMicronutrientTotals();
   const energyByName = new Map<string, number>(); // dish energy (kcal) per ingredient name
   let addedProtein = 0; // protein not already inside the GI composite → the mixed-meal correction (isAddedProtein)
@@ -216,7 +209,7 @@ export function computeScores(
       addedProtein += n.protein_g! * factor;
     }
 
-    // A food enters the Nutri-Score basis only with a usable energy value;
+    // A food enters the NRF basis only with a usable energy value;
     // without one it cannot be profiled and must not dilute the density.
     const kcal = energyKcalOf(n);
     if (kcal == null) continue;
@@ -226,8 +219,6 @@ export function computeScores(
     // WHO free sugars (fii.ts classification, after blending/juicing) → NRF's sugar to limit.
     addField(sum, mass, 'freeSugar', sugar != null ? sugar * freeSugarFraction(ing.fdcId, ing.prep) : undefined, grams, factor);
     addField(sum, mass, 'satFat', n.satFat_g ?? negligibleZero(n, 'satFat'), grams, factor);
-    addField(sum, mass, 'fat', n.fat_g, grams, factor); // total fat → SFA/total-fat ratio (fats category)
-    addField(sum, mass, 'salt', saltGrams(n.sodium_mg), grams, factor);
     addField(sum, mass, 'protein', n.protein_g, grams, factor);
     addField(sum, mass, 'fiber', n.fiber_g ?? negligibleZero(n, 'fiber'), grams, factor);
     // Raw sodium + the 7 encouraged micronutrients feed the NRF9.3 balance score.
@@ -242,7 +233,6 @@ export function computeScores(
     const name = (ing.item ?? ing.raw ?? '').trim();
     if (name) energyByName.set(name, (energyByName.get(name) ?? 0) + kcal * factor);
     basisGrams += grams;
-    if (ing.fvl) fvlGrams += grams;
   }
 
   const result: ScoreResult = {};
@@ -253,44 +243,35 @@ export function computeScores(
   });
   if (glycemic) result.glycemic = { ...glycemic, gi_source: GI_SOURCE };
 
+  // Nutri-Score: the whole dish as eaten, retained water included (nutriscoreDish.ts).
+  const nutri = dishNutriScore(
+    ingredients.map((ing) => ({
+      grams: ing.grams,
+      rawGrams: ing.rawGrams,
+      excludeFromNutrition: ing.excludeFromNutrition,
+      nutrients: ing.nutrients,
+      nutri: ing.nutri,
+      cooking: ing.cooking,
+      liquid: ing.liquid,
+      raw: ing.raw,
+    })),
+    { course: options.course, title: options.title, nutriCategory: options.nutriCategory },
+  );
+  if (nutri) {
+    if (nutri.coverage >= MIN_COVERAGE) result.nutriScore = nutri;
+    else {
+      const { grade: _g, points: _p, ...rest } = nutri;
+      result.nutriScore = { ...rest, withheld: true };
+    }
+  }
+
   if (basisGrams > 0) {
-    // Single per-100 g basis over the full nutrition-contributing mass: the finished
-    // dish profiled as one composition, the way Nutri-Score profiles a product.
     const per100Basis = (f: Field) => (sum[f] / basisGrams) * 100;
     // Seen-mass concentration: a nutrient over only the mass that reported it — used
     // for NRF's nutrients-to-limit so a missing datum imputes the typical amount.
     const per100Seen = (f: Field) => (mass[f] > 0 ? (sum[f] / mass[f]) * 100 : 0);
     // Share of the basis that reported a nutrient (energy defines the basis → 1).
     const coverageOf = (f: Field) => (basisGrams > 0 ? mass[f] / basisGrams : 0);
-
-    const totalFat = per100Basis('fat');
-    // Saturated fat can't exceed total fat; clamp to guard a data/rounding error, but
-    // only when total fat is actually reported (else an unreported fat would zero it).
-    const satFat = mass['fat'] > 0 ? Math.min(per100Basis('satFat'), totalFat) : per100Basis('satFat');
-
-    const nutri = computeNutriScore(
-      {
-        energyKj: per100Basis('energyKcal') * KJ_PER_KCAL,
-        sugars_g: per100Basis('sugar'),
-        satFat_g: satFat,
-        salt_g: per100Basis('salt'),
-        protein_g: per100Basis('protein'),
-        fiber_g: per100Basis('fiber'),
-        fvlPercent: (fvlGrams / basisGrams) * 100,
-        totalFat_g: totalFat,
-        nnsPresent: options.nnsPresent,
-        isWater: options.isWater,
-        isCheese: options.isCheese,
-        isRedMeat: options.redMeat,
-      },
-      options.nutriCategory ?? 'general',
-    );
-    // Weakest-link data completeness behind the grade (energy is always present).
-    const coverage = Math.min(
-      coverageOf('sugar'), coverageOf('satFat'), coverageOf('salt'),
-      coverageOf('protein'), coverageOf('fiber'),
-    );
-    result.nutriScore = { ...nutri, coverage: round(coverage, 2) };
 
     // NRF9.3 nutrient-balance is a per-100-kcal RATIO (nutrient ÷ energy). Encouraged
     // nutrients use the full basis, so a missing one dilutes (biases the score DOWN,
@@ -345,21 +326,6 @@ export function computeScores(
 }
 
 /**
- * 0 for a field the food omits but a reported parent value caps below the amount EU
- * labelling lets a producer declare as zero (Regulation (EU) 1169/2011 tolerance
- * guidance: < 0.5 g sugars or fibre, < 0.1 g saturates per 100 g) — sugars cannot exceed
- * the available carbohydrate, saturates cannot exceed total fat, and fibre cannot exceed
- * carbohydrate by difference — else undefined (unknown). The food then counts as
- * reporting the field, so the score's sums and its `coverage` agree.
- */
-function negligibleZero(n: NutrientVector, f: 'sugar' | 'satFat' | 'fiber'): number | undefined {
-  const below = (v: number | null | undefined, limit: number) => v != null && Number.isFinite(v) && v >= 0 && v < limit;
-  if (f === 'sugar') return below(availableCarbOf(n), 0.5) ? 0 : undefined;
-  if (f === 'satFat') return below(n.fat_g, 0.1) ? 0 : undefined;
-  return below(n.carbs_g, 0.5) ? 0 : undefined;
-}
-
-/**
  * Accumulate a per-100g nutrient `value` (scaled to an absolute amount by
  * `factor` = grams/100) into its running sum, recording the food's `grams`
  * as reporting mass — but only when the food actually carries the datum, so a
@@ -376,10 +342,4 @@ function addField(
   if (value == null || !Number.isFinite(value)) return;
   sum[field] += value * factor;
   mass[field] += grams;
-}
-
-/** Salt (g/100g) from sodium (mg/100g), or null when sodium is unknown (not zero). */
-function saltGrams(sodium_mg: number | undefined): number | null {
-  if (sodium_mg == null || !Number.isFinite(sodium_mg)) return null;
-  return (sodium_mg / 1000) * SALT_PER_SODIUM;
 }

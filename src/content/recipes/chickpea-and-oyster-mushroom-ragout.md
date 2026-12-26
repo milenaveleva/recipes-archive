@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 100 g oyster mushrooms
     group: Ingredients
     quantity: 100
@@ -53,6 +54,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp extra virgin olive oil
     group: Ingredients
     quantity: 1
@@ -83,6 +85,7 @@ ingredients:
     fdcId: 173941
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp ground cumin
     group: Ingredients
     quantity: 1
@@ -93,6 +96,7 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch black pepper
     group: Ingredients
     quantity: 1
@@ -103,6 +107,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 240 g whole-wheat couscous, dry
     group: To serve
     quantity: 240
@@ -113,6 +118,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 300 ml boiling water
     group: To serve
     quantity: 300
@@ -124,6 +130,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 10 g coriander, fresh
     group: To serve
     quantity: 10
@@ -165,7 +172,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -222,15 +229,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.478
+    load: 13.035
     ratios:
-      oligos: 9.746
+      oligos: 10.303
       fructose: 3.082
       polyols: 2.382
       lactose: 0
     perServing:
-      fructan_g: 1.785
-      gos_g: 0.448
+      fructan_g: 1.925
+      gos_g: 0.475
       excessFructose_g: 0.462
       lactose_g: 0
       sorbitol_g: 0.06

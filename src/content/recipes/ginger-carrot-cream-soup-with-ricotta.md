@@ -26,6 +26,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 70 g potato, peeled
     group: Soup
     quantity: 70
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 80 g onion
     group: Soup
     quantity: 80
@@ -54,6 +56,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 400 ml oat milk, unsweetened
     group: Soup
     quantity: 400
@@ -65,6 +68,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 3.5 tbsp extra virgin olive oil
     group: Soup
     quantity: 3.5
@@ -75,6 +79,7 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 7 tbsp olive oil
     group: Soup
     quantity: 7
@@ -96,6 +101,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 pinch freshly ground black pepper
     group: Soup
     quantity: 1
@@ -106,6 +112,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 25 g ricotta (about 1.5 tbsp)
     group: To serve
     quantity: 25
@@ -157,8 +164,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1

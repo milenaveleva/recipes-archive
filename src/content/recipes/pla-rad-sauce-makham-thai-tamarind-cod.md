@@ -34,6 +34,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tbsp cornstarch
     group: Fish and side
     quantity: 2
@@ -97,6 +98,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 3 shallots
     group: Aromatics and serving
     quantity: 3

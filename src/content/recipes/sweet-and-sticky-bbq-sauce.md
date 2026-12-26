@@ -34,6 +34,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: ½ tsp garlic seasoning
     quantity: 0.5
     unit: tsp

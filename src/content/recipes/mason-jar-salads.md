@@ -75,6 +75,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 60 g carrot, shredded
     group: Salad
     quantity: 60

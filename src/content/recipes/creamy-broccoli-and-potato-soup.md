@@ -42,6 +42,7 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp garlic powder
     quantity: 2
     unit: tsp
@@ -51,6 +52,7 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp onion powder
     quantity: 1
     unit: tbsp
@@ -60,6 +62,7 @@ ingredients:
     fdcId: 171327
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp paprika
     quantity: 1
     unit: tsp
@@ -69,6 +72,7 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 38 ml fresh lemon juice
     quantity: 38
     unit: ml
@@ -78,6 +82,7 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 240 ml water
     quantity: 240
     unit: ml
@@ -88,6 +93,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 360 g broccoli, cut into bite-sized pieces
     quantity: 360
     unit: g

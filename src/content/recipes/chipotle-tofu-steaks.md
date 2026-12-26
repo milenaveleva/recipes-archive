@@ -104,6 +104,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 60 ml lime juice
     group: For the Chipotle marinade
     quantity: 60
@@ -145,7 +146,7 @@ nutrition:
     measuredGiPct: 36
   nutriScore:
     grade: A
-    points: -6
+    points: -1
     category: general
     version: "2023"
     coverage: 0.96

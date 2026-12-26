@@ -25,6 +25,7 @@ ingredients:
     fdcId: 2710828
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 81 g cannellini beans, dry
     group: Ingredients
     quantity: 81
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 head savoy cabbage (about 500 g)
     group: Ingredients
     quantity: 1

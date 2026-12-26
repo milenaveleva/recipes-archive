@@ -163,6 +163,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+    liquid: drained
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper

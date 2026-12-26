@@ -26,6 +26,7 @@ ingredients:
     fdcId: 81001167
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 227 g tempeh, cut into 1 cm pieces
     quantity: 227
     unit: g

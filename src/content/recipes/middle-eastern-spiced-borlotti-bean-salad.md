@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175189
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 2 carrots
     group: Salad base
     quantity: 2
@@ -111,6 +112,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 30 g parsley, fresh
     group: Fresh herbs and cheese
     quantity: 30
@@ -152,7 +154,7 @@ nutrition:
     measuredGiPct: 12
   nutriScore:
     grade: A
-    points: -3
+    points: -1
     category: general
     version: "2023"
     coverage: 1

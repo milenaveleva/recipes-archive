@@ -91,6 +91,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 1 red onion
     group: Salad
     quantity: 1
@@ -151,6 +152,7 @@ ingredients:
     fdcId: 84003239
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 ml hot water, for the couscous
     group: Salad
     quantity: 200
@@ -163,6 +165,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
   - raw: 50 g mixed salad leaves
     group: Salad
     quantity: 50
@@ -235,7 +238,7 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1

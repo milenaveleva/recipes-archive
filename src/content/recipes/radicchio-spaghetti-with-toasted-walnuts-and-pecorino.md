@@ -25,6 +25,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 200 g radicchio
     group: Ingredients
     quantity: 200
@@ -185,18 +186,18 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.233
+    load: 4.79
     ratios:
-      oligos: 3.828
+      oligos: 4.384
       fructose: 0.811
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.74
-      gos_g: 0.098
+      fructan_g: 0.88
+      gos_g: 0.125
       excessFructose_g: 0.122
       lactose_g: 0
       sorbitol_g: 0

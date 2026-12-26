@@ -36,6 +36,7 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 1 bunch fresh dill
     group: Main ingredients
     quantity: 1

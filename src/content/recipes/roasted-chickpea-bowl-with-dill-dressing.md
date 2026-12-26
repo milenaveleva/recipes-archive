@@ -27,6 +27,7 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 82 g chickpeas, dry
     quantity: 82
     unit: g

@@ -26,6 +26,7 @@ ingredients:
     fdcId: 174290
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 g cornstarch
     group: For the tofu balls and soup
     quantity: 30
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 pak choi
     group: For the tofu balls and soup
     quantity: 2
@@ -43,6 +45,7 @@ ingredients:
     fdcId: 2685572
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 150 g shiitake mushrooms
     group: For the tofu balls and soup
     quantity: 150
@@ -52,6 +55,7 @@ ingredients:
     fdcId: 91007034
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 carrot
     group: For the tofu balls and soup
     quantity: 1
@@ -60,6 +64,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1000 ml vegetable broth
     group: For the tofu balls and soup
     quantity: 1000
@@ -70,6 +75,7 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 20 g ginger
     group: Flavourings and spices
     quantity: 20
@@ -79,6 +85,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 cloves garlic
     group: Flavourings and spices
     quantity: 2
@@ -88,6 +95,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 30 ml low-sodium soy sauce
     group: Flavourings and spices
     quantity: 30
@@ -98,6 +106,7 @@ ingredients:
     fdcId: 172473
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 15 ml sesame oil
     group: Flavourings and spices
     quantity: 15
@@ -108,6 +117,7 @@ ingredients:
     fdcId: 171016
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 2 spring onions
     group: For serving
     quantity: 2
@@ -146,8 +156,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 7
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -204,15 +214,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.132
+    load: 6.236
     ratios:
-      oligos: 5.913
+      oligos: 6.018
       fructose: 0.117
       polyols: 0.32
       lactose: 0
     perServing:
-      fructan_g: 1.1
-      gos_g: 0.15
+      fructan_g: 1.106
+      gos_g: 0.175
       excessFructose_g: 0.018
       lactose_g: 0
       sorbitol_g: 0.038

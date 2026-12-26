@@ -67,6 +67,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 80 g hemp hearts
     quantity: 80
     unit: g

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 15 g fresh ginger, grated
     quantity: 15
     unit: g
@@ -84,7 +85,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: beverage
     version: "2023"
     coverage: 1

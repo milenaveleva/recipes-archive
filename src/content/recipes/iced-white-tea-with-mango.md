@@ -23,6 +23,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
+    liquid: kept
   - raw: 960 ml white tea, brewed and chilled
     quantity: 960
     unit: ml

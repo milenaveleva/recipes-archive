@@ -25,6 +25,7 @@ ingredients:
     fdcId: 84006136
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 2 tsp chia seeds
     group: Main ingredients
     quantity: 2
@@ -35,6 +36,7 @@ ingredients:
     fdcId: 84008209
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 1 tsp vanilla extract
     group: Main ingredients
     quantity: 1
@@ -45,6 +47,7 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 200 ml oat milk, unsweetened
     group: Main ingredients
     quantity: 200
@@ -56,6 +59,7 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 100 g banana
     group: Main ingredients
     quantity: 100
@@ -86,6 +90,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 335

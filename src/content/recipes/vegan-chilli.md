@@ -92,6 +92,7 @@ ingredients:
     fdcId: 171319
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp dried oregano
     quantity: 1
     unit: tbsp
@@ -101,6 +102,7 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 tbsp tomato purée
     quantity: 1
     unit: tbsp
@@ -110,6 +112,7 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
   - raw: 1 red pepper, chopped
     quantity: 1
     item: red pepper
@@ -118,6 +121,7 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 800 g canned chopped tomatoes
     quantity: 800
     unit: g
@@ -126,6 +130,7 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 110 g black beans, dry
     quantity: 110
     unit: g
@@ -135,6 +140,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 145 g kidney beans, dry
     quantity: 145
     unit: g
@@ -144,6 +150,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 200 ml water
     quantity: 200
     unit: ml
@@ -154,6 +161,7 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 554
@@ -176,7 +184,7 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1

@@ -34,6 +34,7 @@ ingredients:
     fdcId: 88782600
     matchConfidence: high
     cooking: boiled
+    liquid: kept
   - raw: 960 ml water
     quantity: 960
     unit: ml
@@ -43,6 +44,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
+    liquid: kept
 nutrition:
   perServing:
     energyKcal: 4
@@ -56,11 +58,10 @@ nutrition:
     sodium_mg: 10
     availableCarb_g: 0
   nutriScore:
-    grade: A
-    points: 0
+    withheld: true
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory

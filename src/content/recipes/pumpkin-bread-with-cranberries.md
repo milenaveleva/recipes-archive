@@ -43,6 +43,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 1 tsp alcohol-free vanilla extract
     quantity: 1
     unit: tsp
@@ -128,7 +129,7 @@ nutrition:
     measuredGiPct: 70
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
     coverage: 1

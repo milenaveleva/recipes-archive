@@ -86,6 +86,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
+    liquid: kept
   - raw: 2 tsp apple cider vinegar
     group: Pizza Dough
     quantity: 2
@@ -157,7 +158,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1

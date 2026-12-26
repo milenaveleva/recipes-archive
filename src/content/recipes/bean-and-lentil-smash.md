@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175199
     matchConfidence: high
     cooking: boiled
+    liquid: drained
   - raw: 66 g brown lentils, dry
     quantity: 66
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    liquid: drained
   - raw: 30 g Greek yogurt, unsweetened
     quantity: 30
     unit: g
