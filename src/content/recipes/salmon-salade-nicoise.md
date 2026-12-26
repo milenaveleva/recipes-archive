@@ -1,0 +1,276 @@
+---
+title: Salmon Salade Niçoise
+description: A platter of roasted salmon over frisée with small potatoes, green beans, soft-boiled eggs, watermelon radish, tomatoes and olives, finished with crisp fried capers and an anchovy lemon dressing.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2021/08/Low-FODMAP-Salmon-Salade-Nicoise-on-oval-turquoise-platter.jpg
+imageAlt: Salmon Salade Niçoise
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-salmon-salade-nicoise/
+  kcalPerServing: 264
+servings: 8
+prepTime: PT30M
+cookTime: PT20M
+totalTime: PT50M
+cuisine: French
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 225 g small waxy potatoes
+    quantity: 225
+    unit: g
+    item: small waxy potatoes
+    grams: 225
+    fdcId: 170026
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 115 g thin green beans, trimmed
+    quantity: 115
+    unit: g
+    item: thin green beans
+    note: trimmed
+    grams: 115
+    fdcId: 169961
+    matchConfidence: high
+    cooking: boiled
+  - raw: 6 eggs, at room temperature
+    quantity: 6
+    item: eggs
+    note: at room temperature
+    grams: 300
+    fdcId: 171287
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 32 g capers, drained and patted dry
+    quantity: 32
+    unit: g
+    item: capers
+    note: drained and patted dry
+    grams: 32
+    fdcId: 172238
+    matchConfidence: high
+    cooking: fried
+  - raw: 455 g salmon fillet, skin on
+    quantity: 455
+    unit: g
+    item: salmon fillet
+    note: skin on
+    grams: 455
+    fdcId: 175167
+    matchConfidence: medium
+    cooking: baked
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 4 anchovy fillets in oil
+    quantity: 4
+    item: anchovy fillets in oil
+    grams: 16
+    fdcId: 174183
+    matchConfidence: medium
+    cooking: raw
+  - raw: 5 tbsp extra-virgin olive oil
+    group: Lemon Dressing
+    quantity: 5
+    unit: tbsp
+    item: extra-virgin olive oil
+    grams: 67.5
+    milliliters: 73.934
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 40 ml lemon juice
+    group: Lemon Dressing
+    quantity: 40
+    unit: ml
+    item: lemon juice
+    grams: 41.3
+    milliliters: 40
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2/3 tsp wholegrain mustard
+    group: Lemon Dressing
+    quantity: 0.667
+    unit: tsp
+    item: wholegrain mustard
+    grams: 3.3
+    milliliters: 3.28758964
+    fdcId: 83170365
+    matchConfidence: high
+    cooking: raw
+  - raw: 500 g frisée, torn
+    quantity: 500
+    unit: g
+    item: frisée
+    note: torn
+    grams: 500
+    fdcId: 168412
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 60 g watermelon radish, thinly sliced
+    quantity: 60
+    unit: g
+    item: watermelon radish
+    note: thinly sliced
+    grams: 60
+    fdcId: 169276
+    matchConfidence: medium
+    cooking: raw
+  - raw: 8 cherry tomatoes, whole or halved
+    quantity: 8
+    item: cherry tomatoes
+    note: whole or halved
+    grams: 120
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g Niçoise olives, pitted
+    quantity: 30
+    unit: g
+    item: Niçoise olives
+    note: pitted
+    grams: 30
+    fdcId: 95497299
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 331
+    energyKj: 1384
+    protein_g: 18.9
+    fat_g: 24.1
+    satFat_g: 4.7
+    carbs_g: 10.1
+    fiber_g: 3.6
+    sugar_g: 1.8
+    sodium_mg: 360
+    availableCarb_g: 6.5
+  glycemic:
+    gi: 40
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 67
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 5
+    band: moderate
+    nrf: 37
+    nr: 48.9
+    lim: 12
+    penalties:
+      satFat: 7.2
+      freeSugar: 0.1
+      sodium: 4.7
+    coverage: 1
+    energySources:
+      - name: "salmon fillet"
+        pct: 36
+      - name: "extra-virgin olive oil"
+        pct: 23
+      - name: "eggs"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 133
+    vitB12: 78
+    selenium: 49
+    niacin: 38
+    pantothenicAcid: 38
+    folate: 32
+    vitB6: 31
+    vitD: 29
+    vitE: 29
+    choline: 28
+    riboflavin: 27
+    vitC: 21
+    phosphorus: 21
+    copper: 21
+    vitA: 18
+    thiamin: 18
+    manganese: 17
+    potassium: 14
+    zinc: 13
+    iron: 12
+    magnesium: 11
+  processing:
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 1.193
+    ratios:
+      oligos: 0.603
+      fructose: 0.755
+      polyols: 0.137
+      lactose: 0
+    perServing:
+      fructan_g: 0.07
+      gos_g: 0.051
+      excessFructose_g: 0.113
+      lactose_g: 0
+      sorbitol_g: 0.033
+      mannitol_g: 0.022
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Cover the potatoes generously with cold water in a medium pan, bring to the boil and keep at a brisk simmer for about 15 minutes, until a knife slips in. Lift them out with a slotted spoon onto a tray.
+2. Bring the same water back to the boil and cook the beans for about 2 minutes, until crisp-tender. Scoop them into iced water, chill, then drain and pat dry.
+3. Boil the water once more, lower in the eggs and cook for 8 minutes. Move them to iced water until cold, then peel.
+4. Heat the oil in a small pan over medium-high heat, add the capers and fry, swirling the pan, until they open up and crisp; don't let them darken too far. Lift them onto kitchen paper and keep the oil.
+5. Heat the oven to 220°C (425°F). Lay the salmon skin side down on a baking sheet, brush with the caper oil and grind over pepper. Roast for 10 to 12 minutes, until still slightly translucent in the middle, then let it cool to room temperature.
+6. For the dressing, shake the oil, lemon juice and mustard together in a jar. Mash the anchovies with a fork in a small bowl and whisk in the dressing; add pepper to taste.
+7. Toss the frisée with a little of the dressing and spread it over a platter. Break the salmon into large flakes, leaving the skin behind, and lay them on the leaves. Halve the potatoes and eggs and arrange them around the salmon with the beans and radish slices. Scatter over the tomatoes, olives and fried capers, drizzle with more dressing and serve at once.

@@ -48,7 +48,7 @@ ingredients:
     item: spring onion greens
     note: chopped
     grams: 32
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp cilantro, fresh, chopped
@@ -116,12 +116,12 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 70
-    energyKj: 293
-    protein_g: 1.5
-    fat_g: 3.8
+    energyKj: 292
+    protein_g: 1.4
+    fat_g: 3.9
     satFat_g: 0.6
     carbs_g: 8.3
-    fiber_g: 1.9
+    fiber_g: 1.8
     sugar_g: 5.4
     sodium_mg: 54
     availableCarb_g: 6.4
@@ -132,7 +132,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: -4
@@ -147,45 +147,46 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 94.6
-    nr: 102.2
-    lim: 7.6
+    nrf: 94.4
+    nr: 102.1
+    lim: 7.7
     penalties:
-      satFat: 4.3
+      satFat: 4.4
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "salad dressing"
         pct: 51
       - name: "navel oranges"
-        pct: 23
+        pct: 24
       - name: "red cabbage"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 37
-    vitK: 22
+    vitK: 21
+    vitA: 10
   processing:
     minimallyProcessedPct: 97.6
     ultraProcessedPct: 2.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.65
+    load: 1.194
     ratios:
-      oligos: 1.267
-      fructose: 0.498
+      oligos: 0.763
+      fructose: 0.595
       polyols: 0.164
       lactose: 0.105
     perServing:
-      fructan_g: 0.237
-      gos_g: 0.019
-      excessFructose_g: 0.075
+      fructan_g: 0.135
+      gos_g: 0.021
+      excessFructose_g: 0.089
       lactose_g: 0.105
       sorbitol_g: 0.018
       mannitol_g: 0.015

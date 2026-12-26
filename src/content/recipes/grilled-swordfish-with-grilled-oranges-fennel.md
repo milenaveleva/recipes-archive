@@ -89,7 +89,7 @@ ingredients:
     unit: g
     item: spring onion greens
     grams: 20
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: grilled
   - raw: 2 medium navel oranges
@@ -113,13 +113,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 232
-    energyKj: 971
-    protein_g: 28.3
+    energyKj: 970
+    protein_g: 28.2
     fat_g: 10
     satFat_g: 1.9
-    carbs_g: 9
+    carbs_g: 8.9
     fiber_g: 2.7
-    sugar_g: 5.8
+    sugar_g: 5.9
     sodium_mg: 196
     availableCarb_g: 6.3
   glycemic:
@@ -162,7 +162,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 43
+    vitK: 42
     vitC: 34
     potassium: 18
     magnesium: 14
@@ -172,19 +172,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.505
+    load: 1.224
     ratios:
-      oligos: 1.104
-      fructose: 0.68
+      oligos: 0.684
+      fructose: 0.761
       polyols: 0.122
       lactose: 0
     perServing:
-      fructan_g: 0.193
-      gos_g: 0.027
-      excessFructose_g: 0.102
+      fructan_g: 0.108
+      gos_g: 0.029
+      excessFructose_g: 0.114
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.024

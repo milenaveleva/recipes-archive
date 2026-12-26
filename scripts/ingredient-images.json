@@ -392,9 +392,6 @@
   "9000114": {
     "file": "File:Musun (Korean radish sprout).jpg"
   },
-  "9000115": {
-    "file": "File:Sumac.jpg"
-  },
   "9000116": {
     "file": "File:Pentadecylic or pentadecanoic acid powder in weighboat.jpg"
   },
@@ -611,9 +608,6 @@
   "87006616": {
     "file": "File:Mesclun mix.png"
   },
-  "88454512": {
-    "file": "File:Fermented hot sauce.jpg"
-  },
   "88565961": {
     "file": "File:Lee Kum Kee Black Bean Garlic Sauce (cropped).jpg"
   },
@@ -742,5 +736,95 @@
   },
   "item:yogurt starter culture": {
     "query": "yogurt"
+  },
+  "88782600": {
+    "file": "File:Katsuobushi.jpg"
+  },
+  "94116585": {
+    "file": "File:Huile de noisette.jpg"
+  },
+  "83110905": {
+    "file": "File:Polenta.jpg"
+  },
+  "84009514": {
+    "file": "File:Peeled water chestnuts.jpg"
+  },
+  "169210": {
+    "file": "File:Boldhamii Shoots Sliced.PNG"
+  },
+  "95497299": {
+    "file": "File:Fresh green olives and black olives served at a food display.jpg"
+  },
+  "169396": {
+    "file": "File:Capsicum annuum (Guajillo) - dried.jpg"
+  },
+  "83110803": {
+    "file": "File:McVitie's digestive biscuit - 01.jpg"
+  },
+  "172023": {
+    "file": "File:Ragi millet flour.jpg"
+  },
+  "170848": {
+    "file": "File:Parmigiano Reggiano, Italien, Europäische Union.jpg"
+  },
+  "174527": {
+    "file": "File:Fermented hot sauce.jpg"
+  },
+  "item:ground sumac": {
+    "file": "File:Sumac.jpg"
+  },
+  "9000115": {
+    "file": "File:ZaatarbyGassan.jpg"
+  },
+  "item:asafoetida": {
+    "file": "File:Assa foetida1.JPG"
+  },
+  "91001875": {
+    "file": "File:Thorntonstoffee.jpg"
+  },
+  "86001659": {
+    "file": "File:Salmon fillet.JPG"
+  },
+  "85014141": {
+    "file": "File:General Mills Cocoa Puffs – Naturally Flavored Frosted Corn Puffs, with milk.jpg"
+  },
+  "84009115": {
+    "file": "File:Black tea.jpg"
+  },
+  "168561": {
+    "file": "File:Canned sweet pickle relish.jpg"
+  },
+  "94893889": {
+    "file": "File:Dried pineapple.JPG"
+  },
+  "84006708": {
+    "file": "File:Candied pineapple rings.jpg"
+  },
+  "81017045": {
+    "file": "File:Miso 003.jpg"
+  },
+  "95723239": {
+    "file": "File:Cardamom Pods (4157454523).jpg"
+  },
+  "94207008": {
+    "file": "File:Pickle-lifter-maille.jpg"
+  },
+  "item:green food colouring": {
+    "file": "File:Groen koncentrerad.jpg"
+  },
+  "174196": {
+    "file": "File:Flatfish 2011.jpg"
+  },
+  "94422100": {
+    "file": "File:Dried papaya.jpg"
+  },
+  "item:thin liquorice laces": {
+    "file": "File:Rainbow licorice candy.jpg"
+  },
+  "81008006": {
+    "file": "File:Dried Black Fungus.jpg"
+  },
+  "82011041": {
+    "file": "File:Granulated chicken bouillon 1.jpg"
   }
 }

@@ -102,7 +102,7 @@ ingredients:
     item: spring onion greens
     note: finely chopped
     grams: 32
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: zest of 1 lime
@@ -140,14 +140,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 207
-    energyKj: 864
+    energyKcal: 206
+    energyKj: 863
     protein_g: 4.3
     fat_g: 9.3
     satFat_g: 3.7
-    carbs_g: 28.3
+    carbs_g: 28.2
     fiber_g: 2.8
-    sugar_g: 2.4
+    sugar_g: 2.5
     sodium_mg: 180
     availableCarb_g: 25.4
   glycemic:
@@ -172,11 +172,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27
-    nr: 39.7
+    nrf: 26.9
+    nr: 39.6
     lim: 12.7
     penalties:
-      satFat: 8.8
+      satFat: 8.9
       freeSugar: 0
       sodium: 3.8
     coverage: 1
@@ -193,11 +193,11 @@ nutrition:
     manganese: 38
     copper: 25
     vitC: 20
-    vitK: 16
     niacin: 16
+    vitK: 14
     magnesium: 14
-    vitE: 12
     selenium: 12
+    vitE: 11
     thiamin: 10
     phosphorus: 10
   processing:
@@ -206,19 +206,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.444
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.988
     ratios:
-      oligos: 1.27
-      fructose: 0.334
+      oligos: 0.766
+      fructose: 0.431
       polyols: 0.013
       lactose: 0
     perServing:
-      fructan_g: 0.246
-      gos_g: 0.035
-      excessFructose_g: 0.05
+      fructan_g: 0.144
+      gos_g: 0.037
+      excessFructose_g: 0.065
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0

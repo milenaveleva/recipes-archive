@@ -80,7 +80,7 @@ ingredients:
     unit: g
     item: parmesan cheese
     grams: 30
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp olive oil
@@ -103,15 +103,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 452
-    energyKj: 1891
-    protein_g: 14.8
-    fat_g: 13.1
-    satFat_g: 4.6
+    energyKcal: 450
+    energyKj: 1884
+    protein_g: 14.7
+    fat_g: 12.9
+    satFat_g: 4.4
     carbs_g: 73.8
     fiber_g: 7.4
-    sugar_g: 9.1
-    sodium_mg: 596
+    sugar_g: 9
+    sodium_mg: 557
     availableCarb_g: 66.4
   glycemic:
     gi: 56
@@ -135,13 +135,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.6
+    nrf: 62.2
     nr: 72.5
-    lim: 10.8
+    lim: 10.3
     penalties:
-      satFat: 5
+      satFat: 4.9
       freeSugar: 0
-      sodium: 5.7
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "gnocchi"
@@ -153,13 +153,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 121
+    vitA: 120
     vitC: 45
     vitE: 30
     manganese: 27
     vitB6: 26
     magnesium: 24
-    copper: 23
+    copper: 22
     calcium: 20
     potassium: 20
     thiamin: 18
@@ -169,9 +169,9 @@ nutrition:
     folate: 13
     iron: 12
     riboflavin: 11
-    zinc: 11
+    zinc: 10
   processing:
-    minimallyProcessedPct: 29.6
+    minimallyProcessedPct: 29.7
     ultraProcessedPct: 5.9
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -179,17 +179,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.95
+    load: 20.948
     ratios:
       oligos: 14.426
       fructose: 0.162
       polyols: 12.875
-      lactose: 0.011
+      lactose: 0.008
     perServing:
       fructan_g: 2.755
       gos_g: 0.13
       excessFructose_g: 0.024
-      lactose_g: 0.011
+      lactose_g: 0.008
       sorbitol_g: 0
       mannitol_g: 2.575
     method: FODMAP v1 (Varney 2017 cut-offs)

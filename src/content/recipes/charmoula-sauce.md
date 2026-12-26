@@ -38,7 +38,7 @@ ingredients:
     item: spring onion greens
     note: chopped
     grams: 16
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp red wine vinegar
@@ -109,7 +109,7 @@ nutrition:
     protein_g: 0.1
     fat_g: 13.6
     satFat_g: 1.9
-    carbs_g: 0.5
+    carbs_g: 0.4
     fiber_g: 0.2
     sugar_g: 0.1
     sodium_mg: 3
@@ -136,8 +136,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11
-    nr: 18.8
+    nrf: 10.9
+    nr: 18.7
     lim: 7.8
     penalties:
       satFat: 7.7
@@ -161,16 +161,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.345
+    load: 0.193
     ratios:
-      oligos: 0.334
-      fructose: 0.021
+      oligos: 0.166
+      fructose: 0.054
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.065
+      fructan_g: 0.031
       gos_g: 0.002
-      excessFructose_g: 0.003
+      excessFructose_g: 0.008
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

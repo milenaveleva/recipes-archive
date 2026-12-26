@@ -49,7 +49,7 @@ ingredients:
     note: finely chopped
     grams: 18
     milliliters: 44.3604
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp cilantro, fresh, chopped
@@ -84,13 +84,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 32
-    energyKj: 135
-    protein_g: 0.3
+    energyKj: 134
+    protein_g: 0.2
     fat_g: 1.8
     satFat_g: 0.2
     carbs_g: 4.3
     fiber_g: 0.7
-    sugar_g: 3
+    sugar_g: 3.1
     sodium_mg: 1
     availableCarb_g: 3.6
   glycemic:
@@ -108,15 +108,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 87.3
-    nr: 91.4
-    lim: 4
+    nrf: 87.2
+    nr: 91.3
+    lim: 4.1
     penalties:
       satFat: 3.7
       freeSugar: 0.3
@@ -124,7 +124,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 46
+        pct: 47
       - name: "fresh pineapple"
         pct: 29
       - name: "green kiwis"
@@ -139,19 +139,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 1.175
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.117
     ratios:
-      oligos: 0.376
-      fructose: 0.987
+      oligos: 0.187
+      fructose: 1.023
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.074
+      fructan_g: 0.035
       gos_g: 0.002
-      excessFructose_g: 0.148
+      excessFructose_g: 0.153
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

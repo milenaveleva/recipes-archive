@@ -41,7 +41,7 @@ ingredients:
     item: smoked parenyica cheese
     note: finely grated
     grams: 150
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: baked
   - raw: 60 g whole-wheat flour
@@ -132,18 +132,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 726
-    energyKj: 3036
-    protein_g: 34.4
-    fat_g: 31.7
-    satFat_g: 10.4
+    energyKcal: 717
+    energyKj: 3000
+    protein_g: 33.7
+    fat_g: 30.9
+    satFat_g: 9.4
     carbs_g: 76.6
     fiber_g: 10.4
-    sugar_g: 4.9
-    sodium_mg: 916
-    availableCarb_g: 66.3
+    sugar_g: 4.6
+    sodium_mg: 721
+    availableCarb_g: 66.2
   glycemic:
-    gi: 70
+    gi: 71
     gl: 47
     giBand: high
     glBand: high
@@ -152,7 +152,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -164,13 +164,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.5
-    nr: 47.5
-    lim: 13.1
+    nrf: 36
+    nr: 47.3
+    lim: 11.4
     penalties:
-      satFat: 7.2
+      satFat: 6.6
       freeSugar: 0.4
-      sodium: 5.5
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -184,45 +184,45 @@ nutrition:
   micronutrients:
     manganese: 89
     vitK: 87
-    selenium: 66
-    copper: 62
+    selenium: 65
+    copper: 61
     vitB6: 56
     vitC: 55
-    phosphorus: 53
-    calcium: 47
+    phosphorus: 52
+    calcium: 45
     riboflavin: 35
-    magnesium: 35
-    zinc: 35
     thiamin: 34
+    magnesium: 34
+    zinc: 34
     niacin: 33
-    pantothenicAcid: 31
+    pantothenicAcid: 30
     iron: 29
     potassium: 28
     vitE: 26
     choline: 25
-    vitB12: 23
     folate: 22
-    vitA: 19
+    vitB12: 21
+    vitA: 18
   processing:
-    minimallyProcessedPct: 60
-    ultraProcessedPct: 18.6
+    minimallyProcessedPct: 60.7
+    ultraProcessedPct: 18.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.453
+    load: 3.446
     ratios:
       oligos: 3.346
       fructose: 0.024
       polyols: 0
-      lactose: 0.191
+      lactose: 0.176
     perServing:
       fructan_g: 0.538
       gos_g: 0.331
       excessFructose_g: 0.004
-      lactose_g: 0.191
+      lactose_g: 0.176
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

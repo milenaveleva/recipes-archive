@@ -56,7 +56,7 @@ ingredients:
     item: spring onion greens
     note: chopped
     grams: 32
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 1/2 jalapeño, seeded and minced
@@ -79,17 +79,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 20
-    energyKj: 85
+    energyKj: 84
     protein_g: 0.5
     fat_g: 0.6
     satFat_g: 0.1
-    carbs_g: 3.8
+    carbs_g: 3.7
     fiber_g: 1.1
-    sugar_g: 1.6
+    sugar_g: 1.7
     sodium_mg: 2
     availableCarb_g: 2.6
   glycemic:
-    gi: 43
+    gi: 44
     gl: 1
     giBand: low
     glBand: low
@@ -103,17 +103,17 @@ nutrition:
     version: "2023"
     coverage: 0.4
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 89.3
-    nr: 92.1
+    nrf: 89.1
+    nr: 91.9
     lim: 2.8
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0.3
       sodium: 0.5
     coverage: 0.4
@@ -132,19 +132,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.265
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 1.176
     ratios:
-      oligos: 0.851
-      fructose: 0.63
+      oligos: 0.599
+      fructose: 0.678
       polyols: 0.199
       lactose: 0
     perServing:
-      fructan_g: 0.168
-      gos_g: 0.002
-      excessFructose_g: 0.094
+      fructan_g: 0.117
+      gos_g: 0.003
+      excessFructose_g: 0.102
       lactose_g: 0
       sorbitol_g: 0.056
       mannitol_g: 0.023

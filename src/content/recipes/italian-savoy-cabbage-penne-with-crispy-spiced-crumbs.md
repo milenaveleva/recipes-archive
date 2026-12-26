@@ -95,21 +95,21 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 539
-    energyKj: 2255
-    protein_g: 20.9
-    fat_g: 20.1
-    satFat_g: 4.5
-    carbs_g: 75.8
+    energyKcal: 536
+    energyKj: 2243
+    protein_g: 20.7
+    fat_g: 19.8
+    satFat_g: 4.2
+    carbs_g: 75.7
     fiber_g: 12.5
-    sugar_g: 6
-    sodium_mg: 337
-    availableCarb_g: 63.1
+    sugar_g: 5.9
+    sodium_mg: 272
+    availableCarb_g: 63
   glycemic:
     gi: 50
     gl: 32
@@ -120,7 +120,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -132,21 +132,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.7
-    nr: 43.9
-    lim: 7.2
+    nrf: 37.4
+    nr: 43.8
+    lim: 6.4
     penalties:
-      satFat: 4.2
+      satFat: 3.9
       freeSugar: 0.3
-      sodium: 2.7
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 52
+        pct: 53
       - name: "extra virgin olive oil"
         pct: 22
-      - name: "Parmesan cheese"
-        pct: 10
+      - name: "whole-wheat breadcrumbs"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -157,19 +157,19 @@ nutrition:
     vitC: 37
     niacin: 36
     magnesium: 34
-    phosphorus: 34
     folate: 33
-    zinc: 32
+    phosphorus: 33
     thiamin: 31
+    zinc: 31
     vitB6: 29
     pantothenicAcid: 21
     vitE: 20
-    calcium: 20
     riboflavin: 19
+    calcium: 19
     iron: 19
     potassium: 10
   processing:
-    minimallyProcessedPct: 81.4
+    minimallyProcessedPct: 81.9
     ultraProcessedPct: 9
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -177,17 +177,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.145
+    load: 4.143
     ratios:
       oligos: 3.545
       fructose: 0.369
       polyols: 0.813
-      lactose: 0.019
+      lactose: 0.014
     perServing:
       fructan_g: 0.72
       gos_g: 0.074
       excessFructose_g: 0.055
-      lactose_g: 0.019
+      lactose_g: 0.014
       sorbitol_g: 0.163
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

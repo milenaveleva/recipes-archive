@@ -94,7 +94,7 @@ ingredients:
     item: spring onion greens
     note: thinly sliced
     grams: 17
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: boiled
   - raw: 56 g smooth peanut butter
@@ -135,15 +135,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 153
-    energyKj: 641
+    energyKj: 640
     protein_g: 3.7
     fat_g: 12.2
     satFat_g: 3.1
     carbs_g: 9.3
-    fiber_g: 2.6
+    fiber_g: 2.5
     sugar_g: 4.6
     sodium_mg: 258
-    availableCarb_g: 6.8
+    availableCarb_g: 6.7
   glycemic:
     gi: 38
     gl: 3
@@ -166,9 +166,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27
+    nrf: 26.9
     nr: 46.8
-    lim: 19.8
+    lim: 19.9
     penalties:
       satFat: 10.1
       freeSugar: 2.4
@@ -188,28 +188,27 @@ nutrition:
     manganese: 20
     vitE: 17
     niacin: 12
-    vitK: 11
-    iron: 10
+    vitK: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 73.3
+    minimallyProcessedPct: 73.2
     ultraProcessedPct: 19.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.853
+    load: 1.53
     ratios:
-      oligos: 1.622
-      fructose: 0.429
+      oligos: 1.265
+      fructose: 0.497
       polyols: 0.034
       lactose: 0
     perServing:
-      fructan_g: 0.325
-      gos_g: 0.017
-      excessFructose_g: 0.064
+      fructan_g: 0.252
+      gos_g: 0.018
+      excessFructose_g: 0.075
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0

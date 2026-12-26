@@ -108,20 +108,20 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 40
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 658
-    energyKj: 2752
-    protein_g: 26.4
-    fat_g: 36
-    satFat_g: 10.6
+    energyKcal: 655
+    energyKj: 2742
+    protein_g: 26.2
+    fat_g: 35.8
+    satFat_g: 10.3
     carbs_g: 63.3
     fiber_g: 9.1
-    sugar_g: 3.4
-    sodium_mg: 478
+    sugar_g: 3.3
+    sodium_mg: 426
     availableCarb_g: 54.2
   glycemic:
     gi: 48
@@ -132,8 +132,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -145,13 +145,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.5
-    nr: 38.7
-    lim: 11.2
+    nrf: 27.9
+    nr: 38.6
+    lim: 10.7
     penalties:
-      satFat: 8
+      satFat: 7.9
       freeSugar: 0
-      sodium: 3.2
+      sodium: 2.8
     coverage: 0.89
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -175,16 +175,16 @@ nutrition:
     folate: 32
     vitE: 29
     riboflavin: 29
-    calcium: 27
     thiamin: 26
+    calcium: 26
     vitB6: 23
     pantothenicAcid: 21
     iron: 21
-    vitB12: 12
+    vitB12: 11
     vitC: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 66.9
+    minimallyProcessedPct: 67.1
     ultraProcessedPct: 8.7
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -192,17 +192,17 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.274
+    load: 3.272
     ratios:
       oligos: 3.044
       fructose: 0.444
       polyols: 0
-      lactose: 0.015
+      lactose: 0.011
     perServing:
       fructan_g: 0.509
       gos_g: 0.176
       excessFructose_g: 0.067
-      lactose_g: 0.015
+      lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

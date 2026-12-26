@@ -87,8 +87,6 @@ ingredients:
     item: sumac
     grams: 0.2
     milliliters: 0.3080575
-    fdcId: 9000115
-    matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
   - raw: 2 tbsp hulled hemp seeds

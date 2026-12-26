@@ -40,7 +40,7 @@ ingredients:
     note: finely minced
     grams: 6
     milliliters: 14.7868
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 1 tsp minced jalapeño
@@ -75,7 +75,7 @@ nutrition:
     protein_g: 0.3
     fat_g: 2.2
     satFat_g: 0.3
-    carbs_g: 1.4
+    carbs_g: 1.3
     fiber_g: 0.9
     sugar_g: 0
     sodium_mg: 1
@@ -101,8 +101,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.9
-    nr: 42.9
+    nrf: 35.8
+    nr: 42.8
     lim: 7
     penalties:
       satFat: 6.6
@@ -111,7 +111,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "ripe Hass avocados"
-        pct: 97
+        pct: 98
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -123,16 +123,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.098
+    load: 0.052
     ratios:
-      oligos: 0.095
-      fructose: 0.005
+      oligos: 0.048
+      fructose: 0.008
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.019
+      fructan_g: 0.009
       gos_g: 0.001
-      excessFructose_g: 0.002
+      excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

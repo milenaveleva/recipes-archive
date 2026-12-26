@@ -1,0 +1,220 @@
+---
+title: Snickerdoodles
+description: Classic soft-centred snickerdoodles with crackly tops and crisp edges, tangy from cream of tartar and rolled in a generous cinnamon-sugar coat.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/02/Closeup-of-Low-FODMAP-Snickerdoodles-on-white-plate-with-cup-of-coffee-alongside.jpg
+imageAlt: Snickerdoodles
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-snickerdoodles/
+  kcalPerServing: 273
+servings: 15
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 339 g brown rice flour
+    group: Snickerdoodles
+    quantity: 339
+    unit: g
+    item: brown rice flour
+    grams: 339
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp cream of tartar
+    group: Snickerdoodles
+    quantity: 2
+    unit: tsp
+    item: cream of tartar
+    grams: 6
+    milliliters: 9.85784
+    fdcId: 175041
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp baking soda
+    group: Snickerdoodles
+    quantity: 1
+    unit: tsp
+    item: baking soda
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 12 1/2 tbsp olive oil
+    group: Snickerdoodles
+    quantity: 12.5
+    unit: tbsp
+    item: olive oil
+    grams: 168.7
+    milliliters: 184.83499999999998
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 80 g honey
+    group: Snickerdoodles
+    quantity: 80
+    unit: g
+    item: honey
+    grams: 80
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 149 g honey
+    group: Snickerdoodles
+    quantity: 149
+    unit: g
+    item: honey
+    grams: 149
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp vanilla extract
+    group: Snickerdoodles
+    quantity: 2
+    unit: tsp
+    item: vanilla extract
+    grams: 8.4
+    milliliters: 9.85784
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 eggs, at room temperature
+    group: Snickerdoodles
+    quantity: 2
+    item: eggs
+    note: at room temperature
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 1½ tbsp honey
+    group: Topping
+    quantity: 1.5
+    unit: tbsp
+    item: honey
+    grams: 28
+    milliliters: 22.1802
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 1/2 tbsp ground cinnamon
+    group: Topping
+    quantity: 1.5
+    unit: tbsp
+    item: ground cinnamon
+    grams: 11.7
+    milliliters: 22.1802
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 249
+    energyKj: 1040
+    protein_g: 2.5
+    fat_g: 12.5
+    satFat_g: 1.9
+    carbs_g: 33.3
+    fiber_g: 1.4
+    sugar_g: 14.2
+    sodium_mg: 96
+    availableCarb_g: 31.9
+  glycemic:
+    gi: 64
+    gl: 20
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: D
+    points: 17
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.6
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -1.1
+    nr: 15.8
+    lim: 16.8
+    penalties:
+      satFat: 3.8
+      freeSugar: 11.3
+      sodium: 1.7
+    coverage: 1
+    energySources:
+      - name: "olive oil"
+        pct: 40
+      - name: "brown rice flour"
+        pct: 33
+      - name: "honey"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 46
+    vitE: 13
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.257
+    ratios:
+      oligos: 0.065
+      fructose: 2.224
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.003
+      gos_g: 0.016
+      excessFructose_g: 0.89
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Whisk the flour, cream of tartar and baking soda together in a bowl.
+2. In a large bowl, beat the olive oil with the honey and honey on medium speed until well combined, scraping the bowl down now and then. Beat in the vanilla.
+3. Add the eggs one at a time, beating each in fully, and keep beating until the mixture turns pale and starts to thicken. Add the dry ingredients in a few lots on low speed until you have an even dough. Cover and leave at cool room temperature for about 30 minutes to firm up.
+4. Set racks in the upper and lower thirds of the oven and heat it to 200°C (400°F). Line two baking sheets with parchment. Mix the topping honey and cinnamon in a small bowl.
+5. Shape the dough into balls of about 2 tablespoons each, roll them in the cinnamon honey until fully coated and set about six on each sheet, well apart. Do not flatten them.
+6. Bake for 8 to 10 minutes, swapping and turning the sheets halfway, until the tops have cracked and the edges are a shade darker but the middles still feel soft. Cool the sheets before baking the next batches. Kept airtight at room temperature, they last up to 4 days.
+7. Letting the dough rest for at least half an hour makes it much easier to roll into neat balls.

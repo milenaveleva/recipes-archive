@@ -116,20 +116,20 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 990
-    energyKj: 4141
-    protein_g: 25.4
-    fat_g: 52.9
-    satFat_g: 10
+    energyKcal: 984
+    energyKj: 4117
+    protein_g: 24.9
+    fat_g: 52.3
+    satFat_g: 9.4
     carbs_g: 112.4
     fiber_g: 11.4
-    sugar_g: 43.2
-    sodium_mg: 450
+    sugar_g: 43
+    sodium_mg: 320
     availableCarb_g: 101
   glycemic:
     gi: 57
@@ -153,13 +153,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.9
-    nr: 26.7
-    lim: 8.8
+    nrf: 18.5
+    nr: 26.5
+    lim: 8
     penalties:
-      satFat: 5.1
+      satFat: 4.8
       freeSugar: 1.8
-      sodium: 2
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -171,28 +171,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 105
     manganese: 105
+    copper: 104
     vitK: 64
     phosphorus: 43
-    zinc: 40
+    zinc: 39
     vitB6: 38
     magnesium: 36
-    calcium: 35
+    calcium: 33
     vitE: 32
     niacin: 32
     thiamin: 27
     iron: 25
     riboflavin: 21
-    selenium: 21
     potassium: 20
+    selenium: 20
     folate: 19
     pantothenicAcid: 16
-    vitB12: 15
     vitC: 14
+    vitB12: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 89.5
+    minimallyProcessedPct: 90
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,17 +200,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.006
+    load: 23.001
     ratios:
       oligos: 14.889
       fructose: 15.542
       polyols: 0.001
-      lactose: 0.038
+      lactose: 0.028
     perServing:
       fructan_g: 2.937
       gos_g: 0.461
       excessFructose_g: 2.331
-      lactose_g: 0.038
+      lactose_g: 0.028
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

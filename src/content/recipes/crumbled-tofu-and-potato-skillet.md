@@ -109,7 +109,7 @@ ingredients:
     item: spring onion greens
     note: thinly sliced
     grams: 30
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 2 tbsp low-sodium soy sauce
@@ -123,24 +123,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 482
-    energyKj: 2016
-    protein_g: 35.1
+    energyKcal: 481
+    energyKj: 2013
+    protein_g: 34.9
     fat_g: 28.9
     satFat_g: 3.8
-    carbs_g: 29.3
-    fiber_g: 8.5
-    sugar_g: 3.7
+    carbs_g: 29.1
+    fiber_g: 8.4
+    sugar_g: 4
     sodium_mg: 567
-    availableCarb_g: 20.8
+    availableCarb_g: 20.7
   glycemic:
-    gi: 47
+    gi: 48
     gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -2
@@ -155,8 +155,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.3
-    nr: 90.4
+    nrf: 81.2
+    nr: 90.3
     lim: 9.1
     penalties:
       satFat: 4
@@ -173,44 +173,44 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 271
+    vitK: 265
     manganese: 131
-    copper: 98
-    calcium: 97
+    copper: 97
+    calcium: 96
     selenium: 56
     vitE: 51
-    iron: 45
     magnesium: 45
-    folate: 44
+    iron: 44
+    folate: 43
     vitC: 38
     vitB6: 37
     phosphorus: 36
-    thiamin: 34
+    vitA: 33
+    thiamin: 33
     zinc: 32
-    vitA: 30
-    riboflavin: 28
     potassium: 28
-    niacin: 16
+    riboflavin: 27
+    niacin: 15
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 47.6
+    minimallyProcessedPct: 47.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.542
+    load: 3.832
     ratios:
-      oligos: 5.321
-      fructose: 0.43
+      oligos: 3.431
+      fructose: 0.791
       polyols: 0.011
       lactose: 0
     perServing:
-      fructan_g: 0.885
-      gos_g: 0.317
-      excessFructose_g: 0.064
+      fructan_g: 0.501
+      gos_g: 0.323
+      excessFructose_g: 0.119
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0

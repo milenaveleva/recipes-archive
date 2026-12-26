@@ -98,20 +98,20 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 40
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 738
-    energyKj: 3086
-    protein_g: 28.3
-    fat_g: 36.3
-    satFat_g: 11.5
-    carbs_g: 83.3
+    energyKcal: 733
+    energyKj: 3067
+    protein_g: 27.9
+    fat_g: 35.8
+    satFat_g: 11
+    carbs_g: 83.2
     fiber_g: 14.5
-    sugar_g: 12.6
-    sodium_mg: 479
+    sugar_g: 12.5
+    sodium_mg: 375
     availableCarb_g: 68.7
   glycemic:
     gi: 42
@@ -135,13 +135,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.3
-    nr: 55.1
-    lim: 10.7
+    nrf: 45.2
+    nr: 55
+    lim: 9.8
     penalties:
-      satFat: 7.8
+      satFat: 7.5
       freeSugar: 0.1
-      sodium: 2.8
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -154,17 +154,17 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 202
-    selenium: 136
+    selenium: 135
     manganese: 129
     vitC: 126
     copper: 51
     folate: 48
-    phosphorus: 46
-    calcium: 44
+    phosphorus: 45
+    calcium: 43
     riboflavin: 40
-    vitB12: 38
     magnesium: 38
-    vitB6: 37
+    vitB12: 37
+    vitB6: 36
     zinc: 36
     niacin: 35
     thiamin: 31
@@ -174,7 +174,7 @@ nutrition:
     potassium: 23
     vitA: 17
   processing:
-    minimallyProcessedPct: 73.5
+    minimallyProcessedPct: 74
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,17 +182,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.524
+    load: 5.52
     ratios:
       oligos: 4.759
       fructose: 0.512
       polyols: 0.786
-      lactose: 0.233
+      lactose: 0.225
     perServing:
       fructan_g: 0.936
       gos_g: 0.071
       excessFructose_g: 0.077
-      lactose_g: 0.233
+      lactose_g: 0.225
       sorbitol_g: 0.157
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -67,7 +67,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 40
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: boiled
   - raw: 3 tbsp extra virgin olive oil
@@ -102,15 +102,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 666
-    energyKj: 2785
-    protein_g: 25.7
-    fat_g: 33.9
-    satFat_g: 10.4
+    energyKcal: 663
+    energyKj: 2776
+    protein_g: 25.5
+    fat_g: 33.7
+    satFat_g: 10.2
     carbs_g: 70.9
     fiber_g: 11.2
-    sugar_g: 9.4
-    sodium_mg: 513
+    sugar_g: 9.3
+    sodium_mg: 461
     availableCarb_g: 59.7
   glycemic:
     gi: 51
@@ -134,13 +134,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.2
-    nr: 32.3
-    lim: 11.2
+    nrf: 21.5
+    nr: 32.2
+    lim: 10.7
     penalties:
-      satFat: 7.8
+      satFat: 7.7
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3
     coverage: 0.9
     energySources:
       - name: "whole-wheat rigatoni"
@@ -155,22 +155,22 @@ nutrition:
     manganese: 137
     selenium: 120
     copper: 73
-    phosphorus: 40
+    phosphorus: 39
     niacin: 38
     zinc: 38
     folate: 35
     magnesium: 33
     riboflavin: 27
     thiamin: 25
-    calcium: 25
-    pantothenicAcid: 23
+    calcium: 24
+    pantothenicAcid: 22
     vitB6: 22
     iron: 20
     vitA: 15
     vitE: 14
     potassium: 11
   processing:
-    minimallyProcessedPct: 75.9
+    minimallyProcessedPct: 76.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -178,17 +178,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.864
+    load: 5.862
     ratios:
       oligos: 5.011
       fructose: 1.691
       polyols: 0
-      lactose: 0.015
+      lactose: 0.011
     perServing:
       fructan_g: 0.958
       gos_g: 0.121
       excessFructose_g: 0.254
-      lactose_g: 0.015
+      lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -31,7 +31,7 @@ ingredients:
     item: spring onion greens
     note: chopped
     grams: 16
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 455 g small waxy potatoes, peeled and cut into bite-sized chunks
@@ -148,11 +148,11 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.2
-    nr: 65.5
-    lim: 12.3
+    nrf: 53.1
+    nr: 65.4
+    lim: 12.4
     penalties:
-      satFat: 1.1
+      satFat: 1.2
       freeSugar: 3.1
       sodium: 8.1
     coverage: 1
@@ -166,8 +166,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 22
     vitA: 21
+    vitK: 21
     vitC: 13
     vitB6: 12
     copper: 12
@@ -180,16 +180,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.388
+    load: 3.31
     ratios:
-      oligos: 1.268
-      fructose: 2.091
+      oligos: 1.016
+      fructose: 2.139
       polyols: 0.663
       lactose: 0
     perServing:
-      fructan_g: 0.243
-      gos_g: 0.011
-      excessFructose_g: 0.314
+      fructan_g: 0.191
+      gos_g: 0.012
+      excessFructose_g: 0.321
       lactose_g: 0
       sorbitol_g: 0.025
       mannitol_g: 0.24

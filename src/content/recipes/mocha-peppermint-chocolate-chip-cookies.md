@@ -1,0 +1,206 @@
+---
+title: Mocha Peppermint Chocolate Chip Cookies
+description: Big, soft-centred coffee-scented cookies packed with dark chocolate chips and crunchy shards of red and white peppermint candy.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/12/Mocha-peppermint-Chocolate-chip-cookie-closeup-in-hand.jpg
+imageAlt: Mocha Peppermint Chocolate Chip Cookies
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/mocha-peppermint-chocolate-chip-cookies/
+  kcalPerServing: 115
+servings: 40
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 339 g brown rice flour
+    quantity: 339
+    unit: g
+    item: brown rice flour
+    grams: 339
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp baking soda
+    quantity: 1
+    unit: tsp
+    item: baking soda
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 12 tbsp olive oil
+    quantity: 12
+    unit: tbsp
+    item: olive oil
+    grams: 162
+    milliliters: 177.4416
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 120 g honey
+    quantity: 120
+    unit: g
+    item: honey
+    grams: 120
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 112 g honey
+    quantity: 112
+    unit: g
+    item: honey
+    grams: 112
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 tsp instant espresso powder
+    quantity: 4
+    unit: tsp
+    item: instant espresso powder
+    grams: 4
+    milliliters: 19.71568
+    fdcId: 171893
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp vanilla extract
+    quantity: 2
+    unit: tsp
+    item: vanilla extract
+    grams: 8.4
+    milliliters: 9.85784
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 eggs, at room temperature
+    quantity: 2
+    item: eggs
+    note: at room temperature
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 340 g dark chocolate chips
+    quantity: 340
+    unit: g
+    item: dark chocolate chips
+    grams: 340
+    fdcId: 94662726
+    matchConfidence: medium
+    cooking: baked
+  - raw: 72 g peppermint candy canes, crushed
+    quantity: 72
+    unit: g
+    item: peppermint candy canes
+    note: crushed
+    grams: 72
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 132
+    energyKj: 553
+    protein_g: 1.5
+    fat_g: 7.8
+    satFat_g: 2.7
+    carbs_g: 16.2
+    fiber_g: 1.2
+    sugar_g: 9
+    sodium_mg: 37
+    availableCarb_g: 12
+  glycemic:
+    gi: 64
+    gl: 8
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 94
+  nutriScore:
+    grade: E
+    points: 22
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.8
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -4.3
+    nr: 20.5
+    lim: 24.8
+    penalties:
+      satFat: 10
+      freeSugar: 13.6
+      sodium: 1.2
+    coverage: 1
+    energySources:
+      - name: "dark chocolate chips"
+        pct: 33
+      - name: "olive oil"
+        pct: 27
+      - name: "brown rice flour"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 15
+  processing:
+    minimallyProcessedPct: 67.2
+    ultraProcessedPct: 32.8
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.764
+    ratios:
+      oligos: 0.023
+      fructose: 0.753
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.001
+      gos_g: 0.006
+      excessFructose_g: 0.301
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Whisk the flour and baking soda together in a bowl.
+2. In a large bowl, beat the olive oil with both sugars on medium-high for about 3 minutes, scraping down the bowl as needed. Beat in the espresso powder and vanilla, then the eggs one at a time. Mix in the flour until only a few dry streaks remain, then add the chocolate chips and crushed candy and mix just to combine. Cover and chill for at least 4 hours, ideally overnight.
+3. Set shelves in the upper and lower thirds of the oven and heat it to 190°C (375°F). Line two baking trays with baking paper. Roll the dough into balls the size of a golf ball and set 8 on each tray, well spaced; there is no need to flatten them.
+4. Bake for 9 to 12 minutes, until lightly browned with firm edges and soft centres; they firm up as they cool. Leave them to cool on the trays set on racks, and always put the next batch onto cooled trays. Store in airtight tins for up to 3 days.
+5. To crush the candy canes without bits flying everywhere, put them in a sturdy zip-top bag and tap them with a rolling pin or mallet. Any fine candy dust can go into the dough too.

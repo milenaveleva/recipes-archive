@@ -1,0 +1,237 @@
+---
+title: Shrimp & Corn Chowder
+description: A light, brothy late-summer chowder of potatoes, tomatoes and sweet corn simmered with the stripped cobs for extra flavour, finished with tender prawns and zucchini.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/09/Low-FODMAP-Shrimp-Corn-Chowder-in-white-bowl-crackers-and-spoon-alongside.jpg
+imageAlt: Shrimp & Corn Chowder
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-shrimp-corn-chowder/
+  kcalPerServing: 188
+servings: 6
+prepTime: PT10M
+cookTime: PT30M
+totalTime: PT40M
+cuisine: American
+course: Soup
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 300 g fresh sweet corn, cut from 2 cobs
+    quantity: 300
+    unit: g
+    item: fresh sweet corn
+    note: cut from 2 cobs
+    grams: 300
+    fdcId: 169998
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp olive oil
+    quantity: 2
+    unit: tbsp
+    item: olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 32 g spring onion greens, chopped
+    quantity: 32
+    unit: g
+    item: spring onion greens
+    note: chopped
+    grams: 32
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1.4 l vegetable stock
+    quantity: 1.4
+    unit: l
+    item: vegetable stock
+    grams: 1307.8
+    milliliters: 1400
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 340 g waxy potatoes, diced
+    quantity: 340
+    unit: g
+    item: waxy potatoes
+    note: diced
+    grams: 340
+    fdcId: 170026
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 4 plum tomatoes, cored and chopped
+    quantity: 4
+    item: plum tomatoes
+    note: cored and chopped
+    grams: 250
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 carrot, halved crosswise
+    quantity: 1
+    item: carrot
+    note: halved crosswise
+    grams: 60
+    fdcId: 170393
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: ½ celery stalk, halved crosswise
+    quantity: 0.5
+    item: celery stalk
+    note: halved crosswise
+    grams: 20
+    fdcId: 169988
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 tbsp basil, fresh, minced
+    quantity: 2
+    unit: tbsp
+    item: basil
+    note: fresh, minced
+    grams: 5.3
+    milliliters: 29.5736
+    fdcId: 172232
+    matchConfidence: high
+    cooking: boiled
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 225 g raw prawns, peeled and deveined
+    quantity: 225
+    unit: g
+    item: raw prawns
+    note: peeled and deveined
+    grams: 225
+    fdcId: 96128100
+    matchConfidence: high
+    cooking: boiled
+  - raw: 100 g zucchini, diced
+    quantity: 100
+    unit: g
+    item: zucchini
+    note: diced
+    grams: 100
+    fdcId: 169291
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 176
+    energyKj: 737
+    protein_g: 9.1
+    fat_g: 5.8
+    satFat_g: 1
+    carbs_g: 24.9
+    fiber_g: 3
+    sugar_g: 7.6
+    sodium_mg: 706
+    availableCarb_g: 21.9
+  glycemic:
+    gi: 55
+    gl: 12
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 78
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 6
+    band: moderate
+    nrf: 39.7
+    nr: 61.7
+    lim: 22.1
+    penalties:
+      satFat: 2.9
+      freeSugar: 1.8
+      sodium: 17.4
+    coverage: 1
+    energySources:
+      - name: "waxy potatoes"
+        pct: 25
+      - name: "fresh sweet corn"
+        pct: 24
+      - name: "olive oil"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 23
+    vitK: 18
+    vitB6: 17
+    copper: 16
+    thiamin: 14
+    magnesium: 13
+    potassium: 13
+    niacin: 12
+    manganese: 12
+    pantothenicAcid: 11
+    vitE: 10
+  processing:
+    minimallyProcessedPct: 93.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.557
+    ratios:
+      oligos: 2.557
+      fructose: 0.848
+      polyols: 1.152
+      lactose: 0
+    perServing:
+      fructan_g: 0.473
+      gos_g: 0.038
+      excessFructose_g: 0.127
+      lactose_g: 0
+      sorbitol_g: 0.23
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Husk the corn and pull away the silk. Stand each cob in a wide bowl and slice the kernels off with a sharp knife, catching the milky juices; set the bare cobs aside.
+2. Warm the olive oil in a large soup pot over low heat and soften the spring onion greens for 2 to 3 minutes.
+3. Add the corn cobs, stock, potatoes, tomatoes, the carrot and celery halves and 1 tablespoon of the basil. Cover, bring to a gentle simmer and cook for about 20 minutes, until the potatoes are tender. Season with pepper.
+4. Lift out the cobs, carrot and celery and discard them. Stir in the prawns, zucchini and the corn kernels with their juices, return to a simmer and cook for a few minutes, just until the prawns turn pink and opaque and the zucchini is soft.
+5. Ladle into bowls and scatter the remaining basil over the top. Leftovers keep, covered, in the fridge for up to 3 days.
+6. No stock to hand? Use water with a vegetable bouillon powder or paste in the amount the packet gives for 1.4 litres.

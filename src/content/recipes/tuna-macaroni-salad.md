@@ -1,0 +1,226 @@
+---
+title: Tuna Macaroni Salad
+description: A big bowl of soft elbow macaroni with tuna, red and green peppers, celery, parsley and spring onion greens in a creamy lemon dressing, made for cookouts.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/09/tuna-macaroni-salad-2.jpg
+imageAlt: Tuna Macaroni Salad
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-tuna-macaroni-salad/
+  kcalPerServing: 198
+servings: 14
+prepTime: PT15M
+totalTime: PT15M
+cuisine: American
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 340 g whole-wheat elbow macaroni
+    quantity: 340
+    unit: g
+    item: whole-wheat elbow macaroni
+    grams: 340
+    fdcId: 89000119
+    matchConfidence: high
+    cooking: boiled
+  - raw: 340 g canned tuna in water, drained
+    quantity: 340
+    unit: g
+    item: canned tuna in water
+    note: drained
+    grams: 340
+    fdcId: 173709
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 medium green bell pepper, chopped
+    quantity: 1
+    unit: medium
+    item: green bell pepper
+    note: chopped
+    grams: 119
+    fdcId: 2258588
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 medium red bell pepper, chopped
+    quantity: 1
+    unit: medium
+    item: red bell pepper
+    note: chopped
+    grams: 119
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ celery stalk, chopped
+    quantity: 0.5
+    item: celery stalk
+    note: chopped
+    grams: 20
+    fdcId: 169988
+    matchConfidence: medium
+    cooking: raw
+  - raw: 16 g flat-leaf parsley, fresh, finely chopped
+    quantity: 16
+    unit: g
+    item: flat-leaf parsley
+    note: fresh, finely chopped
+    grams: 16
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 32 g spring onion greens, finely chopped
+    quantity: 32
+    unit: g
+    item: spring onion greens
+    note: finely chopped
+    grams: 32
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: raw
+  - raw: 170 g Greek yogurt
+    quantity: 170
+    unit: g
+    item: Greek yogurt
+    grams: 170
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 ml lemon juice
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp apple cider vinegar
+    quantity: 1
+    unit: tbsp
+    item: apple cider vinegar
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp dried dill
+    quantity: 1
+    unit: tsp
+    item: dried dill
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171322
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 125
+    energyKj: 523
+    protein_g: 9.3
+    fat_g: 1.5
+    satFat_g: 0.4
+    carbs_g: 19.3
+    fiber_g: 1.7
+    sugar_g: 1.2
+    sodium_mg: 67
+    availableCarb_g: 17.5
+  glycemic:
+    gi: 43
+    gl: 8
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 92
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 0.93
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 57
+    nr: 61.1
+    lim: 4.2
+    penalties:
+      satFat: 1.7
+      freeSugar: 0.1
+      sodium: 2.3
+    coverage: 0.93
+    energySources:
+      - name: "whole-wheat elbow macaroni"
+        pct: 69
+      - name: "canned tuna in water"
+        pct: 17
+      - name: "Greek yogurt"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 33
+    vitB12: 30
+    vitC: 26
+    vitK: 19
+    niacin: 17
+  processing:
+    minimallyProcessedPct: 83.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.723
+    ratios:
+      oligos: 0.443
+      fructose: 0.145
+      polyols: 0.098
+      lactose: 0.317
+    perServing:
+      fructan_g: 0.094
+      gos_g: 0.011
+      excessFructose_g: 0.022
+      lactose_g: 0.317
+      sorbitol_g: 0.005
+      mannitol_g: 0.014
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Cook the macaroni in plenty of boiling water until just past al dente, a touch softer than you would serve it hot. Drain, rinse under cold water and drain well again.
+2. In a large bowl, gently fold the macaroni with the tuna, both peppers, the celery, parsley and spring onion greens.
+3. Add the yogurt, lemon juice and cider vinegar and fold until everything is well coated. Season generously with pepper and add dill to taste.
+4. Serve straight away or keep covered in the fridge for up to 4 days; take it out a little before serving so it is not fridge-cold.
+5. It makes a large batch that travels well, which makes it handy for picnics and potlucks.

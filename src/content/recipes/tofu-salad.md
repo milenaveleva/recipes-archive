@@ -1,0 +1,202 @@
+---
+title: Tofu Salad
+description: A creamy sandwich-style salad of frozen-then-crumbled tofu with grated carrot, celery and spring onion greens in a tangy mustard dressing.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/06/low-FODMAP-Tofu-Salad-on-black-wooden-plate-turquoise-backdrop.jpg
+imageAlt: Tofu Salad
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-tofu-salad/
+  kcalPerServing: 206
+servings: 6
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 400 g firm tofu
+    quantity: 400
+    unit: g
+    item: firm tofu
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: raw
+  - raw: 113 g Greek yogurt
+    quantity: 113
+    unit: g
+    item: Greek yogurt
+    grams: 113
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp Dijon mustard
+    quantity: 2
+    unit: tsp
+    item: Dijon mustard
+    grams: 10
+    milliliters: 9.85784
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 ml lemon juice
+    quantity: 10
+    unit: ml
+    item: lemon juice
+    grams: 10.3
+    milliliters: 10
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 medium carrot, peeled and grated
+    quantity: 1
+    unit: medium
+    item: carrot
+    note: peeled and grated
+    grams: 61
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 celery stalk, finely diced
+    quantity: 1
+    item: celery stalk
+    note: finely diced
+    grams: 40
+    fdcId: 169988
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp spring onion greens, chopped
+    quantity: 2
+    unit: tbsp
+    item: spring onion greens
+    note: chopped
+    grams: 8
+    milliliters: 29.5736
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp dulse flakes
+    quantity: 1
+    unit: tsp
+    item: dulse flakes
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 82020988
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 123
+    energyKj: 515
+    protein_g: 13.5
+    fat_g: 7
+    satFat_g: 1.3
+    carbs_g: 4.2
+    fiber_g: 2.1
+    sugar_g: 2.3
+    sodium_mg: 70
+    availableCarb_g: 2
+  glycemic:
+    gi: 16
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 37
+  nutriScore:
+    grade: A
+    points: -8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 8
+    band: high
+    nrf: 82.9
+    nr: 90.8
+    lim: 7.9
+    penalties:
+      satFat: 5.4
+      freeSugar: 0.1
+      sodium: 2.5
+    coverage: 1
+    energySources:
+      - name: "firm tofu"
+        pct: 78
+      - name: "Greek yogurt"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    calcium: 37
+    manganese: 37
+    copper: 30
+    selenium: 25
+    phosphorus: 13
+    iron: 11
+    magnesium: 11
+    zinc: 11
+    vitA: 10
+    thiamin: 10
+    riboflavin: 10
+  processing:
+    minimallyProcessedPct: 22.1
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.254
+    ratios:
+      oligos: 0.763
+      fructose: 0.055
+      polyols: 0.435
+      lactose: 0.491
+    perServing:
+      fructan_g: 0.084
+      gos_g: 0.116
+      excessFructose_g: 0.008
+      lactose_g: 0.491
+      sorbitol_g: 0
+      mannitol_g: 0.087
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Freeze the tofu overnight, still in its unopened tub, then let it thaw in the fridge or on the worktop. Freezing changes its texture so it crumbles like cooked egg.
+2. Drain the tofu in a colander, crumble it with your fingers and squeeze out as much water as you can, until it is light, dry and spongy.
+3. Tip the tofu into a bowl and mix in the yogurt, mustard, lemon juice, carrot, celery and spring onion greens. Season with pepper and sprinkle over the dulse if using.
+4. Serve in sandwiches or on lettuce. It keeps covered in the fridge for up to 3 days.
+5. Diced cucumber, snipped chives or fresh dill or tarragon are all good additions.

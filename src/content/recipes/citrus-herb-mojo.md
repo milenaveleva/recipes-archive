@@ -66,7 +66,7 @@ ingredients:
     item: spring onion greens
     note: roughly chopped
     grams: 30
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 45 ml lemon juice (1 lemon)
@@ -92,13 +92,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 88
-    energyKj: 370
-    protein_g: 0.3
+    energyKj: 369
+    protein_g: 0.2
     fat_g: 9.1
     satFat_g: 1.3
-    carbs_g: 1.6
+    carbs_g: 1.5
     fiber_g: 0.2
-    sugar_g: 0.9
+    sugar_g: 1
     sodium_mg: 3
     availableCarb_g: 1.3
   glycemic:
@@ -122,12 +122,12 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.6
-    nr: 33.4
+    nrf: 24.4
+    nr: 33.3
     lim: 8.8
     penalties:
       satFat: 7.1
-      freeSugar: 1.5
+      freeSugar: 1.6
       sodium: 0.2
     coverage: 1
     energySources:
@@ -136,7 +136,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 37
+    vitK: 36
     vitC: 10
   processing:
     minimallyProcessedPct: 100
@@ -144,19 +144,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.828
+    load: 0.594
     ratios:
-      oligos: 0.643
-      fructose: 0.37
+      oligos: 0.328
+      fructose: 0.43
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.126
-      gos_g: 0.003
-      excessFructose_g: 0.055
+      fructan_g: 0.062
+      gos_g: 0.004
+      excessFructose_g: 0.065
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

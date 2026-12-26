@@ -30,7 +30,7 @@ ingredients:
     item: spring onion greens
     note: roughly chopped
     grams: 15
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp white miso
@@ -81,13 +81,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 170
-    energyKj: 712
+    energyKj: 711
     protein_g: 7.4
     fat_g: 13.3
     satFat_g: 1.7
-    carbs_g: 7.2
-    fiber_g: 3.3
-    sugar_g: 2.1
+    carbs_g: 7.1
+    fiber_g: 3.2
+    sugar_g: 2.2
     sodium_mg: 339
     availableCarb_g: 3.9
   glycemic:
@@ -111,9 +111,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.7
-    nr: 49.5
-    lim: 13.8
+    nrf: 35.6
+    nr: 49.4
+    lim: 13.9
     penalties:
       satFat: 5.1
       freeSugar: 0.1
@@ -131,9 +131,9 @@ nutrition:
   micronutrients:
     folate: 26
     vitE: 24
-    manganese: 23
-    copper: 21
-    vitK: 20
+    manganese: 22
+    copper: 20
+    vitK: 19
     riboflavin: 11
   processing:
     minimallyProcessedPct: 89.5
@@ -144,16 +144,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.199
+    load: 5.053
     ratios:
-      oligos: 1.526
-      fructose: 4.434
+      oligos: 1.053
+      fructose: 4.524
       polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 0.198
-      gos_g: 0.167
-      excessFructose_g: 0.665
+      fructan_g: 0.102
+      gos_g: 0.168
+      excessFructose_g: 0.679
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

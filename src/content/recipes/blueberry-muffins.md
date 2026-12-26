@@ -1,0 +1,202 @@
+---
+title: Blueberry Muffins
+description: Tender, sugar-topped vanilla muffins packed with whole blueberries plus a portion of crushed berries that streaks the crumb purple.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/04/fresh-low-FODMAP-blueberry-muffins-are-a-perfect-breakfast-or-snack.jpg
+imageAlt: Blueberry Muffins
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/the-best-low-fodmap-blueberry-muffins/
+  kcalPerServing: 271
+servings: 12
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 290 g brown rice flour
+    quantity: 290
+    unit: g
+    item: brown rice flour
+    grams: 290
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp baking powder
+    quantity: 2
+    unit: tsp
+    item: baking powder
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 6 1/4 tbsp olive oil
+    quantity: 6.25
+    unit: tbsp
+    item: olive oil
+    grams: 84.4
+    milliliters: 92.41749999999999
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 167 g honey, divided
+    quantity: 167
+    unit: g
+    item: honey
+    note: divided
+    grams: 167
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp vanilla extract
+    quantity: 2
+    unit: tsp
+    item: vanilla extract
+    grams: 8.4
+    milliliters: 9.85784
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 eggs, at room temperature
+    quantity: 2
+    item: eggs
+    note: at room temperature
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 120 ml oat milk, unsweetened, at room temperature
+    quantity: 120
+    unit: ml
+    item: oat milk
+    note: unsweetened, at room temperature
+    grams: 123.6
+    milliliters: 120
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 383 g fresh blueberries, divided
+    quantity: 383
+    unit: g
+    item: fresh blueberries
+    note: divided
+    grams: 383
+    fdcId: 171711
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 230
+    energyKj: 964
+    protein_g: 3.1
+    fat_g: 8.7
+    satFat_g: 1.4
+    carbs_g: 36.6
+    fiber_g: 1.8
+    sugar_g: 15.1
+    sodium_mg: 78
+    availableCarb_g: 34.9
+  glycemic:
+    gi: 63
+    gl: 22
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: C
+    points: 8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 6
+    nr: 20.4
+    lim: 14.5
+    penalties:
+      satFat: 3.1
+      freeSugar: 9.9
+      sodium: 1.5
+    coverage: 1
+    energySources:
+      - name: "brown rice flour"
+        pct: 39
+      - name: "olive oil"
+        pct: 27
+      - name: "honey"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 48
+    phosphorus: 14
+    vitE: 11
+    vitB6: 11
+    niacin: 10
+    copper: 10
+  processing:
+    minimallyProcessedPct: 98
+    ultraProcessedPct: 2
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 1.924
+    ratios:
+      oligos: 0.092
+      fructose: 1.877
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.007
+      gos_g: 0.021
+      excessFructose_g: 0.751
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Set a shelf in the middle of the oven and heat it to 200°C (400°F). Grease a 12-cup muffin tin or line it with paper cases.
+2. Whisk the flour and baking powder together in a medium bowl.
+3. In a large bowl, beat the olive oil with 198 g of the honey on medium-high for about 2 minutes, scraping down the bowl, until thick and pale. Beat in the vanilla, then the eggs one at a time, letting each one blend in before the next.
+4. Add the flour mixture in three parts, alternating with the oat milk, and stop as soon as only a few streaks of flour remain.
+5. Crush 113 g of the berries with a fork or masher and fold them, juice and all, into the batter along with the whole berries.
+6. Share the batter between the cups and sprinkle the tops with the remaining 2 tablespoons of honey.
+7. Put the tin in the oven and immediately lower the heat to 190°C (375°F). Bake for 20 to 25 minutes, until a toothpick in the centre comes out with a few moist crumbs. Leave in the tin for 5 minutes, then cool on a rack. Eat warm or at room temperature, the same day, or freeze for up to a month.
+8. Frozen blueberries work too: add them still frozen, expect the mashing to take more effort and allow a few extra minutes in the oven.

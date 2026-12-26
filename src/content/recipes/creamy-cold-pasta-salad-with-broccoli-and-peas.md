@@ -65,7 +65,7 @@ ingredients:
     item: spring onion greens
     note: thinly sliced
     grams: 20
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 15 g nutritional yeast
@@ -146,14 +146,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 334
-    energyKj: 1399
+    energyKj: 1398
     protein_g: 12
     fat_g: 16.3
     satFat_g: 2.2
-    carbs_g: 40.7
-    fiber_g: 8.4
+    carbs_g: 40.6
+    fiber_g: 8.3
     sugar_g: 10.2
-    sodium_mg: 39
+    sodium_mg: 38
     availableCarb_g: 32.1
   glycemic:
     gi: 46
@@ -177,8 +177,8 @@ nutrition:
     score: 6
     band: moderate
     nrf: 44.7
-    nr: 52.4
-    lim: 7.6
+    nr: 52.3
+    lim: 7.7
     penalties:
       satFat: 3.3
       freeSugar: 3.9
@@ -194,18 +194,18 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 69
+    copper: 68
     manganese: 61
     thiamin: 59
     vitC: 47
     selenium: 40
-    vitK: 39
+    vitK: 38
     phosphorus: 27
     niacin: 25
-    folate: 25
+    folate: 24
     zinc: 24
-    riboflavin: 21
     magnesium: 21
+    riboflavin: 20
     vitE: 19
     vitB6: 15
     pantothenicAcid: 14
@@ -217,19 +217,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.368
+    load: 6.271
     ratios:
-      oligos: 3.726
-      fructose: 3.944
+      oligos: 3.411
+      fructose: 4.005
       polyols: 0.532
       lactose: 0.059
     perServing:
-      fructan_g: 0.615
-      gos_g: 0.279
-      excessFructose_g: 0.592
+      fructan_g: 0.551
+      gos_g: 0.28
+      excessFructose_g: 0.601
       lactose_g: 0.059
       sorbitol_g: 0.113
       mannitol_g: 0.1

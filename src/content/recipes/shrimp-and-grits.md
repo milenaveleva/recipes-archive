@@ -1,0 +1,291 @@
+---
+title: Shrimp and Grits
+description: Creamy cheddar grits topped with shrimp cooked with sweet peppers, spring onion greens, tomatoes and a little chilli, a Southern classic for brunch or dinner.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/08/shrimp-and-grits-plated-.jpg
+imageAlt: Shrimp and Grits
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/shrimp-and-grits/
+  kcalPerServing: 415
+servings: 8
+prepTime: PT10M
+cookTime: PT30M
+totalTime: PT40M
+cuisine: American
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 480 ml oat milk, unsweetened
+    group: Grits
+    quantity: 480
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 494.4
+    milliliters: 480
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 480 ml water
+    group: Grits
+    quantity: 480
+    unit: ml
+    item: water
+    grams: 480.8
+    milliliters: 480
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 138 g coarse yellow cornmeal, stone-ground
+    group: Grits
+    quantity: 138
+    unit: g
+    item: coarse yellow cornmeal
+    note: stone-ground
+    grams: 138
+    fdcId: 169697
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3 tbsp olive oil
+    group: Grits
+    quantity: 3
+    unit: tbsp
+    item: olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: boiled
+  - raw: 115 g sharp cheddar cheese, finely grated
+    group: Grits
+    quantity: 115
+    unit: g
+    item: sharp cheddar cheese
+    note: finely grated
+    grams: 115
+    fdcId: 173414
+    matchConfidence: high
+    cooking: boiled
+  - raw: black pepper, freshly ground, to taste
+    group: Grits
+    item: black pepper
+    note: freshly ground, to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp garlic-infused olive oil
+    group: Shrimp
+    quantity: 2
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 32 g spring onion greens, chopped
+    group: Shrimp
+    quantity: 32
+    unit: g
+    item: spring onion greens
+    note: chopped
+    grams: 32
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 medium yellow bell pepper, cored and diced
+    group: Shrimp
+    quantity: 1
+    unit: medium
+    item: yellow bell pepper
+    note: cored and diced
+    grams: 150
+    fdcId: 2258589
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 medium red bell pepper, cored and diced
+    group: Shrimp
+    quantity: 1
+    unit: medium
+    item: red bell pepper
+    note: cored and diced
+    grams: 150
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: fried
+  - raw: 910 g large shrimp, peeled and deveined
+    group: Shrimp
+    quantity: 910
+    unit: g
+    item: large shrimp
+    note: peeled and deveined
+    grams: 910
+    fdcId: 96128100
+    matchConfidence: high
+    cooking: fried
+  - raw: 415 g canned diced tomatoes
+    group: Shrimp
+    quantity: 415
+    unit: g
+    item: canned diced tomatoes
+    grams: 415
+    fdcId: 170501
+    matchConfidence: high
+    cooking: boiled
+  - raw: black pepper, freshly ground, to taste
+    group: Shrimp
+    item: black pepper
+    note: freshly ground, to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1/2 tsp chilli powder
+    group: Shrimp
+    quantity: 0.5
+    unit: tsp
+    item: chilli powder
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tbsp flat-leaf parsley, fresh, chopped
+    group: Shrimp
+    quantity: 2
+    unit: tbsp
+    item: flat-leaf parsley
+    note: fresh, chopped
+    grams: 7.5
+    milliliters: 29.5736
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 329
+    energyKj: 1376
+    protein_g: 22
+    fat_g: 15.5
+    satFat_g: 4.5
+    carbs_g: 27.8
+    fiber_g: 3
+    sugar_g: 9.9
+    sodium_mg: 385
+    availableCarb_g: 24.7
+  glycemic:
+    gi: 39
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 20
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 7
+    band: high
+    nrf: 55.7
+    nr: 69.7
+    lim: 14
+    penalties:
+      satFat: 6.9
+      freeSugar: 2
+      sodium: 5.1
+    coverage: 1
+    energySources:
+      - name: "large shrimp"
+        pct: 25
+      - name: "coarse yellow cornmeal"
+        pct: 18
+      - name: "sharp cheddar cheese"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 59
+    vitE: 31
+    vitK: 26
+    magnesium: 21
+    calcium: 20
+    iron: 20
+    copper: 20
+    manganese: 15
+    vitB6: 14
+    riboflavin: 13
+    potassium: 13
+    selenium: 13
+    thiamin: 12
+    phosphorus: 12
+    vitA: 11
+    niacin: 10
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 69
+    ultraProcessedPct: 8.3
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.742
+    ratios:
+      oligos: 0.672
+      fructose: 1.329
+      polyols: 0.069
+      lactose: 0.017
+    perServing:
+      fructan_g: 0.122
+      gos_g: 0.026
+      excessFructose_g: 0.199
+      lactose_g: 0.017
+      sorbitol_g: 0.014
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Grits: bring the oat milk and water to the boil in a large heavy pot over medium-high heat.
+2. Rain in the cornmeal very slowly, whisking the whole time, until it is all mixed into the liquid.
+3. Lower the heat so it barely bubbles and whisk often, almost constantly, for 20 to 25 minutes, until thick and smooth but still loose enough to flow; grits stiffen a lot as they cool.
+4. Off the heat, whisk in the olive oil and cheddar, then season well with pepper. Return to the burner for a moment, whisking, until the cheese has fully melted. Keep warm.
+5. Shrimp: while the grits cook, heat the oil in a large sauté pan over medium heat and cook the spring onion greens and peppers, stirring often, for 5 to 7 minutes until soft but not browned.
+6. Add the shrimp and tomatoes, stir everything together and cook for 3 to 5 minutes, until the shrimp are pink and opaque right through. Season with pepper and chilli powder (up to 1 teaspoon if you like heat).
+7. Spoon the hot grits into bowls, top with the shrimp and sprinkle with parsley.

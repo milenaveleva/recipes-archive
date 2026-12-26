@@ -64,7 +64,7 @@ ingredients:
     item: spring onion greens
     note: finely chopped
     grams: 48
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 1 celery stalk, diced
@@ -150,15 +150,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 289
-    energyKj: 1211
-    protein_g: 13.3
+    energyKj: 1210
+    protein_g: 13.2
     fat_g: 15.4
     satFat_g: 2
-    carbs_g: 25.1
+    carbs_g: 25
     fiber_g: 2
-    sugar_g: 2.2
+    sugar_g: 2.3
     sodium_mg: 326
-    availableCarb_g: 23.1
+    availableCarb_g: 23
   glycemic:
     gi: 59
     gl: 14
@@ -181,8 +181,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.9
-    nr: 43.2
+    nrf: 34.8
+    nr: 43.1
     lim: 8.3
     penalties:
       satFat: 3.4
@@ -200,7 +200,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 165
-    vitK: 34
+    vitK: 31
     vitE: 30
     selenium: 30
     vitB6: 25
@@ -210,7 +210,7 @@ nutrition:
     iron: 13
     magnesium: 12
     potassium: 12
-    vitA: 10
+    vitA: 11
     choline: 10
   processing:
     minimallyProcessedPct: 68.5
@@ -221,16 +221,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.284
+    load: 3.6
     ratios:
-      oligos: 4.005
-      fructose: 0.245
+      oligos: 3.249
+      fructose: 0.39
       polyols: 0.313
       lactose: 0
     perServing:
-      fructan_g: 0.584
-      gos_g: 0.217
-      excessFructose_g: 0.037
+      fructan_g: 0.431
+      gos_g: 0.219
+      excessFructose_g: 0.058
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.063

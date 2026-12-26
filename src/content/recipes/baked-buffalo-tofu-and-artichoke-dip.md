@@ -45,7 +45,7 @@ ingredients:
     item: spring onion greens
     note: finely sliced
     grams: 25
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp garlic-infused olive oil
@@ -88,17 +88,17 @@ ingredients:
     item: spring onion greens
     note: thinly sliced
     grams: 12
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 141
-    energyKj: 589
+    energyKj: 588
     protein_g: 9.7
     fat_g: 9.3
-    satFat_g: 3.7
-    carbs_g: 6.9
+    satFat_g: 3.8
+    carbs_g: 6.8
     fiber_g: 2.6
     sugar_g: 1.8
     sodium_mg: 787
@@ -124,9 +124,9 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.1
-    nr: 56.7
-    lim: 37.6
+    nrf: 18.9
+    nr: 56.5
+    lim: 37.7
     penalties:
       satFat: 13.3
       freeSugar: 0
@@ -134,7 +134,7 @@ nutrition:
     coverage: 0.88
     energySources:
       - name: "medium-firm tofu"
-        pct: 43
+        pct: 44
       - name: "vegan cheese shreds"
         pct: 26
       - name: "Greek yogurt"
@@ -146,27 +146,26 @@ nutrition:
     manganese: 24
     copper: 22
     selenium: 17
-    vitK: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 25.1
-    ultraProcessedPct: 26
+    minimallyProcessedPct: 24.9
+    ultraProcessedPct: 26.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.705
+    load: 13.178
     ratios:
-      oligos: 13.317
-      fructose: 0.036
+      oligos: 12.734
+      fructose: 0.148
       polyols: 0.25
       lactose: 0.489
     perServing:
-      fructan_g: 2.102
-      gos_g: 0.591
-      excessFructose_g: 0.005
+      fructan_g: 1.984
+      gos_g: 0.593
+      excessFructose_g: 0.022
       lactose_g: 0.489
       sorbitol_g: 0
       mannitol_g: 0.05

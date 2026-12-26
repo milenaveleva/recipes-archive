@@ -33,7 +33,7 @@ ingredients:
     item: spring onion greens
     note: chopped
     grams: 64
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 1588 g canned whole peeled tomatoes in juice
@@ -104,16 +104,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 573
-    energyKj: 2398
-    protein_g: 21.3
-    fat_g: 33.9
+    energyKcal: 572
+    energyKj: 2393
+    protein_g: 21.1
+    fat_g: 34
     satFat_g: 10.5
-    carbs_g: 49
-    fiber_g: 8.6
-    sugar_g: 19.3
+    carbs_g: 48.6
+    fiber_g: 8.4
+    sugar_g: 19.7
     sodium_mg: 691
-    availableCarb_g: 40.4
+    availableCarb_g: 40.2
   glycemic:
     gi: 36
     gl: 14
@@ -129,20 +129,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 5
     band: moderate
-    nrf: 37.6
-    nr: 58
+    nrf: 37.4
+    nr: 57.8
     lim: 20.4
     penalties:
-      satFat: 9.1
+      satFat: 9.2
       freeSugar: 6
-      sodium: 5.2
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "cheddar cheese"
@@ -154,27 +154,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 71
+    copper: 69
     vitE: 67
     selenium: 58
     manganese: 58
-    vitK: 48
-    vitA: 35
+    vitA: 38
+    vitK: 38
     calcium: 35
-    iron: 34
-    vitC: 33
+    iron: 33
+    vitC: 32
     phosphorus: 32
-    potassium: 30
-    zinc: 28
-    magnesium: 26
-    riboflavin: 25
-    thiamin: 19
-    niacin: 19
+    potassium: 29
+    zinc: 27
+    magnesium: 25
+    riboflavin: 24
+    thiamin: 18
+    niacin: 18
+    vitB6: 17
     pantothenicAcid: 16
-    vitB6: 16
     vitB12: 14
   processing:
-    minimallyProcessedPct: 28.8
+    minimallyProcessedPct: 28.6
     ultraProcessedPct: 6.6
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -182,16 +182,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.073
+    load: 11.243
     ratios:
-      oligos: 6.682
-      fructose: 8.463
+      oligos: 3.992
+      fructose: 8.978
       polyols: 0
       lactose: 0.538
     perServing:
-      fructan_g: 1.211
-      gos_g: 0.199
-      excessFructose_g: 1.269
+      fructan_g: 0.665
+      gos_g: 0.207
+      excessFructose_g: 1.347
       lactose_g: 0.538
       sorbitol_g: 0
       mannitol_g: 0

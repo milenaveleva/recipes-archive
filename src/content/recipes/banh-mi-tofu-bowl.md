@@ -172,7 +172,7 @@ ingredients:
     note: chopped
     grams: 12
     milliliters: 29.5736
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 1 serrano chilli, sliced
@@ -187,13 +187,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 785
-    energyKj: 3285
+    energyKj: 3284
     protein_g: 45.9
     fat_g: 30.8
     satFat_g: 5
-    carbs_g: 89.8
+    carbs_g: 89.7
     fiber_g: 11.5
-    sugar_g: 18.1
+    sugar_g: 18.2
     sodium_mg: 1469
     availableCarb_g: 78.2
   glycemic:
@@ -203,7 +203,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: 0
@@ -217,7 +217,7 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.1
+    nrf: 50
     nr: 63.1
     lim: 13.1
     penalties:
@@ -236,19 +236,19 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 216
-    copper: 118
+    copper: 117
     calcium: 113
     selenium: 95
+    vitA: 63
     thiamin: 63
-    vitA: 62
     magnesium: 60
     phosphorus: 57
     vitB6: 49
     zinc: 49
     vitC: 48
     niacin: 45
-    vitK: 42
     iron: 41
+    vitK: 40
     riboflavin: 36
     pantothenicAcid: 27
     potassium: 27
@@ -264,16 +264,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.249
+    load: 5.771
     ratios:
-      oligos: 4.086
-      fructose: 3.096
+      oligos: 3.33
+      fructose: 3.241
       polyols: 0.5
       lactose: 0.73
     perServing:
-      fructan_g: 0.566
-      gos_g: 0.42
-      excessFructose_g: 0.464
+      fructan_g: 0.412
+      gos_g: 0.422
+      excessFructose_g: 0.486
       lactose_g: 0.73
       sorbitol_g: 0.078
       mannitol_g: 0.122

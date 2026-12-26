@@ -65,7 +65,7 @@ ingredients:
     unit: g
     item: black olives
     grams: 100
-    fdcId: 82013032
+    fdcId: 86000251
     matchConfidence: high
     cooking: raw
   - raw: 4 tbsp extra virgin olive oil
@@ -126,18 +126,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 750
-    energyKj: 3136
-    protein_g: 43.8
+    energyKcal: 749
+    energyKj: 3132
+    protein_g: 43.6
     fat_g: 54
     satFat_g: 16.4
-    carbs_g: 28.7
+    carbs_g: 27.3
     fiber_g: 7.5
     sugar_g: 15.3
     sodium_mg: 2041
-    availableCarb_g: 21.2
+    availableCarb_g: 20.5
   glycemic:
-    gi: 15
+    gi: 16
     gl: 3
     giBand: low
     glBand: low
@@ -156,16 +156,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.41
   balance:
-    score: 5
-    band: moderate
-    nrf: 32
-    nr: 56.5
+    score: 4
+    band: low
+    nrf: 29.3
+    nr: 53.8
     lim: 24.5
     penalties:
       satFat: 11
       freeSugar: 1.7
-      sodium: 11.8
-    coverage: 1
+      sodium: 11.9
+    coverage: 0.93
     energySources:
       - name: "extra virgin olive oil"
         pct: 32
@@ -176,28 +176,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 70
     vitC: 59
     iron: 56
     riboflavin: 55
     vitB12: 53
-    calcium: 48
+    vitE: 49
+    calcium: 49
     vitK: 38
-    vitB6: 33
     magnesium: 33
-    copper: 32
+    vitB6: 32
     pantothenicAcid: 30
     phosphorus: 29
     potassium: 27
-    zinc: 27
+    zinc: 26
     selenium: 23
-    manganese: 22
+    copper: 22
     thiamin: 21
+    manganese: 20
     folate: 19
-    vitA: 16
+    vitA: 15
     niacin: 10
   processing:
-    minimallyProcessedPct: 61.4
+    minimallyProcessedPct: 61.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -229,6 +229,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

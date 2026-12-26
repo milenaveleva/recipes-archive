@@ -1,0 +1,215 @@
+---
+title: Spanakopita Spinach Pie
+description: "An easy skillet take on spanakopita: a dill-scented spinach, egg, cottage cheese and feta filling under crisp, crinkled layers of oiled filo, cut into neat wedges."
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/11/side-view-of-Low-FODMAP-Spanakopita-Spinach-Pie-on-white-plate.jpg
+imageAlt: Spanakopita Spinach Pie
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-spanakopita-spinach-pie/
+  kcalPerServing: 210
+servings: 6
+prepTime: PT15M
+cookTime: PT30M
+totalTime: PT45M
+cuisine: Greek
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 2 1/4 tbsp olive oil
+    quantity: 2.25
+    unit: tbsp
+    item: olive oil
+    grams: 30.4
+    milliliters: 33.2703
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 32 g spring onion greens, finely chopped
+    quantity: 32
+    unit: g
+    item: spring onion greens
+    note: finely chopped
+    grams: 32
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: fried
+  - raw: 3 eggs, at room temperature
+    quantity: 3
+    item: eggs
+    note: at room temperature
+    grams: 150
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 160 g cottage cheese
+    quantity: 160
+    unit: g
+    item: cottage cheese
+    grams: 160
+    fdcId: 172179
+    matchConfidence: high
+    cooking: baked
+  - raw: 55 g feta, crumbled
+    quantity: 55
+    unit: g
+    item: feta
+    note: crumbled
+    grams: 55
+    fdcId: 87000108
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp dried dill
+    quantity: 1
+    unit: tbsp
+    item: dried dill
+    grams: 3
+    milliliters: 14.7868
+    fdcId: 171322
+    matchConfidence: medium
+    cooking: baked
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 455 g frozen spinach, thawed and squeezed very dry
+    quantity: 455
+    unit: g
+    item: frozen spinach
+    note: thawed and squeezed very dry
+    grams: 455
+    fdcId: 168462
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 sheets filo dough
+    quantity: 5
+    item: sheets filo dough
+    grams: 95
+    fdcId: 84006497
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 200
+    energyKj: 836
+    protein_g: 11.6
+    fat_g: 11.6
+    satFat_g: 3.4
+    carbs_g: 13.7
+    fiber_g: 2.2
+    sugar_g: 1.7
+    sodium_mg: 442
+    availableCarb_g: 11.5
+  glycemic:
+    gi: 39
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 7
+    band: high
+    nrf: 66.7
+    nr: 85
+    lim: 18.3
+    penalties:
+      satFat: 8.6
+      freeSugar: 0.1
+      sodium: 9.6
+    coverage: 1
+    energySources:
+      - name: "sheets filo dough"
+        pct: 24
+      - name: "olive oil"
+        pct: 22
+      - name: "eggs"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 315
+    vitA: 46
+    manganese: 39
+    folate: 31
+    riboflavin: 29
+    selenium: 24
+    copper: 18
+    vitC: 17
+    vitE: 17
+    iron: 17
+    magnesium: 17
+    phosphorus: 15
+    vitB6: 14
+    vitB12: 14
+    choline: 14
+    calcium: 13
+    pantothenicAcid: 11
+    potassium: 11
+    zinc: 11
+  processing:
+    minimallyProcessedPct: 74.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.781
+    ratios:
+      oligos: 1.238
+      fructose: 0.373
+      polyols: 0
+      lactose: 0.715
+    perServing:
+      fructan_g: 0.232
+      gos_g: 0.045
+      excessFructose_g: 0.056
+      lactose_g: 0.715
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Put a rack in the middle of the oven and heat it to 180°C (350°F).
+2. Warm the olive oil in a 25 cm ovenproof frying pan, preferably non-stick, over medium heat. Pour about 1 1/2 tablespoons of it into a small bowl for the filo.
+3. Cook the spring onion greens in the oil left in the pan for a minute or two until soft, then take the pan off the heat.
+4. In a bowl, whisk the eggs with the cottage cheese, feta and dill and season generously with pepper. Stir in the spinach, then tip the mixture into the pan, mix it with the spring onions and spread it level.
+5. Lay a sheet of filo over the filling, tucking the edges down the sides, and brush it with some of the reserved oil. Add the next sheet at right angles to the first, brush and tuck, and continue until all the filo is used, finishing with a well-oiled top.
+6. Bake for 30 to 40 minutes, until deep golden and crisp. Rest for at least 5 minutes, then cut into wedges with a serrated knife, taking care not to scratch the pan, and serve hot.
+7. The drier the spinach, the cleaner the wedges: wring it out in a clean tea towel until no more water runs out.

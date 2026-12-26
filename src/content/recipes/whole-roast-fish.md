@@ -1,0 +1,192 @@
+---
+title: Whole Roast Fish
+description: A whole snapper or sea bass brushed with garlic oil, its slashes and cavity stuffed with lemon slices, parsley, fresh herbs and spring onion greens, and roasted in a very hot oven.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/11/Low-FODMAP-Whole-Roast-Fish-on-sheet-pan-stuffed-with-lemons-and-herbs.jpg
+imageAlt: Whole Roast Fish
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-whole-roast-fish/
+  kcalPerServing: 222
+servings: 4
+prepTime: PT5M
+cookTime: PT20M
+totalTime: PT25M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 910 g whole red snapper, cleaned and scaled
+    quantity: 910
+    unit: g
+    item: whole red snapper
+    note: cleaned and scaled
+    grams: 910
+    fdcId: 173698
+    matchConfidence: medium
+    eatenFraction: 0.5
+    cooking: baked
+  - raw: 3 tbsp garlic-infused olive oil
+    quantity: 3
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: baked
+  - raw: black pepper, freshly ground, to taste
+    item: black pepper
+    note: freshly ground, to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 8 g flat-leaf parsley, fresh, chopped
+    quantity: 8
+    unit: g
+    item: flat-leaf parsley
+    note: fresh, chopped
+    grams: 8
+    fdcId: 170416
+    matchConfidence: high
+    cooking: baked
+  - raw: 8 g basil, fresh, chopped
+    quantity: 8
+    unit: g
+    item: basil
+    note: fresh, chopped
+    grams: 8
+    fdcId: 172232
+    matchConfidence: high
+    cooking: baked
+  - raw: 16 g spring onion greens, chopped
+    quantity: 16
+    unit: g
+    item: spring onion greens
+    note: chopped
+    grams: 16
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 lemon, thinly sliced crosswise
+    quantity: 1
+    item: lemon
+    note: thinly sliced crosswise
+    grams: 100
+    fdcId: 86000021
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 217
+    energyKj: 907
+    protein_g: 23.6
+    fat_g: 12
+    satFat_g: 1.8
+    carbs_g: 1.8
+    fiber_g: 0.5
+    sugar_g: 1
+    sodium_mg: 76
+    availableCarb_g: 1.3
+  glycemic:
+    gi: 10
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 7
+    band: high
+    nrf: 49.7
+    nr: 55.3
+    lim: 5.7
+    penalties:
+      satFat: 4.1
+      freeSugar: 0
+      sodium: 1.5
+    coverage: 1
+    energySources:
+      - name: "whole red snapper"
+        pct: 52
+      - name: "garlic-infused olive oil"
+        pct: 41
+      - name: "lemon"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 128
+    selenium: 79
+    vitD: 52
+    vitK: 45
+    vitB6: 25
+    vitE: 19
+    phosphorus: 19
+    vitC: 18
+    pantothenicAcid: 16
+    choline: 14
+    potassium: 12
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.615
+    ratios:
+      oligos: 0.551
+      fructose: 0.128
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.104
+      gos_g: 0.006
+      excessFructose_g: 0.019
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Set a shelf in the upper third of the oven and heat it to 230°C (450°F). Take the fish out of the fridge about 15 minutes ahead so it isn't fridge-cold, and have ready a rimmed roasting tray big enough to hold it.
+2. Put the fish on the tray and cut three slashes across each side, right down to the bone. Brush it all over, inside and out, with the garlic oil and grind over some pepper. Toss the parsley, basil and spring onion greens together.
+3. Push a lemon slice and a little of the herb mixture into each slash, then fill the belly with the remaining lemon and herbs.
+4. Roast for about 20 minutes, until the flesh is opaque and lifts easily from the bone. Serve straight away, lifting the fillets off the frame and looking out for small bones.
+5. For an even quicker version, skip the chopping and stuff whole herb sprigs into the cavity with the lemon.

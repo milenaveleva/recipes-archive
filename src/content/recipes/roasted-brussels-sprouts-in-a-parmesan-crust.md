@@ -33,7 +33,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 100
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: baked
   - raw: 3 tbsp extra virgin olive oil
@@ -88,15 +88,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 211
-    energyKj: 883
-    protein_g: 13.4
-    fat_g: 12
-    satFat_g: 3.9
-    carbs_g: 16.7
+    energyKcal: 207
+    energyKj: 867
+    protein_g: 13.1
+    fat_g: 11.6
+    satFat_g: 3.5
+    carbs_g: 16.6
     fiber_g: 8.1
-    sugar_g: 5.8
-    sodium_mg: 293
+    sugar_g: 5.7
+    sodium_mg: 206
     availableCarb_g: 8.4
   glycemic:
     gi: 15
@@ -118,23 +118,23 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 9
+    score: 10
     band: excellent
-    nrf: 141.2
-    nr: 156.5
-    lim: 15.3
+    nrf: 145.5
+    nr: 158.3
+    lim: 12.8
     penalties:
-      satFat: 9.3
+      satFat: 8.4
       freeSugar: 0
-      sodium: 6
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "Brussels sprouts"
-        pct: 37
+        pct: 38
       - name: "Parmesan"
-        pct: 33
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -143,20 +143,20 @@ nutrition:
     manganese: 26
     vitB6: 22
     folate: 22
-    calcium: 20
+    calcium: 19
     phosphorus: 19
     thiamin: 18
     vitE: 17
     potassium: 17
-    riboflavin: 16
-    copper: 15
-    magnesium: 12
-    zinc: 12
+    riboflavin: 15
+    copper: 14
     selenium: 12
     vitA: 11
     pantothenicAcid: 11
+    magnesium: 11
+    zinc: 11
   processing:
-    minimallyProcessedPct: 67.2
+    minimallyProcessedPct: 68.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -164,17 +164,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.156
+    load: 4.153
     ratios:
       oligos: 3.465
       fructose: 0.033
       polyols: 1.325
-      lactose: 0.025
+      lactose: 0.018
     perServing:
       fructan_g: 0.681
       gos_g: 0.012
       excessFructose_g: 0.005
-      lactose_g: 0.025
+      lactose_g: 0.018
       sorbitol_g: 0.265
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

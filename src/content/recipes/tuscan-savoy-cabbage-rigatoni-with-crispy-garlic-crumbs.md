@@ -69,7 +69,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 60
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: boiled
   - raw: 50 g whole-wheat breadcrumbs
@@ -112,15 +112,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 564
-    energyKj: 2359
-    protein_g: 21.4
-    fat_g: 23
-    satFat_g: 5.3
+    energyKcal: 560
+    energyKj: 2345
+    protein_g: 21.1
+    fat_g: 22.7
+    satFat_g: 4.9
     carbs_g: 74.8
     fiber_g: 11.8
-    sugar_g: 5.7
-    sodium_mg: 373
+    sugar_g: 5.5
+    sodium_mg: 294
     availableCarb_g: 62.9
   glycemic:
     gi: 50
@@ -137,20 +137,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 33
-    nr: 40.9
-    lim: 7.9
+    nrf: 33.8
+    nr: 40.7
+    lim: 7
     penalties:
-      satFat: 4.7
+      satFat: 4.4
       freeSugar: 0.3
-      sodium: 2.9
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat rigatoni"
@@ -158,19 +158,19 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 25
       - name: "Parmesan cheese"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 132
-    selenium: 131
+    selenium: 130
     vitK: 68
     copper: 53
     niacin: 36
-    phosphorus: 35
+    phosphorus: 34
     vitC: 33
     magnesium: 33
-    zinc: 32
+    zinc: 31
     thiamin: 30
     folate: 29
     vitB6: 27
@@ -180,7 +180,7 @@ nutrition:
     riboflavin: 19
     iron: 18
   processing:
-    minimallyProcessedPct: 80.4
+    minimallyProcessedPct: 80.9
     ultraProcessedPct: 8.6
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -188,17 +188,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.092
+    load: 4.089
     ratios:
       oligos: 3.543
       fructose: 0.424
       polyols: 0.651
-      lactose: 0.023
+      lactose: 0.017
     perServing:
       fructan_g: 0.719
       gos_g: 0.074
       excessFructose_g: 0.064
-      lactose_g: 0.023
+      lactose_g: 0.017
       sorbitol_g: 0.13
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

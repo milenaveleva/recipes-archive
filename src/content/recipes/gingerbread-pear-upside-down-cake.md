@@ -1,0 +1,292 @@
+---
+title: Gingerbread Pear Upside-Down Cake
+description: Dark, spiced molasses gingerbread baked over a layer of pear wedges in a brown sugar and allspice glaze, then turned out so the glossy fruit sits on top.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2023/11/Lower-FODMAP-Gingerbread-Pear-Upside-Down-Cake-on-silver-platter-and-red-plaid-napkin-beneath.jpg
+imageAlt: Gingerbread Pear Upside-Down Cake
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/lower-fodmap-gingerbread-pear-upside-down-cake/
+  kcalPerServing: 164
+servings: 24
+prepTime: PT15M
+cookTime: PT50M
+totalTime: PT1H5M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 6 tbsp olive oil
+    group: Pear topping
+    quantity: 6
+    unit: tbsp
+    item: olive oil
+    grams: 81
+    milliliters: 88.7208
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 80 g honey
+    group: Pear topping
+    quantity: 80
+    unit: g
+    item: honey
+    grams: 80
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: ⅛ tsp ground allspice
+    group: Pear topping
+    quantity: 0.125
+    unit: tsp
+    item: ground allspice
+    grams: 0.2
+    milliliters: 0.616115
+    fdcId: 171315
+    matchConfidence: medium
+    cooking: baked
+  - raw: 280 g canned pears in juice, drained and cut into 2.5 cm wedges
+    group: Pear topping
+    quantity: 280
+    unit: g
+    item: canned pears in juice
+    note: drained and cut into 2.5 cm wedges
+    grams: 280
+    fdcId: 92006608
+    matchConfidence: high
+    cooking: baked
+  - raw: 254 g brown rice flour
+    group: Cake
+    quantity: 254
+    unit: g
+    item: brown rice flour
+    grams: 254
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp candied ginger, minced
+    group: Cake
+    quantity: 2
+    unit: tbsp
+    item: candied ginger
+    note: minced
+    grams: 20
+    milliliters: 29.5736
+    fdcId: 9000143
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp baking soda
+    group: Cake
+    quantity: 1
+    unit: tsp
+    item: baking soda
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 6 tbsp olive oil
+    group: Cake
+    quantity: 6
+    unit: tbsp
+    item: olive oil
+    grams: 81
+    milliliters: 88.7208
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 53 g honey
+    group: Cake
+    quantity: 53
+    unit: g
+    item: honey
+    grams: 53
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg, at room temperature
+    group: Cake
+    quantity: 1
+    item: egg
+    note: at room temperature
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp vanilla extract
+    group: Cake
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 180 ml honey
+    group: Cake
+    quantity: 180
+    unit: ml
+    item: honey
+    grams: 257.9
+    milliliters: 180
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 180 ml boiling water
+    group: Cake
+    quantity: 180
+    unit: ml
+    item: boiling water
+    grams: 180.3
+    milliliters: 180
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 1 1/2 tsp ground cinnamon
+    group: Cake
+    quantity: 1.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 3.9
+    milliliters: 7.39338
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 1/2 tsp ground ginger
+    group: Cake
+    quantity: 1.5
+    unit: tsp
+    item: ground ginger
+    grams: 2.6
+    milliliters: 7.39338
+    fdcId: 170926
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp ground allspice
+    group: Cake
+    quantity: 0.25
+    unit: tsp
+    item: ground allspice
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 171315
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¼ tsp ground cloves
+    group: Cake
+    quantity: 0.25
+    unit: tsp
+    item: ground cloves
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 171321
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 160
+    energyKj: 668
+    protein_g: 1.1
+    fat_g: 7.3
+    satFat_g: 1.1
+    carbs_g: 24
+    fiber_g: 0.7
+    sugar_g: 15.1
+    sodium_mg: 57
+    availableCarb_g: 23.3
+  glycemic:
+    gi: 62
+    gl: 14
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: D
+    points: 16
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 1
+    band: poor
+    nrf: -11
+    nr: 12.7
+    lim: 23.7
+    penalties:
+      satFat: 3.3
+      freeSugar: 18.8
+      sodium: 1.6
+    coverage: 1
+    energySources:
+      - name: "olive oil"
+        pct: 37
+      - name: "honey"
+        pct: 31
+      - name: "brown rice flour"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 22
+  processing:
+    minimallyProcessedPct: 95.5
+    ultraProcessedPct: 1.7
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.674
+    ratios:
+      oligos: 0.027
+      fructose: 7.723
+      polyols: 0.937
+      lactose: 0
+    perServing:
+      fructan_g: 0.001
+      gos_g: 0.007
+      excessFructose_g: 1.158
+      lactose_g: 0
+      sorbitol_g: 0.187
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Set a shelf in the middle of the oven and heat it to 180°C (350°F). Have ready a flat serving plate at least 30 cm across.
+2. For the topping, spray a 25 cm round cake tin with oil. Warm the olive oil, honey and allspice in a small pan over medium heat, stirring, until it simmers, then whisk hard for about 30 seconds until it looks creamy. Pour it into the tin and lay the pear wedges over it in a neat pattern.
+3. For the cake, whisk the flour, candied ginger and baking soda together in a bowl. In a jug, whisk the molasses into the boiling water, then whisk in the cinnamon, ground ginger, allspice and cloves.
+4. Beat the olive oil and honey with an electric mixer for a couple of minutes until thick, scrape down the bowl, then beat in the egg and the vanilla.
+5. Add the flour mixture and the molasses mixture alternately in three rounds, beating well each time, until the batter is smooth.
+6. Pour the batter gently over the pears and bake for 35 to 45 minutes, until the cake starts to shrink from the sides and a toothpick in the centre comes out clean.
+7. Leave it in the tin for 10 minutes, run a thin spatula around the edge and turn it out onto the plate; press back any pear or glaze that sticks. Serve warm or at room temperature, ideally within a day; it keeps covered at room temperature overnight.

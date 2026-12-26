@@ -93,7 +93,7 @@ ingredients:
     item: spring onion greens
     note: chopped
     grams: 48
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 43 g pitted Kalamata olives, halved
@@ -127,13 +127,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 186
-    energyKj: 778
+    energyKj: 777
     protein_g: 14
     fat_g: 11.5
     satFat_g: 1.7
-    carbs_g: 6.7
+    carbs_g: 6.6
     fiber_g: 1.7
-    sugar_g: 1.7
+    sugar_g: 1.8
     sodium_mg: 274
     availableCarb_g: 4.9
   glycemic:
@@ -158,8 +158,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.4
-    nr: 56.4
+    nrf: 45.2
+    nr: 56.3
     lim: 11.1
     penalties:
       satFat: 4.6
@@ -177,13 +177,13 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 149
-    vitK: 71
+    vitK: 68
     selenium: 62
     vitB12: 28
     vitC: 23
     riboflavin: 22
     vitE: 17
-    zinc: 14
+    zinc: 13
     phosphorus: 12
     niacin: 10
     choline: 10
@@ -193,19 +193,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.068
+    load: 1.607
     ratios:
-      oligos: 1.53
-      fructose: 0.826
+      oligos: 0.773
+      fructose: 0.97
       polyols: 0.25
       lactose: 0
     perServing:
-      fructan_g: 0.299
-      gos_g: 0.007
-      excessFructose_g: 0.124
+      fructan_g: 0.146
+      gos_g: 0.009
+      excessFructose_g: 0.146
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.05

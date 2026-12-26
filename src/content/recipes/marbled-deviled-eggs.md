@@ -1,0 +1,169 @@
+---
+title: Marbled Deviled Eggs
+description: Hard-boiled eggs steeped in their cracked shells in deeply coloured water overnight for a marbled pattern, then halved and filled with a creamy mustard and chive yolk mixture.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/03/crackled-eggs-2.jpg
+imageAlt: Marbled Deviled Eggs
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-oscar-homage-shape-of-water-deviled-eggs/
+  kcalPerServing: 98
+servings: 24
+prepTime: PT20M
+totalTime: PT20M
+cuisine: American
+course: Appetizer
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 12 eggs, hard-boiled
+    quantity: 12
+    item: eggs
+    note: hard-boiled
+    grams: 600
+    fdcId: 171287
+    matchConfidence: high
+    cooking: boiled
+  - raw: gel food colouring, in green, blue and purple
+    item: gel food colouring
+    note: in green, blue and purple
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 6 tbsp Greek yogurt
+    quantity: 6
+    unit: tbsp
+    item: Greek yogurt
+    grams: 90
+    milliliters: 88.7208
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp Dijon mustard
+    quantity: 2
+    unit: tsp
+    item: Dijon mustard
+    grams: 10
+    milliliters: 9.85784
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 g chives, fresh, 2 tsp chopped plus a few longer pieces
+    quantity: 3
+    unit: g
+    item: chives
+    note: fresh, 2 tsp chopped plus a few longer pieces
+    grams: 3
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 40
+    energyKj: 168
+    protein_g: 3.5
+    fat_g: 2.6
+    satFat_g: 0.9
+    carbs_g: 0.4
+    fiber_g: 0
+    sugar_g: 0.3
+    sodium_mg: 46
+    availableCarb_g: 0.3
+  glycemic:
+    gi: 10
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 32
+    nr: 47.9
+    lim: 16
+    penalties:
+      satFat: 10.9
+      freeSugar: 0
+      sodium: 5
+    coverage: 1
+    energySources:
+      - name: "eggs"
+        pct: 89
+      - name: "Greek yogurt"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 15
+    choline: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.116
+    ratios:
+      oligos: 0.036
+      fructose: 0.001
+      polyols: 0
+      lactose: 0.098
+    perServing:
+      fructan_g: 0.007
+      gos_g: 0
+      excessFructose_g: 0
+      lactose_g: 0.098
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Once the hard-boiled eggs are cool enough to handle, tap them all over with the back of a spoon so the shells are covered in fine cracks but stay on the eggs.
+2. Fill three glass bowls with enough hot water to cover four eggs each. Whisk a generous amount of a different food colour into each bowl, about a teaspoon of paste to start, until the water is very deeply tinted. Put four cracked eggs in each bowl and leave them in the fridge overnight.
+3. Peel the eggs to reveal the marbling, then cut each one in half lengthwise. Tip the yolks into a bowl and arrange the whites, hollow side up, on a serving plate.
+4. Add the yogurt, mustard, a few turns of pepper and the 2 teaspoons of chopped chives to the yolks and mash with a fork until smooth and well blended.
+5. Spoon the filling back into the whites, heaping it slightly, and decorate with the longer pieces of chive. Serve, or keep covered in the fridge for up to 4 hours.

@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: parmesan cheese
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
   - raw: 30 g aged pecorino
@@ -92,15 +92,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 627
-    energyKj: 2622
-    protein_g: 20.5
-    fat_g: 35.1
-    satFat_g: 7.3
+    energyKcal: 624
+    energyKj: 2610
+    protein_g: 20.2
+    fat_g: 34.8
+    satFat_g: 7
     carbs_g: 63.5
     fiber_g: 9
-    sugar_g: 3.7
-    sodium_mg: 390
+    sugar_g: 3.6
+    sodium_mg: 325
     availableCarb_g: 54.5
   glycemic:
     gi: 49
@@ -124,13 +124,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.1
-    nr: 31.6
-    lim: 8.6
+    nrf: 23.6
+    nr: 31.5
+    lim: 7.9
     penalties:
-      satFat: 5.8
+      satFat: 5.6
       freeSugar: 0.1
-      sodium: 2.7
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -147,10 +147,10 @@ nutrition:
     copper: 67
     vitK: 45
     magnesium: 32
-    phosphorus: 31
-    zinc: 31
     niacin: 30
-    calcium: 25
+    phosphorus: 30
+    zinc: 30
+    calcium: 24
     thiamin: 23
     vitE: 22
     folate: 22
@@ -160,7 +160,7 @@ nutrition:
     iron: 18
     vitC: 11
   processing:
-    minimallyProcessedPct: 87
+    minimallyProcessedPct: 87.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -168,17 +168,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.075
+    load: 2.072
     ratios:
       oligos: 1.856
       fructose: 0.419
       polyols: 0
-      lactose: 0.019
+      lactose: 0.014
     perServing:
       fructan_g: 0.366
       gos_g: 0.082
       excessFructose_g: 0.063
-      lactose_g: 0.019
+      lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

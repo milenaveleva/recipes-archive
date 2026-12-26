@@ -1,0 +1,175 @@
+---
+title: Mint Chutney
+description: A bright green blender chutney of fresh mint, spring onion greens, serrano chilli, lemon and garam masala, for curries, grilled fish and snacks.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/08/closeup-chunky-low-FODMAP-Mint-Chutney-in-small-bowl-on-stone-surface.jpg
+imageAlt: Mint Chutney
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-mint-chutney/
+  kcalPerServing: 40
+servings: 8
+prepTime: PT5M
+totalTime: PT5M
+cuisine: Indian
+course: Condiment
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 60 ml fresh lemon juice
+    quantity: 60
+    unit: ml
+    item: fresh lemon juice
+    grams: 61.9
+    milliliters: 60
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp garlic-infused olive oil
+    quantity: 2
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: raw
+  - raw: 26 g mint leaves, fresh
+    quantity: 26
+    unit: g
+    item: mint leaves
+    note: fresh
+    grams: 26
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+  - raw: 64 g spring onion greens, roughly chopped
+    quantity: 64
+    unit: g
+    item: spring onion greens
+    note: roughly chopped
+    grams: 64
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 green serrano chillies, stemmed and seeded
+    quantity: 2
+    item: green serrano chillies
+    note: stemmed and seeded
+    grams: 12
+    fdcId: 2747663
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp honey
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 6.3
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp garam masala
+    quantity: 1
+    unit: tsp
+    item: garam masala
+    grams: 2.8
+    milliliters: 4.92892
+    fdcId: 9000110
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 39
+    energyKj: 164
+    protein_g: 0.3
+    fat_g: 3.5
+    satFat_g: 0.5
+    carbs_g: 2.2
+    fiber_g: 0.5
+    sugar_g: 1.2
+    sodium_mg: 3
+    availableCarb_g: 1.7
+  glycemic:
+    gi: 37
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 40
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 0.94
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 44
+    nr: 55.3
+    lim: 11.3
+    penalties:
+      satFat: 6.7
+      freeSugar: 4.3
+      sodium: 0.3
+    coverage: 0.94
+    energySources:
+      - name: "garlic-infused olive oil"
+        pct: 76
+      - name: "spring onion greens"
+        pct: 6
+      - name: "honey"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.274
+    ratios:
+      oligos: 0.98
+      fructose: 0.585
+      polyols: 0.003
+      lactose: 0
+    perServing:
+      fructan_g: 0.185
+      gos_g: 0.011
+      excessFructose_g: 0.088
+      lactose_g: 0
+      sorbitol_g: 0.001
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Pour about 60 ml of the lemon juice into a blender first, then add the oil, mint, spring onion greens, chillies, honey and garam masala.
+2. Blend, stopping to scrape down the sides, until it is as smooth or as coarse as you like. Taste and sharpen with a little more lemon or sweeten with a pinch more honey if needed.
+3. Use straight away or keep it in a sealed jar in the fridge for up to 5 days.
+4. Swap the mint for the same weight of coriander leaves to make a coriander chutney.

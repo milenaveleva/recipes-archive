@@ -37,7 +37,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 100
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp sunflower oil
@@ -97,16 +97,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2275
-    protein_g: 17.3
-    fat_g: 21.3
-    satFat_g: 6.3
-    carbs_g: 71.8
+    energyKcal: 538
+    energyKj: 2251
+    protein_g: 16.7
+    fat_g: 20.8
+    satFat_g: 5.7
+    carbs_g: 71.7
     fiber_g: 3.5
-    sugar_g: 5.3
-    sodium_mg: 1258
-    availableCarb_g: 68.3
+    sugar_g: 5.1
+    sodium_mg: 1128
+    availableCarb_g: 68.2
   glycemic:
     gi: 65
     gl: 45
@@ -116,8 +116,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -129,44 +129,44 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.8
-    nr: 41
-    lim: 16.2
+    nrf: 26
+    nr: 40.7
+    lim: 14.7
     penalties:
-      satFat: 5.8
+      satFat: 5.3
       freeSugar: 0.3
-      sodium: 10.1
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 53
+        pct: 54
       - name: "Parmesan cheese"
-        pct: 19
+        pct: 18
       - name: "sunflower oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 138
-    vitA: 42
+    vitA: 41
     copper: 40
     vitE: 35
-    phosphorus: 35
-    magnesium: 34
-    vitB6: 32
+    phosphorus: 34
+    magnesium: 33
     thiamin: 31
-    pantothenicAcid: 28
-    calcium: 28
+    vitB6: 31
     niacin: 27
-    zinc: 25
+    pantothenicAcid: 27
+    calcium: 27
+    zinc: 24
     riboflavin: 20
-    vitB12: 15
+    vitB12: 13
     iron: 13
     vitC: 12
     potassium: 12
-    selenium: 12
+    selenium: 11
   processing:
-    minimallyProcessedPct: 78.3
+    minimallyProcessedPct: 79.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -174,17 +174,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.23
+    load: 9.225
     ratios:
       oligos: 7.666
       fructose: 0.105
       polyols: 2.984
-      lactose: 0.038
+      lactose: 0.028
     perServing:
       fructan_g: 1.433
       gos_g: 0.117
       excessFructose_g: 0.016
-      lactose_g: 0.038
+      lactose_g: 0.028
       sorbitol_g: 0
       mannitol_g: 0.597
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -1,0 +1,150 @@
+---
+title: Baked Potato
+description: Classic oven-baked russet potatoes with a crisp, oil-rubbed skin and a fluffy centre, split open and finished with black pepper.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/02/No-FODMAP-baked-potato-closeup-on-white-plate.jpg
+imageAlt: Baked Potato
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/no-fodmap-baked-potato/
+  kcalPerServing: 176
+servings: 2
+prepTime: PT5M
+cookTime: PT40M
+totalTime: PT45M
+cuisine: American
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 2 russet potatoes (about 225 g each)
+    quantity: 2
+    item: russet potatoes
+    note: about 225 g each
+    grams: 450
+    fdcId: 170027
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp olive oil
+    quantity: 1
+    unit: tsp
+    item: olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: ¼ tsp black pepper, freshly ground
+    quantity: 0.25
+    unit: tsp
+    item: black pepper
+    note: freshly ground
+    grams: 0.6
+    milliliters: 1.23223
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 198
+    energyKj: 830
+    protein_g: 4.8
+    fat_g: 2.4
+    satFat_g: 0.4
+    carbs_g: 40.8
+    fiber_g: 3
+    sugar_g: 1.4
+    sodium_mg: 11
+    availableCarb_g: 37.8
+  glycemic:
+    gi: 73
+    gl: 28
+    giBand: high
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.04
+  balance:
+    score: 5
+    band: moderate
+    nrf: 39.1
+    nr: 40.3
+    lim: 1.2
+    penalties:
+      satFat: 0.9
+      freeSugar: 0
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "russet potatoes"
+        pct: 90
+      - name: "olive oil"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB6: 44
+    copper: 25
+    potassium: 20
+    manganese: 17
+    niacin: 14
+    thiamin: 13
+    pantothenicAcid: 12
+    magnesium: 12
+    vitC: 11
+    iron: 11
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0
+    ratios:
+      oligos: 0
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Set a shelf in the upper third of the oven and heat it to 200°C (400°F).
+2. Scrub the potatoes well and dry them completely. Prick each one several times with a fork so it does not burst, then rub the skins with a little olive oil.
+3. Put the potatoes straight onto the oven shelf, or on a rack set over a sturdy baking tray, and bake for about 40 minutes, until a knife slides easily into the very centre.
+4. Cut a slit along the top of each potato about halfway down, squeeze the sides to push the flesh up, grind over some pepper and serve. A drizzle more olive oil is good too.

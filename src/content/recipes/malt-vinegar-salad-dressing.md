@@ -1,0 +1,139 @@
+---
+title: Malt Vinegar Salad Dressing
+description: A two-ingredient vinaigrette of fruity olive oil and tangy malt vinegar, shaken in a jar and seasoned with black pepper.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/02/Low-FODMAP-Malt-Vinegar-Salad-Dressing-on-gray-countertop.jpg
+imageAlt: Malt Vinegar Salad Dressing
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/no-fodmap-malt-vinegar-salad-dressing/
+  kcalPerServing: 198
+servings: 8
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Sauce
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 12 tbsp extra virgin olive oil
+    quantity: 12
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 162
+    milliliters: 177.4416
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 75 ml malt vinegar
+    quantity: 75
+    unit: ml
+    item: malt vinegar
+    grams: 76.1
+    milliliters: 75
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp black pepper, freshly ground
+    quantity: 0.25
+    unit: tsp
+    item: black pepper
+    note: freshly ground
+    grams: 0.6
+    milliliters: 1.23223
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 181
+    energyKj: 758
+    protein_g: 0
+    fat_g: 20.3
+    satFat_g: 2.8
+    carbs_g: 0.1
+    fiber_g: 0
+    sugar_g: 0
+    sodium_mg: 1
+    availableCarb_g: 0.1
+  glycemic:
+    gi: 15
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: D
+    points: 16
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 1
+    band: poor
+    nrf: 3.7
+    nr: 11.4
+    lim: 7.7
+    penalties:
+      satFat: 7.7
+      freeSugar: 0
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 99
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 19
+    vitK: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.048
+    ratios:
+      oligos: 0
+      fructose: 0.048
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 0.019
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Put the oil and vinegar in a screw-top jar, close it tightly and shake hard until emulsified. Add pepper to taste.
+2. Use straight away or keep it in the fridge for up to a week. Olive oil thickens when cold, so let the jar come back to room temperature, or stand it in a bowl of warm water for a few minutes, and shake again before using.
+3. For a tangier, slightly creamier dressing, shake in 2 tsp Dijon mustard.

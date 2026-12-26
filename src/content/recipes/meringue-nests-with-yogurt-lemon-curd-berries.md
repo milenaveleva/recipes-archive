@@ -1,0 +1,225 @@
+---
+title: Meringue Nests with Yogurt Lemon Curd & Berries
+description: Crisp meringue nests filled just before serving with a tangy swirl of lemon curd and yogurt and topped with fresh blueberries, raspberries and strawberries.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/04/overhead-view-meringue-nests-with-lemon-curd-copy.jpg
+imageAlt: Meringue Nests with Yogurt Lemon Curd & Berries
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/meringue-nests-with-yogurt-lemon-curd-berries/
+  kcalPerServing: 120
+servings: 10
+prepTime: PT15M
+totalTime: PT15M
+cuisine: French
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 4 egg whites, at room temperature
+    group: Meringue Nests
+    quantity: 4
+    item: egg whites
+    note: at room temperature
+    grams: 132
+    fdcId: 172183
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ tsp cream of tartar
+    group: Meringue Nests
+    quantity: 0.5
+    unit: tsp
+    item: cream of tartar
+    grams: 1.5
+    milliliters: 2.46446
+    fdcId: 175041
+    matchConfidence: medium
+    cooking: baked
+  - raw: 149 g honey
+    group: Meringue Nests
+    quantity: 149
+    unit: g
+    item: honey
+    grams: 149
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg yolk
+    group: Lemon Curd
+    quantity: 1
+    item: egg yolk
+    grams: 17
+    fdcId: 172184
+    matchConfidence: high
+    cooking: boiled
+  - raw: 23 g honey
+    group: Lemon Curd
+    quantity: 23
+    unit: g
+    item: honey
+    grams: 23
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 15 ml lemon juice
+    group: Lemon Curd
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp olive oil
+    group: Lemon Curd
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: boiled
+  - raw: 5 tbsp plain yogurt
+    group: To Finish
+    quantity: 5
+    unit: tbsp
+    item: plain yogurt
+    grams: 76.6
+    milliliters: 73.934
+    fdcId: 81013025
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g blueberries
+    group: To Finish
+    quantity: 100
+    unit: g
+    item: blueberries
+    grams: 100
+    fdcId: 171711
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g raspberries
+    group: To Finish
+    quantity: 100
+    unit: g
+    item: raspberries
+    grams: 100
+    fdcId: 167755
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g strawberries, hulled and sliced
+    group: To Finish
+    quantity: 100
+    unit: g
+    item: strawberries
+    note: hulled and sliced
+    grams: 100
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 97
+    energyKj: 405
+    protein_g: 2.3
+    fat_g: 2.2
+    satFat_g: 0.5
+    carbs_g: 18.3
+    fiber_g: 1.1
+    sugar_g: 16.5
+    sodium_mg: 28
+    availableCarb_g: 17.2
+  glycemic:
+    gi: 57
+    gl: 10
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -1.4
+    nr: 31.9
+    lim: 33.2
+    penalties:
+      satFat: 2.7
+      freeSugar: 29.3
+      sodium: 1.2
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 54
+      - name: "olive oil"
+        pct: 12
+      - name: "egg whites"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.821
+    ratios:
+      oligos: 0.006
+      fructose: 6.649
+      polyols: 0.05
+      lactose: 0.237
+    perServing:
+      fructan_g: 0.001
+      gos_g: 0
+      excessFructose_g: 0.997
+      lactose_g: 0.237
+      sorbitol_g: 0
+      mannitol_g: 0.01
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Make the nests: heat the oven to 95°C (200°F) and line a baking tray with baking paper. Whisk the egg whites in a clean, grease-free bowl on low speed until frothy, add the cream of tartar and turn the speed to high until soft peaks form, then add the honey gradually and whisk until stiff and glossy.
+2. Using two spoons, shape the meringue into 10 small mounds on the tray and hollow out the centre of each with the back of a spoon. Bake for about 2 hours, until dry and crisp, turning the tray once, then let them cool on the tray.
+3. Make the curd: whisk the egg yolk, honey, lemon juice and olive oil in a small heavy pan over medium-low heat, whisking all the time, until it thickens enough to coat the spoon and reaches 82°C (180°F); do not let it boil. Cool, then chill for at least 6 hours.
+4. Up to half an hour before serving, set the nests on a serving platter.
+5. Fold the lemon curd and yogurt together lightly in a small bowl, share it between the hollows of the nests and pile the berries on top. Serve straight away.
+6. For a thicker filling, drain the yogurt in a sieve lined with muslin or a coffee filter for about an hour before folding it into the curd.

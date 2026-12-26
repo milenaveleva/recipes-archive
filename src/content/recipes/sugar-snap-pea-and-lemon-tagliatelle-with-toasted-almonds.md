@@ -88,21 +88,21 @@ ingredients:
     item: Parmesan cheese
     note: grated
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 533
-    energyKj: 2228
-    protein_g: 20.2
-    fat_g: 22.8
-    satFat_g: 4.6
+    energyKcal: 530
+    energyKj: 2216
+    protein_g: 20
+    fat_g: 22.5
+    satFat_g: 4.3
     carbs_g: 68.2
     fiber_g: 10.8
-    sugar_g: 6
-    sodium_mg: 218
-    availableCarb_g: 57.5
+    sugar_g: 5.9
+    sodium_mg: 153
+    availableCarb_g: 57.4
   glycemic:
     gi: 47
     gl: 27
@@ -110,7 +110,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: 0
@@ -125,13 +125,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
-    nr: 46.7
-    lim: 6.1
+    nrf: 41.2
+    nr: 46.6
+    lim: 5.3
     penalties:
-      satFat: 4.3
+      satFat: 4
       freeSugar: 0.1
-      sodium: 1.8
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -144,16 +144,16 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 124
-    selenium: 121
+    selenium: 120
     copper: 60
     vitC: 46
     vitE: 33
     niacin: 33
     magnesium: 33
-    phosphorus: 33
+    phosphorus: 32
     zinc: 30
     thiamin: 28
-    riboflavin: 27
+    riboflavin: 26
     pantothenicAcid: 25
     iron: 24
     vitK: 23
@@ -161,7 +161,7 @@ nutrition:
     calcium: 18
     folate: 17
   processing:
-    minimallyProcessedPct: 90.3
+    minimallyProcessedPct: 90.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -169,17 +169,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.182
+    load: 4.18
     ratios:
       oligos: 3.658
       fructose: 1.029
       polyols: 0
-      lactose: 0.019
+      lactose: 0.014
     perServing:
       fructan_g: 0.743
       gos_g: 0.069
       excessFructose_g: 0.154
-      lactose_g: 0.019
+      lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

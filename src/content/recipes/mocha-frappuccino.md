@@ -1,0 +1,174 @@
+---
+title: Mocha Frappuccino
+description: "An iced mocha for one: cold coffee whisked with melted chocolate ganache and a splash of cream, poured over frozen coffee cubes so it never turns watery."
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/11/overhead-image-of-low-fodmap-mocha-vodka-frappuccino.jpg
+imageAlt: Mocha Frappuccino
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-mocha-vodka-frappuccino/
+  kcalPerServing: 115
+servings: 1
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 120 ml brewed coffee, at room temperature
+    quantity: 120
+    unit: ml
+    item: brewed coffee
+    note: at room temperature
+    grams: 120
+    milliliters: 120
+    fdcId: 171890
+    matchConfidence: medium
+    cooking: raw
+  - raw: 8 g semisweet chocolate, finely chopped
+    group: Ganache
+    quantity: 8
+    unit: g
+    item: semisweet chocolate
+    note: finely chopped
+    grams: 8
+    fdcId: 93000498
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 1/2 tsp plant-based cream
+    group: Ganache
+    quantity: 1.5
+    unit: tsp
+    item: plant-based cream
+    grams: 7.5
+    milliliters: 7.39338
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp plant-based cream
+    quantity: 1
+    unit: tbsp
+    item: plant-based cream
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 g coffee ice cubes (frozen brewed coffee)
+    quantity: 120
+    unit: g
+    item: coffee ice cubes
+    note: frozen brewed coffee
+    grams: 120
+    fdcId: 171890
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 g dark chocolate shavings
+    quantity: 2
+    unit: g
+    item: dark chocolate shavings
+    grams: 2
+    fdcId: 94662726
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 85
+    energyKj: 354
+    protein_g: 1.5
+    fat_g: 6.5
+    satFat_g: 1.9
+    carbs_g: 6.5
+    fiber_g: 0.6
+    sugar_g: 1.4
+    sodium_mg: 11
+    availableCarb_g: 5.2
+  glycemic:
+    gi: 54
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: 2
+    category: beverage
+    version: "2023"
+    coverage: 0.97
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 20.3
+    nr: 34.5
+    lim: 14.1
+    penalties:
+      satFat: 11.1
+      freeSugar: 2.4
+      sodium: 0.6
+    coverage: 0.97
+    energySources:
+      - name: "semisweet chocolate"
+        pct: 45
+      - name: "plant-based cream"
+        pct: 40
+      - name: "dark chocolate shavings"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    riboflavin: 15
+    pantothenicAcid: 13
+  processing:
+    minimallyProcessedPct: 2.8
+    ultraProcessedPct: 97.2
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.517
+    ratios:
+      oligos: 0.517
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.025
+      gos_g: 0.078
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Freeze some brewed coffee in an ice-cube tray ahead of time.
+2. For the ganache, warm the 1 1/2 tsp of cream until steaming, pour it over the chopped chocolate and stir until smooth and runny.
+3. In a tall glass, whisk the cooled coffee with the melted ganache and the tablespoon of cream until evenly blended.
+4. Drop in the coffee ice cubes, scatter the chocolate shavings over the top and drink straight away.
+5. If you like it sweeter, stir in a little honey while the coffee is still warm so it dissolves.

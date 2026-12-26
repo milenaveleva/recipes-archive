@@ -1,0 +1,225 @@
+---
+title: Salmon Potato Salad with Green Beans
+description: Warm golden potatoes and green beans folded through flaked salmon in a creamy balsamic, mustard and dill dressing; a quick lunch that is good warm or at room temperature.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/05/horizontal-image-of-low-FODMAP-Salmon-Potato-Salad-with-green-beans-and-dill-sprigs-on-white-oval-platter-blue-background.jpg
+imageAlt: Salmon Potato Salad with Green Beans
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-salmon-potato-salad-with-green-beans/
+  kcalPerServing: 351
+servings: 4
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: American
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 455 g yellow potatoes, scrubbed and cut into large bite-sized pieces
+    group: Salad
+    quantity: 455
+    unit: g
+    item: yellow potatoes
+    note: scrubbed and cut into large bite-sized pieces
+    grams: 455
+    fdcId: 170026
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 115 g green beans, trimmed
+    group: Salad
+    quantity: 115
+    unit: g
+    item: green beans
+    note: trimmed
+    grams: 115
+    fdcId: 169961
+    matchConfidence: high
+    cooking: boiled
+  - raw: 400 g salmon fillet
+    group: Salad
+    quantity: 400
+    unit: g
+    item: salmon fillet
+    grams: 400
+    fdcId: 175167
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp extra-virgin olive oil
+    group: Dressing
+    quantity: 3
+    unit: tbsp
+    item: extra-virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp balsamic vinegar
+    group: Dressing
+    quantity: 2
+    unit: tbsp
+    item: balsamic vinegar
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 94975471
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp Dijon mustard
+    group: Dressing
+    quantity: 1
+    unit: tsp
+    item: Dijon mustard
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    group: Dressing
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp plain Greek yogurt
+    group: Dressing
+    quantity: 2
+    unit: tbsp
+    item: plain Greek yogurt
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 171304
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp dill, fresh, chopped
+    group: Dressing
+    quantity: 2
+    unit: tbsp
+    item: dill
+    note: fresh, chopped
+    grams: 1.1
+    milliliters: 29.5736
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 411
+    energyKj: 1720
+    protein_g: 24.1
+    fat_g: 24.2
+    satFat_g: 4.7
+    carbs_g: 24
+    fiber_g: 3.3
+    sugar_g: 3.8
+    sodium_mg: 101
+    availableCarb_g: 20.7
+  glycemic:
+    gi: 56
+    gl: 12
+    giBand: medium
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 85
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 5
+    band: moderate
+    nrf: 34
+    nr: 40.7
+    lim: 6.8
+    penalties:
+      satFat: 5.7
+      freeSugar: 0
+      sodium: 1.1
+    coverage: 1
+    energySources:
+      - name: "salmon fillet"
+        pct: 51
+      - name: "extra-virgin olive oil"
+        pct: 22
+      - name: "yellow potatoes"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 117
+    niacin: 63
+    vitB6: 63
+    selenium: 46
+    vitD: 44
+    pantothenicAcid: 31
+    vitE: 30
+    vitC: 26
+    phosphorus: 26
+    thiamin: 25
+    copper: 22
+    riboflavin: 19
+    potassium: 19
+    choline: 18
+    vitK: 17
+    magnesium: 15
+    folate: 11
+    manganese: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.809
+    ratios:
+      oligos: 0.031
+      fructose: 0.512
+      polyols: 0.183
+      lactose: 0.196
+    perServing:
+      fructan_g: 0.005
+      gos_g: 0.001
+      excessFructose_g: 0.077
+      lactose_g: 0.196
+      sorbitol_g: 0.044
+      mannitol_g: 0.029
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Heat the oven to 200°C (400°F), lay the salmon on a lined baking sheet and roast for 12 to 15 minutes, until it flakes easily. Let it cool a little, then flake it into a large bowl, discarding any skin.
+2. Boil or steam the potatoes in a covered pan big enough to take the beans later. When they are a few minutes short of tender, add the beans, cover again and cook until both are just done. Drain.
+3. For the dressing, whisk or shake the oil, vinegar and mustard together, add pepper, then work in the yogurt and dill.
+4. Tip the warm potatoes and beans onto the salmon, pour over some of the dressing and fold gently until everything is coated, adding more dressing to taste.
+5. Serve warm or at room temperature. It keeps in a sealed container in the fridge for up to 3 days; let it come back to room temperature before eating.

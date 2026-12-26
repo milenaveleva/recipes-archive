@@ -32,7 +32,7 @@ ingredients:
     note: finely chopped
     grams: 12
     milliliters: 29.5736
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: black pepper, to taste
@@ -69,7 +69,7 @@ nutrition:
     satFat_g: 2
     carbs_g: 31
     fiber_g: 2.3
-    sugar_g: 1.1
+    sugar_g: 1.2
     sodium_mg: 9
     availableCarb_g: 28.7
   glycemic:
@@ -94,11 +94,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.2
-    nr: 26.6
+    nrf: 23.1
+    nr: 26.5
     lim: 3.4
     penalties:
-      satFat: 3.2
+      satFat: 3.3
       freeSugar: 0
       sodium: 0.1
     coverage: 1
@@ -115,30 +115,29 @@ nutrition:
     vitB6: 33
     vitE: 21
     copper: 19
-    vitK: 18
+    vitK: 17
     potassium: 15
     manganese: 13
     niacin: 11
-    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.752
+    load: 0.41
     ratios:
-      oligos: 0.74
-      fructose: 0.024
+      oligos: 0.362
+      fructose: 0.096
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.145
-      gos_g: 0.003
-      excessFructose_g: 0.004
+      fructan_g: 0.068
+      gos_g: 0.004
+      excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

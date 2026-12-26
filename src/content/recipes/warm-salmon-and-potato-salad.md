@@ -84,7 +84,7 @@ ingredients:
     item: spring onion greens
     note: sliced
     grams: 15
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp chives, fresh, snipped
@@ -109,16 +109,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 353
+    energyKcal: 352
     energyKj: 1475
     protein_g: 14
     fat_g: 19.9
     satFat_g: 2.5
-    carbs_g: 31.1
+    carbs_g: 31
     fiber_g: 4.1
     sugar_g: 1.9
     sodium_mg: 262
-    availableCarb_g: 27
+    availableCarb_g: 26.9
   glycemic:
     gi: 74
     gl: 20
@@ -162,7 +162,7 @@ nutrition:
     vitB12: 88
     vitE: 56
     vitC: 34
-    vitK: 34
+    vitK: 33
     vitB6: 32
     selenium: 32
     vitD: 31
@@ -174,8 +174,8 @@ nutrition:
     manganese: 15
     pantothenicAcid: 13
     calcium: 13
-    riboflavin: 12
     thiamin: 11
+    riboflavin: 11
     choline: 11
     iron: 11
   processing:
@@ -184,19 +184,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.457
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 1.029
     ratios:
-      oligos: 1.41
-      fructose: 0.094
+      oligos: 0.937
+      fructose: 0.184
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.269
-      gos_g: 0.013
-      excessFructose_g: 0.014
+      fructan_g: 0.173
+      gos_g: 0.015
+      excessFructose_g: 0.028
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

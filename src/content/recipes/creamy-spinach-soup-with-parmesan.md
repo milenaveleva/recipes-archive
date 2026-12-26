@@ -78,20 +78,20 @@ ingredients:
     item: Parmesan
     note: grated, to taste
     grams: 20
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 694
-    protein_g: 9.1
-    fat_g: 11.5
-    satFat_g: 2.1
+    energyKcal: 165
+    energyKj: 689
+    protein_g: 9
+    fat_g: 11.3
+    satFat_g: 2
     carbs_g: 10.2
     fiber_g: 4.7
     sugar_g: 2.3
-    sodium_mg: 349
+    sodium_mg: 323
     availableCarb_g: 5.5
   glycemic:
     gi: 12
@@ -115,17 +115,17 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 185
-    nr: 200.7
-    lim: 15.7
+    nrf: 187
+    nr: 201.7
+    lim: 14.7
     penalties:
-      satFat: 6.5
+      satFat: 6.1
       freeSugar: 0.1
-      sodium: 9.1
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 34
+        pct: 35
       - name: "frozen leaf spinach"
         pct: 28
       - name: "extra virgin olive oil"
@@ -139,7 +139,7 @@ nutrition:
     folate: 65
     vitE: 44
     vitC: 39
-    magnesium: 39
+    magnesium: 38
     copper: 34
     riboflavin: 30
     iron: 30
@@ -150,25 +150,25 @@ nutrition:
     phosphorus: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 52.1
-    ultraProcessedPct: 34.4
+    minimallyProcessedPct: 52.4
+    ultraProcessedPct: 34.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.58
+    load: 5.579
     ratios:
       oligos: 5.302
       fructose: 0.55
       polyols: 0
-      lactose: 0.008
+      lactose: 0.006
     perServing:
       fructan_g: 0.897
       gos_g: 0.163
       excessFructose_g: 0.082
-      lactose_g: 0.008
+      lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

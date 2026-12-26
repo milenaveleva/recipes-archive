@@ -103,7 +103,7 @@ ingredients:
     unit: g
     item: grated Parmesan cheese
     grams: 80
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp rapeseed or cooking oil
@@ -133,15 +133,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 262
-    energyKj: 1098
-    protein_g: 14
-    fat_g: 10.2
-    satFat_g: 4
+    energyKcal: 258
+    energyKj: 1079
+    protein_g: 13.6
+    fat_g: 9.7
+    satFat_g: 3.5
     carbs_g: 31.6
     fiber_g: 4.6
-    sugar_g: 5.6
-    sodium_mg: 1047
+    sugar_g: 5.5
+    sodium_mg: 942
     availableCarb_g: 27
   glycemic:
     gi: 42
@@ -163,21 +163,21 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
-    score: 4
-    band: low
-    nrf: 29.8
-    nr: 55.3
-    lim: 25.4
+    score: 5
+    band: moderate
+    nrf: 32
+    nr: 55.1
+    lim: 23.1
     penalties:
-      satFat: 7.6
+      satFat: 6.7
       freeSugar: 0.5
-      sodium: 17.3
+      sodium: 15.9
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 40
+        pct: 41
       - name: "grated Parmesan cheese"
-        pct: 32
+        pct: 30
       - name: "rapeseed or cooking oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -187,22 +187,22 @@ nutrition:
     selenium: 52
     manganese: 52
     copper: 27
-    calcium: 23
-    phosphorus: 23
+    calcium: 22
+    phosphorus: 22
     vitC: 18
     riboflavin: 18
     zinc: 17
     vitA: 16
     thiamin: 16
     niacin: 16
-    vitB6: 16
     magnesium: 16
+    vitB6: 15
     pantothenicAcid: 12
     folate: 12
-    vitB12: 12
+    vitB12: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 63.9
+    minimallyProcessedPct: 65.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -210,17 +210,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.391
+    load: 11.387
     ratios:
       oligos: 10.752
       fructose: 1.247
       polyols: 0
-      lactose: 0.03
+      lactose: 0.022
     perServing:
       fructan_g: 2.061
       gos_g: 0.11
       excessFructose_g: 0.187
-      lactose_g: 0.03
+      lactose_g: 0.022
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

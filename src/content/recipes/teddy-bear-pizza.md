@@ -94,21 +94,21 @@ ingredients:
     unit: g
     item: olives
     grams: 15
-    fdcId: 82013032
+    fdcId: 86000251
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 621
-    energyKj: 2598
-    protein_g: 19.4
+    energyKj: 2597
+    protein_g: 19.3
     fat_g: 40
     satFat_g: 8.1
-    carbs_g: 50.8
+    carbs_g: 50.4
     fiber_g: 9
     sugar_g: 8.5
     sodium_mg: 473
-    availableCarb_g: 41.8
+    availableCarb_g: 41.6
   glycemic:
     gi: 50
     gl: 21
@@ -124,21 +124,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 35.7
-    nr: 45.6
+    nrf: 34.8
+    nr: 44.6
     lim: 9.9
     penalties:
       satFat: 6.5
       freeSugar: 0
       sodium: 3.3
-    coverage: 1
+    coverage: 0.97
     energySources:
       - name: "rapeseed oil"
         pct: 39
@@ -150,19 +150,19 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 57
-    vitE: 51
+    vitE: 45
     vitC: 39
+    calcium: 32
     phosphorus: 32
-    calcium: 31
     vitA: 24
     iron: 24
     magnesium: 23
-    copper: 22
     potassium: 19
+    copper: 19
     riboflavin: 17
     vitB6: 16
     vitB12: 16
-    zinc: 15
+    zinc: 14
     manganese: 14
     thiamin: 10
     niacin: 10
@@ -199,6 +199,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

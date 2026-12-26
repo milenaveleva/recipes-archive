@@ -44,7 +44,7 @@ ingredients:
     item: Parmesan cheese
     note: finely grated
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: baked
   - raw: 100 ml plant-based cooking cream
@@ -122,15 +122,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1503
-    protein_g: 17.1
-    fat_g: 25.3
-    satFat_g: 9
+    energyKcal: 356
+    energyKj: 1491
+    protein_g: 16.8
+    fat_g: 25
+    satFat_g: 8.7
     carbs_g: 17.3
     fiber_g: 2.1
-    sugar_g: 6.4
-    sodium_mg: 367
+    sugar_g: 6.3
+    sodium_mg: 302
     availableCarb_g: 14
   glycemic:
     gi: 19
@@ -147,20 +147,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 8
     band: high
-    nrf: 78.6
-    nr: 95.7
-    lim: 17.1
+    nrf: 80
+    nr: 96
+    lim: 16
     penalties:
-      satFat: 12.6
+      satFat: 12.2
       freeSugar: 0.1
-      sodium: 4.4
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "ricotta"
@@ -174,45 +174,45 @@ nutrition:
   micronutrients:
     vitC: 168
     riboflavin: 44
-    vitA: 42
+    vitA: 41
     selenium: 36
     vitE: 34
     vitB6: 31
     vitB12: 27
-    calcium: 26
     phosphorus: 26
     vitK: 25
+    calcium: 25
     pantothenicAcid: 23
     choline: 20
     manganese: 20
     folate: 19
     copper: 18
-    zinc: 16
+    zinc: 15
     magnesium: 12
     potassium: 11
     thiamin: 10
     niacin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 44.8
-    ultraProcessedPct: 14.6
+    minimallyProcessedPct: 45.2
+    ultraProcessedPct: 14.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.35
+    load: 2.348
     ratios:
       oligos: 1.956
       fructose: 0.379
       polyols: 0.222
-      lactose: 0.188
+      lactose: 0.183
     perServing:
       fructan_g: 0.299
       gos_g: 0.101
       excessFructose_g: 0.057
-      lactose_g: 0.188
+      lactose_g: 0.183
       sorbitol_g: 0.044
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

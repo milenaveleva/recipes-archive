@@ -67,7 +67,7 @@ ingredients:
     unit: g
     item: Parmesan
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: 3 1/2 tbsp extra virgin olive oil
@@ -102,15 +102,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 606
-    energyKj: 2535
-    protein_g: 20.5
-    fat_g: 27.3
-    satFat_g: 5.6
+    energyKcal: 603
+    energyKj: 2523
+    protein_g: 20.2
+    fat_g: 27
+    satFat_g: 5.3
     carbs_g: 77.3
     fiber_g: 11
-    sugar_g: 10.8
-    sodium_mg: 402
+    sugar_g: 10.7
+    sodium_mg: 337
     availableCarb_g: 66.3
   glycemic:
     gi: 54
@@ -134,17 +134,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.6
-    nr: 40.4
-    lim: 7.8
+    nrf: 33.2
+    nr: 40.3
+    lim: 7.1
     penalties:
-      satFat: 4.6
+      satFat: 4.4
       freeSugar: 0.2
-      sodium: 2.9
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat orecchiette"
-        pct: 46
+        pct: 47
       - name: "extra virgin olive oil"
         pct: 17
       - name: "sun-dried tomatoes in oil"
@@ -154,13 +154,13 @@ nutrition:
   micronutrients:
     manganese: 137
     selenium: 130
-    copper: 69
+    copper: 68
     niacin: 42
     vitC: 41
     magnesium: 34
     phosphorus: 34
-    zinc: 32
     thiamin: 31
+    zinc: 31
     riboflavin: 27
     vitE: 25
     vitB6: 23
@@ -171,7 +171,7 @@ nutrition:
     potassium: 17
     folate: 14
   processing:
-    minimallyProcessedPct: 83.5
+    minimallyProcessedPct: 83.9
     ultraProcessedPct: 8
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -179,17 +179,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.942
+    load: 6.939
     ratios:
       oligos: 3.617
       fructose: 5.042
       polyols: 0.083
-      lactose: 0.019
+      lactose: 0.014
     perServing:
       fructan_g: 0.734
       gos_g: 0.074
       excessFructose_g: 0.756
-      lactose_g: 0.019
+      lactose_g: 0.014
       sorbitol_g: 0.017
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

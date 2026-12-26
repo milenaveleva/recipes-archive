@@ -71,7 +71,7 @@ ingredients:
     unit: g
     item: grated Parmesan
     grams: 20
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: baked
   - raw: 400 ml oat milk, unsweetened
@@ -131,15 +131,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 551
-    energyKj: 2304
-    protein_g: 25.8
-    fat_g: 13.1
-    satFat_g: 2.7
+    energyKcal: 550
+    energyKj: 2299
+    protein_g: 25.6
+    fat_g: 13
+    satFat_g: 2.6
     carbs_g: 83.4
     fiber_g: 6
-    sugar_g: 7.9
-    sodium_mg: 361
+    sugar_g: 7.8
+    sodium_mg: 335
     availableCarb_g: 77.1
   glycemic:
     gi: 66
@@ -161,15 +161,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
+    score: 5
+    band: moderate
+    nrf: 32.2
     nr: 37.2
-    lim: 5.3
+    lim: 5
     penalties:
-      satFat: 2.5
+      satFat: 2.3
       freeSugar: 0
-      sodium: 2.9
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -200,27 +200,26 @@ nutrition:
     potassium: 15
     vitC: 13
     folate: 10
-    calcium: 10
   processing:
-    minimallyProcessedPct: 76.3
-    ultraProcessedPct: 8.2
+    minimallyProcessedPct: 76.4
+    ultraProcessedPct: 8.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.31
+    load: 6.309
     ratios:
       oligos: 4.854
       fructose: 0.779
       polyols: 2.125
-      lactose: 0.008
+      lactose: 0.006
     perServing:
       fructan_g: 0.887
       gos_g: 0.169
       excessFructose_g: 0.117
-      lactose_g: 0.008
+      lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 0.425
     method: FODMAP v1 (Varney 2017 cut-offs)

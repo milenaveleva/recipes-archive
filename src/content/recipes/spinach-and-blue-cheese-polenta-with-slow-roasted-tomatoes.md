@@ -1,0 +1,198 @@
+---
+title: Spinach and Blue Cheese Polenta with Slow-Roasted Tomatoes
+description: Soft polenta cooked in vegetable stock, enriched with Parmesan and folded through with wilted spinach and pockets of blue cheese, topped with sticky oven-dried baby tomatoes.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/10/Spinach-and-Blue-Cheese-Polenta-with-Slow-Roasted-Tomatoes-in-a-rustic-bowl.jpg
+imageAlt: Spinach and Blue Cheese Polenta with Slow-Roasted Tomatoes
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/spinach-blue-cheese-polenta-slow-roasted-tomatoes/
+  kcalPerServing: 138
+servings: 14
+prepTime: PT10M
+cookTime: PT2H45M
+totalTime: PT2H55M
+cuisine: Italian
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 3 tbsp garlic-infused olive oil
+    quantity: 3
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: baked
+  - raw: 455 g baby plum tomatoes, halved lengthways
+    quantity: 455
+    unit: g
+    item: baby plum tomatoes
+    note: halved lengthways
+    grams: 455
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: baked
+  - raw: 570 g large-leaf spinach, washed, stalks removed
+    quantity: 570
+    unit: g
+    item: large-leaf spinach
+    note: washed, stalks removed
+    grams: 570
+    fdcId: 168462
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1.2 l vegetable stock
+    quantity: 1.2
+    unit: l
+    item: vegetable stock
+    grams: 1120.9
+    milliliters: 1200
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 200 g polenta (coarse cornmeal)
+    quantity: 200
+    unit: g
+    item: polenta
+    note: coarse cornmeal
+    grams: 200
+    fdcId: 91006872
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 1/4 tbsp olive oil
+    quantity: 2.25
+    unit: tbsp
+    item: olive oil
+    grams: 30.4
+    milliliters: 33.2703
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 55 g Parmesan, finely grated
+    quantity: 55
+    unit: g
+    item: Parmesan
+    note: finely grated
+    grams: 55
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: raw
+  - raw: 140 g blue cheese, diced
+    quantity: 140
+    unit: g
+    item: blue cheese
+    note: diced
+    grams: 140
+    fdcId: 83120354
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 163
+    energyKj: 681
+    protein_g: 6.3
+    fat_g: 9.5
+    satFat_g: 3.3
+    carbs_g: 14.4
+    fiber_g: 2.3
+    sugar_g: 1.6
+    sodium_mg: 437
+    availableCarb_g: 12.1
+  glycemic:
+    gi: 49
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 45.2
+    nr: 67.2
+    lim: 22
+    penalties:
+      satFat: 10.1
+      freeSugar: 0.2
+      sodium: 11.7
+    coverage: 1
+    energySources:
+      - name: "polenta"
+        pct: 30
+      - name: "blue cheese"
+        pct: 21
+      - name: "garlic-infused olive oil"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 169
+    vitA: 27
+    manganese: 16
+    folate: 15
+    vitC: 13
+    vitE: 13
+    riboflavin: 12
+    calcium: 11
+    magnesium: 11
+  processing:
+    minimallyProcessedPct: 67.1
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.984
+    ratios:
+      oligos: 0.798
+      fructose: 0.369
+      polyols: 0
+      lactose: 0.004
+    perServing:
+      fructan_g: 0.153
+      gos_g: 0.006
+      excessFructose_g: 0.055
+      lactose_g: 0.004
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Heat the oven to 120°C (250°F) and line a baking tray with baking paper.
+2. In a large bowl, toss the tomato halves with the garlic oil until glossy. Lay them cut side up on the tray and roast for about 2 hours, until shrunken, soft and sticky.
+3. When the tomatoes are nearly done, bring a large pan of water to the boil and blanch the spinach for 1 to 2 minutes, just until it collapses. Drain well, squeeze out as much water as you can with kitchen paper, chop roughly and set aside.
+4. Pour the stock into the same pan and bring it to the boil. Rain in the polenta while whisking all the time so no lumps form. Turn the heat down low and cook for 30 to 35 minutes, stirring often, until thick enough to come away from the sides of the pan.
+5. Off the heat, beat in the olive oil and Parmesan, then fold in the spinach and blue cheese. Spoon into 14 warm bowls and finish each with some of the roasted tomatoes.

@@ -30,7 +30,7 @@ ingredients:
     item: parmesan
     note: grated
     grams: 100
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp thyme leaves, fresh
@@ -72,16 +72,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1387
-    protein_g: 9.8
-    fat_g: 14.8
-    satFat_g: 3.6
+    energyKcal: 329
+    energyKj: 1375
+    protein_g: 9.5
+    fat_g: 14.5
+    satFat_g: 3.3
     carbs_g: 44.8
     fiber_g: 11.1
-    sugar_g: 14.2
-    sodium_mg: 255
-    availableCarb_g: 31.7
+    sugar_g: 14.1
+    sodium_mg: 190
+    availableCarb_g: 31.6
   glycemic:
     gi: 53
     gl: 17
@@ -92,7 +92,7 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -104,21 +104,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.8
-    nr: 50.6
-    lim: 8.8
+    nrf: 43
+    nr: 50.5
+    lim: 7.5
     penalties:
-      satFat: 5.4
+      satFat: 5
       freeSugar: 0
-      sodium: 3.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "parsnips"
-        pct: 45
+        pct: 46
       - name: "olive oil"
         pct: 27
       - name: "parmesan"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -127,7 +127,7 @@ nutrition:
     potassium: 26
     vitC: 23
     niacin: 23
-    copper: 22
+    copper: 21
     calcium: 19
     phosphorus: 19
     magnesium: 18
@@ -137,9 +137,9 @@ nutrition:
     vitB6: 15
     thiamin: 13
     vitE: 12
-    zinc: 11
+    zinc: 10
   processing:
-    minimallyProcessedPct: 84.4
+    minimallyProcessedPct: 85.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -147,17 +147,17 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.402
+    load: 3.4
     ratios:
       oligos: 3.393
       fructose: 0
       polyols: 0
-      lactose: 0.019
+      lactose: 0.014
     perServing:
       fructan_g: 0.647
       gos_g: 0.031
       excessFructose_g: 0
-      lactose_g: 0.019
+      lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

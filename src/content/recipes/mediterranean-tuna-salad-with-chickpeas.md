@@ -1,0 +1,202 @@
+---
+title: Mediterranean Tuna Salad with Chickpeas
+description: A mayo-free tuna salad of chickpeas, flaked tuna, ripe tomato, cucumber and spring onion greens, tossed in an oil and vinegar dressing with oregano.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/09/There-is-more-to-tuna-salads-than-mayo-Check-out-our-recipe-for-Low-FODMAP-Mediterranean-Tuna-Salad-with-Chickpeas-.jpg
+imageAlt: Mediterranean Tuna Salad with Chickpeas
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-mediterranean-tuna-salad-with-chickpeas/
+  kcalPerServing: 114
+servings: 10
+prepTime: PT5M
+totalTime: PT5M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 158 g chickpeas, dry
+    quantity: 158
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 158
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 284 g canned light tuna in water, well drained
+    quantity: 284
+    unit: g
+    item: canned light tuna in water
+    note: well drained
+    grams: 284
+    fdcId: 173709
+    matchConfidence: medium
+    cooking: raw
+  - raw: 32 g spring onion greens, chopped
+    quantity: 32
+    unit: g
+    item: spring onion greens
+    note: chopped
+    grams: 32
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: raw
+  - raw: 300 g beefsteak tomatoes, cored and chopped
+    quantity: 300
+    unit: g
+    item: beefsteak tomatoes
+    note: cored and chopped
+    grams: 300
+    fdcId: 93000161
+    matchConfidence: high
+    cooking: raw
+  - raw: 150 g cucumber, unpeeled, chopped
+    quantity: 150
+    unit: g
+    item: cucumber
+    note: unpeeled, chopped
+    grams: 150
+    fdcId: 84003324
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 tbsp extra virgin olive oil
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp red wine vinegar
+    quantity: 1
+    unit: tbsp
+    item: red wine vinegar
+    grams: 14.9
+    milliliters: 14.7868
+    fdcId: 82011220
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp dried oregano
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper, freshly ground, to taste
+    item: black pepper
+    note: freshly ground, to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 130
+    energyKj: 543
+    protein_g: 9.2
+    fat_g: 5.3
+    satFat_g: 0.7
+    carbs_g: 12.1
+    fiber_g: 2.9
+    sugar_g: 2
+    sodium_mg: 78
+    availableCarb_g: 9.3
+  glycemic:
+    gi: 32
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 87
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 0.75
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 6
+    band: moderate
+    nrf: 41.4
+    nr: 46.8
+    lim: 5.4
+    penalties:
+      satFat: 2.8
+      freeSugar: 0
+      sodium: 2.6
+    coverage: 0.75
+    energySources:
+      - name: "chickpeas"
+        pct: 46
+      - name: "extra virgin olive oil"
+        pct: 28
+      - name: "canned light tuna in water"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 36
+    vitB12: 30
+    manganese: 29
+    niacin: 19
+    folate: 10
+  processing:
+    minimallyProcessedPct: 81.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.064
+    ratios:
+      oligos: 1.653
+      fructose: 0.818
+      polyols: 0.004
+      lactose: 0
+    perServing:
+      fructan_g: 0.276
+      gos_g: 0.18
+      excessFructose_g: 0.123
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.001
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Put the chickpeas, tuna, spring onion greens, tomatoes and cucumber in a large bowl and fold them together carefully so the tuna stays in flakes.
+3. Whisk the oil with the vinegar, pour it over and toss lightly. Finish with the oregano and a good grinding of pepper.
+4. Eat straight away, or keep it covered in the fridge for up to 3 days.
+5. Dry the chickpeas well after rinsing so the dressing clings instead of turning watery.

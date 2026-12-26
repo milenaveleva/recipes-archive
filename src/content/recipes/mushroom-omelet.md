@@ -1,0 +1,185 @@
+---
+title: Mushroom Omelet
+description: A soft, French-style two-egg omelette folded around golden sautéed oyster mushrooms, ready in about ten minutes.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/05/mushroom-omelet-e1696952550978.jpg
+imageAlt: Mushroom Omelet
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-mushroom-omelet/
+  kcalPerServing: 397
+servings: 1
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: French
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 2 eggs
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp water
+    quantity: 1
+    unit: tsp
+    item: water
+    grams: 4.9
+    milliliters: 4.92892
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: black pepper, freshly ground, to taste
+    item: black pepper
+    note: freshly ground, to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: ¾ tbsp extra virgin olive oil
+    quantity: 0.75
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 10.1
+    milliliters: 11.0901
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: ¾ tbsp extra virgin olive oil
+    quantity: 0.75
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 10.1
+    milliliters: 11.0901
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 75 g oyster mushrooms, cleaned and chopped
+    quantity: 75
+    unit: g
+    item: oyster mushrooms
+    note: cleaned and chopped
+    grams: 75
+    fdcId: 168580
+    matchConfidence: high
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 348
+    energyKj: 1454
+    protein_g: 15.1
+    fat_g: 30
+    satFat_g: 6
+    carbs_g: 5.6
+    fiber_g: 1.9
+    sugar_g: 1.2
+    sodium_mg: 156
+    availableCarb_g: 3.4
+  glycemic:
+    gi: 10
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.07
+  balance:
+    score: 3
+    band: low
+    nrf: 23.2
+    nr: 33.7
+    lim: 10.5
+    penalties:
+      satFat: 8.6
+      freeSugar: 0
+      sodium: 2
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 51
+      - name: "eggs"
+        pct: 41
+      - name: "oyster mushrooms"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 59
+    riboflavin: 53
+    choline: 51
+    pantothenicAcid: 42
+    vitB12: 32
+    copper: 29
+    vitE: 26
+    phosphorus: 23
+    niacin: 21
+    vitA: 18
+    zinc: 17
+    iron: 16
+    vitB6: 14
+    folate: 14
+    vitD: 12
+    vitK: 11
+    thiamin: 10
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.377
+    ratios:
+      oligos: 0
+      fructose: 0
+      polyols: 0.377
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0.031
+      mannitol_g: 0.12
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Beat the eggs with the water in a small bowl until completely uniform, and grind in some pepper.
+2. Warm half the olive oil in a medium non-stick frying pan over medium heat, add the mushrooms and cook for a few minutes until soft and lightly golden. Season with pepper, tip them into a bowl and wipe the pan clean with kitchen paper.
+3. Add the rest of the oil to the pan over medium heat and pour in the eggs. As the base starts to set, push the cooked edges gently towards the middle with a spatula and tilt the pan so the runny egg flows out to fill the gaps.
+4. When the top is still slightly moist but no longer liquid, spoon most of the mushrooms over one half. Fold the other half over, or roll the omelette out of the tilted pan onto a warm plate, top with the remaining mushrooms and eat straight away.
+5. The same method works for other fillings, such as sautéed red pepper, wilted spinach with feta, or some chopped fresh herbs beaten into the eggs.

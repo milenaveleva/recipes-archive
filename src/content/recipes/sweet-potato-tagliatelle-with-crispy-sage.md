@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 60
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: boiled
   - raw: 2¾ tbsp extra virgin olive oil
@@ -104,15 +104,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 662
-    energyKj: 2771
-    protein_g: 19.9
-    fat_g: 22.8
-    satFat_g: 5.2
+    energyKcal: 659
+    energyKj: 2757
+    protein_g: 19.6
+    fat_g: 22.5
+    satFat_g: 4.9
     carbs_g: 101.6
     fiber_g: 11.5
-    sugar_g: 11.5
-    sodium_mg: 327
+    sugar_g: 11.3
+    sodium_mg: 249
     availableCarb_g: 90.1
   glycemic:
     gi: 48
@@ -134,15 +134,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.4
-    nr: 45.5
-    lim: 6.1
+    nrf: 40.1
+    nr: 45.4
+    lim: 5.3
     penalties:
-      satFat: 4
+      satFat: 3.7
       freeSugar: 0
-      sodium: 2.1
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -156,25 +156,25 @@ nutrition:
   micronutrients:
     manganese: 130
     selenium: 122
-    vitA: 79
+    vitA: 78
     copper: 75
     pantothenicAcid: 43
-    vitB6: 37
+    vitB6: 36
     niacin: 35
     phosphorus: 35
     vitC: 34
-    zinc: 32
-    magnesium: 31
+    zinc: 31
     thiamin: 30
+    magnesium: 30
     riboflavin: 23
     vitE: 22
     calcium: 20
     iron: 18
-    potassium: 17
+    potassium: 16
     folate: 15
     vitK: 13
   processing:
-    minimallyProcessedPct: 90.6
+    minimallyProcessedPct: 91.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,17 +182,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.904
+    load: 3.901
     ratios:
       oligos: 3.714
       fructose: 0.356
       polyols: 0
-      lactose: 0.023
+      lactose: 0.017
     perServing:
       fructan_g: 0.764
       gos_g: 0.035
       excessFructose_g: 0.053
-      lactose_g: 0.023
+      lactose_g: 0.017
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -99,7 +99,7 @@ ingredients:
     unit: g
     item: parmesan cheese
     grams: 60
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
   - raw: 15 g fresh parsley
@@ -114,16 +114,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 560
-    energyKj: 2342
-    protein_g: 20.2
-    fat_g: 21.4
-    satFat_g: 5
+    energyKcal: 556
+    energyKj: 2327
+    protein_g: 19.9
+    fat_g: 21
+    satFat_g: 4.7
     carbs_g: 79.1
     fiber_g: 11.4
-    sugar_g: 11.5
-    sodium_mg: 281
-    availableCarb_g: 67.7
+    sugar_g: 11.4
+    sodium_mg: 202
+    availableCarb_g: 67.6
   glycemic:
     gi: 54
     gl: 36
@@ -133,8 +133,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 76
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -144,19 +144,19 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 4
-    band: low
-    nrf: 31.8
-    nr: 38.6
-    lim: 6.9
+    score: 5
+    band: moderate
+    nrf: 32.5
+    nr: 38.5
+    lim: 6
     penalties:
-      satFat: 4.5
+      satFat: 4.2
       freeSugar: 0.2
-      sodium: 2.2
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 50
+        pct: 51
       - name: "extra virgin olive oil"
         pct: 23
       - name: "shallots"
@@ -167,23 +167,23 @@ nutrition:
     selenium: 124
     manganese: 123
     vitK: 63
-    copper: 60
-    vitB6: 35
+    copper: 59
     niacin: 34
-    phosphorus: 34
-    zinc: 31
-    magnesium: 30
+    vitB6: 34
+    phosphorus: 33
+    zinc: 30
+    magnesium: 29
     thiamin: 24
     iron: 24
     vitE: 23
     pantothenicAcid: 20
-    calcium: 20
-    riboflavin: 19
+    calcium: 19
+    riboflavin: 18
     folate: 17
     vitC: 16
     potassium: 14
   processing:
-    minimallyProcessedPct: 86.3
+    minimallyProcessedPct: 86.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -191,17 +191,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.823
+    load: 46.82
     ratios:
       oligos: 45.673
       fructose: 2.268
       polyols: 0.01
-      lactose: 0.023
+      lactose: 0.017
     perServing:
       fructan_g: 8.973
       gos_g: 0.217
       excessFructose_g: 0.34
-      lactose_g: 0.023
+      lactose_g: 0.017
       sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

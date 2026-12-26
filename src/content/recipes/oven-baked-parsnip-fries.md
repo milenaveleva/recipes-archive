@@ -1,0 +1,145 @@
+---
+title: Oven-Baked Parsnip Fries
+description: Long, thin sticks of parsnip tossed in olive oil and pepper and roasted in a very hot oven until tender inside and crisp outside.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/09/low-FODMAP-parsnip-fries-on-white-plate-an-aqua-tablecloth.jpg
+imageAlt: Oven-Baked Parsnip Fries
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/oven-baked-low-fodmap-parsnip-fries/
+  kcalPerServing: 147
+servings: 4
+prepTime: PT5M
+cookTime: PT30M
+totalTime: PT35M
+cuisine: American
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 455 g parsnips
+    quantity: 455
+    unit: g
+    item: parsnips
+    grams: 455
+    fdcId: 84006328
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 128
+    energyKj: 537
+    protein_g: 1.8
+    fat_g: 7.2
+    satFat_g: 0.9
+    carbs_g: 16.3
+    fiber_g: 4.7
+    sugar_g: 6.4
+    sodium_mg: 19
+    availableCarb_g: 10.7
+  glycemic:
+    gi: 52
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: A
+    points: -5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 6
+    band: moderate
+    nrf: 42.9
+    nr: 47.2
+    lim: 4.3
+    penalties:
+      satFat: 3.6
+      freeSugar: 0
+      sodium: 0.7
+    coverage: 1
+    energySources:
+      - name: "parsnips"
+        pct: 53
+      - name: "extra virgin olive oil"
+        pct: 46
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 25
+    folate: 15
+    potassium: 11
+    niacin: 10
+    copper: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.543
+    ratios:
+      oligos: 1.543
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.294
+      gos_g: 0.014
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Set a shelf at the top of the oven and heat it to 230°C (450°F).
+2. Trim off the stem ends of the parsnips and peel them. Cut them lengthwise and across into fries of whatever shape you like; long sticks about 6 mm thick work well.
+3. Spread them on a large rimmed baking sheet, pour over the oil and rub it over every piece with your hands. Grind over plenty of pepper and toss again.
+4. Roast for 15 minutes, turn them with tongs, then roast for about 15 minutes more, until tender all the way through and very crisp outside. Serve straight away.
+5. Other seasonings to try: garlic-infused oil with lemon zest and juice squeezed over as they come out; garlic-infused oil with ½ tsp minced fresh rosemary and ¼ tsp cumin tossed in before roasting; or a pinch of chipotle powder with lime zest and juice at the end.

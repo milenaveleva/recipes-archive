@@ -1,0 +1,150 @@
+---
+title: Strawberry Granita
+description: A bright, icy Italian-style dessert of puréed ripe strawberries, frozen in a shallow pan and raked with a fork into fluffy crystals.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/07/Strawberry-Granita-in-a-clear-glass-footed-dish-with-a-silver-spoon-on-a-dark-gray-background.jpg
+imageAlt: Strawberry Granita
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-strawberry-granita/
+  kcalPerServing: 94
+servings: 8
+prepTime: PT20M
+totalTime: PT20M
+cuisine: Italian
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 910 g strawberries, hulled and halved
+    quantity: 910
+    unit: g
+    item: strawberries
+    note: hulled and halved
+    grams: 910
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+  - raw: 49 g honey
+    quantity: 49
+    unit: g
+    item: honey
+    grams: 49
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 240 ml water
+    quantity: 240
+    unit: ml
+    item: water
+    grams: 240.4
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 2.5 ml lemon juice
+    quantity: 2.5
+    unit: ml
+    item: lemon juice
+    grams: 2.6
+    milliliters: 2.5
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+nutrition:
+  perServing:
+    energyKcal: 55
+    energyKj: 231
+    protein_g: 0.8
+    fat_g: 0.3
+    satFat_g: 0
+    carbs_g: 13.8
+    fiber_g: 2.3
+    sugar_g: 10.6
+    sodium_mg: 1
+    availableCarb_g: 11.5
+  glycemic:
+    gi: 49
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 124.2
+    nr: 142.8
+    lim: 18.6
+    penalties:
+      satFat: 0.2
+      freeSugar: 18.3
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "strawberries"
+        pct: 66
+      - name: "honey"
+        pct: 34
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 74
+    manganese: 20
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.076
+    ratios:
+      oligos: 0.001
+      fructose: 2.075
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 0.83
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Clear a flat spot in the freezer big enough for a 33 x 23 cm (13 x 9 inch) pan, ideally metal, which chills fastest.
+2. Toss the strawberries with the honey in a non-metallic bowl and leave for about 30 minutes, until they are juicy and the honey has melted.
+3. Tip the berries and their juice into a blender with the water and lemon juice and blend to a smooth purée. Push it through a fine sieve to remove the seeds, then pour it into the pan.
+4. Freeze for about 45 minutes, until ice forms around the edges. Scrape the frozen edges into the slushy middle with a fork and return to the freezer.
+5. Keep raking every 30 minutes, pulling the firmer parts towards the centre, until the whole pan is light, even ice crystals. Serve at once in chilled glasses, or freeze airtight for up to 24 hours and fluff again with a fork before scooping.

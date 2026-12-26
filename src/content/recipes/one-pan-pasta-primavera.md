@@ -1,0 +1,275 @@
+---
+title: One-Pan Pasta Primavera
+description: Penne cooked right in its sauce with asparagus, rocket, spinach and peas, then finished with Parmesan, lemon and a handful of dill and tarragon.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/02/closeup-of-low-FODMAP-pasta-primavera-on-aqua-colored-plates-2-1.jpg
+imageAlt: One-Pan Pasta Primavera
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-pasta-primavera/
+  kcalPerServing: 325
+servings: 6
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Italian
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 2 tbsp onion-infused olive oil
+    quantity: 2
+    unit: tbsp
+    item: onion-infused olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 24 g chives, fresh, chopped
+    quantity: 24
+    unit: g
+    item: chives
+    note: fresh, chopped
+    grams: 24
+    fdcId: 169994
+    matchConfidence: high
+    cooking: fried
+  - raw: 840 ml water
+    quantity: 840
+    unit: ml
+    item: water
+    grams: 841.5
+    milliliters: 840
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 480 g whole-wheat penne, dry
+    quantity: 480
+    unit: g
+    item: whole-wheat penne
+    note: dry
+    grams: 480
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 50 g asparagus, trimmed and cut into 5 cm lengths
+    quantity: 50
+    unit: g
+    item: asparagus
+    note: trimmed and cut into 5 cm lengths
+    grams: 50
+    fdcId: 168389
+    matchConfidence: high
+    cooking: boiled
+  - raw: 85 g baby rocket
+    quantity: 85
+    unit: g
+    item: baby rocket
+    grams: 85
+    fdcId: 169387
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 85 g baby spinach
+    quantity: 85
+    unit: g
+    item: baby spinach
+    grams: 85
+    fdcId: 168462
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 40 g frozen peas
+    quantity: 40
+    unit: g
+    item: frozen peas
+    grams: 40
+    fdcId: 170419
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 1/2 tbsp olive oil
+    quantity: 1.5
+    unit: tbsp
+    item: olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 85 g Parmesan, finely grated
+    quantity: 85
+    unit: g
+    item: Parmesan
+    note: finely grated
+    grams: 85
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 ml lemon juice
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp lemon zest, finely grated
+    quantity: 1
+    unit: tsp
+    item: lemon zest
+    note: finely grated
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 169103
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 4 g dill, fresh, chopped
+    quantity: 4
+    unit: g
+    item: dill
+    note: fresh, chopped
+    grams: 4
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 g tarragon, fresh, chopped
+    quantity: 4
+    unit: g
+    item: tarragon
+    note: fresh, chopped
+    grams: 4
+    fdcId: 83130857
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 424
+    energyKj: 1774
+    protein_g: 17.7
+    fat_g: 14
+    satFat_g: 3.6
+    carbs_g: 62.2
+    fiber_g: 8.7
+    sugar_g: 3.4
+    sodium_mg: 187
+    availableCarb_g: 53.5
+  glycemic:
+    gi: 49
+    gl: 26
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 5
+    band: moderate
+    nrf: 35.8
+    nr: 42
+    lim: 6.2
+    penalties:
+      satFat: 4.2
+      freeSugar: 0.1
+      sodium: 1.9
+    coverage: 1
+    energySources:
+      - name: "whole-wheat penne"
+        pct: 66
+      - name: "Parmesan"
+        pct: 13
+      - name: "onion-infused olive oil"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 120
+    manganese: 114
+    vitK: 86
+    copper: 49
+    niacin: 31
+    phosphorus: 29
+    magnesium: 28
+    zinc: 28
+    thiamin: 22
+    riboflavin: 19
+    folate: 19
+    calcium: 19
+    iron: 19
+    pantothenicAcid: 16
+    vitB6: 15
+    vitA: 14
+    vitE: 13
+    vitC: 12
+  processing:
+    minimallyProcessedPct: 86.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.299
+    ratios:
+      oligos: 2.868
+      fructose: 0.81
+      polyols: 0.038
+      lactose: 0.016
+    perServing:
+      fructan_g: 0.585
+      gos_g: 0.044
+      excessFructose_g: 0.121
+      lactose_g: 0.016
+      sorbitol_g: 0
+      mannitol_g: 0.008
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Warm the onion-infused oil over medium heat in a large, deep frying pan that has a lid. Add the chives and cook gently until soft but not coloured.
+2. Pour in the water, add the penne, stir, cover and bring to the boil. Four minutes in, drop in the asparagus and give it 30 seconds, then stir in the rocket and spinach and put the lid back on.
+3. Keep boiling until the pasta is just short of al dente, stirring now and then; there should still be some liquid in the pan so the dish stays saucy. Add the peas and cook for 30 seconds more to warm them.
+4. Take the pan off the heat and stir in the olive oil, Parmesan, lemon juice and zest, dill and tarragon, tossing until the cheese melts into a light sauce. Add a drizzle more oil if it looks dry, season with pepper and serve at once.
+5. Torn fresh basil can replace the dill and tarragon.

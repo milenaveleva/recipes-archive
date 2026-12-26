@@ -1,0 +1,247 @@
+---
+title: Leek & Spring Onion French Soup
+description: A take on French onion soup made with slowly softened leeks and spring onions in a rich stock, ladled over toasted baguette and grilled under a thick layer of Gruyère.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/02/French-onion-soup-in-a-brown-bowl-with-melted-cheese-and-red-and-orange-flowers-in-the-background.jpg
+imageAlt: Leek & Spring Onion French Soup
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-onion-soup/
+  kcalPerServing: 332
+servings: 8
+prepTime: PT10M
+cookTime: PT1H10M
+totalTime: PT1H20M
+cuisine: French
+course: Soup
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 3 1/4 tbsp extra virgin olive oil
+    quantity: 3.25
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 43.9
+    milliliters: 48.0571
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp garlic-infused olive oil
+    quantity: 2
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 125 g leeks, white and light green part, finely chopped
+    quantity: 125
+    unit: g
+    item: leeks
+    note: white and light green part, finely chopped
+    grams: 125
+    fdcId: 169246
+    matchConfidence: high
+    cooking: fried
+  - raw: 100 g leek greens, finely chopped
+    quantity: 100
+    unit: g
+    item: leek greens
+    note: finely chopped
+    grams: 100
+    fdcId: 169246
+    matchConfidence: medium
+    cooking: fried
+  - raw: 80 g spring onion whites, finely chopped
+    quantity: 80
+    unit: g
+    item: spring onion whites
+    note: finely chopped
+    grams: 80
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: fried
+  - raw: 40 g spring onion greens, finely chopped
+    quantity: 40
+    unit: g
+    item: spring onion greens
+    note: finely chopped
+    grams: 40
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 litres vegetable stock
+    quantity: 2
+    unit: litres
+    item: vegetable stock
+    grams: 1868.2
+    milliliters: 2000
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 4 sprigs flat-leaf parsley, fresh
+    quantity: 4
+    unit: sprigs
+    item: flat-leaf parsley
+    note: fresh
+    grams: 4
+    fdcId: 170416
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 small sprigs fresh thyme
+    quantity: 2
+    unit: small
+    item: sprigs fresh thyme
+    grams: 1
+    fdcId: 173470
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 bay leaf
+    quantity: 1
+    item: bay leaf
+    grams: 0.2
+    fdcId: 170917
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: black pepper, freshly ground, to taste
+    item: black pepper
+    note: freshly ground, to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 8 slices whole-wheat baguette
+    quantity: 8
+    item: slices whole-wheat baguette
+    grams: 240
+    fdcId: 174091
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 340 g Gruyère, shredded
+    quantity: 340
+    unit: g
+    item: Gruyère
+    note: shredded
+    grams: 340
+    fdcId: 171242
+    matchConfidence: medium
+    cooking: grilled
+nutrition:
+  perServing:
+    energyKcal: 359
+    energyKj: 1503
+    protein_g: 16.4
+    fat_g: 23.2
+    satFat_g: 9.3
+    carbs_g: 22.1
+    fiber_g: 2.1
+    sugar_g: 3
+    sodium_mg: 1115
+    availableCarb_g: 19.9
+  glycemic:
+    gi: 55
+    gl: 11
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 68
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 2
+    band: poor
+    nrf: 11.2
+    nr: 38
+    lim: 26.8
+    penalties:
+      satFat: 13
+      freeSugar: 0.3
+      sodium: 13.5
+    coverage: 1
+    energySources:
+      - name: "Gruyère"
+        pct: 49
+      - name: "slices whole-wheat baguette"
+        pct: 20
+      - name: "extra virgin olive oil"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 42
+    calcium: 37
+    selenium: 29
+    phosphorus: 26
+    vitA: 20
+    thiamin: 20
+    riboflavin: 20
+    zinc: 20
+    vitB12: 16
+    folate: 15
+    copper: 15
+    vitE: 12
+    niacin: 10
+    vitB6: 10
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 27.9
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.881
+    ratios:
+      oligos: 13.386
+      fructose: 0.989
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 2.583
+      gos_g: 0.138
+      excessFructose_g: 0.148
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Wash and dry the leeks and spring onions well before chopping them finely.
+2. Warm both oils in a large casserole over low heat, add the leeks and spring onions and stir to coat. Cook very gently, stirring often, for about an hour, until meltingly soft and just starting to turn golden; a little colour adds sweetness but too much will spoil it. They may look slightly pasty, which is fine.
+3. Pour in the stock, add the parsley, thyme and bay leaf, cover and simmer for about 10 minutes. Lift out the herbs and season with pepper.
+4. Heat the grill to high with a rack about 10 cm below it, toast the baguette slices, and warm ovenproof soup bowls with hot water.
+5. Stand the bowls on a rimmed baking sheet, ladle in the hot soup, float a slice of toast in each and pile the cheese on top. Grill for 1 to 4 minutes, until the cheese is melted and bubbling, and serve straight away.

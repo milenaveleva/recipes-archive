@@ -123,20 +123,20 @@ ingredients:
     item: Parmesan
     note: shaved
     grams: 20
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 137
-    energyKj: 572
-    protein_g: 4.5
-    fat_g: 10.5
-    satFat_g: 1.5
+    energyKcal: 136
+    energyKj: 570
+    protein_g: 4.4
+    fat_g: 10.4
+    satFat_g: 1.4
     carbs_g: 8.6
     fiber_g: 3.4
     sugar_g: 4.1
-    sodium_mg: 64
+    sodium_mg: 51
     availableCarb_g: 5.2
   glycemic:
     gi: 34
@@ -160,13 +160,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.5
-    nr: 90.5
-    lim: 9
+    nrf: 82.2
+    nr: 90.7
+    lim: 8.4
     penalties:
-      satFat: 5.5
+      satFat: 5.3
       freeSugar: 1.5
-      sodium: 2
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "smoked almonds"
@@ -187,7 +187,7 @@ nutrition:
     vitA: 12
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 55.9
+    minimallyProcessedPct: 56.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -195,17 +195,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.101
+    load: 2.1
     ratios:
       oligos: 0.57
       fructose: 1.59
       polyols: 0.224
-      lactose: 0.004
+      lactose: 0.003
     perServing:
       fructan_g: 0.112
       gos_g: 0.022
       excessFructose_g: 0.239
-      lactose_g: 0.004
+      lactose_g: 0.003
       sorbitol_g: 0.045
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

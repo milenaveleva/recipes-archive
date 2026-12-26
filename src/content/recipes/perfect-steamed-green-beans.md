@@ -1,0 +1,116 @@
+---
+title: Perfect Steamed Green Beans
+description: Slender green beans steamed in a basket over boiling water for about five minutes, until bright and crisp-tender.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/03/perfect-steamed-greebn-beans-on-an-oval-platter-with-a-pat-of-melting-butter.jpg
+imageAlt: Perfect Steamed Green Beans
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/perfect-steamed-green-beans/
+  kcalPerServing: 16
+servings: 8
+prepTime: PT5M
+cookTime: PT5M
+totalTime: PT10M
+cuisine: American
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 455 g slender green beans, trimmed
+    quantity: 455
+    unit: g
+    item: slender green beans
+    note: trimmed
+    grams: 455
+    fdcId: 169961
+    matchConfidence: high
+    cooking: steamed
+nutrition:
+  perServing:
+    energyKcal: 18
+    energyKj: 74
+    protein_g: 1
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 4
+    fiber_g: 1.5
+    sugar_g: 1.9
+    sodium_mg: 3
+    availableCarb_g: 2.4
+  glycemic:
+    gi: 15
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 10
+    band: excellent
+    nrf: 160.5
+    nr: 162.1
+    lim: 1.6
+    penalties:
+      satFat: 0.8
+      freeSugar: 0
+      sodium: 0.8
+    coverage: 1
+    energySources:
+      - name: "slender green beans"
+        pct: 100
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 18
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.393
+    ratios:
+      oligos: 0.062
+      fructose: 0
+      polyols: 0.362
+      lactose: 0
+    perServing:
+      fructan_g: 0.01
+      gos_g: 0.002
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0.087
+      mannitol_g: 0.058
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Set a steamer basket in a large pan and pour in water to come just under the basket. Lay the beans in the basket.
+2. Cover the pan, bring the water to the boil and steam the beans for about 5 minutes, until they are crisp-tender. Serve straight away.
+3. If your steamer insert has a ring on a central stem, hook it with sturdy tongs and lift the whole basket out level, so the beans stay put.

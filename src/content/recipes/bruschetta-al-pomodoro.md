@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: parmesan cheese
     grams: 30
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
   - raw: 4 tbsp extra virgin olive oil
@@ -93,15 +93,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 472
-    energyKj: 1974
-    protein_g: 13.9
-    fat_g: 33.7
-    satFat_g: 6.8
+    energyKcal: 468
+    energyKj: 1960
+    protein_g: 13.6
+    fat_g: 33.3
+    satFat_g: 6.4
     carbs_g: 30.6
     fiber_g: 5.6
-    sugar_g: 7.8
-    sodium_mg: 493
+    sugar_g: 7.7
+    sodium_mg: 415
     availableCarb_g: 25
   glycemic:
     gi: 57
@@ -113,7 +113,7 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -125,17 +125,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.9
-    nr: 42.5
-    lim: 12.5
+    nrf: 30.8
+    nr: 42.3
+    lim: 11.5
     penalties:
-      satFat: 7.2
+      satFat: 6.9
       freeSugar: 0.8
-      sodium: 4.5
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 51
+        pct: 52
       - name: "slices whole-wheat bread"
         pct: 27
       - name: "parmesan cheese"
@@ -148,40 +148,40 @@ nutrition:
     vitK: 36
     vitC: 31
     selenium: 30
-    copper: 29
+    copper: 28
     thiamin: 24
-    calcium: 23
     niacin: 22
-    phosphorus: 22
-    vitB6: 19
-    magnesium: 17
-    zinc: 16
-    vitA: 14
+    calcium: 22
+    phosphorus: 21
+    vitB6: 18
+    magnesium: 16
+    zinc: 15
     riboflavin: 14
     potassium: 14
+    vitA: 13
     folate: 13
     pantothenicAcid: 12
     iron: 12
   processing:
-    minimallyProcessedPct: 60.1
-    ultraProcessedPct: 26.7
+    minimallyProcessedPct: 60.6
+    ultraProcessedPct: 26.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.256
+    load: 7.253
     ratios:
       oligos: 3.62
       fructose: 5.432
       polyols: 0
-      lactose: 0.028
+      lactose: 0.022
     perServing:
       fructan_g: 0.686
       gos_g: 0.113
       excessFructose_g: 0.815
-      lactose_g: 0.028
+      lactose_g: 0.022
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

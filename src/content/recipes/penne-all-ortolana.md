@@ -88,7 +88,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
   - raw: 10 g fresh basil
@@ -103,15 +103,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 495
-    energyKj: 2072
-    protein_g: 18.6
-    fat_g: 19.4
-    satFat_g: 4.4
+    energyKcal: 492
+    energyKj: 2060
+    protein_g: 18.3
+    fat_g: 19.1
+    satFat_g: 4.1
     carbs_g: 68.4
     fiber_g: 9.4
-    sugar_g: 7.2
-    sodium_mg: 222
+    sugar_g: 7.1
+    sodium_mg: 157
     availableCarb_g: 58.6
   glycemic:
     gi: 46
@@ -128,20 +128,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
+    nrf: 43.9
     nr: 49.5
-    lim: 6.4
+    lim: 5.6
     penalties:
-      satFat: 4.5
+      satFat: 4.2
       freeSugar: 0
-      sodium: 2
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -153,15 +153,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 149
+    selenium: 148
     manganese: 117
-    copper: 83
+    copper: 82
     vitC: 68
     niacin: 46
     riboflavin: 41
     pantothenicAcid: 35
-    phosphorus: 35
-    zinc: 34
+    phosphorus: 34
+    zinc: 33
     thiamin: 27
     magnesium: 27
     vitB6: 25
@@ -169,12 +169,11 @@ nutrition:
     folate: 19
     vitK: 18
     iron: 18
-    calcium: 16
+    calcium: 15
     potassium: 14
-    vitA: 11
-    vitB12: 10
+    vitA: 10
   processing:
-    minimallyProcessedPct: 89.5
+    minimallyProcessedPct: 90
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,17 +181,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.17
+    load: 6.167
     ratios:
       oligos: 3.269
       fructose: 1.725
       polyols: 2.801
-      lactose: 0.019
+      lactose: 0.014
     perServing:
       fructan_g: 0.672
       gos_g: 0.038
       excessFructose_g: 0.259
-      lactose_g: 0.019
+      lactose_g: 0.014
       sorbitol_g: 0.071
       mannitol_g: 1.05
     method: FODMAP v1 (Varney 2017 cut-offs)

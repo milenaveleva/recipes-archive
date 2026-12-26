@@ -21,7 +21,7 @@ ingredients:
     item: flounder fillets
     note: 2 pieces
     grams: 300
-    fdcId: 81010234
+    fdcId: 174196
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp honey
@@ -113,27 +113,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 320
-    energyKj: 1337
-    protein_g: 34.2
-    fat_g: 10.5
+    energyKcal: 281
+    energyKj: 1174
+    protein_g: 22.8
+    fat_g: 10.4
     satFat_g: 1.5
     carbs_g: 25.5
     fiber_g: 1.4
     sugar_g: 19.8
-    sodium_mg: 1291
+    sodium_mg: 1666
     availableCarb_g: 24
   glycemic:
-    gi: 36
-    gl: 8
+    gi: 42
+    gl: 10
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 75
   nutriScore:
-    grade: C
-    points: 4
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -143,37 +143,45 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
-    band: moderate
-    nrf: 35.5
-    nr: 66.7
-    lim: 31.2
+    score: 3
+    band: low
+    nrf: 21.1
+    nr: 62.5
+    lim: 41.4
     penalties:
-      satFat: 2.3
-      freeSugar: 11.4
-      sodium: 17.6
+      satFat: 2.6
+      freeSugar: 13
+      sodium: 25.8
     coverage: 1
     energySources:
       - name: "flounder fillets"
-        pct: 45
+        pct: 37
       - name: "honey"
-        pct: 20
+        pct: 23
       - name: "sunflower oil"
-        pct: 19
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 126
-    vitC: 49
+    vitK: 127
+    selenium: 75
+    vitB12: 64
+    vitC: 45
+    phosphorus: 37
     vitE: 30
-    manganese: 22
-    potassium: 21
-    magnesium: 18
-    vitB6: 12
-    riboflavin: 11
-    copper: 10
+    manganese: 23
+    choline: 21
+    vitD: 19
+    vitB6: 19
+    niacin: 15
+    magnesium: 15
+    riboflavin: 13
+    copper: 13
+    pantothenicAcid: 12
+    potassium: 12
+    folate: 11
   processing:
-    minimallyProcessedPct: 94
+    minimallyProcessedPct: 93.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

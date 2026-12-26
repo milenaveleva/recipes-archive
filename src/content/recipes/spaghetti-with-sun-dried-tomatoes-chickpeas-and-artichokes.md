@@ -1,0 +1,228 @@
+---
+title: Spaghetti with Sun-Dried Tomatoes, Chickpeas and Artichokes
+description: A quick pan of artichokes, fresh and sun-dried tomato, chickpeas and pine nuts tossed with spaghetti, Parmesan and basil.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/08/overhead-image-of-pasta-dish-with-chickpeas-tomatoes-and-artichokes-in-a-pan-on-a-cooling-rack.jpg
+imageAlt: Spaghetti with Sun-Dried Tomatoes, Chickpeas and Artichokes
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-pasta-with-sun-dried-tomatoes-chickpeas-artichokes/
+  kcalPerServing: 910
+servings: 2
+prepTime: PT5M
+cookTime: PT20M
+totalTime: PT25M
+cuisine: Italian
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 160 g whole-wheat spaghetti, dry
+    quantity: 160
+    unit: g
+    item: whole-wheat spaghetti
+    note: dry
+    grams: 160
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp garlic-infused olive oil
+    quantity: 2
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 113 g canned artichoke hearts, drained and quartered
+    quantity: 113
+    unit: g
+    item: canned artichoke hearts
+    note: drained and quartered
+    grams: 113
+    fdcId: 82020155
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 medium beefsteak tomato, cored and chopped, with its juice
+    quantity: 1
+    unit: medium
+    item: beefsteak tomato
+    note: cored and chopped, with its juice
+    grams: 180
+    fdcId: 93000161
+    matchConfidence: high
+    cooking: fried
+  - raw: 20 g chickpeas, dry
+    quantity: 20
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 20
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 15 g sun-dried tomatoes, chopped
+    quantity: 15
+    unit: g
+    item: sun-dried tomatoes
+    note: chopped
+    grams: 15
+    fdcId: 168567
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp pine nuts
+    quantity: 2
+    unit: tbsp
+    item: pine nuts
+    grams: 16.9
+    milliliters: 29.5736
+    fdcId: 170591
+    matchConfidence: high
+    cooking: fried
+  - raw: 50 g Parmesan, grated
+    quantity: 50
+    unit: g
+    item: Parmesan
+    note: grated
+    grams: 50
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g basil leaves, fresh
+    quantity: 10
+    unit: g
+    item: basil leaves
+    note: fresh
+    grams: 10
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 647
+    energyKj: 2707
+    protein_g: 26.2
+    fat_g: 28.8
+    satFat_g: 6.4
+    carbs_g: 79.1
+    fiber_g: 13.8
+    sugar_g: 7.1
+    sodium_mg: 487
+    availableCarb_g: 65.3
+  glycemic:
+    gi: 47
+    gl: 31
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 87
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 0.84
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.03
+  balance:
+    score: 5
+    band: moderate
+    nrf: 33.1
+    nr: 41.3
+    lim: 8.3
+    penalties:
+      satFat: 5
+      freeSugar: 0
+      sodium: 3.3
+    coverage: 0.84
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 44
+      - name: "garlic-infused olive oil"
+        pct: 18
+      - name: "Parmesan"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 167
+    selenium: 124
+    copper: 77
+    phosphorus: 41
+    magnesium: 39
+    zinc: 38
+    niacin: 37
+    vitK: 36
+    calcium: 28
+    thiamin: 27
+    vitE: 26
+    folate: 26
+    iron: 26
+    vitC: 24
+    riboflavin: 23
+    pantothenicAcid: 22
+    vitB6: 17
+    potassium: 16
+    vitB12: 13
+  processing:
+    minimallyProcessedPct: 82.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 25.593
+    ratios:
+      oligos: 22.771
+      fructose: 5.617
+      polyols: 0
+      lactose: 0.028
+    perServing:
+      fructan_g: 3.646
+      gos_g: 1.065
+      excessFructose_g: 0.843
+      lactose_g: 0.028
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Cook the spaghetti in a large pan of boiling water until al dente. Save about 120 ml of the cooking water, then drain.
+3. Heat the oil in a large frying pan over medium heat. Tip in the artichokes, chickpeas, pine nuts and both kinds of tomato and cook for a couple of minutes, stirring, until hot.
+4. Lower the heat, add the spaghetti and toss. Add the Parmesan bit by bit, still tossing, and splash in the saved water as needed to make a light, clinging sauce.
+5. Season with lots of black pepper, toss in the basil leaves and serve, with extra cheese at the table if you like.

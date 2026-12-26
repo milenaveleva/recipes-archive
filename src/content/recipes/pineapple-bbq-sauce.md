@@ -1,0 +1,199 @@
+---
+title: Pineapple BBQ Sauce
+description: A thick, dark barbecue sauce of ketchup, brown sugar, molasses and fresh pineapple, simmered down with smoky chipotle.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/07/Low-FODMAP-Pineapply-Whiskey-BBQ-Sauce-in-small-glass-pitcher-pineapple-slices-in-background.jpg
+imageAlt: Pineapple BBQ Sauce
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-pineapple-whiskey-bbq-sauce/
+  kcalPerServing: 61
+servings: 22
+prepTime: PT5M
+cookTime: PT30M
+totalTime: PT35M
+cuisine: American
+course: Sauce
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 240 ml ketchup
+    quantity: 240
+    unit: ml
+    item: ketchup
+    grams: 243.5
+    milliliters: 240
+    fdcId: 9000121
+    matchConfidence: high
+    cooking: boiled
+  - raw: 160 g honey
+    quantity: 160
+    unit: g
+    item: honey
+    grams: 160
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 150 g fresh pineapple, very finely chopped, with its juice
+    quantity: 150
+    unit: g
+    item: fresh pineapple
+    note: very finely chopped, with its juice
+    grams: 150
+    fdcId: 169124
+    matchConfidence: high
+    cooking: boiled
+  - raw: 60 ml vegetable broth
+    quantity: 60
+    unit: ml
+    item: vegetable broth
+    grams: 56
+    milliliters: 60
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 5 ml lemon juice
+    quantity: 5
+    unit: ml
+    item: lemon juice
+    grams: 5.2
+    milliliters: 5
+    fdcId: 167747
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 tbsp honey
+    quantity: 3
+    unit: tbsp
+    item: honey
+    grams: 63.6
+    milliliters: 44.3604
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1/2 tsp garlic-flavour seasoning
+    quantity: 0.5
+    unit: tsp
+    item: garlic-flavour seasoning
+    milliliters: 2.46446
+    fdcId: 93000519
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1/2 tsp onion-flavour seasoning
+    quantity: 0.5
+    unit: tsp
+    item: onion-flavour seasoning
+    milliliters: 2.46446
+    fdcId: 93000519
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1/2 tsp ground chipotle
+    quantity: 0.5
+    unit: tsp
+    item: ground chipotle
+    grams: 1.4
+    milliliters: 2.46446
+    fdcId: 9000109
+    matchConfidence: medium
+    cooking: boiled
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 42
+    energyKj: 176
+    protein_g: 0.1
+    fat_g: 0
+    satFat_g: 0
+    carbs_g: 10.8
+    fiber_g: 0.1
+    sugar_g: 9.8
+    sodium_mg: 86
+    availableCarb_g: 10.7
+  glycemic:
+    gi: 60
+    gl: 6
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 86
+  nutriScore:
+    grade: D
+    points: 13
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.9
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -27.1
+    nr: 21.8
+    lim: 48.8
+    penalties:
+      satFat: 0
+      freeSugar: 40
+      sodium: 8.8
+    coverage: 1
+    energySources:
+      - name: "honey"
+        pct: 73
+      - name: "ketchup"
+        pct: 18
+      - name: "fresh pineapple"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 82.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.764
+    ratios:
+      oligos: 0.136
+      fructose: 3.696
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.025
+      gos_g: 0.002
+      excessFructose_g: 0.554
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Whisk all the ingredients together in a saucepan and bring to the boil.
+2. Turn the heat down and simmer gently for 30 minutes, whisking from time to time, until the sauce is thick, dark and reduced. Taste halfway through and add pepper as needed. The pineapple cooks down almost completely, so there is no need to blend it.
+3. Let it cool and use it, or keep it in a sealed container in the fridge for up to a week.

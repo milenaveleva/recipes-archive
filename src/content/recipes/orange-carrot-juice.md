@@ -1,0 +1,150 @@
+---
+title: Orange Carrot Juice
+description: Fresh carrot and orange juice shaken with a splash of coconut milk for a creamier glass, served over ice.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/04/Low-FODMAP-Orange-Carrot-Juice-in-glass-against-aqua-background.jpg
+imageAlt: Orange Carrot Juice
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-orange-carrot-juice/
+  kcalPerServing: 79
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 120 ml fresh carrot juice
+    quantity: 120
+    unit: ml
+    item: fresh carrot juice
+    grams: 119.7
+    milliliters: 120
+    fdcId: 170491
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
+  - raw: 120 ml fresh orange juice
+    quantity: 120
+    unit: ml
+    item: fresh orange juice
+    grams: 125.8
+    milliliters: 120
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 60 ml reduced-fat coconut milk
+    quantity: 60
+    unit: ml
+    item: reduced-fat coconut milk
+    grams: 60.9
+    milliliters: 60
+    fdcId: 9000104
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g ice
+    quantity: 100
+    unit: g
+    item: ice
+    grams: 100
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 76
+    energyKj: 319
+    protein_g: 1.3
+    fat_g: 2.8
+    satFat_g: 2.3
+    carbs_g: 12.4
+    fiber_g: 0.6
+    sugar_g: 7.9
+    sodium_mg: 43
+    availableCarb_g: 11.8
+  glycemic:
+    gi: 33
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 54
+  nutriScore:
+    grade: C
+    points: 3
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 137.4
+    nr: 175.1
+    lim: 37.7
+    penalties:
+      satFat: 15.3
+      freeSugar: 20
+      sodium: 2.4
+    coverage: 1
+    energySources:
+      - name: "fresh orange juice"
+        pct: 37
+      - name: "fresh carrot juice"
+        pct: 31
+      - name: "reduced-fat coconut milk"
+        pct: 31
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 64
+    vitC: 41
+    copper: 10
+  processing:
+    minimallyProcessedPct: 37.1
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.774
+    ratios:
+      oligos: 0.939
+      fructose: 1.677
+      polyols: 1.628
+      lactose: 0
+    perServing:
+      fructan_g: 0.187
+      gos_g: 0.009
+      excessFructose_g: 0.252
+      lactose_g: 0
+      sorbitol_g: 0.061
+      mannitol_g: 0.59
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Pour the carrot juice, orange juice and coconut milk into a jar, close it and shake well, or whizz briefly in a blender.
+2. Divide between two glasses over ice and drink straight away.
+3. Leave out the coconut milk for a plain, bright juice, or blend everything with the ice and a scoop of protein powder for a frothy shake.

@@ -101,7 +101,7 @@ ingredients:
     item: spring onion greens
     note: chopped
     grams: 16
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: baked
   - raw: 55 g cheddar cheese, shredded
@@ -121,7 +121,7 @@ nutrition:
     fat_g: 7.3
     satFat_g: 2
     carbs_g: 32.9
-    fiber_g: 1.8
+    fiber_g: 1.7
     sugar_g: 5.2
     sodium_mg: 141
     availableCarb_g: 31.2
@@ -147,7 +147,7 @@ nutrition:
     score: 2
     band: poor
     nrf: 15
-    nr: 27.2
+    nr: 27.1
     lim: 12.2
     penalties:
       satFat: 4.6
@@ -181,16 +181,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.376
+    load: 2.324
     ratios:
-      oligos: 0.515
-      fructose: 2.115
+      oligos: 0.347
+      fructose: 2.147
       polyols: 0
       lactose: 0.006
     perServing:
-      fructan_g: 0.084
+      fructan_g: 0.05
       gos_g: 0.038
-      excessFructose_g: 0.317
+      excessFructose_g: 0.322
       lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 0

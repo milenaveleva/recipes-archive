@@ -65,7 +65,7 @@ ingredients:
     item: pitted black olives
     note: optional
     grams: 35
-    fdcId: 82013032
+    fdcId: 86000251
     matchConfidence: high
     cooking: raw
   - raw: 6 g basil leaves, fresh, roughly chopped
@@ -141,15 +141,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 317
-    energyKj: 1328
-    protein_g: 8.9
+    energyKj: 1327
+    protein_g: 8.8
     fat_g: 3.6
     satFat_g: 0.5
-    carbs_g: 68.1
+    carbs_g: 67.6
     fiber_g: 11.5
     sugar_g: 21.8
     sodium_mg: 214
-    availableCarb_g: 56.5
+    availableCarb_g: 56.3
   glycemic:
     gi: 65
     gl: 37
@@ -165,34 +165,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
     score: 8
     band: high
-    nrf: 82.1
-    nr: 94.3
+    nrf: 79.9
+    nr: 92.1
     lim: 12.2
     penalties:
       satFat: 0.8
       freeSugar: 8.5
       sodium: 2.9
-    coverage: 1
+    coverage: 0.97
     energySources:
       - name: "baby potatoes"
         pct: 55
       - name: "raw honey"
         pct: 15
       - name: "pitted black olives"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 95
     vitB6: 51
-    copper: 51
+    copper: 48
     manganese: 42
     iron: 35
     potassium: 35
@@ -202,14 +202,13 @@ nutrition:
     thiamin: 22
     pantothenicAcid: 22
     niacin: 21
-    vitA: 18
     riboflavin: 18
     phosphorus: 18
+    vitA: 17
     zinc: 14
-    vitE: 13
-    calcium: 12
+    calcium: 13
   processing:
-    minimallyProcessedPct: 90.5
+    minimallyProcessedPct: 90.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -240,6 +239,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

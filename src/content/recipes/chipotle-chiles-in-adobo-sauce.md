@@ -60,7 +60,7 @@ ingredients:
     item: spring onion greens
     note: finely chopped
     grams: 27
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: boiled
   - raw: 165 ml distilled white vinegar
@@ -93,7 +93,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 13
-    energyKj: 56
+    energyKj: 55
     protein_g: 0.5
     fat_g: 0.2
     satFat_g: 0
@@ -124,9 +124,9 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 140.7
-    nr: 155.8
-    lim: 15.1
+    nrf: 140.8
+    nr: 155.9
+    lim: 15.2
     penalties:
       satFat: 1.1
       freeSugar: 5.2
@@ -142,7 +142,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 43.2
+    minimallyProcessedPct: 43.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -150,16 +150,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.371
+    load: 0.294
     ratios:
-      oligos: 0.282
-      fructose: 0.149
+      oligos: 0.197
+      fructose: 0.165
       polyols: 0.028
       lactose: 0
     perServing:
-      fructan_g: 0.055
-      gos_g: 0.001
-      excessFructose_g: 0.022
+      fructan_g: 0.038
+      gos_g: 0.002
+      excessFructose_g: 0.025
       lactose_g: 0
       sorbitol_g: 0.006
       mannitol_g: 0

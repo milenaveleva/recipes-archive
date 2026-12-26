@@ -100,7 +100,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: 30 g parsley, fresh
@@ -115,16 +115,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 537
-    energyKj: 2248
-    protein_g: 20.9
-    fat_g: 23.6
-    satFat_g: 4.9
+    energyKcal: 534
+    energyKj: 2236
+    protein_g: 20.6
+    fat_g: 23.3
+    satFat_g: 4.5
     carbs_g: 67.9
     fiber_g: 10.1
-    sugar_g: 4.4
-    sodium_mg: 321
-    availableCarb_g: 57.4
+    sugar_g: 4.3
+    sodium_mg: 255
+    availableCarb_g: 57.3
   glycemic:
     gi: 47
     gl: 27
@@ -134,8 +134,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -147,19 +147,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
-    nr: 39.4
-    lim: 7.2
+    nrf: 32.9
+    nr: 39.2
+    lim: 6.4
     penalties:
-      satFat: 4.5
+      satFat: 4.2
       freeSugar: 0.1
-      sodium: 2.6
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat pappardelle"
-        pct: 52
+        pct: 53
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "plant-based cooking cream"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -171,9 +171,9 @@ nutrition:
     copper: 75
     niacin: 57
     riboflavin: 40
-    pantothenicAcid: 40
+    pantothenicAcid: 39
     phosphorus: 38
-    zinc: 35
+    zinc: 34
     thiamin: 30
     magnesium: 29
     vitE: 28
@@ -183,27 +183,26 @@ nutrition:
     calcium: 15
     potassium: 14
     vitC: 13
-    vitA: 10
   processing:
-    minimallyProcessedPct: 79.5
-    ultraProcessedPct: 10.6
+    minimallyProcessedPct: 79.9
+    ultraProcessedPct: 10.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.698
+    load: 4.696
     ratios:
       oligos: 4.239
       fructose: 0.397
       polyols: 0.503
-      lactose: 0.019
+      lactose: 0.014
     perServing:
       fructan_g: 0.736
       gos_g: 0.167
       excessFructose_g: 0.059
-      lactose_g: 0.019
+      lactose_g: 0.014
       sorbitol_g: 0.041
       mannitol_g: 0.16
     method: FODMAP v1 (Varney 2017 cut-offs)

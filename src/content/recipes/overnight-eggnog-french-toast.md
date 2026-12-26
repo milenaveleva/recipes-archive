@@ -1,0 +1,193 @@
+---
+title: Overnight Eggnog French Toast
+description: Overlapping slices of bread soaked overnight in a nutmeg and vanilla custard, then baked until puffed and golden, a make-ahead bake for a holiday breakfast or brunch.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/12/overhead-shot-of-overnight-eggnog-French-Toast-in-a-pale-pink-baking-dish.jpg
+imageAlt: Overnight Eggnog French Toast
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/overnight-eggnog-french-toast/
+  kcalPerServing: 232
+servings: 16
+prepTime: PT5M
+cookTime: PT40M
+totalTime: PT45M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 680 g whole-wheat sandwich bread, sliced
+    quantity: 680
+    unit: g
+    item: whole-wheat sandwich bread
+    note: sliced
+    grams: 680
+    fdcId: 172688
+    matchConfidence: high
+    cooking: baked
+  - raw: 8 eggs
+    quantity: 8
+    item: eggs
+    grams: 400
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 650 ml plant-based cooking cream
+    quantity: 650
+    unit: ml
+    item: plant-based cooking cream
+    grams: 650
+    milliliters: 650
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: baked
+  - raw: 112 g honey
+    quantity: 112
+    unit: g
+    item: honey
+    grams: 112
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp vanilla extract
+    quantity: 1
+    unit: tbsp
+    item: vanilla extract
+    grams: 12.6
+    milliliters: 14.7868
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp ground nutmeg, divided
+    quantity: 1
+    unit: tsp
+    item: ground nutmeg
+    note: divided
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/2 tsp ground cinnamon
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 229
+    energyKj: 959
+    protein_g: 9.8
+    fat_g: 9.9
+    satFat_g: 1.8
+    carbs_g: 25.2
+    fiber_g: 2.6
+    sugar_g: 8.4
+    sodium_mg: 239
+    availableCarb_g: 22.5
+  glycemic:
+    gi: 65
+    gl: 15
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 24.7
+    nr: 39.6
+    lim: 14.9
+    penalties:
+      satFat: 3.9
+      freeSugar: 6.4
+      sodium: 4.5
+    coverage: 1
+    energySources:
+      - name: "whole-wheat sandwich bread"
+        pct: 47
+      - name: "plant-based cooking cream"
+        pct: 27
+      - name: "eggs"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 45
+    selenium: 34
+    vitE: 24
+    copper: 18
+    thiamin: 15
+    riboflavin: 14
+    pantothenicAcid: 13
+    choline: 13
+    phosphorus: 13
+    niacin: 12
+    zinc: 11
+    iron: 10
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 26.3
+    ultraProcessedPct: 73.7
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.399
+    ratios:
+      oligos: 1.489
+      fructose: 5.652
+      polyols: 0
+      lactose: 0.004
+    perServing:
+      fructan_g: 0.143
+      gos_g: 0.218
+      excessFructose_g: 0.848
+      lactose_g: 0.004
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Grease a 33 x 23 cm ovenproof dish. Lay the bread slices in it in overlapping rows; you may have a few slices, such as the crusty ends, left over for another use.
+2. In a large bowl, whisk the eggs until evenly blended, then whisk in the half-and-half and honey, followed by the vanilla and half of the nutmeg. Pour the custard evenly over the bread, cover the dish tightly and refrigerate overnight.
+3. In the morning, take the dish out of the fridge so it can lose some of its chill while the oven heats. Sprinkle the top with the rest of the nutmeg and a light dusting of cinnamon.
+4. Heat the oven to 180°C (350°F) with a shelf in the middle.
+5. Bake for 40 to 50 minutes, until the custard has set and the top is golden. Drizzle with a little honey, or leave it plain and pass honey at the table, and serve hot.
+6. For a less sweet bake, cut the sugar to 99 g.

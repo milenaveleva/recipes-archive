@@ -55,7 +55,7 @@ ingredients:
     item: spring onion greens
     note: sliced
     grams: 30
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 1 l water
@@ -177,14 +177,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 385
-    energyKj: 1610
-    protein_g: 24
+    energyKcal: 384
+    energyKj: 1609
+    protein_g: 23.9
     fat_g: 19.3
     satFat_g: 2.7
-    carbs_g: 37.5
-    fiber_g: 8.7
-    sugar_g: 11
+    carbs_g: 37.4
+    fiber_g: 8.6
+    sugar_g: 11.1
     sodium_mg: 724
     availableCarb_g: 28.8
   glycemic:
@@ -209,9 +209,9 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.4
-    nr: 75.9
-    lim: 13.4
+    nrf: 62.3
+    nr: 75.8
+    lim: 13.5
     penalties:
       satFat: 3.6
       freeSugar: 1.7
@@ -227,7 +227,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 145
+    vitK: 141
     manganese: 108
     copper: 83
     selenium: 66
@@ -235,19 +235,19 @@ nutrition:
     thiamin: 47
     iron: 39
     magnesium: 34
-    vitE: 29
-    folate: 28
+    vitE: 28
     phosphorus: 28
+    folate: 27
     zinc: 27
     niacin: 26
     vitB6: 25
     riboflavin: 24
     vitC: 20
-    potassium: 20
-    vitA: 18
+    vitA: 19
+    potassium: 19
     pantothenicAcid: 16
   processing:
-    minimallyProcessedPct: 54.4
+    minimallyProcessedPct: 54.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -255,16 +255,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.394
+    load: 5.103
     ratios:
-      oligos: 3.009
-      fructose: 3.877
+      oligos: 2.063
+      fructose: 4.057
       polyols: 0.014
       lactose: 0
     perServing:
-      fructan_g: 0.52
-      gos_g: 0.179
-      excessFructose_g: 0.581
+      fructan_g: 0.328
+      gos_g: 0.182
+      excessFructose_g: 0.609
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0

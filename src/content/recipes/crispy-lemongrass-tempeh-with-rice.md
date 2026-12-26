@@ -139,7 +139,7 @@ ingredients:
     item: spring onion greens
     note: sliced
     grams: 10
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 4 tbsp rice bran oil
@@ -155,13 +155,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 958
-    energyKj: 4009
+    energyKj: 4008
     protein_g: 33.7
     fat_g: 40.7
     satFat_g: 8.4
-    carbs_g: 118.9
+    carbs_g: 118.8
     fiber_g: 13.8
-    sugar_g: 4.3
+    sugar_g: 4.4
     sodium_mg: 398
     availableCarb_g: 105
   glycemic:
@@ -187,7 +187,7 @@ nutrition:
     score: 4
     band: low
     nrf: 27.1
-    nr: 33.8
+    nr: 33.7
     lim: 6.6
     penalties:
       satFat: 4.4
@@ -205,7 +205,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 190
-    copper: 116
+    copper: 115
     vitE: 81
     niacin: 70
     magnesium: 55
@@ -215,7 +215,7 @@ nutrition:
     iron: 37
     riboflavin: 36
     zinc: 36
-    vitK: 35
+    vitK: 33
     pantothenicAcid: 29
     vitB6: 29
     folate: 17
@@ -227,19 +227,19 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.936
+    load: 2.366
     ratios:
-      oligos: 2.908
-      fructose: 0.056
+      oligos: 2.278
+      fructose: 0.177
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.525
-      gos_g: 0.217
-      excessFructose_g: 0.008
+      fructan_g: 0.398
+      gos_g: 0.219
+      excessFructose_g: 0.027
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

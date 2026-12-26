@@ -31,7 +31,7 @@ ingredients:
     item: spring onion greens
     note: finely chopped
     grams: 70
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 150 g English cucumber, peeled, seeded and finely chopped
@@ -87,7 +87,7 @@ ingredients:
   - raw: a few dashes hot sauce
     item: a few dashes hot sauce
     grams: 2
-    fdcId: 88454512
+    fdcId: 174527
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp marjoram leaves, fresh
@@ -111,16 +111,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 699
-    protein_g: 4.7
+    energyKcal: 166
+    energyKj: 694
+    protein_g: 4.5
     fat_g: 7.6
     satFat_g: 1.1
-    carbs_g: 22.9
-    fiber_g: 4.2
-    sugar_g: 8.1
-    sodium_mg: 72
-    availableCarb_g: 18.5
+    carbs_g: 22.6
+    fiber_g: 4.1
+    sugar_g: 8.3
+    sodium_mg: 61
+    availableCarb_g: 18.4
   glycemic:
     gi: 34
     gl: 6
@@ -134,7 +134,7 @@ nutrition:
     points: -5
     category: general
     version: "2023"
-    coverage: 0.95
+    coverage: 0.96
   inflammation:
     score: -1.3
     band: anti-inflammatory
@@ -143,35 +143,35 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 100.4
-    nr: 105.5
-    lim: 5.1
+    nrf: 100.7
+    nr: 105.6
+    lim: 4.9
     penalties:
-      satFat: 3.2
+      satFat: 3.3
       freeSugar: 0
-      sodium: 1.9
+      sodium: 1.6
     coverage: 0.96
     energySources:
       - name: "garlic-infused olive oil"
         pct: 36
       - name: "sourdough bread"
-        pct: 27
+        pct: 28
       - name: "ripe red tomatoes"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 80
-    vitK: 57
-    copper: 21
-    vitE: 18
-    vitB6: 17
+    vitC: 79
+    vitK: 49
+    copper: 20
+    vitA: 18
+    vitB6: 18
+    vitE: 17
     manganese: 17
-    vitA: 15
-    folate: 15
     potassium: 15
-    thiamin: 11
+    folate: 13
     niacin: 11
+    thiamin: 10
     magnesium: 10
   processing:
     minimallyProcessedPct: 72.5
@@ -179,19 +179,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.933
+    load: 4.19
     ratios:
-      oligos: 4.663
-      fructose: 2.307
+      oligos: 2.456
+      fructose: 2.729
       polyols: 0.234
       lactose: 0
     perServing:
-      fructan_g: 0.907
-      gos_g: 0.053
-      excessFructose_g: 0.346
+      fructan_g: 0.46
+      gos_g: 0.06
+      excessFructose_g: 0.409
       lactose_g: 0
       sorbitol_g: 0.009
       mannitol_g: 0.038

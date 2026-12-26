@@ -48,7 +48,7 @@ ingredients:
     item: spring onion greens
     note: chopped
     grams: 32
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 1 tbsp curry powder
@@ -145,15 +145,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 333
-    energyKj: 1394
-    protein_g: 20.2
+    energyKj: 1393
+    protein_g: 20.1
     fat_g: 24.7
     satFat_g: 10
-    carbs_g: 14.5
+    carbs_g: 14.4
     fiber_g: 5.5
-    sugar_g: 7.4
+    sugar_g: 7.6
     sodium_mg: 533
-    availableCarb_g: 9
+    availableCarb_g: 8.9
   glycemic:
     gi: 22
     gl: 2
@@ -161,7 +161,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 50
   nutriScore:
     grade: A
     points: 0
@@ -176,8 +176,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.9
-    nr: 80.7
+    nrf: 57.8
+    nr: 80.6
     lim: 22.8
     penalties:
       satFat: 15
@@ -197,40 +197,39 @@ nutrition:
     manganese: 82
     copper: 63
     calcium: 58
-    vitA: 51
-    vitK: 38
+    vitA: 52
+    vitK: 35
     selenium: 34
     iron: 28
     magnesium: 26
     phosphorus: 22
     zinc: 20
-    vitC: 18
     thiamin: 18
-    folate: 18
+    vitC: 17
+    folate: 17
     potassium: 15
     vitE: 14
     vitB6: 13
     riboflavin: 12
-    niacin: 10
   processing:
-    minimallyProcessedPct: 31.6
+    minimallyProcessedPct: 31.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.296
+    load: 3.384
     ratios:
-      oligos: 3.599
-      fructose: 0.869
+      oligos: 2.591
+      fructose: 1.062
       polyols: 0.525
       lactose: 0
     perServing:
-      fructan_g: 0.621
-      gos_g: 0.202
-      excessFructose_g: 0.13
+      fructan_g: 0.416
+      gos_g: 0.205
+      excessFructose_g: 0.159
       lactose_g: 0
       sorbitol_g: 0.013
       mannitol_g: 0.092

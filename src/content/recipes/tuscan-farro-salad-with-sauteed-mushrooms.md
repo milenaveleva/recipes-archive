@@ -68,7 +68,7 @@ ingredients:
     unit: g
     item: parmesan cheese
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
   - raw: 1½ tbsp extra virgin olive oil
@@ -133,16 +133,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 883
-    energyKj: 3695
-    protein_g: 28.6
-    fat_g: 54.5
-    satFat_g: 10.4
-    carbs_g: 79.1
+    energyKcal: 877
+    energyKj: 3671
+    protein_g: 28.1
+    fat_g: 53.9
+    satFat_g: 9.7
+    carbs_g: 79
     fiber_g: 9.9
-    sugar_g: 15.5
-    sodium_mg: 451
-    availableCarb_g: 69.2
+    sugar_g: 15.3
+    sodium_mg: 321
+    availableCarb_g: 69.1
   glycemic:
     gi: 57
     gl: 40
@@ -153,25 +153,25 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
     score: 3
     band: low
-    nrf: 24
-    nr: 32.1
-    lim: 8.1
+    nrf: 24.8
+    nr: 31.9
+    lim: 7.1
     penalties:
-      satFat: 5.9
+      satFat: 5.5
       freeSugar: 0
-      sodium: 2.2
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "farro (spelt grains)"
@@ -185,26 +185,26 @@ nutrition:
   micronutrients:
     copper: 181
     manganese: 143
-    selenium: 114
-    riboflavin: 81
-    pantothenicAcid: 70
+    selenium: 113
+    riboflavin: 80
     niacin: 69
-    phosphorus: 62
-    zinc: 62
+    pantothenicAcid: 69
+    phosphorus: 61
+    zinc: 61
     vitB6: 54
     vitK: 46
     magnesium: 42
     thiamin: 41
     vitE: 38
-    calcium: 34
+    calcium: 33
     potassium: 30
     folate: 28
     iron: 28
-    vitB12: 22
+    vitB12: 20
     vitA: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 88.3
+    minimallyProcessedPct: 88.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -212,17 +212,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.762
+    load: 25.757
     ratios:
       oligos: 21.014
       fructose: 1.708
       polyols: 7.75
-      lactose: 0.038
+      lactose: 0.028
     perServing:
       fructan_g: 4.144
       gos_g: 0.455
       excessFructose_g: 0.256
-      lactose_g: 0.038
+      lactose_g: 0.028
       sorbitol_g: 0.161
       mannitol_g: 2.939
     method: FODMAP v1 (Varney 2017 cut-offs)

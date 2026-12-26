@@ -65,7 +65,7 @@ ingredients:
     item: green onion tops
     note: chopped
     grams: 33
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 45 g pumpkin seeds (optional)
@@ -120,13 +120,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 154
-    energyKj: 645
-    protein_g: 5.7
+    energyKj: 643
+    protein_g: 5.6
     fat_g: 5.9
     satFat_g: 1
-    carbs_g: 23.9
-    fiber_g: 5.1
-    sugar_g: 15.8
+    carbs_g: 23.8
+    fiber_g: 5
+    sugar_g: 15.9
     sodium_mg: 65
     availableCarb_g: 18.8
   glycemic:
@@ -169,21 +169,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 77
-    vitC: 69
-    vitA: 56
-    manganese: 37
+    vitK: 73
+    vitC: 68
+    vitA: 58
+    manganese: 36
     copper: 24
     magnesium: 22
     vitB6: 18
-    phosphorus: 16
-    folate: 15
+    phosphorus: 15
+    folate: 14
     thiamin: 12
-    potassium: 12
     zinc: 12
     iron: 11
-    riboflavin: 10
+    potassium: 11
     niacin: 10
+    pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -193,16 +193,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.32
+    load: 5.999
     ratios:
-      oligos: 3.735
-      fructose: 4.014
+      oligos: 2.695
+      fructose: 4.213
       polyols: 0.438
       lactose: 0
     perServing:
-      fructan_g: 0.681
-      gos_g: 0.128
-      excessFructose_g: 0.602
+      fructan_g: 0.47
+      gos_g: 0.131
+      excessFructose_g: 0.632
       lactose_g: 0
       sorbitol_g: 0.065
       mannitol_g: 0.11

@@ -1,0 +1,207 @@
+---
+title: S'More Chocolate Chunk Cookies
+description: "Campfire flavours in a cookie: graham cracker crumbs in the dough, big chunks of dark chocolate and little marshmallow bits, baked crisp at the rim and soft in the middle."
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/09/closeup-low-FODMAP-Smore-chocolate-chunk-cookie-on-black-wire-rack.jpg
+imageAlt: S'More Chocolate Chunk Cookies
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-smore-chocolate-chunk-cookies/
+  kcalPerServing: 150
+servings: 20
+prepTime: PT10M
+cookTime: PT12M
+totalTime: PT22M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 109 g brown rice flour
+    quantity: 109
+    unit: g
+    item: brown rice flour
+    grams: 109
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 65 g graham cracker crumbs
+    quantity: 65
+    unit: g
+    item: graham cracker crumbs
+    grams: 65
+    fdcId: 83110803
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 1/2 tsp baking soda
+    quantity: 0.5
+    unit: tsp
+    item: baking soda
+    grams: 2.3
+    milliliters: 2.46446
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 4 3/4 tbsp olive oil
+    quantity: 4.75
+    unit: tbsp
+    item: olive oil
+    grams: 64.1
+    milliliters: 70.2373
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 53 g honey
+    quantity: 53
+    unit: g
+    item: honey
+    grams: 53
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 49 g honey
+    quantity: 49
+    unit: g
+    item: honey
+    grams: 49
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg, at room temperature
+    quantity: 1
+    item: egg
+    note: at room temperature
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 170 g dark chocolate (about 60 %), chopped
+    quantity: 170
+    unit: g
+    item: dark chocolate (about 60 %)
+    note: chopped
+    grams: 170
+    fdcId: 170273
+    matchConfidence: medium
+    cooking: baked
+  - raw: 25 g honey
+    quantity: 25
+    unit: g
+    item: honey
+    grams: 25
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+    proxyOk: true
+nutrition:
+  perServing:
+    energyKcal: 139
+    energyKj: 580
+    protein_g: 1.6
+    fat_g: 8
+    satFat_g: 2.8
+    carbs_g: 15.8
+    fiber_g: 1.4
+    sugar_g: 8.1
+    sodium_mg: 48
+    availableCarb_g: 14.4
+  glycemic:
+    gi: 59
+    gl: 9
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 86
+  nutriScore:
+    grade: E
+    points: 22
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.8
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -2.4
+    nr: 20.9
+    lim: 23.3
+    penalties:
+      satFat: 10.2
+      freeSugar: 11.6
+      sodium: 1.5
+    coverage: 0.89
+    energySources:
+      - name: "dark chocolate (about 60 %)"
+        pct: 37
+      - name: "olive oil"
+        pct: 20
+      - name: "brown rice flour"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 19
+    manganese: 17
+  processing:
+    minimallyProcessedPct: 63.3
+    ultraProcessedPct: 36.7
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.87
+    ratios:
+      oligos: 0.091
+      fructose: 0.824
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.014
+      gos_g: 0.014
+      excessFructose_g: 0.33
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Set racks in the upper and lower parts of the oven and heat it to 180°C (350°F). Line three rimmed baking sheets with parchment.
+2. Whisk the flour, graham crumbs and baking soda together in a small bowl.
+3. In a larger bowl, beat the olive oil with both sugars using an electric mixer until thick and well blended. Beat in the vanilla and then the egg.
+4. Add the dry mixture and beat just until only a few streaks of flour remain, then mix in the chocolate and marshmallow bits until evenly spread through the dough.
+5. Roll the dough into balls about the size of a ping-pong ball and space them out on the sheets without flattening.
+6. Bake two sheets at a time for 10 to 12 minutes, swapping the sheets between racks and turning them halfway. The cookies are done when they have spread, darkened and set at the edges while the centres still look a little soft. Bake the last sheet the same way.
+7. Leave the cookies on the sheets until fully cool before lifting them off. Store in layers separated by parchment in an airtight tin for up to 4 days.
+8. Graham crackers and marshmallow bits can be hard to find, so get them in before you start.

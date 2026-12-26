@@ -73,29 +73,29 @@ ingredients:
     item: spring onion greens
     note: chopped
     grams: 24
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 89
-    energyKj: 372
+    energyKj: 371
     protein_g: 4
     fat_g: 5.3
     satFat_g: 2.4
     carbs_g: 6.5
     fiber_g: 0.6
-    sugar_g: 0.4
+    sugar_g: 0.5
     sodium_mg: 83
     availableCarb_g: 5.9
   glycemic:
-    gi: 59
+    gi: 60
     gl: 3
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: C
     points: 4
@@ -103,15 +103,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 24
-    nr: 41.6
+    nrf: 23.8
+    nr: 41.5
     lim: 17.6
     penalties:
       satFat: 13.5
@@ -129,23 +129,23 @@ nutrition:
     anchors: recipes-2026-11-28
   processing:
     minimallyProcessedPct: 39.5
-    ultraProcessedPct: 7.5
+    ultraProcessedPct: 7.6
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.158
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.93
     ratios:
-      oligos: 1.11
-      fructose: 0.055
+      oligos: 0.858
+      fructose: 0.104
       polyols: 0
       lactose: 0.041
     perServing:
-      fructan_g: 0.194
-      gos_g: 0.041
-      excessFructose_g: 0.008
+      fructan_g: 0.143
+      gos_g: 0.042
+      excessFructose_g: 0.016
       lactose_g: 0.041
       sorbitol_g: 0
       mannitol_g: 0

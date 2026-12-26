@@ -41,7 +41,7 @@ ingredients:
     item: Parmesan cheese
     note: grated
     grams: 25
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
   - raw: 8 g flat-leaf parsley, chopped
@@ -63,14 +63,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 70
-    energyKj: 294
-    protein_g: 2.2
-    fat_g: 5.3
-    satFat_g: 1.2
+    energyKj: 291
+    protein_g: 2.1
+    fat_g: 5.2
+    satFat_g: 1.1
     carbs_g: 4.4
     fiber_g: 0.7
     sugar_g: 2.1
-    sodium_mg: 61
+    sodium_mg: 43
     availableCarb_g: 3.7
   glycemic:
     gi: 64
@@ -81,8 +81,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 0.24
@@ -94,27 +94,27 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5
-    nr: 32.7
-    lim: 37.6
+    nrf: -1.9
+    nr: 32.3
+    lim: 34.3
     penalties:
-      satFat: 33.9
+      satFat: 31.6
       freeSugar: 0
-      sodium: 3.8
+      sodium: 2.7
     coverage: 0.24
     energySources:
       - name: "olive oil"
-        pct: 48
+        pct: 49
       - name: "sweet corn kernels"
         pct: 30
       - name: "Parmesan cheese"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 18
   processing:
-    minimallyProcessedPct: 78.9
+    minimallyProcessedPct: 79.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -122,17 +122,17 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.563
+    load: 0.562
     ratios:
       oligos: 0.035
       fructose: 0
       polyols: 0.543
-      lactose: 0.005
+      lactose: 0.004
     perServing:
       fructan_g: 0
       gos_g: 0.007
       excessFructose_g: 0
-      lactose_g: 0.005
+      lactose_g: 0.004
       sorbitol_g: 0.109
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

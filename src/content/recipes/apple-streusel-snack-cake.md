@@ -1,0 +1,260 @@
+---
+title: Apple Streusel Snack Cake
+description: A tender, tangy sheet cake folded through with diced apple and buried under a crunchy pecan, brown sugar and cinnamon streusel, cut into 24 squares.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2023/08/Square-of-Low-FODMAP-Sour-Cream-Apple-Streusel-Cake-on-green-plate.jpg
+imageAlt: Apple Streusel Snack Cake
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-sour-cream-apple-streusel-snack-cake/
+  kcalPerServing: 190
+servings: 24
+prepTime: PT15M
+cookTime: PT40M
+totalTime: PT55M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 75 g pecans, chopped
+    group: Streusel
+    quantity: 75
+    unit: g
+    item: pecans
+    note: chopped
+    grams: 75
+    fdcId: 170182
+    matchConfidence: medium
+    cooking: baked
+  - raw: 120 g honey
+    group: Streusel
+    quantity: 120
+    unit: g
+    item: honey
+    grams: 120
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 1/4 tbsp olive oil
+    group: Streusel
+    quantity: 2.25
+    unit: tbsp
+    item: olive oil
+    grams: 30.4
+    milliliters: 33.2703
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp brown rice flour
+    group: Streusel
+    quantity: 2
+    unit: tbsp
+    item: brown rice flour
+    grams: 19.8
+    milliliters: 29.5736
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 1/2 tsp ground cinnamon
+    group: Streusel
+    quantity: 1.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 3.9
+    milliliters: 7.39338
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 254 g brown rice flour
+    group: Cake
+    quantity: 254
+    unit: g
+    item: brown rice flour
+    grams: 254
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp baking powder
+    group: Cake
+    quantity: 1
+    unit: tsp
+    item: baking powder
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp baking soda
+    group: Cake
+    quantity: 1
+    unit: tsp
+    item: baking soda
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 6 1/4 tbsp olive oil
+    group: Cake
+    quantity: 6.25
+    unit: tbsp
+    item: olive oil
+    grams: 84.4
+    milliliters: 92.41749999999999
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 149 g honey
+    group: Cake
+    quantity: 149
+    unit: g
+    item: honey
+    grams: 149
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp vanilla extract
+    group: Cake
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 eggs, at room temperature
+    group: Cake
+    quantity: 2
+    item: eggs
+    note: at room temperature
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 240 g plant-based sour cream, at room temperature
+    group: Cake
+    quantity: 240
+    unit: g
+    item: plant-based sour cream
+    note: at room temperature
+    grams: 240
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 280 g apples, peeled and diced
+    group: Cake
+    quantity: 280
+    unit: g
+    item: apples
+    note: peeled and diced
+    grams: 280
+    fdcId: 171688
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 157
+    energyKj: 658
+    protein_g: 2.1
+    fat_g: 8
+    satFat_g: 1.1
+    carbs_g: 21
+    fiber_g: 1.2
+    sugar_g: 10.7
+    sodium_mg: 78
+    availableCarb_g: 19.6
+  glycemic:
+    gi: 61
+    gl: 12
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: C
+    points: 9
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.6
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 0.6
+    nr: 17.9
+    lim: 17.3
+    penalties:
+      satFat: 3.4
+      freeSugar: 11.7
+      sodium: 2.2
+    coverage: 1
+    energySources:
+      - name: "olive oil"
+        pct: 27
+      - name: "brown rice flour"
+        pct: 27
+      - name: "honey"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 29
+  processing:
+    minimallyProcessedPct: 97.2
+    ultraProcessedPct: 2.8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.863
+    ratios:
+      oligos: 0.201
+      fructose: 6.578
+      polyols: 0.175
+      lactose: 0.018
+    perServing:
+      fructan_g: 0.022
+      gos_g: 0.039
+      excessFructose_g: 0.987
+      lactose_g: 0.018
+      sorbitol_g: 0.035
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Heat the oven to 180°C (350°F) and grease a 33 x 23 cm (13 x 9 inch) baking pan.
+2. For the streusel, mix the pecans, honey, olive oil, flour and cinnamon in a small bowl until crumbly and evenly combined.
+3. For the cake, whisk the flour, baking powder and baking soda together.
+4. In a stand mixer with the paddle, beat the olive oil and honey on medium-high for about 3 minutes until well blended and lighter in colour, then beat in the vanilla. Add the eggs one by one, beating well after each.
+5. Add the flour mixture in three parts, alternating with the sour cream in two, starting and finishing with flour. While a few dry streaks remain, fold in the apples until the batter is just combined.
+6. Spread the batter in the pan, smooth it and scatter the streusel evenly over the top. Bake for 30 to 40 minutes, until a skewer pushed into the middle comes out with only a few moist crumbs.
+7. Cool in the pan on a rack, then cut into a 6 by 4 grid of squares. Covered tightly, the cake keeps for up to 3 days at room temperature.

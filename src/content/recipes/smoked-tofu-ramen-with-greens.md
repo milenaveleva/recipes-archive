@@ -29,7 +29,7 @@ ingredients:
     item: spring onion greens
     note: thinly sliced
     grams: 45
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 6 g fresh ginger, finely chopped
@@ -103,16 +103,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 416
-    energyKj: 1738
-    protein_g: 16.1
+    energyKcal: 415
+    energyKj: 1736
+    protein_g: 16
     fat_g: 14.9
     satFat_g: 1.9
-    carbs_g: 55.4
-    fiber_g: 4.7
-    sugar_g: 2.4
+    carbs_g: 55.2
+    fiber_g: 4.6
+    sugar_g: 2.6
     sodium_mg: 1050
-    availableCarb_g: 50.7
+    availableCarb_g: 50.6
   glycemic:
     gi: 50
     gl: 25
@@ -135,8 +135,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.8
-    nr: 41.1
+    nrf: 27.6
+    nr: 40.9
     lim: 13.3
     penalties:
       satFat: 2.3
@@ -153,37 +153,37 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 188
+    vitK: 183
     manganese: 49
-    vitE: 27
+    vitE: 26
     vitC: 25
     magnesium: 23
-    copper: 20
-    riboflavin: 15
-    iron: 15
-    vitA: 14
+    copper: 19
+    vitA: 15
+    riboflavin: 14
+    iron: 14
     phosphorus: 12
     calcium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 77.2
+    minimallyProcessedPct: 77.1
     ultraProcessedPct: 1.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.688
+    load: 2.405
     ratios:
-      oligos: 3.535
-      fructose: 0.099
+      oligos: 2.117
+      fructose: 0.37
       polyols: 0.206
       lactose: 0
     perServing:
-      fructan_g: 0.623
-      gos_g: 0.132
-      excessFructose_g: 0.015
+      fructan_g: 0.335
+      gos_g: 0.137
+      excessFructose_g: 0.056
       lactose_g: 0
       sorbitol_g: 0.041
       mannitol_g: 0

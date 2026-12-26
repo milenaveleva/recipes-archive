@@ -109,20 +109,20 @@ ingredients:
     unit: g
     item: parmesan cheese
     grams: 60
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 599
-    energyKj: 2508
-    protein_g: 21
-    fat_g: 26.5
-    satFat_g: 5.8
-    carbs_g: 76.4
+    energyKcal: 596
+    energyKj: 2494
+    protein_g: 20.7
+    fat_g: 26.1
+    satFat_g: 5.4
+    carbs_g: 76.3
     fiber_g: 11.8
-    sugar_g: 7.6
-    sodium_mg: 367
+    sugar_g: 7.4
+    sodium_mg: 289
     availableCarb_g: 64.5
   glycemic:
     gi: 50
@@ -134,7 +134,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -146,13 +146,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.3
-    nr: 43.1
-    lim: 7.8
+    nrf: 36
+    nr: 43
+    lim: 7
     penalties:
-      satFat: 4.8
+      satFat: 4.5
       freeSugar: 0.3
-      sodium: 2.7
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat rigatoni"
@@ -168,22 +168,22 @@ nutrition:
     selenium: 131
     vitK: 92
     vitC: 56
-    copper: 51
+    copper: 50
     niacin: 37
-    phosphorus: 34
-    zinc: 32
+    phosphorus: 33
     magnesium: 31
+    zinc: 31
     thiamin: 30
     folate: 28
     vitE: 27
     vitB6: 24
     calcium: 23
-    pantothenicAcid: 21
     iron: 21
     riboflavin: 20
+    pantothenicAcid: 20
     potassium: 11
   processing:
-    minimallyProcessedPct: 81.6
+    minimallyProcessedPct: 82
     ultraProcessedPct: 8.1
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -191,17 +191,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.028
+    load: 4.025
     ratios:
       oligos: 3.611
       fructose: 0.475
       polyols: 0.336
-      lactose: 0.023
+      lactose: 0.017
     perServing:
       fructan_g: 0.721
       gos_g: 0.085
       excessFructose_g: 0.071
-      lactose_g: 0.023
+      lactose_g: 0.017
       sorbitol_g: 0.067
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

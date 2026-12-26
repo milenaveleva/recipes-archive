@@ -90,7 +90,7 @@ ingredients:
     item: parmesan
     note: grated
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: 1 sprig thyme, fresh
@@ -122,16 +122,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 908
-    energyKj: 3797
-    protein_g: 19
-    fat_g: 60.4
-    satFat_g: 12
+    energyKcal: 902
+    energyKj: 3773
+    protein_g: 18.5
+    fat_g: 59.8
+    satFat_g: 11.3
     carbs_g: 76.9
     fiber_g: 4.4
-    sugar_g: 5.9
-    sodium_mg: 2068
-    availableCarb_g: 72.6
+    sugar_g: 5.7
+    sodium_mg: 1937
+    availableCarb_g: 72.5
   glycemic:
     gi: 64
     gl: 47
@@ -154,17 +154,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.5
-    nr: 32.3
-    lim: 16.8
+    nrf: 16.1
+    nr: 32.1
+    lim: 15.9
     penalties:
-      satFat: 6.6
+      satFat: 6.3
       freeSugar: 0.3
-      sodium: 9.9
+      sodium: 9.3
     coverage: 0.77
     energySources:
       - name: "extra virgin olive oil"
-        pct: 49
+        pct: 50
       - name: "short-grain brown rice"
         pct: 32
       - name: "parmesan"
@@ -174,25 +174,25 @@ nutrition:
   micronutrients:
     vitK: 281
     vitE: 58
-    vitA: 45
+    vitA: 44
     magnesium: 44
-    phosphorus: 39
-    calcium: 32
+    phosphorus: 38
     manganese: 31
-    riboflavin: 25
-    iron: 24
+    calcium: 30
+    riboflavin: 24
+    iron: 23
     vitC: 22
     folate: 22
     copper: 20
     vitB6: 19
     potassium: 16
     thiamin: 15
-    vitB12: 15
-    zinc: 13
+    vitB12: 13
     selenium: 13
-    pantothenicAcid: 12
+    zinc: 12
+    pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 85.6
+    minimallyProcessedPct: 86.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -200,17 +200,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.627
+    load: 19.622
     ratios:
       oligos: 19.209
       fructose: 0.799
       polyols: 0
-      lactose: 0.038
+      lactose: 0.028
     perServing:
       fructan_g: 3.707
       gos_g: 0.152
       excessFructose_g: 0.12
-      lactose_g: 0.038
+      lactose_g: 0.028
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

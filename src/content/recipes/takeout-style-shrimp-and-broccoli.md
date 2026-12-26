@@ -1,0 +1,232 @@
+---
+title: Takeout-Style Shrimp and Broccoli
+description: Quickly blanched prawns and bright broccoli stir-fried in a glossy soy, oyster sauce and sesame sauce, just like the Chinese takeaway classic.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2025/01/close-up-stir-fry-shrimp-2.jpg
+imageAlt: Takeout-Style Shrimp and Broccoli
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-shrimp-and-broccoli-just-like-takeout/
+  kcalPerServing: 221
+servings: 4
+prepTime: PT15M
+cookTime: PT15M
+totalTime: PT30M
+cuisine: Chinese
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 340 g prawns, peeled and deveined
+    quantity: 340
+    unit: g
+    item: prawns
+    note: peeled and deveined
+    grams: 340
+    fdcId: 96128100
+    matchConfidence: high
+    cooking: boiled
+  - raw: 280 g broccoli florets
+    quantity: 280
+    unit: g
+    item: broccoli florets
+    grams: 280
+    fdcId: 81006263
+    matchConfidence: high
+    cooking: blanched
+  - raw: 120 ml low-sodium vegetable stock
+    quantity: 120
+    unit: ml
+    item: low-sodium vegetable stock
+    grams: 121.7
+    milliliters: 120
+    fdcId: 9000130
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp low-sodium soy sauce
+    quantity: 2
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp oyster sauce
+    quantity: 1
+    unit: tbsp
+    item: oyster sauce
+    grams: 18
+    milliliters: 14.7868
+    fdcId: 174529
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp toasted sesame oil
+    quantity: 1
+    unit: tsp
+    item: toasted sesame oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171016
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 pinch ground white pepper
+    quantity: 1
+    unit: pinch
+    item: ground white pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170933
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tbsp garlic-infused olive oil
+    quantity: 2
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp vegetable stock
+    quantity: 1
+    unit: tbsp
+    item: vegetable stock
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1/2 tsp rice vinegar
+    quantity: 0.5
+    unit: tsp
+    item: rice vinegar
+    grams: 2.5
+    milliliters: 2.46446
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp water
+    quantity: 2
+    unit: tbsp
+    item: water
+    grams: 29.6
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 1/2 tbsp cornstarch
+    quantity: 1.5
+    unit: tbsp
+    item: cornstarch
+    grams: 12
+    milliliters: 22.1802
+    fdcId: 169698
+    matchConfidence: high
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 175
+    energyKj: 733
+    protein_g: 16
+    fat_g: 8.8
+    satFat_g: 1.4
+    carbs_g: 11
+    fiber_g: 3.7
+    sugar_g: 4
+    sodium_mg: 503
+    availableCarb_g: 7.4
+  glycemic:
+    gi: 23
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 102.7
+    nr: 122.2
+    lim: 19.5
+    penalties:
+      satFat: 4
+      freeSugar: 3
+      sodium: 12.5
+    coverage: 1
+    energySources:
+      - name: "prawns"
+        pct: 34
+      - name: "garlic-infused olive oil"
+        pct: 34
+      - name: "broccoli florets"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 89
+    vitE: 29
+    iron: 13
+    magnesium: 13
+    calcium: 10
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 95.7
+    ultraProcessedPct: 1.3
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.606
+    ratios:
+      oligos: 1.214
+      fructose: 2.333
+      polyols: 1.666
+      lactose: 0
+    perServing:
+      fructan_g: 0.104
+      gos_g: 0.152
+      excessFructose_g: 0.35
+      lactose_g: 0
+      sorbitol_g: 0.333
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Bring a large pan of water to the boil. Drop in the prawns for about 15 seconds, just until they turn pink, then lift them out with a slotted spoon into a colander. Return the water to the boil, add the broccoli for about 20 seconds until bright green but still crisp, and tip it into the colander over the prawns. Cool everything at once under cold running water and drain well.
+2. In a jug whisk the 120 ml stock with the soy sauce, oyster sauce, sesame oil and white pepper.
+3. Heat a wok or large frying pan over high heat, add the garlic oil, then the 1 tbsp stock and the vinegar, which should hiss; let it cook for about 30 seconds. Pour in the sauce mixture, bring it to the boil and add the prawns and broccoli. Stir-fry for about 30 seconds until piping hot.
+4. Mix the water and cornstarch into a smooth slurry, drizzle it into the wok and keep tossing for a minute or so, until the sauce thickens, turns glossy and coats everything. Serve straight away with rice.

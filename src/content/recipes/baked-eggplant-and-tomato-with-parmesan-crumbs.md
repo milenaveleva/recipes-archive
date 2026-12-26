@@ -56,7 +56,7 @@ ingredients:
     unit: g
     item: grated parmesan cheese
     grams: 20
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp olive oil
@@ -87,15 +87,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1188
-    protein_g: 13.5
-    fat_g: 20
-    satFat_g: 8.3
+    energyKcal: 282
+    energyKj: 1182
+    protein_g: 13.4
+    fat_g: 19.9
+    satFat_g: 8.1
     carbs_g: 14.5
     fiber_g: 4.9
-    sugar_g: 6.7
-    sodium_mg: 331
+    sugar_g: 6.6
+    sodium_mg: 297
     availableCarb_g: 9.5
   glycemic:
     gi: 28
@@ -116,34 +116,34 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
-    nr: 51.8
-    lim: 19.9
+    score: 5
+    band: moderate
+    nrf: 32.5
+    nr: 51.7
+    lim: 19.2
     penalties:
-      satFat: 14.6
+      satFat: 14.3
       freeSugar: 0.3
-      sodium: 5.1
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "mozzarella cheese"
         pct: 38
       - name: "olive oil"
         pct: 28
-      - name: "grated parmesan cheese"
-        pct: 10
+      - name: "eggplant"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 27
     vitK: 26
-    riboflavin: 21
     calcium: 21
     vitA: 20
+    riboflavin: 20
     copper: 20
-    phosphorus: 19
     vitB12: 18
+    phosphorus: 18
     vitC: 17
     vitE: 17
     zinc: 17
@@ -152,11 +152,11 @@ nutrition:
     thiamin: 11
     niacin: 11
     folate: 11
-    magnesium: 11
     potassium: 11
     pantothenicAcid: 10
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 43.5
+    minimallyProcessedPct: 43.7
     ultraProcessedPct: 9.1
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -164,17 +164,17 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.445
+    load: 1.444
     ratios:
       oligos: 0.18
       fructose: 0.8
       polyols: 0.55
-      lactose: 0.01
+      lactose: 0.007
     perServing:
       fructan_g: 0.032
       gos_g: 0.019
       excessFructose_g: 0.12
-      lactose_g: 0.01
+      lactose_g: 0.007
       sorbitol_g: 0.11
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

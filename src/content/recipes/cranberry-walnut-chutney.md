@@ -74,7 +74,7 @@ ingredients:
     item: spring onion greens
     note: finely chopped
     grams: 32
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: boiled
   - raw: 60 ml apple cider vinegar
@@ -189,7 +189,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 52
-    energyKj: 220
+    energyKj: 219
     protein_g: 0.5
     fat_g: 0.7
     satFat_g: 0.1
@@ -220,11 +220,11 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.8
-    nr: 28.5
-    lim: 22.7
+    nrf: 5.6
+    nr: 28.4
+    lim: 22.8
     penalties:
-      satFat: 0.6
+      satFat: 0.7
       freeSugar: 21.9
       sodium: 0.2
     coverage: 1
@@ -246,16 +246,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.993
+    load: 4.955
     ratios:
-      oligos: 0.487
-      fructose: 4.696
+      oligos: 0.361
+      fructose: 4.72
       polyols: 0.054
       lactose: 0
     perServing:
-      fructan_g: 0.093
+      fructan_g: 0.067
       gos_g: 0.006
-      excessFructose_g: 0.704
+      excessFructose_g: 0.708
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0

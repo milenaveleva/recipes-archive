@@ -37,7 +37,7 @@ ingredients:
     item: Parmesan cheese
     note: grated
     grams: 35
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
   - raw: 160 g plain cream cheese
@@ -78,16 +78,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2393
-    protein_g: 19
-    fat_g: 39.4
-    satFat_g: 21.8
+    energyKcal: 568
+    energyKj: 2376
+    protein_g: 18.6
+    fat_g: 39
+    satFat_g: 21.4
     carbs_g: 36.4
     fiber_g: 7.2
-    sugar_g: 8.5
-    sodium_mg: 904
-    availableCarb_g: 29.2
+    sugar_g: 8.3
+    sodium_mg: 813
+    availableCarb_g: 29.1
   glycemic:
     gi: 46
     gl: 13
@@ -103,19 +103,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 17.1
-    nr: 43.4
-    lim: 26.2
+    nrf: 17.9
+    nr: 43.2
+    lim: 25.3
     penalties:
-      satFat: 19.1
+      satFat: 18.8
       freeSugar: 0.3
-      sodium: 6.9
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "plain cream cheese"
@@ -123,30 +123,30 @@ nutrition:
       - name: "whole-wheat tortillas"
         pct: 27
       - name: "Parmesan cheese"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 90
+    vitA: 89
     selenium: 54
     thiamin: 41
     riboflavin: 34
-    calcium: 34
-    phosphorus: 34
-    copper: 24
+    calcium: 33
+    phosphorus: 33
     folate: 23
+    copper: 23
     niacin: 21
     vitB6: 20
-    zinc: 20
     vitK: 19
-    vitB12: 18
+    zinc: 19
     magnesium: 17
-    vitE: 16
     pantothenicAcid: 16
+    vitB12: 16
+    vitE: 15
     potassium: 12
     iron: 11
   processing:
-    minimallyProcessedPct: 11.6
+    minimallyProcessedPct: 11.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -154,17 +154,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.382
+    load: 4.375
     ratios:
       oligos: 1.762
       fructose: 0.297
       polyols: 0.95
-      lactose: 2.877
+      lactose: 2.87
     perServing:
       fructan_g: 0.324
       gos_g: 0.114
       excessFructose_g: 0.045
-      lactose_g: 2.877
+      lactose_g: 2.87
       sorbitol_g: 0
       mannitol_g: 0.19
     method: FODMAP v1 (Varney 2017 cut-offs)

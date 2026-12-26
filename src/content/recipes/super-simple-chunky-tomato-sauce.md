@@ -1,0 +1,174 @@
+---
+title: Super Simple Chunky Tomato Sauce
+description: Canned diced tomatoes simmered briefly with garlic oil, spring onion greens, oregano and a pinch of chilli into a chunky all-purpose sauce.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/06/chunky-tomato-sauce.jpg
+imageAlt: Super Simple Chunky Tomato Sauce
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/super-simple-chunky-tomato-sauce/
+  kcalPerServing: 73
+servings: 12
+prepTime: PT8M
+cookTime: PT20M
+totalTime: PT28M
+cuisine: Italian
+course: Sauce
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 3 tbsp garlic-infused olive oil
+    quantity: 3
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 64 g spring onion greens, chopped
+    quantity: 64
+    unit: g
+    item: spring onion greens
+    note: chopped
+    grams: 64
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1/2 tsp dried oregano
+    quantity: 0.5
+    unit: tsp
+    item: dried oregano
+    grams: 0.5
+    milliliters: 2.46446
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: boiled
+  - raw: pinch of red pepper flakes
+    quantity: 1
+    unit: pinch
+    item: red pepper flakes
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170932
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1586 g canned diced tomatoes
+    quantity: 1586
+    unit: g
+    item: canned diced tomatoes
+    grams: 1586
+    fdcId: 170501
+    matchConfidence: high
+    cooking: boiled
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 74
+    energyKj: 309
+    protein_g: 2.2
+    fat_g: 3.8
+    satFat_g: 0.5
+    carbs_g: 10
+    fiber_g: 2.6
+    sugar_g: 6
+    sodium_mg: 247
+    availableCarb_g: 7.4
+  glycemic:
+    gi: 15
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 8
+    band: high
+    nrf: 81.7
+    nr: 99.8
+    lim: 18.1
+    penalties:
+      satFat: 3.6
+      freeSugar: 0
+      sodium: 14.5
+    coverage: 1
+    energySources:
+      - name: "canned diced tomatoes"
+        pct: 57
+      - name: "garlic-infused olive oil"
+        pct: 40
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 27
+    vitK: 15
+    vitC: 14
+    vitE: 14
+    vitB6: 12
+    manganese: 11
+    niacin: 10
+    iron: 10
+  processing:
+    minimallyProcessedPct: 42.7
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.26
+    ratios:
+      oligos: 0.714
+      fructose: 2.902
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.135
+      gos_g: 0.007
+      excessFructose_g: 0.435
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Set a large sauté pan over medium heat with the garlic oil and add the spring onion greens and cook for a minute or two until soft, then stir in the oregano and chilli flakes.
+2. Pour in the tomatoes with all their juice and grind in plenty of pepper. Cover, turn the heat down and simmer for about 20 minutes, stirring once or twice, until a little thicker. Leave the lid ajar for a thicker sauce, watching for splatters.
+3. Use straight away, or cool and keep in sealed containers for up to 3 days in the fridge or a month in the freezer.
+4. When serving with spaghetti or linguine, loosen the sauce with a spoonful or two of the starchy pasta water; it helps the sauce cling. Add it gradually and judge by eye.

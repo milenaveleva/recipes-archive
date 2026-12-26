@@ -61,7 +61,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 60
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
   - raw: 200 ml unsweetened oat milk
@@ -103,15 +103,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 511
-    energyKj: 2137
-    protein_g: 22.6
-    fat_g: 16.5
-    satFat_g: 5.4
-    carbs_g: 74.3
+    energyKcal: 506
+    energyKj: 2117
+    protein_g: 22.2
+    fat_g: 16.1
+    satFat_g: 4.9
+    carbs_g: 74.2
     fiber_g: 12.2
-    sugar_g: 7.3
-    sodium_mg: 384
+    sugar_g: 7.2
+    sodium_mg: 280
     availableCarb_g: 62
   glycemic:
     gi: 50
@@ -122,33 +122,33 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
-    nr: 49.2
-    lim: 8.6
+    nrf: 41.8
+    nr: 49.1
+    lim: 7.3
     penalties:
-      satFat: 5.3
+      satFat: 4.9
       freeSugar: 0.1
-      sodium: 3.3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 55
+        pct: 56
       - name: "ripe avocado"
         pct: 16
       - name: "Parmesan cheese"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -157,41 +157,41 @@ nutrition:
     selenium: 123
     copper: 64
     niacin: 40
-    phosphorus: 38
+    phosphorus: 37
     folate: 36
-    zinc: 36
     vitC: 35
-    magnesium: 34
+    zinc: 35
     thiamin: 33
-    pantothenicAcid: 31
-    riboflavin: 28
+    magnesium: 33
+    pantothenicAcid: 30
+    riboflavin: 27
     vitB6: 26
-    calcium: 24
+    calcium: 23
     iron: 22
     vitA: 19
     vitE: 15
     potassium: 13
-    vitB12: 12
+    vitB12: 10
   processing:
-    minimallyProcessedPct: 77.8
-    ultraProcessedPct: 5.9
+    minimallyProcessedPct: 78.5
+    ultraProcessedPct: 6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.578
+    load: 2.574
     ratios:
       oligos: 2.046
       fructose: 1.022
       polyols: 0.012
-      lactose: 0.03
+      lactose: 0.022
     perServing:
       fructan_g: 0.413
       gos_g: 0.068
       excessFructose_g: 0.153
-      lactose_g: 0.03
+      lactose_g: 0.022
       sorbitol_g: 0.002
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

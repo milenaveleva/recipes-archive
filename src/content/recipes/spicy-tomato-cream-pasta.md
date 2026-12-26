@@ -83,7 +83,7 @@ ingredients:
     item: parmesan
     note: grated
     grams: 30
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: 5 g basil leaves, fresh
@@ -101,7 +101,7 @@ ingredients:
     item: spring onion greens
     note: sliced
     grams: 25
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
@@ -113,16 +113,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 586
-    energyKj: 2451
-    protein_g: 20.2
-    fat_g: 28.8
-    satFat_g: 5.9
-    carbs_g: 68.6
-    fiber_g: 9.5
-    sugar_g: 7.8
-    sodium_mg: 374
-    availableCarb_g: 59.1
+    energyKcal: 582
+    energyKj: 2434
+    protein_g: 19.8
+    fat_g: 28.5
+    satFat_g: 5.5
+    carbs_g: 68.4
+    fiber_g: 9.4
+    sugar_g: 7.9
+    sodium_mg: 295
+    availableCarb_g: 59
   glycemic:
     gi: 50
     gl: 30
@@ -145,19 +145,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.8
-    nr: 39
-    lim: 8.2
+    nrf: 31.4
+    nr: 38.8
+    lim: 7.4
     penalties:
-      satFat: 5
+      satFat: 4.8
       freeSugar: 0.4
-      sodium: 2.8
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 48
       - name: "garlic-infused olive oil"
-        pct: 20
+        pct: 21
       - name: "plant-based cooking cream"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,42 +166,42 @@ nutrition:
     selenium: 123
     manganese: 116
     copper: 63
-    vitK: 46
     vitE: 45
-    niacin: 37
-    phosphorus: 33
+    vitK: 41
+    niacin: 36
+    phosphorus: 32
     zinc: 30
     magnesium: 29
     thiamin: 22
     iron: 22
     riboflavin: 20
     vitB6: 19
-    calcium: 19
+    calcium: 18
     pantothenicAcid: 17
-    folate: 15
-    vitA: 13
-    vitC: 13
-    potassium: 13
+    vitA: 15
+    folate: 14
+    vitC: 12
+    potassium: 12
   processing:
-    minimallyProcessedPct: 73.2
-    ultraProcessedPct: 11
+    minimallyProcessedPct: 73.6
+    ultraProcessedPct: 11.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.165
+    load: 3.737
     ratios:
-      oligos: 4.804
-      fructose: 0.681
+      oligos: 3.228
+      fructose: 0.982
       polyols: 0.018
-      lactose: 0.023
+      lactose: 0.017
     perServing:
-      fructan_g: 0.83
-      gos_g: 0.186
-      excessFructose_g: 0.102
-      lactose_g: 0.023
+      fructan_g: 0.51
+      gos_g: 0.191
+      excessFructose_g: 0.147
+      lactose_g: 0.017
       sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

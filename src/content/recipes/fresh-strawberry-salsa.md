@@ -39,7 +39,7 @@ ingredients:
     item: spring onion greens
     note: finely chopped
     grams: 24
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 15 ml lime juice
@@ -90,11 +90,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 16
-    energyKj: 69
+    energyKj: 68
     protein_g: 0.4
-    fat_g: 0.1
+    fat_g: 0.2
     satFat_g: 0
-    carbs_g: 4
+    carbs_g: 3.9
     fiber_g: 1
     sugar_g: 2.4
     sodium_mg: 2
@@ -121,24 +121,23 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 171.8
-    nr: 174.9
-    lim: 3.1
+    nrf: 172.2
+    nr: 175.5
+    lim: 3.3
     penalties:
-      satFat: 0.3
+      satFat: 0.4
       freeSugar: 2.4
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "fresh strawberries"
-        pct: 83
+        pct: 84
       - name: "spring onion greens"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 30
-    vitK: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -148,16 +147,16 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.781
+    load: 1.664
     ratios:
-      oligos: 0.745
-      fructose: 1.407
+      oligos: 0.367
+      fructose: 1.48
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.146
-      gos_g: 0.003
-      excessFructose_g: 0.211
+      fructan_g: 0.069
+      gos_g: 0.004
+      excessFructose_g: 0.222
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

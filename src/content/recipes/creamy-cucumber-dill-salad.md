@@ -101,7 +101,7 @@ ingredients:
     note: chopped
     grams: 6
     milliliters: 14.7868
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp apple cider vinegar
@@ -132,7 +132,7 @@ nutrition:
     fat_g: 1.2
     satFat_g: 0.5
     carbs_g: 3.7
-    fiber_g: 0.5
+    fiber_g: 0.4
     sugar_g: 2.1
     sodium_mg: 115
     availableCarb_g: 3.2
@@ -157,8 +157,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.6
-    nr: 75.4
+    nrf: 50.5
+    nr: 75.3
     lim: 24.8
     penalties:
       satFat: 8.1
@@ -183,16 +183,16 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.307
+    load: 1.269
     ratios:
-      oligos: 0.574
-      fructose: 0.484
+      oligos: 0.448
+      fructose: 0.508
       polyols: 0.213
       lactose: 0.648
     perServing:
-      fructan_g: 0.08
+      fructan_g: 0.054
       gos_g: 0.054
-      excessFructose_g: 0.073
+      excessFructose_g: 0.076
       lactose_g: 0.648
       sorbitol_g: 0
       mannitol_g: 0.043

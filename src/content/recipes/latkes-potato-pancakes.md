@@ -30,7 +30,7 @@ ingredients:
     item: spring onion greens
     note: finely chopped
     grams: 20
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: black pepper, to taste
@@ -59,13 +59,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 226
-    energyKj: 946
+    energyKj: 945
     protein_g: 3.6
     fat_g: 12.4
     satFat_g: 0.9
     carbs_g: 25.9
     fiber_g: 2
-    sugar_g: 1
+    sugar_g: 1.1
     sodium_mg: 12
     availableCarb_g: 23.9
   glycemic:
@@ -90,7 +90,7 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.7
+    nrf: 27.6
     nr: 30
     lim: 2.3
     penalties:
@@ -118,19 +118,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.653
+    load: 0.425
     ratios:
-      oligos: 0.632
-      fructose: 0.016
+      oligos: 0.38
+      fructose: 0.064
       polyols: 0
       lactose: 0.027
     perServing:
-      fructan_g: 0.099
-      gos_g: 0.041
-      excessFructose_g: 0.002
+      fructan_g: 0.048
+      gos_g: 0.042
+      excessFructose_g: 0.01
       lactose_g: 0.027
       sorbitol_g: 0
       mannitol_g: 0

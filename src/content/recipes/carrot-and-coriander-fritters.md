@@ -31,7 +31,7 @@ ingredients:
     item: spring onion greens
     note: sliced
     grams: 16
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp cumin seeds
@@ -98,15 +98,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 247
-    energyKj: 1033
+    energyKj: 1032
     protein_g: 8
     fat_g: 10.3
     satFat_g: 1.9
     carbs_g: 32.3
-    fiber_g: 7.9
+    fiber_g: 7.8
     sugar_g: 9.6
     sodium_mg: 176
-    availableCarb_g: 24.5
+    availableCarb_g: 24.4
   glycemic:
     gi: 52
     gl: 13
@@ -128,8 +128,8 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 110.2
-    nr: 117.1
+    nrf: 110.1
+    nr: 117
     lim: 6.9
     penalties:
       satFat: 3.8
@@ -146,8 +146,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 160
-    vitK: 52
+    vitA: 161
+    vitK: 50
     manganese: 43
     copper: 25
     selenium: 22
@@ -160,9 +160,9 @@ nutrition:
     potassium: 17
     choline: 16
     phosphorus: 15
-    iron: 14
     magnesium: 14
     vitC: 13
+    iron: 13
     zinc: 13
     folate: 12
   processing:
@@ -174,16 +174,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.162
+    load: 4.706
     ratios:
-      oligos: 4.179
-      fructose: 0.032
+      oligos: 3.674
+      fructose: 0.128
       polyols: 1.935
       lactose: 0
     perServing:
-      fructan_g: 0.832
-      gos_g: 0.087
-      excessFructose_g: 0.005
+      fructan_g: 0.73
+      gos_g: 0.088
+      excessFructose_g: 0.019
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.387

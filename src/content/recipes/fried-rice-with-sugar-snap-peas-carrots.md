@@ -31,7 +31,7 @@ ingredients:
     item: spring onion greens
     note: chopped
     grams: 32
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: fried
   - raw: 3 medium carrots, diced
@@ -98,13 +98,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 475
-    energyKj: 1989
-    protein_g: 12
+    energyKj: 1987
+    protein_g: 11.9
     fat_g: 16.5
     satFat_g: 3.1
-    carbs_g: 69.7
+    carbs_g: 69.5
     fiber_g: 4.8
-    sugar_g: 3.9
+    sugar_g: 4
     sodium_mg: 624
     availableCarb_g: 64.8
   glycemic:
@@ -114,7 +114,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: B
     points: 2
@@ -122,15 +122,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 26
-    nr: 35.1
-    lim: 9
+    nrf: 25.9
+    nr: 35
+    lim: 9.1
     penalties:
       satFat: 3.3
       freeSugar: 0.1
@@ -148,43 +148,42 @@ nutrition:
   micronutrients:
     manganese: 105
     selenium: 48
-    vitA: 44
+    vitA: 45
     niacin: 38
     copper: 36
     thiamin: 34
     vitB6: 31
+    pantothenicAcid: 27
     phosphorus: 27
-    vitK: 26
-    pantothenicAcid: 26
     magnesium: 26
+    vitK: 23
     riboflavin: 23
     choline: 22
     zinc: 22
-    vitE: 16
+    vitE: 15
     vitB12: 15
-    vitC: 13
-    iron: 13
-    folate: 11
-    potassium: 10
+    vitC: 12
+    iron: 12
+    folate: 10
   processing:
     minimallyProcessedPct: 97.7
     ultraProcessedPct: 2.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.354
+    load: 2.442
     ratios:
-      oligos: 2.952
-      fructose: 0.348
+      oligos: 1.943
+      fructose: 0.541
       polyols: 0.458
       lactose: 0
     perServing:
-      fructan_g: 0.538
-      gos_g: 0.069
-      excessFructose_g: 0.052
+      fructan_g: 0.334
+      gos_g: 0.072
+      excessFructose_g: 0.081
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.092

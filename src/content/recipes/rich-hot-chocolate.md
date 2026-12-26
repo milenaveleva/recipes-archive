@@ -1,0 +1,139 @@
+---
+title: Rich Hot Chocolate
+description: "A thick, two-ingredient hot chocolate: finely chopped dark chocolate melted into hot milk and rested briefly so it turns velvety."
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/01/hot-chocolate-2.jpg
+imageAlt: Rich Hot Chocolate
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/the-best-hot-chocolate/
+  kcalPerServing: 206
+servings: 4
+prepTime: PT5M
+cookTime: PT5M
+totalTime: PT10M
+cuisine: French
+course: Drink
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 480 ml oat milk, unsweetened
+    quantity: 480
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 494.4
+    milliliters: 480
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 115 g dark chocolate (60-69 % cocoa), very finely chopped
+    quantity: 115
+    unit: g
+    item: dark chocolate (60-69 % cocoa)
+    note: very finely chopped
+    grams: 115
+    fdcId: 170273
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 226
+    energyKj: 947
+    protein_g: 3.2
+    fat_g: 13.6
+    satFat_g: 7.2
+    carbs_g: 22.8
+    fiber_g: 3.1
+    sugar_g: 11.3
+    sodium_mg: 48
+    availableCarb_g: 19.7
+  glycemic:
+    gi: 56
+    gl: 11
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: E
+    points: 16
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.8
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 5.8
+    nr: 28.8
+    lim: 23
+    penalties:
+      satFat: 16
+      freeSugar: 6.1
+      sodium: 0.9
+    coverage: 1
+    energySources:
+      - name: "dark chocolate (60-69 % cocoa)"
+        pct: 76
+      - name: "oat milk"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 61
+    manganese: 31
+    iron: 19
+    magnesium: 17
+    phosphorus: 10
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 0
+    ultraProcessedPct: 100
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.28
+    ratios:
+      oligos: 0.28
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.044
+      gos_g: 0.04
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Heat the oat milk in a saucepan until it just simmers, then take it off the heat.
+2. Whisk in the chopped chocolate, cover the pan and leave for a minute or two. Whisk again, thoroughly, until completely smooth and glossy.
+3. Cover and rest for a few minutes more so it thickens slightly, then pour into cups and drink at once.

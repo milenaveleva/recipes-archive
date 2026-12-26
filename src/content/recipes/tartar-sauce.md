@@ -1,0 +1,151 @@
+---
+title: Tartar Sauce
+description: A creamy, tangy sauce flecked with sweet pickle relish and spring onion greens, made for fish sticks and fried seafood.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2021/05/main-image-tartar-sauce.jpg
+imageAlt: Tartar Sauce
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-tartar-sauce/
+  kcalPerServing: 203
+servings: 8
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Sauce
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 226 g Greek yogurt
+    quantity: 226
+    unit: g
+    item: Greek yogurt
+    grams: 226
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp sweet pickle relish
+    quantity: 1
+    unit: tbsp
+    item: sweet pickle relish
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 168561
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp spring onion greens, minced
+    quantity: 1
+    unit: tbsp
+    item: spring onion greens
+    note: minced
+    grams: 4
+    milliliters: 14.7868
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: raw
+  - raw: 5 ml lemon juice
+    quantity: 5
+    unit: ml
+    item: lemon juice
+    grams: 5.2
+    milliliters: 5
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 30
+    energyKj: 127
+    protein_g: 2.6
+    fat_g: 1.4
+    satFat_g: 0.7
+    carbs_g: 1.9
+    fiber_g: 0
+    sugar_g: 1.7
+    sodium_mg: 25
+    availableCarb_g: 1.8
+  glycemic:
+    gi: 23
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 2
+    band: poor
+    nrf: 15.3
+    nr: 33.6
+    lim: 18.3
+    penalties:
+      satFat: 11.2
+      freeSugar: 3.5
+      sodium: 3.6
+    coverage: 1
+    energySources:
+      - name: "Greek yogurt"
+        pct: 91
+      - name: "sweet pickle relish"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 91.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.779
+    ratios:
+      oligos: 0.063
+      fructose: 0.021
+      polyols: 0
+      lactose: 0.737
+    perServing:
+      fructan_g: 0.012
+      gos_g: 0.001
+      excessFructose_g: 0.003
+      lactose_g: 0.737
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Whisk the yogurt, relish and spring onion greens together in a small non-reactive bowl.
+2. Add the lemon juice and a few grinds of pepper, then taste and adjust; how much you want depends on your palate.
+3. It is ready to serve, but an hour in the fridge lets the flavours come together. Keep covered and chilled for up to 3 days.

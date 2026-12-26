@@ -101,7 +101,7 @@ ingredients:
     item: spring onion greens
     note: finely chopped
     grams: 16
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 255 g small Persian cucumbers
@@ -154,15 +154,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 351
-    energyKj: 1468
+    energyKj: 1467
     protein_g: 13.9
     fat_g: 15.3
     satFat_g: 5.3
-    carbs_g: 42.7
+    carbs_g: 42.6
     fiber_g: 6.3
     sugar_g: 4.7
     sodium_mg: 570
-    availableCarb_g: 36.2
+    availableCarb_g: 36.1
   glycemic:
     gi: 45
     gl: 16
@@ -217,10 +217,10 @@ nutrition:
     thiamin: 19
     pantothenicAcid: 18
     magnesium: 17
-    vitK: 14
+    vitK: 13
     iron: 13
-    vitE: 12
     calcium: 12
+    vitE: 11
   processing:
     minimallyProcessedPct: 78.3
     ultraProcessedPct: 0
@@ -230,16 +230,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.266
+    load: 2.038
     ratios:
-      oligos: 1.742
-      fructose: 0.848
+      oligos: 1.49
+      fructose: 0.896
       polyols: 0.193
       lactose: 0.008
     perServing:
-      fructan_g: 0.324
+      fructan_g: 0.273
       gos_g: 0.149
-      excessFructose_g: 0.127
+      excessFructose_g: 0.134
       lactose_g: 0.008
       sorbitol_g: 0.007
       mannitol_g: 0.032

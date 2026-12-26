@@ -98,20 +98,20 @@ ingredients:
     unit: g
     item: Parmesan
     grams: 40
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 589
-    energyKj: 2465
-    protein_g: 23.7
-    fat_g: 19.7
-    satFat_g: 4.2
-    carbs_g: 90.7
+    energyKcal: 587
+    energyKj: 2455
+    protein_g: 23.5
+    fat_g: 19.4
+    satFat_g: 3.9
+    carbs_g: 90.6
     fiber_g: 15.5
-    sugar_g: 16.9
-    sodium_mg: 227
+    sugar_g: 16.8
+    sodium_mg: 175
     availableCarb_g: 75
   glycemic:
     gi: 56
@@ -135,13 +135,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.2
+    nrf: 48.8
     nr: 53.5
-    lim: 5.3
+    lim: 4.7
     penalties:
-      satFat: 3.5
+      satFat: 3.3
       freeSugar: 0.1
-      sodium: 1.7
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "farro"
@@ -160,21 +160,21 @@ nutrition:
     magnesium: 48
     zinc: 44
     niacin: 43
-    phosphorus: 43
+    phosphorus: 42
     thiamin: 41
     folate: 41
-    vitB6: 33
     iron: 33
+    vitB6: 32
     potassium: 32
-    selenium: 31
+    selenium: 30
     pantothenicAcid: 29
     riboflavin: 21
     vitE: 20
-    calcium: 19
+    calcium: 18
     vitA: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 93
+    minimallyProcessedPct: 93.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,17 +182,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.29
+    load: 14.288
     ratios:
       oligos: 6.637
       fructose: 10.152
       polyols: 0.813
-      lactose: 0.015
+      lactose: 0.011
     perServing:
       fructan_g: 1.289
       gos_g: 0.557
       excessFructose_g: 1.523
-      lactose_g: 0.015
+      lactose_g: 0.011
       sorbitol_g: 0.163
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

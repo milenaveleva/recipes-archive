@@ -80,7 +80,7 @@ ingredients:
     item: spring onion greens
     note: chopped
     grams: 25
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 160 ml coconut aminos
@@ -179,15 +179,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 663
-    energyKj: 2774
-    protein_g: 18.2
+    energyKj: 2772
+    protein_g: 18.1
     fat_g: 5.3
     satFat_g: 0.6
-    carbs_g: 141.6
+    carbs_g: 141.5
     fiber_g: 12.1
-    sugar_g: 43.2
-    sodium_mg: 1591
-    availableCarb_g: 128.7
+    sugar_g: 43.3
+    sodium_mg: 1590
+    availableCarb_g: 128.6
   glycemic:
     gi: 50
     gl: 65
@@ -229,22 +229,22 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 146
-    vitK: 114
+    vitK: 111
     manganese: 74
-    vitA: 38
+    vitA: 39
     folate: 37
     magnesium: 37
     copper: 32
     vitB6: 31
     pantothenicAcid: 22
     potassium: 22
-    iron: 21
     riboflavin: 20
+    iron: 20
     thiamin: 19
-    vitE: 16
+    vitE: 15
     phosphorus: 15
     zinc: 15
-    calcium: 14
+    calcium: 13
     niacin: 12
     choline: 11
   processing:
@@ -256,16 +256,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.65
+    load: 18.937
     ratios:
-      oligos: 14.394
-      fructose: 8.939
+      oligos: 13.606
+      fructose: 9.09
       polyols: 1.336
       lactose: 0.236
     perServing:
-      fructan_g: 2.517
-      gos_g: 0.659
-      excessFructose_g: 1.341
+      fructan_g: 2.357
+      gos_g: 0.662
+      excessFructose_g: 1.363
       lactose_g: 0.236
       sorbitol_g: 0.462
       mannitol_g: 0.072

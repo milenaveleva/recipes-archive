@@ -1,0 +1,147 @@
+---
+title: Roasted Shrimp
+description: Large shrimp tossed with olive oil and black pepper and roasted in a very hot oven for a few minutes, sweet and juicy for nibbling or adding to salads.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/08/grilled-shrimp-855x570.jpg
+imageAlt: Roasted Shrimp
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/roasted-shrimp/
+  kcalPerServing: 287
+servings: 4
+prepTime: PT5M
+cookTime: PT7M
+totalTime: PT12M
+cuisine: American
+course: Appetizer
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 910 g large shrimp, peeled and deveined, tails on
+    quantity: 910
+    unit: g
+    item: large shrimp
+    note: peeled and deveined, tails on
+    grams: 910
+    fdcId: 96128100
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp extra virgin olive oil
+    quantity: 2
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1/2 tsp black pepper, freshly ground
+    quantity: 0.5
+    unit: tsp
+    item: black pepper
+    note: freshly ground
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 222
+    energyKj: 928
+    protein_g: 31
+    fat_g: 8.1
+    satFat_g: 1.7
+    carbs_g: 6.8
+    fiber_g: 0.1
+    sugar_g: 6.6
+    sodium_mg: 332
+    availableCarb_g: 6.7
+  glycemic:
+    gi: 10
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.04
+  balance:
+    score: 7
+    band: high
+    nrf: 61.5
+    nr: 77.7
+    lim: 16.2
+    penalties:
+      satFat: 3.7
+      freeSugar: 5.9
+      sodium: 6.5
+    coverage: 1
+    energySources:
+      - name: "large shrimp"
+        pct: 73
+      - name: "extra virgin olive oil"
+        pct: 27
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 29
+    iron: 23
+    magnesium: 21
+    calcium: 19
+    potassium: 13
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0
+    ratios:
+      oligos: 0
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Heat the oven to 220°C (425°F).
+2. Spread the shrimp on a large baking sheet, pat them dry with kitchen paper, then toss them right there with the olive oil and pepper.
+3. Arrange them in one layer without overlapping and roast for 5 to 7 minutes, just until pink, starting to curl and barely cooked through; they turn rubbery if left longer.
+4. Serve warm or cold with lemon wedges, or cool, pull off the tails and add them to a salad.

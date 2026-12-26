@@ -1,0 +1,166 @@
+---
+title: Tuna Salad
+description: A classic creamy tuna salad with crunchy diced bok choy stems, lemon and dill, for sandwiches or a salad plate.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/09/classic-low-FODMAP-tuna-salad-2.jpg
+imageAlt: Tuna Salad
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-tuna-salad/
+  kcalPerServing: 279
+servings: 6
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 220 g canned tuna in water, drained
+    quantity: 220
+    unit: g
+    item: canned tuna in water
+    note: drained
+    grams: 220
+    fdcId: 173709
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 g bok choy stems, diced
+    quantity: 60
+    unit: g
+    item: bok choy stems
+    note: diced
+    grams: 60
+    fdcId: 2685572
+    matchConfidence: medium
+    cooking: raw
+  - raw: 150 g Greek yogurt
+    quantity: 150
+    unit: g
+    item: Greek yogurt
+    grams: 150
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 7 ml lemon juice
+    quantity: 7
+    unit: ml
+    item: lemon juice
+    grams: 7.2
+    milliliters: 7
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp dried dill
+    quantity: 0.5
+    unit: tsp
+    item: dried dill
+    grams: 0.5
+    milliliters: 2.46446
+    fdcId: 171322
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 58
+    energyKj: 243
+    protein_g: 9.5
+    fat_g: 1.6
+    satFat_g: 0.7
+    carbs_g: 1.5
+    fiber_g: 0.2
+    sugar_g: 1.2
+    sodium_mg: 101
+    availableCarb_g: 1.4
+  glycemic:
+    gi: 10
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 7
+    band: high
+    nrf: 56.7
+    nr: 70.2
+    lim: 13.5
+    penalties:
+      satFat: 5.9
+      freeSugar: 0.1
+      sodium: 7.5
+    coverage: 1
+    energySources:
+      - name: "canned tuna in water"
+        pct: 54
+      - name: "Greek yogurt"
+        pct: 42
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 51
+    vitB12: 47
+    niacin: 24
+  processing:
+    minimallyProcessedPct: 45.8
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.669
+    ratios:
+      oligos: 0.006
+      fructose: 0.009
+      polyols: 0.019
+      lactose: 0.652
+    perServing:
+      fructan_g: 0
+      gos_g: 0.001
+      excessFructose_g: 0.001
+      lactose_g: 0.652
+      sorbitol_g: 0.004
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Tip the tuna into a fine sieve over a bowl and press hard with the back of a spoon to get out every bit of liquid you can; discard the liquid.
+2. Put the pressed tuna in a bowl and stir in the bok choy, yogurt, lemon juice and dill. Season well with pepper.
+3. Use it in sandwiches or on a salad plate. It keeps covered in the fridge for up to 3 days.
+4. Diced cucumber (about 113 g) or a little diced celery can stand in for the bok choy; use just one of them so the salad stays creamy rather than watery.

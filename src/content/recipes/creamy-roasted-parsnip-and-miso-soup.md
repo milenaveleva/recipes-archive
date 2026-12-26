@@ -92,21 +92,21 @@ ingredients:
     item: spring onion greens
     note: thinly sliced
     grams: 30
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 299
-    energyKj: 1252
-    protein_g: 10
+    energyKj: 1250
+    protein_g: 9.9
     fat_g: 19.8
     satFat_g: 2.1
-    carbs_g: 25.5
+    carbs_g: 25.4
     fiber_g: 6.6
-    sugar_g: 7.9
+    sugar_g: 8
     sodium_mg: 442
-    availableCarb_g: 18
+    availableCarb_g: 17.9
   glycemic:
     gi: 49
     gl: 9
@@ -129,11 +129,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.2
-    nr: 53.1
+    nrf: 43.1
+    nr: 53
     lim: 10
     penalties:
-      satFat: 3.5
+      satFat: 3.6
       freeSugar: 0
       sodium: 6.4
     coverage: 1
@@ -150,16 +150,16 @@ nutrition:
     manganese: 74
     copper: 50
     magnesium: 42
-    vitK: 35
     phosphorus: 34
+    vitK: 32
     thiamin: 28
-    niacin: 24
     vitE: 23
-    folate: 23
+    niacin: 23
     zinc: 23
+    folate: 22
     potassium: 18
-    iron: 15
     vitB6: 14
+    iron: 14
     riboflavin: 12
     vitC: 11
   processing:
@@ -171,16 +171,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.6
+    load: 3.745
     ratios:
-      oligos: 4.482
-      fructose: 0.222
+      oligos: 3.537
+      fructose: 0.403
       polyols: 0
       lactose: 0.014
     perServing:
-      fructan_g: 0.804
-      gos_g: 0.203
-      excessFructose_g: 0.033
+      fructan_g: 0.612
+      gos_g: 0.206
+      excessFructose_g: 0.061
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0

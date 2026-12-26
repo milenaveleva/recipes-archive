@@ -61,7 +61,7 @@ ingredients:
     item: parmesan
     note: grated
     grams: 20
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: 90 g cabbage, thinly sliced
@@ -91,7 +91,7 @@ ingredients:
     item: parmesan
     note: grated
     grams: 10
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: 2 tsp extra virgin olive oil, for the dressing
@@ -125,15 +125,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 168
-    energyKj: 704
-    protein_g: 7.3
-    fat_g: 13.4
-    satFat_g: 3.9
-    carbs_g: 5.7
+    energyKcal: 165
+    energyKj: 690
+    protein_g: 6.9
+    fat_g: 13.1
+    satFat_g: 3.6
+    carbs_g: 5.6
     fiber_g: 1.9
-    sugar_g: 3.2
-    sodium_mg: 309
+    sugar_g: 3.1
+    sodium_mg: 231
     availableCarb_g: 3.7
   glycemic:
     gi: 13
@@ -144,8 +144,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 17
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -157,19 +157,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.8
+    nrf: 44.6
     nr: 61.5
-    lim: 19.7
+    lim: 16.9
     penalties:
-      satFat: 11.7
+      satFat: 10.8
       freeSugar: 0
-      sodium: 8
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 47
+        pct: 48
       - name: "parmesan"
-        pct: 37
+        pct: 36
       - name: "cabbage"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,12 +177,12 @@ nutrition:
   micronutrients:
     vitK: 36
     vitC: 27
-    calcium: 17
+    calcium: 16
     vitA: 12
-    phosphorus: 12
+    phosphorus: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 61.8
+    minimallyProcessedPct: 63.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,17 +190,17 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.516
+    load: 1.513
     ratios:
       oligos: 0.46
       fructose: 1.067
       polyols: 0.208
-      lactose: 0.023
+      lactose: 0.017
     perServing:
       fructan_g: 0.087
       gos_g: 0.005
       excessFructose_g: 0.16
-      lactose_g: 0.023
+      lactose_g: 0.017
       sorbitol_g: 0.025
       mannitol_g: 0.017
     method: FODMAP v1 (Varney 2017 cut-offs)

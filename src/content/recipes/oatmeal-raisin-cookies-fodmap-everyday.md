@@ -1,0 +1,205 @@
+---
+title: Oatmeal Raisin Cookies
+description: Old-fashioned chewy oat cookies spiced with cinnamon and studded with raisins and, if you like, toasted walnuts, from a dough that rests in the fridge before baking.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/04/oatmeal-cookies-bite-out-copy.jpg
+imageAlt: Oatmeal Raisin Cookies
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/oatmeal-raisin-cookies/
+  kcalPerServing: 188
+servings: 20
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 149 g rolled oats
+    quantity: 149
+    unit: g
+    item: rolled oats
+    grams: 149
+    fdcId: 89000153
+    matchConfidence: high
+    cooking: baked
+  - raw: 145 g brown rice flour
+    quantity: 145
+    unit: g
+    item: brown rice flour
+    grams: 145
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp ground cinnamon
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/2 tsp baking soda
+    quantity: 0.5
+    unit: tsp
+    item: baking soda
+    grams: 2.3
+    milliliters: 2.46446
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 6 1/2 tbsp olive oil
+    quantity: 6.5
+    unit: tbsp
+    item: olive oil
+    grams: 87.8
+    milliliters: 96.1142
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 160 g honey
+    quantity: 160
+    unit: g
+    item: honey
+    grams: 160
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 egg, at room temperature
+    quantity: 1
+    item: egg
+    note: at room temperature
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 80 g raisins
+    quantity: 80
+    unit: g
+    item: raisins
+    grams: 80
+    fdcId: 168165
+    matchConfidence: high
+    cooking: baked
+  - raw: 33 g walnuts, lightly toasted and chopped
+    quantity: 33
+    unit: g
+    item: walnuts
+    note: lightly toasted and chopped
+    grams: 33
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 146
+    energyKj: 610
+    protein_g: 2.2
+    fat_g: 6.5
+    satFat_g: 0.9
+    carbs_g: 21.1
+    fiber_g: 1.4
+    sugar_g: 9.3
+    sodium_mg: 37
+    availableCarb_g: 19.7
+  glycemic:
+    gi: 61
+    gl: 12
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: D
+    points: 14
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 5.7
+    nr: 19
+    lim: 13.3
+    penalties:
+      satFat: 3.2
+      freeSugar: 9
+      sodium: 1.1
+    coverage: 1
+    energySources:
+      - name: "olive oil"
+        pct: 27
+      - name: "rolled oats"
+        pct: 20
+      - name: "brown rice flour"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 17
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.001
+    ratios:
+      oligos: 0.247
+      fructose: 3.878
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.038
+      gos_g: 0.032
+      excessFructose_g: 0.582
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Whisk the oats, flour, cinnamon and baking soda together in a bowl and set aside.
+2. Pour the olive oil into a large mixing bowl, add the honey and whisk until well blended. Whisk in the egg until smooth.
+3. Stir in the oat and flour mixture until just a few dry streaks are left, then fold in the raisins and the walnuts, if using. Cover the bowl and chill the dough for at least 2 hours, or overnight.
+4. Set shelves in the upper and lower thirds of the oven and heat it to 180°C (350°F). Line two baking sheets with parchment. Roll the dough into balls the size of a golf ball, set them about 5 cm apart and press each one down to roughly 2 cm thick.
+5. Bake for 12 to 15 minutes, until the cookies have spread and are just turning pale golden. The tops should feel dry but the middles still soft; they firm up as they cool on the sheet, and a minute too long makes them crisp.
+6. Cool on a rack. Bake any remaining dough on cooled sheets with fresh parchment. Keep the cookies in an airtight tin at cool room temperature for up to 4 days.
+7. If your raisins have gone hard, cover them with boiling water for 5 to 10 minutes, then drain and pat them dry before adding them.
+8. Wet your hands under the tap and shake them off before flattening the dough balls, so the dough does not stick to your palms.

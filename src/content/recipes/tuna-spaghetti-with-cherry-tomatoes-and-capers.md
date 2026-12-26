@@ -97,7 +97,7 @@ ingredients:
     unit: g
     item: grated Parmesan
     grams: 30
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: raw
   - raw: 5 ml fresh lemon juice
@@ -111,15 +111,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 686
-    energyKj: 2870
-    protein_g: 39.2
-    fat_g: 30.4
-    satFat_g: 6.6
+    energyKcal: 683
+    energyKj: 2856
+    protein_g: 38.9
+    fat_g: 30
+    satFat_g: 6.2
     carbs_g: 70.3
     fiber_g: 10.7
-    sugar_g: 8.1
-    sodium_mg: 1868
+    sugar_g: 8
+    sodium_mg: 1790
     availableCarb_g: 59.6
   glycemic:
     gi: 45
@@ -143,13 +143,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.7
-    nr: 45.4
-    lim: 16.7
+    nrf: 29.3
+    nr: 45.3
+    lim: 16
     penalties:
-      satFat: 4.8
+      satFat: 4.5
       freeSugar: 0
-      sodium: 11.8
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -164,24 +164,24 @@ nutrition:
     selenium: 235
     manganese: 118
     niacin: 108
-    vitB12: 84
-    copper: 72
-    phosphorus: 45
+    vitB12: 82
+    copper: 71
+    phosphorus: 44
     vitC: 40
     zinc: 40
-    vitB6: 37
     magnesium: 37
+    vitB6: 36
     iron: 34
     vitE: 33
-    riboflavin: 31
+    riboflavin: 30
     thiamin: 28
     pantothenicAcid: 27
-    calcium: 25
+    calcium: 24
     folate: 21
     vitK: 18
     potassium: 17
   processing:
-    minimallyProcessedPct: 73.7
+    minimallyProcessedPct: 74.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -189,17 +189,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.178
+    load: 13.175
     ratios:
       oligos: 11.597
       fructose: 3.138
       polyols: 0.001
-      lactose: 0.023
+      lactose: 0.017
     perServing:
       fructan_g: 2.302
       gos_g: 0.073
       excessFructose_g: 0.471
-      lactose_g: 0.023
+      lactose_g: 0.017
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -119,7 +119,7 @@ ingredients:
     item: spring onion greens
     note: thinly sliced
     grams: 16
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp cilantro leaves, fresh
@@ -144,12 +144,12 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 674
-    energyKj: 2821
+    energyKj: 2820
     protein_g: 30.3
     fat_g: 30
-    satFat_g: 5.6
+    satFat_g: 5.7
     carbs_g: 69.8
-    fiber_g: 4.5
+    fiber_g: 4.4
     sugar_g: 5.5
     sodium_mg: 106
     availableCarb_g: 65.3
@@ -203,16 +203,16 @@ nutrition:
     pantothenicAcid: 45
     phosphorus: 43
     vitE: 38
-    copper: 36
+    copper: 35
     vitA: 34
     magnesium: 33
-    vitK: 22
     riboflavin: 22
     zinc: 21
+    vitK: 20
     choline: 20
     potassium: 18
-    vitC: 16
-    folate: 13
+    vitC: 15
+    folate: 12
     iron: 10
   processing:
     minimallyProcessedPct: 100
@@ -223,16 +223,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.212
+    load: 1.958
     ratios:
-      oligos: 1.541
-      fructose: 1.076
+      oligos: 1.036
+      fructose: 1.173
       polyols: 0.267
       lactose: 0
     perServing:
-      fructan_g: 0.266
-      gos_g: 0.06
-      excessFructose_g: 0.161
+      fructan_g: 0.163
+      gos_g: 0.061
+      excessFructose_g: 0.176
       lactose_g: 0
       sorbitol_g: 0.022
       mannitol_g: 0.085

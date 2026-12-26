@@ -1,0 +1,170 @@
+---
+title: Peaches and Cream Popsicles with Raspberries
+description: Creamy frozen pops of blended peach, vanilla yogurt and honey, swirled with streaks of mashed raspberry.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/06/Low-FODMAP-peaches-cream-popsicles-with-raspberries-close-up-lined-up-on-white-plate_.jpg
+imageAlt: Peaches and Cream Popsicles with Raspberries
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-peaches-and-cream-popsicles/
+  kcalPerServing: 49
+servings: 8
+prepTime: PT15M
+totalTime: PT15M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 240 g yellow peaches, peeled, pitted and chopped
+    quantity: 240
+    unit: g
+    item: yellow peaches
+    note: peeled, pitted and chopped
+    grams: 240
+    fdcId: 169928
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 245 g thick plain yogurt
+    quantity: 245
+    unit: g
+    item: thick plain yogurt
+    grams: 245
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1/4 tsp vanilla extract
+    quantity: 0.25
+    unit: tsp
+    item: vanilla extract
+    grams: 1.1
+    milliliters: 1.23223
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 tsp honey, divided
+    quantity: 4
+    unit: tsp
+    item: honey
+    note: divided
+    grams: 28.3
+    milliliters: 19.71568
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2.5 ml lemon juice, divided
+    quantity: 2.5
+    unit: ml
+    item: lemon juice
+    note: divided
+    grams: 2.6
+    milliliters: 2.5
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+    prep: blended
+  - raw: 75 g fresh raspberries
+    quantity: 75
+    unit: g
+    item: fresh raspberries
+    grams: 75
+    fdcId: 167755
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 58
+    energyKj: 241
+    protein_g: 3.2
+    fat_g: 1.7
+    satFat_g: 0.7
+    carbs_g: 8.2
+    fiber_g: 1.1
+    sugar_g: 7.1
+    sodium_mg: 11
+    availableCarb_g: 7
+  glycemic:
+    gi: 49
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 42
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 25.4
+    nr: 45
+    lim: 19.6
+    penalties:
+      satFat: 6.4
+      freeSugar: 12.3
+      sodium: 0.8
+    coverage: 1
+    energySources:
+      - name: "thick plain yogurt"
+        pct: 52
+      - name: "yellow peaches"
+        pct: 20
+      - name: "honey"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.549
+    ratios:
+      oligos: 0.552
+      fructose: 1.533
+      polyols: 0.341
+      lactose: 0.799
+    perServing:
+      fructan_g: 0.11
+      gos_g: 0
+      excessFructose_g: 0.23
+      lactose_g: 0.799
+      sorbitol_g: 0.09
+      mannitol_g: 0.046
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+updatedAt: "2026-12-26"
+---
+
+## Method
+
+1. Get your ice-lolly moulds ready. Blend the peaches, yogurt, vanilla, 1 tablespoon of the honey and half the lemon juice until smooth.
+2. In a small bowl, crush the raspberries with a fork together with the remaining teaspoon of honey and lemon juice. Drop a little of the raspberry into the bottom of each mould.
+3. Half-fill the moulds with the peach mixture, add another spoonful of raspberry, then top up with the rest of the peach mixture. Push in the sticks.
+4. Freeze overnight until solid. To unmould, run the outside of the moulds briefly under warm water. They keep frozen for up to 4 days; wrap the tops in cling film if using wooden sticks.

@@ -1,0 +1,254 @@
+---
+title: Spicy Smoky Pumpkin Soup
+description: A quick, velvety pumpkin soup warmed with smoked paprika, cinnamon, nutmeg and a pinch of cayenne, enriched with cream and blended until silky.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/08/overhead-image-of-spicy-smoky-pumpkin-soup-in-white-bowl.jpg
+imageAlt: Spicy Smoky Pumpkin Soup
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/spicy-smoky-pumpkin-soup/
+  kcalPerServing: 143
+servings: 6
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: American
+course: Soup
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 1 1/2 tbsp olive oil
+    group: Soup
+    quantity: 1.5
+    unit: tbsp
+    item: olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp garlic-infused olive oil
+    group: Soup
+    quantity: 1
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 48 g spring onion greens, chopped
+    group: Soup
+    quantity: 48
+    unit: g
+    item: spring onion greens
+    note: chopped
+    grams: 48
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1/2 tsp smoked paprika
+    group: Soup
+    quantity: 0.5
+    unit: tsp
+    item: smoked paprika
+    grams: 1.2
+    milliliters: 2.46446
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1/4 tsp ground cinnamon
+    group: Soup
+    quantity: 0.25
+    unit: tsp
+    item: ground cinnamon
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1/4 tsp ground nutmeg
+    group: Soup
+    quantity: 0.25
+    unit: tsp
+    item: ground nutmeg
+    grams: 0.6
+    milliliters: 1.23223
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1/8 tsp cayenne pepper
+    group: Soup
+    quantity: 0.125
+    unit: tsp
+    item: cayenne pepper
+    grams: 0.2
+    milliliters: 0.616115
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 720 ml vegetable stock
+    group: Soup
+    quantity: 720
+    unit: ml
+    item: vegetable stock
+    grams: 672.6
+    milliliters: 720
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 425 g canned pumpkin purée
+    group: Soup
+    quantity: 425
+    unit: g
+    item: canned pumpkin purée
+    grams: 425
+    fdcId: 86000422
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1½ tsp honey
+    group: Soup
+    quantity: 1.5
+    unit: tsp
+    item: honey
+    grams: 9.4
+    milliliters: 7.39338
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 180 ml plant-based cream
+    group: Soup
+    quantity: 180
+    unit: ml
+    item: plant-based cream
+    grams: 180
+    milliliters: 180
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: boiled
+  - raw: black pepper, to taste
+    group: Soup
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 18 g pumpkin seeds, toasted
+    group: Optional Toppings
+    quantity: 18
+    unit: g
+    item: pumpkin seeds
+    note: toasted
+    grams: 18
+    fdcId: 170556
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 199
+    energyKj: 834
+    protein_g: 2.6
+    fat_g: 11.8
+    satFat_g: 1.6
+    carbs_g: 22.2
+    fiber_g: 1.1
+    sugar_g: 18.7
+    sodium_mg: 345
+    availableCarb_g: 21
+  glycemic:
+    gi: 61
+    gl: 13
+    giBand: medium
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 6
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.1
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 5
+    band: moderate
+    nrf: 38.3
+    nr: 51.5
+    lim: 13.1
+    penalties:
+      satFat: 4.1
+      freeSugar: 1.5
+      sodium: 7.5
+    coverage: 1
+    energySources:
+      - name: "canned pumpkin purée"
+        pct: 37
+      - name: "plant-based cream"
+        pct: 23
+      - name: "olive oil"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 51
+    vitE: 18
+    vitK: 16
+    copper: 13
+    manganese: 12
+  processing:
+    minimallyProcessedPct: 37.7
+    ultraProcessedPct: 22.9
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.629
+    ratios:
+      oligos: 3.979
+      fructose: 0.81
+      polyols: 8.829
+      lactose: 0
+    perServing:
+      fructan_g: 0.633
+      gos_g: 0.18
+      excessFructose_g: 0.121
+      lactose_g: 0
+      sorbitol_g: 0.001
+      mannitol_g: 1.765
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Warm the olive oil and garlic oil together in a medium pot over low to medium heat. Add the spring onion greens and cook for a few minutes, stirring often, until soft. Stir in the smoked paprika, cinnamon, nutmeg and cayenne and cook for 15 seconds more.
+2. Pour in the stock, then whisk in the pumpkin and honey. Let it bubble gently for around 10 minutes, giving it a whisk every so often.
+3. Let it cool a little, stir in the cream and blend until completely smooth, in a blender or with a stick blender in the pot (watch for hot splashes). Season with pepper, reheat if needed and loosen with a little more stock or cream if you like it thinner.
+4. Ladle into bowls and scatter toasted pumpkin seeds on top. The soup keeps in a sealed container in the fridge for up to 4 days.

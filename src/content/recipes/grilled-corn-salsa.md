@@ -67,7 +67,7 @@ ingredients:
     item: spring onion greens
     note: chopped
     grams: 16
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 30 ml lime juice
@@ -90,10 +90,10 @@ nutrition:
   perServing:
     energyKcal: 50
     energyKj: 208
-    protein_g: 1
+    protein_g: 0.9
     fat_g: 3.4
     satFat_g: 0.4
-    carbs_g: 4.9
+    carbs_g: 4.8
     fiber_g: 1.1
     sugar_g: 2.5
     sodium_mg: 2
@@ -120,11 +120,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 70.8
-    nr: 80.3
-    lim: 9.5
+    nrf: 70.6
+    nr: 80.2
+    lim: 9.6
     penalties:
-      satFat: 9.1
+      satFat: 9.2
       freeSugar: 0.2
       sodium: 0.2
     coverage: 0.46
@@ -133,7 +133,7 @@ nutrition:
         pct: 53
       - name: "sweet corn kernels"
         pct: 28
-      - name: "cherry tomatoes"
+      - name: "poblano pepper"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -148,16 +148,16 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.974
+    load: 0.904
     ratios:
-      oligos: 0.476
-      fructose: 0.35
+      oligos: 0.252
+      fructose: 0.392
       polyols: 0.386
       lactose: 0
     perServing:
-      fructan_g: 0.089
-      gos_g: 0.006
-      excessFructose_g: 0.052
+      fructan_g: 0.043
+      gos_g: 0.007
+      excessFructose_g: 0.059
       lactose_g: 0
       sorbitol_g: 0.077
       mannitol_g: 0

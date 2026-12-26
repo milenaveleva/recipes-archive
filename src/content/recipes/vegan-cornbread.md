@@ -1,0 +1,210 @@
+---
+title: Vegan Cornbread
+description: A tender, lightly sweet cornbread made with soured almond milk and an egg replacer, baked in a square pan and cut into 16 squares.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2022/04/closeup-of-Low-FODMAP-cornbread-on-cooling-rack-against-blue-backdrop-and-flowered-cloth.jpg
+imageAlt: Vegan Cornbread
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/vegan-low-fodmap-cornbread/
+  kcalPerServing: 115
+servings: 16
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: American
+course: Bread
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 300 ml almond milk, unsweetened
+    quantity: 300
+    unit: ml
+    item: almond milk
+    note: unsweetened
+    grams: 332.2
+    milliliters: 300
+    fdcId: 9000101
+    matchConfidence: high
+    cooking: baked
+  - raw: 15 ml lemon juice
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp warm water
+    quantity: 2
+    unit: tbsp
+    item: warm water
+    grams: 29.6
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 1 1/2 tsp egg replacer powder
+    quantity: 1.5
+    unit: tsp
+    item: egg replacer powder
+    grams: 5
+    milliliters: 7.39338
+    fdcId: 92005020
+    matchConfidence: medium
+    cooking: baked
+    proxyOk: true
+  - raw: 173 g fine yellow cornmeal
+    quantity: 173
+    unit: g
+    item: fine yellow cornmeal
+    grams: 173
+    fdcId: 169697
+    matchConfidence: high
+    cooking: baked
+  - raw: 145 g brown rice flour
+    quantity: 145
+    unit: g
+    item: brown rice flour
+    grams: 145
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 49 g honey
+    quantity: 49
+    unit: g
+    item: honey
+    grams: 49
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp baking powder
+    quantity: 2
+    unit: tsp
+    item: baking powder
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/2 tsp baking soda
+    quantity: 0.5
+    unit: tsp
+    item: baking soda
+    grams: 2.3
+    milliliters: 2.46446
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp olive oil
+    quantity: 3
+    unit: tbsp
+    item: olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 107
+    energyKj: 447
+    protein_g: 1.6
+    fat_g: 3.4
+    satFat_g: 0.5
+    carbs_g: 18.4
+    fiber_g: 1.3
+    sugar_g: 2.9
+    sodium_mg: 101
+    availableCarb_g: 17.1
+  glycemic:
+    gi: 61
+    gl: 10
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 55
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 13.4
+    nr: 24.7
+    lim: 11.2
+    penalties:
+      satFat: 2.4
+      freeSugar: 4.8
+      sodium: 4.1
+    coverage: 1
+    energySources:
+      - name: "fine yellow cornmeal"
+        pct: 35
+      - name: "brown rice flour"
+        pct: 31
+      - name: "olive oil"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 19
+  processing:
+    minimallyProcessedPct: 97.1
+    ultraProcessedPct: 2.9
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.432
+    ratios:
+      oligos: 0.064
+      fructose: 0.4
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.008
+      gos_g: 0.011
+      excessFructose_g: 0.16
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Heat the oven to 200°C (400°F) with a shelf in the middle and oil a 20 cm square metal baking tin.
+2. Stir the lemon juice into the almond milk and leave it for 5 minutes. In a small bowl, whisk the warm water with the egg replacer.
+3. Whisk the cornmeal, flour, honey, baking powder and baking soda together in a large bowl. In another bowl, whisk the soured almond milk, the egg replacer mixture and the olive oil, then pour the wet mix into the dry and whisk only until no streaks remain.
+4. Spread the batter evenly in the tin and bake for 20 to 25 minutes, until a skewer pushed into the middle comes out clean.
+5. Cool in the tin on a rack for 5 minutes, then cut into 16 squares and serve warm if you can. Once cold it keeps in an airtight box for 2 days, or wrapped well in the freezer for a month.

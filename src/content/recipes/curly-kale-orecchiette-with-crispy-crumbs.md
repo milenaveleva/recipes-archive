@@ -99,20 +99,20 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 60
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 542
-    energyKj: 2267
-    protein_g: 21.8
-    fat_g: 21.2
-    satFat_g: 5.1
+    energyKcal: 538
+    energyKj: 2252
+    protein_g: 21.5
+    fat_g: 20.9
+    satFat_g: 4.7
     carbs_g: 72.9
     fiber_g: 12.2
-    sugar_g: 4.2
-    sodium_mg: 374
+    sugar_g: 4.1
+    sodium_mg: 296
     availableCarb_g: 60.7
   glycemic:
     gi: 52
@@ -136,13 +136,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
-    nr: 48.6
-    lim: 8
+    nrf: 41.5
+    nr: 48.5
+    lim: 7
     penalties:
-      satFat: 4.7
+      satFat: 4.3
       freeSugar: 0.3
-      sodium: 3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat orecchiette"
@@ -160,13 +160,13 @@ nutrition:
     copper: 51
     niacin: 39
     vitC: 37
-    riboflavin: 37
+    riboflavin: 36
     phosphorus: 34
-    zinc: 32
     thiamin: 31
+    zinc: 31
     magnesium: 30
-    calcium: 29
-    vitA: 25
+    calcium: 28
+    vitA: 24
     vitE: 24
     vitB6: 23
     pantothenicAcid: 21
@@ -174,25 +174,25 @@ nutrition:
     folate: 20
     potassium: 10
   processing:
-    minimallyProcessedPct: 79.6
-    ultraProcessedPct: 8.9
+    minimallyProcessedPct: 80.1
+    ultraProcessedPct: 9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.969
+    load: 3.966
     ratios:
       oligos: 3.593
       fructose: 0.411
       polyols: 0.318
-      lactose: 0.023
+      lactose: 0.017
     perServing:
       fructan_g: 0.718
       gos_g: 0.085
       excessFructose_g: 0.062
-      lactose_g: 0.023
+      lactose_g: 0.017
       sorbitol_g: 0.064
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

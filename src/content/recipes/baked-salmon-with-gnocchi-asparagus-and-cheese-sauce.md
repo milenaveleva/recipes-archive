@@ -63,24 +63,24 @@ ingredients:
     item: Parmesan cheese
     note: grated
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 729
-    energyKj: 3052
-    protein_g: 35.1
-    fat_g: 43.5
-    satFat_g: 8.7
+    energyKcal: 727
+    energyKj: 3040
+    protein_g: 34.8
+    fat_g: 43.2
+    satFat_g: 8.3
     carbs_g: 50.5
     fiber_g: 3.6
-    sugar_g: 6.4
-    sodium_mg: 590
+    sugar_g: 6.3
+    sodium_mg: 524
     availableCarb_g: 46.9
   glycemic:
     gi: 50
-    gl: 23
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
@@ -99,13 +99,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.9
-    nr: 32.4
-    lim: 9.5
+    nrf: 23.4
+    nr: 32.2
+    lim: 8.9
     penalties:
-      satFat: 5.9
+      satFat: 5.7
       freeSugar: 0
-      sodium: 3.5
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -120,7 +120,7 @@ nutrition:
     vitB12: 118
     vitE: 68
     niacin: 57
-    selenium: 51
+    selenium: 50
     vitD: 44
     vitB6: 39
     phosphorus: 33
@@ -130,7 +130,7 @@ nutrition:
     thiamin: 23
     riboflavin: 20
     magnesium: 18
-    vitA: 17
+    vitA: 16
     choline: 16
     calcium: 15
     potassium: 15
@@ -139,25 +139,25 @@ nutrition:
     zinc: 12
     manganese: 11
   processing:
-    minimallyProcessedPct: 41.9
-    ultraProcessedPct: 20.8
+    minimallyProcessedPct: 42.1
+    ultraProcessedPct: 20.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.162
+    load: 10.16
     ratios:
       oligos: 9.596
       fructose: 0.933
       polyols: 0.18
-      lactose: 0.019
+      lactose: 0.014
     perServing:
       fructan_g: 1.579
       gos_g: 0.34
       excessFructose_g: 0.14
-      lactose_g: 0.019
+      lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0.036
     method: FODMAP v1 (Varney 2017 cut-offs)

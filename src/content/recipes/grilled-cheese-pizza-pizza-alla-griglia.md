@@ -88,7 +88,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: grilled
   - raw: 120 g passata
@@ -132,18 +132,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1261
-    energyKj: 5276
-    protein_g: 63.5
-    fat_g: 57.9
-    satFat_g: 28.9
+    energyKcal: 1255
+    energyKj: 5252
+    protein_g: 63
+    fat_g: 57.3
+    satFat_g: 28.3
     carbs_g: 123
     fiber_g: 18.4
-    sugar_g: 4.6
-    sodium_mg: 1111
-    availableCarb_g: 104.6
+    sugar_g: 4.4
+    sodium_mg: 980
+    availableCarb_g: 104.5
   glycemic:
-    gi: 61
+    gi: 62
     gl: 64
     giBand: medium
     glBand: high
@@ -151,8 +151,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -164,33 +164,33 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.4
-    nr: 40
-    lim: 15.6
+    nrf: 24.9
+    nr: 39.9
+    lim: 15
     penalties:
-      satFat: 11.5
+      satFat: 11.3
       freeSugar: 0.3
-      sodium: 3.8
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 44
       - name: "mozzarella"
-        pct: 25
+        pct: 26
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 245
-    phosphorus: 98
-    selenium: 98
+    phosphorus: 97
+    selenium: 97
     copper: 92
     riboflavin: 90
-    zinc: 88
+    zinc: 87
     thiamin: 84
-    calcium: 78
-    vitB12: 71
+    calcium: 76
+    vitB12: 70
     magnesium: 66
     niacin: 64
     vitA: 57
@@ -203,7 +203,7 @@ nutrition:
     potassium: 29
     choline: 13
   processing:
-    minimallyProcessedPct: 55.1
+    minimallyProcessedPct: 55.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -211,17 +211,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.618
+    load: 7.613
     ratios:
       oligos: 7.169
       fructose: 0.657
       polyols: 0
-      lactose: 0.24
+      lactose: 0.23
     perServing:
       fructan_g: 1.615
       gos_g: 0.529
       excessFructose_g: 0.099
-      lactose_g: 0.24
+      lactose_g: 0.23
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

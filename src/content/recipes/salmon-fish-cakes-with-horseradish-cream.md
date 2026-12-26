@@ -1,0 +1,300 @@
+---
+title: Salmon Fish Cakes with Horseradish Cream
+description: Four generous cakes of flaked salmon and mashed potato with capers, dill and lemon, browned in a pan, finished in the oven and served with a sharp horseradish cream.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/03/p119-cropped-Salmon-Fish-Cakes-with-Horseradish-Cream.jpg
+imageAlt: Salmon Fish Cakes with Horseradish Cream
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-salmon-fish-cakes-with-horseradish-cream/
+  kcalPerServing: 392
+servings: 4
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: Irish
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 400 g floury potatoes, peeled
+    group: Fish Cakes
+    quantity: 400
+    unit: g
+    item: floury potatoes
+    note: peeled
+    grams: 400
+    fdcId: 170026
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 400 g skinless salmon fillet
+    group: Fish Cakes
+    quantity: 400
+    unit: g
+    item: skinless salmon fillet
+    grams: 400
+    fdcId: 175167
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 16 g spring onion greens, finely chopped
+    group: Fish Cakes
+    quantity: 16
+    unit: g
+    item: spring onion greens
+    note: finely chopped
+    grams: 16
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tsp capers
+    group: Fish Cakes
+    quantity: 2
+    unit: tsp
+    item: capers
+    grams: 5.7
+    milliliters: 9.85784
+    fdcId: 172238
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp dill, fresh, finely chopped
+    group: Fish Cakes
+    quantity: 1
+    unit: tbsp
+    item: dill
+    note: fresh, finely chopped
+    grams: 0.6
+    milliliters: 14.7868
+    fdcId: 172233
+    matchConfidence: high
+    cooking: fried
+  - raw: 1/2 tsp lemon zest
+    group: Fish Cakes
+    quantity: 0.5
+    unit: tsp
+    item: lemon zest
+    grams: 1
+    milliliters: 2.46446
+    fdcId: 169103
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 15 ml lemon juice
+    group: Fish Cakes
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 1/4 tbsp olive oil
+    group: Fish Cakes
+    quantity: 2.25
+    unit: tbsp
+    item: olive oil
+    grams: 30.4
+    milliliters: 33.2703
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: black pepper, to taste
+    group: Fish Cakes
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 120 g plant-based sour cream
+    group: Horseradish Cream
+    quantity: 120
+    unit: g
+    item: plant-based sour cream
+    grams: 120
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 1 tbsp prepared horseradish
+    group: Horseradish Cream
+    quantity: 1
+    unit: tbsp
+    item: prepared horseradish
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 173472
+    matchConfidence: high
+    cooking: raw
+  - raw: 1/2 tsp lemon zest
+    group: Horseradish Cream
+    quantity: 0.5
+    unit: tsp
+    item: lemon zest
+    grams: 1
+    milliliters: 2.46446
+    fdcId: 169103
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 15 ml lemon juice
+    group: Horseradish Cream
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp flat-leaf parsley, finely chopped
+    group: Horseradish Cream
+    quantity: 2
+    unit: tsp
+    item: flat-leaf parsley
+    note: finely chopped
+    grams: 2.5
+    milliliters: 9.85784
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 lemon, cut into wedges
+    group: To Serve
+    quantity: 1
+    item: lemon
+    note: cut into wedges
+    grams: 92
+    fdcId: 86000021
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 40 g watercress
+    group: To Serve
+    quantity: 40
+    unit: g
+    item: watercress
+    grams: 40
+    fdcId: 170068
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 373
+    energyKj: 1559
+    protein_g: 24
+    fat_g: 21.8
+    satFat_g: 4.2
+    carbs_g: 20
+    fiber_g: 2.8
+    sugar_g: 1.8
+    sodium_mg: 124
+    availableCarb_g: 17.2
+  glycemic:
+    gi: 51
+    gl: 9
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 5
+    band: moderate
+    nrf: 37.6
+    nr: 44.8
+    lim: 7.2
+    penalties:
+      satFat: 5.7
+      freeSugar: 0.1
+      sodium: 1.4
+    coverage: 1
+    energySources:
+      - name: "skinless salmon fillet"
+        pct: 56
+      - name: "floury potatoes"
+        pct: 21
+      - name: "olive oil"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 114
+    niacin: 53
+    vitB6: 48
+    vitK: 42
+    selenium: 41
+    vitD: 40
+    vitC: 34
+    pantothenicAcid: 27
+    vitE: 25
+    phosphorus: 24
+    copper: 23
+    thiamin: 20
+    choline: 17
+    potassium: 17
+    riboflavin: 15
+    magnesium: 13
+    manganese: 12
+    folate: 11
+  processing:
+    minimallyProcessedPct: 96.3
+    ultraProcessedPct: 3.6
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.926
+    ratios:
+      oligos: 0.804
+      fructose: 0.192
+      polyols: 0
+      lactose: 0.054
+    perServing:
+      fructan_g: 0.098
+      gos_g: 0.09
+      excessFructose_g: 0.029
+      lactose_g: 0.054
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Cut the potatoes into chunks and boil them in water until tender, about 15 minutes, then drain well and mash. At the same time lower the salmon into a pan of barely simmering water and poach for 8 to 10 minutes, until it flakes; lift it out, cool slightly and break it into flakes.
+2. Heat the oven to 180°C (350°F).
+3. In a large bowl combine the mash, salmon, spring onion greens, capers, dill, lemon zest and juice, and season with pepper. Mix well, divide into four and shape each portion into a thick patty.
+4. Warm the olive oil in a frying pan over medium heat and brown the fish cakes on both sides. Move them to a baking sheet and bake for 10 minutes to heat through.
+5. Meanwhile stir the sour cream, horseradish, lemon zest and juice and parsley together in a small bowl and add pepper to taste.
+6. Set each fish cake on a warm plate with a spoonful of horseradish cream, a lemon wedge and a little watercress.

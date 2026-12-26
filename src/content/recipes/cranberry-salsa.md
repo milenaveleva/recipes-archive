@@ -37,7 +37,7 @@ ingredients:
     item: spring onion greens
     note: roughly chopped
     grams: 64
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 112 g honey
@@ -69,17 +69,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 45
-    energyKj: 189
+    energyKj: 188
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 12
-    fiber_g: 1.3
-    sugar_g: 9.1
+    carbs_g: 11.9
+    fiber_g: 1.2
+    sugar_g: 9.2
     sodium_mg: 3
     availableCarb_g: 10.7
   glycemic:
-    gi: 58
+    gi: 59
     gl: 6
     giBand: medium
     glBand: low
@@ -93,18 +93,18 @@ nutrition:
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 15.4
-    nr: 50.1
-    lim: 34.7
+    nrf: 14.6
+    nr: 49.6
+    lim: 35
     penalties:
       satFat: 0.1
-      freeSugar: 34.4
+      freeSugar: 34.6
       sodium: 0.3
     coverage: 0.99
     energySources:
@@ -115,7 +115,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 17
+    vitK: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -125,16 +125,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.939
+    load: 3.732
     ratios:
-      oligos: 1.327
-      fructose: 3.275
+      oligos: 0.655
+      fructose: 3.403
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.26
-      gos_g: 0.005
-      excessFructose_g: 0.491
+      fructan_g: 0.124
+      gos_g: 0.007
+      excessFructose_g: 0.511
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

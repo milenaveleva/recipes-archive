@@ -90,7 +90,7 @@ ingredients:
     note: thinly sliced
     grams: 25
     milliliters: 59.147
-    fdcId: 170005
+    fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp dill, fresh, chopped
@@ -115,13 +115,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 279
-    energyKj: 1167
+    energyKj: 1166
     protein_g: 22.3
     fat_g: 9.9
-    satFat_g: 1.7
+    satFat_g: 1.8
     carbs_g: 28.1
     fiber_g: 5.8
-    sugar_g: 4.3
+    sugar_g: 4.4
     sodium_mg: 388
     availableCarb_g: 22.3
   glycemic:
@@ -146,8 +146,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.1
-    nr: 64.8
+    nrf: 54
+    nr: 64.7
     lim: 10.7
     penalties:
       satFat: 3.1
@@ -167,7 +167,7 @@ nutrition:
     manganese: 95
     selenium: 53
     calcium: 49
-    copper: 49
+    copper: 48
     thiamin: 42
     phosphorus: 24
     magnesium: 23
@@ -177,11 +177,11 @@ nutrition:
     riboflavin: 18
     folate: 15
     vitB6: 13
-    vitK: 12
     pantothenicAcid: 12
     vitE: 11
+    vitK: 10
   processing:
-    minimallyProcessedPct: 10.3
+    minimallyProcessedPct: 10.2
     ultraProcessedPct: 50.6
     band: highly-processed
     method: NOVA (energy-weighted)
@@ -189,16 +189,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.89
+    load: 5.728
     ratios:
-      oligos: 2.409
-      fructose: 4.467
+      oligos: 1.884
+      fructose: 4.568
       polyols: 0.042
       lactose: 0.353
     perServing:
-      fructan_g: 0.381
-      gos_g: 0.238
-      excessFructose_g: 0.67
+      fructan_g: 0.274
+      gos_g: 0.24
+      excessFructose_g: 0.685
       lactose_g: 0.353
       sorbitol_g: 0
       mannitol_g: 0.008

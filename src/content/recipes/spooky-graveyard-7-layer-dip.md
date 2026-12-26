@@ -1,0 +1,192 @@
+---
+title: Spooky Graveyard 7-Layer Dip
+description: A Halloween party seven-layer dip of sour cream, lettuce, cheddar, tomato, olives, guacamole and salsa, planted with baked tortilla tombstones and trees.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/10/Low-FODMAP-spooky-Graveyard-7-layer-dip-2.jpg
+imageAlt: Spooky Graveyard 7-Layer Dip
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-spooky-graveyard-7-layer-dip/
+  kcalPerServing: 141
+servings: 24
+prepTime: PT15M
+cookTime: PT10M
+totalTime: PT25M
+cuisine: Mexican
+course: Sauce
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 2 whole-wheat tortillas (20 to 25 cm)
+    quantity: 2
+    item: whole-wheat tortillas
+    note: 20 to 25 cm
+    grams: 90
+    fdcId: 174081
+    matchConfidence: high
+    cooking: baked
+  - raw: 720 g plant-based sour cream
+    quantity: 720
+    unit: g
+    item: plant-based sour cream
+    grams: 720
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 100 g iceberg lettuce, very finely shredded
+    quantity: 100
+    unit: g
+    item: iceberg lettuce
+    note: very finely shredded
+    grams: 100
+    fdcId: 169248
+    matchConfidence: high
+    cooking: raw
+  - raw: 170 g cheddar, shredded
+    quantity: 170
+    unit: g
+    item: cheddar
+    note: shredded
+    grams: 170
+    fdcId: 173414
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 plum tomatoes, cored and diced
+    quantity: 2
+    item: plum tomatoes
+    note: cored and diced
+    grams: 125
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 g black olives, sliced
+    quantity: 60
+    unit: g
+    item: black olives
+    note: sliced
+    grams: 60
+    fdcId: 86000251
+    matchConfidence: high
+    cooking: raw
+  - raw: 480 g guacamole
+    quantity: 480
+    unit: g
+    item: guacamole
+    grams: 480
+    fdcId: 9000176
+    matchConfidence: high
+    cooking: raw
+  - raw: 906 g tomato salsa
+    quantity: 906
+    unit: g
+    item: tomato salsa
+    grams: 906
+    fdcId: 174524
+    matchConfidence: medium
+    cooking: raw
+  - raw: 16 g spring onion greens, chopped
+    quantity: 16
+    unit: g
+    item: spring onion greens
+    note: chopped
+    grams: 16
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 101
+    energyKj: 421
+    protein_g: 4.5
+    fat_g: 6.1
+    satFat_g: 2
+    carbs_g: 7.6
+    fiber_g: 2.3
+    sugar_g: 2.1
+    sodium_mg: 430
+    availableCarb_g: 5.3
+  glycemic:
+    gi: 25
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 19.9
+    nr: 50.3
+    lim: 30.4
+    penalties:
+      satFat: 9.9
+      freeSugar: 1.9
+      sodium: 18.6
+    coverage: 0.8
+    energySources:
+      - name: "guacamole"
+        pct: 30
+      - name: "cheddar"
+        pct: 28
+      - name: "plant-based sour cream"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 1.7
+    ultraProcessedPct: 13.3
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 1.985
+    ratios:
+      oligos: 1.318
+      fructose: 1.271
+      polyols: 0
+      lactose: 0.063
+    perServing:
+      fructan_g: 0.198
+      gos_g: 0.099
+      excessFructose_g: 0.191
+      lactose_g: 0.063
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Put a rack in the middle of the oven and heat it to 180°C (350°F).
+2. Cut tree and tombstone shapes out of the tortillas; drawing the outlines first with an edible ink pen helps. Spray them lightly with oil, lay them on a baking sheet and bake for 5 to 10 minutes, until just coloured. Cool on the sheet, then write on the tombstones with the edible pen.
+3. If the salsa is very runny, leave it in a sieve over a bowl for about 5 minutes to shed some liquid.
+4. Spread the sour cream over the base of a wide serving dish. Scatter the lettuce over and press it lightly into the sour cream, then add the cheddar, the tomatoes and the olives. Spread the guacamole right to the edges and spoon the salsa over the top.
+5. The dip can wait in the fridge for a few hours; after about 4 it starts to weep. Just before serving, sprinkle over the spring onion greens and stand the tortilla trees and tombstones in the dip. Serve with corn chips.

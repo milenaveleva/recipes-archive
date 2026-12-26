@@ -1,0 +1,169 @@
+---
+title: Triple Onion Green Beans
+description: Crisp-tender green beans blanched, then tossed in a pan with softened leek greens, leek bulb and spring onion greens in olive oil.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/09/Low-FODMAP-Triple-%E2%80%9COnion%E2%80%9D-Green-Beans-on-a-white-bowl-against-a-deep-yellow-background.jpg
+imageAlt: Triple Onion Green Beans
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-triple-onion-green-beans/
+  kcalPerServing: 66
+servings: 8
+prepTime: PT5M
+cookTime: PT5M
+totalTime: PT10M
+cuisine: American
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 455 g slender green beans, trimmed
+    quantity: 455
+    unit: g
+    item: slender green beans
+    note: trimmed
+    grams: 455
+    fdcId: 169961
+    matchConfidence: high
+    cooking: boiled
+  - raw: 3 tbsp olive oil
+    quantity: 3
+    unit: tbsp
+    item: olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 54 g leek greens, finely chopped
+    quantity: 54
+    unit: g
+    item: leek greens
+    note: finely chopped
+    grams: 54
+    fdcId: 81006308
+    matchConfidence: medium
+    cooking: fried
+  - raw: 48 g spring onion greens, finely chopped
+    quantity: 48
+    unit: g
+    item: spring onion greens
+    note: finely chopped
+    grams: 48
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: fried
+  - raw: 28 g leek, white part, finely chopped
+    quantity: 28
+    unit: g
+    item: leek
+    note: white part, finely chopped
+    grams: 28
+    fdcId: 169246
+    matchConfidence: high
+    cooking: fried
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 68
+    energyKj: 286
+    protein_g: 1.3
+    fat_g: 5.2
+    satFat_g: 0.7
+    carbs_g: 5.3
+    fiber_g: 1.9
+    sugar_g: 2.5
+    sodium_mg: 5
+    availableCarb_g: 3.4
+  glycemic:
+    gi: 22
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 7
+    band: high
+    nrf: 53.6
+    nr: 59.4
+    lim: 5.7
+    penalties:
+      satFat: 5.4
+      freeSugar: 0
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "olive oil"
+        pct: 66
+      - name: "slender green beans"
+        pct: 26
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 30
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.244
+    ratios:
+      oligos: 2.83
+      fructose: 0.465
+      polyols: 0.362
+      lactose: 0
+    perServing:
+      fructan_g: 0.543
+      gos_g: 0.023
+      excessFructose_g: 0.07
+      lactose_g: 0
+      sorbitol_g: 0.087
+      mannitol_g: 0.058
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Bring a large pan of water to the boil, add the beans and cook for just 2 minutes or so, until barely crisp-tender; they cook further in the pan. Drain, then blot them thoroughly dry with kitchen paper.
+2. Warm the olive oil in a large frying pan over medium-low heat. Add the leek greens, spring onion greens and chopped leek and cook gently for about 2 minutes, until very soft but not browned.
+3. Add the beans and toss for about a minute, until coated and hot but still with some bite. Season with pepper and serve straight away.
+4. Choose beans that are firm enough to snap and free of brown spots.

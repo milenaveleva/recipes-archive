@@ -47,7 +47,7 @@ ingredients:
     item: Parmesan
     note: finely grated
     grams: 40
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: medium
     cooking: fried
   - raw: 40 g Gouda, finely grated
@@ -115,16 +115,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2762
-    protein_g: 29.2
-    fat_g: 27.3
-    satFat_g: 9.6
+    energyKcal: 655
+    energyKj: 2743
+    protein_g: 28.8
+    fat_g: 26.8
+    satFat_g: 9.1
     carbs_g: 81.2
     fiber_g: 12.4
-    sugar_g: 5.3
-    sodium_mg: 530
-    availableCarb_g: 68.5
+    sugar_g: 5.2
+    sodium_mg: 425
+    availableCarb_g: 68.4
   glycemic:
     gi: 50
     gl: 34
@@ -140,40 +140,40 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 5
     band: moderate
-    nrf: 38.3
-    nr: 49.1
-    lim: 10.7
+    nrf: 39.2
+    nr: 49
+    lim: 9.7
     penalties:
-      satFat: 7.2
+      satFat: 6.9
       freeSugar: 0
-      sodium: 3.5
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
         pct: 43
       - name: "Parmesan"
-        pct: 13
+        pct: 12
       - name: "Gouda"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 143
-    selenium: 140
+    selenium: 139
     vitK: 85
     vitC: 81
     copper: 58
-    phosphorus: 50
-    zinc: 44
+    phosphorus: 49
+    zinc: 43
     niacin: 37
-    calcium: 37
+    calcium: 36
     magnesium: 35
     riboflavin: 32
     vitB6: 31
@@ -183,10 +183,10 @@ nutrition:
     vitE: 22
     iron: 22
     vitB12: 13
-    vitA: 12
     potassium: 12
+    vitA: 11
   processing:
-    minimallyProcessedPct: 75.5
+    minimallyProcessedPct: 76
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -194,17 +194,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.481
+    load: 15.477
     ratios:
       oligos: 13.503
       fructose: 1.716
       polyols: 2
-      lactose: 0.24
+      lactose: 0.232
     perServing:
       fructan_g: 2.521
       gos_g: 0.306
       excessFructose_g: 0.257
-      lactose_g: 0.24
+      lactose_g: 0.232
       sorbitol_g: 0.4
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

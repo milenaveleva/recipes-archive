@@ -55,7 +55,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 50
-    fdcId: 173431
+    fdcId: 170848
     matchConfidence: high
     cooking: baked
   - raw: 1 onion
@@ -129,15 +129,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 747
-    energyKj: 3125
-    protein_g: 28.1
-    fat_g: 32.8
-    satFat_g: 13.3
-    carbs_g: 89.8
+    energyKcal: 744
+    energyKj: 3113
+    protein_g: 27.9
+    fat_g: 32.5
+    satFat_g: 12.9
+    carbs_g: 89.7
     fiber_g: 11.8
-    sugar_g: 17
-    sodium_mg: 1905
+    sugar_g: 16.9
+    sodium_mg: 1839
     availableCarb_g: 77.8
   glycemic:
     gi: 57
@@ -161,13 +161,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25
+    nrf: 25.4
     nr: 45
-    lim: 20.1
+    lim: 19.5
     penalties:
-      satFat: 8.9
+      satFat: 8.7
       freeSugar: 0.1
-      sodium: 11.1
+      sodium: 10.7
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -182,7 +182,7 @@ nutrition:
     manganese: 169
     copper: 84
     vitB6: 54
-    magnesium: 48
+    magnesium: 47
     phosphorus: 46
     niacin: 45
     thiamin: 44
@@ -191,7 +191,7 @@ nutrition:
     vitE: 41
     vitK: 41
     riboflavin: 40
-    calcium: 40
+    calcium: 39
     vitA: 28
     vitB12: 28
     vitC: 27
@@ -200,7 +200,7 @@ nutrition:
     folate: 21
     selenium: 16
   processing:
-    minimallyProcessedPct: 61.9
+    minimallyProcessedPct: 62.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -208,17 +208,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.792
+    load: 10.79
     ratios:
       oligos: 8.285
       fructose: 4.17
       polyols: 0.825
-      lactose: 0.019
+      lactose: 0.014
     perServing:
       fructan_g: 1.549
       gos_g: 0.124
       excessFructose_g: 0.625
-      lactose_g: 0.019
+      lactose_g: 0.014
       sorbitol_g: 0.165
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -1,0 +1,274 @@
+---
+title: One-Pan Pasta & Vegetables
+description: Spirals of pasta simmered right in the pan with squash, cherry tomatoes, carrot, pepper and baby kale, then tossed with Parmesan, lemon and basil, ready in under half an hour.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/02/No-FODMAP-steak-and-pasta-on-blue-and-white-plate.jpg
+imageAlt: One-Pan Pasta & Vegetables
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/one-pan-low-fodmap-pasta-vegetables/
+  kcalPerServing: 401
+servings: 6
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: American
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 3 tbsp garlic-infused olive oil
+    quantity: 3
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 32 g spring onion greens, chopped
+    quantity: 32
+    unit: g
+    item: spring onion greens
+    note: chopped
+    grams: 32
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: fried
+  - raw: 840 ml water
+    quantity: 840
+    unit: ml
+    item: water
+    grams: 841.5
+    milliliters: 840
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 480 g whole-wheat fusilli
+    quantity: 480
+    unit: g
+    item: whole-wheat fusilli
+    grams: 480
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 115 g pattypan squash, trimmed and grated
+    quantity: 115
+    unit: g
+    item: pattypan squash
+    note: trimmed and grated
+    grams: 115
+    fdcId: 169289
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 150 g cherry tomatoes, halved
+    quantity: 150
+    unit: g
+    item: cherry tomatoes
+    note: halved
+    grams: 150
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 medium carrot, peeled and cut into matchsticks
+    quantity: 1
+    unit: medium
+    item: carrot
+    note: peeled and cut into matchsticks
+    grams: 61
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1/2 red bell pepper, cored and cut into strips
+    quantity: 0.5
+    item: red bell pepper
+    note: cored and cut into strips
+    grams: 60
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: boiled
+  - raw: 115 g baby kale
+    quantity: 115
+    unit: g
+    item: baby kale
+    grams: 115
+    fdcId: 168421
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 1/2 tbsp olive oil
+    quantity: 1.5
+    unit: tbsp
+    item: olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 85 g Parmesan, finely grated
+    quantity: 85
+    unit: g
+    item: Parmesan
+    note: finely grated
+    grams: 85
+    fdcId: 170848
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 ml lemon juice
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp lemon zest, finely grated
+    quantity: 1
+    unit: tsp
+    item: lemon zest
+    note: finely grated
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 169103
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 14 g basil leaves, torn
+    quantity: 14
+    unit: g
+    item: basil leaves
+    note: torn
+    grams: 14
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 452
+    energyKj: 1893
+    protein_g: 17.6
+    fat_g: 16.3
+    satFat_g: 3.9
+    carbs_g: 64.8
+    fiber_g: 9.5
+    sugar_g: 5.1
+    sodium_mg: 189
+    availableCarb_g: 55.2
+  glycemic:
+    gi: 48
+    gl: 26
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 94
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 6
+    band: moderate
+    nrf: 40.7
+    nr: 46.8
+    lim: 6.2
+    penalties:
+      satFat: 4.3
+      freeSugar: 0.1
+      sodium: 1.8
+    coverage: 1
+    energySources:
+      - name: "whole-wheat fusilli"
+        pct: 62
+      - name: "garlic-infused olive oil"
+        pct: 13
+      - name: "Parmesan"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 119
+    manganese: 116
+    vitK: 86
+    copper: 49
+    vitC: 36
+    niacin: 32
+    phosphorus: 29
+    magnesium: 27
+    zinc: 27
+    thiamin: 23
+    vitA: 21
+    riboflavin: 21
+    calcium: 20
+    vitB6: 18
+    pantothenicAcid: 17
+    vitE: 16
+    folate: 16
+    iron: 16
+  processing:
+    minimallyProcessedPct: 87.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.457
+    ratios:
+      oligos: 1.503
+      fructose: 1.5
+      polyols: 0.199
+      lactose: 0.016
+    perServing:
+      fructan_g: 0.318
+      gos_g: 0.038
+      excessFructose_g: 0.225
+      lactose_g: 0.016
+      sorbitol_g: 0.019
+      mannitol_g: 0.02
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Warm the garlic-infused oil in a large, deep frying pan with straight sides over medium heat until it shimmers. Add the spring onion greens and cook gently until soft but not coloured.
+2. Pour in the water, stir in the pasta, cover and bring to the boil. Simmer for 4 minutes, then add the grated squash, tomatoes, carrot and pepper, cover again and cook for about 4 minutes more, until the pasta still has plenty of bite.
+3. Stir in the kale and cook for about a minute longer, until the pasta is just tender. Keep an eye on the liquid: a little should still be in the pan so the dish stays saucy.
+4. Take the pan off the heat and stir in the olive oil, Parmesan, lemon juice and zest and the basil, tossing well. If it looks dry, add a splash more oil. Grind over pepper to taste and serve at once.

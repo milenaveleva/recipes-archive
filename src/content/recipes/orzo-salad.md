@@ -1,0 +1,246 @@
+---
+title: Orzo Salad
+description: Lemony orzo tossed with crisp cucumber, cherry tomatoes, spring onion greens and plenty of fresh dill and parsley, served at room temperature.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2021/07/horizontal-image-of-Low-FODMAP-Orzo-Pasta-Salad-in-blue-and-white-oval-bowl.jpg
+imageAlt: Orzo Salad
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-orzo-salad/
+  kcalPerServing: 279
+servings: 6
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: American
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 340 g whole-wheat orzo, dry
+    quantity: 340
+    unit: g
+    item: whole-wheat orzo
+    note: dry
+    grams: 340
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 4 tbsp extra virgin olive oil
+    group: Lemon Dressing
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lemon juice
+    group: Lemon Dressing
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1/2 tsp coarse-grain mustard
+    group: Lemon Dressing
+    quantity: 0.5
+    unit: tsp
+    item: coarse-grain mustard
+    grams: 2.6
+    milliliters: 2.46446
+    fdcId: 172234
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch black pepper
+    group: Lemon Dressing
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 130 g mini cucumbers, thinly sliced
+    quantity: 130
+    unit: g
+    item: mini cucumbers
+    note: thinly sliced
+    grams: 130
+    fdcId: 168409
+    matchConfidence: medium
+    cooking: raw
+  - raw: 255 g cherry tomatoes, halved
+    quantity: 255
+    unit: g
+    item: cherry tomatoes
+    note: halved
+    grams: 255
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: raw
+  - raw: 8 g dill, fresh, chopped
+    quantity: 8
+    unit: g
+    item: dill
+    note: fresh, chopped
+    grams: 8
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 8 g flat-leaf parsley, fresh, chopped
+    quantity: 8
+    unit: g
+    item: flat-leaf parsley
+    note: fresh, chopped
+    grams: 8
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 16 g spring onion greens, chopped
+    quantity: 16
+    unit: g
+    item: spring onion greens
+    note: chopped
+    grams: 16
+    fdcId: 170006
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp lemon zest, finely grated
+    quantity: 1
+    unit: tbsp
+    item: lemon zest
+    note: finely grated
+    grams: 6
+    milliliters: 14.7868
+    fdcId: 169103
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 296
+    energyKj: 1239
+    protein_g: 8.6
+    fat_g: 10.8
+    satFat_g: 1.5
+    carbs_g: 45.6
+    fiber_g: 6.3
+    sugar_g: 3.9
+    sodium_mg: 12
+    availableCarb_g: 39.3
+  glycemic:
+    gi: 48
+    gl: 19
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 93
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 5
+    band: moderate
+    nrf: 34.8
+    nr: 37.6
+    lim: 2.8
+    penalties:
+      satFat: 2.5
+      freeSugar: 0.1
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "whole-wheat orzo"
+        pct: 67
+      - name: "extra virgin olive oil"
+        pct: 27
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 80
+    manganese: 78
+    copper: 33
+    vitK: 30
+    niacin: 22
+    vitC: 20
+    magnesium: 17
+    zinc: 17
+    thiamin: 15
+    phosphorus: 15
+    pantothenicAcid: 12
+    iron: 12
+    vitE: 11
+    folate: 11
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 99.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 1.855
+    ratios:
+      oligos: 0.749
+      fructose: 1.373
+      polyols: 0.108
+      lactose: 0
+    perServing:
+      fructan_g: 0.166
+      gos_g: 0.023
+      excessFructose_g: 0.206
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.022
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Shake the olive oil, lemon juice, mustard and a pinch of pepper together in a small jar to make the dressing.
+2. Boil the orzo in a large pan of water until just tender, then drain it thoroughly. Tip it into a large bowl and, while it is still warm, toss it with a spoonful or two of the dressing so the grains stay separate.
+3. Once the orzo has cooled to room temperature, trim the cucumbers and slice them into thin rounds. Add them to the bowl with the tomatoes, dill, parsley, spring onion greens and lemon zest.
+4. Pour over enough of the remaining dressing to coat everything, toss well and season with black pepper. Leave for about 15 minutes so the flavours come together, then serve.
+5. It is at its best freshly made. Leftovers keep in a sealed container in the fridge for a day; let them come fully back to room temperature and freshen with a little extra dressing before serving.

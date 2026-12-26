@@ -41,7 +41,7 @@ const ANALOGUE = /\b(vegan|plant[- ]based|tempeh|tofu|mushroom|coconut|carrot|be
 
 const engine = compileEngine('fodmapeveryday-classify');
 /** Beef cuts the house lexicon does not name. */
-const EXTRA_MEAT = /\b(chuck|sirloin|brisket|short ribs?|baby back ribs|spare ?ribs|rib ?eye|hanger steak|skirt steak|flank steak|tenderloin|filet mignon)\b/i;
+const EXTRA_MEAT = /\b(chuck|sirloin|brisket|short ribs?|baby[- ]back ribs|spare ?ribs|pork ribs|rib roast|prime rib|rib ?eye|hanger steak|skirt steak|flank steak|tenderloin|filet mignon)\b/i;
 const meatWord = (t) => {
   const plain = String(t ?? '').replace(ANALOGUE, ' ');
   return engine.house.meatWord(plain) ?? EXTRA_MEAT.exec(plain)?.[1]?.toLowerCase() ?? null;

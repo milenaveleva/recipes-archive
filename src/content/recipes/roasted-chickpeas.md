@@ -1,0 +1,139 @@
+---
+title: Roasted Chickpeas
+description: Crunchy oven-roasted chickpeas, skinned and dried well so they turn crisp right through, ready to toss with sweet or savoury seasonings straight from the oven.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/07/chick-peas-outdoors.jpg
+imageAlt: Roasted Chickpeas
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/roasted-chickpeas/
+  kcalPerServing: 47
+servings: 8
+prepTime: PT30M
+cookTime: PT35M
+totalTime: PT1H5M
+cuisine: Mediterranean
+course: Snack
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 187 g chickpeas, dry
+    quantity: 187
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 187
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3 tbsp extra virgin olive oil
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 133
+    energyKj: 557
+    protein_g: 4.8
+    fat_g: 6.5
+    satFat_g: 0.8
+    carbs_g: 14.7
+    fiber_g: 2.9
+    sugar_g: 2.5
+    sodium_mg: 5
+    availableCarb_g: 11.9
+  glycemic:
+    gi: 38
+    gl: 5
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: A
+    points: -6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 25.1
+    nr: 28.4
+    lim: 3.3
+    penalties:
+      satFat: 3.2
+      freeSugar: 0
+      sodium: 0.2
+    coverage: 1
+    energySources:
+      - name: "chickpeas"
+        pct: 66
+      - name: "extra virgin olive oil"
+        pct: 34
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 42
+    folate: 15
+    copper: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 1.86
+    ratios:
+      oligos: 1.86
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.298
+      gos_g: 0.26
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Drain the chickpeas, rinse them, then put them in a big bowl of cool water. Rub handfuls gently between your palms so the thin skins slip off and float up. Skim off and discard the skins (getting most of them is enough) and drain again.
+3. Spread the chickpeas on a thick layer of kitchen paper, cover with more and pat them as dry as you can, discarding any more loose skins.
+4. For the crispest result, spread them on a rimmed baking sheet and let them air-dry for 30 minutes. Meanwhile heat the oven to 200°C (400°F) with a rack in the middle.
+5. Toss the chickpeas with the oil in a bowl until evenly coated, then spread them out on the sheet with space between them.
+6. Roast for 15 minutes, shake the pan, and roast about 15 minutes more, until golden, dry and crunchy; give them extra time if needed and judge by the crunch.
+7. Season them while hot (see the tips), let them cool, and keep in an airtight jar for up to 4 days.
+8. Chilli lime: toss the hot chickpeas with 2 tsp chipotle powder and 1 tbsp finely grated lime zest.
+9. Cinnamon sugar: start with 2 tbsp sugar and 1 tsp cinnamon and add more to taste.
+10. Spiced: toss with about 1 tsp garam masala or a garlic-free curry powder, or go smoky with cumin, smoked paprika, chipotle, thyme and a little brown sugar.
+11. Lemon pepper or chilli: roast in garlic-infused olive oil, then season with black pepper and a tablespoon of fine lemon zest, or with as much cayenne as you like.
+12. Sesame: roast in half olive oil and half toasted sesame oil, then toss with a tablespoon each of white and black sesame seeds.

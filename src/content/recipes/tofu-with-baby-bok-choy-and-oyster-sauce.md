@@ -1,0 +1,193 @@
+---
+title: Tofu with Baby Bok Choy and Oyster Sauce
+description: Pressed tofu cubes seared crisp in a hot wok, then tossed with baby bok choy, oyster sauce and sesame oil and served over rice.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/05/tofu-bok-choy-close-up-plated-copy.jpg
+imageAlt: Tofu with Baby Bok Choy and Oyster Sauce
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/tofu-baby-bok-choy-oyster-sauce/
+  kcalPerServing: 297
+servings: 4
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Chinese
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 400 g firm tofu
+    quantity: 400
+    unit: g
+    item: firm tofu
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: fried
+  - raw: 350 g baby bok choy
+    quantity: 350
+    unit: g
+    item: baby bok choy
+    grams: 350
+    fdcId: 2685572
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tbsp garlic-infused olive oil
+    quantity: 2
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tbsp oyster sauce
+    quantity: 2
+    unit: tbsp
+    item: oyster sauce
+    grams: 36
+    milliliters: 29.5736
+    fdcId: 174529
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp sesame oil
+    quantity: 1
+    unit: tsp
+    item: sesame oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171016
+    matchConfidence: high
+    cooking: fried
+  - raw: pinch of chilli powder
+    quantity: 1
+    unit: pinch
+    item: chilli powder
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: fried
+  - raw: 121 g brown rice, dry
+    quantity: 121
+    unit: g
+    item: brown rice
+    note: dry
+    grams: 121
+    fdcId: 169703
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 344
+    energyKj: 1440
+    protein_g: 20.6
+    fat_g: 17.8
+    satFat_g: 2.6
+    carbs_g: 29.9
+    fiber_g: 4.5
+    sugar_g: 2.6
+    sodium_mg: 275
+    availableCarb_g: 25.4
+  glycemic:
+    gi: 56
+    gl: 14
+    giBand: medium
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 87
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 58.6
+    nr: 65.8
+    lim: 7.2
+    penalties:
+      satFat: 3.7
+      freeSugar: 0
+      sodium: 3.5
+    coverage: 1
+    energySources:
+      - name: "firm tofu"
+        pct: 42
+      - name: "brown rice"
+        pct: 32
+      - name: "garlic-infused olive oil"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 97
+    calcium: 57
+    copper: 56
+    selenium: 42
+    vitC: 25
+    magnesium: 25
+    phosphorus: 25
+    thiamin: 24
+    vitA: 23
+    zinc: 22
+    folate: 21
+    iron: 19
+    niacin: 16
+    vitB6: 14
+    riboflavin: 11
+    potassium: 11
+  processing:
+    minimallyProcessedPct: 56.8
+    ultraProcessedPct: 1.3
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.909
+    ratios:
+      oligos: 0.822
+      fructose: 0.007
+      polyols: 0.168
+      lactose: 0
+    perServing:
+      fructan_g: 0.047
+      gos_g: 0.195
+      excessFructose_g: 0.001
+      lactose_g: 0
+      sorbitol_g: 0.034
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-26"
+  dataSources:
+    - USDA FoodData Central
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-26"
+---
+
+## Method
+
+1. Cook the brown rice in plenty of boiling water until tender; drain.
+2. Cut the tofu into 2 cm thick slabs and lay them side by side on several layers of kitchen paper. Cover with more paper, then a board or baking sheet weighed down with tins or a heavy pan, and leave for 10 minutes to squeeze out excess water so the tofu fries up crisper.
+3. Meanwhile, trim the root ends from the bok choy and separate the leaves. Swirl them in a bowl of cold water, drain and dry thoroughly in a salad spinner or a clean tea towel. Leave small leaves whole and cut any large ones in pieces.
+4. Cut the pressed tofu into 2.5 cm cubes.
+5. Heat a wok or large heavy frying pan over high heat, add the garlic oil and let it shimmer. Add the tofu and leave it undisturbed for at least 5 minutes, until browned and crisp underneath, then turn the cubes and brown at least one more side.
+6. Add the bok choy, oyster sauce and sesame oil and toss everything together. Stir-fry over high heat for a couple of minutes, until the bok choy is just tender but still crunchy; it cooks fast. Add chilli powder to taste.
+7. Serve straight away over the rice.
+8. Leftovers reheat well and are good topped with a fried or poached egg.

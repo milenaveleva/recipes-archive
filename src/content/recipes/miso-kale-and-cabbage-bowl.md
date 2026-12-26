@@ -76,9 +76,8 @@ ingredients:
     item: sumac
     grams: 2.3
     milliliters: 3.69669
-    fdcId: 9000115
-    matchConfidence: medium
     cooking: raw
+    excludeFromNutrition: true
   - raw: 3 scallions, thinly sliced
     quantity: 3
     item: scallions
@@ -186,16 +185,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 604
-    energyKj: 2529
+    energyKcal: 602
+    energyKj: 2518
     protein_g: 30.5
-    fat_g: 19.2
+    fat_g: 19
     satFat_g: 2.6
-    carbs_g: 90.1
-    fiber_g: 11.2
+    carbs_g: 90
+    fiber_g: 11.1
     sugar_g: 12.3
-    sodium_mg: 666
-    availableCarb_g: 78.9
+    sodium_mg: 655
+    availableCarb_g: 78.8
   glycemic:
     gi: 47
     gl: 37
@@ -218,17 +217,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.5
-    nr: 62.8
-    lim: 9.3
+    nrf: 53.4
+    nr: 62.6
+    lim: 9.2
     penalties:
       satFat: 2.2
       freeSugar: 2.3
-      sodium: 4.8
+      sodium: 4.7
     coverage: 0.63
     energySources:
       - name: "soba noodles"
-        pct: 44
+        pct: 45
       - name: "unsalted peanuts"
         pct: 17
       - name: "frozen shelled edamame"
@@ -247,13 +246,13 @@ nutrition:
     vitB6: 38
     niacin: 37
     phosphorus: 37
-    iron: 36
     pantothenicAcid: 35
+    iron: 35
     zinc: 34
     potassium: 24
     vitE: 23
     vitA: 22
-    calcium: 20
+    calcium: 19
     choline: 13
   processing:
     minimallyProcessedPct: 97.5
@@ -264,15 +263,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.97
+    load: 12.95
     ratios:
-      oligos: 11.09
+      oligos: 11.07
       fructose: 3.231
       polyols: 0.529
       lactose: 0
     perServing:
-      fructan_g: 2.01
-      gos_g: 0.436
+      fructan_g: 2.007
+      gos_g: 0.433
       excessFructose_g: 0.485
       lactose_g: 0
       sorbitol_g: 0.131

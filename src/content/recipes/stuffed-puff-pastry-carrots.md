@@ -66,7 +66,7 @@ ingredients:
     unit: g
     item: olives
     grams: 30
-    fdcId: 82013032
+    fdcId: 86000251
     matchConfidence: medium
     cooking: raw
   - raw: 55 g cheese, grated
@@ -106,11 +106,11 @@ nutrition:
     protein_g: 7
     fat_g: 17.3
     satFat_g: 9.2
-    carbs_g: 20.3
+    carbs_g: 20.2
     fiber_g: 1.7
     sugar_g: 4.3
     sodium_mg: 315
-    availableCarb_g: 18.6
+    availableCarb_g: 18.5
   glycemic:
     gi: 55
     gl: 10
@@ -126,14 +126,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 5.7
-    nr: 29
+    nrf: 5.1
+    nr: 28.4
     lim: 23.2
     penalties:
       satFat: 17.6
