@@ -36,7 +36,7 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: steamed
-    liquid: kept
+    liquid: drained
   - raw: 1 pinch mustard powder
     quantity: 1
     unit: pinch
@@ -179,8 +179,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 69
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1

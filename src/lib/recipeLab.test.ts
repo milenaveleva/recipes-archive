@@ -2,6 +2,8 @@ import { describe, it, expect } from 'vitest';
 import { parse as parseYaml } from 'yaml';
 import { createLab, dialMetrics, scaleAmount, shapley, sharesOf, DIAL_KEYS, EXACT_MAX } from './recipeLab';
 import { labDataFor } from './recipeLabData';
+import type { Lab } from './recipeLab';
+import type { ScoreResult } from '../core/score';
 
 const FILES = import.meta.glob('../content/recipes/*.md', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 const recipes = Object.entries(FILES)
@@ -68,5 +70,26 @@ describe('recipe page live panel', { timeout: 30_000 }, () => {
     const full = dialMetrics(lab.score(lab.base.map(() => true)).scores);
     const d = DIAL_KEYS.indexOf('gl');
     if (full.gl != null) expect(a.reduce((t, p) => t + p[d], 0)).toBeCloseTo(full.gl, 6);
+  });
+
+  it('credits the Nutri-Score share to the line that adds the points, not to the one that lifts coverage', () => {
+    // Line 0 carries the nutrition (4 points) but alone reports too little to publish a grade;
+    // line 1 adds no points but lifts the coverage. Together the grade is published at 4.
+    const nutri = (points: number, withheld: boolean) =>
+      ({ nutriScore: withheld ? { withheld: true, withheldPoints: points, coverage: 0.5, category: 'general' } : { points, grade: 'B', coverage: 0.9, category: 'general' } }) as ScoreResult;
+    const lab = {
+      base: [{}, {}],
+      scoring: [true, true],
+      score: (on: readonly boolean[]) => ({ scores: on[0] ? nutri(4, !on[1]) : nutri(0, false) }),
+    } as unknown as Lab;
+    expect(dialMetrics(nutri(4, true)).nutri).toBe(4);
+    expect(dialMetrics(nutri(4, true), { shown: true }).nutri).toBeNull();
+    const phi = drain(shapley(lab, [0, 1]));
+    const d = DIAL_KEYS.indexOf('nutri');
+    expect(phi[0][d]).toBeCloseTo(4, 9);
+    expect(phi[1][d]).toBeCloseTo(0, 9);
+    expect(sharesOf(phi, [0, 1], 2, nutri(4, false)).nutri).toEqual([100, 0]);
+    // A dish whose own grade is withheld shows no Nutri-Score shares.
+    expect(sharesOf(phi, [0, 1], 2, nutri(4, true)).nutri).toEqual([null, null]);
   });
 });

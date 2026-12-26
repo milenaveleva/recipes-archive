@@ -66,14 +66,19 @@ export function scaleAmount<T extends IngredientAmountSource>(ing: T, factor: nu
  * the processing dial position and the FODMAP load. Null when the dish has no such score.
  * The attribution reads these rather than the whole-number dials, so a small ingredient's
  * share is not lost to rounding; percentages make the differing units irrelevant.
+ *
+ * A coalition whose Nutri-Score is withheld for low coverage is read on its computed points
+ * (`withheldPoints`), so adding a line moves the dial by the nutrition it brings, not by the
+ * coverage it lifts past the publishing threshold. `shown` reads only a published grade's points.
  */
-export function dialMetrics(scores: ScoreResult): Record<DialKey, number | null> {
+export function dialMetrics(scores: ScoreResult, { shown = false }: { shown?: boolean } = {}): Record<DialKey, number | null> {
   const g = scores.glycemic;
   const p = scores.processing;
+  const ns = scores.nutriScore;
   return {
     gi: g ? (g.exact?.gi ?? g.gi) : null,
     gl: g ? (g.exact?.gl ?? g.gl) : null,
-    nutri: scores.nutriScore?.points ?? null,
+    nutri: ns?.points ?? (shown ? null : ns?.withheldPoints) ?? null,
     balance: scores.balance ? -scores.balance.nrf : null,
     inflam: scores.inflammation?.score ?? null,
     processing: p ? processingLevel(p.minimallyProcessedPct, p.ultraProcessedPct, p.band) : null,
@@ -247,7 +252,8 @@ export const MAX_PLAYERS = 30;
  * line is not a player or the dial has nothing to apportion): `shares[dial][line]`.
  */
 export function sharesOf(phi: number[][], players: number[], lineCount: number, full: ScoreResult): Record<DialKey, (number | null)[]> {
-  const present = dialMetrics(full);
+  // A dial the page does not show (a withheld Nutri-Score) gets no shares.
+  const present = dialMetrics(full, { shown: true });
   const out = {} as Record<DialKey, (number | null)[]>;
   DIAL_KEYS.forEach((key, d) => {
     const row = new Array<number | null>(lineCount).fill(null);

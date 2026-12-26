@@ -32,7 +32,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: steamed
+    cooking: raw
     liquid: kept
   - raw: 1 tbsp rosemary, fresh, finely chopped
     quantity: 1

@@ -71,20 +71,8 @@ export const GET: APIRoute = async ({ props }) => {
       lists: d.lists,
       imageUrl: d.imageUrl,
       source: d.source,
-      ingredients: d.ingredients.map((i) => ({
-        raw: i.raw,
-        quantity: i.quantity,
-        quantity2: i.quantity2,
-        unit: i.unit,
-        item: i.item,
-        note: i.note,
-        grams: i.grams,
-        milliliters: i.milliliters,
-        fdcId: i.fdcId,
-        matchConfidence: i.matchConfidence,
-        excludeFromNutrition: i.excludeFromNutrition,
-        liquid: i.liquid,
-      })),
+      // Every stored ingredient field, so a save re-emits each line as it was stored.
+      ingredients: d.ingredients.map((i) => ({ ...i })),
       nutriCategory: d.nutriCategory,
     },
   };

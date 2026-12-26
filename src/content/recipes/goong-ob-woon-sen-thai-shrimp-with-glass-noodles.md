@@ -121,7 +121,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: steamed
+    cooking: boiled
     liquid: kept
   - raw: 1 tbsp sunflower oil
     group: For frying

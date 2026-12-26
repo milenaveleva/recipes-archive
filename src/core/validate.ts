@@ -845,6 +845,11 @@ function checkNutriBasis(
       if (POURED_OFF.test(`${ing.raw} ${ing.note ?? ''}`) && ing.liquid !== 'drained') {
         push('error', { code: 'LIQUID_FATE', ingredientIndex: idx, message: `"${ing.raw}" is poured off but not \`liquid: drained\`` });
       }
+      // Water cooked `steamed` is steamer water, which the Nutri-Score basis never counts: a line
+      // marked kept is either steamer water (drained) or eaten water with the wrong cooking.
+      if (ing.cooking === 'steamed' && ing.liquid !== 'drained') {
+        push('error', { code: 'LIQUID_FATE', ingredientIndex: idx, message: `"${ing.raw}": water cooked \`steamed\` is steamer water and must be \`liquid: drained\`; water eaten in the dish takes the cooking of its own state (raw in a dough or sauce, boiled in a pan liquor)` });
+      }
       if (ing.liquid !== 'drained' && (ing.cooking == null || ing.cooking === 'raw')) rawKeptWater += ing.grams ?? 0;
       return;
     }

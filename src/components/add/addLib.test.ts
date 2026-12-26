@@ -30,6 +30,8 @@ import {
 import { validateRecipe } from '../../core/validate';
 import { NATIONAL_TABLE_CREDITS } from '../../core/recipeScore';
 import { toRecipeMarkdown } from '../../core/markdown';
+import { parse as parseYaml } from 'yaml';
+import type { CollectionEntry } from 'astro:content';
 import type { MetricAmount, ParsedLine } from '../../core/types';
 
 // The browser fetches the food dataset lazily; in Node prime the cache directly.
@@ -424,6 +426,39 @@ describe('editing round-trip (formFromRecipe / rowsFromIngredients)', () => {
     const restored = rowsFromIngredients(draft.ingredients);
     expect(restored[0].selectedFdcId).toBe(169230);
     expect(restored[0].grams).toBe(6);
+  });
+
+  it('a stored line with every schema field survives load and save unchanged', () => {
+    // `satisfies Required<…>` makes tsc fail when the schema gains a field this line does not set.
+    const stored = {
+      raw: '200 g chickpeas, dry',
+      group: 'For the stew',
+      quantity: 200,
+      quantity2: 250,
+      unit: 'g',
+      item: 'chickpeas',
+      note: 'dry',
+      grams: 200,
+      milliliters: 240,
+      fdcId: 173756,
+      matchConfidence: 'high',
+      excludeFromNutrition: true,
+      eatenFraction: 0.5,
+      cooking: 'boiled',
+      proxyOk: true,
+      starchForm: 'mashed',
+      prep: 'blended',
+      liquid: 'drained',
+      canned: true,
+      infused: true,
+    } satisfies Required<CollectionEntry<'recipes'>['data']['ingredients'][number]>;
+    // Load: the /recipe-data JSON projection; save: the draft serialized to markdown.
+    const loaded = JSON.parse(JSON.stringify({ ...stored }));
+    const rows = rowsFromIngredients([loaded]);
+    const form = { ...EMPTY_FORM, title: 'Round trip', servings: 2, course: 'Main Course' };
+    const md = toRecipeMarkdown(buildDraft(form, rows, computeNutrition(rows, 2), '2026-12-27'));
+    const saved = parseYaml(md.split('---')[1]).ingredients;
+    expect(saved).toEqual([stored]);
   });
 
   it('restores stored structured fields instead of re-parsing the raw line', () => {

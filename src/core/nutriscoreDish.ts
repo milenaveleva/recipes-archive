@@ -7,7 +7,11 @@
  * Basis. The FAQ (V11 pp. 10–11) scores a recipe per 100 g of the dish once its ingredients are
  * cooked, with the yield of each ingredient. So the mass is every cooked food line plus every
  * water line the dish keeps (`liquid` absent or `kept`; `liquid: drained` water is poured off),
- * the water with zero nutrients except its own sodium. A grain, pulse or pasta line cooked in
+ * the water with zero nutrients except its own sodium. A water line cooked `steamed` is the water
+ * under a steamer basket or in a pressure cooker: it never touches the food and is poured off or
+ * boiled dry, so it is never part of the dish whatever its `liquid`. Water that ends up eaten in a
+ * steamed dish carries the cooking of its own state instead (raw in a dough or a sauce, boiled
+ * for a pan liquor that simmers with the food). A grain, pulse or pasta line cooked in
  * the recipe's own listed liquid (`liquid: kept`) carries that liquid in the water line, so its
  * own yield counts no absorbed water (cooking.ts). Cooking then removes water at dish level:
  *
@@ -173,7 +177,8 @@ export function dishNutriScore(lines: NutriLine[], options: NutriDishOptions = {
     const n = l.nutrients;
     if (l.excludeFromNutrition || isWaterLine(l)) {
       // A water line the dish keeps: mass, its sodium, and its share of the cooking loss.
-      if (!isWaterLine(l) || l.liquid === 'drained') continue;
+      // Steamer water is never eaten (see the header).
+      if (!isWaterLine(l) || l.liquid === 'drained' || l.cooking === 'steamed') continue;
       waterMass += g;
       if (n?.sodium_mg != null && Number.isFinite(n.sodium_mg)) waterSodium += (n.sodium_mg * g) / 100;
       // Water mixed into a baked dough or batter (written raw or baked) bakes off with it.

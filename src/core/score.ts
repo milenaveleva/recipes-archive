@@ -118,6 +118,12 @@ export type NutriScoreBlock = Omit<NutriDishResult, 'grade' | 'points'> & {
   grade?: NutriGrade;
   points?: number;
   withheld?: boolean;
+  /**
+   * Internal, set only when `withheld`: the points computed on the low coverage. Never stored
+   * nor shown as a grade; the ingredient-share attribution (src/lib/recipeLab.ts) reads it so a
+   * line's share follows the nutrition it adds, not the coverage it lifts.
+   */
+  withheldPoints?: number;
 };
 
 /**
@@ -255,8 +261,8 @@ export function computeScores(
   if (nutri) {
     if (nutri.coverage >= MIN_COVERAGE) result.nutriScore = nutri;
     else {
-      const { grade: _g, points: _p, ...rest } = nutri;
-      result.nutriScore = { ...rest, withheld: true };
+      const { grade: _g, points, ...rest } = nutri;
+      result.nutriScore = { ...rest, withheld: true, withheldPoints: points };
     }
   }
 

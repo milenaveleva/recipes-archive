@@ -388,6 +388,13 @@ describe('Nutri-Score basis gates', () => {
     expect(gate([line('300 g chickpeas, dry', RICE, 300, { item: 'chickpeas', note: 'dry', cooking: 'boiled' }), { ...soak, liquid: 'drained' }]).errors).not.toContain('LIQUID_FATE');
   });
 
+  it('requires steamer water (a water line cooked steamed) to be drained', () => {
+    const steamer = line('240 ml water', null, 240, { item: 'water', excludeFromNutrition: true, cooking: 'steamed', liquid: 'kept' });
+    const kale = line('300 g kale', RICE, 300, { item: 'kale', cooking: 'steamed' });
+    expect(gate([kale, steamer]).errors).toContain('LIQUID_FATE');
+    expect(gate([kale, { ...steamer, liquid: 'drained' }]).errors).not.toContain('LIQUID_FATE');
+  });
+
   it('reports uncooked kept water above 20 % of a solid dish', () => {
     expect(gate([line('300 g chickpeas, dry', RICE, 300, { item: 'chickpeas', note: 'dry', cooking: 'boiled' }), line('600 ml water', null, 600, { item: 'water', excludeFromNutrition: true, liquid: 'kept' })]).warnings).toContain('KEPT_WATER_SHARE');
   });

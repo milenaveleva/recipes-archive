@@ -109,7 +109,9 @@ const ingredient = z.object({
    *     listed liquid (that liquid is the water line, so the food's own yield adds no water);
    *     a water line marked `kept` counts in the Nutri-Score dish mass.
    *   - `drained`: the liquid is poured off — soaking, blanching or pasta water, a steamer or
-   *     bain-marie; a water line marked `drained` is not part of the dish.
+   *     bain-marie; a water line marked `drained` is not part of the dish. A water line cooked
+   *     `steamed` is steamer water: it is always `drained` (the validation gate requires it) and
+   *     never part of the dish.
    * Absent on a water line: kept. Absent on any other line: pasta and pulses are taken as
    * drained for FODMAP, everything else as kept. Drained pasta and pulses lose part of their
    * fructans and GOS to the water (src/core/fodmap.ts); the Nutri-Score dish mass reads the

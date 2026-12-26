@@ -44,7 +44,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: steamed
+    cooking: raw
     liquid: kept
   - raw: 15 g Greek yogurt
     group: Filling

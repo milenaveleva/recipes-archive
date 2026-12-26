@@ -111,6 +111,12 @@ describe('basis: the dish as eaten', () => {
     expect(soup.points).toBeGreaterThan(dry.points);
   });
 
+  it('never counts steamer water (a water line cooked steamed), even marked kept', () => {
+    const dry = dishNutriScore([line(200, LENTILS, { fvl: 1 }, { cooking: 'steamed' })])!;
+    const steamer = dishNutriScore([line(200, LENTILS, { fvl: 1 }, { cooking: 'steamed' }), water(800, { cooking: 'steamed', liquid: 'kept' })])!;
+    expect(steamer.points).toBe(dry.points);
+  });
+
   it('takes no baking loss from baked whole grains or tubers: only a flour or ready dough is a dough', () => {
     const SUGAR: NutrientVector = { energyKcal: 400, protein_g: 0, fat_g: 0, satFat_g: 0, carbs_g: 100, fiber_g: 0, sugar_g: 100, sodium_mg: 0, water_g: 0 };
     const rice = dishNutriScore([line(100, SUGAR, { rule: 'out:cereal' }, { cooking: 'baked' }), water(900)], { course: 'Main Course', title: 'Baked rice' })!;

@@ -43,7 +43,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: steamed
+    cooking: raw
     liquid: kept
   - raw: 250 g peeled cocktail prawns
     group: Filling

@@ -143,6 +143,8 @@ export interface IngredientRow {
   canned?: boolean;
   /** An excluded aromatic simmered in the dish's liquid (counted by the FODMAP estimate). */
   infused?: boolean;
+  /** The stored group header the line belongs to ("For the sauce"), carried through an edit. */
+  group?: string;
 }
 
 let rowCounter = 0;
@@ -527,6 +529,7 @@ export function computeRecipeScores(
 function rowToDraftIngredient(row: IngredientRow): DraftIngredient {
   return {
     raw: rowRaw(row),
+    group: row.group || undefined,
     quantity: row.parsed.quantity,
     quantity2: row.parsed.quantity2,
     unit: row.parsed.unit,
@@ -615,6 +618,7 @@ export function formFromExtract(r: ExtractedRecipe): FormState {
 /** The stored ingredient shape (a subset of the frontmatter) needed to re-seed a row. */
 export interface StoredIngredient {
   raw: string;
+  group?: string;
   // Parsed provenance fields — restored verbatim so a re-parse can't overwrite
   // author-corrected values (e.g. a hand-converted "1 tbsp" → quantity 14 g).
   quantity?: number | null;
@@ -712,6 +716,7 @@ export function rowsFromIngredients(ingredients: StoredIngredient[]): Ingredient
       liquid: ing.liquid === 'kept' || ing.liquid === 'drained' ? ing.liquid : null,
       ...(ing.canned === true ? { canned: true } : {}),
       ...(ing.infused === true ? { infused: true } : {}),
+      ...(ing.group ? { group: ing.group } : {}),
     };
   });
 }
@@ -766,7 +771,11 @@ function withStoredMatch(
   fdcId: number | null,
   conf?: MatchConfidence | 'none',
 ): FoodMatch[] {
-  if (fdcId == null || candidates.some((c) => c.food.fdcId === fdcId)) return candidates;
+  if (fdcId == null) return candidates;
+  // The stored confidence is the reviewed one: it wins over today's search rank.
+  if (candidates.some((c) => c.food.fdcId === fdcId)) {
+    return conf && conf !== 'none' ? candidates.map((c) => (c.food.fdcId === fdcId ? { ...c, confidence: conf } : c)) : candidates;
+  }
   const food = FOOD_BY_ID.get(fdcId);
   if (!food) return candidates;
   const confidence: MatchConfidence = conf && conf !== 'none' ? conf : 'medium';

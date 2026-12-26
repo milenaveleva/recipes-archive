@@ -52,6 +52,7 @@ ingredients:
     fdcId: 84003239
     matchConfidence: high
     cooking: steamed
+    liquid: kept
   - raw: 1 cucumber (about 280 g)
     group: Main ingredients
     quantity: 1
@@ -111,7 +112,7 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: steamed
+    cooking: boiled
     liquid: kept
 nutrition:
   perServing:
@@ -134,7 +135,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1

@@ -60,7 +60,7 @@ ingredients:
     milliliters: 120
     fdcId: 174158
     matchConfidence: medium
-    cooking: steamed
+    cooking: boiled
     liquid: kept
   - raw: 8 g flat-leaf parsley, fresh, finely chopped
     quantity: 8
