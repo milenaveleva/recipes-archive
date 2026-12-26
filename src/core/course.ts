@@ -1,16 +1,11 @@
 /**
- * Recipe course → canonical course key, and the glycemic-load banding basis it implies.
+ * Recipe course → canonical course key.
  *
  * `course` is free text in frontmatter ("Main Course", "mains", "Entrée", "Starter"), so it
- * is normalised (case, whitespace, accents, plural, common synonyms) before it drives
- * scoring. Only a full meal — main course, soup, salad, breakfast — is banded for GL with
- * the whole-meal cut-offs; every other course (and an unknown one) is a single portion of
- * one food or a side, banded with the classic single-food cut-offs (gi.ts `glBandOf`).
- *
- * This is the one course normaliser: the GL basis, the validation gate's kcal-per-serving
- * ranges (validate.ts) and every reader of a stored GL basis key off `normalizeCourse`.
+ * is normalised (case, whitespace, accents, plural, common synonyms) before it is read.
+ * This is the one course normaliser: the validation gate's kcal-per-serving ranges and
+ * carbohydrate-base checks (validate.ts) key off `normalizeCourse`.
  */
-import { DEFAULT_GL_BASIS, type GlBasis } from './gi';
 
 export type CourseKey =
   | 'main'
@@ -19,6 +14,7 @@ export type CourseKey =
   | 'breakfast'
   | 'appetizer'
   | 'side'
+  | 'bread'
   | 'snack'
   | 'dessert'
   | 'drink'
@@ -53,6 +49,10 @@ const COURSE_SYNONYMS: Record<string, CourseKey> = {
   meze: 'appetizer',
   side: 'side',
   'side dish': 'side',
+  bread: 'bread',
+  loaf: 'bread',
+  flatbread: 'bread',
+  roll: 'bread',
   snack: 'snack',
   dessert: 'dessert',
   pudding: 'dessert',
@@ -77,9 +77,6 @@ const COURSE_SYNONYMS: Record<string, CourseKey> = {
   chutney: 'condiment',
   relish: 'condiment',
 };
-
-/** Courses that are a whole meal, so their per-serving GL is banded with meal cut-offs. */
-const MEAL_COURSES: ReadonlySet<CourseKey> = new Set(['main', 'soup', 'salad', 'breakfast']);
 
 function canonical(text: string): string {
   return text
@@ -111,25 +108,4 @@ export function normalizeCourse(course?: string | null): CourseKey | null {
     if (key) return key;
   }
   return null;
-}
-
-/**
- * GL banding basis for a recipe's course: 'meal' for a full meal, 'portion' for any other
- * recognised course, and DEFAULT_GL_BASIS when the course is missing or unrecognised.
- */
-export function glBasisForCourse(course?: string | null): GlBasis {
-  const key = normalizeCourse(course);
-  if (key == null) return DEFAULT_GL_BASIS;
-  return MEAL_COURSES.has(key) ? 'meal' : 'portion';
-}
-
-/**
- * The GL basis a stored glycemic block was banded on: its own `glBasis` when valid, else
- * the basis its recipe's course implies (glBasisForCourse, which falls back to
- * DEFAULT_GL_BASIS). Every reader of a stored block (the dials, the GL facet, the
- * score-change report) resolves the basis here so they never disagree with the engine.
- */
-export function resolveGlBasis(stored?: string | null, course?: string | null): GlBasis {
-  if (stored === 'meal' || stored === 'portion') return stored;
-  return glBasisForCourse(course);
 }

@@ -23,6 +23,8 @@
  *   - exclusions: water / ice / soda-water lines must be excluded or matched to plain
  *     water; a counted line without a food or a weight is an error;
  *   - duplicate identical lines;
+ *   - GI: a carbohydrate food whose GI identity is an unreviewed suggestion (`giUnreviewed`
+ *     in food-scoring.json, when the caller passes it);
  *   - house rules (houseRules.ts `checkHouseRules`): forbidden ingredients and wording, meat
  *     suggested in the method, staples not stored dry, the 80 g main-course grain portion,
  *     drink water / brewed records, olive oil in spoons and eggs as a count.
@@ -73,6 +75,7 @@ export type IssueCode =
   | 'GINGER_UNIT'
   | 'SOY_SAUCE_SALT'
   | 'FORTIFIED_PLANT_MILK'
+  | 'GI_UNREVIEWED'
   | 'FULL_FAT_COCONUT_MILK';
 
 export interface Issue {
@@ -122,6 +125,11 @@ export interface ValidatableRecipe {
 export interface ValidateOptions {
   /** Issue codes to skip entirely. */
   skip?: IssueCode[];
+  /**
+   * Per-food GI fields (src/data/food-scoring.json), keyed by fdcId. When given, a line
+   * whose food carries carbohydrate on an unreviewed suggested GI identity is flagged.
+   */
+  foodScoring?: Record<string, { giUnreviewed?: boolean; giIdentity?: string; gi?: number }>;
   /**
    * Macros the caller already computed for these ingredients (the /add island), so the
    * gate does not resolve and sum them a second time. `resolved` must be index-aligned
@@ -496,6 +504,7 @@ const COURSE_KCAL: Record<CourseKey, Range> = {
   breakfast: [150, 1200],
   appetizer: [40, 800],
   side: [40, 800],
+  bread: [40, 800],
   snack: [40, 800],
   dessert: [40, 800],
   drink: [0, 400],
@@ -641,6 +650,16 @@ export function validateRecipe(
         code: 'JUICED_WHOLE_FOOD',
         ingredientIndex: idx,
         message: `${label(ing)} → "${food.description}": juiced but matched to the whole food — re-point it to its fresh-juice record (scripts/set-produce-prep.mjs does this at the USDA juice yield)`,
+      });
+    }
+
+    // a1. a carbohydrate food whose GI rests on an unreviewed suggested identity
+    const gs = ing.fdcId != null ? opts.foodScoring?.[String(ing.fdcId)] : undefined;
+    if (food && !excluded && gs?.giUnreviewed && (gs.gi ?? 0) > 0) {
+      push('warn', {
+        code: 'GI_UNREVIEWED',
+        ingredientIndex: idx,
+        message: `${label(ing)} → "${food.description}": GI ${gs.gi} comes from the unreviewed suggested identity "${gs.giIdentity}" (review it in src/data/gi-food-identity.json and re-run scripts/match-gi.mjs)`,
       });
     }
 

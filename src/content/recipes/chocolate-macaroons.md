@@ -70,13 +70,12 @@ nutrition:
     sodium_mg: 22
     availableCarb_g: 5.6
   glycemic:
-    gi: 62
+    gi: 48
     gl: 3
-    giBand: medium
+    giBand: low
     glBand: low
-    glBasis: portion
-    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
+    measuredGiPct: 69
   nutriScore:
     grade: D
     points: 15
@@ -141,7 +140,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
-    - Atkinson 2021 GI tables
+    - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Nutrient-Rich Foods Index (NRF9.3)

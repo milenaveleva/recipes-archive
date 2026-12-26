@@ -32,8 +32,8 @@ export interface DraftIngredient {
   cooking?: CookingMethod;
   /** A reviewed stand-in match: silences the validation gate's identity/state checks. */
   proxyOk?: boolean;
-  /** The flour is eaten as boiled pasta dough (GI from the food's `giDough`). */
-  starchForm?: 'dough';
+  /** How the starch is eaten when that changes its GI: boiled pasta dough, a baked biscuit, mashed. */
+  starchForm?: 'dough' | 'biscuit' | 'mashed';
   /** The fruit or vegetable is blended or juiced (re-classifies its sugars as free). */
   prep?: Prep;
   /** Cooking water kept in the dish or poured off (FODMAP retention). */
@@ -47,10 +47,8 @@ export interface DraftNutrition {
     gl: number | null;
     giBand?: 'low' | 'medium' | 'high';
     glBand?: 'low' | 'medium' | 'high';
-    /** Cut-offs `glBand` was drawn with: 'meal' (full-meal course) or 'portion'. */
-    glBasis?: 'meal' | 'portion';
     gi_source?: string;
-    /** % of the recipe's available carbohydrate whose GI is a measured table match. */
+    /** % of the recipe's glycemic carbohydrate whose GI is the food's own measured value. */
     measuredGiPct?: number;
   };
   nutriScore?: {

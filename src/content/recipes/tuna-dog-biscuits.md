@@ -35,6 +35,7 @@ ingredients:
     fdcId: 89000153
     matchConfidence: high
     cooking: baked
+    starchForm: biscuit
   - raw: 1 egg
     group: Ingredients
     quantity: 1
@@ -53,6 +54,7 @@ ingredients:
     fdcId: 790085
     matchConfidence: medium
     cooking: baked
+    starchForm: biscuit
   - raw: 3 tbsp water
     group: Ingredients
     quantity: 3
@@ -81,8 +83,7 @@ nutrition:
     gl: 0
     giBand: low
     glBand: low
-    glBasis: portion
-    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: A
@@ -143,7 +144,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
-    - Atkinson 2021 GI tables
+    - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Nutrient-Rich Foods Index (NRF9.3)

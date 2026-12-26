@@ -88,12 +88,14 @@ const ingredient = z.object({
    */
   proxyOk: z.boolean().optional(),
   /**
-   * The flour is rolled or pinched into pasta or noodles and boiled (homemade tagliatelle,
-   * csipetke), not baked, stirred into a sauce or made into soft dumplings like gnocchi: its
-   * GI is then the food's `giDough` value (boiled pasta) rather than its default as-eaten
-   * value, the bread it would become (src/data/food-scoring.json).
+   * How the starch is eaten, when that changes its GI (the food's `giForms`,
+   * src/data/food-scoring.json): 'dough' — a flour rolled or pinched into pasta or noodles
+   * and boiled (homemade tagliatelle, csipetke; not gnocchi), which takes boiled pasta;
+   * 'biscuit' — a flour or oats baked into a biscuit or cookie, which takes the measured
+   * biscuit; 'mashed' — a mashed potato. Absent, the food takes its default as-eaten GI
+   * for its cooking method (a flour baked into a cake or bread keeps the bread value).
    */
-  starchForm: z.enum(['dough']).optional(),
+  starchForm: z.enum(['dough', 'biscuit', 'mashed']).optional(),
   /**
    * The fruit or vegetable is blended (smoothie, purée) or juiced before eating: its sugars
    * then count partly (blended) or wholly (juiced) as free sugars in the inflammation score
@@ -133,11 +135,9 @@ const nutrition = z.object({
       giBand: band3.optional(),
       glBand: band3.optional(),
       gi_source: z.string().optional(),
-      /** % of the recipe's available carbohydrate whose GI is a measured table match
-       *  (giConfidence high|medium) rather than a category/composition estimate. */
+      /** % of the recipe's glycemic carbohydrate whose GI is the food's own measured value
+       *  (giConfidence measured) rather than a related food, subgroup median or minor-source 0. */
       measuredGiPct: z.number().optional(),
-      /** Which basis the GL band was read on: the whole meal or a single portion. */
-      glBasis: z.enum(['meal', 'portion']).optional(),
     })
     .optional(),
   nutriScore: z

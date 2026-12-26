@@ -1,42 +1,47 @@
 #!/usr/bin/env node
 /**
- * Parse the Atkinson 2021 International GI Tables (Supplemental Table 1 — the
- * ISO 26642:2010-compliant, higher-reliability list) into a normalized GI
- * reference keyed by food name, so scripts/match-gi.mjs can assign a cited GI +
- * confidence to every carbohydrate-bearing food in usda-foods.json.
+ * Parse the published GI tables into one row-level reference, src/data/gi-reference.json,
+ * that the reviewed identity table (src/data/gi-identities.json) cites by row number.
  *
- * Source (gitignored, operator-supplied under scripts/data-raw/): the published
- * supplement for Atkinson FS, Brand-Miller JC, Foster-Powell K, Buyken AE,
- * Goletzke J. "International tables of glycemic index and glycemic load values
- * 2021: a systematic review." Am J Clin Nutr 2021 (DOI 10.1093/ajcn/nqab233).
- * Two input shapes are accepted, xlsx preferred (the official supplement parses
- * far more cleanly than the PDF):
- *   1. An .xlsx whose name matches /gi|glyc|atkinson/ — read with the `xlsx`
- *      dep, columns detected by header text (food name / GI / optional category).
- *   2. atkinson-2021-gi-table1.pdf — extracted with `pdftotext -layout`. Every
- *      numbered study row is read; because a long name wraps onto the lines above
- *      and below its numbered row, each name is reconstructed by gluing the row's
- *      own name cell to the nearest numberless name fragments in the same food
- *      category, then GI is averaged across all rows resolving to the same name
- *      (an official "mean of N foods" aggregate row overrides that average).
- * Both are aggregated to one [{ category, food, gi }] per food on the 100-point
- * glucose scale → src/data/gi-reference.json, with a self-check on known anchors.
+ * Sources (git-ignored, under scripts/data-raw/):
+ *   - Atkinson 2021, Supplemental Table 1 (atkinson-2021-gi-table1.pdf): values tested with
+ *     a method consistent with ISO 26642:2010. Every study row is read with its food number,
+ *     and every official "…, mean of N foods" row is kept as a mean.
+ *   - Atkinson 2008, Online Table A1 (atkinson-2008/atkinson-2008-table-a1.pdf): values in
+ *     subjects with normal glucose tolerance, the published source for foods the 2021
+ *     ISO-compliant list does not contain (buckwheat groats, black beans, peanuts…), read
+ *     from the open supplement of Atkinson 2008 (Europe PMC PMC2584181).
+ *   - Atkinson 2008, Online Table A2 (atkinson-2008/atkinson-2008-table-a2.pdf): values in
+ *     people with impaired glucose tolerance, small subject numbers or wide variability. It is
+ *     the lowest tier: an identity cites it only for a food no other table holds (bulgur).
+ *
+ * Both PDFs are read as positioned text (`pdftohtml -xml`), never as wrapped layout text: a
+ * category heading and a subgroup heading are the bold cells of the name column, a 2021
+ * official mean is an italic cell, and a study row is the food-number cell with the GI cell
+ * on the same baseline. In the 2021 table (a Word table, cells centred vertically) a long
+ * name wraps both above and below its number, so a row's name is the run of name-column
+ * lines centred on the number: lines are taken in pairs, one above and one below, while the
+ * pair is equidistant from the number and contiguous with the block; a line already claimed
+ * by the row above is never taken again. In the 2008 table the number sits on the first name
+ * line and the name continues on the lines below it.
+ *
+ * Integrity checks fail the build: every food number of a table is read exactly once and the
+ * numbers run without a gap; no row name is empty; no name-column line is left unassigned;
+ * every row lies inside one category section.
  *
  * Usage: node scripts/build-gi.mjs
  */
 import { execFileSync } from 'node:child_process';
-import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { writeFileSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
-import XLSX from 'xlsx';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const RAW = join(ROOT, 'scripts/data-raw');
-const PDF = join(RAW, 'atkinson-2021-gi-table1.pdf');
 const OUT = join(ROOT, 'src/data/gi-reference.json');
 const log = (...a) => process.stderr.write(a.join(' ') + '\n');
 
-/** The 20 top-level food categories, exactly as they head each PDF section. */
+/** The 20 top-level food categories that head the table sections. */
 const CATEGORIES = new Set([
   'BAKERY PRODUCTS', 'BEVERAGES', 'BREADS', 'BREAKFAST CEREALS', 'CEREAL GRAINS',
   'COOKIES', 'CRACKERS', 'DAIRY PRODUCTS AND ALTERNATIVES', 'FRUIT AND FRUIT PRODUCTS',
@@ -44,176 +49,249 @@ const CATEGORIES = new Set([
   'NUTRITIONAL SUPPORT PRODUCTS', 'NUTS', 'PASTA AND NOODLES', 'SNACK FOODS AND CONFECTIONERY',
   'SOUPS', 'SUGARS AND SYRUPS', 'VEGETABLES', 'REGIONAL OR TRADITIONAL FOODS',
 ]);
+/** The 2008 tables use some different section names; map them onto the 2021 set. */
+const CATEGORY_ALIAS = new Map([
+  ['DAIRY PRODUCTS AND ALTERNATIVES', 'DAIRY PRODUCTS AND ALTERNATIVES'],
+  ['DAIRY PRODUCTS & ALTERNATIVES', 'DAIRY PRODUCTS AND ALTERNATIVES'],
+  ['FRUIT & FRUIT PRODUCTS', 'FRUIT AND FRUIT PRODUCTS'],
+  ['SNACK FOODS & CONFECTIONERY', 'SNACK FOODS AND CONFECTIONERY'],
+  ['PASTA & NOODLES', 'PASTA AND NOODLES'],
+  ['MEAL REPLACEMENT PRODUCTS', 'MEAL REPLACEMENT & WEIGHT MANAGEMENT PRODUCTS'],
+  ['MIXED MEALS AND CONVENIENCE FOODS', 'MIXED MEALS AND CONVENIENCE FOODS'],
+  ['MIXED MEALS & CONVENIENCE FOODS', 'MIXED MEALS AND CONVENIENCE FOODS'],
+  ['SPORTS BARS', 'SPORTS BARS'],
+  ['INFANT FORMULA & WEANING FOODS', 'INFANT FORMULA AND WEANING FOODS'],
+  ['NUTRITIONAL SUPPORT PRODUCTS', 'NUTRITIONAL SUPPORT PRODUCTS'],
+]);
+const categoryOf = (text) => {
+  const t = text.replace(/\s+/g, ' ').trim().toUpperCase();
+  if (CATEGORIES.has(t)) return t;
+  return CATEGORY_ALIAS.get(t) ?? null;
+};
 
-/** Tidy a raw food name: collapse whitespace, drop bullet noise and a trailing
- * footnote superscript (e.g. "White bread11" → "White bread", "Italy)6" → "Italy)"). */
-const clean = (s) => s.replace(/\s+/g, ' ').replace(/^[·•\-\s]+|[·•\-\s]+$/g, '')
-  .replace(/([A-Za-z)%])\d{1,2}$/, '$1').trim();
-/** First plausible GI integer (1–120) in a cell like "50", "50±6", "50 ± 6". */
-const parseGi = (v) => {
-  if (v == null) return null;
-  const m = String(v).match(/(\d{1,3})/);
+const decode = (s) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+  .replace(/&quot;/g, '"').replace(/&#(\d+);/g, (_, d) => String.fromCharCode(Number(d))).replace(/ /g, ' ');
+/** Tidy a name: collapse whitespace and drop a trailing footnote superscript ("Bread11"). */
+const tidy = (s) => s.replace(/\s+/g, ' ').trim();
+
+/** Positioned text items of a PDF: { page, top, left, width, height, text, bold, italic }. */
+function itemsOf(pdf) {
+  const xml = execFileSync('pdftohtml', ['-xml', '-i', '-q', '-stdout', pdf], { encoding: 'utf8', maxBuffer: 256 << 20 });
+  const items = [];
+  let page = 0;
+  for (const line of xml.split('\n')) {
+    const p = line.match(/^<page number="(\d+)"/);
+    if (p) { page = Number(p[1]); continue; }
+    const m = line.match(/^<text top="(\d+)" left="(\d+)" width="(\d+)" height="(\d+)" font="\d+">(.*)<\/text>$/);
+    if (!m) continue;
+    const inner = m[5];
+    const text = tidy(decode(inner));
+    if (!text) continue;
+    items.push({ page, top: +m[1], left: +m[2], width: +m[3], height: +m[4], text, bold: /<b>/.test(inner), italic: /<i>/.test(inner) });
+  }
+  return items;
+}
+
+/** Group a page's name-column items into lines by baseline (items within 3 px). */
+function linesOf(items) {
+  const sorted = [...items].sort((a, b) => a.page - b.page || a.top - b.top || a.left - b.left);
+  const lines = [];
+  for (const it of sorted) {
+    const last = lines[lines.length - 1];
+    if (last && last.page === it.page && Math.abs(last.top - it.top) <= 3) {
+      last.parts.push(it);
+      last.bold &&= it.bold; last.italic &&= it.italic;
+    } else lines.push({ page: it.page, top: it.top, height: it.height, parts: [it], bold: it.bold, italic: it.italic });
+  }
+  for (const l of lines) {
+    l.text = tidy(l.parts.sort((a, b) => a.left - b.left).map((p) => p.text).join(' '));
+    l.mid = l.top + l.height / 2;
+  }
+  return lines;
+}
+
+/** First GI integer of a GI cell ("50±6", "50", "50 ± 6", "-1±7"), as published; null outside −10…150. */
+const giOf = (s) => {
+  const m = String(s).match(/^(-?\d{1,3})(?:\s*[±+]\s*[\d.]+)?\*?(?:\s|$)/);
   const n = m ? Number(m[1]) : NaN;
-  return n >= 1 && n <= 120 ? n : null;
+  return n >= -10 && n <= 150 ? n : null;
 };
 
 /**
- * Collapse many rows of the same food into one reference value: the table lists a
- * food once per study, so a name that recurs is averaged; an official "mean of N
- * foods" aggregate row, when present, is authoritative and used verbatim.
+ * Parse one table. `layout` gives the column bounds (px) and the wrap style:
+ *   numMax  — a food-number cell starts left of this
+ *   name    — [left, right) of the name column
+ *   gi      — [left, right) of the GI (glucose = 100) column
+ *   wrap    — 'centred' (2021: name centred on the number) or 'below' (2008: name starts on it)
+ *   firstPage — the first page holding table rows (earlier pages are notes and contents)
  */
-function aggregate(records) {
-  const map = new Map();
-  for (const r of records) {
-    const k = `${r.category}|${r.food.toLowerCase()}`;
-    const e = map.get(k) ?? map.set(k, { category: r.category, food: r.food, gis: [], mean: null }).get(k);
-    if (r.kind === 'mean') e.mean = r.gi;
-    else e.gis.push(r.gi);
-  }
-  const out = [];
-  for (const e of map.values()) {
-    const gi = e.mean != null ? e.mean
-      : e.gis.length ? Math.round(e.gis.reduce((a, b) => a + b, 0) / e.gis.length) : null;
-    if (gi != null && gi >= 1 && gi <= 120) out.push({ category: e.category, food: e.food, gi });
-  }
-  return out;
-}
+function parseTable(pdf, tag, layout) {
+  let items = itemsOf(pdf).filter((it) => it.page >= layout.firstPage && it.page <= layout.lastPage);
+  // The footnotes that follow the last row are not table rows.
+  const foot = items.find((it) => /^(Footnotes for Table|FOOTNOTES)\b/.test(it.text));
+  if (foot) items = items.filter((it) => it.page < foot.page || (it.page === foot.page && it.top < foot.top));
+  // Superscript footnote markers are set in a smaller font; they are not part of a name.
+  items = items.filter((it) => it.height >= 9);
+  // The 2008 table prints a two-or-more-digit food number in the same text run as the name.
+  items = items.flatMap((it) => {
+    const m = it.left < layout.numMax && it.text.match(/^(\d{1,4})\s+(\S.*)$/);
+    if (!m) return [it];
+    return [{ ...it, text: m[1] }, { ...it, left: layout.name[0], text: m[2] }];
+  });
+  // Running header/footer and column headings sit outside the body band of each page.
+  const body = items.filter((it) => it.top >= layout.bodyTop && it.top < layout.bodyBottom && !/^: GI, Glycemic index/.test(it.text));
+  const nums = body.filter((it) => it.left < layout.numMax && /^\d{1,4}$/.test(it.text) && !it.bold && !it.italic);
+  const gis = body.filter((it) => it.left >= layout.gi[0] && it.left < layout.gi[1]);
+  const meanGis = body.filter((it) => it.left >= layout.meanGi[0] && it.left < layout.meanGi[1]);
+  const nameItems = body.filter((it) => it.left >= layout.name[0] && it.left < layout.name[1] && !/^\d{1,2}$/.test(it.text));
+  const lines = linesOf(nameItems);
 
-/** Read the official supplement spreadsheet, columns located by header text. */
-function parseXlsx(path) {
-  const wb = XLSX.readFile(path);
-  const records = [];
-  for (const sheet of wb.SheetNames) {
-    const rows = XLSX.utils.sheet_to_json(wb.Sheets[sheet], { header: 1, blankrows: false, defval: null });
-    const hi = rows.findIndex(
-      (r) => r.some((c) => /food|description|name/i.test(String(c ?? ''))) &&
-        r.some((c) => /^\s*gi\s*$|glyc\w*\s*index/i.test(String(c ?? ''))));
-    if (hi < 0) continue;
-    const header = rows[hi].map((c) => String(c ?? '').trim());
-    const nameCol = header.findIndex((h) => /food|description|name/i.test(h));
-    const giCol = header.findIndex((h) => /^gi$/i.test(h) || /glyc\w*\s*index/i.test(h));
-    const catCol = header.findIndex((h) => /categor|food\s*group/i.test(h));
-    if (nameCol < 0 || giCol < 0) continue;
-    log(`  sheet "${sheet}": name col ${nameCol}, GI col ${giCol}${catCol >= 0 ? `, category col ${catCol}` : ' (category from section rows)'}`);
-    let cat = sheet.toUpperCase();
-    for (let i = hi + 1; i < rows.length; i++) {
-      const r = rows[i];
-      const food = String(r[nameCol] ?? '').trim();
-      if (!food) continue;
-      if (catCol >= 0 && r[catCol]) cat = String(r[catCol]).trim().toUpperCase();
-      const gi = parseGi(r[giCol]);
-      if (gi != null) records.push({ category: cat, food: clean(food), gi, kind: 'table' });
-      else if (catCol < 0 && /^[A-Z][A-Z &,'-]{4,}$/.test(food)) cat = food.toUpperCase(); // section header row
-    }
-  }
-  return records;
-}
-
-/**
- * Fallback: parse the layout-preserved PDF text. Each food is one numbered row
- * whose columns (country, year, GI±SEM, GL) sit to the right of a ~74-char name
- * column, but long names wrap onto the lines directly above/below the numbered
- * "anchor" line. Reconstruct each name by gluing the anchor's own name text to
- * the numberless name fragments nearest it (within the same food category), then
- * average the GI across every study row that resolves to the same food name.
- */
-function parsePdf() {
-  const text = execFileSync('pdftotext', ['-layout', PDF, '-'], { encoding: 'utf8', maxBuffer: 64 << 20 });
-  const lines = text.split('\n').map((l) => l.replace(/ /g, ' ').replace(/\s+$/, ''));
-
-  const NAME_COL = 74;            // columns 0..73 hold the "Food Number and Item" cell
-  const MAX_DIST = 4;             // a wrapped name never sits >4 lines from its anchor
-  const meanRe = /^(.+?),\s*mean of [\w-]+ (?:foods|studies)\s+(\d{1,3})\s*$/;
-  const giSemRe = /(\d{1,3})\s*±\s*\d/;                 // the GI±SEM data cell
-  const numRe = /^\s{0,8}(\d{1,4})\s+/;                 // food-number column (left ≤8 cols), not an in-name number
-  const noise = /^(Atkinson |Online Supplemental|Supplemental Table|Explanatory|TABLE OF CONTENTS|Glycemic index|Values included|Test food|used, in accordance|The standardized|A standardized|category was used|contained in|headings|whole blood|plasma|Capillary|Venous|Country of|Food Number|Year of|production|test\d|Subjects|Reference|Timepoints|Sample|analysis|method|Avail|carb|portion|\(Glu ?= ?100\)|SEM|Ref\.|GI\d|FOOTNOTES|Average (available )?carbohydrate)/i;
-
-  // Tag each line with its current top-level category. Headings are matched
-  // case-insensitively: the PDF prints one of them in mixed case ("PASTA and NOODLES").
-  const heading = (line) => (CATEGORIES.has(line.trim().toUpperCase()) ? line.trim().toUpperCase() : null);
-  const cat = new Array(lines.length).fill(null);
-  let category = null;
-  for (let i = 0; i < lines.length; i++) {
-    category = heading(lines[i]) ?? category;
-    cat[i] = category;
-  }
-
-  const nameCell = (line) => clean(line.slice(0, NAME_COL).replace(numRe, ''));
-  const anchors = [];             // { i, gi, cat, parts: [{ i, text }] }
-  const frags = [];               // { i, cat, text } — numberless name-only lines
+  const rows = [];
   const means = [];
-  for (let i = 0; i < lines.length; i++) {
-    const line = lines[i], trimmed = line.trim();
-    if (!trimmed || !cat[i] || heading(line)) continue;
-    const mean = trimmed.match(meanRe);
-    if (mean) { const gi = parseGi(mean[2]); if (gi != null) means.push({ category: cat[i], food: clean(mean[1]), gi, kind: 'mean' }); continue; }
-    const giSem = line.match(giSemRe);
-    if (giSem && numRe.test(line)) {          // anchor row: a food number plus a GI±SEM cell
-      const gi = parseGi(giSem[1]);
-      if (gi != null) anchors.push({ i, gi, cat: cat[i], parts: [{ i, text: nameCell(line) }] });
-      continue;
-    }
-    // Filter column headers / running footer / notes only after ruling out data rows,
-    // so a real food whose name starts like a header word ("Semolina") is not dropped.
-    if (noise.test(trimmed)) continue;
-    const nm = nameCell(line);                // a wrapped name fragment (no number, no GI)
-    if (nm && /[A-Za-z]/.test(nm) && !numRe.test(line)) frags.push({ i, cat: cat[i], text: nm });
+  const problems = [];
+  const anchors = nums.map((n) => {
+    const g = gis.filter((x) => x.page === n.page && Math.abs(x.top - n.top) <= 4)
+      .map((x) => giOf(x.text)).find((v) => v != null);
+    return { page: n.page, top: n.top, mid: n.top + n.height / 2, no: Number(n.text), gi: g ?? null, parts: [] };
+  }).sort((a, b) => a.page - b.page || a.top - b.top);
+  const hasAnchor = (l) => anchors.some((a) => a.page === l.page && Math.abs(a.mid - l.mid) <= 5);
+
+  // Tag every line with its category/subgroup and classify it.
+  let cat = null, sub = null;
+  const ordered = [...lines].sort((a, b) => a.page - b.page || a.top - b.top);
+  const headingAt = []; // { page, top, cat, sub }
+  for (const l of ordered) {
+    const c = categoryOf(l.text) ?? (layout.capsSections && /^[A-Z][A-Z &(),-]{3,}$/.test(l.text) ? l.text : null);
+    if (l.bold && c) { cat = c; sub = null; l.kind = 'category'; headingAt.push({ page: l.page, top: l.top, cat, sub }); continue; }
+    if (/^Average (available )?carbohydrate portion|^Special K™ - formulation|^countries$|^varies in different countries$/i.test(l.text)) { l.kind = 'note'; continue; }
+    if (l.bold) { sub = l.text; l.kind = 'subgroup'; headingAt.push({ page: l.page, top: l.top, cat, sub }); continue; }
+    l.kind = 'name'; l.cat = cat; l.sub = sub;
+  }
+  const contextAt = (page, top) => {
+    let ctx = { cat: null, sub: null };
+    for (const h of headingAt) { if (h.page < page || (h.page === page && h.top <= top)) ctx = h; else break; }
+    return ctx;
+  };
+  for (const a of anchors) Object.assign(a, (({ cat, sub }) => ({ cat, sub }))(contextAt(a.page, a.top)));
+
+  // Official means: a "…, mean of N foods|studies|types" cell on a line with no food number,
+  // possibly wrapped onto one neighbouring line, with a plain GI number on one of its lines.
+  const LINE = layout.lineGap; // max baseline gap between two lines of one cell
+  const nameLines = ordered.filter((l) => l.kind === 'name');
+  for (let i = 0; i < nameLines.length; i++) {
+    const l = nameLines[i];
+    if (!/\bmean\b/i.test(l.text) || hasAnchor(l) || l.kind !== 'name') continue;
+    const block = [l];
+    const next = nameLines[i + 1], prev = nameLines[i - 1];
+    const near = (x) => x && x.page === l.page && Math.abs(x.mid - l.mid) <= LINE && !hasAnchor(x) && x.kind === 'name';
+    if (/\bmean(?: of(?: \w+)?)?$/i.test(l.text) && near(next)) block.push(next);
+    // In the 2021 table a mean's name can wrap upwards ("Barley," over "mean of 20 foods");
+    // in the 2008 tables a bare "mean of N studies" line names the mean of its subgroup and
+    // the line above it is the last wrap of the previous numbered row.
+    else if (/^mean of/i.test(l.text) && layout.wrap === 'centred' && near(prev)) block.unshift(prev);
+    const g = meanGis.filter((x) => x.page === l.page && x.top >= block[0].top - 4 && x.top <= block[block.length - 1].top + 4)
+      .map((x) => giOf(x.text)).find((v) => v != null);
+    if (g == null) { problems.push(`mean without GI: p${l.page} "${l.text}"`); continue; }
+    for (const b of block) b.kind = 'mean';
+    const text = tidy(block.map((b) => b.text).join(' '));
+    means.push({ t: tag, cat: l.cat, sub: l.sub, food: /^mean of/i.test(text) ? `${l.sub}, ${text}` : text, gi: g, mean: true });
   }
 
-  // Attach each wrapped fragment to the closest anchor in its own category that has
-  // no other anchor between them — the food block the fragment physically sits in.
-  // Only the immediate anchor above and below are candidates, so a fragment can never
-  // glue across a neighbouring food; ties prefer the anchor above (number is centered).
-  for (const f of frags) {
-    let up = -1, down = -1;
-    for (let k = 0; k < anchors.length; k++) {
-      const a = anchors[k];
-      if (a.cat !== f.cat) continue;
-      if (a.i < f.i) up = k;                 // ascending order → last one below f is nearest above
-      else { down = k; break; }              // first anchor after f is nearest below
+  const names = ordered.filter((l) => l.kind === 'name');
+  const claimed = new Set();
+  if (layout.wrap === 'centred') {
+    const byPage = new Map();
+    for (const l of names) (byPage.get(l.page) ?? byPage.set(l.page, []).get(l.page)).push(l);
+    for (const a of anchors) {
+      const pl = byPage.get(a.page) ?? [];
+      const own = pl.filter((l) => Math.abs(l.mid - a.mid) <= 4 && !claimed.has(l));
+      for (const l of own) { claimed.add(l); a.parts.push(l); }
+      let up = own.length ? own[0] : null, down = own.length ? own[own.length - 1] : null;
+      let upEdge = up ? up.mid : a.mid, downEdge = down ? down.mid : a.mid;
+      for (;;) {
+        const above = pl.filter((l) => l.mid < upEdge - 2 && !claimed.has(l)).sort((x, y) => y.mid - x.mid)[0];
+        const below = pl.filter((l) => l.mid > downEdge + 2 && !claimed.has(l)).sort((x, y) => x.mid - y.mid)[0];
+        if (!above || !below) break;
+        const da = a.mid - above.mid, db = below.mid - a.mid;
+        const contiguous = (upEdge === a.mid ? da <= LINE : upEdge - above.mid <= LINE) &&
+          (downEdge === a.mid ? db <= LINE : below.mid - downEdge <= LINE);
+        if (!contiguous || Math.abs(da - db) > 7) break;
+        // A heading between the number and the line would make it another row's cell.
+        claimed.add(above); claimed.add(below); a.parts.push(above, below);
+        upEdge = above.mid; downEdge = below.mid;
+      }
     }
-    let best = -1;
-    for (const k of [up, down]) {
-      if (k < 0) continue;
-      const d = Math.abs(anchors[k].i - f.i);
-      if (d <= MAX_DIST && (best < 0 || d < Math.abs(anchors[best].i - f.i))) best = k;
+  } else {
+    // 'below': each name line belongs to the nearest number at or above it on its page,
+    // as long as the lines run contiguously from that number.
+    for (const a of anchors) {
+      const pl = names.filter((l) => l.page === a.page && l.mid >= a.mid - 4).sort((x, y) => x.mid - y.mid);
+      let edge = null;
+      for (const l of pl) {
+        if (claimed.has(l)) break;
+        if (edge == null) { if (Math.abs(l.mid - a.mid) > 4) break; }
+        else if (l.mid - edge > LINE) break;
+        // The next numbered row starts a new cell.
+        if (edge != null && anchors.some((b) => b !== a && b.page === l.page && Math.abs(b.mid - l.mid) <= 4)) break;
+        claimed.add(l); a.parts.push(l); edge = l.mid;
+      }
     }
-    if (best >= 0) anchors[best].parts.push(f);
   }
 
-  const records = means;
+  // A row whose GI cell sits on a wrapped line rather than the number's line (2008, a few rows).
+  for (const a of anchors) if (a.gi == null) {
+    a.gi = gis.filter((x) => x.page === a.page && a.parts.some((p) => Math.abs(x.top - p.top) <= 4))
+      .map((x) => giOf(x.text)).find((v) => v != null) ?? null;
+  }
+  for (const l of names) if (!claimed.has(l)) problems.push(`unassigned name line: p${l.page} @${l.top} "${l.text}"`);
   for (const a of anchors) {
-    const food = clean(a.parts.sort((x, y) => x.i - y.i).map((p) => p.text).join(' '));
-    if (food && /[A-Za-z]/.test(food)) records.push({ category: a.cat, food, gi: a.gi, kind: 'table' });
+    const food = tidy(a.parts.sort((x, y) => x.mid - y.mid).map((p) => p.text).join(' ')).replace(/(\D)\d{1,2}$/, '$1');
+    if (!food) problems.push(`row ${a.no} has no name`);
+    if (a.gi == null) problems.push(`row ${a.no} has no GI (p${a.page}) "${food}"`);
+    if (!a.cat) problems.push(`row ${a.no} lies outside any category`);
+    rows.push({ t: tag, no: a.no, cat: a.cat, sub: a.sub, food, gi: a.gi });
   }
-  return records;
+  // Numbering: every number once, no gaps.
+  const seen = new Map();
+  for (const r of rows) seen.set(r.no, (seen.get(r.no) ?? 0) + 1);
+  const ns = [...seen.keys()].sort((x, y) => x - y);
+  for (const [n, c] of seen) if (c > 1 && !(layout.printedTwice ?? []).includes(n)) problems.push(`food number ${n} read ${c} times`);
+  for (let i = 1; i < ns.length; i++) if (ns[i] !== ns[i - 1] + 1) problems.push(`numbering gap ${ns[i - 1]} → ${ns[i]}`);
+  return { rows, means, problems, first: ns[0], last: ns[ns.length - 1] };
 }
 
-// ---- pick the source: prefer an xlsx supplement, else the PDF ----
-const xlsxName = readdirSync(RAW).find((f) => /\.xlsx$/i.test(f) && /gi|glyc|atkinson/i.test(f));
-let records;
-if (xlsxName) {
-  log(`→ reading spreadsheet supplement scripts/data-raw/${xlsxName}…`);
-  records = parseXlsx(join(RAW, xlsxName));
-  if (!records.length) log('⚠ no rows parsed from the xlsx — check the header names; falling back to the PDF.');
-}
-if (!records?.length) {
-  log('→ extracting the supplement PDF (pdftotext -layout)…');
-  try { records = parsePdf(); }
-  catch { log(`✗ no GI source found. Put the Atkinson 2021 supplement (xlsx preferred) in scripts/data-raw/.`); process.exit(1); }
-}
-
-// One entry per category+food: average repeated study rows, prefer official means.
-const reference = aggregate(records).sort((a, b) => a.category.localeCompare(b.category) || a.food.localeCompare(b.food));
-writeFileSync(OUT, JSON.stringify(reference, null, 0) + '\n');
-
-// ---- self-check on known anchors ----
-const find = (re) => reference.filter((r) => re.test(r.food.toLowerCase()));
-const anchors = [
-  ['apple ≈ 36', find(/^apple/).some((r) => Math.abs(r.gi - 36) <= 8)],
-  ['cornflakes high (≥70)', find(/corn ?flakes/).some((r) => r.gi >= 70)],
-  ['carrots low', find(/^carrot/).some((r) => r.gi <= 45)],
+const SOURCES = [
+  {
+    tag: '2021', pdf: join(RAW, 'atkinson-2021-gi-table1.pdf'), label: 'Atkinson 2021 Supplemental Table 1',
+    layout: { firstPage: 2, lastPage: 138, bodyTop: 140, bodyBottom: 815, numMax: 110, name: [110, 430], gi: [565, 630], meanGi: [500, 630], wrap: 'centred', lineGap: 19 },
+  },
+  {
+    tag: '2008', pdf: join(RAW, 'atkinson-2008/atkinson-2008-table-a1.pdf'), label: 'Atkinson 2008 Table A1',
+    layout: { firstPage: 1, lastPage: 999, bodyTop: 150, bodyBottom: 1100, numMax: 135, name: [135, 385], gi: [385, 428], meanGi: [385, 428], wrap: 'below', lineGap: 24, capsSections: true, printedTwice: [995, 1025] },
+  },
+  {
+    tag: '2008-A2', pdf: join(RAW, 'atkinson-2008/atkinson-2008-table-a2.pdf'), label: 'Atkinson 2008 Table A2',
+    layout: { firstPage: 1, lastPage: 999, bodyTop: 150, bodyBottom: 1100, numMax: 135, name: [135, 385], gi: [385, 428], meanGi: [385, 428], wrap: 'below', lineGap: 24, capsSections: true },
+  },
 ];
-log(`✓ wrote ${reference.length} GI reference entries → src/data/gi-reference.json`);
-log('  anchors: ' + anchors.map(([k, ok]) => `${ok ? '✓' : '✗'} ${k}`).join(' | '));
-log('  categories covered: ' + new Set(reference.map((r) => r.category)).size);
+
+const reference = [];
+let failed = false;
+for (const s of SOURCES) {
+  if (!existsSync(s.pdf)) { log(`✗ missing ${s.pdf} — see the header of this script for where it comes from`); process.exit(1); }
+  log(`→ reading ${s.label} (${s.pdf.replace(ROOT + '/', '')})…`);
+  const { rows, means, problems, first, last } = parseTable(s.pdf, s.tag, s.layout);
+  log(`  ${rows.length} study rows (numbers ${first}–${last}), ${means.length} official means`);
+  if (problems.length) {
+    failed = true;
+    log(`  ✗ ${problems.length} integrity problems:`);
+    for (const p of problems.slice(0, 60)) log('    ' + p);
+  }
+  reference.push(...rows, ...means);
+}
+const perCat = {};
+for (const r of reference) if (!r.mean) perCat[`${r.t} ${r.cat}`] = (perCat[`${r.t} ${r.cat}`] ?? 0) + 1;
+log('  rows per section: ' + Object.entries(perCat).map(([k, v]) => `${k} ${v}`).join(' | '));
+if (failed && !process.argv.includes('--force')) { log('✗ not written (fix the parse, or --force to inspect the output)'); process.exit(1); }
+writeFileSync(OUT, '[\n' + reference.map((r) => JSON.stringify(r)).join(',\n') + '\n]\n');
+log(`✓ wrote ${reference.length} entries → src/data/gi-reference.json`);

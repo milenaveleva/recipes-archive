@@ -13,17 +13,16 @@ type Nutrition = Parameters<typeof buildScoreDials>[0] & NutritionFactsBlock;
 
 interface Props {
   nutrition: Nutrition;
-  course?: string | null;
   part: 'dials' | 'facts';
 }
 
 // Dial order on the page: blood sugar, nutrition quality, inflammation & processing, digestion.
 const ORDER: ScoreDialData['key'][] = ['gi', 'gl', 'nutri', 'balance', 'inflam', 'processing', 'fodmap'];
 
-export default function LiveScores({ nutrition, course, part }: Props) {
+export default function LiveScores({ nutrition, part }: Props) {
   const s = useLab();
   const live = (s.nutrition ?? null) as Nutrition | null;
-  const dials = buildScoreDials(live ?? nutrition, course);
+  const dials = buildScoreDials(live ?? nutrition);
 
   if (part === 'facts') return <NutritionFacts nutrition={live ?? nutrition} />;
 

@@ -4,12 +4,10 @@ import { buildScoreDials, toneBg } from '../lib/recipe';
 
 interface Props {
   nutrition: CollectionEntry<'recipes'>['data']['nutrition'];
-  /** The recipe's course: resolves the GL basis when the stored block carries none. */
-  course?: string | null;
 }
 
-const { nutrition, course } = Astro.props;
-const dials = buildScoreDials(nutrition, course);
+const { nutrition } = Astro.props;
+const dials = buildScoreDials(nutrition);
 // The compact strip drops absent scores so it never carries a dangling "GI —" chip.
 const stripDials = dials.filter((d) => d.present);
 

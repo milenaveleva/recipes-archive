@@ -60,6 +60,7 @@ function run({ validateRecipe }, { findDuplicateRecipes }) {
   log('→ loading food data…');
   const foods = read('src/data/usda-foods.json');
   const foodById = new Map(foods.map((f) => [f.fdcId, f]));
+  const foodScoring = read('src/data/food-scoring.json');
   const allow = new Set(read('src/data/validation-allowlist.json').map((a) => `${a.slug}|${a.code}`));
 
   const dir = join(ROOT, 'src/content/recipes');
@@ -77,7 +78,7 @@ function run({ validateRecipe }, { findDuplicateRecipes }) {
     if (!fm) return;
     const data = parseYaml(fm[1]);
     const slug = data.slug ?? file.replace(/\.md$/, '');
-    const { errors, warnings } = validateRecipe({ ...data, body: fm[2] }, foodById);
+    const { errors, warnings } = validateRecipe({ ...data, body: fm[2] }, foodById, { foodScoring });
     const tag = (i) => ({ ...i, allowed: allow.has(`${slug}|${i.code}`) });
     const entry = { slug, title: data.title, errors: errors.map(tag), warnings };
     bySlug.set(slug, entry);

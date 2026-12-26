@@ -198,18 +198,16 @@ describe('Fuse integration (the client search seam)', () => {
   });
 });
 
-describe('GL facet (basis-aware)', () => {
-  it('levels GL against the recipe\'s own basis, matching the dial tone', () => {
-    // GL 25: medium for a main course (meal cut-offs), high for a snack (portion cut-offs).
-    expect(glLevelOf(25, 'meal')).toBe('medium');
-    expect(glLevelOf(25, 'portion')).toBe('high');
-    expect(glLevelOf(15, 'meal')).toBe('low');
-    expect(glLevelOf(15, 'portion')).toBe('medium');
-    expect(glLevelOf(null, 'meal')).toBeNull();
+describe('GL facet', () => {
+  it('levels GL on the dial\'s per-serving bands', () => {
+    expect(glLevelOf(25)).toBe('high');
+    expect(glLevelOf(15)).toBe('medium');
+    expect(glLevelOf(8)).toBe('low');
+    expect(glLevelOf(null)).toBeNull();
   });
 
   it('labels the group Glycemic load', () => {
-    const [gl] = facetsOf([doc('a', { glBand: glLevelOf(25, 'meal') }), doc('b', { glBand: glLevelOf(25, 'portion') })]).filter(
+    const [gl] = facetsOf([doc('a', { glBand: glLevelOf(15) }), doc('b', { glBand: glLevelOf(25) })]).filter(
       (g) => g.key === 'gl',
     );
     expect(gl.label).toBe('Glycemic load');

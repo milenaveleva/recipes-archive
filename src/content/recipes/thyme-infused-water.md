@@ -55,14 +55,6 @@ nutrition:
     sugar_g: 0.1
     sodium_mg: 5
     availableCarb_g: 0.2
-  glycemic:
-    gi: 15
-    gl: 0
-    giBand: low
-    glBand: low
-    glBasis: portion
-    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
   nutriScore:
     grade: B
     points: 0
@@ -116,7 +108,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Nutrient-Rich Foods Index (NRF9.3)

@@ -113,6 +113,11 @@ describe('computeMacros', () => {
     expect(perServing.energyKj).toBe(418);
   });
 
+  it('divides by a fractional serving count as given', () => {
+    const one = computeMacros([foodA], 1).perServing.energyKcal!;
+    expect(computeMacros([foodA], 0.5).perServing.energyKcal).toBeCloseTo(one * 2, 0);
+  });
+
   it('coerces a zero/invalid serving count to 1', () => {
     const { perServing, totals } = computeMacros([foodA], 0);
     expect(perServing.energyKcal).toBe(totals.energyKcal);

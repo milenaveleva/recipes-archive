@@ -62,14 +62,6 @@ nutrition:
     sugar_g: 0
     sodium_mg: 0
     availableCarb_g: 0.1
-  glycemic:
-    gi: 72
-    gl: 0
-    giBand: high
-    glBand: low
-    glBasis: portion
-    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
   nutriScore:
     grade: E
     points: 20
@@ -132,7 +124,6 @@ nutrition:
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
-    - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)

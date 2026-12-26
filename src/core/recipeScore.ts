@@ -16,7 +16,7 @@
  * arguments rather than importing the datasets, so it runs in the browser, in Node,
  * and under Vitest unchanged.
  */
-import { computeMacros, type MacroComputation } from './nutrition';
+import { availableCarbOf, computeMacros, type MacroComputation } from './nutrition';
 import { computeScores, type ScoredIngredient, type ScoreResult, type ScoreOptions } from './score';
 import type { FoodRecord } from './match';
 import { applyCooking, cookingApplies, isCookingMethod, type CookingMethod } from './cooking';
@@ -27,30 +27,83 @@ import { juiceIngredient, juicedGrams } from './juice';
 
 const isPrep = (v: unknown): v is Prep => typeof v === 'string' && (PREPS as readonly string[]).includes(v);
 
-/** Curated per-food scoring metadata (GI + FVL); inflammation is composition-derived. */
+/** The GI of a food in one form or cooking state (scripts/match-gi.mjs). */
+export interface GiVariant {
+  gi: number;
+  giIdentity?: string;
+  giConfidence?: string;
+}
+
+/** How a starch is eaten, when its form changes its GI. */
+export const STARCH_FORMS = ['dough', 'biscuit', 'mashed'] as const;
+export type StarchForm = (typeof STARCH_FORMS)[number];
+export const isStarchForm = (v: unknown): v is StarchForm =>
+  typeof v === 'string' && (STARCH_FORMS as readonly string[]).includes(v);
+
+/** Per-food scoring metadata (GI + FVL), written by scripts/match-gi.mjs; inflammation is composition-derived. */
 export interface FoodScoring {
   gi?: number;
-  /** Provenance tier of `gi`: high|medium = measured table match; low|predicted|none = estimated. */
+  giSource?: string;
+  /**
+   * Basis of `gi` (Louie 2015 ladder): measured = the food's own Atkinson value;
+   * related = a closely related tested food; subgroup = a subgroup median; minor = GI 0 for
+   * herbs, spices and other minor carbohydrate sources (Sluik 2016); low-carb = GI 0 under
+   * 2.5 g glycemic carbohydrate per 100 g; none = no glycemic carbohydrate.
+   */
   giConfidence?: string;
-  /** GI when the food is eaten as boiled pasta dough (a flour rolled into homemade pasta or noodles). */
-  giDough?: { gi: number; giSource?: string; giConfidence?: string };
+  /** The reviewed food identity (src/data/gi-identities.json) the GI is drawn from. */
+  giIdentity?: string;
+  /** Set when the record has no reviewed identity and carries its name's suggestion. */
+  giUnreviewed?: boolean;
+  /** GI when eaten as boiled dough, baked into a biscuit, mashed, or juiced. */
+  giForms?: Partial<Record<StarchForm | 'juice', GiVariant>>;
+  /** GI by cooking method, where the method changes it (potato baked, fried …). */
+  giCooking?: Partial<Record<CookingMethod, GiVariant>>;
+  /** Non-glycemic carbohydrate inside available carbohydrate, g / 100 g raw (fructans, GOS, organic acids). */
+  ngc?: number;
+  /** GI of the food's polyols (Livesey 2003). */
+  polyolGi?: number;
   fvl?: boolean;
 }
 
+/** What an ingredient line says about how its food is eaten. */
+export interface GiLine {
+  starchForm?: string | null;
+  cooking?: CookingMethod | string | null;
+  prep?: string | null;
+}
+
 /**
- * The GI a food takes in one ingredient line: its `giDough` value when the line marks the
- * starch as boiled dough and the food carries one, else its default as-eaten GI. GI is a
- * property of the food as eaten, and a flour baked into bread digests unlike one rolled
- * into fresh pasta.
+ * The GI a food takes in one ingredient line. GI is a property of the food as eaten: a
+ * flour rolled into pasta, baked into a biscuit or a potato mashed (`starchForm`), a
+ * juiced fruit (`prep: juiced`), and a potato baked rather than boiled (`cooking`) each
+ * take their own measured value when the food's identity has one; otherwise the line
+ * takes the food's default as-eaten GI.
  */
-export function giFor(scoring: FoodScoring | undefined, starchForm?: string | null): { gi: number | null; measured: boolean } {
-  const v = starchForm === 'dough' && scoring?.giDough ? scoring.giDough : scoring;
+export function giFor(scoring: FoodScoring | undefined, line: GiLine = {}): { gi: number | null; measured: boolean } {
+  const form = isStarchForm(line.starchForm) ? scoring?.giForms?.[line.starchForm] : undefined;
+  const juice = line.prep === 'juiced' ? scoring?.giForms?.juice : undefined;
+  // A line with no cooking method is raw, the stored convention.
+  const cooked = scoring?.giCooking?.[(line.cooking || 'raw') as CookingMethod];
+  const v = form ?? juice ?? cooked ?? scoring;
   return { gi: v?.gi ?? null, measured: isMeasuredGi(v) };
 }
 
-/** Whether a food's GI is a measured table match (giConfidence high|medium). */
-export function isMeasuredGi(scoring: FoodScoring | undefined): boolean {
-  return scoring?.giConfidence === 'high' || scoring?.giConfidence === 'medium';
+/** Whether a GI is the food's own measured Atkinson value (not a related food, a median or a default). */
+export function isMeasuredGi(scoring: { giConfidence?: string } | undefined): boolean {
+  return scoring?.giConfidence === 'measured';
+}
+
+/**
+ * Share of a food's available carbohydrate that is not glycemic (fructans, GOS and
+ * organic acids a by-difference table counts as carbohydrate; scripts/lib/gi-ngc.mjs),
+ * read against the raw record so it carries over to the cooked state unchanged.
+ */
+export function nonGlycemicShare(scoring: FoodScoring | undefined, food: FoodRecord | undefined): number {
+  const ngc = scoring?.ngc;
+  if (!ngc || !(ngc > 0) || !food?.n) return 0;
+  const avail = availableCarbOf(food.n);
+  return avail && avail > 0 ? Math.min(1, ngc / avail) : 0;
 }
 
 /** One food's polyphenol subclass contents (src/data/polyphenols.json). */
@@ -101,8 +154,8 @@ export interface StoredScoringIngredient {
   item?: string | null;
   /** How the ingredient is cooked; missing = raw. */
   cooking?: CookingMethod | null;
-  /** 'dough': the starch is eaten as shaped, boiled dough (selects the food's `giDough`). */
-  starchForm?: string | null;
+  /** How the starch is eaten: 'dough' (boiled pasta dough), 'biscuit' (baked into a biscuit), 'mashed'. */
+  starchForm?: StarchForm | null;
   /** Whether the fruit or vegetable is blended or juiced (re-classifies its sugars as free). */
   prep?: Prep | null;
   /** Whether the water the food boiled in stays in the dish or is poured off (FODMAP retention). */
@@ -122,7 +175,7 @@ export function storedScoringFields(ing: Record<string, unknown>): StoredScoring
     raw: ing.raw as string | null | undefined,
     item: ing.item as string | null | undefined,
     cooking: isCookingMethod(ing.cooking) ? ing.cooking : undefined,
-    starchForm: ing.starchForm === 'dough' ? 'dough' : undefined,
+    starchForm: isStarchForm(ing.starchForm) ? ing.starchForm : undefined,
     prep: isPrep(ing.prep) ? ing.prep : undefined,
     liquid: ing.liquid === 'kept' || ing.liquid === 'drained' ? ing.liquid : undefined,
   };
@@ -154,7 +207,7 @@ export function cookIngredient(
   return { grams: c.cookedGrams, nutrients: c.cookedPer100 };
 }
 
-/** Recipe-level scoring context (servings, Nutri-Score category + retained flags, course → GL basis). */
+/** Recipe-level scoring context (servings, Nutri-Score category + retained flags). */
 export interface RecipeScoringOptions extends ScoreOptions {
   servings: number;
 }
@@ -169,7 +222,7 @@ export function toScored(
   const food = ing.fdcId != null ? foodById.get(ing.fdcId) : undefined;
   const s = ing.fdcId != null ? foodScoring[String(ing.fdcId)] : undefined;
   const cooked = cookIngredient(ing.grams ?? null, nutrientsFor(food, polyphenols), food, ing.cooking, ing.excludeFromNutrition, ing.prep, ing.raw || ing.item);
-  const g = giFor(s, ing.starchForm);
+  const g = giFor(s, ing);
   return {
     grams: cooked.grams,
     rawGrams: ing.grams ?? null,
@@ -180,6 +233,8 @@ export function toScored(
     nutrients: cooked.nutrients,
     gi: g.gi,
     giMeasured: g.measured,
+    giNonGlycemicShare: nonGlycemicShare(s, food),
+    polyolGi: s?.polyolGi ?? null,
     fvl: s?.fvl ?? fvlFromCategory(food),
     nova: food?.nova ?? null,
     raw: ing.raw || ing.item || null,
@@ -293,6 +348,9 @@ export const AROMATIC_CREDIT = 'Aromatic adjustment (Shivappa 2014 effect scores
 /** Credit line for the cooking retention + yield tables (cooking.ts). */
 export const FODMAP_CREDIT = 'FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)';
 
+/** Credit line for the GI tables every food identity cites. */
+export const GI_CREDIT = 'GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs';
+
 export const COOKING_FACTORS_CREDIT = 'USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields';
 
 /**
@@ -319,7 +377,7 @@ export function dataSourcesFor(
     ({ ing, food }) => ing.grams != null && ing.grams > 0 && food?.n != null && cookingApplies(food, ing.cooking),
   );
   if (cooked) sources.push(COOKING_FACTORS_CREDIT);
-  if (scores.glycemic) sources.push('Atkinson 2021 GI tables');
+  if (scores.glycemic) sources.push(GI_CREDIT);
   if (scores.nutriScore) sources.push('Nutri-Score 2023');
   if (scores.inflammation) sources.push(INFLAMMATION_CREDIT);
   if (scores.inflammation?.aromaticAdjustment) sources.push(AROMATIC_CREDIT);

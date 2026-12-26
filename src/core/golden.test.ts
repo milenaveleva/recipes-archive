@@ -110,7 +110,6 @@ interface Expected {
   /** Meal GI inclusive range, when a case pins the value tighter than its band. */
   gi?: [number, number];
   glBand?: Band[];
-  glBasis?: 'meal' | 'portion';
   /** Nutri-Score grade range, best → worst. */
   nutri: [(typeof GRADES)[number], (typeof GRADES)[number]];
   /** Inflammation band range, most anti → most pro; null = no inflammation block expected. */
@@ -158,9 +157,9 @@ const CASES: GoldenCase[] = [
       ing(F.honey, 250, '250 g honey'),
       ing(F.lemonJuice, 20, 'juice of 1 lemon'),
     ],
-    options: { servings: 12, course: 'Condiment' },
+    options: { servings: 12 },
     expected: {
-      kcal: [65, 90], giBand: ['medium'], glBand: ['medium', 'high'], glBasis: 'portion',
+      kcal: [65, 90], giBand: ['medium'], glBand: ['medium', 'high'],
       nutri: ['C', 'E'], inflammation: ['neutral', 'mildly-pro-inflammatory'], balance: [1, 2],
     },
   },
@@ -169,20 +168,21 @@ const CASES: GoldenCase[] = [
     // strongest pro signal, graded below the protective nutrients), poor beverage grade.
     name: 'honey-sweetened lemonade (drink)',
     ingredients: [water(1000), ing(F.lemonJuice, 100, '100 ml lemon juice'), ing(F.honey, 120, '120 g honey')],
-    options: { servings: 4, course: 'Drink', nutriCategory: 'beverage' },
+    options: { servings: 4, nutriCategory: 'beverage' },
     expected: {
-      kcal: [80, 115], giBand: ['medium'], glBand: ['medium', 'high'], glBasis: 'portion',
+      kcal: [80, 115], giBand: ['medium'], glBand: ['medium', 'high'],
       nutri: ['D', 'E'], inflammation: ['mildly-pro-inflammatory', 'pro-inflammatory'], processing: ['minimally-processed'], balance: [1, 2],
     },
   },
   {
     // 30 g butter per serving: saturated fat dominates the energy, but the vegetables keep their
     // protective density → neutral to mildly pro (saturated fat is a modest, mixed-evidence signal).
+    // The potatoes give GL ~12 per serving: medium on the per-serving bands.
     name: 'butter-heavy vegetable stew (main)',
     ingredients: [...STEW_VEG, ing(F.butter, 120, '120 g butter')],
-    options: { servings: 4, course: 'Main Course' },
+    options: { servings: 4 },
     expected: {
-      kcal: [300, 380], giBand: ['low', 'medium'], glBand: ['low'], glBasis: 'meal',
+      kcal: [300, 380], giBand: ['low', 'medium'], glBand: ['medium'],
       nutri: ['B', 'D'], inflammation: ['neutral', 'mildly-pro-inflammatory'], balance: [2, 4],
     },
   },
@@ -192,15 +192,16 @@ const CASES: GoldenCase[] = [
     // the USDA record is generic olive oil, so extra-virgin phenolics are not credited).
     name: 'olive-oil vegetable stew (main)',
     ingredients: [...STEW_VEG, ing(F.oliveOil, 120, '120 g extra virgin olive oil')],
-    options: { servings: 4, course: 'Main Course' },
+    options: { servings: 4 },
     expected: {
-      kcal: [350, 430], giBand: ['low', 'medium'], glBand: ['low'], glBasis: 'meal',
+      kcal: [350, 430], giBand: ['low', 'medium'], glBand: ['medium'],
       nutri: ['A', 'C'], inflammation: ['mildly-anti-inflammatory', 'neutral'], balance: [4, 6],
     },
   },
   {
-    // 100 g dry whole-wheat pasta per plate: ~65 g carb at GI ~50 → medium meal GL; fibre and
-    // olive oil offset refined-starch energy → inflammation near neutral.
+    // 100 g dry whole-wheat pasta per plate: ~65 g carb at GI ~50 → GL ~33, high on the
+    // per-serving bands (a full plate of pasta); fibre and olive oil offset refined-starch
+    // energy → inflammation near neutral.
     name: 'whole-wheat pasta with tomato and parmesan (main)',
     ingredients: [
       ing(F.wwPasta, 400, '400 g whole-wheat pasta', 'boiled'),
@@ -210,9 +211,9 @@ const CASES: GoldenCase[] = [
       ing(F.parmesan, 40, '40 g parmesan'),
       ing(F.salt, 4, 'salt'),
     ],
-    options: { servings: 4, course: 'Main Course' },
+    options: { servings: 4 },
     expected: {
-      kcal: [430, 530], giBand: ['low'], glBand: ['medium'], glBasis: 'meal',
+      kcal: [430, 530], giBand: ['low'], glBand: ['high'],
       nutri: ['A', 'B'], inflammation: ['mildly-anti-inflammatory', 'mildly-pro-inflammatory'], processing: ['minimally-processed'], balance: [4, 6],
     },
   },
@@ -227,19 +228,19 @@ const CASES: GoldenCase[] = [
       ing(F.lemonJuice, 15, '1 tbsp lemon juice'),
       ing(F.salt, 2, 'pinch of salt'),
     ],
-    options: { servings: 2, course: 'Salad' },
+    options: { servings: 2 },
     expected: {
-      kcal: [150, 200], giBand: ['low'], glBand: ['low'], glBasis: 'meal',
+      kcal: [150, 200], giBand: ['low'], glBand: ['low'],
       nutri: ['A', 'A'], inflammation: ['anti-inflammatory', 'mildly-anti-inflammatory'], processing: ['minimally-processed'], balance: [8, 10],
     },
   },
   {
-    // Lentils (GI ~32) carry the carbohydrate → low GI; legume fibre → anti side, grade A.
+    // Lentils (GI 16, Atkinson 2021 boiled-lentil mean) carry the carbohydrate → low GI; legume fibre → anti side, grade A.
     name: 'lentil soup (soup)',
     ingredients: LENTIL_SOUP,
-    options: { servings: 4, course: 'Soup' },
+    options: { servings: 4 },
     expected: {
-      kcal: [310, 390], giBand: ['low'], glBand: ['low'], glBasis: 'meal',
+      kcal: [310, 390], giBand: ['low'], glBand: ['low'],
       nutri: ['A', 'A'], inflammation: ['anti-inflammatory', 'neutral'], processing: ['minimally-processed'], balance: [6, 8],
     },
   },
@@ -249,9 +250,9 @@ const CASES: GoldenCase[] = [
     // and protein pull the meal GI only slightly below that, so it stays high.
     name: 'white-bread toast with cheddar (snack)',
     ingredients: [ing(F.whiteBread, 60, '2 slices white bread, toasted'), ing(F.cheddar, 30, '30 g cheddar')],
-    options: { servings: 1, course: 'Snack' },
+    options: { servings: 1 },
     expected: {
-      kcal: [260, 330], giBand: ['high'], gi: [70, 76], glBand: ['medium', 'high'], glBasis: 'portion',
+      kcal: [260, 330], giBand: ['high'], gi: [70, 76], glBand: ['medium', 'high'],
       nutri: ['C', 'E'], inflammation: ['neutral', 'pro-inflammatory'], processing: ['highly-processed'], balance: [1, 3],
     },
   },
@@ -265,9 +266,9 @@ const CASES: GoldenCase[] = [
       ing(F.strawberries, 200, '200 g strawberries'),
       ing(F.yogurt, 250, '250 g plain yogurt'),
     ],
-    options: { servings: 2, course: 'Drink', nutriCategory: 'beverage' },
+    options: { servings: 2, nutriCategory: 'beverage' },
     expected: {
-      kcal: [190, 240], giBand: ['low'], glBand: ['medium'], glBasis: 'portion',
+      kcal: [190, 240], giBand: ['low'], glBand: ['medium'],
       nutri: ['B', 'D'], inflammation: ['anti-inflammatory', 'neutral'], processing: ['minimally-processed'], balance: [5, 8],
     },
   },
@@ -281,9 +282,9 @@ const CASES: GoldenCase[] = [
       ing(F.vegBroth, 1000, '1 l vegetable broth'),
       ing(F.salt, 15, '1 tbsp salt'),
     ],
-    options: { servings: 4, course: 'Soup' },
+    options: { servings: 4 },
     expected: {
-      kcal: [35, 70], giBand: ['low'], glBand: ['low'], glBasis: 'meal',
+      kcal: [35, 70], giBand: ['low'], glBand: ['low'],
       nutri: ['C', 'E'], inflammation: ['mildly-anti-inflammatory', 'neutral'], balance: [1, 2],
     },
   },
@@ -302,9 +303,9 @@ const CASES: GoldenCase[] = [
       ing(F.pepper, 3, '1 tsp black pepper'),
       ing(F.salt, 5, '1 tsp salt'),
     ],
-    options: { servings: 4, course: 'Main Course' },
+    options: { servings: 4 },
     expected: {
-      kcal: [370, 460], giBand: ['low'], glBand: ['low', 'medium'], glBasis: 'meal',
+      kcal: [370, 460], giBand: ['low'], glBand: ['low', 'medium'],
       nutri: ['A', 'A'], inflammation: ['anti-inflammatory', 'mildly-anti-inflammatory'], processing: ['minimally-processed'], balance: [5, 7],
     },
   },
@@ -313,9 +314,9 @@ const CASES: GoldenCase[] = [
     // sugar only partly; a dessert is one portion, so ~23 g carb reads medium GL.
     name: 'yogurt with honey and walnuts (dessert)',
     ingredients: [ing(F.yogurt, 500, '500 g plain yogurt'), ing(F.honey, 80, '4 tbsp honey'), ing(F.walnuts, 60, '60 g walnuts')],
-    options: { servings: 4, course: 'Dessert' },
+    options: { servings: 4 },
     expected: {
-      kcal: [200, 270], giBand: ['low', 'medium'], glBand: ['medium'], glBasis: 'portion',
+      kcal: [200, 270], giBand: ['low', 'medium'], glBand: ['medium'],
       nutri: ['B', 'D'], inflammation: ['neutral', 'mildly-pro-inflammatory'], processing: ['minimally-processed'], balance: [1, 3],
     },
   },
@@ -323,7 +324,8 @@ const CASES: GoldenCase[] = [
     // Three cheeses + crackers + grapes, scored as cheese (protein kept) and not red meat:
     // sat fat and salt dominate → poor grade; cheese's matrix correction (dairy RCTs read
     // neutral, Moosavian 2020) keeps inflammation neutral to mildly pro; cheese is NOVA 3 (processed, not
-    // ultra-processed), so the board reads moderately processed.
+    // ultra-processed), so the board reads moderately processed. Crackers and grapes give GL ~11,
+    // the bottom of the medium band.
     name: 'cheese board (appetizer)',
     ingredients: [
       ing(F.cheddar, 100, '100 g cheddar'),
@@ -332,14 +334,14 @@ const CASES: GoldenCase[] = [
       ing(F.matzo, 80, '80 g crackers'),
       ing(F.grapes, 200, '200 g grapes'),
     ],
-    options: { servings: 6, course: 'Appetizer', isCheese: true, redMeat: false },
+    options: { servings: 6, isCheese: true, redMeat: false },
     expected: {
-      kcal: [200, 270], giBand: ['low', 'medium'], glBand: ['low'], glBasis: 'portion',
+      kcal: [200, 270], giBand: ['low', 'medium'], glBand: ['low', 'medium'],
       nutri: ['D', 'E'], inflammation: ['neutral', 'mildly-pro-inflammatory'], processing: ['moderately-processed'], balance: [1, 3],
     },
   },
   {
-    // Rolled oats + fruit, ~40 g carb at GI ~55: a breakfast is a meal → medium meal GL.
+    // Rolled oats + fruit, ~40 g carb at GI ~58 → GL ~22, high on the per-serving bands.
     name: 'oat porridge with banana and blueberries (breakfast)',
     ingredients: [
       ing(F.oats, 80, '80 g rolled oats', 'boiled'),
@@ -347,44 +349,26 @@ const CASES: GoldenCase[] = [
       ing(F.bananas, 120, '1 banana'),
       ing(F.blueberries, 80, '80 g blueberries'),
     ],
-    options: { servings: 2, course: 'Breakfast' },
+    options: { servings: 2 },
     expected: {
-      kcal: [200, 260], giBand: ['low', 'medium'], glBand: ['low', 'medium'], glBasis: 'meal',
+      kcal: [200, 260], giBand: ['low', 'medium'], glBand: ['high'],
       nutri: ['A', 'B'], inflammation: ['anti-inflammatory', 'mildly-anti-inflammatory'], processing: ['minimally-processed'], balance: [4, 6],
     },
   },
   {
-    // 50 g dry white rice per serving at GI ~73 → GL ~29: a high-GL portion as a side dish.
+    // 50 g dry long-grain white rice per serving at GI 62 (Atkinson 2021 long-grain mean) → GL ~25:
+    // medium GI, high GL.
     name: 'plain white rice (side dish)',
     ingredients: [ing(F.whiteRice, 200, '200 g long-grain white rice', 'boiled'), ing(F.salt, 2, 'salt'), water(400)],
-    options: { servings: 4, course: 'Side Dish' },
-    expected: {
-      kcal: [160, 200], giBand: ['high'], glBand: ['high'], glBasis: 'portion',
-      nutri: ['A', 'C'], inflammation: ['neutral', 'mildly-pro-inflammatory'], processing: ['minimally-processed'], balance: [1, 3],
-    },
-  },
-  {
-    // The identical rice labelled a main course is banded as a meal → medium, not high.
-    name: 'plain white rice (main course)',
-    ingredients: [ing(F.whiteRice, 200, '200 g long-grain white rice', 'boiled'), ing(F.salt, 2, 'salt'), water(400)],
-    options: { servings: 4, course: 'Mains' },
-    expected: {
-      kcal: [160, 200], giBand: ['high'], glBand: ['medium'], glBasis: 'meal',
-      nutri: ['A', 'C'], inflammation: ['neutral', 'mildly-pro-inflammatory'], processing: ['minimally-processed'], balance: [1, 3],
-    },
-  },
-  {
-    // No course at all falls back to portion bands.
-    name: 'plain white rice (no course)',
-    ingredients: [ing(F.whiteRice, 200, '200 g long-grain white rice', 'boiled')],
     options: { servings: 4 },
     expected: {
-      kcal: [160, 200], giBand: ['high'], glBand: ['high'], glBasis: 'portion',
-      nutri: ['A', 'C'], inflammation: ['neutral', 'mildly-pro-inflammatory'], processing: ['minimally-processed'], balance: [1, 4],
+      kcal: [160, 200], giBand: ['medium'], gi: [60, 64], glBand: ['high'],
+      nutri: ['A', 'C'], inflammation: ['neutral', 'mildly-pro-inflammatory'], processing: ['minimally-processed'], balance: [1, 3],
     },
   },
   {
-    // Wild salmon's omega-3 fat + olive oil → anti side; fish protein lowers the potato GI.
+    // Wild salmon's omega-3 fat + olive oil → anti side. Boiled potato carries its own GI (73,
+    // Atkinson 2021); no protein correction is applied, so the dish GI is high.
     name: 'baked salmon with boiled potatoes (main)',
     ingredients: [
       ing(F.salmon, 600, '600 g salmon fillet', 'baked'),
@@ -393,9 +377,9 @@ const CASES: GoldenCase[] = [
       ing(F.lemonJuice, 20, 'juice of ½ lemon'),
       ing(F.salt, 4, 'salt'),
     ],
-    options: { servings: 4, course: 'Main Course' },
+    options: { servings: 4 },
     expected: {
-      kcal: [370, 470], giBand: ['low', 'medium'], glBand: ['low'], glBasis: 'meal',
+      kcal: [370, 470], giBand: ['high'], gi: [70, 76], glBand: ['high', 'medium'],
       nutri: ['A', 'B'], inflammation: ['anti-inflammatory', 'mildly-anti-inflammatory'], processing: ['minimally-processed'], balance: [5, 7],
     },
   },
@@ -403,9 +387,9 @@ const CASES: GoldenCase[] = [
     // Sugar syrup: pure sucrose (GI 65), 10 g per serving → low GL portion, but grade E and pro.
     name: 'simple sugar syrup (sauce)',
     ingredients: [ing(F.sugar, 200, '200 g sugar'), water(200)],
-    options: { servings: 20, course: 'Sauce' },
+    options: { servings: 20 },
     expected: {
-      kcal: [35, 45], giBand: ['medium'], glBand: ['low'], glBasis: 'portion',
+      kcal: [35, 45], giBand: ['medium'], glBand: ['low'],
       nutri: ['E', 'E'], inflammation: ['mildly-pro-inflammatory', 'pro-inflammatory'], balance: [1, 1],
     },
   },
@@ -413,7 +397,7 @@ const CASES: GoldenCase[] = [
     // Plain water declared as water: Nutri-Score A by rule; no energy → no GI, inflammation or balance.
     name: 'plain water (drink)',
     ingredients: [ing(F.water, 500, '500 ml water')],
-    options: { servings: 2, course: 'Drink', nutriCategory: 'beverage', isWater: true },
+    options: { servings: 2, nutriCategory: 'beverage', isWater: true },
     expected: { kcal: [0, 0], giBand: null, nutri: ['A', 'A'], inflammation: null },
   },
   {
@@ -425,9 +409,9 @@ const CASES: GoldenCase[] = [
       ing(F.oliveOil, 15, '1 tbsp olive oil'),
       ing(F.salt, 2, 'salt'),
     ],
-    options: { servings: 2, course: 'Breakfast' },
+    options: { servings: 2 },
     expected: {
-      kcal: [260, 340], giBand: ['low'], glBand: ['low'], glBasis: 'meal',
+      kcal: [260, 340], giBand: ['low'], glBand: ['low'],
       nutri: ['A', 'C'], inflammation: ['anti-inflammatory', 'neutral'], processing: ['minimally-processed'], balance: [6, 8],
     },
   },
@@ -435,9 +419,9 @@ const CASES: GoldenCase[] = [
     // A handful of almonds on the fats/oils/nuts/seeds sub-algorithm: MUFA-rich → grade A, anti side.
     name: 'almonds (snack, nuts category)',
     ingredients: [ing(F.almonds, 30, '30 g almonds')],
-    options: { servings: 1, course: 'Snack', nutriCategory: 'fat-oil-nut-seed' },
+    options: { servings: 1, nutriCategory: 'fat-oil-nut-seed' },
     expected: {
-      kcal: [160, 190], giBand: ['low'], glBand: ['low'], glBasis: 'portion',
+      kcal: [160, 190], giBand: ['low'], glBand: ['low'],
       nutri: ['A', 'B'], inflammation: ['anti-inflammatory', 'mildly-anti-inflammatory'], processing: ['minimally-processed'], balance: [6, 8],
     },
   },
@@ -460,7 +444,6 @@ describe('golden reference recipes score within their hand-checked ranges', () =
         expect(e.giBand, `GI ${scores.glycemic?.gi}`).toContain(scores.glycemic?.giBand);
         if (e.gi) expect(within(scores.glycemic?.gi, e.gi), `GI ${scores.glycemic?.gi} ∉ [${e.gi}]`).toBe(true);
         if (e.glBand) expect(e.glBand, `GL ${scores.glycemic?.gl}`).toContain(scores.glycemic?.glBand);
-        if (e.glBasis) expect(scores.glycemic?.glBasis).toBe(e.glBasis);
       }
 
       const g = indexIn(GRADES, scores.nutriScore?.grade as (typeof GRADES)[number]);
@@ -484,8 +467,8 @@ describe('golden reference recipes score within their hand-checked ranges', () =
 describe('golden reference pairs', () => {
   it('water and ice lines change nothing (excluded water, unmatched ice)', () => {
     // Excluded cooking water and an unmatched "ice" line carry no nutrients into any score.
-    const base = score(LENTIL_SOUP, { servings: 4, course: 'Soup' });
-    const extra = score([...LENTIL_SOUP, water(500), ing(null, 200, '200 g ice cubes')], { servings: 4, course: 'Soup' });
+    const base = score(LENTIL_SOUP, { servings: 4 });
+    const extra = score([...LENTIL_SOUP, water(500), ing(null, 200, '200 g ice cubes')], { servings: 4 });
     expect(extra.scores).toEqual(base.scores);
     expect(extra.macro.perServing).toEqual(base.macro.perServing);
   });
@@ -497,8 +480,8 @@ describe('golden reference pairs', () => {
       ing(F.onions, 150, '1 onion', 'boiled'),
       ing(F.celery, 100, '2 sticks celery', 'boiled'),
     ];
-    const plain = score([...veg, water(1000)], { servings: 4, course: 'Soup' }).scores;
-    const salty = score([...veg, ing(F.vegBroth, 1000, '1 l vegetable broth'), ing(F.salt, 15, '1 tbsp salt')], { servings: 4, course: 'Soup' }).scores;
+    const plain = score([...veg, water(1000)], { servings: 4 }).scores;
+    const salty = score([...veg, ing(F.vegBroth, 1000, '1 l vegetable broth'), ing(F.salt, 15, '1 tbsp salt')], { servings: 4 }).scores;
     expect(salty.nutriScore!.points).toBeGreaterThan(plain.nutriScore!.points);
     expect(GRADES.indexOf(salty.nutriScore!.grade)).toBeGreaterThan(GRADES.indexOf(plain.nutriScore!.grade));
     expect(salty.balance!.score).toBeLessThan(plain.balance!.score);
@@ -509,7 +492,7 @@ describe('golden reference pairs', () => {
     // are NOVA 3 (processed, not ultra-processed), so the canned dish reads moderately processed —
     // one step from the dry dish, never highly processed.
     const extras = [ing(F.oliveOil, 20, '1½ tbsp olive oil'), ing(F.lemonJuice, 20, 'juice of ½ lemon')];
-    const opts = { servings: 4, course: 'Side Dish' };
+    const opts = { servings: 4 };
     const dry = score([ing(F.chickpeasDry, 200, '200 g dried chickpeas', 'boiled'), ...extras], opts);
     const canned = score([ing(F.chickpeasCanned, 480, '2 cans chickpeas, drained and rinsed'), ...extras], opts);
     const kDry = dry.macro.perServing.energyKcal!;
@@ -526,8 +509,8 @@ describe('golden reference pairs', () => {
 
   it('boiling broccoli gains water mass and loses a little vitamin C (slightly lower NRF)', () => {
     // Boiled: yield > 1 (mass up, energy unchanged); vitamin C retention < 1 trims NRF a little.
-    const raw = score([ing(F.broccoli, 400, '400 g broccoli')], { servings: 4, course: 'Side Dish' });
-    const boiled = score([ing(F.broccoli, 400, '400 g broccoli', 'boiled')], { servings: 4, course: 'Side Dish' });
+    const raw = score([ing(F.broccoli, 400, '400 g broccoli')], { servings: 4 });
+    const boiled = score([ing(F.broccoli, 400, '400 g broccoli', 'boiled')], { servings: 4 });
     expect(boiled.macro.totalGrams).toBeGreaterThan(raw.macro.totalGrams);
     expect(boiled.macro.totalGrams).toBeLessThan(raw.macro.totalGrams * 1.3);
     expect(boiled.macro.perServing.energyKcal).toBe(raw.macro.perServing.energyKcal);

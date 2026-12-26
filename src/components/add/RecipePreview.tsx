@@ -13,11 +13,11 @@ import { META_ICONS } from '../../lib/icons';
 import { withBase } from '../../lib/url';
 import ScoreDial from './ScoreDial';
 
-function Medallions({ nutrition, course }: { nutrition: RecipeDraft['nutrition']; course?: string }) {
+function Medallions({ nutrition }: { nutrition: RecipeDraft['nutrition'] }) {
   if (!hasAnyScore(nutrition)) return null;
   return (
     <div className="grid grid-cols-2 sm:grid-cols-5 gap-3">
-      {buildScoreDials(nutrition, course).map((d) => (
+      {buildScoreDials(nutrition).map((d) => (
         <ScoreDial key={d.key} dial={d} />
       ))}
     </div>
@@ -263,7 +263,7 @@ export default function RecipePreview({
 
         {data.nutrition && (
           <section className="mt-8">
-            <Medallions nutrition={data.nutrition} course={data.course} />
+            <Medallions nutrition={data.nutrition} />
           </section>
         )}
       </article>

@@ -109,6 +109,20 @@ describe('tokens', () => {
   });
 });
 
+describe('GI identity review', () => {
+  const ing = line('200 g potatoes', 41, 200, { item: 'potatoes' });
+  const gate = (scoring: Record<string, { giUnreviewed?: boolean; giIdentity?: string; gi?: number }>) =>
+    codes(validateRecipe({ servings: 1, course: 'Main Course', ingredients: [ing] }, foodById, { skip: ['KCAL_PER_SERVING'], foodScoring: scoring }).warnings);
+  it('warns on a carbohydrate food whose GI is an unreviewed suggestion', () => {
+    expect(gate({ 41: { gi: 73, giIdentity: 'potato', giUnreviewed: true } })).toContain('GI_UNREVIEWED');
+  });
+  it('stays quiet for a reviewed identity, a GI 0 food, or when no scoring is passed', () => {
+    expect(gate({ 41: { gi: 73, giIdentity: 'potato' } })).not.toContain('GI_UNREVIEWED');
+    expect(gate({ 41: { gi: 0, giIdentity: 'minor-source', giUnreviewed: true } })).not.toContain('GI_UNREVIEWED');
+    expect(lineIssues(ing).warnings).not.toContain('GI_UNREVIEWED');
+  });
+});
+
 describe('identity + false friends', () => {
   it('flags ice matched to ice-cream cones', () => {
     const r = lineIssues(line('100 g ice', 1, 100, { item: 'ice' }));

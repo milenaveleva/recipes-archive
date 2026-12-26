@@ -24,6 +24,7 @@ ingredients:
     fdcId: 89000153
     matchConfidence: high
     cooking: baked
+    starchForm: biscuit
   - raw: 145 g brown rice flour
     quantity: 145
     unit: g
@@ -32,6 +33,7 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
+    starchForm: biscuit
   - raw: 1 tsp ground cinnamon
     quantity: 1
     unit: tsp
@@ -105,12 +107,11 @@ nutrition:
     sodium_mg: 37
     availableCarb_g: 19.7
   glycemic:
-    gi: 61
-    gl: 12
-    giBand: medium
+    gi: 54
+    gl: 11
+    giBand: low
     glBand: medium
-    glBasis: portion
-    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
     grade: D
@@ -184,7 +185,7 @@ nutrition:
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
-    - Atkinson 2021 GI tables
+    - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Nutrient-Rich Foods Index (NRF9.3)

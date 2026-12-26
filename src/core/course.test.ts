@@ -1,6 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { normalizeCourse, glBasisForCourse, resolveGlBasis } from './course';
-import { DEFAULT_GL_BASIS } from './gi';
+import { normalizeCourse } from './course';
 
 describe('normalizeCourse', () => {
   it('normalises case, whitespace, accents and plurals', () => {
@@ -21,6 +20,8 @@ describe('normalizeCourse', () => {
     expect(normalizeCourse('Beverage')).toBe('drink');
     expect(normalizeCourse('Brunch')).toBe('breakfast');
     expect(normalizeCourse('Dip')).toBe('sauce');
+    expect(normalizeCourse('Bread')).toBe('bread');
+    expect(normalizeCourse('Breads')).toBe('bread');
   });
 
   it('takes the first recognised entry of a list, null for unknown/empty', () => {
@@ -30,20 +31,6 @@ describe('normalizeCourse', () => {
     expect(normalizeCourse('')).toBeNull();
     expect(normalizeCourse(undefined)).toBeNull();
     expect(normalizeCourse(null)).toBeNull();
-  });
-});
-
-describe('glBasisForCourse', () => {
-  it('uses meal bands only for full meals', () => {
-    for (const c of ['Main Course', 'Soup', 'Salad', 'Breakfast', 'mains', 'Entrée']) {
-      expect(glBasisForCourse(c), c).toBe('meal');
-    }
-  });
-
-  it('uses portion bands for every other course and for an unknown one', () => {
-    for (const c of ['Appetizer', 'Starter', 'Side Dish', 'Snack', 'Dessert', 'Drink', 'Sauce', 'Condiment', 'Party food', '', undefined]) {
-      expect(glBasisForCourse(c), String(c)).toBe('portion');
-    }
   });
 });
 
@@ -58,20 +45,5 @@ describe('normalizeCourse synonyms (shared with the validation gate)', () => {
       ['Entrée', 'main'], ['Dinner', 'main'],
     ];
     for (const [text, key] of cases) expect(normalizeCourse(text), text).toBe(key);
-  });
-});
-
-describe('resolveGlBasis', () => {
-  it('keeps a valid stored basis', () => {
-    expect(resolveGlBasis('meal', 'Dessert')).toBe('meal');
-    expect(resolveGlBasis('portion', 'Main Course')).toBe('portion');
-  });
-
-  it('infers a missing basis from the course, else the shared default', () => {
-    expect(resolveGlBasis(undefined, 'Main Course')).toBe('meal');
-    expect(resolveGlBasis(null, 'Snack')).toBe('portion');
-    expect(resolveGlBasis('bogus', 'Soup')).toBe('meal');
-    expect(resolveGlBasis(undefined, undefined)).toBe(DEFAULT_GL_BASIS);
-    expect(resolveGlBasis(undefined, 'Party food')).toBe(DEFAULT_GL_BASIS);
   });
 });

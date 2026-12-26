@@ -3,8 +3,8 @@
  * weight + per-100g nutrients + a GI value and FVL flag for the matched food) it produces the glycemic, Nutri-Score and inflammation
  * block stored in recipe frontmatter and shown by the score medallions.
  *
- * GI/GL is carb-weighted and protein-adjusted, with GL banded on the course's basis
- * (gi.ts, course.ts); Nutri-Score is the general-foods 2023 algorithm computed per 100 g (nutriscore.ts); inflammation scores the dish's
+ * GI/GL is the carb-weighted composite of each food identity's GI, with GL banded per serving
+ * (gi.ts); Nutri-Score is the general-foods 2023 algorithm computed per 100 g (nutriscore.ts); inflammation scores the dish's
  * pooled cooked composition per 100 kcal (fii.ts + inflammation.ts) plus a bounded
  * aromatic adjustment (aromatics.ts). All figures are estimates.
  *
@@ -25,7 +25,6 @@
 import { availableCarbOf, energyKcalOf, KJ_PER_KCAL } from './nutrition';
 import { round } from './num';
 import { computeGlycemics, CARB_EPSILON_G, type Glycemics, type GiCarbSource } from './gi';
-import { glBasisForCourse } from './course';
 import { computeNutriScore, type NutriResult, type NutriCategory } from './nutriscore';
 import { computeInflammation, type Inflammation } from './inflammation';
 import { freeSugarFraction, type FiiItem, type Prep } from './fii';
@@ -40,7 +39,10 @@ import { addMicronutrients, emptyMicronutrientTotals, micronutrientHighlights } 
 const SALT_PER_SODIUM = 2.5;
 
 /** GI source citation for the composite estimate (all GI values cite this). */
-export const GI_SOURCE = 'Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)';
+export const GI_SOURCE = 'Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)';
+
+/** Sorbitol's GI (Livesey 2003), for a polyol-bearing food with no polyol profile. */
+export const POLYOL_DEFAULT_GI = 9;
 
 /**
  * One recipe ingredient resolved for scoring: metric weight, the matched food's
@@ -60,8 +62,12 @@ export interface ScoredIngredient {
   cooking?: string | null;
   /** Published GI of the matched food, or null when unknown. */
   gi?: number | null;
-  /** Whether that GI is a measured table match (giConfidence high|medium), not an estimate. */
+  /** Whether that GI is the food's own measured value (giConfidence measured), not a proxy. */
   giMeasured?: boolean;
+  /** Share of the food's available carbohydrate that is not glycemic (fructans, GOS, organic acids). */
+  giNonGlycemicShare?: number;
+  /** GI of the food's polyols (Livesey 2003); null or absent = sorbitol's. */
+  polyolGi?: number | null;
   /** Whether the matched food is a fruit/vegetable/legume (Nutri-Score FVL). */
   fvl?: boolean;
   /**
@@ -121,8 +127,6 @@ export interface ScoreOptions {
   isCheese?: boolean;
   /** General foods: the dish is red meat (protein points capped at 2, 2023 rule). */
   redMeat?: boolean;
-  /** The recipe's course (free text); picks the GL banding basis (course.ts). */
-  course?: string | null;
 }
 
 /**
@@ -137,30 +141,6 @@ const FIELDS = [
   'sodium', 'vitA', 'vitC', 'vitE', 'calcium', 'iron', 'potassium', 'magnesium',
 ] as const;
 type Field = (typeof FIELDS)[number];
-
-/**
- * Whether a food's protein counts as ADDED protein for the GI mixed-meal correction
- * (gi.ts). It must be protein-dominant (protein ≥ available carb per 100 g) with known
- * carbohydrate data — a food with no carb figure can't be placed and is ignored — and its
- * protein must not already be inside the composite: a food that enters the carb-weighted
- * composite with a MEASURED GI (yogurt, milk) was tested on its own protein, so counting
- * that protein again would double-correct. A food left out of the composite (≤ 0.5 g
- * available carb in the dish, or no GI) or carrying only a nominal/estimated GI (eggs,
- * tofu, cheese — minor carb sources) adds its protein.
- */
-export function isAddedProtein(
-  protein_g: number | null | undefined,
-  availPer100: number | null,
-  availInDish_g: number | null,
-  gi: number | null | undefined,
-  giMeasured: boolean,
-): boolean {
-  if (protein_g == null || !Number.isFinite(protein_g) || protein_g <= 0) return false;
-  if (availPer100 == null || availInDish_g == null) return false;
-  if (protein_g < availPer100) return false;
-  const inComposite = availInDish_g > CARB_EPSILON_G && gi != null && Number.isFinite(gi) && gi >= 0;
-  return !(inComposite && giMeasured);
-}
 
 /** Compute the glycemic, Nutri-Score and inflammation block for a recipe. */
 export function computeScores(
@@ -180,7 +160,6 @@ export function computeScores(
   let fvlGrams = 0;
   const micros = emptyMicronutrientTotals();
   const energyByName = new Map<string, number>(); // dish energy (kcal) per ingredient name
-  let addedProtein = 0; // protein not already inside the GI composite → the mixed-meal correction (isAddedProtein)
 
   for (const ing of ingredients) {
     if (ing.excludeFromNutrition) continue;
@@ -210,10 +189,16 @@ export function computeScores(
 
     const avail = availableCarbOf(n);
     if (avail != null) {
-      carbSources.push({ availableCarb_g: avail * factor, gi: ing.gi ?? null, measured: ing.giMeasured === true });
+      // Fructans, GOS and organic acids that a by-difference table counts as available
+      // carbohydrate raise no blood glucose, so they leave the glycemic carbohydrate.
+      const glycemicShare = 1 - Math.min(1, Math.max(0, ing.giNonGlycemicShare ?? 0));
+      carbSources.push({ availableCarb_g: avail * glycemicShare * factor, gi: ing.gi ?? null, measured: ing.giMeasured === true });
     }
-    if (isAddedProtein(n.protein_g, avail, avail != null ? avail * factor : null, ing.gi, ing.giMeasured === true)) {
-      addedProtein += n.protein_g! * factor;
+    // Polyols are partly absorbed and enter the composite at their own GI (Livesey 2003),
+    // only for a food that has a GI and whose GI was not measured on the food itself: a
+    // tested whole food (prunes, pear) already carries its sorbitol in its measured GI.
+    if (n.polyol_g != null && n.polyol_g > 0 && ing.gi != null && ing.giMeasured !== true) {
+      carbSources.push({ availableCarb_g: n.polyol_g * factor, gi: ing.polyolGi ?? POLYOL_DEFAULT_GI, measured: false });
     }
 
     // A food enters the Nutri-Score basis only with a usable energy value;
@@ -247,10 +232,7 @@ export function computeScores(
 
   const result: ScoreResult = {};
 
-  const glycemic = computeGlycemics(carbSources, servings, {
-    addedProtein_g: addedProtein,
-    glBasis: glBasisForCourse(options.course),
-  });
+  const glycemic = computeGlycemics(carbSources, servings);
   if (glycemic) result.glycemic = { ...glycemic, gi_source: GI_SOURCE };
 
   if (basisGrams > 0) {

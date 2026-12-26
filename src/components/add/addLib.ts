@@ -15,6 +15,11 @@ import {
   type PolyphenolTable,
   fvlFromCategory,
   giFor,
+  nonGlycemicShare,
+  isStarchForm,
+  STARCH_FORMS,
+  type StarchForm,
+  type FoodScoring,
   cookIngredient,
   dataSourcesFor as dataSourcesForShared,
   fodmapFor,
@@ -68,14 +73,6 @@ export function loadFoods(): Promise<void> {
 
 /** Hand-curated, cited scoring metadata per USDA food (GI, FVL). Inflammation is
  *  computed from composition (src/core/fii.ts), not curated here. */
-interface FoodScoring {
-  gi?: number;
-  giSource?: string;
-  giConfidence?: string;
-  /** GI when the food is eaten as shaped, boiled dough (see core/recipeScore.giFor). */
-  giDough?: { gi: number; giSource?: string; giConfidence?: string };
-  fvl?: boolean;
-}
 const FOOD_SCORING = foodScoringData as Record<string, FoodScoring>;
 
 /** Polyphenol subclasses (mg/100g) per fdcId, merged into nutrients for the inflammation score. */
@@ -95,9 +92,10 @@ function scoringFor(fdcId: number | null): FoodScoring | undefined {
   return fdcId != null ? FOOD_SCORING[String(fdcId)] : undefined;
 }
 
-/** Whether the food carries a boiled-dough GI, so the review row offers the "boiled dough" toggle. */
-export function hasDoughGi(fdcId: number | null): boolean {
-  return scoringFor(fdcId)?.giDough != null;
+/** The starch forms (boiled dough, biscuit, mashed) whose own GI the food carries, so the review row offers them. */
+export function starchFormsFor(fdcId: number | null): StarchForm[] {
+  const forms = scoringFor(fdcId)?.giForms ?? {};
+  return STARCH_FORMS.filter((f) => forms[f] != null);
 }
 
 /** One reviewable ingredient line in the wizard. */
@@ -127,8 +125,8 @@ export interface IngredientRow {
   eatenFraction?: number | null;
   /** The fdcId the author picked by hand in the review row (a reviewed match), or null. */
   userPickedFdcId: number | null;
-  /** 'dough': the flour is rolled into homemade pasta or noodles and boiled. */
-  starchForm: 'dough' | null;
+  /** How the starch is eaten: 'dough' (rolled into pasta and boiled), 'biscuit' (baked into a biscuit), 'mashed'. */
+  starchForm: StarchForm | null;
   /**
    * Blended or juiced fruit/vegetable (re-classifies its sugars). A stored value is kept;
    * null lets the draft infer it from the course and method (core/prep.ts).
@@ -308,9 +306,9 @@ export function selectMatch(row: IngredientRow, fdcId: number | null): Partial<I
     grams: initialGrams(estimateMetric(row.parsed), row.parsed, food),
   };
   if (!row.userSetCooking && !row.parsed.isGroupHeader) patch.cooking = suggestCooking(row.raw, food);
-  // The pasta-dough flag belongs to a food with a dough GI; a re-match to one without
-  // hides the toggle, so the hidden flag must not survive into the draft.
-  if (!hasDoughGi(fdcId)) patch.starchForm = null;
+  // A starch form belongs to a food with that form's GI; a re-match to one without hides
+  // the choice, so the hidden form must not survive into the draft.
+  if (row.starchForm && !starchFormsFor(fdcId).includes(row.starchForm)) patch.starchForm = null;
   return patch;
 }
 
@@ -377,7 +375,7 @@ export function validateRows(
       ingredients: draftIngredients(rows),
     },
     FOOD_BY_ID,
-    { precomputed: { resolved, macro } },
+    { precomputed: { resolved, macro }, foodScoring: FOOD_SCORING },
   );
 }
 
@@ -469,8 +467,10 @@ export function rowsToScored(rows: IngredientRow[]): ScoredIngredient[] {
         prep: r.prep,
         cooking: r.cooking,
         nutrients: cooked.nutrients,
-        gi: giFor(s, r.starchForm).gi,
-        giMeasured: giFor(s, r.starchForm).measured,
+        gi: giFor(s, r).gi,
+        giMeasured: giFor(s, r).measured,
+        giNonGlycemicShare: nonGlycemicShare(s, food),
+        polyolGi: s?.polyolGi ?? null,
         fvl: s?.fvl ?? fvlFromCategory(food),
         nova: food?.nova ?? null,
         // Same text the draft stores as `raw` (rowToDraftIngredient), so a rescore of
@@ -703,7 +703,7 @@ export function rowsFromIngredients(ingredients: StoredIngredient[]): Ingredient
       proxyFdcId: ing.proxyOk && ing.fdcId != null ? ing.fdcId : null,
       eatenFraction: typeof ing.eatenFraction === 'number' ? ing.eatenFraction : null,
       userPickedFdcId: null,
-      starchForm: ing.starchForm === 'dough' ? 'dough' : null,
+      starchForm: isStarchForm(ing.starchForm) ? ing.starchForm : null,
       prep: ing.prep === 'blended' || ing.prep === 'juiced' ? ing.prep : null,
       liquid: ing.liquid === 'kept' || ing.liquid === 'drained' ? ing.liquid : null,
     };
@@ -806,7 +806,6 @@ export function buildDraft(
         isWater: form.nutriCategory === 'beverage' && form.isWater,
         isCheese: form.nutriCategory === 'general' && form.isCheese,
         redMeat: form.nutriCategory === 'general' && form.redMeat,
-        course: form.course,
       })
     : {};
   // Assemble the Nutri-Score block with the retained scoring inputs (flags) BEFORE the
@@ -849,7 +848,6 @@ export function buildDraft(
                 gl: scores.glycemic.gl,
                 giBand: scores.glycemic.giBand,
                 glBand: scores.glycemic.glBand,
-                glBasis: scores.glycemic.glBasis,
                 gi_source: scores.glycemic.gi_source,
                 measuredGiPct: scores.glycemic.measuredGiPct,
               }

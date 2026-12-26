@@ -21,7 +21,6 @@ const FODMAP = fodmapData as unknown as FodmapTable;
 
 interface RecipeLike {
   servings?: number | null;
-  course?: string | null;
   ingredients: Record<string, unknown>[];
   nutrition?: { nutriScore?: { category?: string | null; nnsPresent?: boolean; isWater?: boolean; isCheese?: boolean; redMeat?: boolean } | null } | null;
 }
@@ -52,7 +51,6 @@ export function labDataFor(recipe: RecipeLike): LabData | null {
       isWater: ns.isWater,
       isCheese: ns.isCheese,
       redMeat: ns.redMeat,
-      course: recipe.course ?? undefined,
     },
     ingredients: recipe.ingredients,
     foods,

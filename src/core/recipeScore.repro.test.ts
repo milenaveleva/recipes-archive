@@ -65,7 +65,6 @@ describe('recipe nutrition blocks reproduce from the engine', () => {
           isWater: ns.isWater,
           isCheese: ns.isCheese,
           redMeat: ns.redMeat,
-          course: data.course,
         },
         foodById,
         foodScoring,
@@ -88,7 +87,6 @@ describe('recipe nutrition blocks reproduce from the engine', () => {
         expect(scores.glycemic?.gi).toBe(stored.glycemic.gi);
         expect(scores.glycemic?.gl).toBe(stored.glycemic.gl);
         expect(scores.glycemic?.glBand, 'glycemic.glBand').toBe(stored.glycemic.glBand);
-        expect(scores.glycemic?.glBasis, 'glycemic.glBasis').toBe(stored.glycemic.glBasis);
         expect(scores.glycemic?.measuredGiPct).toBe(stored.glycemic.measuredGiPct);
       }
       // Nutri-Score
@@ -129,7 +127,7 @@ describe('recipe nutrition blocks reproduce from the engine', () => {
  * Full-coverage guard: every food in the bundled USDA set must carry a GI in
  * food-scoring.json, so no recipe — present or future — can pull in an ingredient
  * that produces a blank GI/GL dial. `scripts/match-gi.mjs` assigns one to every food
- * (measured match → composition estimate → category median/nominal → 0 for carb-free);
+ * (measured food → related food → subgroup median → GI 0 for minor and low-carb foods);
  * this fails the build if that invariant ever breaks (a new food added without a
  * re-run, or a matcher regression that drops a tier).
  */
@@ -151,7 +149,7 @@ describe('every carb-bearing recipe has a glycemic block', () => {
     it(`${file.split('/').pop()}`, () => {
       const { macro, scores } = scoreRecipe(
         (data.ingredients ?? []).map(storedScoringFields),
-        { servings: data.servings ?? 4, nutriCategory: ns.category ?? 'general', nnsPresent: ns.nnsPresent, isWater: ns.isWater, isCheese: ns.isCheese, redMeat: ns.redMeat, course: data.course },
+        { servings: data.servings ?? 4, nutriCategory: ns.category ?? 'general', nnsPresent: ns.nnsPresent, isWater: ns.isWater, isCheese: ns.isCheese, redMeat: ns.redMeat },
         foodById, foodScoring, polyphenols,
       );
       if ((macro.perServing.availableCarb_g ?? 0) >= MIN_CARB_G) {

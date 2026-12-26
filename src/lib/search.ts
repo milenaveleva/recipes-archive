@@ -12,7 +12,6 @@
  * of any accidental build-time-only dependency in the client bundle.
  */
 import { slugifyTerm, inflammationLabel, glRating, ratingTone } from './recipe';
-import type { GlBasis } from '../core/gi';
 
 /** One recipe, flattened to just what search + facets need. */
 export interface SearchDoc {
@@ -27,7 +26,7 @@ export interface SearchDoc {
   course: string | null;
   difficulty: string | null;
   giBand: string | null;
-  /** GL level judged on the recipe's own basis (glLevelOf), not the raw stored band. */
+  /** GL level from the dial's rating (glLevelOf). */
   glBand: string | null;
   nutriGrade: string | null;
   inflammationBand: string | null;
@@ -82,13 +81,12 @@ export const FUSE_OPTIONS = {
 };
 
 /**
- * Low / medium / high GL for the facet, from the same basis-aware 1–10 rating and tone the
- * GL dial shows (good → low, mid → medium, bad → high). A main course is judged on meal
- * cut-offs and a snack on single-portion ones, so "low" means "low for its course" on
- * every card: the facet groups recipes the way their dials are coloured.
+ * Low / medium / high GL for the facet, from the same 1–10 rating and tone the GL dial
+ * shows (good → low, mid → medium, bad → high), so the facet groups recipes the way their
+ * dials are coloured.
  */
-export function glLevelOf(gl: number | null | undefined, basis: GlBasis): 'low' | 'medium' | 'high' | null {
-  const tone = ratingTone(glRating(gl, basis));
+export function glLevelOf(gl: number | null | undefined): 'low' | 'medium' | 'high' | null {
+  const tone = ratingTone(glRating(gl));
   return tone === 'good' ? 'low' : tone === 'mid' ? 'medium' : tone === 'bad' ? 'high' : null;
 }
 

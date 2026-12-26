@@ -75,6 +75,7 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: baked
+    starchForm: biscuit
   - raw: 40 g quick-cooking rolled oats
     group: Ingredients
     quantity: 40
@@ -84,6 +85,7 @@ ingredients:
     fdcId: 89000153
     matchConfidence: medium
     cooking: baked
+    starchForm: biscuit
   - raw: 30 g Dutch-process cocoa powder
     group: Ingredients
     quantity: 30
@@ -136,13 +138,12 @@ nutrition:
     sodium_mg: 44
     availableCarb_g: 14.8
   glycemic:
-    gi: 61
-    gl: 9
-    giBand: medium
+    gi: 43
+    gl: 6
+    giBand: low
     glBand: low
-    glBasis: portion
-    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
+    measuredGiPct: 98
   nutriScore:
     grade: C
     points: 3
@@ -216,7 +217,7 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
-    - Atkinson 2021 GI tables
+    - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Nutrient-Rich Foods Index (NRF9.3)
