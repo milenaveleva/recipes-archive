@@ -1,8 +1,6 @@
 import type { CollectionEntry } from 'astro:content';
 import { canonicalUnit, classifyUnit } from '../core/units';
 import { inflammationBandOf } from '../core/inflammation';
-import { DEFAULT_GL_BASIS, type GlBasis } from '../core/gi';
-import { resolveGlBasis } from '../core/course';
 import { MINIMAL_GOOD, UPF_HIGH_PCT, UPF_MINIMAL_MAX_PCT } from '../core/processing';
 
 export type Recipe = CollectionEntry<'recipes'>;
@@ -377,32 +375,15 @@ export function giRating(gi?: number | null): number | null {
 }
 
 /**
- * Per-serving glycemic load → 1–10, mapped linearly within the bands of the basis it was
- * scored on (`glBandOf` in core/gi.ts), so the rating agrees with the stored band:
- *  - 'meal' (full-meal courses): low <20 → 1–3, medium 20–39 → 4–6, high ≥40 → 7–10,
- *    reaching 10 at GL 60.
- *  - 'portion' (every other course): low ≤10 → 1–3, medium 11–19 → 4–6, high ≥20 → 7–10,
- *    reaching 10 at GL 30.
- * Without a basis it uses the engine's DEFAULT_GL_BASIS (core/gi.ts).
+ * Per-serving glycemic load → 1–10, mapped linearly within the per-serving bands
+ * (`glBandOf` in core/gi.ts), so the rating agrees with the stored band: low ≤10 → 1–3,
+ * medium 11–19 → 4–6, high ≥20 → 7–10, reaching 10 at GL 30.
  */
-export function glRating(gl?: number | null, basis: GlBasis = DEFAULT_GL_BASIS): number | null {
+export function glRating(gl?: number | null): number | null {
   if (gl == null) return null;
-  if (basis === 'portion') {
-    if (gl <= 10) return clampRating(1 + (gl / 10) * 2);
-    if (gl < 20) return clampRating(4 + ((gl - 10) / 10) * 2);
-    return clampRating(7 + ((gl - 20) / 10) * 3);
-  }
-  if (gl < 20) return clampRating(1 + (gl / 20) * 2);
-  if (gl < 40) return clampRating(4 + ((gl - 20) / 20) * 2);
-  return clampRating(7 + ((gl - 40) / 20) * 3);
-}
-
-/**
- * The GL basis of a stored glycemic block: its own `glBasis` when valid, else the basis the
- * recipe's course implies, else DEFAULT_GL_BASIS (core/course.ts `resolveGlBasis`).
- */
-export function glBasisOf(basis?: string | null, course?: string | null): GlBasis {
-  return resolveGlBasis(basis, course);
+  if (gl <= 10) return clampRating(1 + (gl / 10) * 2);
+  if (gl < 20) return clampRating(4 + ((gl - 10) / 10) * 2);
+  return clampRating(7 + ((gl - 20) / 10) * 3);
 }
 
 /**
@@ -585,13 +566,12 @@ export interface ScoreDial {
 /** Minimal structural shape shared by the collection entry and the authoring draft. */
 type NutritionLike =
   | {
-      perServing?: { availableCarb_g?: number | null } | null;
+      perServing?: { availableCarb_g?: number | null; energyKcal?: number | null } | null;
       glycemic?: {
         gi?: number | null;
         gl?: number | null;
         giBand?: string | null;
         glBand?: string | null;
-        glBasis?: string | null;
         measuredGiPct?: number | null;
       } | null;
       nutriScore?: { grade?: string | null; coverage?: number | null; category?: string | null; withheld?: boolean | null } | null;
@@ -638,10 +618,9 @@ export function giEstimateLabel(gi: number): string {
  * rating/tone/fill/caption logic shared by the Astro detail page, the React edit
  * preview, and the authoring panel (so the three renderers never drift). Every dial is
  * the same shape: `value` is the metric's 1–10 rating, `fill` is `rating / 10`, `tone`
- * is `ratingTone(rating)`, and `caption` is a short native-value line. `course` resolves
- * the GL basis when the stored block carries none (`glBasisOf`).
+ * is `ratingTone(rating)`, and `caption` is a short native-value line.
  */
-export function buildScoreDials(nutrition: NutritionLike, course?: string | null): ScoreDial[] {
+export function buildScoreDials(nutrition: NutritionLike): ScoreDial[] {
   const gly = nutrition?.glycemic ?? undefined;
   const nutri = nutrition?.nutriScore ?? undefined;
   const inflam = nutrition?.inflammation ?? undefined;
@@ -650,10 +629,12 @@ export function buildScoreDials(nutrition: NutritionLike, course?: string | null
   const fm = nutrition?.fodmap ?? undefined;
   const grade = nutri?.grade ?? null;
   const carbs = nutrition?.perServing?.availableCarb_g ?? null;
+  const kcal = nutrition?.perServing?.energyKcal ?? null;
+  // GL per 1,000 kcal: the energy-adjusted load, so a large and a small serving compare fairly.
+  const glPer1000 = gly?.gl != null && kcal != null && kcal >= 50 ? Math.round((gly.gl * 1000) / kcal) : null;
 
   const gi = giRating(gly?.gi);
-  const glBasis = glBasisOf(gly?.glBasis, course);
-  const gl = glRating(gly?.gl, glBasis);
+  const gl = glRating(gly?.gl);
   const nu = nutriRating(grade);
   const ba = balanceRating(bal?.score);
   const inf = inflammationRating(inflam?.score, inflam?.band);
@@ -678,9 +659,9 @@ export function buildScoreDials(nutrition: NutritionLike, course?: string | null
       key: 'gi',
       label: 'Glycemic Index',
       blurb:
-        'Estimated glycemic index of the dish (native 0–100, glucose = 100): its carbohydrates’ published values, carb-weighted, then lowered for the protein eaten alongside, which blunts the glucose rise. Shown as 1 (best) to 10 — lower is better.' +
+        'Estimated glycemic index of the dish (native 0–100, glucose = 100): each food’s published value from the international GI tables, in the form and cooking state it is eaten, weighted by its share of the carbohydrate. Protein and fat eaten alongside can lower the real response, so a rich dish may read high. Shown as 1 (best) to 10 — lower is better.' +
         (measured != null
-          ? ` ${measured}% of the carbohydrate has a measured GI; the rest is estimated from similar foods.`
+          ? ` ${measured}% of the carbohydrate has the food’s own measured GI; the rest takes a closely related tested food or the median of its food group.`
           : ' An estimate.'),
       ...dial(gi, gly?.gi != null ? giEstimateLabel(gly.gi) : undefined),
     },
@@ -690,11 +671,10 @@ export function buildScoreDials(nutrition: NutritionLike, course?: string | null
       blurb:
         'Glycemic load of one serving: the estimated GI × the serving’s available carbohydrate ÷ 100 — the portion’s total blood-glucose impact, not just its speed.' +
         (carbs != null ? ` This serving carries ${Math.round(carbs)} g of available carbohydrate.` : '') +
-        (glBasis === 'meal'
-          ? ' Banded for a whole meal (low under 20, medium 20–39, high 40+), since a main course, soup, salad or breakfast carries several foods’ worth of carbohydrate.'
-          : ' Banded as a single portion (low 10 or less, medium 11–19, high 20+), the classic cut-offs for one food, side, snack, dessert or drink.') +
+        ' Banded on the classic per-serving cut-offs (low 10 or less, medium 11–19, high 20+), a convention drawn for one serving of one food; no meal cut-offs have been validated, so a full main course often reads high.' +
+        (glPer1000 != null ? ` Per 1,000 kcal of this dish the load is ${glPer1000}, which compares dishes of different serving size.` : '') +
         ' Shown as 1 (best) to 10 — lower is better. An estimate.',
-      ...dial(gl, gly?.gl != null ? `${gly.gl} per serving · ${glBasis} bands` : undefined),
+      ...dial(gl, gly?.gl != null ? `${gly.gl} per serving` : undefined),
     },
     {
       key: 'nutri',

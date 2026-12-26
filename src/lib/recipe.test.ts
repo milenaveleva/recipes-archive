@@ -23,7 +23,7 @@ import {
   BALANCE_LOW_DATA_COVERAGE,
 } from './recipe';
 import { balanceBandOf } from '../core/balance';
-import { glBandOf, DEFAULT_GL_BASIS } from '../core/gi';
+import { glBandOf } from '../core/gi';
 import { processingBandFor } from '../core/processing';
 
 describe('formatIngredientAmount (display unit ≠ calc basis)', () => {
@@ -180,38 +180,21 @@ describe('score rating normalization (1–10, 1 = healthiest)', () => {
     expect(giRating(null)).toBeNull();
   });
 
-  it('maps per-serving GL on portion bands: ≤10 / 11–19 / ≥20 → 1–3 / 4–6 / 7–10', () => {
-    expect(glRating(0, 'portion')).toBe(1);
-    expect(glRating(5, 'portion')).toBe(2);
-    expect(glRating(10, 'portion')).toBe(3); // top of the low band → still good
-    expect(glRating(11, 'portion')).toBe(4);
-    expect(glRating(15, 'portion')).toBe(5);
-    expect(glRating(19, 'portion')).toBe(6);
-    expect(glRating(20, 'portion')).toBe(7); // into high → bad
-    expect(glRating(30, 'portion')).toBe(10);
-    expect(glRating(45, 'portion')).toBe(10); // clamped
-    expect(glRating(null, 'portion')).toBeNull();
+  it('maps per-serving GL on the classic bands: ≤10 / 11–19 / ≥20 → 1–3 / 4–6 / 7–10', () => {
+    expect(glRating(0)).toBe(1);
+    expect(glRating(5)).toBe(2);
+    expect(glRating(10)).toBe(3); // top of the low band → still good
+    expect(glRating(11)).toBe(4);
+    expect(glRating(15)).toBe(5);
+    expect(glRating(19)).toBe(6);
+    expect(glRating(20)).toBe(7); // into high → bad
+    expect(glRating(30)).toBe(10);
+    expect(glRating(45)).toBe(10); // clamped
+    expect(glRating(null)).toBeNull();
     for (let g = 0; g <= 40; g++) {
-      expect(ratingTone(glRating(g, 'portion')), `GL ${g}`).toBe(
-        glBandOf(g, 'portion') === 'low' ? 'good' : glBandOf(g, 'portion') === 'medium' ? 'mid' : 'bad',
+      expect(ratingTone(glRating(g)), `GL ${g}`).toBe(
+        glBandOf(g) === 'low' ? 'good' : glBandOf(g) === 'medium' ? 'mid' : 'bad',
       );
-    }
-  });
-
-  it('maps per-serving GL on meal bands: <20 / 20–39 / ≥40 → 1–3 / 4–6 / 7–10', () => {
-    expect(glRating(0, 'meal')).toBe(1);
-    expect(glRating(10, 'meal')).toBe(2);
-    expect(glRating(19, 'meal')).toBe(3); // top of the low band → still good
-    expect(glRating(20, 'meal')).toBe(4);
-    expect(glRating(30, 'meal')).toBe(5);
-    expect(glRating(39, 'meal')).toBe(6);
-    expect(glRating(40, 'meal')).toBe(7); // into high → bad
-    expect(glRating(60, 'meal')).toBe(10);
-    expect(glRating(90, 'meal')).toBe(10); // clamped
-    expect(glRating(null, 'meal')).toBeNull();
-    for (let g = 0; g <= 80; g++) {
-      const tone = ratingTone(glRating(g, 'meal'));
-      expect(tone).toBe(g < 20 ? 'good' : g < 40 ? 'mid' : 'bad');
     }
   });
 
@@ -247,7 +230,7 @@ describe('score rating normalization (1–10, 1 = healthiest)', () => {
 
 describe('buildScoreDials', () => {
   const nutrition = {
-    glycemic: { gi: 64, gl: 19, giBand: 'medium', glBand: 'low', glBasis: 'meal' },
+    glycemic: { gi: 64, gl: 9, giBand: 'medium', glBand: 'low' },
     nutriScore: { grade: 'C' },
     balance: { score: 8, band: 'high' },
     inflammation: { score: -0.8, band: 'mildly-anti-inflammatory' },
@@ -260,7 +243,7 @@ describe('buildScoreDials', () => {
     expect(gi.tone).toBe('mid');
     expect(gi.fill).toBeCloseTo(0.5);
 
-    expect(gl.value).toBe('3'); // GL 19 is a low-GL meal
+    expect(gl.value).toBe('3'); // GL 9 is low
     expect(gl.tone).toBe('good');
 
     expect(nutri.value).toBe('6'); // grade C → 6
@@ -294,8 +277,8 @@ describe('buildScoreDials', () => {
   });
 
   it('rates a partial nutrition block (only glycemic load present)', () => {
-    const [, gl] = buildScoreDials({ glycemic: { gl: 32, glBasis: 'meal' } });
-    expect(gl.value).toBe('5'); // GL 32 on meal bands → 5
+    const [, gl] = buildScoreDials({ glycemic: { gl: 15 } });
+    expect(gl.value).toBe('5'); // GL 15 → 5
     expect(gl.present).toBe(true);
     const [giBlank] = buildScoreDials({ glycemic: { gi: 50, giBand: '' } });
     expect(giBlank.value).toBe('3'); // GI 50 → 3
@@ -335,15 +318,16 @@ describe('buildScoreDials', () => {
   it('captions GI as a rounded estimate and GL with the serving carbs', () => {
     const [gi, gl] = buildScoreDials(
       {
-        perServing: { availableCarb_g: 46.4 },
+        perServing: { availableCarb_g: 46.4, energyKcal: 520 },
         glycemic: { gi: 57, gl: 26, measuredGiPct: 80 },
       },
-      'Main Course',
     );
     expect(gi.caption).toBe('≈ 55, estimated');
-    expect(gi.blurb).toContain('80% of the carbohydrate has a measured GI');
-    expect(gl.caption).toBe('26 per serving · meal bands'); // no stored basis → the course's (main → meal)
-    expect(gl.blurb).toContain('low under 20, medium 20–39, high 40+');
+    expect(gi.blurb).toContain('80% of the carbohydrate has the food’s own measured GI');
+    expect(gl.caption).toBe('26 per serving');
+    expect(gl.blurb).toContain('low 10 or less, medium 11–19, high 20+');
+    expect(gl.blurb).toContain('a convention drawn for one serving of one food; no meal cut-offs have been validated');
+    expect(gl.blurb).toContain('Per 1,000 kcal of this dish the load is 50');
     expect(gl.blurb).toContain('46 g of available carbohydrate');
     expect(giEstimateLabel(58)).toBe('≈ 60, estimated');
     expect(giEstimateLabel(52)).toBe('≈ 50, estimated');
@@ -351,28 +335,11 @@ describe('buildScoreDials', () => {
     expect(glNoCarbs.blurb).not.toContain('available carbohydrate.');
   });
 
-  it('defaults a missing GL basis to the engine default, or infers it from the course', () => {
-    expect(glRating(20)).toBe(glRating(20, DEFAULT_GL_BASIS));
-    const [, none] = buildScoreDials({ glycemic: { gl: 20 } });
-    expect(none.caption).toBe(`20 per serving · ${DEFAULT_GL_BASIS} bands`);
-    const [, main] = buildScoreDials({ glycemic: { gl: 20 } }, 'Main Course');
-    expect(main.caption).toBe('20 per serving · meal bands');
-    const [, snack] = buildScoreDials({ glycemic: { gl: 20 } }, 'Snack');
-    expect(snack.caption).toBe('20 per serving · portion bands');
-    // A stored basis always wins over the course.
-    const [, stored] = buildScoreDials({ glycemic: { gl: 20, glBasis: 'portion' } }, 'Main Course');
-    expect(stored.caption).toBe('20 per serving · portion bands');
-  });
-
-  it('rates and captions GL on the stored basis', () => {
-    const [, portion] = buildScoreDials({ glycemic: { gl: 20, glBasis: 'portion' } });
-    expect(portion.value).toBe('7'); // GL 20 is a high-GL portion
-    expect(portion.tone).toBe('bad');
-    expect(portion.caption).toBe('20 per serving · portion bands');
-    expect(portion.blurb).toContain('low 10 or less, medium 11–19, high 20+');
-    const [, meal] = buildScoreDials({ glycemic: { gl: 20, glBasis: 'meal' } });
-    expect(meal.value).toBe('4'); // GL 20 is a medium-GL meal
-    expect(meal.caption).toBe('20 per serving · meal bands');
+  it('rates every course on the same per-serving bands', () => {
+    const [, gl] = buildScoreDials({ glycemic: { gl: 20 } });
+    expect(gl.value).toBe('7'); // GL 20 is high
+    expect(gl.tone).toBe('bad');
+    expect(gl.caption).toBe('20 per serving');
   });
 
   it('flags a low-data Nutri-Score (coverage < 0.9) in caption and tooltip', () => {

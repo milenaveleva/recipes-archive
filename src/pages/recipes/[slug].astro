@@ -221,7 +221,7 @@ const lab = labDataFor({ ...data, ingredients: data.ingredients as unknown as Re
         {
           hasScores && (
             <section class="mb-10" aria-label="Nutrition scores">
-              <LiveScores nutrition={data.nutrition!} course={data.course} part="dials" client:load />
+              <LiveScores nutrition={data.nutrition!} part="dials" client:load />
             </section>
           )
         }
@@ -260,7 +260,7 @@ const lab = labDataFor({ ...data, ingredients: data.ingredients as unknown as Re
               <h2 id="scores-heading" class="sr-only">
                 Nutrition facts
               </h2>
-              <LiveScores nutrition={data.nutrition!} course={data.course} part="facts" client:load />
+              <LiveScores nutrition={data.nutrition!} part="facts" client:load />
             </div>
           </aside>
         )

@@ -122,18 +122,35 @@ describe('computeScores — mixed-meal GI and NOVA markers', () => {
   const RICE = { energyKcal: 130, protein_g: 2.7, fat_g: 0.3, satFat_g: 0.1, carbs_g: 28.2, fiber_g: 0.4, sugar_g: 0.1, sodium_mg: 1 };
   const CHICKEN = { energyKcal: 165, protein_g: 31, fat_g: 3.6, satFat_g: 1, carbs_g: 0, fiber_g: 0, sugar_g: 0, sodium_mg: 74 };
 
-  it('lowers the composite GI (and GL) for protein added by a protein-dominant food', () => {
+  it('applies no protein correction: chicken beside rice leaves the composite unchanged', () => {
     const riceOnly = computeScores([{ grams: 300, nutrients: RICE, gi: 73 }], 2);
-    expect(riceOnly.glycemic?.gi).toBe(73); // rice's own protein is inside its GI — no correction
+    expect(riceOnly.glycemic?.gi).toBe(73);
     const withChicken = computeScores(
       [{ grams: 300, nutrients: RICE, gi: 73 }, { grams: 300, nutrients: CHICKEN, gi: 0 }],
       2,
     );
-    // 93 g chicken protein / 83.4 g available carb = 1.12 g/g → factor 1 − 0.285·0.87 ≈ 0.75.
-    expect(withChicken.glycemic!.gi).toBeLessThan(riceOnly.glycemic!.gi);
-    expect(withChicken.glycemic!.gi).toBe(55);
-    expect(withChicken.glycemic!.gl).toBeLessThan(riceOnly.glycemic!.gl);
-    expect(withChicken.glycemic!.gi_source).toContain('protein-adjusted');
+    expect(withChicken.glycemic!.gi).toBe(73);
+    expect(withChicken.glycemic!.gl).toBe(riceOnly.glycemic!.gl);
+    expect(withChicken.glycemic!.gi_source).toContain('reviewed food identity');
+  });
+
+  it('takes non-glycemic carbohydrate out and scores polyols at their own GI', () => {
+    const ONION = { energyKcal: 40, protein_g: 1.1, fat_g: 0.1, carbs_g: 9.3, fiber_g: 1.7, sugar_g: 4.2 };
+    const plain = computeScores([{ grams: 100, nutrients: RICE, gi: 73 }, { grams: 200, nutrients: ONION, gi: 32 }], 1);
+    const lessFructan = computeScores([{ grams: 100, nutrients: RICE, gi: 73 }, { grams: 200, nutrients: ONION, gi: 32, giNonGlycemicShare: 0.45 }], 1);
+    expect(lessFructan.glycemic!.gl).toBeLessThan(plain.glycemic!.gl);
+    expect(lessFructan.glycemic!.gi).toBeGreaterThan(plain.glycemic!.gi); // less low-GI onion carbohydrate in the mean
+    const PEAR = { energyKcal: 57, protein_g: 0.4, fat_g: 0.1, carbs_g: 15.2, fiber_g: 3.1, sugar_g: 9.8, polyol_g: 2 };
+    const pear = computeScores([{ grams: 100, nutrients: PEAR, gi: 29, polyolGi: 9 }], 1);
+    // (29 × 10.1 + 9 × 2) / 12.1 = 25.7
+    expect(pear.glycemic!.gi).toBe(26);
+    expect(pear.glycemic!.measuredGiPct).toBe(0);
+    // A GI measured on the whole food already carries its sorbitol: no second polyol source.
+    const testedPear = computeScores([{ grams: 100, nutrients: PEAR, gi: 29, giMeasured: true, polyolGi: 9 }], 1);
+    expect(testedPear.glycemic!.gi).toBe(29);
+    expect(testedPear.glycemic!.measuredGiPct).toBe(100);
+    // A food with no GI gives polyols no source of their own.
+    expect(computeScores([{ grams: 100, nutrients: PEAR, polyolGi: 9 }], 1).glycemic).toBeUndefined();
   });
 
   it('does not add the protein of a food whose measured GI already includes it (yogurt + fruit)', () => {
@@ -149,17 +166,6 @@ describe('computeScores — mixed-meal GI and NOVA markers', () => {
     );
     expect(bowl.glycemic!.gi).toBe(noYogurtProtein.glycemic!.gi);
     expect(bowl.glycemic!.gi).toBe(31); // plain carb-weighted composite (11·7.9 + 40·18.2) / 26.0
-  });
-
-  it('still adds protein from fish, eggs and tofu (outside the composite or nominal GI)', () => {
-    const rice = computeScores([{ grams: 300, nutrients: RICE, gi: 73 }], 2).glycemic!.gi;
-    const FISH = { energyKcal: 208, protein_g: 20.4, fat_g: 13.4, satFat_g: 3, carbs_g: 0, fiber_g: 0, sugar_g: 0, sodium_mg: 59 };
-    const EGG = { energyKcal: 143, protein_g: 12.6, fat_g: 9.5, satFat_g: 3.1, carbs_g: 0.72, fiber_g: 0, sugar_g: 0.37, sodium_mg: 142 };
-    const TOFU = { energyKcal: 144, protein_g: 17.3, fat_g: 8.7, satFat_g: 1.3, carbs_g: 2.78, fiber_g: 2.3, sugar_g: 0.6, sodium_mg: 14 };
-    for (const [name, n, gi] of [['fish', FISH, 0], ['egg', EGG, 15], ['tofu', TOFU, 15]] as const) {
-      const r = computeScores([{ grams: 300, nutrients: RICE, gi: 73 }, { grams: 300, nutrients: n, gi, giMeasured: false }], 2);
-      expect(r.glycemic!.gi, name).toBeLessThan(rice);
-    }
   });
 
   it('ignores the protein of a food with no carbohydrate data', () => {

@@ -4,8 +4,9 @@
  * Each matched food carries per-100g nutrients; a recipe's totals are the
  * mass-weighted sum across nutrition-contributing ingredients, divided by the
  * serving count. Available carbohydrate is total carbohydrate minus dietary
- * fibre (and minus polyols where present) — the "by difference" basis used for
- * glycemic-load work (Wolever 2025; see README ## References). It is floored at
+ * fibre and minus polyols where present (FAO 2003 available carbohydrate by
+ * difference; the GI engine scores polyols as their own source at the Livesey 2003
+ * polyol GIs, see README ## References). It is floored at
  * zero per ingredient, so one over-fibred food match cannot drive another
  * food's carbohydrate negative.
  *
@@ -55,14 +56,13 @@ export interface MacroComputation {
  * Compute per-serving macros from resolved ingredients.
  *
  * @param ingredients each with grams + (optionally) per-100g nutrients
- * @param servings divided into the totals; coerced to a positive integer
+ * @param servings divided into the totals; any positive count (a half serving divides by 0.5); 1 when missing or invalid
  */
 export function computeMacros(
   ingredients: ResolvedIngredient[],
   servings: number,
 ): MacroComputation {
-  const perServings =
-    Number.isFinite(servings) && servings >= 1 ? Math.round(servings) : 1;
+  const perServings = Number.isFinite(servings) && servings > 0 ? servings : 1;
 
   const sums: Partial<Record<SummableNutrient, number>> = {};
   const seen = new Set<SummableNutrient>();
@@ -124,9 +124,10 @@ export function computeMacros(
 }
 
 /**
- * Available ("glycemic") carbohydrate per 100 g: total carbohydrate minus
- * dietary fibre and any polyols, floored at zero (Wolever 2025; see README
- * ## References). Returns null when the food has no carbohydrate datum. Shared
+ * Available carbohydrate per 100 g: total carbohydrate minus dietary fibre and
+ * any polyols, floored at zero (FAO 2003; see README ## References). The GI
+ * engine further takes out the fructans, GOS and organic acids a by-difference
+ * table leaves in (score.ts, `giNonGlycemicShare`). Returns null when the food has no carbohydrate datum. Shared
  * by the macro engine and the glycemic-load engine so the definition is single-
  * sourced.
  */

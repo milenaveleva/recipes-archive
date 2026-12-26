@@ -102,14 +102,6 @@ nutrition:
     sugar_g: 1.1
     sodium_mg: 29
     availableCarb_g: 1.9
-  glycemic:
-    gi: 11
-    gl: 0
-    giBand: low
-    glBand: low
-    glBasis: portion
-    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
   nutriScore:
     grade: B
     points: -7
@@ -186,7 +178,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Taiwan FDA Food Nutrition Database
-    - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Nutrient-Rich Foods Index (NRF9.3)

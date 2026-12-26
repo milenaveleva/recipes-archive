@@ -61,6 +61,7 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: baked
+    starchForm: biscuit
   - raw: 100 g fruit spread, for filling
     group: Main ingredients
     quantity: 100
@@ -84,13 +85,12 @@ nutrition:
     sodium_mg: 26
     availableCarb_g: 13.2
   glycemic:
-    gi: 67
-    gl: 9
-    giBand: medium
+    gi: 41
+    gl: 5
+    giBand: low
     glBand: low
-    glBasis: portion
-    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
+    measuredGiPct: 100
   nutriScore:
     grade: C
     points: 10
@@ -159,7 +159,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
-    - Atkinson 2021 GI tables
+    - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Nutrient-Rich Foods Index (NRF9.3)

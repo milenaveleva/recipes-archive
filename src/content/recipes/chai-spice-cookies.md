@@ -60,6 +60,7 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
+    starchForm: biscuit
   - raw: ⅓ cup oat flour
     quantity: 0.333
     unit: cup
@@ -69,6 +70,7 @@ ingredients:
     fdcId: 89030190
     matchConfidence: high
     cooking: baked
+    starchForm: biscuit
   - raw: 1½ tsp ground cinnamon
     quantity: 1.5
     unit: tsp
@@ -147,13 +149,12 @@ nutrition:
     sodium_mg: 26
     availableCarb_g: 15.4
   glycemic:
-    gi: 60
+    gi: 56
     gl: 9
     giBand: medium
     glBand: low
-    glBasis: portion
-    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
+    measuredGiPct: 95
   nutriScore:
     grade: E
     points: 20
@@ -230,7 +231,7 @@ nutrition:
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
-    - Atkinson 2021 GI tables
+    - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)

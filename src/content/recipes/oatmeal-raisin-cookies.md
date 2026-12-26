@@ -43,6 +43,7 @@ ingredients:
     fdcId: 2346396
     matchConfidence: medium
     cooking: baked
+    starchForm: biscuit
   - raw: 95 g gluten-free oat flour
     quantity: 95
     unit: g
@@ -51,6 +52,7 @@ ingredients:
     fdcId: 169741
     matchConfidence: medium
     cooking: baked
+    starchForm: biscuit
   - raw: 2 tbsp raw honey
     quantity: 2
     unit: tbsp
@@ -135,13 +137,12 @@ nutrition:
     sodium_mg: 45
     availableCarb_g: 17
   glycemic:
-    gi: 58
-    gl: 10
-    giBand: medium
+    gi: 55
+    gl: 9
+    giBand: low
     glBand: low
-    glBasis: portion
-    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
+    measuredGiPct: 99
   nutriScore:
     grade: D
     points: 17
@@ -211,7 +212,7 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
-    - Atkinson 2021 GI tables
+    - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Nutrient-Rich Foods Index (NRF9.3)

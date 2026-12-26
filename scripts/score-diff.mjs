@@ -2,16 +2,13 @@
 /**
  * Score-change report: compares every recipe's stored `nutrition` block in the working
  * tree against the same file at a git ref (default HEAD) and lists how each dial moved —
- * GI and GL (value + band, GL basis), Nutri-Score grade, nutrient balance, inflammation
+ * GI and GL (value + band), Nutri-Score grade, nutrient balance, inflammation
  * (score + band), processing band and kcal per serving — then summarises the band
  * transitions across the archive ("GL low→medium: 23 recipes").
  *
  * Dial ratings (1–10, lower is better) come from the site's own `buildScoreDials`
  * (src/lib/recipe.ts, bundled on demand with esbuild into a temp dir), so a "rating move"
  * here is exactly the move a reader sees on the detail page.
- *
- * A stored block without `glBasis` resolves it the way the site does (`glBasisOf`: the
- * recipe's course, else the engine's DEFAULT_GL_BASIS).
  *
  * Report only: it never writes files. Exit code: 0 when the report was produced, 1 when
  * it could not be (bad arguments, unknown ref, bundling failure).
@@ -128,7 +125,7 @@ async function main({ ref, threshold }) {
 const DIALS = [
   { key: 'kcal', label: 'kcal/serving', bands: () => [] },
   { key: 'gi', label: 'GI', bands: (x, y) => [['GI', x.band, y.band]] },
-  { key: 'gl', label: 'GL', bands: (x, y) => [['GL', x.band, y.band], ['GL basis', x.basis, y.basis]] },
+  { key: 'gl', label: 'GL', bands: (x, y) => [['GL', x.band, y.band]] },
   { key: 'nutri', label: 'Nutri-Score', bands: (x, y) => [['Nutri-Score', x.band, y.band]] },
   { key: 'balance', label: 'Balance', bands: (x, y) => [['Balance', x.band, y.band]] },
   { key: 'inflam', label: 'Inflammation', bands: (x, y) => [['Inflammation', x.band, y.band]] },
@@ -136,19 +133,18 @@ const DIALS = [
 ];
 
 /** One recipe's comparable dial values: display text, band and 1–10 rating per dial. */
-function snapshot({ nutrition: n, course }, { buildScoreDials, glBasisOf }) {
+function snapshot({ nutrition: n }, { buildScoreDials }) {
   const rating = Object.fromEntries(
-    buildScoreDials(n, course).map((d) => [d.key, d.present ? Number(d.value) : null]),
+    buildScoreDials(n).map((d) => [d.key, d.present ? Number(d.value) : null]),
   );
   const gly = n.glycemic ?? {};
   const fmt = (v) => (v == null ? '—' : String(v));
-  const glBasis = gly.gl != null ? glBasisOf(gly.glBasis, course) : undefined;
   return {
     kcal: { text: fmt(n.perServing?.energyKcal) },
     gi: { text: `${fmt(gly.gi)} (${fmt(gly.giBand)})`, band: gly.giBand, rating: rating.gi },
     gl: {
-      text: `${fmt(gly.gl)} (${fmt(gly.glBand)}${glBasis ? `, ${glBasis}` : ''})`,
-      band: gly.glBand, basis: glBasis, rating: rating.gl,
+      text: `${fmt(gly.gl)} (${fmt(gly.glBand)})`,
+      band: gly.glBand, rating: rating.gl,
     },
     nutri: { text: fmt(n.nutriScore?.grade), band: n.nutriScore?.grade, rating: rating.nutri },
     balance: { text: `${fmt(n.balance?.score)} (${fmt(n.balance?.band)})`, band: n.balance?.band, rating: rating.balance },
@@ -160,13 +156,13 @@ function snapshot({ nutrition: n, course }, { buildScoreDials, glBasisOf }) {
   };
 }
 
-/** The frontmatter fields the report reads: the nutrition block and the course. */
+/** The frontmatter field the report reads: the nutrition block. */
 function frontmatterOf(text) {
   if (text == null) return null;
   const fm = /^---\n([\s\S]*?)\n---/.exec(text);
   if (!fm) return null;
   const data = parseYaml(fm[1]) ?? {};
-  return { nutrition: data.nutrition ?? null, course: data.course ?? null };
+  return { nutrition: data.nutrition ?? null };
 }
 
 function printTable(header, rows) {

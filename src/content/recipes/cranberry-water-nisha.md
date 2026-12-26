@@ -48,12 +48,11 @@ nutrition:
     sodium_mg: 5
     availableCarb_g: 3.6
   glycemic:
-    gi: 58
+    gi: 47
     gl: 2
-    giBand: medium
+    giBand: low
     glBand: low
-    glBasis: portion
-    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 0
   nutriScore:
     grade: B
@@ -111,7 +110,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - Livsmedelsverket Swedish food composition database
-    - Atkinson 2021 GI tables
+    - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Nutrient-Rich Foods Index (NRF9.3)

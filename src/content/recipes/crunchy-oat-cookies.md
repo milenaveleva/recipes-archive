@@ -23,6 +23,7 @@ ingredients:
     fdcId: 89000153
     matchConfidence: high
     cooking: baked
+    starchForm: biscuit
   - raw: 40 g hazelnuts
     quantity: 40
     unit: g
@@ -87,12 +88,11 @@ nutrition:
     sodium_mg: 1
     availableCarb_g: 16.5
   glycemic:
-    gi: 57
-    gl: 9
-    giBand: medium
+    gi: 51
+    gl: 8
+    giBand: low
     glBand: low
-    glBasis: portion
-    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 80
   nutriScore:
     grade: D
@@ -164,7 +164,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
-    - Atkinson 2021 GI tables
+    - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Nutrient-Rich Foods Index (NRF9.3)

@@ -61,6 +61,7 @@ ingredients:
     fdcId: 169741
     matchConfidence: medium
     cooking: baked
+    starchForm: biscuit
   - raw: ½ cup chickpea flour, plus more as needed
     quantity: 0.5
     unit: cup
@@ -94,13 +95,12 @@ nutrition:
     sodium_mg: 15
     availableCarb_g: 11.1
   glycemic:
-    gi: 53
+    gi: 55
     gl: 6
     giBand: low
     glBand: low
-    glBasis: portion
-    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
+    measuredGiPct: 88
   nutriScore:
     grade: D
     points: 15
@@ -168,7 +168,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
-    - Atkinson 2021 GI tables
+    - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Nutrient-Rich Foods Index (NRF9.3)

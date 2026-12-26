@@ -109,14 +109,6 @@ nutrition:
     sugar_g: 0.2
     sodium_mg: 3
     availableCarb_g: 2.5
-  glycemic:
-    gi: 52
-    gl: 1
-    giBand: low
-    glBand: low
-    glBasis: portion
-    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
   nutriScore:
     grade: A
     points: -6
@@ -187,7 +179,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)

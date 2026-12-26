@@ -1,7 +1,9 @@
 /**
- * Route a food-composition record to the Atkinson 2021 GI reference category it is
- * matched within (scripts/match-gi.mjs scopes every token match to one category, since
- * cross-category matches such as "rice vinegar" ↔ "rice" are the main source of nonsense).
+ * Route a food-composition record to the Atkinson GI reference category its suggested
+ * matches are drawn from (scripts/lib/gi-suggest.mjs scopes every token match to one
+ * category, since cross-category matches such as "rice vinegar" ↔ "rice" are the main
+ * source of nonsense). The suggestions only help a reviewer pick a food's identity in
+ * src/data/gi-food-identity.json; they never set a GI.
  *
  * Two USDA categories span several reference categories, so their foods are routed by
  * name first: "Cereal Grains and Pasta" holds both grains and pasta (PASTA_RE → PASTA AND
@@ -19,6 +21,17 @@ export const COOKIE_RE = /\b(cookies?|biscuits?|wafers?)\b/i;
 export const BREAD_RE = /\b(breads?|bagels?|rolls?|buns?|pita|naan|chapati|roti|paratha|tortillas?|taco shells?|tostada|baguette|focaccia|croutons?|english muffins?)\b/i;
 /** USDA names the American quick bread "Biscuits, <variety>". */
 export const US_BISCUIT_RE = /^biscuits?\s*,/i;
+
+/**
+ * Foods whose source category is wider than one reference category, routed by name:
+ * jams and fruit spreads sit with fruit products, chocolate and cocoa with confectionery,
+ * nut and seed butters with nuts.
+ */
+const NAME_ROUTES = [
+  [/\b(jams?|preserves|marmalade|fruit (spread|butter)s?)\b/i, 'FRUIT AND FRUIT PRODUCTS'],
+  [/\b(chocolate|cocoa|cacao)\b/i, 'SNACK FOODS AND CONFECTIONERY'],
+  [/\b(peanut|almond|cashew|hazelnut|sunflower seed|sesame) butter\b|\btahini\b/i, 'NUTS'],
+];
 
 /** Source categories holding baked goods, routed by food name (bakedCategoryFor). */
 const BAKED_CATEGORY_RE = /baked|bakery|bread|cracker|cookie|biscuit/i;
@@ -51,6 +64,8 @@ function bakedCategoryFor(desc) {
 export function refCategoryFor(food) {
   const cat = food.category ?? '';
   const desc = food.description ?? '';
+  const routed = NAME_ROUTES.find(([re]) => re.test(desc));
+  if (routed) return routed[1];
   if (/cereal grain|pasta/i.test(cat) && PASTA_RE.test(desc)) return 'PASTA AND NOODLES';
   if (BAKED_CATEGORY_RE.test(cat)) return bakedCategoryFor(desc);
   return CAT_MAP.find(([re]) => re.test(cat))?.[1] ?? null;

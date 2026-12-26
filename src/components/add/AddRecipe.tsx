@@ -35,7 +35,7 @@ import {
   splitMethodBody,
   selectedConfidence,
   selectMatch,
-  hasDoughGi,
+  starchFormsFor,
   type FormState,
   type IngredientRow,
   type StoredRecipe,
@@ -57,6 +57,13 @@ import { buildScoreDials, hasAnyScore } from '../../lib/recipe';
 import ScoreDial from './ScoreDial';
 
 /** (recipe slug, issue code) pairs whose gate errors are allowed (src/data/validation-allowlist.json). */
+/** Review-row wording of each starch form. */
+const STARCH_FORM_LABEL: Record<NonNullable<IngredientRow['starchForm']>, string> = {
+  dough: 'boiled pasta dough',
+  biscuit: 'baked biscuit',
+  mashed: 'mashed',
+};
+
 const ALLOWED = new Set((allowlistData as { slug: string; code: string }[]).map((a) => `${a.slug}|${a.code}`));
 
 const PROXY = (import.meta.env.PUBLIC_IMPORT_PROXY as string | undefined)?.trim();
@@ -624,7 +631,7 @@ export default function AddRecipe() {
       </Card>
 
       <MacroPanel macro={macro} servings={form.servings} />
-      <ScorePanel nutrition={draft.nutrition} course={draft.course} />
+      <ScorePanel nutrition={draft.nutrition} />
 
       <div className="grid gap-3">
         {authState === 'error' && <Alert tone="bad">{authMsg}</Alert>}
@@ -732,17 +739,22 @@ function IngredientRowEditor({
           />
           exclude
         </label>
-        {hasDoughGi(row.selectedFdcId) && (
+        {starchFormsFor(row.selectedFdcId).length > 0 && (
           <label
             className="flex items-center gap-1.5 text-xs text-ink-soft whitespace-nowrap"
-            title="Rolled into homemade pasta or noodles and boiled: GI from boiled pasta instead of bread (gnocchi stay unticked)"
+            title="How the starch is eaten, when that changes its GI: rolled into pasta and boiled, baked into a biscuit, or mashed"
           >
-            <input
-              type="checkbox"
-              checked={row.starchForm === 'dough'}
-              onChange={(e) => onPatch({ starchForm: e.target.checked ? 'dough' : null })}
-            />
-            pasta dough
+            eaten as
+            <select
+              className="rounded border border-line bg-paper px-1 py-0.5"
+              value={row.starchForm ?? ''}
+              onChange={(e) => onPatch({ starchForm: (e.target.value || null) as IngredientRow['starchForm'] })}
+            >
+              <option value="">as cooked</option>
+              {starchFormsFor(row.selectedFdcId).map((f) => (
+                <option key={f} value={f}>{STARCH_FORM_LABEL[f]}</option>
+              ))}
+            </select>
           </label>
         )}
       </div>
@@ -787,13 +799,13 @@ function MacroPanel({ macro, servings }: { macro: ReturnType<typeof computeNutri
   );
 }
 
-function ScorePanel({ nutrition, course }: { nutrition: RecipeDraft['nutrition']; course?: string }) {
+function ScorePanel({ nutrition }: { nutrition: RecipeDraft['nutrition'] }) {
   if (!hasAnyScore(nutrition)) return null;
   return (
     <Card>
       <h2 className="font-display text-xl text-ink">Scores</h2>
       <div className="mt-3 grid grid-cols-2 sm:grid-cols-5 gap-3">
-        {buildScoreDials(nutrition, course).map((d) => (
+        {buildScoreDials(nutrition).map((d) => (
           <ScoreDial key={d.key} dial={d} />
         ))}
       </div>

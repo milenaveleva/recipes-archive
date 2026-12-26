@@ -236,7 +236,7 @@ describe('buildDraft → markdown', () => {
     const macro = computeNutrition(rows, form.servings);
     const draft = buildDraft(form, rows, macro, '2026-06-19');
 
-    expect(draft.nutrition?.glycemic?.gi).toBe(32); // only lentils carry a GI → single-food composite
+    expect(draft.nutrition?.glycemic?.gi).toBe(16); // only lentils carry a GI: Atkinson 2021 boiled-lentil mean
     expect(draft.nutrition?.glycemic?.giBand).toBe('low');
     expect(draft.nutrition?.nutriScore?.grade).toMatch(/^[A-E]$/);
     expect(typeof draft.nutrition?.nutriScore?.points).toBe('number');
