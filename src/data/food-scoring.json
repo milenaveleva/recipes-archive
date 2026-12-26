@@ -633,7 +633,7 @@
   "170175": { "gi": 22, "giSource": "Atkinson NUTS category median", "giConfidence": "predicted" },
   "170176": { "gi": 22, "giSource": "Atkinson NUTS category median", "giConfidence": "predicted" },
   "170177": { "gi": 22, "giSource": "Atkinson NUTS category median", "giConfidence": "predicted" },
-  "170179": { "gi": 24, "giSource": "Atkinson 2021 (Mixed nuts, roasted and salted)", "giConfidence": "high" },
+  "170179": { "gi": 15, "giSource": "non-starchy / minor carb source (nominal)", "giConfidence": "low" },
   "170182": { "gi": 15, "giSource": "non-starchy / minor carb source (nominal)", "giConfidence": "low" },
   "170183": { "gi": 15, "giSource": "non-starchy / minor carb source (nominal)", "giConfidence": "low" },
   "170184": { "gi": 42, "giSource": "predicted (sugar + NUTS starch proxy)", "giConfidence": "predicted" },
