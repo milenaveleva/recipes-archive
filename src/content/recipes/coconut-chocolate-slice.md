@@ -222,7 +222,7 @@ nutrition:
     load: 3.234
     estimatedShare: 0.035
     ratios:
-      oligos: 1.003
+      oligos: 1
       fructose: 3.149
       polyols: 0.085
       lactose: 0.857
