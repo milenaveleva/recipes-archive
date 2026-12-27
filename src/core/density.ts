@@ -16,6 +16,9 @@ interface DensityEntry extends FoodDensity {
   forms?: Record<string, { gPerMl: number; source: string }>;
 }
 
+/** Form words that name a step that may follow the measuring. */
+const POST_MEASURE = new Set(['sifted']);
+
 const TABLE = densityData as unknown as Record<string, DensityEntry | string>;
 
 /**
@@ -27,8 +30,12 @@ export function densityFor(fdcId: number | null | undefined, text = ''): FoodDen
   const e = TABLE[String(fdcId)];
   if (!e || typeof e !== 'object') return null;
   const t = text.toLowerCase();
+  // A step done after measuring ("2 cups icing sugar, sifted") does not change the cup: a
+  // post-measure word counts only before the line's first comma ("2 cups sifted icing sugar").
+  const head = t.split(',')[0];
   for (const [word, f] of Object.entries(e.forms ?? {})) {
-    if (new RegExp(`\\b${word}\\b`).test(t)) return { gPerMl: f.gPerMl, confidence: e.confidence, source: f.source };
+    const where = POST_MEASURE.has(word) ? head : t;
+    if (new RegExp(`\\b${word}\\b`).test(where)) return { gPerMl: f.gPerMl, confidence: e.confidence, source: f.source };
   }
   return { gPerMl: e.gPerMl, confidence: e.confidence, source: e.source };
 }

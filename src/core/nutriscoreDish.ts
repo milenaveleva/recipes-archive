@@ -145,7 +145,7 @@ export function bakingYieldFor(course: string | null | undefined, title: string 
 /** A title that names a cold emulsified sauce (FAQ V11: not in the fats category). */
 const COLD_EMULSION_TITLE = /\b(vinaigrettes?|dressings?|mayo|mayonnaise|aioli|aïoli|allioli|remoulade|rémoulade)\b/i;
 /** A frozen dessert made mostly of cream is an ice cream, a general food, not a cream. */
-const FROZEN_DESSERT = /\b(ice[- ]cream|gelato|semifreddo|sorbet|frozen yog(?:h)?urt|nice cream|popsicles?|ice lollies|ice pops?)\b/i;
+const FROZEN_DESSERT = /\b(ice[- ]cream|gelato|semifreddo|sorbet|granita|kulfi|parfait|frozen|iced dessert|frozen yog(?:h)?urt|nice cream|popsicles?|ice lollies|ice pops?|lollies)\b/i;
 /** An acid or emulsifying line that makes an uncooked oil mixture a vinaigrette. */
 const EMULSION_ACID = /\b(vinegar|lemon juice|lime juice|juice of|juiced|mustard)\b/i;
 
@@ -157,7 +157,14 @@ const EMULSION_ACID = /\b(vinegar|lemon juice|lime juice|juice of|juiced|mustard
 export function isColdEmulsifiedSauce(lines: NutriLine[], title?: string | null): boolean {
   if (title && COLD_EMULSION_TITLE.test(title)) return true;
   const eaten = lines.filter((l) => !l.excludeFromNutrition && (l.grams ?? 0) > 0);
-  return eaten.every((l) => l.cooking == null || l.cooking === 'raw') && eaten.some((l) => l.raw != null && EMULSION_ACID.test(l.raw));
+  // Only a liquid oil makes a vinaigrette: butter, margarine or cream with a squeeze of lemon
+  // stays a fat (a compound butter, a lemon cream).
+  const fatGrams = (pred: (rule: string) => boolean) => eaten.reduce((g, l) => g + (l.nutri?.class === 'oil' && pred(l.nutri.rule ?? '') ? l.grams ?? 0 : 0), 0);
+  const solidOrCream = (r: string) => r === 'fat' || r === 'cream';
+  const liquidOil = fatGrams((r) => !solidOrCream(r));
+  const otherFat = fatGrams(solidOrCream);
+  return liquidOil > 0 && liquidOil >= otherFat
+    && eaten.every((l) => l.cooking == null || l.cooking === 'raw') && eaten.some((l) => l.raw != null && EMULSION_ACID.test(l.raw));
 }
 
 /** EU Annex XIV energy (kJ) per 100 g of a composition, or null without energy data. */

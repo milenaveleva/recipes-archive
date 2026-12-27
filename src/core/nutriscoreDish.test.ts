@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { parse as parseYaml } from 'yaml';
-import { bakingYieldFor, dishNutriScore, euEnergyKj, SIMMER_LOSS, BAKING_YIELD, type NutriLine, type NutriFood } from './nutriscoreDish';
+import { bakingYieldFor, dishNutriScore, euEnergyKj, isColdEmulsifiedSauce, SIMMER_LOSS, BAKING_YIELD, type NutriLine, type NutriFood } from './nutriscoreDish';
 import { computeNutriScore, fvlShare } from './nutriscore';
 import { computeScores } from './score';
 import type { NutrientVector } from './types';
@@ -247,5 +247,18 @@ describe('missing values', () => {
     expect(r.nutriScore?.withheld).toBe(true);
     expect(r.nutriScore?.grade).toBeUndefined();
     expect(r.nutriScore?.coverage).toBe(0.2);
+  });
+});
+
+describe('isColdEmulsifiedSauce', () => {
+  const line = (raw: string, grams: number, nutri?: NutriFood): NutriLine => ({ raw, grams, nutri } as NutriLine);
+  it('reads an uncooked oil with vinegar as a vinaigrette', () => {
+    expect(isColdEmulsifiedSauce([line('120 ml olive oil', 108, { class: 'oil', rule: 'oil:fvl-source' }), line('2 tbsp red wine vinegar', 30)])).toBe(true);
+  });
+  it('keeps a compound butter with lemon juice a fat', () => {
+    expect(isColdEmulsifiedSauce([line('200 g butter, softened', 200, { class: 'oil', rule: 'fat' }), line('1 tbsp lemon juice', 15)])).toBe(false);
+  });
+  it('keeps a lemon cream a fat', () => {
+    expect(isColdEmulsifiedSauce([line('250 ml whipping cream', 250, { class: 'oil', rule: 'cream' }), line('1 tbsp lemon juice', 15)])).toBe(false);
   });
 });

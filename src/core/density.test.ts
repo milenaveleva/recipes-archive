@@ -49,3 +49,12 @@ describe('density table', () => {
     expect(densityFor(null)).toBeNull();
   });
 });
+
+describe('post-measure form words', () => {
+  it('weighs icing sugar sifted after measuring at the unsifted cup', () => {
+    expect(densityFor(83170062, '2 cups icing sugar, sifted')?.gPerMl).toBeCloseTo(0.5072, 4);
+  });
+  it('weighs a cup of sifted icing sugar at the sifted density', () => {
+    expect(densityFor(83170062, '2 cups sifted icing sugar')?.gPerMl).toBeCloseTo(0.4227, 4);
+  });
+});

@@ -81,6 +81,9 @@ const NOT_MEAT = w('stock|stocks|broth|bouillon|extract|cubes?|casserole|pasta|s
 const OIL_WORD = /\boils?\b/i;
 const IN_OIL = /\b(in|packed in|canned in|with|preserved in) (?:\w+ )?oils?\b|\boil[- ]roasted\b|\boil[- ]?cured\b|\bwith oil\b|\boil blanched off\b|\bw\/ ?(?:\w+ )?oils?\b/i;
 const OIL_FVL = /\b(olive|avocado|soy(?:bean)?)\b/i;
+// Foods named after an oil or a fat that are not one: made without oil, or a composite whose
+// name only mentions butter or oil (butter beans, bread-and-butter pickles, butter pastry).
+const NOT_A_FAT = /\b(without|no) (?:added )?oil\b|\boil[- ]?less\b|\boil noodles?\b|\bbutter ?beans?\b|\bbread[- ]and[- ]butter\b|\bbutter(?:nut| lettuce|milk|scotch|head)\b|\b(?:butter|oil)\b.*\b(pastry|biscuits?|cookies?|cake|croissants?|chicken|sauce|pickles?|crackers?|bread|popcorn|noodles?|rolls?)\b|\b(pastry|biscuits?|cookies?|cake|croissants?|chicken|pickles?|crackers?|bread|popcorn|noodles?|rolls?)\b.*\b(?:butter|oil)\b/i;
 const FAT_SOLID = w('butter|ghee|margarine|shortening|lard|tallow|suet|dripping|vegetable fat spread|fat spread|cocoa butter|butter oil|clarified butter');
 const NUT_BUTTER = w('peanut butter|almond butter|cashew butter|nut butter|seed butter|sunflower(?: seed)? butter|apple butter|pumpkin butter|fruit butter|shea butter|sesame butter|tahini|hazelnut butter|pistachio butter|walnut butter|macadamia butter|pecan butter|coconut butter|butterhead|butternut|butter beans?|butterbur|buttermilk|butterscotch|buttercup');
 const CREAM_FAT = /^(cream|creme fraiche|crème fraîche|sour cream|soured cream|smetana|schmand|clotted cream|double cream|single cream|whipping cream|heavy cream|light cream|half and half)\b|\b(cream, (?:fluid|heavy|light|whipping|sour|half)|whipped cream|cooking cream|sour cream|creme fraiche|soured cream)\b|^soy "cream"|\bplant[- ]based cream|\b(oat|soy|coconut|almond|rice) (?:based )?(?:cooking )?cream\b(?! cheese)/i;
@@ -176,12 +179,12 @@ export function classify(f) {
 
   // Oils and fats sold as such.
   const nutButter = NUT_BUTTER.test(d);
-  if (OIL_WORD.test(d) && !IN_OIL.test(d) && !/\b(oil[- ]free|tuna|sardines?|anchov|fish, |dressing|mayonnaise|spread, |pesto|sauce)\b/i.test(d)) {
+  if (OIL_WORD.test(d) && !IN_OIL.test(d) && !NOT_A_FAT.test(d) && !/\b(oil[- ]free|tuna|sardines?|anchov|fish, |dressing|mayonnaise|spread, |pesto|sauce)\b/i.test(d)) {
     const e = { class: 'oil', group: 'fats and oils', rule: 'oil' };
     if (OIL_FVL.test(d) && !/\b(pomace|blend|mixed|mix|combined|average|and|spray|lecithin)\b|,.*,.*\boil\b/i.test(d)) { e.oilFvl = 1; e.rule = 'oil:fvl-source'; }
     return e;
   }
-  if (FAT_SOLID.test(d) && !nutButter) return { class: 'oil', group: 'fats and oils', rule: 'fat' };
+  if (FAT_SOLID.test(d) && !nutButter && !NOT_A_FAT.test(d)) return { class: 'oil', group: 'fats and oils', rule: 'fat' };
   if (CREAM_FAT.test(d) && !NOT_CREAM.test(d)) return { class: 'oil', group: 'fats and oils (cream, cooking cream)', rule: 'cream' };
 
   // Nuts and seeds (incl. coconut); chestnuts, nut milks and composite products excluded.
