@@ -134,4 +134,11 @@ describe('computeDietaryAge (a dish)', () => {
     // Measured or not, the oil reads the same.
     expect(computeDietaryAge([food(90, 0.9), oil()])).toEqual(oiled);
   });
+
+  it('reports the share of the CML that rests on estimated values', () => {
+    const est = { ...food(100, 0.3), cmlEstimated: true };
+    expect(computeDietaryAge([food(100, 0.1), est])!.estimatedShare).toBe(0.75);
+    expect(computeDietaryAge([food(100, 0.1)])!.estimatedShare).toBe(0);
+    expect(computeDietaryAge([{ ...food(100, 0), cmlEstimated: true }])!.estimatedShare).toBe(0);
+  });
 });

@@ -578,7 +578,7 @@ type NutritionLike =
       nutriScore?: { grade?: string | null; coverage?: number | null; category?: string | null; withheld?: boolean | null } | null;
       inflammation?: { score?: number | null; band?: string | null } | null;
       balance?: { score?: number | null; band?: string | null; coverage?: number | null; underReported?: string[] | null } | null;
-      dietaryAge?: { rating?: number | null; band?: string | null; cmlPer100kcal?: number | null; coverage?: number | null } | null;
+      dietaryAge?: { rating?: number | null; band?: string | null; cmlPer100kcal?: number | null; coverage?: number | null; estimatedShare?: number | null } | null;
       fodmap?: {
         rating?: number | null;
         load?: number | null;
@@ -751,11 +751,11 @@ export function buildScoreDials(nutrition: NutritionLike): ScoreDial[] {
       key: 'age',
       label: 'AGEs',
       blurb:
-        'Dietary advanced glycation end-products (AGEs), the browning by-products of cooking and processing: the dish’s protein-bound CML per 100 kcal, from laboratory measurements of each food in the way it is cooked (Zhang 2024), pooled over the ingredients that were measured. The bands are fixed by a feeding trial’s two diets, never by other recipes: a dish at the low-AGE diet’s level reads 4 and at the high-AGE diet’s level 7 (Linkens 2022), with equal steps between and beyond. That trial and the other trials found no effect of dietary AGEs on inflammation markers, so this shows how much of them a dish carries, not a proven health effect. Only some foods have been measured, so a dish gets a reading only when they supply at least half of its calories, not counting pure oil and sugar, which hold none.' +
-        (age?.cmlPer100kcal != null ? ` This dish: ${age.cmlPer100kcal} mg CML per 100 kcal` + (age.coverage != null ? `, from the ${Math.round(age.coverage * 100)}% of its calories (oil and sugar aside) that were measured.` : '.') : '') +
-        (age?.rating == null ? ' This dish has no reading: under half of its calories (oil and sugar aside) come from foods that were measured.' : '') +
+        'Dietary advanced glycation end-products (AGEs), the browning by-products of cooking and processing: the dish’s protein-bound CML per 100 kcal, from laboratory measurements of foods in the way they are cooked (Scheijen 2016 and other published analyses), pooled over the ingredients that have a value. The bands are fixed by a feeding trial’s two diets, never by other recipes: a dish at the low-AGE diet’s level reads 4 and at the high-AGE diet’s level 7 (Linkens 2022), with equal steps between and beyond. That trial and the other trials found no effect of dietary AGEs on inflammation markers, so this shows how much of them a dish carries, not a proven health effect. Foods nobody has measured take a value estimated from similar ones, or none when nothing similar was measured, and a dish gets a reading only when foods with a value supply at least half of its calories, not counting pure oil and sugar, which hold none. “(estimated)” under the dial means at least half of the figure rests on estimated values. Laboratories differ two- to threefold on the same food, so read it as a rough guide.' +
+        (age?.cmlPer100kcal != null ? ` This dish: ${age.cmlPer100kcal} mg CML per 100 kcal` + (age.coverage != null ? `, from the ${Math.round(age.coverage * 100)}% of its calories (oil and sugar aside) that have a value.` : '.') : '') +
+        (age?.rating == null ? ' This dish has no reading: under half of its calories (oil and sugar aside) come from foods with a value.' : '') +
         ' Shown as 1 (fewest) to 10 — lower is better. An estimate, not a clinical measure.',
-      ...dial(age?.rating ?? null, age?.band ? `${age.band[0].toUpperCase()}${age.band.slice(1)} AGEs` : undefined),
+      ...dial(age?.rating ?? null, age?.band ? `${age.band[0].toUpperCase()}${age.band.slice(1)} AGEs${(age.estimatedShare ?? 0) >= 0.5 ? ' (estimated)' : ''}` : undefined),
     },
     {
       key: 'fodmap',

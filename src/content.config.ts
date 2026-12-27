@@ -201,15 +201,16 @@ const nutrition = z.object({
     })
     .optional(),
   /** Dietary AGEs (src/core/ageDial.ts): protein-bound CML per 100 kcal over the ingredients whose
-   *  food and cooking state were measured, its 1–10 rating (1 = fewest) and band from the Linkens
-   *  2022 diet arms, and the share of the dish's energy carrying a measured value. Absent when no
-   *  ingredient was measured. */
+   *  food and cooking state have a value, its 1–10 rating (1 = fewest) and band from the Linkens
+   *  2022 diet arms, and the share of the dish's energy carrying a value, and the part of the CML that
+   *  rests on estimated values. Absent when under half of that energy has one. */
   dietaryAge: z
     .object({
       rating: z.number().int().min(1).max(10),
       band: z.enum(['low', 'moderate', 'high']),
       cmlPer100kcal: z.number().min(0),
       coverage: z.number().min(0).max(1),
+      estimatedShare: z.number().min(0).max(1),
       method: z.string().optional(),
     })
     .optional(),

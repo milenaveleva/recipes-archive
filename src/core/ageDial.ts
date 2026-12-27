@@ -1,15 +1,19 @@
 /**
  * Dietary advanced glycation end-products (AGEs, browning by-products) of a dish: its
  * protein-bound Nε-(carboxymethyl)lysine (CML) per 100 kcal of the pooled, cooked composition,
- * read over the ingredients whose food and cooking state Zhang 2024 measured (dietaryAge.ts sets
+ * read over the ingredients whose food and cooking state have a value (dietaryAge.ts sets
  * each line's CML on its cooked nutrient vector; fii.ts `pooledField` pools it exactly as the
- * inflammation score pools its parameters). An ingredient without a measured value is unknown,
+ * inflammation score pools its parameters). An ingredient without a value is unknown,
  * never zero: it neither dilutes nor raises the density, and the energy share that does report
  * is kept as the dial's coverage. Pure fat and pure sugar hold no protein, so they carry no
  * protein-bound CML: their energy counts in the dish's density but never as measured coverage, so
  * a dish cannot look measured because of its oil. The unmeasured protein-bearing foods are taken at
  * the density of the measured ones. Below `minCoverage` the dish has no AGE value: the unmeasured
  * foods could carry most of its CML, and missing data must never read as a good score.
+ *
+ * The food values sit on the scale of the Maastricht laboratory, whose table the trial's intakes
+ * were computed with, so values and bands compare like with like. `estimatedShare` is the part of
+ * the dish's CML that rests on values estimated from similar foods.
  *
  * The 1–10 rating (1 = fewest AGEs) is fixed by the two diet arms of Linkens 2022 alone
  * (src/data/age-dial-parameters.json), never by the archive's recipes or foods: the low-AGE
@@ -50,13 +54,18 @@ export interface DietaryAgeResult {
   band: AgeBand;
   /** Pooled CML (mg per 100 kcal) over the ingredients that report it, rounded to 0.001. */
   cmlPer100kcal: number;
-  /** Measured share of the energy of the dish's protein-bearing foods (0..1). */
+  /** Share of the energy of the dish's protein-bearing foods that has a value (0..1). */
   coverage: number;
+  /** Share of the dish's CML resting on estimated values (0..1). */
+  estimatedShare: number;
   method: typeof AGE_METHOD;
 }
 
 /** What the stored block's figure is. */
-export const AGE_METHOD = 'protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)';
+export const AGE_METHOD = 'protein-bound CML per 100 kcal (Scheijen 2016 scale; Linkens 2022 arms)';
+
+/** A cooked ingredient, with whether its CML value is an estimate. */
+export type AgeItem = FiiItem & { cmlEstimated?: boolean };
 
 /** An arm's CML density, mg per 100 kcal. */
 const densityOf = (arm: AgeArm): number => (arm.cmlMgPerDay * 100) / arm.kcalPerDay;
@@ -102,9 +111,9 @@ const energyOf = (items: FiiItem[]): number => items.reduce((s, i) => s + (i.gra
 
 /**
  * The dish's dietary-AGE dial from its cooked ingredients (the inflammation score's items), or
- * null when foods with a measured CML supply less than `minCoverage` of the energy of its protein-bearing foods.
+ * null when foods with a CML value supply less than `minCoverage` of the energy of its protein-bearing foods.
  */
-export function computeDietaryAge(items: FiiItem[], params: AgeDialParameters = AGE_PARAMS): DietaryAgeResult | null {
+export function computeDietaryAge(items: AgeItem[], params: AgeDialParameters = AGE_PARAMS): DietaryAgeResult | null {
   const bearing = items.filter((i) => !isProteinFree(i));
   const r = pooledField(bearing, params.field);
   if (!r || !Number.isFinite(r.density)) return null;
@@ -114,5 +123,8 @@ export function computeDietaryAge(items: FiiItem[], params: AgeDialParameters = 
   const total = energyOf(items);
   const cmlPer100kcal = round(total > 0 ? r.density * (energyOf(bearing) / total) : r.density, 3);
   const rating = ageRatingOf(cmlPer100kcal, params === AGE_PARAMS ? AGE_BREAKPOINTS : ageBreakpoints(params));
-  return { rating, band: ageBandOf(rating, params), cmlPer100kcal, coverage, method: AGE_METHOD };
+  const cmlOf = (list: AgeItem[]) => list.reduce((s, i) => s + (i.grams * ((i.nutrients as Record<string, number | undefined> | null)?.[params.field] ?? 0)) / 100, 0);
+  const cml = cmlOf(bearing);
+  const estimatedShare = cml > 0 ? round(cmlOf(bearing.filter((i) => i.cmlEstimated)) / cml, 2) : 0;
+  return { rating, band: ageBandOf(rating, params), cmlPer100kcal, coverage, estimatedShare, method: AGE_METHOD };
 }

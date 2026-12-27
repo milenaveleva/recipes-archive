@@ -29,7 +29,6 @@ import {
 import { PARAMS, type Prep } from '../../core/fii';
 import { linePrep, recipePrep, takesPrep } from '../../core/prep';
 import { suggestCooking, isCookingMethod, type CookingMethod } from '../../core/cooking';
-import { withDietaryAge } from '../../core/dietaryAge';
 import { validateRecipe, type ValidationResult } from '../../core/validate';
 import { normalizeRecipe, methodIssues, type NormalizableLine } from '../../core/houseRules';
 import type { NutriCategory } from '../../core/nutriscore';
@@ -525,7 +524,7 @@ export function rowsToScored(rows: IngredientRow[]): ScoredIngredient[] {
         fdcId: r.selectedFdcId,
         prep: r.prep,
         cooking: r.cooking,
-        nutrients: r.excludeFromNutrition ? cooked.nutrients : withDietaryAge(cooked.nutrients, r.selectedFdcId, r.cooking, r.prep),
+        nutrients: cooked.nutrients,
         gi: giFor(s, r).gi,
         giMeasured: giFor(s, r).measured,
         giNonGlycemicShare: nonGlycemicShare(s, food),
@@ -924,6 +923,7 @@ export function buildDraft(
                 band: scores.dietaryAge.band,
                 cmlPer100kcal: scores.dietaryAge.cmlPer100kcal,
                 coverage: scores.dietaryAge.coverage,
+                estimatedShare: scores.dietaryAge.estimatedShare,
                 method: scores.dietaryAge.method,
               }
             : undefined,

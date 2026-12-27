@@ -26,6 +26,7 @@ import { computeInflammation, type Inflammation } from './inflammation';
 import { freeSugarFraction, type FiiItem, type Prep } from './fii';
 import { aromaticAdjustment } from './aromatics';
 import { computeDietaryAge, type DietaryAgeResult } from './ageDial';
+import { bakeKindOf, withDietaryAge } from './dietaryAge';
 import { BALANCE_LOW_DATA_COVERAGE, computeBalance, type BalanceResult } from './balance';
 import { computeProcessing, promoteNova, type ProcessingItem, type ProcessingResult, type NovaGroup } from './processing';
 import type { NutrientVector } from './types';
@@ -165,7 +166,7 @@ export function computeScores(
   options: ScoreOptions = {},
 ): ScoreResult {
   const carbSources: GiCarbSource[] = [];
-  const inflammationItems: FiiItem[] = [];
+  const inflammationItems: (FiiItem & { cooking?: string | null })[] = [];
   const processingItems: ProcessingItem[] = [];
 
   // Per-nutrient sums, the mass of foods that reported each (so a missing field is
@@ -197,8 +198,7 @@ export function computeScores(
     if (!weighed) continue;
     // Inflammation: the dish's pooled cooked composition, read per 100 kcal (fii.ts) — the
     // per-kcal basis cancels the cooking water, so only retention losses move it.
-    if (ing.nutrients) inflammationItems.push({ grams, nutrients: ing.nutrients, fdcId: ing.fdcId, prep: ing.prep });
-
+    if (ing.nutrients) inflammationItems.push({ grams, nutrients: ing.nutrients, fdcId: ing.fdcId, prep: ing.prep, cooking: ing.cooking });
 
     const n = ing.nutrients;
     if (!n) continue;
@@ -333,7 +333,7 @@ export function computeScores(
   );
   const inflammation = computeInflammation(inflammationItems, aromatic);
   if (inflammation) result.inflammation = inflammation;
-  const dietaryAge = computeDietaryAge(inflammationItems);
+  const dietaryAge = computeDietaryAge(withDietaryAge(inflammationItems, bakeKindOf(options.course, options.title)));
   if (dietaryAge) result.dietaryAge = dietaryAge;
   const processing = computeProcessing(processingItems);
   if (processing) result.processing = processing;

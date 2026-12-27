@@ -89,6 +89,7 @@ export interface DraftNutrition {
     band: 'low' | 'moderate' | 'high';
     cmlPer100kcal: number;
     coverage: number;
+    estimatedShare: number;
     method?: string;
   };
   balance?: {

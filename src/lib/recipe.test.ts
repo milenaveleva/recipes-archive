@@ -528,6 +528,8 @@ describe('dietary-AGE dial', () => {
     expect(d.present).toBe(true);
     expect(d.tone).toBe('mid');
     expect(d.caption).toBe('Moderate AGEs');
+    expect(ageDial({ rating: 5, band: 'moderate', cmlPer100kcal: 0.214, coverage: 0.8, estimatedShare: 0.49 }).caption).toBe('Moderate AGEs');
+    expect(ageDial({ rating: 5, band: 'moderate', cmlPer100kcal: 0.214, coverage: 0.8, estimatedShare: 0.5 }).caption).toBe('Moderate AGEs (estimated)');
     expect(d.blurb).toContain('0.214 mg CML per 100 kcal');
     expect(d.blurb).toContain('no effect of dietary AGEs on inflammation markers');
     expect(d.blurb).toContain('not a clinical measure');

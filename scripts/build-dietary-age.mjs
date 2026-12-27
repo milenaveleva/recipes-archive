@@ -1,108 +1,84 @@
 #!/usr/bin/env node
 /**
- * Build src/data/dietary-age.json: the protein-bound Nε-(carboxymethyl)lysine (CML) of each
- * recipe food in each cooking state Zhang 2024 measured, in mg per 100 g of the food as eaten,
- * which the dietary-AGE dial reads (src/core/ageDial.ts).
+ * Build src/data/dietary-age.json: the protein-bound Nε-(carboxymethyl)lysine (CML) of each food
+ * in each cooking state, in mg per 100 g as eaten, which the dietary-AGE dial reads
+ * (src/core/dietaryAge.ts).
  *
- *   node scripts/build-dietary-age.mjs [--check]
+ *   node scripts/build-dietary-age.mjs [--check] [--list]
  *
- * Inputs (the transcription stays local, git-ignored; the mapping is committed):
- *   - scripts/data-raw/age-zhang/age-zhang-2024.json: Zhang 2024 Supplementary Table 1 transcribed cell
- *     for cell (scripts/build-age-zhang.mjs), mg per kg fresh weight;
- *   - scripts/lib/fii/age-mapping.json: the hand-reviewed food × cooking method → row mapping.
- *
- * Each mapped pair takes the mean CML of its rows ÷ 10 (mg/kg → mg/100 g). The build fails when a
- * mapping names a food the database lacks, a row the table lacks, or a row whose state the
- * method may not read (`stateRules`: raw reads the as-bought or raw row, boiled/steamed/blanched a
- * boiled or steamed row, fried a stir-fried or pan-fried row (a roasted one for nuts and seeds),
- * baked and grilled a roasted row, and `*` only an oil). A pair the mapping does not list has no
- * value (unknown, never zero). `--check` compares the committed file and writes nothing.
+ * Inputs, both committed: scripts/lib/fii/age-values.json (the reviewed values with their sources)
+ * and scripts/lib/fii/age-rules.mjs (which value each food reads in each state). A food or state
+ * with no rule has no value (unknown, never zero). `--check` compares the committed file and
+ * writes nothing; `--list` prints every food with its values for review.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { ageStatesOf, METHODS, RULES } from './lib/fii/age-rules.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = 'src/data/dietary-age.json';
 const log = (...a) => process.stderr.write(a.join(' ') + '\n');
 const read = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
+const r4 = (x) => Math.round(x * 1e4) / 1e4;
 
-log('→ reading the Zhang 2024 transcription, the mapping and the food database…');
-const table = read('scripts/data-raw/age-zhang/age-zhang-2024.json');
-const mapping = read('scripts/lib/fii/age-mapping.json');
-const foods = new Map(read('src/data/usda-foods.json').map((f) => [String(f.fdcId), f]));
-const CML = table.columns.indexOf('CML');
-if (CML !== 0) throw new Error('CML is not the first column of the transcription');
-const rows = new Map(table.foods.map((r) => [r.food, r]));
-const METHODS = ['raw', 'boiled', 'steamed', 'blanched', 'fried', 'baked', 'grilled', 'microwaved'];
-
-/** The cooking state a row names in its parentheses, or 'as bought' when it names none. */
-function stateOf(name) {
-  const p = /\(([^)]*)\)?/.exec(name)?.[1] ?? '';
-  for (const s of ['stir-fried', 'pan-fried', 'deep-fried', 'roasted', 'boiled', 'steamed', 'raw']) if (p.includes(s)) return s;
-  return 'as bought';
-}
-const ALLOWED = {
-  raw: ['as bought', 'raw'],
-  boiled: ['boiled', 'steamed'],
-  steamed: ['steamed', 'boiled'],
-  blanched: ['boiled', 'steamed'],
-  fried: ['stir-fried', 'pan-fried'],
-  baked: ['roasted'],
-  grilled: ['roasted'],
-  microwaved: [],
-};
+log('→ reading the reviewed values and the food database…');
+const { values, bakes } = read('scripts/lib/fii/age-values.json');
+const foods = read('src/data/usda-foods.json');
 
 const errors = [];
+for (const [k, v] of Object.entries(values)) if (!(v.v >= 0) || !['m', 'e'].includes(v.q) || !v.src) errors.push(`value "${k}" needs v, q (m or e) and src`);
+const used = new Set();
 const out = {};
-let pairs = 0;
-for (const [id, entry] of Object.entries(mapping.foods)) {
-  if (!foods.has(id)) errors.push(`${id} (${entry.food}): not in src/data/usda-foods.json`);
-  // The label's first word must appear in the record's own name, so an id cannot point at another food.
-  else if (!foods.get(id).description.toLowerCase().includes(entry.food.toLowerCase().split(/[\s,]+/)[0])) errors.push(`${id}: labelled "${entry.food}" but the record is "${foods.get(id).description}"`);
-  if (!['same', 'variant'].includes(entry.match)) errors.push(`${id}: match must be same or variant`);
-  if (entry.match === 'variant' && !entry.note) errors.push(`${id}: a variant needs a note`);
-  const values = {};
-  for (const [method, names] of Object.entries(entry.rows)) {
-    if (method !== '*' && !METHODS.includes(method)) errors.push(`${id}: unknown method ${method}`);
-    const cml = [];
-    for (const name of names) {
-      const row = rows.get(name);
-      if (!row) { errors.push(`${id} ${method}: no row "${name}"`); continue; }
-      const state = stateOf(name);
-      const ok = method === '*'
-        ? row.category === 'Fats and oils' && /oil/i.test(name)
-        : ALLOWED[method]?.includes(state)
-          || (method === 'fried' && state === 'roasted' && row.category === 'Nuts and seeds')
-          // A record that already is the cooked food ("dry roasted", "boiled, in brine") is eaten as bought in that state.
-          || (method === 'raw' && foods.get(id)?.description.toLowerCase().includes(state));
-      if (!ok) errors.push(`${id} ${method}: row "${name}" (${state}) is not a state this method may read`);
-      cml.push(row.values[CML]);
-    }
-    if (cml.length) {
-      values[method] = Math.round((cml.reduce((s, v) => s + v, 0) / cml.length / 10) * 1e4) / 1e4;
-      pairs += 1;
-    }
+const estimated = {};
+const flours = {};
+for (const f of foods) {
+  const s = ageStatesOf(f);
+  if (!s) continue;
+  const id = String(f.fdcId);
+  if (s.bake) {
+    if (f.n.protein_g == null) { errors.push(`${id} ${f.description}: a flour without protein`); continue; }
+    flours[id] = Object.fromEntries(Object.entries(bakes).map(([k, b]) => [k, r4((b.perProtein * f.n.protein_g) / 100 / 10)]));
+    continue;
   }
-  out[id] = values;
+  out[id] = {};
+  const est = [];
+  for (const m of METHODS) {
+    if (!s[m]) continue;
+    const v = values[s[m]];
+    if (!v) { errors.push(`${id} ${m}: no value "${s[m]}"`); continue; }
+    used.add(s[m]);
+    out[id][m] = r4(v.v / 10);
+    if (v.q === 'e') est.push(m);
+  }
+  // One value for every method is stored once, as `*`.
+  const all = Object.values(out[id]);
+  if (all.length === METHODS.length && all.every((v) => v === all[0])) {
+    if (est.length === METHODS.length || !est.length) { out[id] = { '*': all[0] }; if (est.length) est.splice(0, est.length, '*'); }
+  }
+  if (est.length) estimated[id] = est;
 }
-if (errors.length) {
-  for (const e of errors) log('  ✗ ' + e);
-  process.exit(1);
-}
+for (const k of Object.keys(values)) if (!used.has(k)) errors.push(`value "${k}" is read by no food`);
+if (errors.length) { for (const e of errors) log('  ✗ ' + e); process.exit(1); }
 
-const json = {
-  _doc: 'Generated by scripts/build-dietary-age.mjs from scripts/data-raw/age-zhang/age-zhang-2024.json (Zhang 2024 Supplementary Table 1) and the hand-reviewed scripts/lib/fii/age-mapping.json. Per fdcId, per cooking method (`raw` = as bought; `*` = every method, oils only): protein-bound CML in mg per 100 g of the food as eaten. A food or method not listed has no value (unknown). src/core/dietaryAge.ts merges the value into the cooked nutrient vector as `cml_mg`.',
-  source: 'Zhang 2024, Food Science and Human Wellness 13(4):1917-1928, doi:10.26599/FSHW.2022.9250159 (CC BY-NC-ND 4.0)',
-  foods: out,
-};
-const text = JSON.stringify(json, null, 2).replace(/\{\n\s+("(?:raw|boiled|steamed|blanched|fried|baked|grilled|\*)": [\d.]+(?:,\n\s+"(?:raw|boiled|steamed|blanched|fried|baked|grilled|\*)": [\d.]+)*)\n\s+\}/g, (_, inner) => `{ ${inner.split(/,\n\s+/).join(', ')} }`) + '\n';
-log(`  ${Object.keys(out).length} foods, ${pairs} food × method values`);
-if (process.argv.includes('--check')) {
-  if (readFileSync(join(ROOT, OUT), 'utf8') !== text) {
-    log(`✗ ${OUT} is stale: run node scripts/build-dietary-age.mjs`);
-    process.exit(1);
+const line = (o) => Object.entries(o).map(([k, v]) => `    ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n');
+const text = `{
+  "_doc": ${JSON.stringify('Generated by scripts/build-dietary-age.mjs from scripts/lib/fii/age-values.json and age-rules.mjs. Protein-bound CML in mg per 100 g as eaten, on the scale of the Maastricht laboratory. `foods`: per fdcId and cooking method (`*` = every method). `estimated`: the methods of a food whose value is estimated from similar foods. `flours`: a flour once baked or fried, by what the dish is (bread, cake, cookie), always estimated. A food or method not listed has no value (unknown).')},
+  "foods": {
+${line(out)}
+  },
+  "estimated": {
+${line(estimated)}
+  },
+  "flours": {
+${line(flours)}
   }
+}
+`;
+log(`  ${Object.keys(out).length} foods, ${Object.keys(flours).length} flours, ${RULES.length} rules`);
+if (process.argv.includes('--list')) for (const f of foods) { const s = ageStatesOf(f); if (s) console.log([f.fdcId, f.description, JSON.stringify(s)].join('\t')); }
+if (process.argv.includes('--check')) {
+  if (readFileSync(join(ROOT, OUT), 'utf8') !== text) { log(`✗ ${OUT} is stale: run node scripts/build-dietary-age.mjs`); process.exit(1); }
   log(`✓ ${OUT} is current`);
 } else {
   writeFileSync(join(ROOT, OUT), text);

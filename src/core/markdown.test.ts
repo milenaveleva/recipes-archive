@@ -65,7 +65,7 @@ describe('toRecipeMarkdown', () => {
   });
 
   it('round-trips the dietary-AGE block with its schema fields', () => {
-    const dietaryAge = { rating: 5, band: 'moderate' as const, cmlPer100kcal: 0.214, coverage: 0.62, method: 'protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)' };
+    const dietaryAge = { rating: 5, band: 'moderate' as const, cmlPer100kcal: 0.214, coverage: 0.62, estimatedShare: 0.3, method: 'protein-bound CML per 100 kcal (Scheijen 2016 scale; Linkens 2022 arms)' };
     const fm = frontmatter(toRecipeMarkdown({ ...draft, nutrition: { ...draft.nutrition!, dietaryAge } }));
     expect(fm.nutrition.dietaryAge).toEqual(dietaryAge);
   });

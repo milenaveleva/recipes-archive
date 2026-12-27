@@ -14,8 +14,6 @@ import {
   type FiiItem,
 } from './fii';
 import { computeInflammationDetail } from './inflammation';
-import { cmlFor } from './dietaryAge';
-import ageData from '../data/dietary-age.json';
 import fiiParameters from '../data/fii-parameters.json';
 import classesData from '../data/fii-food-classes.json';
 import { nutrientsFor, bioactiveTable, type PolyphenolTable } from './recipeScore';
@@ -399,16 +397,5 @@ describe('no dietary-AGE or ultra-processing term (AGEs have their own dial)', (
     expect(high.composition).toBe(none.composition);
     expect(Object.keys(high)).not.toContain('ageAdjustment');
     expect(Object.keys(high)).not.toContain('upfAdjustment');
-  });
-  it('reaches the engine through the cooked nutrient vector: measured pairs only, unknown otherwise', () => {
-    const foods = (ageData as unknown as { foods: Record<string, Record<string, number>> }).foods;
-    const egg = byDesc('Egg, whole, raw, fresh').fdcId!;
-    expect(cmlFor(egg, 'fried')).toBe(foods[String(egg)].fried);
-    expect(cmlFor(egg, 'baked')).toBeUndefined();
-    const oil = byDesc('Oil, olive, Extra Virgin').fdcId!;
-    expect(cmlFor(oil, 'fried')).toBe(0);
-    expect(cmlFor(oil, null)).toBe(0);
-    expect(cmlFor(byDesc('Oranges, raw, all commercial varieties').fdcId!, null, 'juiced')).toBeUndefined();
-    expect(cmlFor(null, 'boiled')).toBeUndefined();
   });
 });

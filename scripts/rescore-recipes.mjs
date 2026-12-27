@@ -131,6 +131,7 @@ function serializeNutrition(macro, scores, computedAt, sources, storedFodmap = n
     kv(4, 'band', scores.dietaryAge.band);
     kv(4, 'cmlPer100kcal', scores.dietaryAge.cmlPer100kcal);
     kv(4, 'coverage', scores.dietaryAge.coverage);
+    kv(4, 'estimatedShare', scores.dietaryAge.estimatedShare);
     kv(4, 'method', JSON.stringify(scores.dietaryAge.method));
   }
   if (scores.balance) {

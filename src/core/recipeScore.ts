@@ -24,7 +24,6 @@ import type { NutrientVector, ResolvedIngredient } from './types';
 import { PREPS, type Prep } from './fii';
 import { computeFodmap, fodmapKey, type FodmapLine, type FodmapResult, type FodmapTable } from './fodmap';
 import { juiceIngredient, juicedGrams } from './juice';
-import { withDietaryAge } from './dietaryAge';
 import type { NutriFood, NutriFoodTable } from './nutriscoreDish';
 
 const isPrep = (v: unknown): v is Prep => typeof v === 'string' && (PREPS as readonly string[]).includes(v);
@@ -266,8 +265,7 @@ export function toScored(
     fdcId: ing.fdcId ?? null,
     prep: ing.prep ?? null,
     cooking: ing.cooking ?? null,
-    // The measured CML of the food in its cooking state (dietaryAge.ts), set on the cooked vector.
-    nutrients: ing.excludeFromNutrition ? cooked.nutrients : withDietaryAge(cooked.nutrients, ing.fdcId, ing.cooking, ing.prep),
+    nutrients: cooked.nutrients,
     gi: g.gi,
     giMeasured: g.measured,
     giNonGlycemicShare: nonGlycemicShare(s, food),
@@ -386,7 +384,7 @@ export const INFLAMMATION_CREDIT = 'Inflammatory potential (estimate; pooled com
 /** Credit line for the aromatic adjustment, emitted only when it applies. */
 export const AROMATIC_CREDIT = 'Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)';
 /** Credit line for the dietary-AGE dial, emitted when a line has a measured CML. */
-export const DIETARY_AGE_CREDIT = 'Dietary AGEs (estimate): Zhang 2024 CML database; Linkens 2022 low- and high-AGE diet arms';
+export const DIETARY_AGE_CREDIT = 'Dietary AGEs (estimate): CML values on the Scheijen 2016 scale (Scheijen 2016, Hull 2012 and others); Linkens 2022 low- and high-AGE diet arms';
 
 /** Credit line for the cooking retention + yield tables (cooking.ts). */
 export const FODMAP_CREDIT = 'FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)';
