@@ -50,6 +50,8 @@ const MOIST_BAKE = /\b(cakes?|cheesecakes?|cupcakes?|muffins?|loaf|loaves|breads
 export function bakeKindOf(course?: string | null, title?: string | null): BakeKind {
   const name = (title ?? '').replace(/\bwith\b.*$/i, '');
   const c = normalizeCourse(course);
+  // "Carrot Cake Cookies" are cookies: the plural names the bake, whatever flavours it.
+  if (/\bcookies\b/i.test(name) && !/\bsoft\b/i.test(name)) return 'cookie';
   const soft = MOIST_BAKE.test(name) || (c === 'bread' && /\bbiscuits?\b/i.test(name));
   if (!soft && (BISCUIT_TITLE.test(name) || DRY_BAKE.test(name))) return 'cookie';
   return c === 'dessert' ? 'cake' : 'bread';

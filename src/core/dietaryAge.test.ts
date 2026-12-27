@@ -47,6 +47,8 @@ describe('CML of a food in its cooking state', () => {
       ['Snack', 'Seed Crackers', 'cookie'],
       ['Snack', 'Rosemary Grissini', 'cookie'],
       ['Dessert', 'Gingerbread Cookies', 'cookie'],
+      ['Dessert', 'Carrot Cake Oatmeal Cookies with Cream Cheese Drizzle', 'cookie'],
+      ['Dessert', 'Soft Pumpkin Cookies', 'cake'],
       ['Dessert', 'Mini Gingerbread Muffins', 'cake'],
       ['Dessert', 'Blueberry Buttermilk Cake with Cinnamon Crumble', 'cake'],
       ['Bread', 'Cheddar Scallion Biscuits', 'bread'],
