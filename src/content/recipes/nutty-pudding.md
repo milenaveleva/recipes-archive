@@ -235,24 +235,24 @@ nutrition:
       - "macadamia nut milk"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.394
-    estimatedShare: 0.264
+    load: 3.468
+    estimatedShare: 0.29
     ratios:
-      oligos: 3.394
+      oligos: 3.468
       fructose: 1.788
       polyols: 1.149
       lactose: 0
     perServing:
-      fructan_g: 0.573
+      fructan_g: 0.588
       gos_g: 0.411
       excessFructose_g: 0.268
       lactose_g: 0
       sorbitol_g: 0.23
       mannitol_g: 0.067
-      total_g: 1.549
+      total_g: 1.563
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

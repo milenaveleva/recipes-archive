@@ -53,7 +53,7 @@ import { fileURLToPath } from 'node:url';
 import { speciesOf, FAMILY_FALLBACK, SPECIES } from './lib/fodmap/species.mjs';
 import { compositeOf, INGREDIENTS } from './lib/fodmap/composites.mjs';
 import { freezeCategoryDefaults, categoryDefault, categoryKey, serializeCategoryDefaults } from './lib/fodmap/category.mjs';
-import { median, COOKED_STATES, supersededBy, pooled, borrowQuality, floorHolds, hasDirect, FRACTION } from './lib/fodmap/pool.mjs';
+import { median, COOKED_STATES, supersededBy, ownValue, pooled, borrowQuality, floorHolds, hasDirect, FRACTION } from './lib/fodmap/pool.mjs';
 import { SOURCES } from './lib/tables/contract.mjs';
 
 const HERE = fileURLToPath(new URL('.', import.meta.url));
@@ -118,6 +118,11 @@ if (bundledFile) {
 // --- literature sources → normalised components
 const SRC = `${HERE}lib/fodmap/sources/`;
 const lit = [];
+/** A printed range "[0,1 - 0,27]" as [0.1, 0.27]; null when an end is not a number (nd, tr). */
+const numericRange = (s) => {
+  const m = /^\[\s*(\d+(?:[.,]\d+)?)\s*-\s*(\d+(?:[.,]\d+)?)\s*\]$/.exec(s ?? '');
+  return m ? [m[1], m[2]].map((x) => Number(x.replace(',', '.'))) : null;
+};
 const compiles = {};  // compilation → the source files it draws on
 for (const file of readdirSync(SRC).filter((x) => x.endsWith('.json')).sort()) {
   const src = JSON.parse(readFileSync(SRC + file, 'utf8'));
@@ -135,7 +140,10 @@ for (const file of readdirSync(SRC).filter((x) => x.endsWith('.json')).sort()) {
     if (gos != null) v.gos_g = gos;
     for (const k of ['fructose_g', 'glucose_g', 'lactose_g', 'sorbitol_g', 'mannitol_g']) if (food[k] != null) v[k] = food[k];
     if (!Object.keys(v).length) continue;
-    lit.push({ ref: id, name: food.name, state: food.state ?? 'raw', basis: food.basis ?? 'fresh', moisture: food.moisture_g ?? null, v, sp: speciesOf(food.name, null) });
+    lit.push({ ref: id, name: food.name, state: food.state ?? 'raw', basis: food.basis ?? 'fresh', moisture: food.moisture_g ?? null, v, sp: speciesOf(food.name, null),
+      // Components the source prints as a trace: two sources printing one print the same value.
+      trace: food.fructanTrace || /Fructan "tr"/.test(food.note ?? '') ? ['fructan_g'] : [],
+      range: { fructan_g: numericRange(food.rangeFructan) } });
   }
 }
 for (const [id, primaries] of Object.entries(compiles)) {
@@ -205,10 +213,11 @@ for (const f of merged) {
 // A drink, sauce or snack made from a species says nothing about the plain species.
 const lenders = lit.filter((l) => plain(l) && !SNACK.test(l.name));
 const superseded = supersededBy(lenders, compiles);
+for (const l of lenders) l.own = Object.fromEntries(Object.keys(l.v).map((field) => [field, ownValue(l, field, lenders, compiles)]));
 for (const l of lenders) {
   const w = litWater(l);
   const cooked = COOKED_STATES.has(l.state);
-  for (const [field, v] of Object.entries(l.v)) {
+  for (const [field, v] of Object.entries(l.own)) {
     const e = { dm: v / (100 - w), share: (100 - w) / 100, ref: l.ref, cooked, superseded: superseded(l, field), fraction: FRACTION.test(l.name) };
     if (l.sp) { push(pools.species, l.sp.id, field, e); push(pools.family, l.sp.family, field, e); }
   }

@@ -191,6 +191,9 @@ export function classify(f) {
   if (FAT_SOLID.test(d) && !nutButter && !NOT_A_FAT.test(d)) return { class: 'oil', group: 'fats and oils', rule: 'fat' };
   if (CREAM_FAT.test(d) && !NOT_CREAM.test(d)) return { class: 'oil', group: 'fats and oils (cream, cooking cream)', rule: 'cream' };
 
+  // Chestnut flour is a starchy flour, not a nut product: a dough base like a cereal flour.
+  if (/\bchestnut (?:flour|meal)\b/i.test(d)) return { group: 'chestnut flour (excluded)', rule: 'out:chestnut-flour' };
+
   // Nuts and seeds (incl. coconut); chestnuts, nut milks and composite products excluded.
   const isNutFlour = NUT_FLOUR.test(d);
   if ((NUTS.test(d) || SEEDS.test(d) || nutButter && /\b(peanut|almond|cashew|nut|seed|sunflower|sesame|tahini|hazelnut|pistachio|walnut|macadamia|pecan|coconut)\b/i.test(d) || isNutFlour)
@@ -284,7 +287,7 @@ const OVERRIDES = {};
  */
 const DOUGH_BASE = /\b(flours?|meal|semolina|starch|doughs?|batter|masa|besan|wrappers?)\b/i;
 const NOT_DOUGH_BASE = /\b(oatmeal|meal replacement|bone meal|cooked|porridge|pasta|noodles?|spaghetti|macaroni|lasagn\w*|vermicelli|gnocchi|couscous)\b/i;
-const STARCH_RULES = new Set(['out:cereal', 'out:maize', 'out:tuber', 'nut:flour', 'out:soy-pulse-processed']);
+const STARCH_RULES = new Set(['out:cereal', 'out:maize', 'out:tuber', 'out:chestnut-flour', 'nut:flour', 'out:soy-pulse-processed']);
 const UNBAKED = /\b(raw|uncooked|ready-to-bake|frozen|prepacked|doughs?|wrappers?)\b|^pastry,|^puff pastry,? (?:roll|egg)/i;
 const READY_DOUGH = /\b(doughs?|pastry|filo|phyllo|batter|wrappers?)\b/i;
 export const isDoughBase = (f, e) =>

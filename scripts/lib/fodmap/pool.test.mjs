@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { describe, it, expect } from 'vitest';
-import { pooled, supersededBy, borrowQuality, floorHolds, hasDirect, FRACTION } from './pool.mjs';
+import { pooled, supersededBy, ownValue, borrowQuality, floorHolds, hasDirect, FRACTION } from './pool.mjs';
 import { speciesOf } from './species.mjs';
 
 const at = (rel) => fileURLToPath(new URL(rel, import.meta.url));
@@ -31,6 +31,25 @@ describe('votes of a FODMAP pool', () => {
     expect(superseded(rows[5], 'fructan_g')).toBe(true);
     expect(superseded(rows[6], 'fructan_g')).toBe(false); // a paper the compilation does not draw on
     expect(superseded(rows[0], 'fructan_g')).toBe(false);
+  });
+
+  it('reads a trace printed by both as one value, whatever number stands for it', () => {
+    const sp = { id: 'x' };
+    const rows = [{ ref: 'paper', sp, state: 'raw', v: { fructan_g: 0.133 }, trace: ['fructan_g'] }, { ref: 'comp', sp, state: 'raw', v: { fructan_g: 0 }, trace: ['fructan_g'] }, { ref: 'comp', sp, state: 'raw', v: { fructan_g: 0 }, trace: [] }];
+    const superseded = supersededBy(rows, { comp: ['paper'] });
+    expect(superseded(rows[1], 'fructan_g')).toBe(true);
+    expect(superseded(rows[2], 'fructan_g')).toBe(false);
+  });
+
+  it('lets the midpoint of two studies vote with the study that is not a primary', () => {
+    const sp = { id: 'x' };
+    const paper = { ref: 'paper', sp, state: 'raw', v: { fructan_g: 0.27 } };
+    const row = (v, range, state = 'raw') => ({ ref: 'comp', sp, state, v: { fructan_g: v }, range: { fructan_g: range } });
+    const own = (r) => ownValue(r, 'fructan_g', [paper, r], { comp: ['paper'] });
+    expect(own(row(0.185, [0.1, 0.27]))).toBe(0.1);
+    expect(own(row(0.5, [0.1, 0.27]))).toBe(0.5); // not the midpoint: a median of more studies
+    expect(own(row(0.15, [0.1, 0.2]))).toBe(0.15); // neither end is the primary's
+    expect(own(row(0.185, [0.1, 0.27], 'cooked'))).toBe(0.185);
   });
 
   it('lets cooked values vote beside uncooked ones that are all 0', () => {

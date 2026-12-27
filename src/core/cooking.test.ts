@@ -90,7 +90,13 @@ describe('applyCooking', () => {
     expect(lost(/^Potato(es)?,.*raw/, 'boiled')).toBeCloseTo(0.7, 10);
   });
 
-  it('heats the polyphenols of foods with no factor group (olive oil, cocoa, tofu), and nothing else in them', () => {
+  it('heats the polyphenols of foods with no factor group (olive oil, tofu), and nothing else in them', () => {
+    // "Prepared with calcium sulfate" names the coagulant of a raw tofu, not a cooked record.
+    const tofu = food(172475);
+    expect(isPreparedFood(tofu.description)).toBe(false);
+    expect(applyCooking(100, { ...tofu.n, isoflavones_mg: 20 }, tofu, 'fried').nutrientsTotal.isoflavones_mg).toBeLessThan(20);
+    expect(isPreparedFood('Tofu, fried, prepared with calcium sulfate')).toBe(true);
+    expect(isPreparedFood('Beverages, coffee, brewed, prepared with tap water')).toBe(true);
     const oil = food(92008112);
     const raw = { ...oil.n, tyrosols_mg: 20 };
     for (const m of ['fried', 'baked'] as const) {
@@ -269,6 +275,7 @@ describe('cookingGroupOf', () => {
     expect(g('Tomatoes, red, ripe, raw', 'Vegetables and Vegetable Products')).toBe('tomato');
     expect(g('Pasta, dry, unenriched', 'Cereal Grains and Pasta')).toBe('pasta');
     expect(g('Wheat flour, white, all-purpose', 'Cereal Grains and Pasta')).toBe('flour');
+    expect(g('Wheat flour, type 45 (for pastry)', 'Cereal Grains and Pasta')).toBe('flour');
     expect(g('Rice, white, long-grain, regular, raw', 'Cereal Grains and Pasta')).toBe('grain');
     expect(g('Lentils, raw', 'Legumes and Legume Products')).toBe('legume-dry');
     expect(g('Tofu, raw, firm', 'Legumes and Legume Products')).toBe('none');

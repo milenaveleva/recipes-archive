@@ -131,6 +131,7 @@ function fibertag() {
       Object.assign(food, { name: fix[0], nameOriginal: name, state: fix[1], note: `${prep ? `${prep}. ` : ''}The values are those of ${fix[2]}.` });
     }
     if (itf != null) food.fructan_g = itf;
+    if (/^tr\b/i.test(String(r[12]).trim())) food.fructanTrace = true; // printed "tr", entered as 0
     if (fos != null) food.fos_g = fos;
     if (gos != null) food.gos_g = gos;
     if (r[11]) food.rangeFructan = String(r[11]).trim();

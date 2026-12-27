@@ -157,9 +157,12 @@ const DESSERT_WORD = /\b(desserts?|yog(?:h)?urts?|creams?|custards?|bananas?|che
 const PARFAIT = /\bparfaits?\b/i;
 const FROZEN_CONTEXT = /\b(frozen|iced|glac[eé]e?|semifreddo)(?![a-z])/i;
 
-/** A title naming a frozen dessert. */
+/** What follows these words accompanies the dish or is what it is served on, not the dish. */
+const ACCOMPANIMENT = /\s(?:for|with|on|over)\s.*$/i;
+
+/** A title naming a frozen dessert as the dish itself (not a "topping for ice cream"). */
 export function isFrozenDessertTitle(title: string | null | undefined): boolean {
-  const t = title ?? '';
+  const t = (title ?? '').replace(ACCOMPANIMENT, '');
   if (FROZEN_DESSERT.test(t)) return true;
   if (FROZEN.test(t) && DESSERT_WORD.test(t)) return true;
   return PARFAIT.test(t) && FROZEN_CONTEXT.test(t);
@@ -196,7 +199,7 @@ export function euEnergyKj(n: NutrientVector): number | null {
   return kcal != null ? kcal * KJ_PER_KCAL : null;
 }
 
-const STARCH_BASE = new Set(['out:cereal', 'out:maize', 'out:tuber', 'nut:flour', 'out:soy-pulse-processed']);
+const STARCH_BASE = new Set(['out:cereal', 'out:maize', 'out:tuber', 'out:chestnut-flour', 'nut:flour', 'out:soy-pulse-processed']);
 const isWaterLine = (l: NutriLine) => l.nutri?.class === 'water';
 const PROCESSED_FORM = /\b(powder(?:ed)?|freeze[- ]dried|lyophili[sz]ed|candied|crystalli[sz]ed|glac[eé])\b/i;
 /** A food the table marks as a dough base (flour, meal, starch, ready dough): baked, it loses water. */

@@ -23,16 +23,35 @@ const SAME_VALUE = 0.0101;
  * The compilation rows that carry no independent vote: a literature compilation (a source file
  * that lists the source files it draws on in `compiles`) repeats some rows of its primary papers,
  * so a row whose value equals, within rounding, a primary's value of the same species in the same
- * state (cooked or not) counts once, for the primary. Any other row rests on papers that have no
+ * state (cooked or not), or prints a trace where the primary prints one, counts once, for the
+ * primary. Any other row rests on papers that have no
  * source file of their own and is an independent vote.
- * `rows` are { ref, sp, state, basis, v: { field: value } }; `compiles` maps a compilation's id to
+ * `rows` are { ref, sp, state, basis, v: { field: value }, trace: [field] }; `compiles` maps a compilation's id to
  * its primaries'. Returns a test (row, field) → superseded.
  */
 export function supersededBy(rows, compiles) {
   const cooked = (r) => COOKED_STATES.has(r.state);
+  const same = (p, row, field) => Math.abs(p.v[field] - row.v[field]) <= SAME_VALUE || (!!p.trace?.includes(field) && !!row.trace?.includes(field));
   return (row, field) => !!row.sp && !!compiles[row.ref] && rows.some((p) => compiles[row.ref].includes(p.ref)
     && p.sp?.id === row.sp.id && p.v[field] != null && cooked(p) === cooked(row) && (p.basis ?? 'fresh') === (row.basis ?? 'fresh')
-    && Math.abs(p.v[field] - row.v[field]) <= SAME_VALUE);
+    && same(p, row, field));
+}
+
+/**
+ * The value a compilation row adds of its own. A row that prints the midpoint of a two-value range
+ * ("0.1 - 0.27") is the median of two studies; when one end is a primary's value of the same
+ * species and state, the primary already votes with it, so the row votes with the other end.
+ * `row.range` is { field: [low, high] }, present only where the source prints two numbers.
+ */
+export function ownValue(row, field, rows, compiles) {
+  const v = row.v[field];
+  const range = row.range?.[field];
+  if (!range || !row.sp || !compiles[row.ref] || Math.abs((range[0] + range[1]) / 2 - v) > 1e-6) return v;
+  const isPrimary = (x) => rows.some((p) => compiles[row.ref].includes(p.ref) && p.sp?.id === row.sp.id && p.v[field] != null
+    && COOKED_STATES.has(p.state) === COOKED_STATES.has(row.state) && Math.abs(p.v[field] - x) < 0.005);
+  const [lo, hi] = range;
+  if (isPrimary(lo) === isPrimary(hi)) return v;
+  return isPrimary(lo) ? hi : lo;
 }
 
 /**

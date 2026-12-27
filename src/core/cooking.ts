@@ -97,9 +97,10 @@ export interface CookableFood {
   n?: NutrientVector | null;
 }
 
-// A matched record that is already a cooked or otherwise prepared form.
+// A matched record that is already a cooked or otherwise prepared form. A tofu "prepared with
+// calcium sulfate" or nigari is raw: the words name its coagulant.
 const PREPARED =
-  /\b(cooked|boiled|baked|roasted|dry-roasted|oil-roasted|fried|stir-fried|deep-fried|sauteed|sautéed|steamed|grilled|broiled|toasted|canned|stewed|microwaved|poached|scrambled|omelet|hard-boiled|braised|blanched|heated|prepared)\b/i;
+  /\b(cooked|boiled|baked|roasted|dry-roasted|oil-roasted|fried|stir-fried|deep-fried|sauteed|sautéed|steamed|grilled|broiled|toasted|canned|stewed|microwaved|poached|scrambled|omelet|hard-boiled|braised|blanched|heated|prepared(?! with (?:calcium|nigari)))\b/i;
 
 /** Whether a food record's composition is already as-eaten (cooked/canned/prepared). */
 export function isPreparedFood(description: string): boolean {
@@ -121,7 +122,7 @@ const FLOUR = /\b(flour|meal|bran|germ|starch|cornstarch|semolina|cornmeal|masa|
  * Cereal foods that are ready to eat, or already hold their water: baked, popped or puffed
  * grain, pastry, seitan and set polenta take up no cooking water, so they carry no factors.
  */
-const READY_CEREAL = /\b(pastry|gingersnaps?|cookies?|biscuits?|crackers?|taco shells?|corn ?flakes|puffed|popcorn|unpopped|seitan|polenta, hydrated)\b/i;
+const READY_CEREAL = /\b((?<!for )pastry|gingersnaps?|cookies?|biscuits?|crackers?|taco shells?|corn ?flakes|puffed|popcorn|unpopped|seitan|polenta, hydrated)\b/i;
 /** A plant drink (oat, soy, almond … milk or drink), heated like milk. */
 const PLANT_MILK = /\b(almond|oat|soy|soya|rice|coconut|cashew|hazelnut|hemp|pea|macadamia|spelt|quinoa)[- ]?(based )?(milk|drink|beverage)s?\b|\b(milk|drink|beverage)s?, (almond|oat|soy|soya|rice|coconut|cashew|hazelnut|hemp|pea|macadamia)\b|\bsoymilk\b/i;
 const NOT_PLANT_DRINK = /\b(canned|cream|powder|condensed|yogh?urt|dessert|cheese)\b/i;

@@ -102,6 +102,7 @@ describe('Nutri-Score food classification', () => {
     const dough = (description) => isDoughBase({ description }, classify({ description, n: {} }));
     expect(dough('Wheat flour, Type 550')).toBe(true);
     expect(dough('Potato starch')).toBe(true);
+    expect(dough('Chestnut flour')).toBe(true);
     expect(dough('Pastry, puff, frozen, raw')).toBe(true);
     expect(dough('Pizza dough with yeast, raw')).toBe(true);
     expect(dough('Rice, white, long-grain, raw')).toBe(false);

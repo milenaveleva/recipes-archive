@@ -197,6 +197,9 @@ describe('category', () => {
     expect(isFrozenDessertTitle('Frozen Chocolate Cherry Bonbons')).toBe(true);
     expect(isFrozenDessertTitle('Baked Frozen Tofu')).toBe(false);
     expect(isFrozenDessertTitle('Berry Parfait Cups')).toBe(false);
+    expect(isFrozenDessertTitle('Candied Walnut Topping for Ice Cream')).toBe(false);
+    expect(isFrozenDessertTitle('Pear Crumble with Vanilla Ice Cream')).toBe(false);
+    expect(isFrozenDessertTitle('Banana Ice Cream with Tahini and Sea Salt')).toBe(true);
     // Exactly half is not more than half.
     expect(dishNutriScore([line(50, OLIVE_OIL, { class: 'oil' }, { cooking: 'baked' }), line(50, TOMATO, { fvl: 1 }, { cooking: 'baked' })], { course: 'Side Dish' })!.category).toBe('general');
   });
