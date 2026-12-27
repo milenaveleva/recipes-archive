@@ -124,6 +124,8 @@ function serializeNutrition(macro, scores, computedAt, sources, storedFodmap = n
     kv(4, 'band', scores.inflammation.band);
     kv(4, 'method', FII_VERSION);
     if (scores.inflammation.aromaticAdjustment != null) kv(4, 'aromaticAdjustment', scores.inflammation.aromaticAdjustment);
+    if (scores.inflammation.ageAdjustment != null) kv(4, 'ageAdjustment', scores.inflammation.ageAdjustment);
+    if (scores.inflammation.upfAdjustment != null) kv(4, 'upfAdjustment', scores.inflammation.upfAdjustment);
   }
   if (scores.balance) {
     L.push('  balance:');

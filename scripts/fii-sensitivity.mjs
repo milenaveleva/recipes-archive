@@ -122,7 +122,7 @@ function run(fii, rs) {
     ['protective cap at 5', withParams({ protectiveCap: 5 })],
     ['dairy discount 0', withParams({ dairyMatrix: dairy(0) })],
     ['dairy discount 0.5', withParams({ dairyMatrix: dairy(0.5) })],
-    ['saturated-fat weight 0.75', withParams({ parameters: reweight((p) => (p.key === 'saturatedFat' ? 0.75 : p.weight)) })],
+    ['saturated-fat weight 0.5', withParams({ parameters: reweight((p) => (p.key === 'saturatedFat' ? 0.5 : p.weight)) })],
     ['beta-carotene weight 0', withParams({ parameters: refield('carotenoids', 'betaCarotene_ug', 0) })],
     ['beta-carotene weight 0.5', withParams({ parameters: refield('carotenoids', 'betaCarotene_ug', 0.5) })],
     ['rawScale ×0.9', withParams({ rawScale: PARAMS.rawScale * 0.9 })],

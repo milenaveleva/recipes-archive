@@ -82,6 +82,10 @@ export interface DraftNutrition {
     method?: string;
     /** Aromatic adjustment included in `score` (aromatics.ts); absent when none applies. */
     aromaticAdjustment?: number;
+    /** Dietary-AGE penalty included in `score` (fii.ts ageAdjustment); absent when none applies. */
+    ageAdjustment?: number;
+    /** Ultra-processing penalty included in `score` (fii.ts upfAdjustment); absent when none applies. */
+    upfAdjustment?: number;
   };
   balance?: {
     score: number;

@@ -195,9 +195,13 @@ const nutrition = z.object({
     .object({
       score: z.number(),
       band: inflammationBand,
-      method: z.string().default('fii v7'),
+      method: z.string().default('fii v8'),
       /** The aromatic adjustment included in `score` (src/core/aromatics.ts); absent when none applies. */
       aromaticAdjustment: z.number().optional(),
+      /** The dietary-AGE penalty included in `score` (src/core/fii.ts ageAdjustment); absent when none applies. */
+      ageAdjustment: z.number().optional(),
+      /** The ultra-processing penalty included in `score` (src/core/fii.ts upfAdjustment); absent when none applies. */
+      upfAdjustment: z.number().optional(),
     })
     .optional(),
   /** Nutrient-balance score (NRF9.3 nutrient density, 1–10, higher = healthier; src/core/balance.ts). */

@@ -43,7 +43,15 @@
  *    nutrient lowers it. The result is divided by the fixed calibration constant `rawScale`
  *    onto −2 (most anti) … +2 (most pro).
  *
- * The recipe aggregate (inflammation.ts) adds the aromatic term and bands the score.
+ * Two capped penalties sit outside the parameter table, so adding them leaves the table's total
+ * weight, and with it every other term's push, unchanged (adjustmentsFor below): the dish's
+ * dietary advanced glycation end-products (protein-bound CML per 100 kcal, measured per food
+ * and cooking state, Zhang 2024, on the Linkens 2022 low- and high-AGE diet arms) and its
+ * ultra-processed energy share (processing.ts). Each is evidence weight × capped standardised
+ * value ÷ the table's total weight, as a table term would push, never negative.
+ *
+ * The recipe aggregate (inflammation.ts) adds the aromatic term and the two penalties and bands
+ * the score.
  */
 import type { NutrientVector } from './types';
 import { round, clamp } from './num';
@@ -79,6 +87,30 @@ interface DairyClass {
   /** Score the class's reference foods are calibrated toward (scripts/build-fii-dairy-matrix.mjs). */
   target: number;
 }
+/** Linkens 2022 diet arm: daily CML intake and energy intake (means of the 5-day food records). */
+interface AgeArm {
+  cmlMgPerDay: number;
+  kcalPerDay: number;
+}
+/** The dietary-AGE penalty: one-sided above the low-AGE arm's CML density, in units of the arm contrast. */
+export interface AgeAdjustmentParams {
+  weight: number;
+  cap: number;
+  /** The nutrient-vector field carrying the food's CML (mg/100 g as eaten). */
+  field: string;
+  lowArm: AgeArm;
+  highArm: AgeArm;
+}
+/** The ultra-processing penalty: linear in the dish's NOVA 4 energy share between two anchors. */
+export interface UpfAdjustmentParams {
+  weight: number;
+  /** Standardised value at and above `highPct` (the penalty's cap). */
+  cap: number;
+  /** NOVA 4 energy share (%) at which the penalty starts. */
+  lowPct: number;
+  /** NOVA 4 energy share (%) at which it reaches the cap. */
+  highPct: number;
+}
 export interface FiiParameters {
   version: string;
   minKcalPer100g: number;
@@ -98,6 +130,8 @@ export interface FiiParameters {
   /** Calibration constant: the weighted sum over the total weight is divided by it onto −2…+2. */
   rawScale: number;
   parameters: FiiParam[];
+  /** The capped penalties outside the parameter table (not part of its total weight). */
+  adjustments: { dietaryAge: AgeAdjustmentParams; ultraProcessing: UpfAdjustmentParams };
 }
 /**
  * The standardisation referent: every value per 100 kcal. Built from the parameter table alone
@@ -263,6 +297,35 @@ export interface ParamDensity {
  * null when nothing scorable carries energy.
  */
 export function pooledDensities(items: FiiItem[], params: FiiParameters = PARAMS): { densities: ParamDensity[]; energyKcal: number } | null {
+  const p = poolOf(items, params);
+  if (!p) return null;
+  const densities: ParamDensity[] = [];
+  for (const prm of params.parameters) {
+    if (prm.scale === 'carrier') {
+      const components: Record<string, number> = {};
+      const componentCoverage: Record<string, number> = {};
+      let coverage = 0;
+      for (const f of Object.keys(prm.fields)) {
+        const r = p.pool(f);
+        components[f] = r?.density ?? 0;
+        componentCoverage[f] = r?.coverage ?? 0;
+        coverage = Math.max(coverage, componentCoverage[f]);
+      }
+      densities.push({ key: prm.key, components, componentCoverage, coverage });
+      continue;
+    }
+    const r = p.pool(Object.keys(prm.fields)[0]);
+    densities.push({ key: prm.key, density: r?.density, coverage: r?.coverage ?? 0 });
+  }
+  return { densities, energyKcal: p.energy };
+}
+
+/**
+ * The dish's pooling: its scorable ingredients and, per source field, the density per 100 kcal
+ * over the ingredients that report it with their share of the dish's energy. null when nothing
+ * scorable carries energy.
+ */
+function poolOf(items: FiiItem[], params: FiiParameters): { energy: number; pool: (field: string) => { density: number; coverage: number } | undefined } | null {
   let energy = 0;
   let grams = 0;
   const scored: { item: FiiItem; n: NutrientVector; kcal: number }[] = [];
@@ -304,25 +367,7 @@ export function pooledDensities(items: FiiItem[], params: FiiParameters = PARAMS
     const coverage = Math.min(1, denom / dishEnergy);
     return denom > 0 ? { density: (sum * 100) / denom, coverage } : undefined;
   };
-  const densities: ParamDensity[] = [];
-  for (const p of params.parameters) {
-    if (p.scale === 'carrier') {
-      const components: Record<string, number> = {};
-      const componentCoverage: Record<string, number> = {};
-      let coverage = 0;
-      for (const f of Object.keys(p.fields)) {
-        const r = pool(f);
-        components[f] = r?.density ?? 0;
-        componentCoverage[f] = r?.coverage ?? 0;
-        coverage = Math.max(coverage, componentCoverage[f]);
-      }
-      densities.push({ key: p.key, components, componentCoverage, coverage });
-      continue;
-    }
-    const r = pool(Object.keys(p.fields)[0]);
-    densities.push({ key: p.key, density: r?.density, coverage: r?.coverage ?? 0 });
-  }
-  return { densities, energyKcal: energy };
+  return { energy, pool };
 }
 
 /** One parameter's contribution to a score. */
@@ -425,6 +470,56 @@ export function scoreComposition(
     contributions: r.contributions,
     coverage: r.present / params.parameters.length,
   };
+}
+
+/** The dietary-AGE penalty's zero point and unit (CML mg per 100 kcal), from the Linkens 2022 arms. */
+export function ageAnchors(params: FiiParameters = PARAMS): { center: number; unit: number } {
+  const a = params.adjustments.dietaryAge;
+  const density = (arm: AgeArm) => (arm.cmlMgPerDay * 100) / arm.kcalPerDay;
+  const center = density(a.lowArm);
+  const unit = density(a.highArm) - center;
+  if (!(unit > 0)) throw new Error('dietaryAge: the high-AGE arm must exceed the low-AGE arm');
+  return { center, unit };
+}
+
+/** One penalty outside the parameter table, in score units (≥ 0). */
+export interface Adjustment {
+  /** Capped standardised value (0 at or below the anchor). */
+  z: number;
+  /** Energy share of the dish the value rests on (0..1). */
+  coverage: number;
+  /** weight × coverage × z ÷ (total table weight × rawScale), rounded to 0.001. */
+  delta: number;
+}
+
+const toScore = (weight: number, coverage: number, z: number, params: FiiParameters): number =>
+  round((weight * coverage * z) / (totalWeight(params) * params.rawScale), 3) || 0;
+
+/**
+ * The dietary-AGE penalty: the dish's pooled CML per 100 kcal over the ingredients whose food and
+ * cooking state were measured, above the Linkens 2022 low-AGE arm in units of the low-to-high arm
+ * contrast, capped, weighted by the energy share those ingredients carry (the rest is unknown and
+ * sits at the zero point). null when no ingredient reports CML.
+ */
+export function ageAdjustment(items: FiiItem[], params: FiiParameters = PARAMS): Adjustment | null {
+  const a = params.adjustments.dietaryAge;
+  const r = poolOf(items, params)?.pool(a.field);
+  if (!r || !(r.coverage > 0)) return null;
+  const { center, unit } = ageAnchors(params);
+  const z = clamp((r.density - center) / unit, 0, a.cap);
+  return { z, coverage: r.coverage, delta: toScore(a.weight, r.coverage, z, params) };
+}
+
+/**
+ * The ultra-processing penalty: 0 up to `lowPct` NOVA 4 energy share, rising linearly to the cap
+ * at `highPct`, flat above. The share is the processing dial's (processing.ts), over every
+ * classified energy-bearing line, so its coverage is 1. null when the share is unknown.
+ */
+export function upfAdjustment(ultraProcessedPct: number | null | undefined, params: FiiParameters = PARAMS): Adjustment | null {
+  if (ultraProcessedPct == null || !Number.isFinite(ultraProcessedPct)) return null;
+  const u = params.adjustments.ultraProcessing;
+  const z = u.cap * clamp((ultraProcessedPct - u.lowPct) / (u.highPct - u.lowPct), 0, 1);
+  return { z, coverage: 1, delta: toScore(u.weight, 1, z, params) };
 }
 
 export interface FoodFII {
