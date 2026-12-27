@@ -105,6 +105,11 @@ const NOVA4_MARKERS: NovaMarker[] = [
     group: 4,
     food: /(?<!\bun)flavou?red\b/i,
   },
+  // A cheddar sold red or orange is coloured with annatto or carotenes, a cosmetic additive; the
+  // plain cheddar it is matched to is not.
+  { re: /\b(?:red|orange)\s+(?:(?:mature|mild|sharp|vintage|grated|shredded)\s+)?cheddar\b/i, group: 4, food: /\b(?:red|orange)\b.*\bcheddar\b/i },
+  // Processed cheese (slices, singles, spread) is cheese melted with emulsifying salts.
+  { re: /\bprocess(?:ed)?\s+(?:[a-z]+\s+)?cheese\b|\bcheese,?\s+processed\b|\bamerican\s+cheese\b|\bcheese\s+singles\b/i, group: 4, food: /\bprocess cheese\b/i },
   { re: /\bmargarine\b/i, group: 4, food: /\bmargarine\b|\b(?:vegetable|plant|butter)[- ](?:oil )?spread\b/i },
   // Dairy analogues are industrial formulations (Monteiro 2019): a vegan / plant-based /
   // dairy-free cheese, cream, butter, yogurt or mayonnaise is NOVA 4 even when matched to a

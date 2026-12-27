@@ -42,7 +42,7 @@ const RE_NOVA4_SUBSTANCE =
 // tortillas, pita and breadcrumbs; biscuits, cookies, cakes and industrial pastry; instant
 // stock (cubes, powders, bouillon) and ready-to-serve broth; formulated sauces, pastes and
 // condiments; jams; flavoured or sweetened pickles; cream and cottage cheese, buttermilk and
-// ricotta, whose retail labels carry thickeners; annatto-coloured cheddar, gouda and edam;
+// ricotta, whose retail labels carry thickeners; reduced-fat cheddar, whose labels carry colour or milk protein;
 // mayonnaise and dressings; plant-based yogurts; sweeteners.
 const RE_NOVA4_PRODUCT = new RegExp(
   [
@@ -57,7 +57,7 @@ const RE_NOVA4_PRODUCT = new RegExp(
     String.raw`\b(?:stock|broth|bouillon)\b.*\b(?:cubes?|powder|granules|granulated|dehydrated|concentrate|base)\b|\bbouillon\b|\b(?:cubes?|powder|granulated)\b.*\b(?:stock|broth)\b|\bbroth\b.*\bready[- ]to[- ]serve\b|\bmeat extract\b|\byeast extract\b`,
     String.raw`\bmayonnaise\b(?!.*\bhome[- ]?made\b)|\bsalad dressing\b|\bdressing, \b|\bhoisin\b|\boyster sauce\b|\bsauce, oyster\b|\bteriyaki\b|\bworcestershire\b|\bbarbecue sauce\b|\bsauce, barbecue\b|\bsriracha\b|\brelish\b|\bsauce, salsa\b|\bhot sauce\b|\bsauce, (?:ready-to-serve, )?pepper or hot\b|^(?:tomato|pasta) sauce\b|^sauce, tomato\b|^tomato products, canned, sauce\b|\bcurry sauce\b|\bblack bean sauce\b|\bsweet soy\b|\bteri shoyu\b|\bkecap\b|\bclam and tomato\b|\bgochujang\b|\bdoubanjiang\b|\bchil(?:l)?i bean paste\b|\bsambal\b|\bhorseradish, prepared\b|\bprepared horseradish\b|\bmentsuyu\b|\bfurikake\b|\bhondashi\b`,
     String.raw`\bjams?\b|\bpreserves\b|\bjelly\b|\bjellies\b|\bmarmalade\b|\bdill pickles?\b|\bpickles, cucumber, dill\b|\bpickles?, sweet\b|\bgherkins?\b.*\b(?:pickled|vinegar)\b|(?<!\bgrapes?\b.*)\bcornichons?\b|\bpickled ginger\b|\bginger, pickled\b|\bgari\b(?!.*\bflour\b)`,
-    String.raw`\bcheese, cream\b|\bcream cheese\b|\bcheese, cottage\b|\bcottage cheese\b|\bprocessed cheese\b|\bcheese spread\b|\bcheese food\b|^buttermilk\b|^milk, buttermilk\b|^(?:cheese, )?(?:ricotta|cheddar|gouda|edam)\b`,
+    String.raw`\bcheese, cream\b|\bcream cheese\b|\bcheese, cottage\b|\bcottage cheese\b|\bprocessed cheese\b|\bcheese spread\b|\bcheese food\b|^buttermilk\b|^milk, buttermilk\b|^(?:cheese, )?ricotta\b|\bcheddar, reduced fat\b`,
     String.raw`\b(?:soy|soya|coconut|almond|oat|cashew|plant)[- ]?(?:milk[- ]?)?(?:based )?(?:yogh?urts?|yogourt)\b|\byogh?urt, (?:soy|coconut|almond|oat|cashew)\b|\byogourt \(yogurt\), soy\b|\bsoy dessert\b`,
     String.raw`\bcream topping\b|\bpressurized\b|^sweetener, (?!syrup)|\b(stevia|sucralose|aspartame|saccharin|acesulfame)\b`,
     String.raw`^butter\b.*\b(?:light|reduced[- ]fat|low[- ]fat|half[- ]fat|spreadable)\b|\bcream style\b|\bwasabi\b(?!.*\b(?:root|raw|rhizome|leaves|fresh|powder)\b)|\bflour mix\b.*\bgluten[- ]free\b|^soy\s*"?cream\b|\b(?:soy|oat) cream\b|\bsweet chil+i\b|\bglaze\b|\bumami seasoning\b|\bcreatine\b|\bkelp noodles\b|\blumpfish roe\b`,

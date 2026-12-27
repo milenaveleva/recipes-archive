@@ -203,6 +203,10 @@ describe('NOVA text markers', () => {
     expect(promoteNova(3, '2 tbsp Thai red curry paste', 'Thai red curry paste')).toBe(3);
     // A stock-cube or broth line matched to the label-reviewed house cube or broth keeps its group.
     expect(promoteNova(3, '2 vegetable stock cubes', 'Stock cube, vegetable, yeast-free, organic (Alnatura)')).toBe(3);
+    // Plain cheddar, gouda and Edam are processed foods; a coloured cheddar and processed cheese are not plain.
+    const CHEDDAR = 'Cheese, cheddar (Includes foods for USDA\'s Food Distribution Program)';
+    for (const line of ['150 g cheddar, grated', '4 slices cheddar cheese', '50 g sharp cheddar, with red onion']) expect(promoteNova(3, line, CHEDDAR), line).toBe(3);
+    for (const line of ['100 g red cheddar', '100 g orange mature cheddar, grated', '4 processed cheese slices', '4 slices processed cheddar cheese', '2 slices American cheese']) expect(promoteNova(3, line, CHEDDAR), line).toBe(4);
     // A plant-based yogurt line matched to a reviewed soy yogurt keeps the record's group.
     expect(promoteNova(4, '200 g plant-based yogurt', 'Plain fermented soy dessert (yogourt), unsweetened')).toBe(4);
     expect(promoteNova(3, '200 g plant-based sour cream', 'Soy dessert, plain, no added sugars, not fortified')).toBe(3);
@@ -238,6 +242,11 @@ describe('text markers agree with the reviewed food classifications (one source 
    */
   const LABEL_REVIEWED = new Set([9000187, 9000188, 9000189, 9000190, 82019693, 87006987, 95139627]);
   const containerMarker = NOVA_MARKERS.find((m) => m.byAdditions)!;
+
+  it('groups plain cheddar, gouda and Edam as processed, reduced-fat cheddar as ultra-processed', () => {
+    for (const id of ['173414', '87000109', '84002448']) expect(overrides[id].nova, id).toBe(3);
+    expect(overrides['171292'].nova).toBe(4);
+  });
 
   it('reading a reviewed food\'s own name never puts it above its reviewed group', () => {
     const conflicts: string[] = [];

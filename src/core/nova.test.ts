@@ -107,7 +107,8 @@ describe('classifyNova — NOVA processing group', () => {
 
   it('classifies confectionery and industrial condiments as ultra-processed (4)', () => {
     expect(nova('Chocolate, dark, 70% cacao')).toBe(4); // 88 % of plain 70–85 % dark labels carry lecithin or vanillin
-    expect(nova('Cheese, cheddar')).toBe(4); // 71 % of cheddar labels list annatto, a colour
+    expect(nova('Cheese, cheddar')).toBe(3); // plain retail cheddar is mostly sold uncoloured
+    expect(nova('Cheese, cheddar, reduced fat')).toBe(4);
     expect(nova('Candies, milk chocolate')).toBe(4);
     expect(nova('Ketchup, tomato')).toBe(4);
     expect(nova('Catsup')).toBe(4);
