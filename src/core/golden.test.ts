@@ -529,14 +529,14 @@ describe('golden reference pairs', () => {
 
   it('boiling broccoli gains water mass and loses a little of its nutrients and energy (NRF within 10 %)', () => {
     // Boiled: yield > 1 (mass up); Bognár's boil-A macronutrient retention (0.90) leaches about a
-    // tenth of the energy into the drained water and vitamin C and folate leach more, so NRF,
-    // read per energy, stays close to the raw value.
+    // tenth of the energy into the drained water, with half the organic acids, and vitamin C and
+    // folate leach more, so NRF, read per energy, stays close to the raw value.
     const raw = score([ing(F.broccoli, 400, '400 g broccoli')], { servings: 4, course: 'Side Dish' });
     const boiled = score([ing(F.broccoli, 400, '400 g broccoli', 'boiled')], { servings: 4, course: 'Side Dish' });
     expect(boiled.macro.totalGrams).toBeGreaterThan(raw.macro.totalGrams);
     expect(boiled.macro.totalGrams).toBeLessThan(raw.macro.totalGrams * 1.3);
     expect(boiled.macro.perServing.energyKcal).toBeLessThan(raw.macro.perServing.energyKcal!);
-    expect(boiled.macro.perServing.energyKcal).toBeGreaterThan(raw.macro.perServing.energyKcal! * 0.88);
+    expect(boiled.macro.perServing.energyKcal).toBeGreaterThan(raw.macro.perServing.energyKcal! * 0.85);
     expect(boiled.scores.balance!.nrf).toBeLessThan(raw.scores.balance!.nrf * 1.1);
     expect(boiled.scores.balance!.nrf).toBeGreaterThan(raw.scores.balance!.nrf * 0.9);
     expect(boiled.scores.inflammation!.band).toBe(raw.scores.inflammation!.band);
