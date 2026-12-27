@@ -678,7 +678,8 @@ export interface NormalizableLine {
   eatenFraction?: number | null;
   group?: string;
   /** The pulse was bought canned; set when the canned line becomes its dry equivalent. */
-  canned?: boolean;
+  canned?: boolean;  /** The recipe's own yield (a stock scored as what it makes); kept by every fix. */
+  yieldLine?: boolean;
 }
 
 export interface NormalizableRecipe {

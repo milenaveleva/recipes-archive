@@ -41,7 +41,8 @@ export interface DraftIngredient {
   /** The pulse was bought canned (stored as its dry equivalent; FODMAP retention). */
   canned?: boolean;
   /** An excluded aromatic simmered in the dish's liquid: counted by the FODMAP estimate. */
-  infused?: boolean;
+  infused?: boolean;  /** The recipe's own yield (a stock scored as what it makes): scored and shown, never bought. */
+  yieldLine?: boolean;
 }
 
 export interface DraftNutrition {
@@ -211,6 +212,7 @@ function cleanIngredient(ing: DraftIngredient): Record<string, unknown> {
   if (ing.liquid) out.liquid = ing.liquid;
   if (ing.canned) out.canned = true;
   if (ing.infused) out.infused = true;
+  if (ing.yieldLine) out.yieldLine = true;
   return out;
 }
 
