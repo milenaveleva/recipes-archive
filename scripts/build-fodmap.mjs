@@ -128,7 +128,9 @@ for (const file of readdirSync(SRC).filter((x) => x.endsWith('.json')).sort()) {
     // Only a total-fructan assay counts: FOS or inulin alone understate wheat and onion
     // fructans, so a source giving only those lends no fructan value.
     if (food.fructan_g != null) v.fructan_g = food.fructan_g;
-    const parts = ['raffinose_g', 'stachyose_g', 'verbascose_g', 'ajugose_g'].filter((k) => food[k] != null);
+    // GOS is raffinose + stachyose, the Monash definition the Varney cut-off is set on: verbascose
+    // and ajugose are recorded in the sources but not counted.
+    const parts = ['raffinose_g', 'stachyose_g'].filter((k) => food[k] != null);
     const gos = food.gos_g ?? (parts.length ? parts.reduce((s, k) => s + food[k], 0) : null);
     if (gos != null) v.gos_g = gos;
     for (const k of ['fructose_g', 'glucose_g', 'lactose_g', 'sorbitol_g', 'mannitol_g']) if (food[k] != null) v[k] = food[k];

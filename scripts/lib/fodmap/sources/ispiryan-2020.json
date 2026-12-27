@@ -24,7 +24,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0.04,
    "mannitol_g": 0.01,
-   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: 0.14 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). Fructan DPav 6.7. Lactose not detected in any ingredient (footnote c)."
+   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: 0.14 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. Fructan DPav 6.7. Lactose not detected in any ingredient (footnote c)."
   },
   {
    "name": "Flour, wheat, bakers (hard wheat)",
@@ -41,7 +41,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0.01,
    "mannitol_g": 0,
-   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: 0.06 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). Fructan DPav 5.6. n.d. (below 0.005 g/100 g DM) entered as 0: mannitol. Lactose not detected in any ingredient (footnote c)."
+   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: 0.06 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. Fructan DPav 5.6. n.d. (below 0.005 g/100 g DM) entered as 0: mannitol. Lactose not detected in any ingredient (footnote c)."
   },
   {
    "name": "Flour, wheat, biscuit (soft wheat)",
@@ -58,7 +58,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: 0.09 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). Fructan DPav 5.4. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Lactose not detected in any ingredient (footnote c)."
+   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: 0.09 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. Fructan DPav 5.4. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Lactose not detected in any ingredient (footnote c)."
   },
   {
    "name": "Semolina, durum wheat",
@@ -75,7 +75,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: 0.31 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). Fructan DPav 4.3. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Lactose not detected in any ingredient (footnote c)."
+   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: 0.31 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. Fructan DPav 4.3. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Lactose not detected in any ingredient (footnote c)."
   },
   {
    "name": "Gluten, wheat, vital",
@@ -92,7 +92,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: 0.03 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). Fructan DPav 4.4. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Lactose not detected in any ingredient (footnote c)."
+   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: 0.03 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. Fructan DPav 4.4. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Lactose not detected in any ingredient (footnote c)."
   },
   {
    "name": "Starch, wheat",
@@ -109,7 +109,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: n.d. g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). n.d. (below 0.005 g/100 g DM) entered as 0: glucose, fructose, sorbitol, mannitol, GOS. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
+   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: n.d. g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. n.d. (below 0.005 g/100 g DM) entered as 0: glucose, fructose, sorbitol, mannitol, GOS. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
   },
   {
    "name": "Wheat bran",
@@ -125,7 +125,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0.02,
    "mannitol_g": 0.04,
-   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: 0.41 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). Fructan DPav 5.0. Lactose not detected in any ingredient (footnote c)."
+   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: 0.41 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. Fructan DPav 5.0. Lactose not detected in any ingredient (footnote c)."
   },
   {
    "name": "Flour, spelt, white (Type 630)",
@@ -142,7 +142,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: 0.13 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). Fructan DPav 4.1. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Lactose not detected in any ingredient (footnote c). Table lists 'Spelt'; text states the spelt flour analysed was Type 630."
+   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: 0.13 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. Fructan DPav 4.1. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Lactose not detected in any ingredient (footnote c). Table lists 'Spelt'; text states the spelt flour analysed was Type 630."
   },
   {
    "name": "Rye",
@@ -158,7 +158,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0.01,
-   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: 0.13 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). Fructan DPav 8.9. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol. Lactose not detected in any ingredient (footnote c). Form as sold (grain or flour) not stated; supplier in Table S1 (not available). Text: fructan significantly higher than wheat, spelt, barley; longest DP."
+   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: 0.13 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. Fructan DPav 8.9. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol. Lactose not detected in any ingredient (footnote c). Form as sold (grain or flour) not stated; supplier in Table S1 (not available). Text: fructan significantly higher than wheat, spelt, barley; longest DP."
   },
   {
    "name": "Barley, wholegrain (brewer's, cv. Beatrix)",
@@ -175,7 +175,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: 0.56 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). Fructan DPav 3.7. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Lactose not detected in any ingredient (footnote c)."
+   "note": "Group I, fructan-containing cereals. Raffinose + stachyose reported only as their sum: 0.56 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. Fructan DPav 3.7. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Lactose not detected in any ingredient (footnote c)."
   },
   {
    "name": "Flour, oat, wholegrain",
@@ -185,14 +185,14 @@
    "table": "Table 2",
    "n": 2,
    "fructan_g": 0,
-   "gos_g": 0.31,
+   "gos_g": 0.29,
    "verbascose_g": 0.02,
    "fructose_g": 0.03,
    "glucose_g": 0.04,
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group II, low-FODMAP and gluten-free cereals and pseudo-cereals. Raffinose + stachyose reported only as their sum: 0.29 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Text: a K-FRUC (Oct 2018, with levanases and alpha-galactosidase) reference assay on oat flour and oat bran also found no fructans."
+   "note": "Group II, low-FODMAP and gluten-free cereals and pseudo-cereals. Raffinose + stachyose reported only as their sum: 0.29 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Text: a K-FRUC (Oct 2018, with levanases and alpha-galactosidase) reference assay on oat flour and oat bran also found no fructans."
   },
   {
    "name": "Oat bran",
@@ -201,14 +201,14 @@
    "table": "Table 2",
    "n": 2,
    "fructan_g": 0,
-   "gos_g": 0.33,
+   "gos_g": 0.29,
    "verbascose_g": 0.04,
    "fructose_g": 0.03,
    "glucose_g": 0.02,
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group II, low-FODMAP and gluten-free cereals and pseudo-cereals. Raffinose + stachyose reported only as their sum: 0.29 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). Excess fructose (EF) 0.01. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Text: a K-FRUC (Oct 2018, with levanases and alpha-galactosidase) reference assay on oat flour and oat bran also found no fructans."
+   "note": "Group II, low-FODMAP and gluten-free cereals and pseudo-cereals. Raffinose + stachyose reported only as their sum: 0.29 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. Excess fructose (EF) 0.01. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Text: a K-FRUC (Oct 2018, with levanases and alpha-galactosidase) reference assay on oat flour and oat bran also found no fructans."
   },
   {
    "name": "Quinoa",
@@ -224,7 +224,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group II, low-FODMAP and gluten-free cereals and pseudo-cereals. Raffinose + stachyose reported only as their sum: 0.09 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). The sorbitol-column value 0.28 is an unidentified cyclitol (e.g. chiro-/myo-inositol, pinitol) estimated as sorbitol (footnote f), not sorbitol: sorbitol_g entered 0. Printed polyol sum 0.28. n.d. (below 0.005 g/100 g DM) entered as 0: mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Form as sold (grain or flour) not stated; whole grains were milled before analysis."
+   "note": "Group II, low-FODMAP and gluten-free cereals and pseudo-cereals. Raffinose + stachyose reported only as their sum: 0.09 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. The sorbitol-column value 0.28 is an unidentified cyclitol (e.g. chiro-/myo-inositol, pinitol) estimated as sorbitol (footnote f), not sorbitol: sorbitol_g entered 0. Printed polyol sum 0.28. n.d. (below 0.005 g/100 g DM) entered as 0: mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Form as sold (grain or flour) not stated; whole grains were milled before analysis."
   },
   {
    "name": "Millet",
@@ -240,7 +240,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group II, low-FODMAP and gluten-free cereals and pseudo-cereals. Raffinose + stachyose reported only as their sum: 0.15 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Form as sold not stated; whole grains were milled before analysis."
+   "note": "Group II, low-FODMAP and gluten-free cereals and pseudo-cereals. Raffinose + stachyose reported only as their sum: 0.15 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Form as sold not stated; whole grains were milled before analysis."
   },
   {
    "name": "Flour, buckwheat",
@@ -257,7 +257,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group II, low-FODMAP and gluten-free cereals and pseudo-cereals. Raffinose + stachyose reported only as their sum: 0.01 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). The verbascose column value 0.89 is fagopyritol B1 estimated as sucrose (footnote g), not verbascose; verbascose entered 0 and FP-B1 excluded from gos_g, as in the printed sum. The sorbitol-column value 0.17 is an unidentified cyclitol (e.g. chiro-/myo-inositol, pinitol) estimated as sorbitol (footnote f), not sorbitol: sorbitol_g entered 0. Printed polyol sum 0.24. Xylitol-column value 0.07 is an unidentified cyclitol estimated as xylitol (footnote e). n.d. (below 0.005 g/100 g DM) entered as 0: mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Text: fagopyritols are the main soluble carbohydrate of buckwheat, not FODMAPs as defined but non-digestible alpha-galactosides that may act like GOS; FP-B1 estimated semi-quantitatively as sucrose (~1 g/100 g DM in text; 0.89 in table)."
+   "note": "Group II, low-FODMAP and gluten-free cereals and pseudo-cereals. Raffinose + stachyose reported only as their sum: 0.01 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. The verbascose column value 0.89 is fagopyritol B1 estimated as sucrose (footnote g), not verbascose; verbascose entered 0 and FP-B1 excluded from gos_g, as in the printed sum. The sorbitol-column value 0.17 is an unidentified cyclitol (e.g. chiro-/myo-inositol, pinitol) estimated as sorbitol (footnote f), not sorbitol: sorbitol_g entered 0. Printed polyol sum 0.24. Xylitol-column value 0.07 is an unidentified cyclitol estimated as xylitol (footnote e). n.d. (below 0.005 g/100 g DM) entered as 0: mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Text: fagopyritols are the main soluble carbohydrate of buckwheat, not FODMAPs as defined but non-digestible alpha-galactosides that may act like GOS; FP-B1 estimated semi-quantitatively as sucrose (~1 g/100 g DM in text; 0.89 in table)."
   },
   {
    "name": "Rice, brown",
@@ -274,7 +274,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group II, low-FODMAP and gluten-free cereals and pseudo-cereals. Raffinose + stachyose reported only as their sum: 0.13 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Form as sold not stated; whole grains were milled before analysis."
+   "note": "Group II, low-FODMAP and gluten-free cereals and pseudo-cereals. Raffinose + stachyose reported only as their sum: 0.13 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Form as sold not stated; whole grains were milled before analysis."
   },
   {
    "name": "Starch, corn",
@@ -291,7 +291,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group II, low-FODMAP and gluten-free cereals and pseudo-cereals. Raffinose + stachyose reported only as their sum: n.d. g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). n.d. (below 0.005 g/100 g DM) entered as 0: glucose, fructose, sorbitol, mannitol, GOS. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
+   "note": "Group II, low-FODMAP and gluten-free cereals and pseudo-cereals. Raffinose + stachyose reported only as their sum: n.d. g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. n.d. (below 0.005 g/100 g DM) entered as 0: glucose, fructose, sorbitol, mannitol, GOS. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
   },
   {
    "name": "Starch, potato",
@@ -308,7 +308,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group II, low-FODMAP and gluten-free cereals and pseudo-cereals. Raffinose + stachyose reported only as their sum: n.d. g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). n.d. (below 0.005 g/100 g DM) entered as 0: glucose, fructose, sorbitol, mannitol, GOS. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
+   "note": "Group II, low-FODMAP and gluten-free cereals and pseudo-cereals. Raffinose + stachyose reported only as their sum: n.d. g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. n.d. (below 0.005 g/100 g DM) entered as 0: glucose, fructose, sorbitol, mannitol, GOS. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
   },
   {
    "name": "Lentils, whole seeds",
@@ -318,14 +318,14 @@
    "table": "Table 2",
    "n": 2,
    "fructan_g": 0,
-   "gos_g": 3.98,
+   "gos_g": 2.54,
    "verbascose_g": 1.44,
    "fructose_g": 0.04,
    "glucose_g": 0.24,
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group III, seeds and flours from pulses. Raffinose + stachyose reported only as their sum: 2.54 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). The sorbitol-column value 0.95 is an unidentified cyclitol (e.g. chiro-/myo-inositol, pinitol) estimated as sorbitol (footnote f), not sorbitol: sorbitol_g entered 0. Printed polyol sum 0.95. n.d. (below 0.005 g/100 g DM) entered as 0: mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
+   "note": "Group III, seeds and flours from pulses. Raffinose + stachyose reported only as their sum: 2.54 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. The sorbitol-column value 0.95 is an unidentified cyclitol (e.g. chiro-/myo-inositol, pinitol) estimated as sorbitol (footnote f), not sorbitol: sorbitol_g entered 0. Printed polyol sum 0.95. n.d. (below 0.005 g/100 g DM) entered as 0: mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
   },
   {
    "name": "Flour, chickpea",
@@ -335,14 +335,14 @@
    "table": "Table 2",
    "n": 2,
    "fructan_g": 0,
-   "gos_g": 2.11,
+   "gos_g": 2.05,
    "verbascose_g": 0.05,
    "fructose_g": 0,
    "glucose_g": 0.05,
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group III, seeds and flours from pulses. Raffinose + stachyose reported only as their sum: 2.05 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). Xylitol-column value 0.01 is an unidentified cyclitol estimated as xylitol (footnote e). n.d. (below 0.005 g/100 g DM) entered as 0: fructose, sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
+   "note": "Group III, seeds and flours from pulses. Raffinose + stachyose reported only as their sum: 2.05 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. Xylitol-column value 0.01 is an unidentified cyclitol estimated as xylitol (footnote e). n.d. (below 0.005 g/100 g DM) entered as 0: fructose, sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
   },
   {
    "name": "Soybeans, whole seeds",
@@ -352,14 +352,14 @@
    "table": "Table 2",
    "n": 2,
    "fructan_g": 0,
-   "gos_g": 3.55,
+   "gos_g": 3.37,
    "verbascose_g": 0.19,
    "fructose_g": 0.02,
    "glucose_g": 0.11,
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group III, seeds and flours from pulses. Raffinose + stachyose reported only as their sum: 3.37 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). The sorbitol-column value 0.06 is an unidentified cyclitol (e.g. chiro-/myo-inositol, pinitol) estimated as sorbitol (footnote f), not sorbitol: sorbitol_g entered 0. Printed polyol sum 0.1. Xylitol-column value 0.04 is an unidentified cyclitol estimated as xylitol (footnote e). n.d. (below 0.005 g/100 g DM) entered as 0: mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
+   "note": "Group III, seeds and flours from pulses. Raffinose + stachyose reported only as their sum: 3.37 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. The sorbitol-column value 0.06 is an unidentified cyclitol (e.g. chiro-/myo-inositol, pinitol) estimated as sorbitol (footnote f), not sorbitol: sorbitol_g entered 0. Printed polyol sum 0.1. Xylitol-column value 0.04 is an unidentified cyclitol estimated as xylitol (footnote e). n.d. (below 0.005 g/100 g DM) entered as 0: mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
   },
   {
    "name": "Peas, green, whole seeds",
@@ -369,14 +369,14 @@
    "table": "Table 2",
    "n": 2,
    "fructan_g": 0,
-   "gos_g": 4.48,
+   "gos_g": 1.87,
    "verbascose_g": 2.61,
    "fructose_g": 0.01,
    "glucose_g": 0.14,
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group III, seeds and flours from pulses. Raffinose + stachyose reported only as their sum: 1.87 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). The sorbitol-column value 0.01 is an unidentified cyclitol (e.g. chiro-/myo-inositol, pinitol) estimated as sorbitol (footnote f), not sorbitol: sorbitol_g entered 0. Printed polyol sum 0.01. n.d. (below 0.005 g/100 g DM) entered as 0: mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
+   "note": "Group III, seeds and flours from pulses. Raffinose + stachyose reported only as their sum: 1.87 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. The sorbitol-column value 0.01 is an unidentified cyclitol (e.g. chiro-/myo-inositol, pinitol) estimated as sorbitol (footnote f), not sorbitol: sorbitol_g entered 0. Printed polyol sum 0.01. n.d. (below 0.005 g/100 g DM) entered as 0: mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
   },
   {
    "name": "Peas, yellow, whole seeds",
@@ -386,14 +386,14 @@
    "table": "Table 2",
    "n": 2,
    "fructan_g": 0,
-   "gos_g": 4.75,
+   "gos_g": 2.12,
    "verbascose_g": 2.63,
    "fructose_g": 0.01,
    "glucose_g": 0.13,
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group III, seeds and flours from pulses. Raffinose + stachyose reported only as their sum: 2.12 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). The sorbitol-column value 0.02 is an unidentified cyclitol (e.g. chiro-/myo-inositol, pinitol) estimated as sorbitol (footnote f), not sorbitol: sorbitol_g entered 0. Printed polyol sum 0.02. n.d. (below 0.005 g/100 g DM) entered as 0: mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
+   "note": "Group III, seeds and flours from pulses. Raffinose + stachyose reported only as their sum: 2.12 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. The sorbitol-column value 0.02 is an unidentified cyclitol (e.g. chiro-/myo-inositol, pinitol) estimated as sorbitol (footnote f), not sorbitol: sorbitol_g entered 0. Printed polyol sum 0.02. n.d. (below 0.005 g/100 g DM) entered as 0: mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
   },
   {
    "name": "Flour, faba bean, protein-rich",
@@ -403,14 +403,14 @@
    "table": "Table 2",
    "n": 2,
    "fructan_g": 0,
-   "gos_g": 4.87,
+   "gos_g": 1.42,
    "verbascose_g": 3.45,
    "fructose_g": 0.09,
    "glucose_g": 0.13,
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group III, seeds and flours from pulses. Raffinose + stachyose reported only as their sum: 1.42 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). The sorbitol-column value 0.03 is an unidentified cyclitol (e.g. chiro-/myo-inositol, pinitol) estimated as sorbitol (footnote f), not sorbitol: sorbitol_g entered 0. Printed polyol sum 0.03. n.d. (below 0.005 g/100 g DM) entered as 0: mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Provided by Fraunhofer IVV."
+   "note": "Group III, seeds and flours from pulses. Raffinose + stachyose reported only as their sum: 1.42 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. The sorbitol-column value 0.03 is an unidentified cyclitol (e.g. chiro-/myo-inositol, pinitol) estimated as sorbitol (footnote f), not sorbitol: sorbitol_g entered 0. Printed polyol sum 0.03. n.d. (below 0.005 g/100 g DM) entered as 0: mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Provided by Fraunhofer IVV."
   },
   {
    "name": "Protein isolate, faba bean (85% protein)",
@@ -420,14 +420,14 @@
    "table": "Table 2",
    "n": 2,
    "fructan_g": 0,
-   "gos_g": 0.08,
+   "gos_g": 0.03,
    "verbascose_g": 0.06,
    "fructose_g": 0.02,
    "glucose_g": 0.01,
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group IV, pulse protein ingredients. Raffinose + stachyose reported only as their sum: 0.03 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). Excess fructose (EF) 0.01. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Research ingredient from Fraunhofer IVV (Protein2Food), isoelectric precipitation."
+   "note": "Group IV, pulse protein ingredients. Raffinose + stachyose reported only as their sum: 0.03 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. Excess fructose (EF) 0.01. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Research ingredient from Fraunhofer IVV (Protein2Food), isoelectric precipitation."
   },
   {
    "name": "Protein concentrate, carob (>=48% protein)",
@@ -437,14 +437,14 @@
    "table": "Table 2",
    "n": 2,
    "fructan_g": 0,
-   "gos_g": 5.51,
+   "gos_g": 4.15,
    "verbascose_g": 1.36,
    "fructose_g": 0.05,
    "glucose_g": 0.02,
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group IV, pulse protein ingredients. Raffinose + stachyose reported only as their sum: 4.15 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). Excess fructose (EF) 0.03. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Commercial protein ingredient."
+   "note": "Group IV, pulse protein ingredients. Raffinose + stachyose reported only as their sum: 4.15 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. Excess fructose (EF) 0.03. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Commercial protein ingredient."
   },
   {
    "name": "Protein isolate, pea (>=83% protein)",
@@ -454,14 +454,14 @@
    "table": "Table 2",
    "n": 2,
    "fructan_g": 0,
-   "gos_g": 1.16,
+   "gos_g": 0.57,
    "verbascose_g": 0.59,
    "fructose_g": 0,
    "glucose_g": 0.02,
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group IV, pulse protein ingredients. Raffinose + stachyose reported only as their sum: 0.57 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). n.d. (below 0.005 g/100 g DM) entered as 0: fructose, sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Commercial protein ingredient; production process unknown."
+   "note": "Group IV, pulse protein ingredients. Raffinose + stachyose reported only as their sum: 0.57 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. n.d. (below 0.005 g/100 g DM) entered as 0: fructose, sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Commercial protein ingredient; production process unknown."
   },
   {
    "name": "Protein isolate, lupin (94% protein)",
@@ -478,7 +478,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group IV, pulse protein ingredients. Raffinose + stachyose reported only as their sum: n.d. g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol, GOS. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Research ingredient from Fraunhofer IVV (Protein2Food), isoelectric precipitation."
+   "note": "Group IV, pulse protein ingredients. Raffinose + stachyose reported only as their sum: n.d. g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol, GOS. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Research ingredient from Fraunhofer IVV (Protein2Food), isoelectric precipitation."
   },
   {
    "name": "Protein concentrate, lupin (>=38% protein)",
@@ -488,14 +488,14 @@
    "table": "Table 2",
    "n": 2,
    "fructan_g": 0,
-   "gos_g": 10.74,
+   "gos_g": 9.55,
    "verbascose_g": 1.19,
    "fructose_g": 0.06,
    "glucose_g": 0.05,
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group IV, pulse protein ingredients. Raffinose + stachyose reported only as their sum: 9.55 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Commercial protein ingredient (38-42% protein per text)."
+   "note": "Group IV, pulse protein ingredients. Raffinose + stachyose reported only as their sum: 9.55 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Commercial protein ingredient (38-42% protein per text)."
   },
   {
    "name": "Quinoa, sprouted, flour",
@@ -512,7 +512,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group V, commercial sprouts (flour of the sprouts). Raffinose + stachyose reported only as their sum: 0.2 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). n.d. (below 0.005 g/100 g DM) entered as 0: fructose, sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
+   "note": "Group V, commercial sprouts (flour of the sprouts). Raffinose + stachyose reported only as their sum: 0.2 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. n.d. (below 0.005 g/100 g DM) entered as 0: fructose, sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
   },
   {
    "name": "Peas, sprouted, flour",
@@ -522,14 +522,14 @@
    "table": "Table 2",
    "n": 2,
    "fructan_g": 0,
-   "gos_g": 3.69,
+   "gos_g": 2.59,
    "verbascose_g": 1.1,
    "fructose_g": 0.02,
    "glucose_g": 0.19,
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group V, commercial sprouts (flour of the sprouts). Raffinose + stachyose reported only as their sum: 2.59 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
+   "note": "Group V, commercial sprouts (flour of the sprouts). Raffinose + stachyose reported only as their sum: 2.59 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
   },
   {
    "name": "Lupin, sprouted, flour",
@@ -546,7 +546,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group V, commercial sprouts (flour of the sprouts). Raffinose + stachyose reported only as their sum: 3.44 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). Xylitol-column value 0.15 is an unidentified cyclitol estimated as xylitol (footnote e). n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
+   "note": "Group V, commercial sprouts (flour of the sprouts). Raffinose + stachyose reported only as their sum: 3.44 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. Xylitol-column value 0.15 is an unidentified cyclitol estimated as xylitol (footnote e). n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
   },
   {
    "name": "Buckwheat, sprouted, flour",
@@ -563,7 +563,7 @@
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group V, commercial sprouts (flour of the sprouts). Raffinose + stachyose reported only as their sum: n.d. g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). The verbascose column value 0.29 is fagopyritol B1 estimated as sucrose (footnote g), not verbascose; verbascose entered 0 and FP-B1 excluded from gos_g, as in the printed sum. The sorbitol-column value 0.01 is an unidentified cyclitol (e.g. chiro-/myo-inositol, pinitol) estimated as sorbitol (footnote f), not sorbitol: sorbitol_g entered 0. Printed polyol sum 0.11. Xylitol-column value 0.1 is an unidentified cyclitol estimated as xylitol (footnote e). n.d. (below 0.005 g/100 g DM) entered as 0: mannitol, GOS. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Text: fagopyritol B1 lower in the sprouts than in buckwheat flour (0.29 vs 0.89 g/100 g DM)."
+   "note": "Group V, commercial sprouts (flour of the sprouts). Raffinose + stachyose reported only as their sum: n.d. g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. The verbascose column value 0.29 is fagopyritol B1 estimated as sucrose (footnote g), not verbascose; verbascose entered 0 and FP-B1 excluded from gos_g, as in the printed sum. The sorbitol-column value 0.01 is an unidentified cyclitol (e.g. chiro-/myo-inositol, pinitol) estimated as sorbitol (footnote f), not sorbitol: sorbitol_g entered 0. Printed polyol sum 0.11. Xylitol-column value 0.1 is an unidentified cyclitol estimated as xylitol (footnote e). n.d. (below 0.005 g/100 g DM) entered as 0: mannitol, GOS. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c). Text: fagopyritol B1 lower in the sprouts than in buckwheat flour (0.29 vs 0.89 g/100 g DM)."
   },
   {
    "name": "Lentils, sprouted, flour",
@@ -573,14 +573,14 @@
    "table": "Table 2",
    "n": 2,
    "fructan_g": 0,
-   "gos_g": 2.03,
+   "gos_g": 1.35,
    "verbascose_g": 0.68,
    "fructose_g": 0.17,
    "glucose_g": 0.06,
    "lactose_g": 0,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Group V, commercial sprouts (flour of the sprouts). Raffinose + stachyose reported only as their sum: 1.35 g/100 g DM; gos_g is the printed oligosaccharide sum (raffinose/stachyose + verbascose). Excess fructose (EF) 0.11. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
+   "note": "Group V, commercial sprouts (flour of the sprouts). Raffinose + stachyose reported only as their sum: 1.35 g/100 g DM; gos_g is that raffinose + stachyose sum (the Monash GOS definition); verbascose is recorded apart and not counted. Excess fructose (EF) 0.11. n.d. (below 0.005 g/100 g DM) entered as 0: sorbitol, mannitol. Fructan n.d. (no significant difference between assays A and B, or below 0.1 g/100 g DM) entered as 0. Lactose not detected in any ingredient (footnote c)."
   },
   {
    "name": "Bread, wheat, white loaf (yeast)",
