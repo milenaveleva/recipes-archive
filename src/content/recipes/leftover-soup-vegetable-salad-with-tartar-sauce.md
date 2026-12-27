@@ -178,7 +178,7 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.004
   dietaryAge:
     rating: 2
@@ -229,12 +229,11 @@ nutrition:
     selenium: 12
   processing:
     minimallyProcessedPct: 90
-    ultraProcessedPct: 9
+    ultraProcessedPct: 1.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "pickled gherkins"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -243,18 +242,18 @@ nutrition:
     load: 11.219
     estimatedShare: 0
     ratios:
-      oligos: 2.531
+      oligos: 2.799
       fructose: 10.402
-      polyols: 4.125
+      polyols: 4.131
       lactose: 1.568
     perServing:
-      fructan_g: 0.352
+      fructan_g: 0.406
       gos_g: 0.22
       excessFructose_g: 1.56
       lactose_g: 1.568
       sorbitol_g: 0.163
-      mannitol_g: 0.825
-      total_g: 4.688
+      mannitol_g: 0.826
+      total_g: 4.743
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

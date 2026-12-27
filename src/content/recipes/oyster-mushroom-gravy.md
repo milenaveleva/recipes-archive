@@ -70,23 +70,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 28
+    energyKcal: 29
     energyKj: 119
     protein_g: 0.3
     fat_g: 2.2
     satFat_g: 0.4
-    carbs_g: 1.9
+    carbs_g: 2
     fiber_g: 0.2
     sugar_g: 0.2
-    sodium_mg: 84
+    sodium_mg: 90
     availableCarb_g: 1.8
   glycemic:
-    gi: 65
+    gi: 64
     gl: 1
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: B
     points: 2
@@ -94,32 +94,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
-    nrf: 1.6
-    nr: 21
-    lim: 19.4
+    nrf: 0.9
+    nr: 21.2
+    lim: 20.3
     penalties:
-      satFat: 6.2
-      freeSugar: 0.4
-      sodium: 12.8
+      satFat: 6.1
+      freeSugar: 0.5
+      sodium: 13.7
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 67
+        pct: 66
       - name: "brown rice flour"
         pct: 23
       - name: "low-FODMAP vegetable stock"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 94.8
-    ultraProcessedPct: 5.2
+    minimallyProcessedPct: 94.4
+    ultraProcessedPct: 5.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -132,7 +132,7 @@ nutrition:
     load: 0.052
     estimatedShare: 0
     ratios:
-      oligos: 0.009
+      oligos: 0.01
       fructose: 0.032
       polyols: 0.035
       lactose: 0

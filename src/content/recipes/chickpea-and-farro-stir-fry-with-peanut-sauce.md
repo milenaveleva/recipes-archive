@@ -180,16 +180,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 699
-    energyKj: 2926
-    protein_g: 26
+    energyKcal: 701
+    energyKj: 2932
+    protein_g: 26.2
     fat_g: 29.5
     satFat_g: 4.5
-    carbs_g: 89.2
+    carbs_g: 89.3
     fiber_g: 13.9
     sugar_g: 15.5
-    sodium_mg: 528
-    availableCarb_g: 75.3
+    sodium_mg: 616
+    availableCarb_g: 75.4
   glycemic:
     gi: 52
     gl: 38
@@ -206,18 +206,18 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.034
+    method: fii v11
+    aromaticAdjustment: -0.036
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
-    nr: 48.9
-    lim: 6.5
+    nrf: 41.9
+    nr: 49
+    lim: 7.1
     penalties:
       satFat: 3.2
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "farro"
@@ -229,15 +229,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 184
+    manganese: 185
     niacin: 89
     copper: 88
     vitC: 75
     magnesium: 47
-    zinc: 46
+    zinc: 47
     thiamin: 42
     folate: 42
-    phosphorus: 40
+    phosphorus: 41
     vitB6: 36
     vitE: 34
     pantothenicAcid: 32
@@ -249,7 +249,7 @@ nutrition:
     vitK: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 98.8
+    minimallyProcessedPct: 98.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -258,21 +258,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.913
-    estimatedShare: 0.31
+    load: 8.113
+    estimatedShare: 0.302
     ratios:
-      oligos: 7.913
+      oligos: 8.113
       fructose: 0.048
       polyols: 0.167
       lactose: 0
     perServing:
-      fructan_g: 1.502
+      fructan_g: 1.557
       gos_g: 0.557
       excessFructose_g: 0.007
       lactose_g: 0
       sorbitol_g: 0.033
       mannitol_g: 0
-      total_g: 2.099
+      total_g: 2.154
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

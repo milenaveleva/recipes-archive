@@ -124,8 +124,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 679
-    energyKj: 2842
+    energyKcal: 678
+    energyKj: 2837
     protein_g: 23.5
     fat_g: 29.2
     satFat_g: 4.3
@@ -150,13 +150,13 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.011
+    method: fii v11
+    aromaticAdjustment: -0.012
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
-    nr: 51.9
+    nrf: 44.8
+    nr: 52
     lim: 7.2
     penalties:
       satFat: 3.2
@@ -194,13 +194,12 @@ nutrition:
     calcium: 18
     vitB12: 12
   processing:
-    minimallyProcessedPct: 77.1
-    ultraProcessedPct: 22.9
-    band: highly-processed
+    minimallyProcessedPct: 77
+    ultraProcessedPct: 19
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat breadcrumbs"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -209,18 +208,18 @@ nutrition:
     load: 22
     estimatedShare: 0
     ratios:
-      oligos: 4.406
+      oligos: 4.46
       fructose: 2.687
       polyols: 22
       lactose: 0.112
     perServing:
-      fructan_g: 0.769
+      fructan_g: 0.785
       gos_g: 0.418
       excessFructose_g: 0.403
       lactose_g: 0.112
       sorbitol_g: 0.001
       mannitol_g: 4.4
-      total_g: 6.103
+      total_g: 6.119
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

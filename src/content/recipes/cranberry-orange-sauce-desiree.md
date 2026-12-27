@@ -57,8 +57,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 29
-    energyKj: 120
+    energyKcal: 28
+    energyKj: 116
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
@@ -81,27 +81,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 7
     band: moderate
-    nrf: 58.8
-    nr: 87.7
-    lim: 28.9
+    nrf: 60.7
+    nr: 90.6
+    lim: 29.9
     penalties:
       satFat: 0.1
-      freeSugar: 28.6
+      freeSugar: 29.5
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "maple syrup"
-        pct: 37
+        pct: 39
       - name: "orange juice"
-        pct: 33
+        pct: 32
       - name: "cranberries"
-        pct: 28
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

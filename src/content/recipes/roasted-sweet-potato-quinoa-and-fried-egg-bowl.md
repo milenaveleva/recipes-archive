@@ -87,15 +87,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 561
-    energyKj: 2347
+    energyKj: 2349
     protein_g: 25.2
     fat_g: 21.9
     satFat_g: 4.8
-    carbs_g: 69.5
+    carbs_g: 69.6
     fiber_g: 7.5
-    sugar_g: 7
-    sodium_mg: 515
-    availableCarb_g: 62
+    sugar_g: 7.1
+    sodium_mg: 540
+    availableCarb_g: 62.1
   glycemic:
     gi: 60
     gl: 37
@@ -110,20 +110,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.003
+    method: fii v11
+    aromaticAdjustment: -0.004
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
+    nrf: 40.3
     nr: 48.9
-    lim: 8.3
+    lim: 8.5
     penalties:
       satFat: 4.3
       freeSugar: 0.1
-      sodium: 4
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -155,8 +155,8 @@ nutrition:
     potassium: 20
     vitC: 13
   processing:
-    minimallyProcessedPct: 98.9
-    ultraProcessedPct: 1.1
+    minimallyProcessedPct: 98.8
+    ultraProcessedPct: 1.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -166,21 +166,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.081
-    estimatedShare: 0.011
+    load: 1.087
+    estimatedShare: 0.012
     ratios:
-      oligos: 1.081
+      oligos: 1.087
       fructose: 0
       polyols: 0.958
       lactose: 0
     perServing:
-      fructan_g: 0.062
+      fructan_g: 0.064
       gos_g: 0.228
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.192
-      total_g: 0.482
+      total_g: 0.484
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

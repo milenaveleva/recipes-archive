@@ -116,9 +116,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -162,11 +162,9 @@ nutrition:
     copper: 10
   processing:
     minimallyProcessedPct: 74.9
-    ultraProcessedPct: 25.1
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "trappista cheese"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
@@ -175,18 +173,18 @@ nutrition:
     load: 3.75
     estimatedShare: 1
     ratios:
-      oligos: 0.849
+      oligos: 0.928
       fructose: 0.053
       polyols: 0
       lactose: 3.75
     perServing:
-      fructan_g: 0.133
+      fructan_g: 0.148
       gos_g: 0.037
       excessFructose_g: 0.008
       lactose_g: 3.75
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.928
+      total_g: 3.944
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

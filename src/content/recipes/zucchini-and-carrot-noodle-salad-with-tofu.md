@@ -161,23 +161,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 473
-    energyKj: 1980
-    protein_g: 29.1
+    energyKcal: 474
+    energyKj: 1982
+    protein_g: 29.2
     fat_g: 28.2
     satFat_g: 2.9
-    carbs_g: 30
+    carbs_g: 30.1
     fiber_g: 9.7
     sugar_g: 16
-    sodium_mg: 197
-    availableCarb_g: 20.3
+    sodium_mg: 219
+    availableCarb_g: 20.4
   glycemic:
-    gi: 36
+    gi: 35
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 57
   nutriScore:
     grade: A
     points: -2
@@ -187,18 +187,18 @@ nutrition:
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.04
+    method: fii v11
+    aromaticAdjustment: -0.042
   balance:
     score: 8
     band: high
-    nrf: 75.3
-    nr: 80.2
-    lim: 4.9
+    nrf: 75.1
+    nr: 80.3
+    lim: 5.1
     penalties:
       satFat: 3
       freeSugar: 0.1
-      sodium: 1.8
+      sodium: 2
     coverage: 1
     energySources:
       - name: "almond butter"
@@ -230,7 +230,7 @@ nutrition:
     potassium: 23
     pantothenicAcid: 14
   processing:
-    minimallyProcessedPct: 62.5
+    minimallyProcessedPct: 62.4
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -241,21 +241,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.479
-    estimatedShare: 0.193
+    load: 7.999
+    estimatedShare: 0.181
     ratios:
-      oligos: 7.479
+      oligos: 7.999
       fructose: 2.153
       polyols: 0.226
       lactose: 0
     perServing:
-      fructan_g: 1.24
+      fructan_g: 1.345
       gos_g: 0.442
       excessFructose_g: 0.323
       lactose_g: 0
       sorbitol_g: 0.045
       mannitol_g: 0
-      total_g: 2.05
+      total_g: 2.155
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

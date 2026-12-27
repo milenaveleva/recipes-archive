@@ -120,7 +120,7 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -163,32 +163,31 @@ nutrition:
     thiamin: 11
   processing:
     minimallyProcessedPct: 75.9
-    ultraProcessedPct: 24.1
+    ultraProcessedPct: 22.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "dark chocolate"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.939
-    estimatedShare: 0.717
+    load: 2.984
+    estimatedShare: 0.72
     ratios:
-      oligos: 2.939
+      oligos: 2.984
       fructose: 0.6
       polyols: 0.042
       lactose: 0.027
     perServing:
-      fructan_g: 0.509
+      fructan_g: 0.518
       gos_g: 0.201
       excessFructose_g: 0.09
       lactose_g: 0.027
       sorbitol_g: 0.008
       mannitol_g: 0
-      total_g: 0.836
+      total_g: 0.844
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -97,7 +97,7 @@ nutrition:
     carbs_g: 3.5
     fiber_g: 1.1
     sugar_g: 1.3
-    sodium_mg: 21
+    sodium_mg: 24
     availableCarb_g: 2.4
   glycemic:
     gi: 27
@@ -113,20 +113,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.009
   balance:
     score: 6
     band: moderate
-    nrf: 30.6
-    nr: 37.4
-    lim: 6.9
+    nrf: 30.5
+    nr: 37.5
+    lim: 7
     penalties:
       satFat: 4.9
       freeSugar: 1.2
-      sodium: 0.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "grapeseed oil"
@@ -147,21 +147,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.16
+    load: 2.177
     estimatedShare: 0
     ratios:
-      oligos: 2.16
+      oligos: 2.177
       fructose: 0.37
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.431
+      fructan_g: 0.434
       gos_g: 0.002
       excessFructose_g: 0.056
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.488
+      total_g: 0.492
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -146,14 +146,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 393
-    energyKj: 1643
+    energyKj: 1644
     protein_g: 17.2
     fat_g: 19.3
     satFat_g: 3.6
     carbs_g: 41.1
     fiber_g: 8.3
     sugar_g: 10.7
-    sodium_mg: 995
+    sodium_mg: 1002
     availableCarb_g: 32.8
   glycemic:
     gi: 38
@@ -171,18 +171,18 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 6
     band: moderate
-    nrf: 31
+    nrf: 30.9
     nr: 46.9
-    lim: 15.9
+    lim: 16
     penalties:
       satFat: 4.6
       freeSugar: 0.3
-      sodium: 11
+      sodium: 11.1
     coverage: 0.98
     energySources:
       - name: "cashews"
@@ -213,7 +213,7 @@ nutrition:
     vitE: 11
     vitB12: 10
   processing:
-    minimallyProcessedPct: 94.7
+    minimallyProcessedPct: 94.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -222,21 +222,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.194
-    estimatedShare: 0.173
+    load: 25.281
+    estimatedShare: 0.176
     ratios:
-      oligos: 25.194
+      oligos: 25.281
       fructose: 0.819
       polyols: 17.124
       lactose: 0
     perServing:
-      fructan_g: 4.361
+      fructan_g: 4.379
       gos_g: 1.172
       excessFructose_g: 0.123
       lactose_g: 0
       sorbitol_g: 0.208
       mannitol_g: 3.425
-      total_g: 9.289
+      total_g: 9.307
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

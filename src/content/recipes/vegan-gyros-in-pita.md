@@ -148,23 +148,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1948
-    protein_g: 33.5
-    fat_g: 11.6
-    satFat_g: 1.8
-    carbs_g: 60.6
-    fiber_g: 8.7
-    sugar_g: 12.4
+    energyKcal: 475
+    energyKj: 1986
+    protein_g: 34.7
+    fat_g: 11.9
+    satFat_g: 1.9
+    carbs_g: 61
+    fiber_g: 8.8
+    sugar_g: 12.5
     sodium_mg: 761
-    availableCarb_g: 51.8
+    availableCarb_g: 52.2
   glycemic:
     gi: 49
-    gl: 24
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: -1
@@ -172,78 +172,77 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.017
+    method: fii v11
+    aromaticAdjustment: -0.018
   balance:
     score: 6
     band: moderate
-    nrf: 39
-    nr: 48.9
-    lim: 9.9
+    nrf: 38.9
+    nr: 48.7
+    lim: 9.8
     penalties:
       satFat: 2
       freeSugar: 0.9
-      sodium: 7.1
+      sodium: 7
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
-        pct: 37
+        pct: 36
       - name: "seitan strips"
-        pct: 31
+        pct: 32
       - name: "extra virgin olive oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 107
-    niacin: 94
+    niacin: 95
     manganese: 90
-    copper: 57
+    copper: 58
     vitK: 38
     thiamin: 29
-    iron: 27
+    iron: 28
     vitE: 26
     zinc: 24
     magnesium: 23
     vitB6: 22
+    folate: 22
     pantothenicAcid: 20
-    folate: 20
     phosphorus: 19
     vitC: 18
     potassium: 15
-    riboflavin: 12
+    riboflavin: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 24
-    ultraProcessedPct: 76
+    minimallyProcessedPct: 23.6
+    ultraProcessedPct: 68.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "seitan strips"
       - "whole-wheat pitas"
-      - "plain plant-based yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.632
+    load: 6.03
     estimatedShare: 0
     ratios:
-      oligos: 5.632
+      oligos: 6.03
       fructose: 3.259
-      polyols: 0
+      polyols: 0.007
       lactose: 0.008
     perServing:
-      fructan_g: 1.216
-      gos_g: 0.105
+      fructan_g: 1.294
+      gos_g: 0.106
       excessFructose_g: 0.489
       lactose_g: 0.008
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 1.818
+      mannitol_g: 0.001
+      total_g: 1.899
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

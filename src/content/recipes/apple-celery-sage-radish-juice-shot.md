@@ -76,7 +76,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
@@ -88,6 +88,8 @@ nutrition:
       freeSugar: 39.1
       sodium: 3.1
     coverage: 0.08
+    underReported:
+      - vitE
     energySources:
       - name: "apple"
         pct: 84

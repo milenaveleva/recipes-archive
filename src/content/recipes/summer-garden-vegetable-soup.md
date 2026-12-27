@@ -159,23 +159,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 172
-    energyKj: 720
+    energyKcal: 173
+    energyKj: 723
     protein_g: 5.3
     fat_g: 8.5
     satFat_g: 1.7
-    carbs_g: 20.6
+    carbs_g: 20.8
     fiber_g: 4.3
-    sugar_g: 6.4
-    sodium_mg: 763
-    availableCarb_g: 16.3
+    sugar_g: 6.5
+    sodium_mg: 812
+    availableCarb_g: 16.4
   glycemic:
     gi: 50
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 66
   nutriScore:
     grade: B
     points: 2
@@ -185,25 +185,25 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 48
+    nrf: 46.8
     nr: 72.8
-    lim: 24.9
+    lim: 26
     penalties:
       satFat: 5
       freeSugar: 0.6
-      sodium: 19.3
+      sodium: 20.4
     coverage: 1
     energySources:
       - name: "olive oil"
         pct: 35
       - name: "red potatoes"
         pct: 23
-      - name: "fresh sweetcorn kernels"
+      - name: "low-FODMAP vegetable stock"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -213,17 +213,17 @@ nutrition:
     vitA: 22
     copper: 20
     niacin: 16
+    potassium: 16
     manganese: 16
     vitB6: 15
-    potassium: 15
+    riboflavin: 13
     thiamin: 12
-    riboflavin: 12
+    pantothenicAcid: 11
     magnesium: 11
     vitE: 10
-    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 85.7
-    ultraProcessedPct: 7.2
+    minimallyProcessedPct: 85.3
+    ultraProcessedPct: 7.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -236,18 +236,18 @@ nutrition:
     load: 1.853
     estimatedShare: 0.076
     ratios:
-      oligos: 0.65
+      oligos: 0.916
       fructose: 1.081
       polyols: 0.772
       lactose: 0.004
     perServing:
-      fructan_g: 0.121
+      fructan_g: 0.174
       gos_g: 0.009
       excessFructose_g: 0.162
       lactose_g: 0.004
       sorbitol_g: 0.154
       mannitol_g: 0.052
-      total_g: 0.502
+      total_g: 0.555
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

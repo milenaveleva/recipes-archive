@@ -157,16 +157,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 761
-    energyKj: 3183
-    protein_g: 39.3
+    energyKcal: 762
+    energyKj: 3186
+    protein_g: 39.4
     fat_g: 42.8
     satFat_g: 8.2
-    carbs_g: 61
+    carbs_g: 61.1
     fiber_g: 15.2
     sugar_g: 35.2
-    sodium_mg: 376
-    availableCarb_g: 45.8
+    sodium_mg: 419
+    availableCarb_g: 45.9
   glycemic:
     gi: 30
     gl: 13
@@ -183,8 +183,8 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   dietaryAge:
     rating: 7
     band: high
@@ -194,13 +194,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.6
-    nr: 66.2
-    lim: 7.6
+    nrf: 58.4
+    nr: 66.3
+    lim: 7.9
     penalties:
       satFat: 5.4
       freeSugar: 0.1
-      sodium: 2.1
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -214,7 +214,7 @@ nutrition:
   micronutrients:
     manganese: 142
     niacin: 113
-    copper: 112
+    copper: 113
     vitK: 98
     folate: 79
     vitA: 74
@@ -222,18 +222,18 @@ nutrition:
     vitC: 63
     vitB6: 63
     pantothenicAcid: 58
-    riboflavin: 51
+    riboflavin: 52
     vitE: 50
     phosphorus: 48
     zinc: 45
-    potassium: 42
+    potassium: 43
     iron: 39
     thiamin: 38
     calcium: 38
     selenium: 34
     choline: 28
   processing:
-    minimallyProcessedPct: 86
+    minimallyProcessedPct: 85.9
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -244,21 +244,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.762
-    estimatedShare: 0.115
+    load: 13.54
+    estimatedShare: 0.109
     ratios:
-      oligos: 12.762
+      oligos: 13.54
       fructose: 5.601
       polyols: 0.451
       lactose: 0
     perServing:
-      fructan_g: 2.189
+      fructan_g: 2.346
       gos_g: 0.707
       excessFructose_g: 0.84
       lactose_g: 0
       sorbitol_g: 0.09
       mannitol_g: 0
-      total_g: 3.826
+      total_g: 3.984
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

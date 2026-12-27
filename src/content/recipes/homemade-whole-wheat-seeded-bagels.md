@@ -145,7 +145,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -182,32 +182,31 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 90.7
-    ultraProcessedPct: 9.3
+    ultraProcessedPct: 5.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "cream cheese"
-      - "sliced cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.032
-    estimatedShare: 0.054
+    load: 3.211
+    estimatedShare: 0.051
     ratios:
-      oligos: 3.032
+      oligos: 3.211
       fructose: 0.917
       polyols: 0.02
       lactose: 0.181
     perServing:
-      fructan_g: 0.714
+      fructan_g: 0.768
       gos_g: 0.195
       excessFructose_g: 0.137
       lactose_g: 0.181
       sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 1.232
+      total_g: 1.286
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -125,23 +125,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 665
-    energyKj: 2783
-    protein_g: 41.4
+    energyKcal: 666
+    energyKj: 2786
+    protein_g: 41.5
     fat_g: 24
     satFat_g: 2.8
     carbs_g: 73.1
     fiber_g: 5.1
     sugar_g: 6.3
-    sodium_mg: 939
-    availableCarb_g: 68
+    sodium_mg: 982
+    availableCarb_g: 68.1
   glycemic:
     gi: 66
     gl: 43
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: 0
@@ -151,8 +151,8 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.029
+    method: fii v11
+    aromaticAdjustment: -0.03
   dietaryAge:
     rating: 1
     band: low
@@ -162,13 +162,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.2
-    nr: 40.3
-    lim: 9.1
+    nrf: 31
+    nr: 40.4
+    lim: 9.4
     penalties:
       satFat: 2.1
       freeSugar: 0.9
-      sodium: 6.1
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -180,11 +180,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 135
+    manganese: 136
     copper: 118
     niacin: 80
     vitE: 59
-    phosphorus: 54
+    phosphorus: 55
     magnesium: 46
     vitK: 45
     zinc: 42
@@ -193,11 +193,11 @@ nutrition:
     selenium: 31
     pantothenicAcid: 24
     potassium: 22
-    iron: 16
+    iron: 17
     riboflavin: 14
     calcium: 13
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.4
     ultraProcessedPct: 0.7
     band: minimally-processed
     containsUltraProcessed: true
@@ -208,21 +208,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.554
+    load: 13.573
     estimatedShare: 0.001
     ratios:
-      oligos: 13.554
+      oligos: 13.573
       fructose: 2.529
-      polyols: 0
+      polyols: 0.027
       lactose: 0
     perServing:
-      fructan_g: 2.659
+      fructan_g: 2.664
       gos_g: 0.076
       excessFructose_g: 0.379
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 3.114
+      mannitol_g: 0.005
+      total_g: 3.125
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

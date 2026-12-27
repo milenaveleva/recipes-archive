@@ -170,14 +170,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 501
-    energyKj: 2096
+    energyKj: 2097
     protein_g: 16.6
     fat_g: 29.1
     satFat_g: 9.4
     carbs_g: 45.6
     fiber_g: 6.2
     sugar_g: 6.1
-    sodium_mg: 177
+    sodium_mg: 198
     availableCarb_g: 38.5
   glycemic:
     gi: 72
@@ -193,20 +193,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 6
     band: moderate
-    nrf: 32.9
-    nr: 43.8
-    lim: 10.9
+    nrf: 32.7
+    nr: 43.9
+    lim: 11.1
     penalties:
       satFat: 9.4
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -220,7 +220,7 @@ nutrition:
   micronutrients:
     copper: 65
     vitB6: 64
-    riboflavin: 47
+    riboflavin: 48
     pantothenicAcid: 45
     manganese: 45
     niacin: 44
@@ -240,7 +240,7 @@ nutrition:
     iron: 16
     calcium: 10
   processing:
-    minimallyProcessedPct: 83.6
+    minimallyProcessedPct: 83.5
     ultraProcessedPct: 16
     band: moderately-processed
     containsUltraProcessed: true
@@ -252,21 +252,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.023
+    load: 32.75
     estimatedShare: 0
     ratios:
-      oligos: 32.023
+      oligos: 32.75
       fructose: 0.501
       polyols: 4.122
       lactose: 2.012
     perServing:
-      fructan_g: 5.941
+      fructan_g: 6.087
       gos_g: 0.673
       excessFructose_g: 0.075
       lactose_g: 2.012
       sorbitol_g: 0.053
       mannitol_g: 0.824
-      total_g: 9.578
+      total_g: 9.724
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

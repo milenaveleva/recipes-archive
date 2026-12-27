@@ -112,23 +112,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1433
+    energyKcal: 343
+    energyKj: 1436
     protein_g: 6.3
     fat_g: 15.8
     satFat_g: 2.3
-    carbs_g: 46.6
+    carbs_g: 46.8
     fiber_g: 5.8
     sugar_g: 17
     sodium_mg: 16
-    availableCarb_g: 40.1
+    availableCarb_g: 40.3
   glycemic:
     gi: 66
     gl: 26
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: C
     points: 3
@@ -136,14 +136,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
-    method: fii v10
+    score: -0.2
+    band: neutral
+    method: fii v11
   balance:
     score: 5
     band: moderate
     nrf: 19.2
-    nr: 27.2
+    nr: 27.1
     lim: 7.9
     penalties:
       satFat: 3.4
@@ -152,7 +152,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 36
       - name: "whole-wheat flour"
         pct: 32
       - name: "apples"
@@ -172,11 +172,9 @@ nutrition:
     vitK: 10
   processing:
     minimallyProcessedPct: 98.4
-    ultraProcessedPct: 1.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -185,18 +183,18 @@ nutrition:
     load: 25.897
     estimatedShare: 0
     ratios:
-      oligos: 2.021
+      oligos: 2.111
       fructose: 23.929
       polyols: 1.968
       lactose: 0.023
     perServing:
-      fructan_g: 0.424
+      fructan_g: 0.451
       gos_g: 0.14
       excessFructose_g: 3.589
       lactose_g: 0.023
       sorbitol_g: 0.394
       mannitol_g: 0
-      total_g: 4.569
+      total_g: 4.596
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

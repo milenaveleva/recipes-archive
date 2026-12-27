@@ -262,10 +262,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.2
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 8
     band: high
@@ -307,11 +307,9 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 84.3
-    ultraProcessedPct: 15.7
-    band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plain soy yogurt"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -320,18 +318,18 @@ nutrition:
     load: 42.379
     estimatedShare: 0
     ratios:
-      oligos: 8.537
+      oligos: 9.059
       fructose: 3.311
       polyols: 42.379
       lactose: 0.252
     perServing:
-      fructan_g: 1.176
+      fructan_g: 1.28
       gos_g: 0.777
       excessFructose_g: 0.497
       lactose_g: 0.252
       sorbitol_g: 0.006
       mannitol_g: 8.476
-      total_g: 11.183
+      total_g: 11.288
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

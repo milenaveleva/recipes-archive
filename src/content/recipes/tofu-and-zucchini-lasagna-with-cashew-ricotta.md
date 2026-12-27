@@ -193,19 +193,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 536
-    energyKj: 2244
-    protein_g: 31.7
+    energyKcal: 537
+    energyKj: 2248
+    protein_g: 31.8
     fat_g: 28.9
     satFat_g: 4.7
-    carbs_g: 42
+    carbs_g: 42.1
     fiber_g: 9.4
     sugar_g: 12.2
-    sodium_mg: 368
-    availableCarb_g: 32.6
+    sodium_mg: 421
+    availableCarb_g: 32.7
   glycemic:
-    gi: 20
-    gl: 6
+    gi: 28
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -219,22 +219,22 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.011
   balance:
     score: 7
     band: moderate
-    nrf: 52.7
-    nr: 62
-    lim: 9.3
+    nrf: 52.4
+    nr: 62.1
+    lim: 9.7
     penalties:
       satFat: 4.4
       freeSugar: 1.9
-      sodium: 3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 46
+        pct: 45
       - name: "extra-firm tofu"
         pct: 23
       - name: "brown lentils"
@@ -244,7 +244,7 @@ nutrition:
   micronutrients:
     copper: 169
     vitK: 132
-    manganese: 111
+    manganese: 112
     niacin: 80
     thiamin: 72
     magnesium: 58
@@ -258,11 +258,11 @@ nutrition:
     vitE: 27
     potassium: 27
     riboflavin: 25
-    pantothenicAcid: 19
+    pantothenicAcid: 20
     vitC: 17
     vitA: 13
   processing:
-    minimallyProcessedPct: 64
+    minimallyProcessedPct: 63.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -271,21 +271,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.616
-    estimatedShare: 0.677
+    load: 9.745
+    estimatedShare: 0.671
     ratios:
-      oligos: 9.616
+      oligos: 9.745
       fructose: 0.958
       polyols: 0.001
       lactose: 0.001
     perServing:
-      fructan_g: 1.019
+      fructan_g: 1.056
       gos_g: 1.514
       excessFructose_g: 0.144
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.678
+      total_g: 2.715
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

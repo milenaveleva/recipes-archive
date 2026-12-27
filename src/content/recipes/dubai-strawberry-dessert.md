@@ -112,39 +112,39 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1067
-    energyKj: 4464
+    energyKcal: 1074
+    energyKj: 4493
     protein_g: 23.5
     fat_g: 59.9
     satFat_g: 16.7
-    carbs_g: 116.7
+    carbs_g: 118.4
     fiber_g: 17.6
     sugar_g: 29.9
     sodium_mg: 22
-    availableCarb_g: 99.1
+    availableCarb_g: 100.8
   glycemic:
-    gi: 68
-    gl: 67
+    gi: 69
+    gl: 68
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 62
   nutriScore:
     grade: C
-    points: 5
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
-    nrf: 24.3
-    nr: 36
-    lim: 11.7
+    nrf: 24.2
+    nr: 35.8
+    lim: 11.6
     penalties:
       satFat: 7.8
       freeSugar: 3.8
@@ -179,8 +179,8 @@ nutrition:
     riboflavin: 16
     calcium: 10
   processing:
-    minimallyProcessedPct: 69.3
-    ultraProcessedPct: 30.7
+    minimallyProcessedPct: 69.5
+    ultraProcessedPct: 30.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -191,21 +191,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.716
-    estimatedShare: 0.621
+    load: 11.859
+    estimatedShare: 0.614
     ratios:
-      oligos: 11.716
+      oligos: 11.859
       fructose: 4.797
       polyols: 0.066
       lactose: 0
     perServing:
-      fructan_g: 0.905
+      fructan_g: 0.948
       gos_g: 2.61
       excessFructose_g: 0.72
       lactose_g: 0
       sorbitol_g: 0.013
       mannitol_g: 0
-      total_g: 4.248
+      total_g: 4.291
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

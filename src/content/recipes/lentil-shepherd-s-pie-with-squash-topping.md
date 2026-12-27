@@ -198,23 +198,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1814
-    protein_g: 25.9
+    energyKcal: 434
+    energyKj: 1815
+    protein_g: 26
     fat_g: 4.1
     satFat_g: 0.7
-    carbs_g: 81.5
+    carbs_g: 81.6
     fiber_g: 17.5
     sugar_g: 14.3
-    sodium_mg: 523
+    sodium_mg: 545
     availableCarb_g: 64.1
   glycemic:
     gi: 30
-    gl: 19
+    gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -6
@@ -222,20 +222,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 8
     band: high
-    nrf: 83.4
+    nrf: 83.2
     nr: 89.6
-    lim: 6.2
+    lim: 6.4
     penalties:
       satFat: 0.8
       freeSugar: 0.2
-      sodium: 5.2
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -249,25 +249,25 @@ nutrition:
   micronutrients:
     copper: 96
     vitA: 89
-    manganese: 85
+    manganese: 86
     thiamin: 68
     niacin: 60
     vitC: 55
-    folate: 52
+    folate: 53
     vitB6: 42
-    iron: 41
+    iron: 42
     zinc: 34
+    phosphorus: 31
     vitK: 30
-    phosphorus: 30
     potassium: 29
     magnesium: 28
-    pantothenicAcid: 26
+    pantothenicAcid: 27
     riboflavin: 24
     vitE: 19
     choline: 15
     calcium: 12
   processing:
-    minimallyProcessedPct: 94.9
+    minimallyProcessedPct: 94.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -276,21 +276,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.023
-    estimatedShare: 0.021
+    load: 11.273
+    estimatedShare: 0.02
     ratios:
-      oligos: 10.023
+      oligos: 11.273
       fructose: 4.825
       polyols: 2.039
       lactose: 0
     perServing:
-      fructan_g: 1.357
+      fructan_g: 1.657
       gos_g: 0.945
       excessFructose_g: 0.724
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.408
-      total_g: 3.433
+      total_g: 3.733
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

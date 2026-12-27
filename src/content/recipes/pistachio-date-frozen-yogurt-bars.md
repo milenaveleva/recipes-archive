@@ -68,7 +68,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -95,31 +95,29 @@ nutrition:
     thiamin: 11
   processing:
     minimallyProcessedPct: 68.2
-    ultraProcessedPct: 31.8
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plain unsweetened soy yogurt"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.457
-    estimatedShare: 0.825
+    load: 2.573
+    estimatedShare: 0.799
     ratios:
-      oligos: 2.457
+      oligos: 2.573
       fructose: 0.183
       polyols: 0.315
       lactose: 0
     perServing:
-      fructan_g: 0.123
+      fructan_g: 0.146
       gos_g: 0.601
       excessFructose_g: 0.027
       lactose_g: 0
       sorbitol_g: 0.063
       mannitol_g: 0
-      total_g: 0.814
+      total_g: 0.837
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

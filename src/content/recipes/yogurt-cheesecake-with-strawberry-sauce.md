@@ -148,9 +148,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -181,11 +181,9 @@ nutrition:
     niacin: 13
   processing:
     minimallyProcessedPct: 98.7
-    ultraProcessedPct: 1.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

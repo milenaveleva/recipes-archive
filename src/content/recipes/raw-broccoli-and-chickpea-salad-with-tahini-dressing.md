@@ -156,15 +156,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 457
-    energyKj: 1912
-    protein_g: 22.5
+    energyKj: 1914
+    protein_g: 22.6
     fat_g: 21
     satFat_g: 2.5
-    carbs_g: 52.3
+    carbs_g: 52.4
     fiber_g: 17.4
     sugar_g: 16.6
-    sodium_mg: 304
-    availableCarb_g: 34.9
+    sodium_mg: 340
+    availableCarb_g: 35
   glycemic:
     gi: 37
     gl: 12
@@ -179,20 +179,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.008
+    method: fii v11
+    aromaticAdjustment: -0.009
   balance:
     score: 9
     band: high
-    nrf: 129.9
+    nrf: 129.5
     nr: 138.2
-    lim: 8.3
+    lim: 8.6
     penalties:
       satFat: 2.8
       freeSugar: 2.7
-      sodium: 2.9
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "tahini"
@@ -209,13 +209,13 @@ nutrition:
     vitK: 90
     copper: 82
     vitE: 59
-    niacin: 42
+    niacin: 43
     thiamin: 41
     folate: 34
     magnesium: 32
     riboflavin: 30
-    iron: 27
-    phosphorus: 27
+    iron: 28
+    phosphorus: 28
     potassium: 27
     vitB6: 23
     zinc: 23
@@ -224,7 +224,7 @@ nutrition:
     pantothenicAcid: 15
     selenium: 12
   processing:
-    minimallyProcessedPct: 98.3
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -236,18 +236,18 @@ nutrition:
     load: 9.654
     estimatedShare: 0
     ratios:
-      oligos: 6.088
+      oligos: 6.373
       fructose: 7.534
       polyols: 2.12
       lactose: 0
     perServing:
-      fructan_g: 0.619
+      fructan_g: 0.689
       gos_g: 0.939
       excessFructose_g: 1.13
       lactose_g: 0
       sorbitol_g: 0.424
       mannitol_g: 0
-      total_g: 3.111
+      total_g: 3.181
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

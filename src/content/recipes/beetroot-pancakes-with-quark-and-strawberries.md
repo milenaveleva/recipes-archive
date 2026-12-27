@@ -148,7 +148,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -187,11 +187,9 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 84.9
-    ultraProcessedPct: 3.1
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

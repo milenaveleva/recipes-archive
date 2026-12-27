@@ -110,7 +110,7 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 5
@@ -157,32 +157,31 @@ nutrition:
     vitD: 10
   processing:
     minimallyProcessedPct: 49.3
-    ultraProcessedPct: 50.7
+    ultraProcessedPct: 29.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat tortilla"
-      - "reduced-fat Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.496
+    load: 1.462
     estimatedShare: 0
     ratios:
-      oligos: 1.496
+      oligos: 1.462
       fructose: 1.087
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.381
+      fructan_g: 0.374
       gos_g: 0.039
       excessFructose_g: 0.163
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.583
+      total_g: 0.576
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

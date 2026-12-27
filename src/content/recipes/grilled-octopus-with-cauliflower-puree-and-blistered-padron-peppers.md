@@ -139,8 +139,8 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 549
-    energyKj: 2296
+    energyKcal: 548
+    energyKj: 2294
     protein_g: 25.3
     fat_g: 44.7
     satFat_g: 6.5
@@ -163,14 +163,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 7
     band: moderate
-    nrf: 53.6
-    nr: 63.5
+    nrf: 53.7
+    nr: 63.6
     lim: 9.9
     penalties:
       satFat: 5.9
@@ -217,18 +217,18 @@ nutrition:
     load: 21.128
     estimatedShare: 0
     ratios:
-      oligos: 2.282
+      oligos: 2.554
       fructose: 1.395
       polyols: 21.128
       lactose: 0
     perServing:
-      fructan_g: 0.229
+      fructan_g: 0.283
       gos_g: 0.331
       excessFructose_g: 0.209
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 4.226
-      total_g: 4.994
+      total_g: 5.049
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

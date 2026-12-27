@@ -54,7 +54,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 36
-    energyKj: 152
+    energyKj: 151
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
@@ -77,23 +77,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
-    nrf: -9.5
-    nr: 30.9
-    lim: 40.4
+    nrf: -9.6
+    nr: 31.3
+    lim: 40.8
     penalties:
       satFat: 0.1
-      freeSugar: 35.9
-      sodium: 4.3
+      freeSugar: 36.3
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 72
+        pct: 73
       - name: "fresh cranberries"
         pct: 16
       - name: "prepared horseradish"
@@ -101,8 +101,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 88.4
-    ultraProcessedPct: 11.6
+    minimallyProcessedPct: 88.3
+    ultraProcessedPct: 11.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

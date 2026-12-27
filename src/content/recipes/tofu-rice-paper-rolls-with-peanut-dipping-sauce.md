@@ -168,16 +168,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2395
-    protein_g: 18.9
-    fat_g: 31.2
+    energyKcal: 574
+    energyKj: 2401
+    protein_g: 19
+    fat_g: 31.3
     satFat_g: 5.5
-    carbs_g: 55.8
+    carbs_g: 56.1
     fiber_g: 4.8
     sugar_g: 9.9
-    sodium_mg: 408
-    availableCarb_g: 51.1
+    sodium_mg: 452
+    availableCarb_g: 51.3
   glycemic:
     gi: 53
     gl: 27
@@ -194,23 +194,23 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 6
     band: moderate
-    cmlPer100kcal: 0.279
+    cmlPer100kcal: 0.28
     coverage: 0.63
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 5
     band: moderate
-    nrf: 27.9
-    nr: 36.8
-    lim: 8.9
+    nrf: 27.6
+    nr: 36.9
+    lim: 9.2
     penalties:
       satFat: 4.8
       freeSugar: 1.1
-      sodium: 3.1
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -230,11 +230,11 @@ nutrition:
     vitK: 26
     magnesium: 25
     vitE: 22
+    zinc: 21
     vitC: 20
     phosphorus: 20
-    zinc: 20
+    riboflavin: 19
     selenium: 19
-    riboflavin: 18
     vitB6: 18
     thiamin: 15
     folate: 15
@@ -248,24 +248,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.332
-    estimatedShare: 0.296
+    load: 1.431
+    estimatedShare: 0.28
     ratios:
-      oligos: 1.332
+      oligos: 1.431
       fructose: 0.183
       polyols: 0.101
       lactose: 0
     perServing:
-      fructan_g: 0.27
+      fructan_g: 0.292
       gos_g: 0.12
       excessFructose_g: 0.027
       lactose_g: 0
       sorbitol_g: 0.02
-      mannitol_g: 0
-      total_g: 0.437
+      mannitol_g: 0.001
+      total_g: 0.46
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

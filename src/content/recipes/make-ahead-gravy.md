@@ -69,35 +69,35 @@ nutrition:
     carbs_g: 2
     fiber_g: 0.1
     sugar_g: 0.2
-    sodium_mg: 95
+    sodium_mg: 102
     availableCarb_g: 1.9
   glycemic:
-    gi: 67
+    gi: 66
     gl: 1
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 2
     band: poor
-    nrf: -0.6
-    nr: 19.9
-    lim: 20.5
+    nrf: -1.3
+    nr: 20.1
+    lim: 21.4
     penalties:
       satFat: 6.3
       freeSugar: 0.5
-      sodium: 13.7
+      sodium: 14.6
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -109,8 +109,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 94.4
-    ultraProcessedPct: 5.6
+    minimallyProcessedPct: 94
+    ultraProcessedPct: 6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

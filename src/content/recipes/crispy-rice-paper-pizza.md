@@ -71,16 +71,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 240
-    energyKj: 1004
+    energyKcal: 241
+    energyKj: 1010
     protein_g: 10.9
     fat_g: 18.2
     satFat_g: 6.6
-    carbs_g: 8.2
+    carbs_g: 8.6
     fiber_g: 0.3
     sugar_g: 0.4
     sodium_mg: 572
-    availableCarb_g: 7.9
+    availableCarb_g: 8.3
   glycemic:
     gi: 56
     gl: 4
@@ -90,24 +90,24 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 14
+    points: 17
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
-    nrf: 10.6
-    nr: 34.7
-    lim: 24.1
+    nrf: 10.5
+    nr: 34.5
+    lim: 24
     penalties:
-      satFat: 13.8
+      satFat: 13.7
       freeSugar: 0
-      sodium: 10.4
+      sodium: 10.3
     coverage: 1
     energySources:
       - name: "grated cheese"
@@ -115,7 +115,7 @@ nutrition:
       - name: "eggs"
         pct: 29
       - name: "sunflower oil"
-        pct: 26
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -132,32 +132,30 @@ nutrition:
     zinc: 13
     niacin: 12
   processing:
-    minimallyProcessedPct: 55.4
-    ultraProcessedPct: 32.4
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "grated cheese"
+    minimallyProcessedPct: 55.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.739
-    estimatedShare: 0.286
+    load: 0.838
+    estimatedShare: 0.253
     ratios:
-      oligos: 0.739
+      oligos: 0.838
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.109
+      fructan_g: 0.129
       gos_g: 0.039
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.148
+      total_g: 0.168
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

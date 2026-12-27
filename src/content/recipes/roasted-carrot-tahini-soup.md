@@ -163,22 +163,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 306
-    energyKj: 1278
+    energyKj: 1282
     protein_g: 7.1
     fat_g: 21
     satFat_g: 5.1
-    carbs_g: 25.2
+    carbs_g: 25.4
     fiber_g: 7.2
     sugar_g: 10.3
-    sodium_mg: 799
-    availableCarb_g: 18.1
+    sodium_mg: 846
+    availableCarb_g: 18.2
   glycemic:
     gi: 27
-    gl: 5
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 65
   nutriScore:
     grade: C
     points: 3
@@ -188,18 +188,18 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.008
   balance:
     score: 7
     band: moderate
-    nrf: 71.8
-    nr: 91.9
-    lim: 20.1
+    nrf: 71.1
+    nr: 91.8
+    lim: 20.7
     penalties:
       satFat: 8.3
       freeSugar: 0.4
-      sodium: 11.4
+      sodium: 12
     coverage: 1
     energySources:
       - name: "tahini"
@@ -212,10 +212,10 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 155
-    copper: 56
+    copper: 57
     manganese: 40
     vitK: 36
-    thiamin: 31
+    thiamin: 32
     niacin: 28
     phosphorus: 21
     riboflavin: 19
@@ -230,8 +230,8 @@ nutrition:
     calcium: 12
     iron: 12
   processing:
-    minimallyProcessedPct: 87.7
-    ultraProcessedPct: 12.3
+    minimallyProcessedPct: 87.5
+    ultraProcessedPct: 12.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -239,24 +239,24 @@ nutrition:
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 2.801
-    estimatedShare: 0.245
+    load: 3.516
+    estimatedShare: 0.205
     ratios:
-      oligos: 2.801
+      oligos: 3.516
       fructose: 0.368
       polyols: 0.101
       lactose: 0
     perServing:
-      fructan_g: 0.4
+      fructan_g: 0.543
       gos_g: 0.337
       excessFructose_g: 0.055
       lactose_g: 0
       sorbitol_g: 0.02
       mannitol_g: 0
-      total_g: 0.812
+      total_g: 0.955
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

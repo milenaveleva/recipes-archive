@@ -153,16 +153,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 207
-    energyKj: 867
+    energyKcal: 208
+    energyKj: 869
     protein_g: 2.6
     fat_g: 11.8
     satFat_g: 1.7
     carbs_g: 23.2
     fiber_g: 1.1
     sugar_g: 19.7
-    sodium_mg: 345
-    availableCarb_g: 22
+    sodium_mg: 368
+    availableCarb_g: 22.1
   glycemic:
     gi: 55
     gl: 12
@@ -177,20 +177,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 35.4
+    nrf: 34.9
     nr: 49.2
-    lim: 13.8
+    lim: 14.3
     penalties:
       satFat: 4.2
       freeSugar: 2.4
-      sodium: 7.2
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "canned pumpkin purée"
@@ -206,10 +206,10 @@ nutrition:
     vitE: 17
     vitK: 16
     copper: 13
-    manganese: 12
+    manganese: 13
   processing:
-    minimallyProcessedPct: 39.3
-    ultraProcessedPct: 25.4
+    minimallyProcessedPct: 39.2
+    ultraProcessedPct: 25.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -220,21 +220,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.881
-    estimatedShare: 0.174
+    load: 2.194
+    estimatedShare: 0.044
     ratios:
-      oligos: 1.881
+      oligos: 2.194
       fructose: 0.261
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.09
+      fructan_g: 0.153
       gos_g: 0.431
       excessFructose_g: 0.039
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.56
+      total_g: 0.623
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

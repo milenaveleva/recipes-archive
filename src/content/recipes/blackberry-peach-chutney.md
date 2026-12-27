@@ -97,7 +97,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 57
-    energyKj: 241
+    energyKj: 240
     protein_g: 0.3
     fat_g: 1
     satFat_g: 0.1
@@ -107,7 +107,7 @@ nutrition:
     sodium_mg: 2
     availableCarb_g: 11.3
   glycemic:
-    gi: 64
+    gi: 63
     gl: 7
     giBand: medium
     glBand: low
@@ -122,7 +122,7 @@ nutrition:
   inflammation:
     score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor

@@ -115,7 +115,7 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -151,11 +151,10 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 86.3
-    ultraProcessedPct: 7.2
+    ultraProcessedPct: 3.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "plain soy yoghurt"
       - "cacao nibs"
     method: NOVA (energy-weighted)
   fodmap:

@@ -147,23 +147,23 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 309
-    energyKj: 1293
-    protein_g: 24.6
+    energyKcal: 311
+    energyKj: 1299
+    protein_g: 24.8
     fat_g: 6.2
     satFat_g: 1
-    carbs_g: 42.2
+    carbs_g: 42.3
     fiber_g: 7.5
-    sugar_g: 16
-    sodium_mg: 1581
-    availableCarb_g: 34.7
+    sugar_g: 16.1
+    sodium_mg: 1647
+    availableCarb_g: 34.9
   glycemic:
     gi: 49
     gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: D
     points: 12
@@ -173,18 +173,18 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.029
+    method: fii v11
+    aromaticAdjustment: -0.03
   balance:
     score: 6
     band: moderate
-    nrf: 45
+    nrf: 44.2
     nr: 77.4
-    lim: 32.4
+    lim: 33.2
     penalties:
       satFat: 1.6
-      freeSugar: 8.6
-      sodium: 22.2
+      freeSugar: 8.5
+      sodium: 23.1
     coverage: 0.98
     energySources:
       - name: "soy curls"
@@ -197,14 +197,14 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 81
-    niacin: 27
+    niacin: 28
     vitE: 23
     iron: 23
     magnesium: 16
     potassium: 10
   processing:
     minimallyProcessedPct: 33.8
-    ultraProcessedPct: 35.1
+    ultraProcessedPct: 35
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -216,21 +216,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.083
-    estimatedShare: 0.645
+    load: 7.17
+    estimatedShare: 0.644
     ratios:
-      oligos: 7.083
+      oligos: 7.17
       fructose: 5.868
       polyols: 0.813
       lactose: 0
     perServing:
-      fructan_g: 1.28
+      fructan_g: 1.3
       gos_g: 0.51
       excessFructose_g: 0.88
       lactose_g: 0
       sorbitol_g: 0.163
       mannitol_g: 0
-      total_g: 2.832
+      total_g: 2.853
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

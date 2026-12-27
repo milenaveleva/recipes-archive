@@ -124,7 +124,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 653
-    energyKj: 2732
+    energyKj: 2731
     protein_g: 21.3
     fat_g: 33.6
     satFat_g: 6.3
@@ -147,10 +147,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   dietaryAge:
     rating: 4
     band: moderate

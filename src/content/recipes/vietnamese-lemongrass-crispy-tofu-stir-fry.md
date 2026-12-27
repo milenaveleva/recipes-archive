@@ -126,16 +126,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 794
-    energyKj: 3321
-    protein_g: 43.4
+    energyKcal: 796
+    energyKj: 3332
+    protein_g: 43.6
     fat_g: 33.3
     satFat_g: 4.3
-    carbs_g: 86.7
+    carbs_g: 87.2
     fiber_g: 13.1
     sugar_g: 10.3
-    sodium_mg: 536
-    availableCarb_g: 73.6
+    sodium_mg: 624
+    availableCarb_g: 74.1
   glycemic:
     gi: 68
     gl: 48
@@ -152,35 +152,35 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 7
     band: moderate
-    nrf: 49.1
-    nr: 55.6
-    lim: 6.4
+    nrf: 48.6
+    nr: 55.5
+    lim: 6.9
     penalties:
       satFat: 2.7
       freeSugar: 0.8
-      sodium: 2.9
+      sodium: 3.4
     coverage: 0.98
     energySources:
       - name: "firm tofu"
         pct: 39
       - name: "brown jasmine rice"
-        pct: 34
+        pct: 33
       - name: "sunflower oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 294
+    manganese: 295
     copper: 124
     calcium: 111
     niacin: 76
     selenium: 66
-    magnesium: 63
+    magnesium: 64
     vitK: 55
     thiamin: 53
     phosphorus: 53
@@ -188,9 +188,9 @@ nutrition:
     zinc: 51
     vitB6: 47
     vitE: 37
-    pantothenicAcid: 27
+    pantothenicAcid: 28
     folate: 27
-    riboflavin: 25
+    riboflavin: 26
     potassium: 23
     vitC: 18
   processing:
@@ -203,21 +203,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.647
-    estimatedShare: 0.124
+    load: 17.984
+    estimatedShare: 0.122
     ratios:
-      oligos: 17.647
+      oligos: 17.984
       fructose: 1.858
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 3.161
+      fructan_g: 3.232
       gos_g: 0.513
       excessFructose_g: 0.279
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.952
+      total_g: 4.023
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

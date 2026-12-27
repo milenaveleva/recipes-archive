@@ -241,22 +241,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 502
-    energyKj: 2099
-    protein_g: 39.6
+    energyKj: 2102
+    protein_g: 39.7
     fat_g: 15.8
     satFat_g: 2.1
-    carbs_g: 56.5
+    carbs_g: 56.6
     fiber_g: 13.1
     sugar_g: 6.4
-    sodium_mg: 407
-    availableCarb_g: 43.4
+    sodium_mg: 459
+    availableCarb_g: 43.5
   glycemic:
     gi: 36
     gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 1
+    measuredGiPct: 0
   nutriScore:
     grade: A
     points: -3
@@ -266,18 +266,18 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 7
     band: moderate
-    nrf: 53.2
-    nr: 58.9
-    lim: 5.8
+    nrf: 52.8
+    nr: 59
+    lim: 6.2
     penalties:
       satFat: 2.1
       freeSugar: 0.1
-      sodium: 3.5
+      sodium: 4
     coverage: 1
     energySources:
       - name: "red lentil pasta"
@@ -290,7 +290,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 71
-    manganese: 64
+    manganese: 65
     niacin: 62
     thiamin: 58
     calcium: 48
@@ -306,7 +306,7 @@ nutrition:
     vitB6: 17
     vitE: 14
   processing:
-    minimallyProcessedPct: 64.7
+    minimallyProcessedPct: 64.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -315,21 +315,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.029
-    estimatedShare: 0.049
+    load: 12.773
+    estimatedShare: 0.046
     ratios:
-      oligos: 12.029
+      oligos: 12.773
       fructose: 0.147
       polyols: 0.4
       lactose: 0
     perServing:
-      fructan_g: 1.46
+      fructan_g: 1.656
       gos_g: 1.401
       excessFructose_g: 0.022
       lactose_g: 0
       sorbitol_g: 0.047
       mannitol_g: 0.08
-      total_g: 3.01
+      total_g: 3.206
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

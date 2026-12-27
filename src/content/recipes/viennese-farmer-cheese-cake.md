@@ -215,8 +215,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 252
-    energyKj: 1056
+    energyKcal: 253
+    energyKj: 1057
     protein_g: 8.2
     fat_g: 12
     satFat_g: 3.8
@@ -224,7 +224,7 @@ nutrition:
     fiber_g: 0.9
     sugar_g: 18.2
     sodium_mg: 47
-    availableCarb_g: 27
+    availableCarb_g: 27.1
   glycemic:
     gi: 67
     gl: 18
@@ -241,7 +241,7 @@ nutrition:
   inflammation:
     score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
@@ -249,7 +249,7 @@ nutrition:
     nr: 21.6
     lim: 19.6
     penalties:
-      satFat: 7.6
+      satFat: 7.5
       freeSugar: 11.2
       sodium: 0.8
     coverage: 1
@@ -269,11 +269,9 @@ nutrition:
     vitE: 11
   processing:
     minimallyProcessedPct: 77
-    ultraProcessedPct: 2.9
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4
@@ -282,18 +280,18 @@ nutrition:
     load: 1.047
     estimatedShare: 0
     ratios:
-      oligos: 0.428
+      oligos: 0.457
       fructose: 1.034
       polyols: 0.013
       lactose: 1.009
     perServing:
-      fructan_g: 0.019
+      fructan_g: 0.025
       gos_g: 0.105
       excessFructose_g: 0.155
       lactose_g: 1.009
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 1.291
+      total_g: 1.297
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-27"
   dataSources:

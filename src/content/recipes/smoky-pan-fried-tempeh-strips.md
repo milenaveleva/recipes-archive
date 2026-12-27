@@ -83,43 +83,43 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1271
-    protein_g: 20.1
+    energyKcal: 305
+    energyKj: 1277
+    protein_g: 20.3
     fat_g: 15.7
     satFat_g: 2
-    carbs_g: 24
+    carbs_g: 24.1
     fiber_g: 7.3
     sugar_g: 6.5
-    sodium_mg: 504
-    availableCarb_g: 16.6
+    sodium_mg: 593
+    availableCarb_g: 16.8
   glycemic:
-    gi: 32
+    gi: 31
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
-    nrf: 36.3
-    nr: 50.7
-    lim: 14.4
+    nrf: 35.3
+    nr: 50.9
+    lim: 15.6
     penalties:
       satFat: 3.2
       freeSugar: 4
-      sodium: 7.2
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "tempeh"
@@ -131,21 +131,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 78
+    manganese: 79
     copper: 65
     riboflavin: 41
-    niacin: 39
+    niacin: 40
     vitE: 26
     phosphorus: 24
-    magnesium: 22
-    iron: 18
+    magnesium: 23
+    iron: 19
     vitK: 17
     vitB6: 15
-    zinc: 13
+    zinc: 14
     calcium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 97.3
+    minimallyProcessedPct: 96.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -154,21 +154,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.277
-    estimatedShare: 0.488
+    load: 0.317
+    estimatedShare: 0.426
     ratios:
-      oligos: 0.277
+      oligos: 0.317
       fructose: 0.05
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.041
+      fructan_g: 0.053
       gos_g: 0.039
       excessFructose_g: 0.007
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.088
+      total_g: 0.1
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -91,22 +91,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 268
-    energyKj: 1121
+    energyKj: 1122
     protein_g: 7.8
     fat_g: 16.6
     satFat_g: 3.3
-    carbs_g: 22.7
+    carbs_g: 22.8
     fiber_g: 2.9
     sugar_g: 15.7
-    sodium_mg: 106
-    availableCarb_g: 19.8
+    sodium_mg: 121
+    availableCarb_g: 19.9
   glycemic:
     gi: 38
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: D
     points: 11
@@ -116,8 +116,8 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.012
+    method: fii v11
+    aromaticAdjustment: -0.013
   dietaryAge:
     rating: 7
     band: high
@@ -127,13 +127,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.8
+    nrf: 20.6
     nr: 28.9
-    lim: 8.1
+    lim: 8.3
     penalties:
       satFat: 6.2
       freeSugar: 0.1
-      sodium: 1.7
+      sodium: 2
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -152,7 +152,7 @@ nutrition:
     pantothenicAcid: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 99.2
+    minimallyProcessedPct: 99.1
     ultraProcessedPct: 0.3
     band: minimally-processed
     containsUltraProcessed: true
@@ -163,21 +163,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.124
-    estimatedShare: 0.117
+    load: 1.26
+    estimatedShare: 0.107
     ratios:
-      oligos: 1.124
+      oligos: 1.26
       fructose: 0.084
       polyols: 0.338
       lactose: 0
     perServing:
-      fructan_g: 0.281
+      fructan_g: 0.309
       gos_g: 0.037
       excessFructose_g: 0.013
       lactose_g: 0
       sorbitol_g: 0.068
       mannitol_g: 0
-      total_g: 0.398
+      total_g: 0.426
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

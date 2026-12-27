@@ -113,7 +113,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 515
-    energyKj: 2156
+    energyKj: 2155
     protein_g: 18.9
     fat_g: 20.6
     satFat_g: 6.5
@@ -128,7 +128,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 95
   nutriScore:
     grade: B
     points: 1
@@ -138,7 +138,7 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.007
   dietaryAge:
     rating: 2

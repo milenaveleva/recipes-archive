@@ -157,7 +157,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
@@ -188,12 +188,11 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 24.7
-    ultraProcessedPct: 55.8
+    ultraProcessedPct: 53.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based mascarpone alternative"
-      - "plant-based sour cream"
       - "plant-based whipping cream"
       - "strawberry fruit spread"
     method: NOVA (energy-weighted)

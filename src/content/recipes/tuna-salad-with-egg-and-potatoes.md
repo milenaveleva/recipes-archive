@@ -104,8 +104,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1401
+    energyKcal: 334
+    energyKj: 1399
     protein_g: 24.3
     fat_g: 13.2
     satFat_g: 2.8
@@ -130,23 +130,23 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   dietaryAge:
     rating: 5
     band: moderate
-    cmlPer100kcal: 0.215
+    cmlPer100kcal: 0.216
     coverage: 0.76
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 43.8
-    nr: 59.1
+    nrf: 43.9
+    nr: 59.2
     lim: 15.3
     penalties:
       satFat: 4.2
-      freeSugar: 5.1
+      freeSugar: 5.2
       sodium: 5.9
     coverage: 1
     energySources:
@@ -202,8 +202,8 @@ nutrition:
       excessFructose_g: 0.627
       lactose_g: 0
       sorbitol_g: 0.07
-      mannitol_g: 0.045
-      total_g: 0.743
+      mannitol_g: 0.047
+      total_g: 0.745
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

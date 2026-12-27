@@ -122,7 +122,7 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.022
   dietaryAge:
     rating: 3

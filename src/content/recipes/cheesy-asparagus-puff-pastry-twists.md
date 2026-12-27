@@ -98,7 +98,7 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
@@ -141,32 +141,31 @@ nutrition:
     potassium: 15
   processing:
     minimallyProcessedPct: 7.4
-    ultraProcessedPct: 86.8
+    ultraProcessedPct: 70.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "sliced gouda"
       - "puff pastry"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.883
-    estimatedShare: 0
+    load: 13.254
+    estimatedShare: 0.012
     ratios:
-      oligos: 1.65
+      oligos: 13.254
       fructose: 5.883
       polyols: 0.819
       lactose: 0.101
     perServing:
-      fructan_g: 0.456
+      fructan_g: 2.776
       gos_g: 0.023
       excessFructose_g: 0.883
       lactose_g: 0.101
       sorbitol_g: 0
       mannitol_g: 0.164
-      total_g: 1.626
+      total_g: 3.946
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -118,16 +118,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 777
-    energyKj: 3250
-    protein_g: 46.7
+    energyKcal: 779
+    energyKj: 3260
+    protein_g: 47
     fat_g: 19.9
     satFat_g: 3.5
-    carbs_g: 108.1
+    carbs_g: 108.3
     fiber_g: 16.9
     sugar_g: 15
-    sodium_mg: 2507
-    availableCarb_g: 91.3
+    sodium_mg: 2638
+    availableCarb_g: 91.4
   glycemic:
     gi: 53
     gl: 47
@@ -144,7 +144,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 5
     band: moderate
@@ -154,13 +154,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.9
-    nr: 47.7
-    lim: 18.8
+    nrf: 28.4
+    nr: 47.8
+    lim: 19.4
     penalties:
       satFat: 2.3
       freeSugar: 2.4
-      sodium: 14
+      sodium: 14.7
     coverage: 0.98
     energySources:
       - name: "whole-wheat udon noodles"
@@ -172,25 +172,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 252
+    manganese: 253
     selenium: 226
     copper: 131
     niacin: 99
     calcium: 83
-    magnesium: 59
+    magnesium: 60
     zinc: 58
     phosphorus: 56
     thiamin: 50
     iron: 47
-    riboflavin: 34
+    riboflavin: 35
     folate: 31
     vitK: 28
-    vitB6: 27
+    vitB6: 28
     pantothenicAcid: 26
     vitB12: 24
     potassium: 14
   processing:
-    minimallyProcessedPct: 61.1
+    minimallyProcessedPct: 60.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -199,21 +199,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.447
-    estimatedShare: 0.806
+    load: 6.887
+    estimatedShare: 0.785
     ratios:
-      oligos: 6.447
+      oligos: 6.887
       fructose: 2.126
       polyols: 0.008
       lactose: 0
     perServing:
-      fructan_g: 1.298
+      fructan_g: 1.392
       gos_g: 0.403
       excessFructose_g: 0.319
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.002
-      total_g: 2.022
+      total_g: 2.116
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

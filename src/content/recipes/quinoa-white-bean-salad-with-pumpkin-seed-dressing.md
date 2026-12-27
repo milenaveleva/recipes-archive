@@ -230,15 +230,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 547
-    energyKj: 2287
-    protein_g: 37.5
+    energyKj: 2289
+    protein_g: 37.6
     fat_g: 22.8
     satFat_g: 3.6
-    carbs_g: 54.4
+    carbs_g: 54.5
     fiber_g: 14
     sugar_g: 7.8
-    sodium_mg: 335
-    availableCarb_g: 40
+    sodium_mg: 368
+    availableCarb_g: 40.1
   glycemic:
     gi: 39
     gl: 15
@@ -248,25 +248,25 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.02
+    method: fii v11
+    aromaticAdjustment: -0.021
   balance:
     score: 7
     band: moderate
-    nrf: 73.8
+    nrf: 73.6
     nr: 80.4
-    lim: 6.6
+    lim: 6.9
     penalties:
       satFat: 3.3
       freeSugar: 0.7
-      sodium: 2.7
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -278,7 +278,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 151
+    manganese: 152
     vitK: 136
     copper: 124
     vitC: 81
@@ -292,7 +292,7 @@ nutrition:
     thiamin: 47
     iron: 47
     vitB6: 30
-    riboflavin: 27
+    riboflavin: 28
     potassium: 27
     pantothenicAcid: 19
     vitE: 18
@@ -308,21 +308,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.302
-    estimatedShare: 0.18
+    load: 8.414
+    estimatedShare: 0.178
     ratios:
-      oligos: 8.302
+      oligos: 8.414
       fructose: 0.987
-      polyols: 0.001
+      polyols: 0.006
       lactose: 0
     perServing:
-      fructan_g: 1.099
+      fructan_g: 1.123
       gos_g: 1.008
       excessFructose_g: 0.148
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 2.255
+      mannitol_g: 0.001
+      total_g: 2.28
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

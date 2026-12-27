@@ -98,8 +98,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 40
-    energyKj: 166
+    energyKcal: 39
+    energyKj: 164
     protein_g: 1
     fat_g: 0.2
     satFat_g: 0
@@ -124,27 +124,27 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 1
     band: low
     cmlPer100kcal: 0
-    coverage: 0.99
+    coverage: 0.98
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 10
     band: excellent
-    nrf: 186.5
-    nr: 195.1
-    lim: 8.6
+    nrf: 187.7
+    nr: 196.4
+    lim: 8.7
     penalties:
       satFat: 0.4
       freeSugar: 0
-      sodium: 8.2
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "carrots"
-        pct: 99
+        pct: 98
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -157,24 +157,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.438
+    load: 0.807
     estimatedShare: 0
     ratios:
-      oligos: 0.438
+      oligos: 0.807
       fructose: 0.048
       polyols: 0.05
       lactose: 0
     perServing:
-      fructan_g: 0.088
+      fructan_g: 0.161
       gos_g: 0
       excessFructose_g: 0.007
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.01
-      total_g: 0.105
+      total_g: 0.179
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

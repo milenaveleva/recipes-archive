@@ -105,16 +105,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 313
-    energyKj: 1309
-    protein_g: 25
+    energyKcal: 314
+    energyKj: 1315
+    protein_g: 25.2
     fat_g: 20
     satFat_g: 4.2
-    carbs_g: 10
+    carbs_g: 10.2
     fiber_g: 2.8
     sugar_g: 4.1
-    sodium_mg: 1656
-    availableCarb_g: 6.1
+    sodium_mg: 1744
+    availableCarb_g: 6.3
   glycemic:
     gi: 3
     gl: 0
@@ -131,18 +131,18 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 5
     band: moderate
-    nrf: 22.8
-    nr: 52.8
-    lim: 30
+    nrf: 21.9
+    nr: 53
+    lim: 31.1
     penalties:
       satFat: 6.7
       freeSugar: 0.3
-      sodium: 23
+      sodium: 24.1
     coverage: 0.97
     energySources:
       - name: "soft tofu"
@@ -150,31 +150,31 @@ nutrition:
       - name: "eggs"
         pct: 22
       - name: "sesame oil"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 75
-    copper: 70
+    copper: 71
     niacin: 52
     riboflavin: 50
-    manganese: 48
-    pantothenicAcid: 36
+    manganese: 49
+    pantothenicAcid: 37
     choline: 35
     folate: 33
     vitK: 31
     phosphorus: 31
-    zinc: 23
+    zinc: 24
     vitB6: 22
     iron: 22
     calcium: 21
     magnesium: 20
+    thiamin: 17
     vitB12: 17
-    thiamin: 16
-    potassium: 15
+    potassium: 16
     vitA: 14
   processing:
-    minimallyProcessedPct: 52
+    minimallyProcessedPct: 51.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -183,21 +183,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.932
-    estimatedShare: 0.07
+    load: 11.292
+    estimatedShare: 0.076
     ratios:
-      oligos: 10.932
+      oligos: 11.292
       fructose: 0.06
       polyols: 4.946
       lactose: 0
     perServing:
-      fructan_g: 1.147
+      fructan_g: 1.223
       gos_g: 1.534
       excessFructose_g: 0.009
       lactose_g: 0
       sorbitol_g: 0.063
       mannitol_g: 0.989
-      total_g: 3.743
+      total_g: 3.818
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

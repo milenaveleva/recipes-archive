@@ -72,50 +72,50 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 114
-    energyKj: 479
-    protein_g: 3.9
+    energyKcal: 115
+    energyKj: 480
+    protein_g: 4
     fat_g: 8.3
     satFat_g: 1.7
     carbs_g: 6.4
     fiber_g: 0.9
     sugar_g: 3.8
-    sodium_mg: 125
-    availableCarb_g: 5.5
+    sodium_mg: 147
+    availableCarb_g: 5.6
   glycemic:
     gi: 28
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 11
     category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.004
   dietaryAge:
     rating: 7
     band: high
-    cmlPer100kcal: 0.364
+    cmlPer100kcal: 0.365
     coverage: 0.91
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 4
     band: low
-    nrf: 14.4
-    nr: 30.1
-    lim: 15.6
+    nrf: 13.9
+    nr: 30.3
+    lim: 16.4
     penalties:
       satFat: 7.3
       freeSugar: 3.6
-      sodium: 4.7
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "natural peanut butter"
@@ -126,10 +126,10 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     niacin: 18
-    manganese: 17
+    manganese: 18
     vitE: 10
   processing:
-    minimallyProcessedPct: 98.2
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -138,21 +138,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.493
-    estimatedShare: 0.105
+    load: 0.502
+    estimatedShare: 0.103
     ratios:
-      oligos: 0.493
+      oligos: 0.502
       fructose: 0.002
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.132
+      fructan_g: 0.135
       gos_g: 0.015
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.148
+      total_g: 0.15
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

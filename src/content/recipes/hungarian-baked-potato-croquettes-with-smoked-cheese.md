@@ -132,8 +132,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 688
-    energyKj: 2877
+    energyKcal: 686
+    energyKj: 2872
     protein_g: 33.5
     fat_g: 31.6
     satFat_g: 10.4
@@ -156,15 +156,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.018
+    method: fii v11
+    aromaticAdjustment: -0.019
   balance:
     score: 6
     band: moderate
-    nrf: 36.9
-    nr: 50.7
+    nrf: 37
+    nr: 50.8
     lim: 13.8
     penalties:
       satFat: 7.6
@@ -173,7 +173,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 25
+        pct: 24
       - name: "smoked parenyica cheese"
         pct: 22
       - name: "extra virgin olive oil"
@@ -204,32 +204,31 @@ nutrition:
     vitA: 19
   processing:
     minimallyProcessedPct: 59.2
-    ultraProcessedPct: 18.8
+    ultraProcessedPct: 14.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat breadcrumbs"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.155
+    load: 4.198
     estimatedShare: 0
     ratios:
-      oligos: 4.155
+      oligos: 4.198
       fructose: 0.02
       polyols: 0.004
       lactose: 0.473
     perServing:
-      fructan_g: 0.653
+      fructan_g: 0.665
       gos_g: 0.461
       excessFructose_g: 0.003
       lactose_g: 0.473
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 1.59
+      total_g: 1.603
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

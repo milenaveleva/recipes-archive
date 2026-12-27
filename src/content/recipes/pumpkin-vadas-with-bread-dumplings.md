@@ -195,7 +195,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 402
-    energyKj: 1683
+    energyKj: 1681
     protein_g: 15
     fat_g: 16.1
     satFat_g: 2.4
@@ -220,14 +220,14 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.011
+    method: fii v11
+    aromaticAdjustment: -0.012
   balance:
     score: 8
     band: high
-    nrf: 78.3
-    nr: 87.2
-    lim: 8.9
+    nrf: 78.4
+    nr: 87.3
+    lim: 9
     penalties:
       satFat: 3
       freeSugar: 1.8
@@ -265,32 +265,31 @@ nutrition:
     calcium: 14
   processing:
     minimallyProcessedPct: 69.6
-    ultraProcessedPct: 26.4
+    ultraProcessedPct: 22.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "plant-based sour cream"
       - "whole-wheat bread rolls"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.365
-    estimatedShare: 0.001
+    load: 7.021
+    estimatedShare: 0.002
     ratios:
-      oligos: 6.137
+      oligos: 7.021
       fructose: 6.362
       polyols: 2.75
       lactose: 0.071
     perServing:
-      fructan_g: 1.107
+      fructan_g: 1.287
       gos_g: 0.325
       excessFructose_g: 0.954
       lactose_g: 0.071
       sorbitol_g: 0.001
       mannitol_g: 0.55
-      total_g: 3.009
+      total_g: 3.189
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

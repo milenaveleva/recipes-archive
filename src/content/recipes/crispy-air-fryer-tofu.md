@@ -92,17 +92,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 242
-    energyKj: 1011
-    protein_g: 23.5
+    energyKj: 1013
+    protein_g: 23.6
     fat_g: 14.1
     satFat_g: 2
-    carbs_g: 6.9
+    carbs_g: 7
     fiber_g: 3.4
     sugar_g: 1.8
-    sodium_mg: 102
-    availableCarb_g: 3.5
+    sodium_mg: 116
+    availableCarb_g: 3.6
   glycemic:
-    gi: 62
+    gi: 63
     gl: 2
     giBand: medium
     glBand: low
@@ -110,25 +110,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v10
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v11
     aromaticAdjustment: -0.017
   balance:
     score: 7
     band: moderate
-    nrf: 67.8
-    nr: 73.8
-    lim: 6
+    nrf: 67.4
+    nr: 73.7
+    lim: 6.3
     penalties:
       satFat: 4.2
       freeSugar: 0
-      sodium: 1.8
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -151,7 +151,7 @@ nutrition:
     riboflavin: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 8.2
+    minimallyProcessedPct: 8.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -160,15 +160,15 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.834
+    load: 3.83
     estimatedShare: 0.269
     ratios:
-      oligos: 3.834
+      oligos: 3.83
       fructose: 0.065
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.602
+      fructan_g: 0.601
       gos_g: 0.243
       excessFructose_g: 0.01
       lactose_g: 0

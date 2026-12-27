@@ -55,7 +55,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 209
-    energyKj: 876
+    energyKj: 874
     protein_g: 21
     fat_g: 10.2
     satFat_g: 1.5
@@ -80,12 +80,12 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 8
     band: high
-    nrf: 80.5
-    nr: 85.8
+    nrf: 80.7
+    nr: 86
     lim: 5.3
     penalties:
       satFat: 3.5
@@ -96,7 +96,7 @@ nutrition:
       - name: "plain firm tofu"
         pct: 85
       - name: "beetroot"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -114,7 +114,7 @@ nutrition:
     riboflavin: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 15.3
+    minimallyProcessedPct: 15.1
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

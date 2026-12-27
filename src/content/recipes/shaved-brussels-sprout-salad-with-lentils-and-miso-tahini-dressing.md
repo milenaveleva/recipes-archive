@@ -164,14 +164,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 281
-    energyKj: 1174
-    protein_g: 13.2
+    energyKj: 1176
+    protein_g: 13.3
     fat_g: 8.7
     satFat_g: 1.1
-    carbs_g: 41
+    carbs_g: 41.1
     fiber_g: 8.7
     sugar_g: 15.7
-    sodium_mg: 370
+    sodium_mg: 402
     availableCarb_g: 31.9
   glycemic:
     gi: 38
@@ -189,18 +189,18 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.011
+    method: fii v11
+    aromaticAdjustment: -0.012
   balance:
     score: 7
     band: moderate
-    nrf: 63.7
+    nrf: 63.3
     nr: 72.5
-    lim: 8.7
+    lim: 9.2
     penalties:
       satFat: 2
       freeSugar: 1
-      sodium: 5.7
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "French lentils"
@@ -215,20 +215,20 @@ nutrition:
     vitK: 90
     vitC: 79
     copper: 55
-    manganese: 51
+    manganese: 52
     thiamin: 45
     niacin: 30
     folate: 30
-    phosphorus: 24
+    phosphorus: 25
+    magnesium: 21
     vitB6: 20
-    magnesium: 20
     zinc: 20
-    riboflavin: 16
+    riboflavin: 17
     iron: 16
     pantothenicAcid: 15
     potassium: 15
   processing:
-    minimallyProcessedPct: 94.2
+    minimallyProcessedPct: 94
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -240,18 +240,18 @@ nutrition:
     load: 8.785
     estimatedShare: 0.075
     ratios:
-      oligos: 3.519
+      oligos: 3.754
       fructose: 7.501
       polyols: 1.284
       lactose: 0.004
     perServing:
-      fructan_g: 0.431
+      fructan_g: 0.494
       gos_g: 0.476
       excessFructose_g: 1.125
       lactose_g: 0.004
       sorbitol_g: 0.257
       mannitol_g: 0.19
-      total_g: 2.483
+      total_g: 2.546
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

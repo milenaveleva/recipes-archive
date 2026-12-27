@@ -113,43 +113,43 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 35
-    energyKj: 148
+    energyKcal: 36
+    energyKj: 151
     protein_g: 1.6
     fat_g: 0.2
     satFat_g: 0.1
-    carbs_g: 7.2
+    carbs_g: 7.3
     fiber_g: 0.5
-    sugar_g: 5.2
-    sodium_mg: 1410
-    availableCarb_g: 6.7
+    sugar_g: 5.3
+    sodium_mg: 1443
+    availableCarb_g: 6.8
   glycemic:
-    gi: 41
+    gi: 40
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 37
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
-    nrf: -96.5
-    nr: 94.9
-    lim: 191.5
+    nrf: -98
+    nr: 94.4
+    lim: 192.5
     penalties:
       satFat: 0.8
-      freeSugar: 17.7
-      sodium: 172.9
+      freeSugar: 17.6
+      sodium: 174.1
     coverage: 1
     energySources:
       - name: "tomato paste"
@@ -157,12 +157,12 @@ nutrition:
       - name: "sugar"
         pct: 26
       - name: "low-FODMAP vegetable stock"
-        pct: 23
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 64.9
-    ultraProcessedPct: 23.3
+    minimallyProcessedPct: 63.9
+    ultraProcessedPct: 24.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -175,7 +175,7 @@ nutrition:
     load: 0.088
     estimatedShare: 0
     ratios:
-      oligos: 0.057
+      oligos: 0.058
       fructose: 0.088
       polyols: 0
       lactose: 0

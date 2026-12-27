@@ -52,9 +52,9 @@ nutrition:
     sodium_mg: 33
     availableCarb_g: 13.5
   glycemic:
-    gi: 71
-    gl: 10
-    giBand: high
+    gi: 51
+    gl: 7
+    giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
@@ -65,9 +65,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 8
     band: high

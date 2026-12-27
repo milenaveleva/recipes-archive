@@ -141,7 +141,7 @@ nutrition:
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 85
   nutriScore:
     grade: C
     points: 5
@@ -149,10 +149,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.005
+    method: fii v11
+    aromaticAdjustment: -0.006
   balance:
     score: 6
     band: moderate
@@ -197,32 +197,31 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 26
-    ultraProcessedPct: 30.6
+    ultraProcessedPct: 25.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat breadcrumbs"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.616
-    estimatedShare: 0.028
+    load: 2.628
+    estimatedShare: 0.029
     ratios:
-      oligos: 2.616
+      oligos: 2.628
       fructose: 0.01
       polyols: 0.001
       lactose: 0.79
     perServing:
-      fructan_g: 0.409
+      fructan_g: 0.411
       gos_g: 0.299
       excessFructose_g: 0.002
       lactose_g: 0.79
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.5
+      total_g: 1.502
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

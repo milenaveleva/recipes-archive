@@ -99,15 +99,15 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 72
   nutriScore:
-    grade: D
-    points: 9
+    grade: C
+    points: 5
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate

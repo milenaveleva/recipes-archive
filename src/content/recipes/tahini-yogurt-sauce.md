@@ -102,8 +102,8 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.007
+    method: fii v11
+    aromaticAdjustment: -0.008
   balance:
     score: 5
     band: moderate
@@ -129,11 +129,9 @@ nutrition:
     niacin: 10
   processing:
     minimallyProcessedPct: 75.3
-    ultraProcessedPct: 24.7
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based yogurt"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

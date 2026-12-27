@@ -117,7 +117,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 63
-    energyKj: 263
+    energyKj: 262
     protein_g: 0.3
     fat_g: 0.8
     satFat_g: 0.1
@@ -127,12 +127,12 @@ nutrition:
     sodium_mg: 145
     availableCarb_g: 13.2
   glycemic:
-    gi: 63
+    gi: 64
     gl: 8
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 73
   nutriScore:
     grade: D
     points: 11
@@ -142,16 +142,16 @@ nutrition:
   inflammation:
     score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 2
     band: poor
-    nrf: -2
-    nr: 42.3
-    lim: 44.4
+    nrf: -2.2
+    nr: 42.5
+    lim: 44.6
     penalties:
       satFat: 0.9
-      freeSugar: 33.5
+      freeSugar: 33.7
       sodium: 10
     coverage: 1
     energySources:
@@ -175,24 +175,24 @@ nutrition:
       - "Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.841
-    estimatedShare: 0.219
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.17
+    estimatedShare: 0.163
     ratios:
-      oligos: 0.841
+      oligos: 1.17
       fructose: 0.392
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.163
+      fructan_g: 0.229
       gos_g: 0.005
       excessFructose_g: 0.059
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.227
+      total_g: 0.293
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

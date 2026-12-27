@@ -135,11 +135,11 @@ nutrition:
   inflammation:
     score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
-    nrf: 1.5
+    nrf: 1.6
     nr: 20.5
     lim: 18.9
     penalties:

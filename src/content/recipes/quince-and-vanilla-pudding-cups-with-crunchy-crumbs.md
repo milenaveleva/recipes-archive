@@ -90,7 +90,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 224
-    energyKj: 939
+    energyKj: 936
     protein_g: 2.7
     fat_g: 8.8
     satFat_g: 1.6
@@ -113,15 +113,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
     nrf: 14
-    nr: 23.6
-    lim: 9.6
+    nr: 23.7
+    lim: 9.7
     penalties:
       satFat: 3.5
       freeSugar: 5
@@ -141,7 +141,7 @@ nutrition:
     copper: 12
     vitE: 11
   processing:
-    minimallyProcessedPct: 47.3
+    minimallyProcessedPct: 47.1
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

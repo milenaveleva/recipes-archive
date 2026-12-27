@@ -115,13 +115,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 73
-    energyKj: 307
-    protein_g: 1.4
+    energyKcal: 74
+    energyKj: 308
+    protein_g: 1.5
     fat_g: 4.1
     satFat_g: 0.6
     carbs_g: 8.3
-    fiber_g: 1.8
+    fiber_g: 1.9
     sugar_g: 5.5
     sodium_mg: 57
     availableCarb_g: 6.4
@@ -131,7 +131,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 61
   nutriScore:
     grade: A
     points: -3
@@ -141,13 +141,13 @@ nutrition:
   inflammation:
     score: -1.5
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 8
     band: high
-    nrf: 89.7
-    nr: 97.5
+    nrf: 90.8
+    nr: 98.6
     lim: 7.8
     penalties:
       satFat: 4.4
@@ -165,16 +165,15 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 37
-    vitK: 21
+    vitK: 22
     vitA: 10
   processing:
-    minimallyProcessedPct: 45.5
-    ultraProcessedPct: 54.5
+    minimallyProcessedPct: 45.6
+    ultraProcessedPct: 52.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "salad dressing"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2
@@ -183,18 +182,18 @@ nutrition:
     load: 0.699
     estimatedShare: 0
     ratios:
-      oligos: 0.228
+      oligos: 0.248
       fructose: 0.595
       polyols: 0.104
       lactose: 0.157
     perServing:
-      fructan_g: 0.025
+      fructan_g: 0.029
       gos_g: 0.027
       excessFructose_g: 0.089
       lactose_g: 0.157
       sorbitol_g: 0.021
       mannitol_g: 0
-      total_g: 0.319
+      total_g: 0.323
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

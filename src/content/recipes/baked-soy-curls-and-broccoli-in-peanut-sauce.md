@@ -151,14 +151,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 496
-    energyKj: 2073
-    protein_g: 33.6
+    energyKj: 2076
+    protein_g: 33.7
     fat_g: 27.1
     satFat_g: 4.5
-    carbs_g: 33.1
+    carbs_g: 33.2
     fiber_g: 8.7
     sugar_g: 19.3
-    sodium_mg: 1108
+    sodium_mg: 1151
     availableCarb_g: 24.4
   glycemic:
     gi: 31
@@ -166,7 +166,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 73
   nutriScore:
     grade: C
     points: 9
@@ -176,18 +176,18 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.027
+    method: fii v11
+    aromaticAdjustment: -0.028
   balance:
     score: 7
     band: moderate
-    nrf: 52.6
+    nrf: 52.3
     nr: 72.4
-    lim: 19.8
+    lim: 20.2
     penalties:
       satFat: 4.6
       freeSugar: 5.5
-      sodium: 9.7
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "soy curls"
@@ -207,9 +207,9 @@ nutrition:
     manganese: 23
     potassium: 17
     copper: 13
-    vitB6: 11
+    vitB6: 12
   processing:
-    minimallyProcessedPct: 67.6
+    minimallyProcessedPct: 67.5
     ultraProcessedPct: 29.4
     band: highly-processed
     containsUltraProcessed: true
@@ -221,21 +221,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.028
-    estimatedShare: 0.521
+    load: 10.036
+    estimatedShare: 0.519
     ratios:
-      oligos: 10.028
+      oligos: 10.036
       fructose: 6.491
       polyols: 1.466
       lactose: 0
     perServing:
-      fructan_g: 1.775
+      fructan_g: 1.778
       gos_g: 0.711
       excessFructose_g: 0.974
       lactose_g: 0
       sorbitol_g: 0.293
       mannitol_g: 0
-      total_g: 3.753
+      total_g: 3.756
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

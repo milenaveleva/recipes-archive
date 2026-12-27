@@ -180,8 +180,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 545
-    energyKj: 2279
+    energyKcal: 544
+    energyKj: 2277
     protein_g: 4.2
     fat_g: 32.3
     satFat_g: 5.7
@@ -204,9 +204,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor

@@ -95,9 +95,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.004
   balance:
     score: 5
@@ -136,7 +136,7 @@ nutrition:
     ratios:
       oligos: 3.196
       fructose: 0.149
-      polyols: 0
+      polyols: 0.002
       lactose: 0
     perServing:
       fructan_g: 0.258

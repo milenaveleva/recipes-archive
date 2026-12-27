@@ -233,15 +233,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 612
-    energyKj: 2562
-    protein_g: 27.3
+    energyKcal: 613
+    energyKj: 2563
+    protein_g: 27.4
     fat_g: 33.8
     satFat_g: 4.6
     carbs_g: 56.1
     fiber_g: 13.2
     sugar_g: 6.3
-    sodium_mg: 136
+    sodium_mg: 150
     availableCarb_g: 42.9
   glycemic:
     gi: 43
@@ -259,18 +259,18 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.009
   balance:
     score: 7
     band: moderate
-    nrf: 49.9
+    nrf: 49.8
     nr: 55.4
-    lim: 5.5
+    lim: 5.6
     penalties:
       satFat: 3.8
       freeSugar: 0.7
-      sodium: 1
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "tempeh"
@@ -288,7 +288,7 @@ nutrition:
     niacin: 62
     magnesium: 48
     thiamin: 44
-    riboflavin: 43
+    riboflavin: 44
     vitE: 42
     phosphorus: 40
     vitC: 39
@@ -307,24 +307,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.914
-    estimatedShare: 0.388
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.025
+    estimatedShare: 0.353
     ratios:
-      oligos: 0.914
+      oligos: 1.025
       fructose: 0.556
       polyols: 0.101
       lactose: 0
     perServing:
-      fructan_g: 0.093
-      gos_g: 0.164
+      fructan_g: 0.117
+      gos_g: 0.165
       excessFructose_g: 0.083
       lactose_g: 0
       sorbitol_g: 0.02
       mannitol_g: 0
-      total_g: 0.36
+      total_g: 0.385
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

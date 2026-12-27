@@ -121,8 +121,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1038
+    energyKcal: 246
+    energyKj: 1029
     protein_g: 6
     fat_g: 10.7
     satFat_g: 2.5
@@ -145,23 +145,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
-    nrf: 4
-    nr: 32.4
-    lim: 28.3
+    nrf: 4.1
+    nr: 32.7
+    lim: 28.6
     penalties:
-      satFat: 5.1
-      freeSugar: 22.4
+      satFat: 5.2
+      freeSugar: 22.6
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 44
+        pct: 45
       - name: "plant-based whipping cream"
         pct: 25
       - name: "eggs"
@@ -180,8 +180,8 @@ nutrition:
     vitB12: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 74.9
-    ultraProcessedPct: 25.1
+    minimallyProcessedPct: 74.6
+    ultraProcessedPct: 25.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

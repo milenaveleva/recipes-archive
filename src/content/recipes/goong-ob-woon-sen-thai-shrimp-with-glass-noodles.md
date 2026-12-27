@@ -145,23 +145,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 528
-    energyKj: 2209
-    protein_g: 18.2
+    energyKcal: 529
+    energyKj: 2215
+    protein_g: 18.4
     fat_g: 14.9
     satFat_g: 2.2
-    carbs_g: 81.4
+    carbs_g: 81.6
     fiber_g: 2.2
     sugar_g: 8.2
-    sodium_mg: 1211
-    availableCarb_g: 79.3
+    sodium_mg: 1299
+    availableCarb_g: 79.4
   glycemic:
     gi: 38
     gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 2
@@ -171,22 +171,22 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 5
     band: moderate
-    nrf: 18.3
-    nr: 33.1
-    lim: 14.8
+    nrf: 17.8
+    nr: 33.3
+    lim: 15.5
     penalties:
       satFat: 2.1
-      freeSugar: 2.8
-      sodium: 10
+      freeSugar: 2.7
+      sodium: 10.7
     coverage: 1
     energySources:
       - name: "mung bean glass noodles"
-        pct: 50
+        pct: 49
       - name: "shrimp"
         pct: 16
       - name: "toasted sesame oil"
@@ -197,19 +197,19 @@ nutrition:
     vitK: 67
     vitE: 39
     iron: 26
-    manganese: 25
-    niacin: 24
+    manganese: 26
+    niacin: 25
+    magnesium: 21
     copper: 21
-    magnesium: 20
     calcium: 17
     choline: 15
     selenium: 15
     potassium: 13
+    vitB6: 11
     vitC: 10
     thiamin: 10
-    vitB6: 10
   processing:
-    minimallyProcessedPct: 96.7
+    minimallyProcessedPct: 96.5
     ultraProcessedPct: 1.7
     band: minimally-processed
     containsUltraProcessed: true
@@ -220,21 +220,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.839
-    estimatedShare: 0.053
+    load: 10.172
+    estimatedShare: 0.051
     ratios:
-      oligos: 9.839
+      oligos: 10.172
       fructose: 1.309
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.415
+      fructan_g: 1.485
       gos_g: 0.789
       excessFructose_g: 0.196
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.4
+      total_g: 2.47
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

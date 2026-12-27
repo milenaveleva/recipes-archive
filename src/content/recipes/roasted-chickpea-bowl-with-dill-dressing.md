@@ -103,7 +103,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: -1
@@ -113,7 +113,7 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 1
     band: low
@@ -169,24 +169,24 @@ nutrition:
       - "cottage cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.787
+    load: 6.624
     estimatedShare: 0
     ratios:
-      oligos: 5.787
+      oligos: 6.624
       fructose: 1.822
-      polyols: 0
+      polyols: 0.012
       lactose: 1.335
     perServing:
-      fructan_g: 0.663
+      fructan_g: 0.853
       gos_g: 0.704
       excessFructose_g: 0.273
       lactose_g: 1.335
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 2.976
+      mannitol_g: 0.002
+      total_g: 3.167
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

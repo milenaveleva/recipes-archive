@@ -53,8 +53,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 140
-    energyKj: 584
+    energyKcal: 139
+    energyKj: 583
     protein_g: 1.5
     fat_g: 0.7
     satFat_g: 0.2
@@ -79,12 +79,12 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 7
     band: moderate
-    nrf: 56.5
-    nr: 72
+    nrf: 56.6
+    nr: 72.1
     lim: 15.5
     penalties:
       satFat: 0.6
@@ -93,7 +93,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "ripe mango flesh"
-        pct: 46
+        pct: 47
       - name: "honey"
         pct: 30
       - name: "frozen mango"

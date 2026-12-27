@@ -161,7 +161,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 38
+    measuredGiPct: 12
   nutriScore:
     grade: A
     points: -1
@@ -169,10 +169,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.028
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v11
+    aromaticAdjustment: -0.029
   balance:
     score: 6
     band: moderate
@@ -218,11 +218,9 @@ nutrition:
     iron: 17
   processing:
     minimallyProcessedPct: 87.2
-    ultraProcessedPct: 3.4
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

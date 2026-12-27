@@ -124,7 +124,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 8
   nutriScore:
     grade: D
     points: 13
@@ -132,9 +132,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v10
+    score: -0.1
+    band: neutral
+    method: fii v11
   balance:
     score: 4
     band: low
@@ -163,11 +163,9 @@ nutrition:
     vitB6: 11
   processing:
     minimallyProcessedPct: 81
-    ultraProcessedPct: 16.1
-    band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "extra-sharp cheddar"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

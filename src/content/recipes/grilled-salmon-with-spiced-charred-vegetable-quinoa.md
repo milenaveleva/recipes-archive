@@ -179,15 +179,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 831
-    energyKj: 3476
+    energyKj: 3478
     protein_g: 42.9
     fat_g: 42.9
     satFat_g: 7.5
-    carbs_g: 71.5
+    carbs_g: 71.6
     fiber_g: 11.9
-    sugar_g: 11.5
-    sodium_mg: 451
-    availableCarb_g: 59.5
+    sugar_g: 11.6
+    sodium_mg: 475
+    availableCarb_g: 59.6
   glycemic:
     gi: 48
     gl: 28
@@ -204,18 +204,18 @@ nutrition:
   inflammation:
     score: -1.2
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 7
     band: moderate
-    nrf: 53.5
+    nrf: 53.3
     nr: 60.8
-    lim: 7.3
+    lim: 7.4
     penalties:
       satFat: 4.5
       freeSugar: 0.4
-      sodium: 2.4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "white quinoa"
@@ -241,16 +241,16 @@ nutrition:
     vitK: 61
     folate: 60
     magnesium: 58
+    thiamin: 57
     riboflavin: 57
-    thiamin: 56
     potassium: 38
     iron: 37
     zinc: 33
     choline: 25
     vitA: 19
   processing:
-    minimallyProcessedPct: 99.3
-    ultraProcessedPct: 0.7
+    minimallyProcessedPct: 99.2
+    ultraProcessedPct: 0.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -260,21 +260,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.282
-    estimatedShare: 0.001
+    load: 2.403
+    estimatedShare: 0.03
     ratios:
-      oligos: 1.224
+      oligos: 2.403
       fructose: 1.828
       polyols: 0.455
       lactose: 0
     perServing:
-      fructan_g: 0.219
+      fructan_g: 0.455
       gos_g: 0.11
       excessFructose_g: 0.274
       lactose_g: 0
       sorbitol_g: 0.091
       mannitol_g: 0
-      total_g: 0.694
+      total_g: 0.93
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

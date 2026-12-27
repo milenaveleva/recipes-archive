@@ -150,9 +150,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
@@ -190,11 +190,10 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 83.4
-    ultraProcessedPct: 16.6
+    ultraProcessedPct: 10.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "plant-based sour cream"
       - "orange marmalade"
     method: NOVA (energy-weighted)
   fodmap:

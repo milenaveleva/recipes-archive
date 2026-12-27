@@ -87,7 +87,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 63
   nutriScore:
     grade: B
     points: -2
@@ -95,9 +95,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 10
     band: excellent
@@ -109,6 +109,8 @@ nutrition:
       freeSugar: 26.1
       sodium: 3.6
     coverage: 0.1
+    underReported:
+      - vitE
     energySources:
       - name: "strawberries"
         pct: 43
@@ -138,7 +140,7 @@ nutrition:
     load: 0.804
     estimatedShare: 0
     ratios:
-      oligos: 0.028
+      oligos: 0.029
       fructose: 0.804
       polyols: 0.66
       lactose: 0

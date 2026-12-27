@@ -145,15 +145,15 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 389
-    energyKj: 1627
-    protein_g: 17.2
+    energyKcal: 390
+    energyKj: 1630
+    protein_g: 17.3
     fat_g: 16.1
     satFat_g: 1.8
     carbs_g: 47.8
     fiber_g: 8.4
     sugar_g: 2.5
-    sodium_mg: 267
+    sodium_mg: 311
     availableCarb_g: 39.4
   glycemic:
     gi: 62
@@ -164,25 +164,25 @@ nutrition:
     measuredGiPct: 60
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.011
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 46.7
-    lim: 5.4
+    nrf: 41
+    nr: 46.8
+    lim: 5.8
     penalties:
       satFat: 2.4
       freeSugar: 0
-      sodium: 3
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -195,14 +195,14 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 157
-    manganese: 100
+    manganese: 101
     pantothenicAcid: 86
+    niacin: 49
     selenium: 49
-    niacin: 48
-    zinc: 33
+    zinc: 34
+    riboflavin: 29
     calcium: 29
-    riboflavin: 28
-    magnesium: 27
+    magnesium: 28
     thiamin: 25
     phosphorus: 25
     vitB6: 22
@@ -213,7 +213,7 @@ nutrition:
     vitA: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 79.1
+    minimallyProcessedPct: 79
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -222,21 +222,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.735
-    estimatedShare: 0.11
+    load: 3.95
+    estimatedShare: 0.104
     ratios:
-      oligos: 3.735
+      oligos: 3.95
       fructose: 0.02
       polyols: 3.639
       lactose: 0
     perServing:
-      fructan_g: 0.75
+      fructan_g: 0.806
       gos_g: 0.197
       excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0.205
       mannitol_g: 0.728
-      total_g: 1.882
+      total_g: 1.938
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

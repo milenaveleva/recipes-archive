@@ -117,8 +117,8 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 645
-    energyKj: 2698
+    energyKcal: 644
+    energyKj: 2693
     protein_g: 28.3
     fat_g: 27.2
     satFat_g: 9.6
@@ -141,10 +141,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   dietaryAge:
     rating: 5
     band: moderate
@@ -154,8 +154,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.6
-    nr: 49.6
+    nrf: 38.7
+    nr: 49.7
     lim: 11
     penalties:
       satFat: 7.4
@@ -194,31 +194,29 @@ nutrition:
     potassium: 12
   processing:
     minimallyProcessedPct: 75.4
-    ultraProcessedPct: 12.1
-    band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "Gouda"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.215
-    estimatedShare: 0.204
+    load: 12.609
+    estimatedShare: 0.198
     ratios:
-      oligos: 12.215
+      oligos: 12.609
       fructose: 1.694
       polyols: 1.099
       lactose: 0.39
     perServing:
-      fructan_g: 2.496
+      fructan_g: 2.579
       gos_g: 0.208
       excessFructose_g: 0.254
       lactose_g: 0.39
       sorbitol_g: 0.22
       mannitol_g: 0.001
-      total_g: 3.569
+      total_g: 3.652
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

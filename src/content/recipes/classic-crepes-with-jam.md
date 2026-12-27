@@ -112,7 +112,7 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -157,24 +157,24 @@ nutrition:
       - "fruit jam"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.411
+    load: 2.554
     estimatedShare: 0
     ratios:
-      oligos: 2.411
+      oligos: 2.554
       fructose: 1.73
       polyols: 0.011
       lactose: 0
     perServing:
-      fructan_g: 0.576
+      fructan_g: 0.619
       gos_g: 0.147
       excessFructose_g: 0.259
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 0.985
+      total_g: 1.028
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

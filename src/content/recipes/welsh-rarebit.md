@@ -115,7 +115,7 @@ nutrition:
     carbs_g: 13.2
     fiber_g: 1.6
     sugar_g: 1.7
-    sodium_mg: 306
+    sodium_mg: 309
     availableCarb_g: 11.6
   glycemic:
     gi: 71
@@ -123,7 +123,7 @@ nutrition:
     giBand: high
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 93
   nutriScore:
     grade: D
     points: 13
@@ -133,7 +133,7 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 5
@@ -144,7 +144,7 @@ nutrition:
     penalties:
       satFat: 13.2
       freeSugar: 1.2
-      sodium: 7.6
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "cheddar cheese"
@@ -166,13 +166,12 @@ nutrition:
     thiamin: 10
   processing:
     minimallyProcessedPct: 13.8
-    ultraProcessedPct: 49.9
-    band: highly-processed
+    ultraProcessedPct: 0.9
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "low-FODMAP vegetable broth"
       - "Worcestershire sauce"
-      - "cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

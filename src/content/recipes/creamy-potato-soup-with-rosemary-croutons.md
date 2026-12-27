@@ -139,10 +139,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   dietaryAge:
     rating: 2
     band: low
@@ -189,24 +189,24 @@ nutrition:
       - "whole-wheat bread roll"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.05
-    estimatedShare: 0.014
+    load: 6.451
+    estimatedShare: 0.013
     ratios:
-      oligos: 6.05
+      oligos: 6.451
       fructose: 0.04
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.015
+      fructan_g: 1.095
       gos_g: 0.289
       excessFructose_g: 0.006
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.31
+      total_g: 1.39
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

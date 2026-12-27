@@ -133,7 +133,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 14
   nutriScore:
     grade: C
     points: 6
@@ -143,7 +143,7 @@ nutrition:
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 5
     band: moderate
@@ -161,6 +161,14 @@ nutrition:
       freeSugar: 2.2
       sodium: 130.3
     coverage: 0.85
+    underReported:
+      - vitA
+      - vitC
+      - vitE
+      - calcium
+      - iron
+      - potassium
+      - magnesium
     energySources:
       - name: "tiger prawns"
         pct: 33
@@ -188,24 +196,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.982
-    estimatedShare: 0.617
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.177
+    estimatedShare: 0.62
     ratios:
-      oligos: 0.982
+      oligos: 1.177
       fructose: 0.505
       polyols: 0.307
       lactose: 0
     perServing:
-      fructan_g: 0.129
+      fructan_g: 0.174
       gos_g: 0.095
       excessFructose_g: 0.076
       lactose_g: 0
       sorbitol_g: 0.061
       mannitol_g: 0.05
-      total_g: 0.411
+      total_g: 0.456
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

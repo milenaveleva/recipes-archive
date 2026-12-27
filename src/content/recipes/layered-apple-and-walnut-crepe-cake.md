@@ -157,7 +157,7 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
@@ -196,12 +196,11 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 82.3
-    ultraProcessedPct: 12
-    band: moderately-processed
+    ultraProcessedPct: 9.8
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "apricot jam"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -210,7 +209,7 @@ nutrition:
     load: 32.243
     estimatedShare: 0
     ratios:
-      oligos: 3.946
+      oligos: 3.884
       fructose: 30.055
       polyols: 2.188
       lactose: 0.06
@@ -221,7 +220,7 @@ nutrition:
       lactose_g: 0.06
       sorbitol_g: 0.438
       mannitol_g: 0
-      total_g: 6.096
+      total_g: 6.095
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

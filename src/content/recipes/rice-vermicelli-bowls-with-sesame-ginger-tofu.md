@@ -137,23 +137,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 609
-    energyKj: 2548
-    protein_g: 25.5
+    energyKcal: 610
+    energyKj: 2552
+    protein_g: 25.7
     fat_g: 22.8
     satFat_g: 3.1
-    carbs_g: 78.8
+    carbs_g: 78.9
     fiber_g: 7.1
     sugar_g: 11
-    sodium_mg: 397
+    sodium_mg: 463
     availableCarb_g: 71.7
   glycemic:
-    gi: 50
-    gl: 35
-    giBand: low
+    gi: 66
+    gl: 47
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 10
   nutriScore:
     grade: A
     points: 0
@@ -163,36 +163,36 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   dietaryAge:
     rating: 4
     band: moderate
-    cmlPer100kcal: 0.16
+    cmlPer100kcal: 0.162
     coverage: 0.61
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 33.4
-    nr: 40.9
-    lim: 7.5
+    nrf: 33.1
+    nr: 41
+    lim: 7.9
     penalties:
       satFat: 2.5
       freeSugar: 2.1
-      sodium: 2.8
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"
         pct: 45
       - name: "extra-firm tofu"
-        pct: 22
+        pct: 21
       - name: "toasted sesame oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 74
+    manganese: 75
     vitK: 67
     copper: 54
     calcium: 49
@@ -211,7 +211,7 @@ nutrition:
     vitB6: 13
     potassium: 13
   processing:
-    minimallyProcessedPct: 77.5
+    minimallyProcessedPct: 77.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -223,18 +223,18 @@ nutrition:
     load: 1.275
     estimatedShare: 0.001
     ratios:
-      oligos: 0.979
+      oligos: 1.008
       fructose: 1.274
-      polyols: 0.001
+      polyols: 0.011
       lactose: 0
     perServing:
-      fructan_g: 0.075
+      fructan_g: 0.083
       gos_g: 0.196
       excessFructose_g: 0.191
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 0.462
+      mannitol_g: 0.002
+      total_g: 0.473
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

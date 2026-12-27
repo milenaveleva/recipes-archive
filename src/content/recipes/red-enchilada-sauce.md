@@ -80,23 +80,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 133
-    energyKj: 558
+    energyKcal: 134
+    energyKj: 559
     protein_g: 1.9
     fat_g: 9.5
     satFat_g: 1.5
     carbs_g: 10.8
     fiber_g: 1.7
     sugar_g: 3.5
-    sodium_mg: 356
+    sodium_mg: 372
     availableCarb_g: 9.1
   glycemic:
-    gi: 55
+    gi: 54
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 54
   nutriScore:
     grade: B
     points: 2
@@ -104,20 +104,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 5
     band: moderate
-    nrf: 22.9
+    nrf: 22.5
     nr: 40.4
-    lim: 17.5
+    lim: 17.9
     penalties:
       satFat: 5.6
-      freeSugar: 0.2
-      sodium: 11.6
+      freeSugar: 0.3
+      sodium: 12.1
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
@@ -133,9 +133,10 @@ nutrition:
     copper: 17
     vitE: 14
     niacin: 10
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 79.3
-    ultraProcessedPct: 3
+    minimallyProcessedPct: 79.2
+    ultraProcessedPct: 3.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -148,7 +149,7 @@ nutrition:
     load: 1.461
     estimatedShare: 0
     ratios:
-      oligos: 0.054
+      oligos: 0.055
       fructose: 1.461
       polyols: 0
       lactose: 0

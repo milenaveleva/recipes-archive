@@ -96,38 +96,38 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 152
-    energyKj: 635
+    energyKj: 638
     protein_g: 2.7
     fat_g: 9.4
     satFat_g: 1.2
-    carbs_g: 14.9
+    carbs_g: 15.1
     fiber_g: 1.6
     sugar_g: 4.3
     sodium_mg: 7
-    availableCarb_g: 13.4
+    availableCarb_g: 13.5
   glycemic:
     gi: 58
     gl: 8
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v10
+    score: -0.1
+    band: neutral
+    method: fii v11
   balance:
     score: 4
     band: low
-    nrf: 15.2
-    nr: 24.8
-    lim: 9.7
+    nrf: 15.1
+    nr: 24.7
+    lim: 9.6
     penalties:
       satFat: 4
       freeSugar: 5.4
@@ -135,7 +135,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 36
       - name: "whole-wheat flour"
         pct: 23
       - name: "ground hazelnuts"
@@ -159,18 +159,18 @@ nutrition:
     load: 1.733
     estimatedShare: 0.002
     ratios:
-      oligos: 0.56
+      oligos: 0.588
       fructose: 1.731
       polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 0.139
+      fructan_g: 0.147
       gos_g: 0.029
       excessFructose_g: 0.26
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.428
+      total_g: 0.436
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

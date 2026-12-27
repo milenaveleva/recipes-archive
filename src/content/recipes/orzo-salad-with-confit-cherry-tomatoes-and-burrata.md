@@ -130,7 +130,7 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 3
@@ -138,10 +138,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   balance:
     score: 5
     band: moderate
@@ -192,16 +192,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.396
+    load: 6.399
     estimatedShare: 0.363
     ratios:
-      oligos: 6.396
+      oligos: 6.399
       fructose: 3.899
       polyols: 0.005
       lactose: 1.48
     perServing:
       fructan_g: 1.457
-      gos_g: 0.06
+      gos_g: 0.061
       excessFructose_g: 0.585
       lactose_g: 1.48
       sorbitol_g: 0

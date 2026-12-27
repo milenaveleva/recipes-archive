@@ -145,22 +145,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 154
-    energyKj: 642
-    protein_g: 9.1
+    energyKj: 644
+    protein_g: 9.2
     fat_g: 4
     satFat_g: 0.7
     carbs_g: 22.5
     fiber_g: 5.1
     sugar_g: 4.5
-    sodium_mg: 292
-    availableCarb_g: 17.3
+    sodium_mg: 321
+    availableCarb_g: 17.4
   glycemic:
-    gi: 36
-    gl: 6
+    gi: 35
+    gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: -5
@@ -170,22 +170,22 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.011
   balance:
     score: 6
     band: moderate
-    nrf: 39.1
-    nr: 49.7
-    lim: 10.6
+    nrf: 38.4
+    nr: 49.8
+    lim: 11.4
     penalties:
       satFat: 2.2
       freeSugar: 0.2
-      sodium: 8.3
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "chickpeas"
-        pct: 66
+        pct: 65
       - name: "marinated artichoke hearts"
         pct: 11
       - name: "Greek yogurt"
@@ -198,31 +198,32 @@ nutrition:
     thiamin: 21
     copper: 18
     niacin: 14
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 84.6
+    minimallyProcessedPct: 84.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 4.734
-    estimatedShare: 0.206
+    load: 9.224
+    estimatedShare: 0
     ratios:
-      oligos: 4.734
+      oligos: 9.224
       fructose: 0.063
       polyols: 0.417
       lactose: 0.6
     perServing:
-      fructan_g: 0.72
+      fructan_g: 1.63
       gos_g: 0.333
       excessFructose_g: 0.009
       lactose_g: 0.6
       sorbitol_g: 0
       mannitol_g: 0.083
-      total_g: 1.745
+      total_g: 2.656
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

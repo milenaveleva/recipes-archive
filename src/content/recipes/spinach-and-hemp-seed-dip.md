@@ -83,17 +83,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 118
-    energyKj: 492
-    protein_g: 6.9
+    energyKj: 493
+    protein_g: 7
     fat_g: 7.9
     satFat_g: 1.7
-    carbs_g: 5.4
+    carbs_g: 5.5
     fiber_g: 2.2
     sugar_g: 0.9
-    sodium_mg: 127
+    sodium_mg: 141
     availableCarb_g: 3.2
   glycemic:
-    gi: 28
+    gi: 27
     gl: 1
     giBand: low
     glBand: low
@@ -108,18 +108,18 @@ nutrition:
   inflammation:
     score: -1.4
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 8
     band: high
-    nrf: 103.6
+    nrf: 103
     nr: 115.9
-    lim: 12.4
+    lim: 12.9
     penalties:
       satFat: 7.3
       freeSugar: 0.3
-      sodium: 4.7
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
@@ -135,8 +135,8 @@ nutrition:
     manganese: 65
     thiamin: 42
     magnesium: 33
+    folate: 32
     copper: 32
-    folate: 31
     vitA: 25
     phosphorus: 22
     niacin: 20
@@ -147,7 +147,7 @@ nutrition:
     vitB6: 12
     potassium: 11
   processing:
-    minimallyProcessedPct: 86.8
+    minimallyProcessedPct: 86.6
     ultraProcessedPct: 12.1
     band: moderately-processed
     containsUltraProcessed: true
@@ -158,21 +158,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.266
-    estimatedShare: 0.285
+    load: 1.192
+    estimatedShare: 0.297
     ratios:
-      oligos: 1.266
+      oligos: 1.192
       fructose: 0.359
       polyols: 0
       lactose: 0.127
     perServing:
-      fructan_g: 0.165
+      fructan_g: 0.151
       gos_g: 0.185
       excessFructose_g: 0.054
       lactose_g: 0.127
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.531
+      total_g: 0.517
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

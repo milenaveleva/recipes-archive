@@ -213,16 +213,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 478
-    energyKj: 2002
-    protein_g: 29.1
+    energyKcal: 479
+    energyKj: 2003
+    protein_g: 29.2
     fat_g: 17.3
     satFat_g: 3.2
     carbs_g: 57.8
     fiber_g: 12.8
-    sugar_g: 8.6
-    sodium_mg: 1789
-    availableCarb_g: 44.3
+    sugar_g: 8.7
+    sodium_mg: 1811
+    availableCarb_g: 44.4
   glycemic:
     gi: 44
     gl: 19
@@ -232,15 +232,15 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.026
+    method: fii v11
+    aromaticAdjustment: -0.027
   dietaryAge:
     rating: 4
     band: moderate
@@ -250,13 +250,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.1
+    nrf: 48.9
     nr: 69
-    lim: 20
+    lim: 20.1
     penalties:
       satFat: 3.4
       freeSugar: 0.4
-      sodium: 16.3
+      sodium: 16.4
     coverage: 0.97
     energySources:
       - name: "whole-wheat pasta"
@@ -297,21 +297,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.926
-    estimatedShare: 0.406
+    load: 8.654
+    estimatedShare: 0.392
     ratios:
-      oligos: 7.926
+      oligos: 8.654
       fructose: 0.296
       polyols: 3.204
       lactose: 0
     perServing:
-      fructan_g: 1.525
+      fructan_g: 1.672
       gos_g: 0.258
       excessFructose_g: 0.044
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.641
-      total_g: 2.469
+      total_g: 2.615
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

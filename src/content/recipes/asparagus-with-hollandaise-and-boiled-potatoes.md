@@ -104,8 +104,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 557
-    energyKj: 2330
+    energyKcal: 556
+    energyKj: 2327
     protein_g: 14.4
     fat_g: 41.1
     satFat_g: 6.7
@@ -128,9 +128,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 1
     band: low
@@ -140,8 +140,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.3
-    nr: 66
+    nrf: 59.4
+    nr: 66.1
     lim: 6.7
     penalties:
       satFat: 6
@@ -188,21 +188,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.695
-    estimatedShare: 0
+    load: 23.265
+    estimatedShare: 0.002
     ratios:
-      oligos: 0.038
+      oligos: 23.265
       fructose: 11.695
       polyols: 1.638
       lactose: 0.009
     perServing:
-      fructan_g: 0.007
+      fructan_g: 4.653
       gos_g: 0.001
       excessFructose_g: 1.754
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0.328
-      total_g: 2.098
+      total_g: 6.744
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

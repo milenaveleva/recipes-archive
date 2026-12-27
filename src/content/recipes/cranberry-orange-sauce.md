@@ -70,8 +70,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 64
-    energyKj: 268
+    energyKcal: 63
+    energyKj: 263
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
@@ -96,23 +96,23 @@ nutrition:
   inflammation:
     score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
-    nrf: -4.8
-    nr: 33.8
-    lim: 38.5
+    nrf: -4.9
+    nr: 34.3
+    lim: 39.2
     penalties:
       satFat: 0.1
-      freeSugar: 38.4
+      freeSugar: 39
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 73
+        pct: 74
       - name: "cranberries"
-        pct: 21
+        pct: 20
       - name: "freshly squeezed orange juice"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)

@@ -126,22 +126,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 526
-    energyKj: 2201
+    energyKj: 2202
     protein_g: 27.1
     fat_g: 13.8
     satFat_g: 2.7
     carbs_g: 78.3
     fiber_g: 9.9
     sugar_g: 6.6
-    sodium_mg: 676
+    sodium_mg: 698
     availableCarb_g: 68.3
   glycemic:
-    gi: 48
-    gl: 33
-    giBand: low
+    gi: 64
+    gl: 44
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 2
   nutriScore:
     grade: A
     points: 0
@@ -149,25 +149,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 5
     band: moderate
-    cmlPer100kcal: 0.232
+    cmlPer100kcal: 0.233
     coverage: 0.62
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 45.3
+    nrf: 45.2
     nr: 53.5
-    lim: 8.1
+    lim: 8.3
     penalties:
-      satFat: 2.6
+      satFat: 2.5
       freeSugar: 0
-      sodium: 5.6
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "brown rice ramen noodles"
@@ -210,21 +210,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.025
-    estimatedShare: 0
+    load: 9.124
+    estimatedShare: 0.112
     ratios:
-      oligos: 2.982
+      oligos: 9.124
       fructose: 7.417
       polyols: 3.355
       lactose: 0
     perServing:
-      fructan_g: 0.379
+      fructan_g: 1.608
       gos_g: 0.278
       excessFructose_g: 1.113
       lactose_g: 0
       sorbitol_g: 0.122
       mannitol_g: 0.671
-      total_g: 2.562
+      total_g: 3.791
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -96,8 +96,8 @@ nutrition:
   inflammation:
     score: -1.2
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.021
+    method: fii v11
+    aromaticAdjustment: -0.022
   balance:
     score: 10
     band: excellent
@@ -109,6 +109,8 @@ nutrition:
       freeSugar: 14.1
       sodium: 4.6
     coverage: 0.25
+    underReported:
+      - vitE
     energySources:
       - name: "Brussels sprouts"
         pct: 42
@@ -130,24 +132,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.429
-    estimatedShare: 0.181
+    load: 2.342
+    estimatedShare: 0
     ratios:
-      oligos: 1.429
+      oligos: 2.342
       fructose: 0.48
       polyols: 1.385
       lactose: 0
     perServing:
-      fructan_g: 0.284
+      fructan_g: 0.466
       gos_g: 0.002
       excessFructose_g: 0.072
       lactose_g: 0
       sorbitol_g: 0.04
       mannitol_g: 0.277
-      total_g: 0.675
+      total_g: 0.857
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

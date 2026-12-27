@@ -69,7 +69,7 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 9
     band: high
@@ -81,6 +81,8 @@ nutrition:
       freeSugar: 4.2
       sodium: 3.2
     coverage: 0
+    underReported:
+      - vitE
     energySources:
       - name: "potato"
         pct: 87

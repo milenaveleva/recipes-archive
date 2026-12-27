@@ -145,8 +145,8 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 7
     band: moderate
@@ -191,32 +191,31 @@ nutrition:
     potassium: 17
   processing:
     minimallyProcessedPct: 63.6
-    ultraProcessedPct: 22.3
+    ultraProcessedPct: 21.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat panko breadcrumbs"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.952
+    load: 17.021
     estimatedShare: 0
     ratios:
-      oligos: 5.489
+      oligos: 17.021
       fructose: 5.952
       polyols: 0.819
       lactose: 0.749
     perServing:
-      fructan_g: 1.117
+      fructan_g: 3.423
       gos_g: 0.075
       excessFructose_g: 0.893
       lactose_g: 0.749
       sorbitol_g: 0
       mannitol_g: 0.164
-      total_g: 2.997
+      total_g: 5.303
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

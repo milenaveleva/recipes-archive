@@ -96,8 +96,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 583
-    energyKj: 2441
+    energyKcal: 582
+    energyKj: 2435
     protein_g: 15.8
     fat_g: 22.7
     satFat_g: 3.2
@@ -120,15 +120,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.007
   balance:
     score: 6
     band: moderate
-    nrf: 39.7
-    nr: 42.8
+    nrf: 39.8
+    nr: 42.9
     lim: 3.1
     penalties:
       satFat: 2.8
@@ -136,9 +136,9 @@ nutrition:
       sodium: 0.3
     coverage: 1
     energySources:
-      - name: "whole-wheat flour"
-        pct: 30
       - name: "extra virgin olive oil"
+        pct: 31
+      - name: "whole-wheat flour"
         pct: 30
       - name: "potatoes"
         pct: 29
@@ -164,31 +164,29 @@ nutrition:
     riboflavin: 12
   processing:
     minimallyProcessedPct: 95.4
-    ultraProcessedPct: 4.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.211
+    load: 11.517
     estimatedShare: 0
     ratios:
-      oligos: 10.211
+      oligos: 11.517
       fructose: 0.156
       polyols: 0.011
       lactose: 0.112
     perServing:
-      fructan_g: 1.784
+      fructan_g: 2.06
       gos_g: 0.587
       excessFructose_g: 0.023
       lactose_g: 0.112
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 2.51
+      total_g: 2.786
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -107,15 +107,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 367
-    energyKj: 1534
+    energyKj: 1535
     protein_g: 22.9
     fat_g: 21.4
     satFat_g: 4.1
-    carbs_g: 21.3
-    fiber_g: 3
+    carbs_g: 21.4
+    fiber_g: 3.1
     sugar_g: 3.6
-    sodium_mg: 102
-    availableCarb_g: 18.3
+    sodium_mg: 103
+    availableCarb_g: 18.4
   glycemic:
     gi: 69
     gl: 13
@@ -132,13 +132,13 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.002
   balance:
     score: 6
     band: moderate
-    nrf: 39.4
-    nr: 46.2
+    nrf: 40.5
+    nr: 47.2
     lim: 6.8
     penalties:
       satFat: 5.6
@@ -162,7 +162,7 @@ nutrition:
     vitD: 44
     vitE: 35
     pantothenicAcid: 31
-    vitC: 26
+    vitC: 27
     phosphorus: 26
     thiamin: 25
     copper: 22
@@ -171,8 +171,8 @@ nutrition:
     choline: 18
     vitK: 17
     magnesium: 15
-    folate: 11
-    manganese: 11
+    folate: 12
+    manganese: 12
   processing:
     minimallyProcessedPct: 99.4
     ultraProcessedPct: 0

@@ -124,16 +124,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 404
-    energyKj: 1691
-    protein_g: 14.7
+    energyKcal: 405
+    energyKj: 1695
+    protein_g: 14.9
     fat_g: 28.8
     satFat_g: 4.5
-    carbs_g: 26.4
+    carbs_g: 26.5
     fiber_g: 10.2
-    sugar_g: 10.8
-    sodium_mg: 404
-    availableCarb_g: 16
+    sugar_g: 10.9
+    sodium_mg: 469
+    availableCarb_g: 16.1
   glycemic:
     gi: 38
     gl: 6
@@ -143,25 +143,25 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 6
     band: moderate
-    nrf: 48
-    nr: 61
-    lim: 13.1
+    nrf: 47.4
+    nr: 61.1
+    lim: 13.7
     penalties:
       satFat: 5.5
       freeSugar: 3.2
-      sodium: 4.3
+      sodium: 5
     coverage: 1
     energySources:
       - name: "toasted sesame oil"
@@ -176,23 +176,23 @@ nutrition:
     vitK: 76
     vitC: 68
     folate: 68
-    manganese: 64
+    manganese: 65
     copper: 54
     riboflavin: 40
-    niacin: 31
+    niacin: 32
     pantothenicAcid: 29
     magnesium: 27
     vitB6: 24
     potassium: 22
     thiamin: 21
     vitA: 20
+    phosphorus: 20
     zinc: 20
-    phosphorus: 19
     iron: 18
     vitE: 17
     choline: 13
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -204,18 +204,18 @@ nutrition:
     load: 2.502
     estimatedShare: 0
     ratios:
-      oligos: 2.384
+      oligos: 2.493
       fructose: 2.009
       polyols: 0.494
       lactose: 0.095
     perServing:
-      fructan_g: 0.118
+      fructan_g: 0.142
       gos_g: 0.546
       excessFructose_g: 0.301
       lactose_g: 0.095
       sorbitol_g: 0.099
       mannitol_g: 0
-      total_g: 1.159
+      total_g: 1.183
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

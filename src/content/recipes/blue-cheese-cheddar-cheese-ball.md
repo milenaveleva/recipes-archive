@@ -98,7 +98,7 @@ nutrition:
   inflammation:
     score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 4
     band: moderate
@@ -129,11 +129,10 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 14.9
-    ultraProcessedPct: 69
+    ultraProcessedPct: 31.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "sharp cheddar cheese"
       - "lactose-free cream cheese"
     method: NOVA (energy-weighted)
   fodmap:

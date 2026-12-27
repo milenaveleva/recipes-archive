@@ -126,55 +126,55 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 696
-    protein_g: 12.8
+    energyKcal: 167
+    energyKj: 700
+    protein_g: 12.9
     fat_g: 8.8
     satFat_g: 1.5
-    carbs_g: 10.5
+    carbs_g: 10.8
     fiber_g: 3.4
     sugar_g: 3.9
-    sodium_mg: 503
-    availableCarb_g: 7.1
+    sodium_mg: 548
+    availableCarb_g: 7.3
   glycemic:
     gi: 75
     gl: 5
     giBand: high
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 42
+    measuredGiPct: 34
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 5
     band: moderate
-    cmlPer100kcal: 0.228
-    coverage: 0.82
+    cmlPer100kcal: 0.23
+    coverage: 0.81
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 8
     band: high
-    nrf: 104.5
-    nr: 125.5
-    lim: 21
+    nrf: 103.1
+    nr: 125.2
+    lim: 22.1
     penalties:
       satFat: 4.6
       freeSugar: 3.3
-      sodium: 13.2
+      sodium: 14.2
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 37
+        pct: 36
       - name: "prawns"
-        pct: 30
+        pct: 29
       - name: "broccoli florets"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -188,7 +188,7 @@ nutrition:
     calcium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 95.5
+    minimallyProcessedPct: 95.1
     ultraProcessedPct: 2.1
     band: minimally-processed
     containsUltraProcessed: true
@@ -204,18 +204,18 @@ nutrition:
     load: 3.323
     estimatedShare: 0
     ratios:
-      oligos: 0.557
+      oligos: 0.575
       fructose: 2.333
       polyols: 0.99
       lactose: 0
     perServing:
-      fructan_g: 0.036
+      fructan_g: 0.042
       gos_g: 0.082
       excessFructose_g: 0.35
       lactose_g: 0
       sorbitol_g: 0.198
       mannitol_g: 0
-      total_g: 0.666
+      total_g: 0.672
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

@@ -139,10 +139,10 @@ nutrition:
     protein_g: 1.1
     fat_g: 7.7
     satFat_g: 1.2
-    carbs_g: 8.2
+    carbs_g: 8.3
     fiber_g: 1.5
     sugar_g: 5.8
-    sodium_mg: 76
+    sodium_mg: 87
     availableCarb_g: 6.6
   glycemic:
     gi: 48
@@ -160,17 +160,17 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 7
     band: moderate
-    nrf: 57.5
-    nr: 72.7
-    lim: 15.2
+    nrf: 57.2
+    nr: 72.8
+    lim: 15.6
     penalties:
       satFat: 5.5
       freeSugar: 6.5
-      sodium: 3.2
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
@@ -186,7 +186,7 @@ nutrition:
     vitK: 32
     vitA: 13
   processing:
-    minimallyProcessedPct: 98
+    minimallyProcessedPct: 97.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -198,18 +198,18 @@ nutrition:
     load: 0.234
     estimatedShare: 0.001
     ratios:
-      oligos: 0.165
+      oligos: 0.203
       fructose: 0.128
       polyols: 0.106
       lactose: 0
     perServing:
-      fructan_g: 0.021
+      fructan_g: 0.029
       gos_g: 0.023
       excessFructose_g: 0.019
       lactose_g: 0
       sorbitol_g: 0.021
       mannitol_g: 0
-      total_g: 0.084
+      total_g: 0.092
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

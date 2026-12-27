@@ -109,7 +109,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 143
-    energyKj: 598
+    energyKj: 597
     protein_g: 3.2
     fat_g: 8.7
     satFat_g: 1
@@ -132,14 +132,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
-    nrf: 26.1
-    nr: 36
+    nrf: 26.2
+    nr: 36.1
     lim: 9.9
     penalties:
       satFat: 3.7
@@ -148,7 +148,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
-        pct: 29
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 27
       - name: "almond flour"

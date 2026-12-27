@@ -100,14 +100,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 549
-    energyKj: 2298
+    energyKj: 2299
     protein_g: 25.8
     fat_g: 24.2
     satFat_g: 4.8
     carbs_g: 60.2
     fiber_g: 6.5
     sugar_g: 4
-    sodium_mg: 611
+    sodium_mg: 625
     availableCarb_g: 53.7
   glycemic:
     gi: 70
@@ -125,18 +125,18 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   balance:
     score: 5
     band: moderate
-    nrf: 27.2
+    nrf: 27.1
     nr: 36.4
-    lim: 9.2
+    lim: 9.3
     penalties:
       satFat: 4.4
       freeSugar: 0
-      sodium: 4.8
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -155,8 +155,8 @@ nutrition:
     niacin: 75
     thiamin: 58
     pantothenicAcid: 55
+    choline: 53
     folate: 52
-    choline: 52
     phosphorus: 42
     zinc: 37
     vitB12: 36
@@ -180,21 +180,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.975
+    load: 12.981
     estimatedShare: 0.018
     ratios:
-      oligos: 12.975
+      oligos: 12.981
       fructose: 0.44
       polyols: 7.424
       lactose: 0
     perServing:
-      fructan_g: 2.736
+      fructan_g: 2.738
       gos_g: 0.086
       excessFructose_g: 0.066
       lactose_g: 0
       sorbitol_g: 0.092
       mannitol_g: 1.485
-      total_g: 4.464
+      total_g: 4.466
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -154,7 +154,7 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -193,11 +193,10 @@ nutrition:
     thiamin: 11
   processing:
     minimallyProcessedPct: 36.7
-    ultraProcessedPct: 28.9
-    band: highly-processed
+    ultraProcessedPct: 6.4
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "cheddar"
       - "plant-based cooking cream"
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
@@ -205,21 +204,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.493
-    estimatedShare: 0.506
+    load: 3.505
+    estimatedShare: 0.504
     ratios:
-      oligos: 3.493
+      oligos: 3.505
       fructose: 0.075
       polyols: 0.005
       lactose: 0.088
     perServing:
-      fructan_g: 0.657
+      fructan_g: 0.661
       gos_g: 0.391
       excessFructose_g: 0.011
       lactose_g: 0.088
       sorbitol_g: 0
       mannitol_g: 0.001
-      total_g: 1.148
+      total_g: 1.151
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

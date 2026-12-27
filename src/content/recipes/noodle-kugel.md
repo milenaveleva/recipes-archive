@@ -122,7 +122,7 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 4
     band: moderate
@@ -159,12 +159,11 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 85.8
-    ultraProcessedPct: 14.2
-    band: moderately-processed
+    ultraProcessedPct: 9.7
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "lactose-free cottage cheese"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
@@ -173,18 +172,18 @@ nutrition:
     load: 1.577
     estimatedShare: 0
     ratios:
-      oligos: 1.078
+      oligos: 1.118
       fructose: 1.558
       polyols: 0.019
       lactose: 0.034
     perServing:
-      fructan_g: 0.203
+      fructan_g: 0.211
       gos_g: 0.114
       excessFructose_g: 0.234
       lactose_g: 0.034
       sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 0.59
+      total_g: 0.598
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

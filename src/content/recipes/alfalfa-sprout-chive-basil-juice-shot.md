@@ -108,7 +108,7 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 7
     band: moderate
@@ -120,6 +120,8 @@ nutrition:
       freeSugar: 31.9
       sodium: 1.9
     coverage: 0.17
+    underReported:
+      - vitE
     energySources:
       - name: "grapes"
         pct: 64
@@ -147,18 +149,18 @@ nutrition:
     load: 3.354
     estimatedShare: 0
     ratios:
-      oligos: 0.034
+      oligos: 1.171
       fructose: 3.353
       polyols: 1.32
       lactose: 0
     perServing:
-      fructan_g: 0.006
+      fructan_g: 0.234
       gos_g: 0
       excessFructose_g: 0.503
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.264
-      total_g: 0.774
+      total_g: 1.001
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

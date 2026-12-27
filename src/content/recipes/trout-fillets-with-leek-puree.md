@@ -111,7 +111,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 17
+    measuredGiPct: 18
   nutriScore:
     grade: A
     points: -2
@@ -119,9 +119,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v10
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 6
@@ -168,32 +168,31 @@ nutrition:
     zinc: 12
   processing:
     minimallyProcessedPct: 78
-    ultraProcessedPct: 19.5
-    band: moderately-processed
+    ultraProcessedPct: 9.7
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
-      - "aged cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.587
+    load: 22.743
     estimatedShare: 0
     ratios:
-      oligos: 17.587
+      oligos: 22.743
       fructose: 2.3
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.31
+      fructan_g: 4.341
       gos_g: 0.315
       excessFructose_g: 0.345
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.97
+      total_g: 5.001
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

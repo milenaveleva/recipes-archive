@@ -72,7 +72,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 273
-    energyKj: 1144
+    energyKj: 1140
     protein_g: 3.1
     fat_g: 7.1
     satFat_g: 4.4
@@ -82,9 +82,9 @@ nutrition:
     sodium_mg: 23
     availableCarb_g: 46
   glycemic:
-    gi: 70
-    gl: 32
-    giBand: high
+    gi: 61
+    gl: 28
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
@@ -97,23 +97,23 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
-    nrf: 43.9
-    nr: 66
+    nrf: 44
+    nr: 66.2
     lim: 22.1
     penalties:
       satFat: 8
-      freeSugar: 13.7
+      freeSugar: 13.8
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "ripe pineapple"
         pct: 43
       - name: "scoops vanilla ice cream"
-        pct: 27
+        pct: 28
       - name: "honey"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -141,18 +141,18 @@ nutrition:
     load: 13.666
     estimatedShare: 0
     ratios:
-      oligos: 0.659
+      oligos: 0.107
       fructose: 13.666
       polyols: 0
       lactose: 1.975
     perServing:
-      fructan_g: 0.132
+      fructan_g: 0.021
       gos_g: 0
       excessFructose_g: 2.05
       lactose_g: 1.975
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.157
+      total_g: 4.046
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

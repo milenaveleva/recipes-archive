@@ -89,16 +89,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 197
-    energyKj: 824
-    protein_g: 11.3
+    energyKcal: 198
+    energyKj: 830
+    protein_g: 11.6
     fat_g: 10.5
     satFat_g: 1.6
-    carbs_g: 14.4
-    fiber_g: 2.2
+    carbs_g: 14.6
+    fiber_g: 2.3
     sugar_g: 9.2
-    sodium_mg: 590
-    availableCarb_g: 12.2
+    sodium_mg: 678
+    availableCarb_g: 12.3
   glycemic:
     gi: 33
     gl: 4
@@ -115,29 +115,29 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 6
     band: moderate
-    cmlPer100kcal: 0.257
+    cmlPer100kcal: 0.262
     coverage: 0.68
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 35.8
-    nr: 59.1
-    lim: 23.3
+    nrf: 34.3
+    nr: 59.3
+    lim: 25
     penalties:
       satFat: 4.1
       freeSugar: 6.1
-      sodium: 13
+      sodium: 14.9
     coverage: 1
     energySources:
       - name: "silken tofu"
         pct: 53
       - name: "toasted sesame oil"
-        pct: 16
+        pct: 15
       - name: "honey"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -146,17 +146,17 @@ nutrition:
     vitK: 53
     copper: 49
     magnesium: 36
-    manganese: 33
+    manganese: 34
     folate: 18
     niacin: 15
     phosphorus: 13
     vitC: 12
     potassium: 12
     zinc: 12
+    pantothenicAcid: 11
     iron: 11
-    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 41.6
+    minimallyProcessedPct: 41.3
     ultraProcessedPct: 1
     band: moderately-processed
     containsUltraProcessed: true
@@ -167,21 +167,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.671
-    estimatedShare: 0.079
+    load: 7.04
+    estimatedShare: 0.076
     ratios:
-      oligos: 6.671
+      oligos: 7.04
       fructose: 2.439
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.408
+      fructan_g: 0.485
       gos_g: 1.355
       excessFructose_g: 0.366
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.129
+      total_g: 2.207
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

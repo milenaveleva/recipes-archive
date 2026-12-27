@@ -163,16 +163,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 264
-    energyKj: 1106
-    protein_g: 16.8
+    energyKcal: 265
+    energyKj: 1108
+    protein_g: 16.9
     fat_g: 12.4
     satFat_g: 1.8
     carbs_g: 23.1
     fiber_g: 4
     sugar_g: 3.4
-    sodium_mg: 269
-    availableCarb_g: 19
+    sodium_mg: 291
+    availableCarb_g: 19.1
   glycemic:
     gi: 55
     gl: 10
@@ -187,19 +187,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 7
     band: moderate
-    nrf: 62.9
-    nr: 71.7
-    lim: 8.8
+    nrf: 62.6
+    nr: 71.8
+    lim: 9.2
     penalties:
       satFat: 3.4
       freeSugar: 1
-      sodium: 4.4
+      sodium: 4.8
     coverage: 0.99
     energySources:
       - name: "extra firm tofu"
@@ -227,7 +227,7 @@ nutrition:
     folate: 14
     vitA: 10
   processing:
-    minimallyProcessedPct: 25.1
+    minimallyProcessedPct: 25
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -236,21 +236,21 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.57
-    estimatedShare: 0.894
+    load: 0.579
+    estimatedShare: 0.88
     ratios:
-      oligos: 0.57
+      oligos: 0.579
       fructose: 0.281
       polyols: 0.123
       lactose: 0
     perServing:
-      fructan_g: 0.013
+      fructan_g: 0.016
       gos_g: 0.154
       excessFructose_g: 0.042
       lactose_g: 0
       sorbitol_g: 0.025
-      mannitol_g: 0
-      total_g: 0.234
+      mannitol_g: 0.001
+      total_g: 0.238
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

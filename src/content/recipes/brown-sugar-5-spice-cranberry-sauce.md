@@ -72,8 +72,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 41
-    energyKj: 171
+    energyKcal: 40
+    energyKj: 169
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
@@ -96,23 +96,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.7
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
-    nrf: -29.4
-    nr: 15.5
-    lim: 44.9
+    nrf: -29.6
+    nr: 15.6
+    lim: 45.3
     penalties:
       satFat: 0
-      freeSugar: 43.2
+      freeSugar: 43.5
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "light brown sugar"
-        pct: 86
+        pct: 87
       - name: "cranberries"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -129,10 +129,10 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.027
+    load: 0.028
     estimatedShare: 1
     ratios:
-      oligos: 0.027
+      oligos: 0.028
       fructose: 0
       polyols: 0
       lactose: 0
@@ -143,7 +143,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.005
+      total_g: 0.006
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

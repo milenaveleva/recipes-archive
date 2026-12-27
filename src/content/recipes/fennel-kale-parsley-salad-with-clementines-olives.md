@@ -83,7 +83,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 34
   nutriScore:
     grade: C
     points: 3
@@ -93,7 +93,7 @@ nutrition:
   inflammation:
     score: -1.4
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate

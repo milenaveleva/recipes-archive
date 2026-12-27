@@ -122,8 +122,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 969
+    energyKcal: 231
+    energyKj: 968
     protein_g: 25.2
     fat_g: 11.2
     satFat_g: 1.8
@@ -138,7 +138,7 @@ nutrition:
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 59
   nutriScore:
     grade: A
     points: -1
@@ -146,20 +146,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   balance:
     score: 6
     band: moderate
-    nrf: 43.2
-    nr: 57
+    nrf: 43.3
+    nr: 57.1
     lim: 13.8
     penalties:
       satFat: 3.9
       freeSugar: 0.2
-      sodium: 9.6
+      sodium: 9.7
     coverage: 0.98
     energySources:
       - name: "hake fillets"
@@ -187,21 +187,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.737
-    estimatedShare: 0.043
+    load: 5.187
+    estimatedShare: 0.048
     ratios:
-      oligos: 4.737
+      oligos: 5.187
       fructose: 0.364
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.904
+      fructan_g: 0.995
       gos_g: 0.065
       excessFructose_g: 0.055
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.024
+      total_g: 1.116
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

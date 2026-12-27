@@ -248,15 +248,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 629
-    energyKj: 2632
+    energyKcal: 630
+    energyKj: 2635
     protein_g: 22.9
     fat_g: 4.7
     satFat_g: 0.6
-    carbs_g: 132.4
-    fiber_g: 21.5
+    carbs_g: 132.5
+    fiber_g: 21.6
     sugar_g: 22.2
-    sodium_mg: 76
+    sodium_mg: 77
     availableCarb_g: 110.9
   glycemic:
     gi: 67
@@ -264,7 +264,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: -2
@@ -272,15 +272,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 7
     band: moderate
-    nrf: 68.3
-    nr: 72.1
+    nrf: 68.8
+    nr: 72.6
     lim: 3.8
     penalties:
       satFat: 0.5
@@ -299,23 +299,23 @@ nutrition:
   micronutrients:
     manganese: 177
     vitC: 120
-    copper: 108
+    copper: 109
     vitB6: 103
-    vitK: 76
-    niacin: 63
+    vitK: 83
+    niacin: 64
+    iron: 63
     folate: 62
-    iron: 62
     potassium: 60
     thiamin: 48
     magnesium: 45
-    pantothenicAcid: 42
+    pantothenicAcid: 43
     phosphorus: 36
-    zinc: 30
-    riboflavin: 25
+    zinc: 31
+    riboflavin: 26
     choline: 22
-    vitA: 18
+    vitA: 19
     calcium: 14
-    vitE: 12
+    vitE: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -326,21 +326,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.035
-    estimatedShare: 0.006
+    load: 11.859
+    estimatedShare: 0.005
     ratios:
-      oligos: 11.035
+      oligos: 11.859
       fructose: 4.324
       polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 1.596
+      fructan_g: 1.791
       gos_g: 0.876
       excessFructose_g: 0.649
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.121
+      total_g: 3.315
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

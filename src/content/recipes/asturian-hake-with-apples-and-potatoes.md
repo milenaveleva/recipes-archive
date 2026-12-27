@@ -130,8 +130,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1806
+    energyKcal: 431
+    energyKj: 1803
     protein_g: 28.1
     fat_g: 14.7
     satFat_g: 2.3
@@ -154,15 +154,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   balance:
     score: 6
     band: moderate
-    nrf: 38.3
-    nr: 47.9
+    nrf: 38.4
+    nr: 48
     lim: 9.6
     penalties:
       satFat: 2.6
@@ -175,7 +175,7 @@ nutrition:
       - name: "hake fillets"
         pct: 23
       - name: "potatoes"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -204,18 +204,18 @@ nutrition:
     load: 40.187
     estimatedShare: 0
     ratios:
-      oligos: 5.465
+      oligos: 5.896
       fructose: 37.199
       polyols: 2.988
       lactose: 0
     perServing:
-      fructan_g: 1.056
+      fructan_g: 1.145
       gos_g: 0.07
       excessFructose_g: 5.58
       lactose_g: 0
       sorbitol_g: 0.598
       mannitol_g: 0
-      total_g: 7.303
+      total_g: 7.392
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

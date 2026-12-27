@@ -104,7 +104,7 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.006
   balance:
     score: 6
@@ -126,11 +126,9 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 17.5
-    ultraProcessedPct: 81.6
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plain unsweetened cashew yogurt"
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
@@ -141,7 +139,7 @@ nutrition:
     ratios:
       oligos: 0.536
       fructose: 0.441
-      polyols: 0
+      polyols: 0.01
       lactose: 0
     perServing:
       fructan_g: 0.106
@@ -149,8 +147,8 @@ nutrition:
       excessFructose_g: 0.066
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 0.173
+      mannitol_g: 0.002
+      total_g: 0.175
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

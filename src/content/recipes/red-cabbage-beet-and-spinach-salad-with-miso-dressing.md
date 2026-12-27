@@ -133,14 +133,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 305
-    energyKj: 1276
+    energyKj: 1278
     protein_g: 18.7
     fat_g: 10.5
     satFat_g: 1.7
     carbs_g: 39.2
     fiber_g: 12.1
     sugar_g: 14.7
-    sodium_mg: 460
+    sodium_mg: 489
     availableCarb_g: 27.1
   glycemic:
     gi: 43
@@ -156,20 +156,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.039
+    method: fii v11
+    aromaticAdjustment: -0.04
   balance:
     score: 8
     band: high
-    nrf: 96.3
+    nrf: 95.9
     nr: 109.5
-    lim: 13.2
+    lim: 13.6
     penalties:
       satFat: 2.8
       freeSugar: 3.8
-      sodium: 6.6
+      sodium: 7
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
@@ -196,12 +196,12 @@ nutrition:
     zinc: 28
     potassium: 25
     thiamin: 21
-    pantothenicAcid: 14
+    pantothenicAcid: 15
     choline: 13
     vitE: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 93.3
+    minimallyProcessedPct: 93.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -210,21 +210,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.332
-    estimatedShare: 0.082
+    load: 5.38
+    estimatedShare: 0.08
     ratios:
-      oligos: 5.332
+      oligos: 5.38
       fructose: 3.779
       polyols: 0.468
       lactose: 0
     perServing:
-      fructan_g: 0.649
+      fructan_g: 0.671
       gos_g: 0.661
       excessFructose_g: 0.567
       lactose_g: 0
       sorbitol_g: 0.094
       mannitol_g: 0
-      total_g: 1.971
+      total_g: 1.992
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

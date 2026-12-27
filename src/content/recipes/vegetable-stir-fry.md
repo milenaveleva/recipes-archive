@@ -159,16 +159,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1958
-    protein_g: 22.7
+    energyKcal: 469
+    energyKj: 1964
+    protein_g: 22.9
     fat_g: 13.9
     satFat_g: 2.2
-    carbs_g: 74.7
+    carbs_g: 74.8
     fiber_g: 22.5
     sugar_g: 41.5
-    sodium_mg: 608
-    availableCarb_g: 47.5
+    sodium_mg: 696
+    availableCarb_g: 47.7
   glycemic:
     gi: 34
     gl: 17
@@ -178,25 +178,25 @@ nutrition:
     measuredGiPct: 45
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -1.5
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 9
     band: high
-    nrf: 136.1
-    nr: 146.5
-    lim: 10.4
+    nrf: 135.2
+    nr: 146.4
+    lim: 11.2
     penalties:
-      satFat: 2.4
+      satFat: 2.3
       freeSugar: 2.4
-      sodium: 5.6
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "cauliflower rice"
@@ -210,26 +210,26 @@ nutrition:
   micronutrients:
     vitC: 361
     vitK: 244
-    manganese: 184
+    manganese: 185
     copper: 106
     pantothenicAcid: 105
-    vitB6: 95
+    vitB6: 96
     niacin: 77
-    folate: 75
+    folate: 76
     riboflavin: 66
     thiamin: 55
+    potassium: 53
     magnesium: 52
-    potassium: 52
     phosphorus: 49
     iron: 43
     zinc: 41
     choline: 36
     selenium: 31
+    calcium: 21
     vitE: 20
-    calcium: 20
     vitA: 12
   processing:
-    minimallyProcessedPct: 97.7
+    minimallyProcessedPct: 97.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -241,18 +241,18 @@ nutrition:
     load: 45.045
     estimatedShare: 0
     ratios:
-      oligos: 13.245
+      oligos: 13.685
       fructose: 4.486
       polyols: 45.045
       lactose: 0.212
     perServing:
-      fructan_g: 2.308
+      fructan_g: 2.4
       gos_g: 0.475
       excessFructose_g: 0.673
       lactose_g: 0.212
       sorbitol_g: 0.406
       mannitol_g: 9.009
-      total_g: 13.082
+      total_g: 13.173
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

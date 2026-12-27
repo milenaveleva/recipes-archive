@@ -138,8 +138,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 213
-    energyKj: 891
+    energyKcal: 212
+    energyKj: 887
     protein_g: 5.5
     fat_g: 12.2
     satFat_g: 1.4
@@ -154,7 +154,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 12
+    measuredGiPct: 0
   nutriScore:
     grade: A
     points: 0
@@ -162,26 +162,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   dietaryAge:
-    rating: 1
+    rating: 2
     band: low
-    cmlPer100kcal: 0.071
+    cmlPer100kcal: 0.072
     coverage: 0.64
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 8
     band: high
-    nrf: 77.7
-    nr: 98.9
-    lim: 21.2
+    nrf: 78
+    nr: 99.3
+    lim: 21.3
     penalties:
       satFat: 3.4
       freeSugar: 0.1
-      sodium: 17.7
+      sodium: 17.8
     coverage: 0.99
     energySources:
       - name: "sunflower oil"
@@ -210,31 +210,29 @@ nutrition:
     iron: 11
   processing:
     minimallyProcessedPct: 91.2
-    ultraProcessedPct: 7.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.441
-    estimatedShare: 0.02
+    load: 8.272
+    estimatedShare: 0.021
     ratios:
-      oligos: 7.441
+      oligos: 8.272
       fructose: 1.435
       polyols: 1.21
       lactose: 0.068
     perServing:
-      fructan_g: 1.255
+      fructan_g: 1.421
       gos_g: 0.299
       excessFructose_g: 0.215
       lactose_g: 0.068
       sorbitol_g: 0.242
       mannitol_g: 0
-      total_g: 2.079
+      total_g: 2.245
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

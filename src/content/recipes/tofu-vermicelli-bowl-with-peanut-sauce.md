@@ -160,23 +160,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 773
-    energyKj: 3233
-    protein_g: 35.7
+    energyKcal: 774
+    energyKj: 3239
+    protein_g: 36
     fat_g: 33.9
     satFat_g: 5.5
-    carbs_g: 85.5
+    carbs_g: 85.6
     fiber_g: 9
     sugar_g: 13.5
-    sodium_mg: 690
-    availableCarb_g: 76.5
+    sodium_mg: 776
+    availableCarb_g: 76.6
   glycemic:
     gi: 54
     gl: 41
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
     grade: A
     points: 0
@@ -186,23 +186,23 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 6
     band: moderate
-    cmlPer100kcal: 0.287
+    cmlPer100kcal: 0.289
     coverage: 0.58
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 37.7
-    nr: 46.4
-    lim: 8.7
+    nrf: 37.4
+    nr: 46.5
+    lim: 9.1
     penalties:
       satFat: 3.5
       freeSugar: 1.2
-      sodium: 3.9
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"
@@ -214,27 +214,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 108
+    manganese: 109
     copper: 80
-    niacin: 67
+    niacin: 68
     calcium: 60
     vitA: 51
     folate: 45
+    zinc: 39
     magnesium: 38
-    zinc: 38
+    phosphorus: 35
     selenium: 35
     vitK: 34
-    phosphorus: 34
-    riboflavin: 33
-    thiamin: 30
+    riboflavin: 34
+    thiamin: 31
     iron: 30
     vitC: 29
-    vitE: 27
-    vitB6: 25
+    vitE: 28
+    vitB6: 26
     pantothenicAcid: 21
     potassium: 20
   processing:
-    minimallyProcessedPct: 78.3
+    minimallyProcessedPct: 78.1
     ultraProcessedPct: 0.7
     band: minimally-processed
     containsUltraProcessed: true
@@ -242,24 +242,24 @@ nutrition:
       - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.464
-    estimatedShare: 0.351
+    load: 2.624
+    estimatedShare: 0.331
     ratios:
-      oligos: 2.464
+      oligos: 2.624
       fructose: 1.437
       polyols: 0.121
       lactose: 0
     perServing:
-      fructan_g: 0.301
+      fructan_g: 0.336
       gos_g: 0.397
       excessFructose_g: 0.216
       lactose_g: 0
       sorbitol_g: 0.024
       mannitol_g: 0
-      total_g: 0.937
+      total_g: 0.973
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

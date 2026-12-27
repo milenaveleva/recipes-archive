@@ -192,22 +192,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 438
-    energyKj: 1832
-    protein_g: 17.5
+    energyKj: 1835
+    protein_g: 17.6
     fat_g: 19.2
     satFat_g: 3.3
     carbs_g: 53
     fiber_g: 8.7
     sugar_g: 25
-    sodium_mg: 274
-    availableCarb_g: 43.9
+    sodium_mg: 310
+    availableCarb_g: 44
   glycemic:
-    gi: 44
-    gl: 19
+    gi: 51
+    gl: 22
     giBand: low
-    glBand: medium
+    glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 55
   nutriScore:
     grade: B
     points: 1
@@ -215,26 +215,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   dietaryAge:
     rating: 6
     band: moderate
-    cmlPer100kcal: 0.282
+    cmlPer100kcal: 0.283
     coverage: 0.54
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 7
     band: moderate
-    nrf: 61.5
-    nr: 68.2
-    lim: 6.7
+    nrf: 61.2
+    nr: 68.3
+    lim: 7
     penalties:
       satFat: 3.8
       freeSugar: 0.2
-      sodium: 2.7
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -247,7 +247,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 107
-    manganese: 68
+    manganese: 69
     copper: 53
     vitK: 52
     niacin: 52
@@ -265,7 +265,7 @@ nutrition:
     vitA: 12
     choline: 11
   processing:
-    minimallyProcessedPct: 98.7
+    minimallyProcessedPct: 98.6
     ultraProcessedPct: 0.5
     band: minimally-processed
     containsUltraProcessed: true
@@ -273,24 +273,24 @@ nutrition:
       - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.454
-    estimatedShare: 0.109
+    load: 4.767
+    estimatedShare: 0.102
     ratios:
-      oligos: 4.454
+      oligos: 4.767
       fructose: 1.04
       polyols: 0.611
       lactose: 0.003
     perServing:
-      fructan_g: 0.654
+      fructan_g: 0.718
       gos_g: 0.445
       excessFructose_g: 0.156
       lactose_g: 0.003
       sorbitol_g: 0.122
       mannitol_g: 0.105
-      total_g: 1.485
+      total_g: 1.55
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

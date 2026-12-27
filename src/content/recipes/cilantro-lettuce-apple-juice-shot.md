@@ -76,9 +76,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 8
     band: high
@@ -90,6 +90,8 @@ nutrition:
       freeSugar: 36.4
       sodium: 2.5
     coverage: 0
+    underReported:
+      - vitE
     energySources:
       - name: "apple"
         pct: 77
@@ -115,7 +117,7 @@ nutrition:
     load: 15.417
     estimatedShare: 0
     ratios:
-      oligos: 0.303
+      oligos: 0.305
       fructose: 14.103
       polyols: 1.314
       lactose: 0

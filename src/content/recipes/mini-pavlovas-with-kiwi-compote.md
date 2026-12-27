@@ -128,16 +128,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1406
+    energyKcal: 332
+    energyKj: 1388
     protein_g: 6.5
     fat_g: 9.9
     satFat_g: 1.1
-    carbs_g: 54.7
+    carbs_g: 54.8
     fiber_g: 3.6
     sugar_g: 48.5
     sodium_mg: 58
-    availableCarb_g: 51.1
+    availableCarb_g: 51.2
   glycemic:
     gi: 59
     gl: 30
@@ -154,25 +154,25 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
-    nrf: 30.4
-    nr: 56.6
-    lim: 26.2
+    nrf: 30.8
+    nr: 57.3
+    lim: 26.5
     penalties:
       satFat: 1.6
-      freeSugar: 23.9
-      sodium: 0.7
+      freeSugar: 24.2
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 45
+        pct: 46
       - name: "plant-based whipping cream"
-        pct: 23
+        pct: 24
       - name: "kiwis"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -188,8 +188,8 @@ nutrition:
     magnesium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 76.8
-    ultraProcessedPct: 23.2
+    minimallyProcessedPct: 76.5
+    ultraProcessedPct: 23.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

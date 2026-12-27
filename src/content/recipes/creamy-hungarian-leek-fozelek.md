@@ -149,7 +149,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 265
-    energyKj: 1109
+    energyKj: 1108
     protein_g: 7.2
     fat_g: 9.3
     satFat_g: 1.5
@@ -159,12 +159,12 @@ nutrition:
     sodium_mg: 699
     availableCarb_g: 34.5
   glycemic:
-    gi: 53
-    gl: 16
+    gi: 54
+    gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 49
   nutriScore:
     grade: B
     points: 1
@@ -172,15 +172,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   balance:
     score: 7
     band: moderate
-    nrf: 53.4
-    nr: 67.9
+    nrf: 53.5
+    nr: 68
     lim: 14.5
     penalties:
       satFat: 2.8
@@ -189,7 +189,7 @@ nutrition:
     coverage: 0.98
     energySources:
       - name: "leeks"
-        pct: 31
+        pct: 32
       - name: "waxy potatoes"
         pct: 19
       - name: "extra virgin olive oil"
@@ -213,31 +213,29 @@ nutrition:
     phosphorus: 12
   processing:
     minimallyProcessedPct: 89.6
-    ultraProcessedPct: 8.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.74
-    estimatedShare: 0.012
+    load: 37.528
+    estimatedShare: 0.011
     ratios:
-      oligos: 26.74
+      oligos: 37.528
       fructose: 4.047
       polyols: 0.001
       lactose: 0.09
     perServing:
-      fructan_g: 5.129
+      fructan_g: 7.289
       gos_g: 0.334
       excessFructose_g: 0.607
       lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 6.161
+      total_g: 8.32
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -150,15 +150,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 105
-    energyKj: 439
-    protein_g: 3.8
+    energyKcal: 106
+    energyKj: 442
+    protein_g: 3.9
     fat_g: 3.1
     satFat_g: 0.5
-    carbs_g: 17.9
+    carbs_g: 18
     fiber_g: 5
     sugar_g: 9.2
-    sodium_mg: 272
+    sodium_mg: 315
     availableCarb_g: 12.3
   glycemic:
     gi: 42
@@ -166,7 +166,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 26
+    measuredGiPct: 17
   nutriScore:
     grade: A
     points: -3
@@ -176,18 +176,18 @@ nutrition:
   inflammation:
     score: -1.2
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.019
+    method: fii v11
+    aromaticAdjustment: -0.02
   balance:
     score: 9
     band: high
-    nrf: 162.1
-    nr: 179.5
-    lim: 17.5
+    nrf: 160.5
+    nr: 179.6
+    lim: 19.1
     penalties:
       satFat: 2.5
       freeSugar: 3.7
-      sodium: 11.2
+      sodium: 12.9
     coverage: 1
     energySources:
       - name: "green cabbage"
@@ -203,17 +203,18 @@ nutrition:
     vitC: 129
     vitB6: 22
     folate: 21
-    manganese: 20
+    manganese: 21
     riboflavin: 14
     copper: 13
     vitA: 12
     niacin: 12
     vitE: 11
     thiamin: 11
+    pantothenicAcid: 10
     magnesium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 96.1
+    minimallyProcessedPct: 95.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -222,21 +223,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.279
-    estimatedShare: 0.173
+    load: 5.761
+    estimatedShare: 0.158
     ratios:
-      oligos: 5.279
+      oligos: 5.761
       fructose: 0.846
       polyols: 0.381
       lactose: 0
     perServing:
-      fructan_g: 0.866
+      fructan_g: 0.964
       gos_g: 0.213
       excessFructose_g: 0.127
       lactose_g: 0
       sorbitol_g: 0.076
       mannitol_g: 0
-      total_g: 1.283
+      total_g: 1.381
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

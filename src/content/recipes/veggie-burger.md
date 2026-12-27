@@ -120,70 +120,70 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 457
-    energyKj: 1911
-    protein_g: 25.9
-    fat_g: 17.7
+    energyKcal: 464
+    energyKj: 1941
+    protein_g: 26.8
+    fat_g: 18
     satFat_g: 5.5
-    carbs_g: 51
+    carbs_g: 51.3
     fiber_g: 6.2
-    sugar_g: 9
+    sugar_g: 9.1
     sodium_mg: 1067
-    availableCarb_g: 44.8
+    availableCarb_g: 45.1
   glycemic:
     gi: 66
     gl: 29
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 66
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.002
   balance:
     score: 5
     band: moderate
-    nrf: 24.4
-    nr: 42.4
-    lim: 18
+    nrf: 24.5
+    nr: 42.3
+    lim: 17.8
     penalties:
-      satFat: 6
+      satFat: 5.9
       freeSugar: 1.9
-      sodium: 10.2
+      sodium: 10
     coverage: 1
     energySources:
       - name: "whole-wheat sesame burger buns"
         pct: 38
       - name: "plant-based burger patties"
-        pct: 25
+        pct: 27
       - name: "sunflower oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 64
+    niacin: 65
     selenium: 51
     vitE: 46
     manganese: 30
-    copper: 26
+    copper: 27
     vitK: 20
     magnesium: 19
     iron: 18
     calcium: 13
     potassium: 12
     zinc: 12
-    folate: 10
+    folate: 11
   processing:
-    minimallyProcessedPct: 21.4
-    ultraProcessedPct: 76.1
+    minimallyProcessedPct: 21.1
+    ultraProcessedPct: 76.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -196,21 +196,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.974
-    estimatedShare: 0.174
+    load: 5.371
+    estimatedShare: 0.164
     ratios:
-      oligos: 4.974
+      oligos: 5.371
       fructose: 0.45
-      polyols: 0
+      polyols: 0.002
       lactose: 0.6
     perServing:
-      fructan_g: 0.916
-      gos_g: 0.242
+      fructan_g: 0.994
+      gos_g: 0.243
       excessFructose_g: 0.067
       lactose_g: 0.6
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.825
+      total_g: 1.905
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -220,7 +220,6 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

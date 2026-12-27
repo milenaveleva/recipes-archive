@@ -103,39 +103,39 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 765
-    energyKj: 3200
+    energyKcal: 768
+    energyKj: 3212
     protein_g: 30.1
     fat_g: 36.9
     satFat_g: 5.1
-    carbs_g: 81.7
+    carbs_g: 82.4
     fiber_g: 7
     sugar_g: 3.1
     sodium_mg: 886
-    availableCarb_g: 74.7
+    availableCarb_g: 75.4
   glycemic:
     gi: 72
-    gl: 52
+    gl: 53
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 5
     band: moderate
-    nrf: 27.5
-    nr: 35.9
+    nrf: 27.4
+    nr: 35.8
     lim: 8.4
     penalties:
       satFat: 3.4
@@ -146,7 +146,7 @@ nutrition:
       - name: "brown rice"
         pct: 35
       - name: "tofu"
-        pct: 24
+        pct: 23
       - name: "sunflower oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -171,7 +171,7 @@ nutrition:
     folate: 15
     potassium: 15
   processing:
-    minimallyProcessedPct: 74.6
+    minimallyProcessedPct: 74.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -180,21 +180,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.614
-    estimatedShare: 0.187
+    load: 10.027
+    estimatedShare: 0.18
     ratios:
-      oligos: 9.614
+      oligos: 10.027
       fructose: 0.08
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.586
+      fructan_g: 1.67
       gos_g: 0.481
       excessFructose_g: 0.012
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.079
+      total_g: 2.164
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

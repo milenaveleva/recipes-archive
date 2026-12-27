@@ -150,8 +150,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 570
-    energyKj: 2386
+    energyKcal: 569
+    energyKj: 2380
     protein_g: 23.3
     fat_g: 16.1
     satFat_g: 3.9
@@ -166,7 +166,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: 0
@@ -176,14 +176,14 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.004
   balance:
     score: 7
     band: moderate
-    nrf: 57.4
-    nr: 62
-    lim: 4.6
+    nrf: 57.5
+    nr: 62.2
+    lim: 4.7
     penalties:
       satFat: 3.4
       freeSugar: 0
@@ -191,7 +191,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "floury potatoes"
-        pct: 32
+        pct: 31
       - name: "corn breadcrumbs"
         pct: 20
       - name: "extra virgin olive oil"
@@ -221,7 +221,7 @@ nutrition:
     vitB12: 20
     calcium: 18
   processing:
-    minimallyProcessedPct: 93.4
+    minimallyProcessedPct: 93.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -233,18 +233,18 @@ nutrition:
     load: 2.671
     estimatedShare: 0.999
     ratios:
-      oligos: 0.219
+      oligos: 0.31
       fructose: 0.542
       polyols: 1.667
       lactose: 2.671
     perServing:
-      fructan_g: 0.035
-      gos_g: 0.026
+      fructan_g: 0.061
+      gos_g: 0.027
       excessFructose_g: 0.081
       lactose_g: 2.671
       sorbitol_g: 0.194
       mannitol_g: 0.333
-      total_g: 3.341
+      total_g: 3.368
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

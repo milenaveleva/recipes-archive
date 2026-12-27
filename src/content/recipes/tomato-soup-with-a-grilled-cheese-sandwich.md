@@ -169,7 +169,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 44
   nutriScore:
     grade: B
     points: 2
@@ -177,10 +177,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 7
     band: moderate
@@ -224,32 +224,31 @@ nutrition:
     choline: 13
   processing:
     minimallyProcessedPct: 43.1
-    ultraProcessedPct: 30.2
-    band: highly-processed
+    ultraProcessedPct: 14.9
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
-      - "slices cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.912
-    estimatedShare: 0.073
+    load: 9.513
+    estimatedShare: 0.077
     ratios:
-      oligos: 8.912
+      oligos: 9.513
       fructose: 0.274
       polyols: 1
       lactose: 0.026
     perServing:
-      fructan_g: 1.225
+      fructan_g: 1.345
       gos_g: 0.896
       excessFructose_g: 0.041
       lactose_g: 0.026
       sorbitol_g: 0
       mannitol_g: 0.2
-      total_g: 2.387
+      total_g: 2.508
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

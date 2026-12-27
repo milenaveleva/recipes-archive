@@ -146,7 +146,7 @@ nutrition:
     availableCarb_g: 37
   glycemic:
     gi: 57
-    gl: 22
+    gl: 21
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -158,9 +158,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v10
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v11
     aromaticAdjustment: -0.015
   balance:
     score: 7
@@ -204,11 +204,10 @@ nutrition:
     calcium: 11
   processing:
     minimallyProcessedPct: 61.3
-    ultraProcessedPct: 36.6
+    ultraProcessedPct: 32.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "plant-based sour cream"
       - "stale whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
@@ -218,18 +217,18 @@ nutrition:
     load: 11.903
     estimatedShare: 0
     ratios:
-      oligos: 6.741
+      oligos: 7.86
       fructose: 4.84
       polyols: 11.903
       lactose: 0.073
     perServing:
-      fructan_g: 1.247
+      fructan_g: 1.472
       gos_g: 0.306
       excessFructose_g: 0.726
       lactose_g: 0.073
       sorbitol_g: 0.257
       mannitol_g: 2.381
-      total_g: 4.988
+      total_g: 5.214
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

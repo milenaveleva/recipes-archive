@@ -73,16 +73,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 820
-    protein_g: 18.4
+    energyKcal: 197
+    energyKj: 822
+    protein_g: 18.5
     fat_g: 12.2
     satFat_g: 1.8
-    carbs_g: 4.5
+    carbs_g: 4.6
     fiber_g: 2.8
     sugar_g: 1.5
-    sodium_mg: 199
-    availableCarb_g: 1.7
+    sodium_mg: 232
+    availableCarb_g: 1.8
   glycemic:
     gi: 4
     gl: 0
@@ -99,22 +99,22 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.012
+    method: fii v11
+    aromaticAdjustment: -0.013
   balance:
     score: 7
     band: moderate
-    nrf: 63.7
-    nr: 72.7
-    lim: 9
+    nrf: 63.1
+    nr: 72.8
+    lim: 9.7
     penalties:
       satFat: 4.6
       freeSugar: 0
-      sodium: 4.4
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 79
+        pct: 78
       - name: "olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -142,21 +142,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.491
-    estimatedShare: 0.305
+    load: 2.427
+    estimatedShare: 0.311
     ratios:
-      oligos: 2.491
+      oligos: 2.427
       fructose: 0.013
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.386
+      fructan_g: 0.374
       gos_g: 0.174
       excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.562
+      total_g: 0.551
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

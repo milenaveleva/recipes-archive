@@ -62,14 +62,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 37
-    energyKj: 155
+    energyKj: 156
     protein_g: 1.8
     fat_g: 2.1
     satFat_g: 0.3
     carbs_g: 3.9
     fiber_g: 2.2
     sugar_g: 0.9
-    sodium_mg: 259
+    sodium_mg: 276
     availableCarb_g: 1.7
   glycemic:
     gi: 4
@@ -80,33 +80,33 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -1.5
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 9
     band: high
-    nrf: 156.4
-    nr: 192
-    lim: 35.7
+    nrf: 153.5
+    nr: 191
+    lim: 37.5
     penalties:
       satFat: 4.3
       freeSugar: 1
-      sodium: 30.4
+      sodium: 32.1
     coverage: 1
     energySources:
       - name: "collard greens"
-        pct: 44
+        pct: 43
       - name: "garlic-infused olive oil"
         pct: 41
       - name: "low-FODMAP vegetable stock"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -118,8 +118,8 @@ nutrition:
     vitE: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 88
-    ultraProcessedPct: 12
+    minimallyProcessedPct: 87.2
+    ultraProcessedPct: 12.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -132,7 +132,7 @@ nutrition:
     load: 0.374
     estimatedShare: 0
     ratios:
-      oligos: 0.063
+      oligos: 0.064
       fructose: 0.128
       polyols: 0.246
       lactose: 0

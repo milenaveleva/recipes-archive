@@ -56,8 +56,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 657
+    energyKcal: 156
+    energyKj: 653
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
@@ -82,16 +82,16 @@ nutrition:
   inflammation:
     score: 1
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
-    nrf: -36.5
-    nr: 10.8
-    lim: 47.4
+    nrf: -36.8
+    nr: 10.9
+    lim: 47.7
     penalties:
       satFat: 0.1
-      freeSugar: 47.2
+      freeSugar: 47.5
       sodium: 0.1
     coverage: 1
     energySources:

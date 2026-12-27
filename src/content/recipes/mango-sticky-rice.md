@@ -110,7 +110,7 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 2
     band: low

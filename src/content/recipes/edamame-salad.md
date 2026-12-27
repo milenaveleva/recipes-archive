@@ -170,22 +170,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 334
-    energyKj: 1396
+    energyKj: 1398
     protein_g: 19.8
     fat_g: 16.5
     satFat_g: 2.2
     carbs_g: 31.6
     fiber_g: 10.9
     sugar_g: 11.1
-    sodium_mg: 172
-    availableCarb_g: 20.2
+    sodium_mg: 193
+    availableCarb_g: 20.3
   glycemic:
-    gi: 32
-    gl: 6
+    gi: 39
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 64
   nutriScore:
     grade: A
     points: -6
@@ -195,18 +195,18 @@ nutrition:
   inflammation:
     score: -1.2
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.005
   balance:
     score: 8
     band: high
-    nrf: 80.9
+    nrf: 80.7
     nr: 89.2
-    lim: 8.3
+    lim: 8.6
     penalties:
       satFat: 3.3
       freeSugar: 2.8
-      sodium: 2.2
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "frozen shelled edamame"
@@ -219,12 +219,12 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 94
-    manganese: 88
+    manganese: 89
     vitK: 83
     copper: 70
     folate: 63
     riboflavin: 43
-    magnesium: 41
+    magnesium: 42
     niacin: 38
     thiamin: 32
     phosphorus: 32
@@ -238,7 +238,7 @@ nutrition:
     vitA: 12
     choline: 11
   processing:
-    minimallyProcessedPct: 99
+    minimallyProcessedPct: 98.9
     ultraProcessedPct: 0.4
     band: minimally-processed
     containsUltraProcessed: true
@@ -249,21 +249,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.686
-    estimatedShare: 0.166
+    load: 6.093
+    estimatedShare: 0.156
     ratios:
-      oligos: 5.686
+      oligos: 6.093
       fructose: 3.958
-      polyols: 0
+      polyols: 0.012
       lactose: 0.007
     perServing:
-      fructan_g: 0.571
+      fructan_g: 0.66
       gos_g: 0.841
       excessFructose_g: 0.594
       lactose_g: 0.007
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 2.012
+      mannitol_g: 0.002
+      total_g: 2.105
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

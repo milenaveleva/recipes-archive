@@ -286,21 +286,21 @@ nutrition:
   perServing:
     energyKcal: 251
     energyKj: 1050
-    protein_g: 11.3
-    fat_g: 5.9
+    protein_g: 11.4
+    fat_g: 6
     satFat_g: 0.9
-    carbs_g: 41.9
-    fiber_g: 8.8
+    carbs_g: 42
+    fiber_g: 8.9
     sugar_g: 17.8
-    sodium_mg: 187
-    availableCarb_g: 33
+    sodium_mg: 188
+    availableCarb_g: 33.1
   glycemic:
     gi: 41
     gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: -2
@@ -310,18 +310,18 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 8
     band: high
-    nrf: 95.4
-    nr: 100.6
-    lim: 5.2
+    nrf: 96.4
+    nr: 101.6
+    lim: 5.3
     penalties:
       satFat: 1.8
       freeSugar: 0.2
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -329,12 +329,12 @@ nutrition:
       - name: "Medjool dates"
         pct: 19
       - name: "spinach"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 392
-    manganese: 111
+    vitK: 397
+    manganese: 112
     folate: 52
     vitA: 51
     copper: 45
@@ -347,13 +347,13 @@ nutrition:
     riboflavin: 21
     vitE: 20
     thiamin: 18
+    calcium: 14
     zinc: 14
-    calcium: 13
     phosphorus: 13
-    pantothenicAcid: 11
+    pantothenicAcid: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 92.2
+    minimallyProcessedPct: 92.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -362,21 +362,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.477
-    estimatedShare: 0.017
+    load: 9.037
+    estimatedShare: 0.016
     ratios:
-      oligos: 8.477
+      oligos: 9.037
       fructose: 0.669
       polyols: 0.301
       lactose: 0
     perServing:
-      fructan_g: 1.368
+      fructan_g: 1.491
       gos_g: 0.463
       excessFructose_g: 0.1
       lactose_g: 0
       sorbitol_g: 0.06
       mannitol_g: 0
-      total_g: 1.992
+      total_g: 2.115
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

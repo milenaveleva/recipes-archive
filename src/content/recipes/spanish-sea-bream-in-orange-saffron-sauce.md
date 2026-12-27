@@ -121,8 +121,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 579
-    energyKj: 2424
+    energyKcal: 577
+    energyKj: 2416
     protein_g: 40.6
     fat_g: 40.4
     satFat_g: 6.4
@@ -145,18 +145,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.03
+    method: fii v11
+    aromaticAdjustment: -0.031
   balance:
     score: 6
     band: moderate
-    nrf: 35.3
-    nr: 45.4
+    nrf: 35.4
+    nr: 45.5
     lim: 10.1
     penalties:
-      satFat: 5.5
+      satFat: 5.6
       freeSugar: 2.1
       sodium: 2.5
     coverage: 1
@@ -164,7 +164,7 @@ nutrition:
       - name: "sea bream fillets"
         pct: 48
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 42
       - name: "oranges, zest and juice"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -197,21 +197,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.028
-    estimatedShare: 0.008
+    load: 15.052
+    estimatedShare: 0.009
     ratios:
-      oligos: 15.028
+      oligos: 15.052
       fructose: 2.963
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.999
+      fructan_g: 3.003
       gos_g: 0.007
       excessFructose_g: 0.444
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.45
+      total_g: 3.455
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -151,7 +151,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 374
-    energyKj: 1565
+    energyKj: 1564
     protein_g: 26.5
     fat_g: 17.7
     satFat_g: 3.6
@@ -176,13 +176,13 @@ nutrition:
   inflammation:
     score: -1.5
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.029
+    method: fii v11
+    aromaticAdjustment: -0.03
   balance:
     score: 9
     band: high
-    nrf: 112.8
-    nr: 119.6
+    nrf: 112.9
+    nr: 119.7
     lim: 6.8
     penalties:
       satFat: 4.8
@@ -193,7 +193,7 @@ nutrition:
       - name: "raw mackerel fillets"
         pct: 55
       - name: "sweet potato"
-        pct: 11
+        pct: 12
       - name: "rapeseed oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -230,21 +230,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.444
+    load: 15.684
     estimatedShare: 0.024
     ratios:
-      oligos: 15.444
+      oligos: 15.684
       fructose: 1.644
       polyols: 0.876
       lactose: 0.168
     perServing:
-      fructan_g: 2.942
+      fructan_g: 2.99
       gos_g: 0.147
       excessFructose_g: 0.247
       lactose_g: 0.168
       sorbitol_g: 0.175
       mannitol_g: 0.128
-      total_g: 3.806
+      total_g: 3.854
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

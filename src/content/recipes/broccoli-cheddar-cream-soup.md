@@ -148,10 +148,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.017
+    method: fii v11
+    aromaticAdjustment: -0.018
   balance:
     score: 7
     band: moderate
@@ -194,32 +194,31 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 32.1
-    ultraProcessedPct: 53.8
+    ultraProcessedPct: 20.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "cheddar cheese"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.079
-    estimatedShare: 0.044
+    load: 6.309
+    estimatedShare: 0.052
     ratios:
-      oligos: 6.079
+      oligos: 6.309
       fructose: 1.131
       polyols: 0.915
       lactose: 0.205
     perServing:
-      fructan_g: 0.789
+      fructan_g: 0.837
       gos_g: 0.65
       excessFructose_g: 0.17
       lactose_g: 0.205
       sorbitol_g: 0.183
       mannitol_g: 0
-      total_g: 1.997
+      total_g: 2.045
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

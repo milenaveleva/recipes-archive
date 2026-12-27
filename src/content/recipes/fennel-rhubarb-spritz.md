@@ -84,8 +84,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 107
-    energyKj: 448
+    energyKcal: 106
+    energyKj: 445
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
@@ -110,21 +110,21 @@ nutrition:
   inflammation:
     score: 0.9
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
-    nrf: -32.5
-    nr: 14.1
-    lim: 46.6
+    nrf: -32.7
+    nr: 14.2
+    lim: 46.8
     penalties:
       satFat: 0.1
-      freeSugar: 46.3
+      freeSugar: 46.6
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 92
+        pct: 93
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

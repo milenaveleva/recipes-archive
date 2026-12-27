@@ -53,8 +53,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 57
-    energyKj: 240
+    energyKcal: 56
+    energyKj: 232
     protein_g: 0.8
     fat_g: 0.2
     satFat_g: 0
@@ -79,24 +79,24 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.012
+    method: fii v11
+    aromaticAdjustment: -0.013
   balance:
     score: 5
     band: moderate
-    nrf: 28.9
-    nr: 66.1
-    lim: 37.2
+    nrf: 29.8
+    nr: 68.2
+    lim: 38.4
     penalties:
       satFat: 0.4
-      freeSugar: 36.4
-      sodium: 0.4
+      freeSugar: 37.5
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "brown sugar"
-        pct: 63
+        pct: 65
       - name: "rhubarb"
-        pct: 19
+        pct: 17
       - name: "orange juice"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)

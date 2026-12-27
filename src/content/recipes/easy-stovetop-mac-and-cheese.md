@@ -105,9 +105,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 4
     band: moderate
@@ -148,11 +148,9 @@ nutrition:
     riboflavin: 14
   processing:
     minimallyProcessedPct: 68.4
-    ultraProcessedPct: 23.2
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "sharp cheddar cheese"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

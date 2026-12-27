@@ -77,10 +77,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 7
     band: moderate
@@ -92,6 +92,8 @@ nutrition:
       freeSugar: 19
       sodium: 0.4
     coverage: 0.45
+    underReported:
+      - vitE
     energySources:
       - name: "oranges"
         pct: 45

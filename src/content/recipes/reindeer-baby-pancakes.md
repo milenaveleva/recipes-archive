@@ -111,7 +111,7 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 6
     band: moderate
@@ -145,12 +145,11 @@ nutrition:
     vitB12: 10
   processing:
     minimallyProcessedPct: 82.3
-    ultraProcessedPct: 17.7
-    band: moderately-processed
+    ultraProcessedPct: 0.4
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "vegetables"
-      - "cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -159,18 +158,18 @@ nutrition:
     load: 10.771
     estimatedShare: 0
     ratios:
-      oligos: 0.291
+      oligos: 0.307
       fructose: 10.77
       polyols: 0.001
       lactose: 0.006
     perServing:
-      fructan_g: 0.068
+      fructan_g: 0.073
       gos_g: 0.012
       excessFructose_g: 1.616
       lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.702
+      total_g: 1.707
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

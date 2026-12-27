@@ -35,8 +35,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 41
-    energyKj: 170
+    energyKcal: 40
+    energyKj: 168
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
@@ -61,23 +61,23 @@ nutrition:
   inflammation:
     score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
-    nrf: -8.9
-    nr: 21.5
-    lim: 30.4
+    nrf: -9
+    nr: 21.8
+    lim: 30.8
     penalties:
       satFat: 0.1
-      freeSugar: 30.1
+      freeSugar: 30.6
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "maple syrup"
-        pct: 67
+        pct: 68
       - name: "fresh blueberries"
-        pct: 33
+        pct: 32
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -119,8 +119,8 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.011
+    method: fii v11
+    aromaticAdjustment: -0.012
   balance:
     score: 4
     band: low
@@ -165,13 +165,12 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 25.1
-    ultraProcessedPct: 74.9
+    ultraProcessedPct: 72.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "sheet whole-wheat puff pastry"
       - "ricotta"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7

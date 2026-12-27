@@ -81,15 +81,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 79
-    energyKj: 330
-    protein_g: 2.1
+    energyKj: 331
+    protein_g: 2.2
     fat_g: 3.7
     satFat_g: 0.5
-    carbs_g: 9.2
+    carbs_g: 9.3
     fiber_g: 1
     sugar_g: 4.8
-    sodium_mg: 232
-    availableCarb_g: 8.2
+    sodium_mg: 254
+    availableCarb_g: 8.3
   glycemic:
     gi: 54
     gl: 4
@@ -99,25 +99,25 @@ nutrition:
     measuredGiPct: 55
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: 0.3
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.008
   balance:
     score: 1
     band: poor
-    nrf: -4.5
-    nr: 22.7
-    lim: 27.2
+    nrf: -5.3
+    nr: 23
+    lim: 28.3
     penalties:
-      satFat: 3.4
-      freeSugar: 11.1
-      sodium: 12.8
+      satFat: 3.3
+      freeSugar: 11
+      sodium: 13.9
     coverage: 1
     energySources:
       - name: "tahini"
@@ -131,7 +131,7 @@ nutrition:
   micronutrients:
     copper: 15
   processing:
-    minimallyProcessedPct: 86.2
+    minimallyProcessedPct: 85.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -143,18 +143,18 @@ nutrition:
     load: 1.841
     estimatedShare: 0
     ratios:
-      oligos: 1.033
+      oligos: 1.042
       fructose: 1.841
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.155
+      fructan_g: 0.158
       gos_g: 0.11
       excessFructose_g: 0.276
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.542
+      total_g: 0.544
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

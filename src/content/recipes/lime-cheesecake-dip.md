@@ -108,7 +108,7 @@ nutrition:
   inflammation:
     score: 0.3
     band: neutral
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 3
     band: low
@@ -139,12 +139,11 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 34.4
-    ultraProcessedPct: 65.6
+    ultraProcessedPct: 63.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "lactose-free cream cheese"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

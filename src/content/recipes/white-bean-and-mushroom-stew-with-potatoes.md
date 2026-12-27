@@ -215,16 +215,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 498
-    energyKj: 2083
-    protein_g: 26.3
+    energyKcal: 499
+    energyKj: 2086
+    protein_g: 26.4
     fat_g: 15.8
     satFat_g: 7.9
-    carbs_g: 69.4
+    carbs_g: 69.5
     fiber_g: 15.7
     sugar_g: 9.8
-    sodium_mg: 1587
-    availableCarb_g: 53.7
+    sodium_mg: 1631
+    availableCarb_g: 53.8
   glycemic:
     gi: 51
     gl: 26
@@ -239,20 +239,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.026
+    method: fii v11
+    aromaticAdjustment: -0.027
   balance:
     score: 6
     band: moderate
-    nrf: 42.3
-    nr: 64.4
-    lim: 22.2
+    nrf: 41.9
+    nr: 64.5
+    lim: 22.5
     penalties:
       satFat: 8
       freeSugar: 0.3
-      sodium: 13.9
+      sodium: 14.2
     coverage: 0.98
     energySources:
       - name: "tempeh"
@@ -268,11 +268,11 @@ nutrition:
     manganese: 112
     niacin: 81
     vitK: 76
-    riboflavin: 68
+    riboflavin: 69
     selenium: 68
     pantothenicAcid: 49
     vitB6: 49
-    phosphorus: 44
+    phosphorus: 45
     vitC: 42
     magnesium: 39
     potassium: 39
@@ -285,8 +285,8 @@ nutrition:
     calcium: 13
     vitE: 11
   processing:
-    minimallyProcessedPct: 83.1
-    ultraProcessedPct: 13.8
+    minimallyProcessedPct: 83
+    ultraProcessedPct: 13.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -296,21 +296,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.538
-    estimatedShare: 0.073
+    load: 10.364
+    estimatedShare: 0.08
     ratios:
-      oligos: 9.538
+      oligos: 10.364
       fructose: 0.502
       polyols: 8.426
       lactose: 0
     perServing:
-      fructan_g: 1.756
+      fructan_g: 1.928
       gos_g: 0.363
       excessFructose_g: 0.075
       lactose_g: 0
       sorbitol_g: 0.159
       mannitol_g: 1.685
-      total_g: 4.038
+      total_g: 4.21
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

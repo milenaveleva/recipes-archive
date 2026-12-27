@@ -115,7 +115,7 @@ nutrition:
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 97
   nutriScore:
     grade: D
     points: 11
@@ -125,7 +125,7 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 5
@@ -170,12 +170,11 @@ nutrition:
     choline: 13
   processing:
     minimallyProcessedPct: 5.1
-    ultraProcessedPct: 85.8
+    ultraProcessedPct: 67.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "cream cheese"
-      - "Edam cheese"
       - "slices whole-wheat sandwich bread"
     method: NOVA (energy-weighted)
   fodmap:
@@ -185,18 +184,18 @@ nutrition:
     load: 9.252
     estimatedShare: 0
     ratios:
-      oligos: 2.53
+      oligos: 2.481
       fructose: 8.792
       polyols: 0.46
       lactose: 1.793
     perServing:
-      fructan_g: 0.665
+      fructan_g: 0.655
       gos_g: 0.077
       excessFructose_g: 1.319
       lactose_g: 1.793
       sorbitol_g: 0.092
       mannitol_g: 0
-      total_g: 3.946
+      total_g: 3.936
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

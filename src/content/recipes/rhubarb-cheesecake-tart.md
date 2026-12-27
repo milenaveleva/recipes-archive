@@ -248,7 +248,7 @@ nutrition:
   inflammation:
     score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
@@ -284,13 +284,12 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 85.3
-    ultraProcessedPct: 14.7
+    ultraProcessedPct: 14.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "xanthan gum"
       - "cream cheese"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2

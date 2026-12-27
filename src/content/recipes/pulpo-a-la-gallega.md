@@ -54,8 +54,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 429
-    energyKj: 1794
+    energyKcal: 428
+    energyKj: 1791
     protein_g: 49.8
     fat_g: 11.4
     satFat_g: 2
@@ -78,15 +78,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 8
     band: high
-    nrf: 89.5
-    nr: 100.1
-    lim: 10.6
+    nrf: 89.6
+    nr: 100.3
+    lim: 10.7
     penalties:
       satFat: 2.3
       freeSugar: 0
@@ -96,7 +96,7 @@ nutrition:
       - name: "raw octopus"
         pct: 61
       - name: "potatoes"
-        pct: 24
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -135,18 +135,18 @@ nutrition:
     load: 0.453
     estimatedShare: 0
     ratios:
-      oligos: 0.007
+      oligos: 0.015
       fructose: 0.453
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.001
+      fructan_g: 0.003
       gos_g: 0
       excessFructose_g: 0.068
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.069
+      total_g: 0.071
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

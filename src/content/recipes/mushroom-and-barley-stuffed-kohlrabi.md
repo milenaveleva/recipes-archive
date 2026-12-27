@@ -115,8 +115,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 260
-    energyKj: 1088
+    energyKcal: 259
+    energyKj: 1085
     protein_g: 10.3
     fat_g: 8.5
     satFat_g: 1.1
@@ -139,21 +139,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.021
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v11
+    aromaticAdjustment: -0.022
   balance:
     score: 8
     band: high
-    nrf: 85.5
-    nr: 96
+    nrf: 85.7
+    nr: 96.3
     lim: 10.5
     penalties:
-      satFat: 2.1
+      satFat: 2.2
       freeSugar: 0.2
       sodium: 8.2
-    coverage: 0.99
+    coverage: 0.98
     energySources:
       - name: "pearl barley"
         pct: 36
@@ -182,32 +182,30 @@ nutrition:
     iron: 13
     zinc: 12
   processing:
-    minimallyProcessedPct: 92.3
-    ultraProcessedPct: 6.2
+    minimallyProcessedPct: 92.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.857
-    estimatedShare: 0.024
+    load: 8.29
+    estimatedShare: 0.028
     ratios:
-      oligos: 7.857
+      oligos: 8.29
       fructose: 0.03
       polyols: 4.64
       lactose: 0.068
     perServing:
-      fructan_g: 1.541
+      fructan_g: 1.628
       gos_g: 0.35
       excessFructose_g: 0.005
       lactose_g: 0.068
       sorbitol_g: 0.357
       mannitol_g: 0.928
-      total_g: 3.248
+      total_g: 3.335
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

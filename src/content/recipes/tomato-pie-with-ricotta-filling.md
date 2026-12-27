@@ -156,7 +156,7 @@ nutrition:
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 89
   nutriScore:
     grade: C
     points: 5
@@ -164,10 +164,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.008
+    method: fii v11
+    aromaticAdjustment: -0.009
   balance:
     score: 5
     band: moderate
@@ -211,32 +211,31 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 67.5
-    ultraProcessedPct: 32.5
-    band: highly-processed
+    ultraProcessedPct: 19.5
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "ricotta"
-      - "cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.161
-    estimatedShare: 0.992
+    load: 2.227
+    estimatedShare: 0
     ratios:
-      oligos: 2.152
+      oligos: 2.227
       fructose: 0.615
       polyols: 0.006
       lactose: 2.161
     perServing:
-      fructan_g: 0.482
+      fructan_g: 0.504
       gos_g: 0.064
       excessFructose_g: 0.092
       lactose_g: 2.161
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 2.801
+      total_g: 2.823
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

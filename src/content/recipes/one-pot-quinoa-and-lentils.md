@@ -186,7 +186,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 675
-    energyKj: 2824
+    energyKj: 2823
     protein_g: 27.8
     fat_g: 22.1
     satFat_g: 4.2
@@ -211,12 +211,12 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.009
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
+    nrf: 43.5
     nr: 54.2
     lim: 10.7
     penalties:
@@ -256,31 +256,29 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 96.1
-    ultraProcessedPct: 1
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegan sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.965
-    estimatedShare: 0.055
+    load: 10.22
+    estimatedShare: 0.058
     ratios:
-      oligos: 8.965
+      oligos: 10.22
       fructose: 1.185
       polyols: 1.263
       lactose: 0.027
     perServing:
-      fructan_g: 1.03
+      fructan_g: 1.324
       gos_g: 1.099
       excessFructose_g: 0.178
       lactose_g: 0.027
       sorbitol_g: 0.126
       mannitol_g: 0.253
-      total_g: 2.711
+      total_g: 3.006
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

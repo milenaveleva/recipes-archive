@@ -101,56 +101,56 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 391
-    energyKj: 1634
-    protein_g: 10.9
-    fat_g: 28
-    satFat_g: 11.6
-    carbs_g: 24.3
+    energyKcal: 413
+    energyKj: 1727
+    protein_g: 11.1
+    fat_g: 29.9
+    satFat_g: 12.3
+    carbs_g: 25.5
     fiber_g: 1.5
     sugar_g: 1.3
     sodium_mg: 171
-    availableCarb_g: 22.8
+    availableCarb_g: 23.9
   glycemic:
     gi: 50
-    gl: 11
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 4
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.007
   balance:
     score: 4
     band: low
-    nrf: 14.8
-    nr: 31.6
-    lim: 16.8
+    nrf: 14
+    nr: 30.7
+    lim: 16.7
     penalties:
-      satFat: 14.8
+      satFat: 14.9
       freeSugar: 0.1
-      sodium: 1.9
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "sheet whole-wheat puff pastry"
-        pct: 64
+        pct: 66
       - name: "mozzarella"
-        pct: 20
+        pct: 19
       - name: "extra virgin olive oil"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 34
+    vitA: 36
     vitE: 21
     riboflavin: 16
     vitB12: 16
@@ -161,8 +161,8 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 13.6
-    ultraProcessedPct: 64.3
+    minimallyProcessedPct: 12.9
+    ultraProcessedPct: 66.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

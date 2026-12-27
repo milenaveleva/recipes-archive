@@ -90,7 +90,7 @@ nutrition:
     sodium_mg: 47
     availableCarb_g: 20.7
   glycemic:
-    gi: 75
+    gi: 73
     gl: 15
     giBand: high
     glBand: medium
@@ -103,9 +103,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v10
+    score: -0.2
+    band: neutral
+    method: fii v11
     aromaticAdjustment: -0.002
   balance:
     score: 4

@@ -59,8 +59,8 @@ nutrition:
   inflammation:
     score: 0.5
     band: mildly-pro-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 1
     band: poor
@@ -72,6 +72,8 @@ nutrition:
       freeSugar: 42.5
       sodium: 0.1
     coverage: 0
+    underReported:
+      - vitE
     energySources:
       - name: "red apples"
         pct: 98

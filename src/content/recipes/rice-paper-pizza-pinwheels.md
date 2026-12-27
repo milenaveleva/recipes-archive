@@ -65,50 +65,50 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 163
-    energyKj: 684
+    energyKcal: 166
+    energyKj: 695
     protein_g: 5.9
     fat_g: 8.4
     satFat_g: 4.5
-    carbs_g: 16.2
+    carbs_g: 16.8
     fiber_g: 0.8
     sugar_g: 1
     sodium_mg: 276
-    availableCarb_g: 15.3
+    availableCarb_g: 16
   glycemic:
-    gi: 54
-    gl: 8
+    gi: 55
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 17
+    measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 7
+    grade: D
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.005
+    method: fii v11
+    aromaticAdjustment: -0.006
   balance:
     score: 4
     band: low
-    nrf: 15
-    nr: 36.4
-    lim: 21.3
+    nrf: 14.8
+    nr: 35.8
+    lim: 21
     penalties:
-      satFat: 13.7
+      satFat: 13.5
       freeSugar: 0.3
-      sodium: 7.4
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 47
+        pct: 46
       - name: "rice paper sheets"
-        pct: 32
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -119,7 +119,7 @@ nutrition:
     vitA: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 13.1
+    minimallyProcessedPct: 12.8
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

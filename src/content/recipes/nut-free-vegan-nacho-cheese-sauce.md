@@ -156,14 +156,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 122
-    energyKj: 510
+    energyKj: 511
     protein_g: 5
     fat_g: 2.3
     satFat_g: 0.3
     carbs_g: 21.9
     fiber_g: 3.5
     sugar_g: 3
-    sodium_mg: 476
+    sodium_mg: 497
     availableCarb_g: 18.4
   glycemic:
     gi: 61
@@ -181,24 +181,24 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.028
+    method: fii v11
+    aromaticAdjustment: -0.029
   dietaryAge:
     rating: 5
     band: moderate
-    cmlPer100kcal: 0.18
+    cmlPer100kcal: 0.184
     coverage: 0.55
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 7
     band: moderate
-    nrf: 64.5
-    nr: 82.9
-    lim: 18.4
+    nrf: 63.9
+    nr: 83
+    lim: 19.1
     penalties:
       satFat: 1.4
       freeSugar: 0
-      sodium: 17
+      sodium: 17.7
     coverage: 1
     energySources:
       - name: "russet potatoes"
@@ -223,7 +223,7 @@ nutrition:
     riboflavin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 93.2
+    minimallyProcessedPct: 92.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -232,21 +232,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.649
-    estimatedShare: 0.051
+    load: 2.699
+    estimatedShare: 0.05
     ratios:
-      oligos: 2.649
+      oligos: 2.699
       fructose: 0.307
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.495
+      fructan_g: 0.506
       gos_g: 0.066
       excessFructose_g: 0.046
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.607
+      total_g: 0.618
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

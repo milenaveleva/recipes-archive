@@ -55,49 +55,49 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 820
-    protein_g: 8.1
-    fat_g: 8.2
+    energyKcal: 201
+    energyKj: 839
+    protein_g: 8.3
+    fat_g: 8.3
     satFat_g: 4.2
-    carbs_g: 23.9
-    fiber_g: 3.2
+    carbs_g: 24.9
+    fiber_g: 3.3
     sugar_g: 3.5
     sodium_mg: 819
-    availableCarb_g: 20.7
+    availableCarb_g: 21.6
   glycemic:
     gi: 60
-    gl: 12
+    gl: 13
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
-    nrf: 7.6
-    nr: 39
-    lim: 31.3
+    nrf: 7.8
+    nr: 38.4
+    lim: 30.6
     penalties:
-      satFat: 10.7
-      freeSugar: 2.5
-      sodium: 18.2
+      satFat: 10.5
+      freeSugar: 2.4
+      sodium: 17.8
     coverage: 1
     energySources:
       - name: "prepared polenta log"
-        pct: 43
+        pct: 44
       - name: "mozzarella"
-        pct: 36
+        pct: 35
       - name: "low-FODMAP marinara sauce"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -111,7 +111,7 @@ nutrition:
     calcium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 5.3
+    minimallyProcessedPct: 5.2
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -120,21 +120,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.099
-    estimatedShare: 1
+    load: 0.14
+    estimatedShare: 0.295
     ratios:
-      oligos: 0.058
+      oligos: 0.14
       fructose: 0
       polyols: 0
       lactose: 0.099
     perServing:
-      fructan_g: 0.008
+      fructan_g: 0.033
       gos_g: 0.004
       excessFructose_g: 0
       lactose_g: 0.099
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.111
+      total_g: 0.136
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

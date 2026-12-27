@@ -45,8 +45,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 451
-    energyKj: 1887
+    energyKcal: 450
+    energyKj: 1881
     protein_g: 7.3
     fat_g: 29.7
     satFat_g: 3.9
@@ -69,21 +69,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 3
     band: low
-    cmlPer100kcal: 0.117
+    cmlPer100kcal: 0.118
     coverage: 0.59
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 36.9
-    nr: 41.6
-    lim: 4.6
+    nrf: 37
+    nr: 41.7
+    lim: 4.7
     penalties:
       satFat: 4.3
       freeSugar: 0
@@ -114,8 +114,8 @@ nutrition:
     iron: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 74.1
-    ultraProcessedPct: 25.9
+    minimallyProcessedPct: 74
+    ultraProcessedPct: 26
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

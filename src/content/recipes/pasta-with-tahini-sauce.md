@@ -124,16 +124,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 626
-    energyKj: 2620
-    protein_g: 27.5
+    energyKcal: 627
+    energyKj: 2625
+    protein_g: 27.7
     fat_g: 19
     satFat_g: 2.6
-    carbs_g: 94.9
+    carbs_g: 95
     fiber_g: 18
     sugar_g: 12.8
-    sodium_mg: 522
-    availableCarb_g: 76.9
+    sodium_mg: 610
+    availableCarb_g: 77
   glycemic:
     gi: 45
     gl: 33
@@ -150,24 +150,24 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.017
+    method: fii v11
+    aromaticAdjustment: -0.018
   dietaryAge:
     rating: 5
     band: moderate
-    cmlPer100kcal: 0.233
+    cmlPer100kcal: 0.235
     coverage: 0.52
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 7
     band: moderate
-    nrf: 51.2
-    nr: 58.8
-    lim: 7.6
+    nrf: 50.7
+    nr: 58.9
+    lim: 8.2
     penalties:
       satFat: 2.1
       freeSugar: 1.9
-      sodium: 3.6
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -179,7 +179,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 181
+    manganese: 182
     selenium: 124
     vitC: 117
     copper: 104
@@ -190,14 +190,14 @@ nutrition:
     magnesium: 40
     folate: 36
     iron: 29
-    riboflavin: 27
+    riboflavin: 28
     vitE: 24
     pantothenicAcid: 23
-    vitB6: 22
+    vitB6: 23
     potassium: 17
     calcium: 15
   processing:
-    minimallyProcessedPct: 98.7
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -206,21 +206,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.34
-    estimatedShare: 0.383
+    load: 7.493
+    estimatedShare: 0.374
     ratios:
-      oligos: 7.34
+      oligos: 7.493
       fructose: 5.799
       polyols: 1.273
       lactose: 0
     perServing:
-      fructan_g: 1.15
+      fructan_g: 1.196
       gos_g: 0.824
       excessFructose_g: 0.87
       lactose_g: 0
       sorbitol_g: 0.255
       mannitol_g: 0.001
-      total_g: 3.1
+      total_g: 3.145
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

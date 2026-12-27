@@ -80,16 +80,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 179
-    energyKj: 750
-    protein_g: 3.4
-    fat_g: 11.1
-    satFat_g: 4.6
-    carbs_g: 16.7
+    energyKcal: 190
+    energyKj: 796
+    protein_g: 3.5
+    fat_g: 12
+    satFat_g: 4.9
+    carbs_g: 17.3
     fiber_g: 0.7
     sugar_g: 5.5
     sodium_mg: 140
-    availableCarb_g: 16.1
+    availableCarb_g: 16.6
   glycemic:
     gi: 55
     gl: 9
@@ -98,40 +98,40 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 5
+    grade: D
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: 0.3
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
-    nrf: 3
-    nr: 24.3
-    lim: 21.3
+    nrf: 2.8
+    nr: 23.8
+    lim: 21
     penalties:
-      satFat: 12.8
-      freeSugar: 5.2
-      sodium: 3.4
+      satFat: 13
+      freeSugar: 4.9
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
-        pct: 70
+        pct: 72
       - name: "pecorino"
-        pct: 13
+        pct: 12
       - name: "honey"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 12
+    vitA: 13
   processing:
-    minimallyProcessedPct: 16.8
-    ultraProcessedPct: 70
+    minimallyProcessedPct: 15.8
+    ultraProcessedPct: 71.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -144,18 +144,18 @@ nutrition:
     load: 1.839
     estimatedShare: 0
     ratios:
-      oligos: 0.266
+      oligos: 0.284
       fructose: 1.839
       polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 0.075
+      fructan_g: 0.078
       gos_g: 0.003
       excessFructose_g: 0.276
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.355
+      total_g: 0.359
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

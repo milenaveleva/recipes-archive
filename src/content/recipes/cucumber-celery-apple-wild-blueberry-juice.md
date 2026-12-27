@@ -78,7 +78,7 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -90,6 +90,8 @@ nutrition:
       freeSugar: 35.1
       sodium: 2.6
     coverage: 0
+    underReported:
+      - vitE
     energySources:
       - name: "apples"
         pct: 51
@@ -130,7 +132,7 @@ nutrition:
     ratios:
       oligos: 1.145
       fructose: 61.662
-      polyols: 7.92
+      polyols: 7.991
       lactose: 0
     perServing:
       fructan_g: 0.229
@@ -138,8 +140,8 @@ nutrition:
       excessFructose_g: 9.249
       lactose_g: 0
       sorbitol_g: 1.063
-      mannitol_g: 1.584
-      total_g: 12.125
+      mannitol_g: 1.598
+      total_g: 12.139
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

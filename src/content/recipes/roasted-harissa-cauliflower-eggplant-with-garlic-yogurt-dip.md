@@ -160,15 +160,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 462
-    energyKj: 1932
+    energyKj: 1935
     protein_g: 25
     fat_g: 14.5
     satFat_g: 2.1
-    carbs_g: 66.8
+    carbs_g: 67
     fiber_g: 19.9
     sugar_g: 16.2
     sodium_mg: 162
-    availableCarb_g: 43.1
+    availableCarb_g: 43.3
   glycemic:
     gi: 24
     gl: 10
@@ -178,20 +178,20 @@ nutrition:
     measuredGiPct: 46
   nutriScore:
     grade: A
-    points: -3
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -1.2
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 8
     band: high
-    nrf: 87.1
-    nr: 91.2
+    nrf: 87
+    nr: 91.1
     lim: 4.1
     penalties:
       satFat: 2.2
@@ -229,11 +229,9 @@ nutrition:
     calcium: 13
   processing:
     minimallyProcessedPct: 87.3
-    ultraProcessedPct: 11.5
-    band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "thick soy yogurt"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -242,18 +240,18 @@ nutrition:
     load: 35.213
     estimatedShare: 0
     ratios:
-      oligos: 22.783
+      oligos: 23.446
       fructose: 2.645
       polyols: 35.213
       lactose: 0.221
     perServing:
-      fructan_g: 3.729
+      fructan_g: 3.889
       gos_g: 1.245
       excessFructose_g: 0.397
       lactose_g: 0.221
       sorbitol_g: 0.272
       mannitol_g: 7.043
-      total_g: 12.905
+      total_g: 13.065
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

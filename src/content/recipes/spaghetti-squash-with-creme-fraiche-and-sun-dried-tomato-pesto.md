@@ -132,7 +132,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -2
@@ -140,10 +140,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.012
+    method: fii v11
+    aromaticAdjustment: -0.013
   balance:
     score: 6
     band: moderate
@@ -192,24 +192,24 @@ nutrition:
       - "plant-based crème fraîche"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.018
-    estimatedShare: 0.141
+    load: 5.11
+    estimatedShare: 0
     ratios:
-      oligos: 4.018
+      oligos: 5.11
       fructose: 2.369
       polyols: 0
       lactose: 0.09
     perServing:
-      fructan_g: 0.371
+      fructan_g: 0.59
       gos_g: 0.672
       excessFructose_g: 0.355
       lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.488
+      total_g: 1.707
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

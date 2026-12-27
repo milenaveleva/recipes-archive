@@ -73,7 +73,7 @@ nutrition:
   inflammation:
     score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
@@ -85,6 +85,8 @@ nutrition:
       freeSugar: 40.9
       sodium: 0.1
     coverage: 0.29
+    underReported:
+      - vitE
     energySources:
       - name: "seedless watermelon flesh"
         pct: 71

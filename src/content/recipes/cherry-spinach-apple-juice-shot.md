@@ -67,9 +67,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 7
     band: moderate
@@ -81,6 +81,8 @@ nutrition:
       freeSugar: 38.2
       sodium: 2.1
     coverage: 0
+    underReported:
+      - vitE
     energySources:
       - name: "cherries"
         pct: 44
@@ -109,18 +111,18 @@ nutrition:
     load: 17.586
     estimatedShare: 0
     ratios:
-      oligos: 0.892
+      oligos: 0.67
       fructose: 14.055
       polyols: 3.531
       lactose: 0
     perServing:
-      fructan_g: 0.166
+      fructan_g: 0.121
       gos_g: 0.013
       excessFructose_g: 2.108
       lactose_g: 0
       sorbitol_g: 0.706
       mannitol_g: 0
-      total_g: 2.993
+      total_g: 2.948
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

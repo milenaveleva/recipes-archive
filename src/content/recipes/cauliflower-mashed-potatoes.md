@@ -51,7 +51,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 214
-    energyKj: 896
+    energyKj: 894
     protein_g: 10.4
     fat_g: 2
     satFat_g: 0.4
@@ -74,10 +74,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   dietaryAge:
     rating: 4
     band: moderate
@@ -87,8 +87,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 153.6
-    nr: 155.1
+    nrf: 153.9
+    nr: 155.4
     lim: 1.5
     penalties:
       satFat: 0.8
@@ -99,7 +99,7 @@ nutrition:
       - name: "potatoes"
         pct: 56
       - name: "head cauliflower"
-        pct: 38
+        pct: 37
       - name: "extra virgin olive oil"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -134,18 +134,18 @@ nutrition:
     load: 49.298
     estimatedShare: 0
     ratios:
-      oligos: 3.334
+      oligos: 3.899
       fructose: 2.117
       polyols: 49.298
       lactose: 0
     perServing:
-      fructan_g: 0.64
+      fructan_g: 0.753
       gos_g: 0.027
       excessFructose_g: 0.318
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 9.86
-      total_g: 10.844
+      total_g: 10.957
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -88,8 +88,8 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 6
     band: moderate
@@ -101,6 +101,8 @@ nutrition:
       freeSugar: 39.5
       sodium: 0.3
     coverage: 0
+    underReported:
+      - vitE
     energySources:
       - name: "mango"
         pct: 45
@@ -128,18 +130,18 @@ nutrition:
     load: 13.022
     estimatedShare: 0
     ratios:
-      oligos: 0.506
+      oligos: 0.352
       fructose: 10.804
       polyols: 2.217
       lactose: 0
     perServing:
-      fructan_g: 0.089
+      fructan_g: 0.058
       gos_g: 0.013
       excessFructose_g: 1.621
       lactose_g: 0
       sorbitol_g: 0.443
       mannitol_g: 0
-      total_g: 2.165
+      total_g: 2.135
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

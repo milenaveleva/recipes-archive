@@ -86,8 +86,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 154
-    energyKj: 643
+    energyKcal: 153
+    energyKj: 639
     protein_g: 10.2
     fat_g: 1.6
     satFat_g: 0.5
@@ -112,19 +112,19 @@ nutrition:
   inflammation:
     score: -1.6
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   dietaryAge:
     rating: 7
     band: high
-    cmlPer100kcal: 0.401
-    coverage: 0.54
+    cmlPer100kcal: 0.406
+    coverage: 0.53
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 10
     band: excellent
-    nrf: 202.8
-    nr: 208
+    nrf: 203.3
+    nr: 208.6
     lim: 5.3
     penalties:
       satFat: 1.5
@@ -133,7 +133,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "broccoli"
-        pct: 54
+        pct: 53
       - name: "zucchini"
         pct: 22
       - name: "onion powder"
@@ -171,21 +171,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.102
+    load: 13.421
     estimatedShare: 0
     ratios:
-      oligos: 13.102
+      oligos: 13.421
       fructose: 7.538
       polyols: 2.739
       lactose: 0.525
     perServing:
-      fructan_g: 2.319
+      fructan_g: 2.383
       gos_g: 0.301
       excessFructose_g: 1.131
       lactose_g: 0.525
       sorbitol_g: 0.548
       mannitol_g: 0
-      total_g: 4.824
+      total_g: 4.888
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

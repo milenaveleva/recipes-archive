@@ -121,8 +121,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1090
+    energyKcal: 260
+    energyKj: 1088
     protein_g: 9.5
     fat_g: 14.9
     satFat_g: 4.7
@@ -147,12 +147,12 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
-    nrf: 37.6
-    nr: 49.4
+    nrf: 37.7
+    nr: 49.5
     lim: 11.8
     penalties:
       satFat: 9
@@ -165,7 +165,7 @@ nutrition:
       - name: "floury potatoes"
         pct: 19
       - name: "egg yolks"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -190,32 +190,30 @@ nutrition:
     potassium: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 77.8
-    ultraProcessedPct: 20.1
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "Edam cheese"
+    minimallyProcessedPct: 77.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.582
-    estimatedShare: 0.138
+    load: 2.9
+    estimatedShare: 0.123
     ratios:
-      oligos: 2.582
+      oligos: 2.9
       fructose: 0.053
       polyols: 0
       lactose: 0.009
     perServing:
-      fructan_g: 0.481
+      fructan_g: 0.545
       gos_g: 0.072
       excessFructose_g: 0.008
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.57
+      total_g: 0.634
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

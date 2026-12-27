@@ -150,15 +150,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1218
-    protein_g: 9.7
+    energyKcal: 292
+    energyKj: 1220
+    protein_g: 9.8
     fat_g: 16.8
     satFat_g: 1.9
-    carbs_g: 27.8
-    fiber_g: 7.2
+    carbs_g: 27.9
+    fiber_g: 7.3
     sugar_g: 11.9
-    sodium_mg: 361
+    sodium_mg: 393
     availableCarb_g: 20.6
   glycemic:
     gi: 50
@@ -174,20 +174,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.011
+    method: fii v11
+    aromaticAdjustment: -0.012
   balance:
     score: 6
     band: moderate
-    nrf: 47.8
+    nrf: 47.4
     nr: 61.2
-    lim: 13.4
+    lim: 13.9
     penalties:
       satFat: 3.3
       freeSugar: 4.7
-      sodium: 5.4
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "sunflower seeds"
@@ -213,10 +213,10 @@ nutrition:
     folate: 18
     vitB6: 15
     iron: 13
-    pantothenicAcid: 10
+    pantothenicAcid: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 94.4
+    minimallyProcessedPct: 94.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -225,21 +225,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.774
+    load: 7.787
     estimatedShare: 0.138
     ratios:
-      oligos: 7.774
+      oligos: 7.787
       fructose: 3.166
       polyols: 0.123
       lactose: 0.005
     perServing:
-      fructan_g: 1.445
+      fructan_g: 1.449
       gos_g: 0.284
       excessFructose_g: 0.475
       lactose_g: 0.005
       sorbitol_g: 0.025
       mannitol_g: 0
-      total_g: 2.233
+      total_g: 2.238
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

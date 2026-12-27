@@ -181,7 +181,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 505
-    energyKj: 2114
+    energyKj: 2112
     protein_g: 11.7
     fat_g: 14.5
     satFat_g: 2.2
@@ -196,7 +196,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 77
   nutriScore:
     grade: B
     points: 1
@@ -204,9 +204,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.017
   dietaryAge:
     rating: 1
@@ -217,8 +217,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.4
-    nr: 75
+    nrf: 62.5
+    nr: 75.1
     lim: 12.6
     penalties:
       satFat: 2.2
@@ -227,7 +227,7 @@ nutrition:
     coverage: 0.98
     energySources:
       - name: "long-grain brown rice"
-        pct: 56
+        pct: 57
       - name: "sunflower oil"
         pct: 18
       - name: "canned chopped peeled tomatoes"
@@ -260,24 +260,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.901
-    estimatedShare: 0.084
+    load: 6.747
+    estimatedShare: 0.09
     ratios:
-      oligos: 5.901
+      oligos: 6.747
       fructose: 3.366
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.063
+      fructan_g: 1.232
       gos_g: 0.134
       excessFructose_g: 0.505
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.702
+      total_g: 1.871
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

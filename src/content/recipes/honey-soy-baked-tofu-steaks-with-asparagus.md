@@ -97,44 +97,44 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 549
-    energyKj: 2296
-    protein_g: 28.7
+    energyKcal: 553
+    energyKj: 2313
+    protein_g: 29.3
     fat_g: 16.5
     satFat_g: 2.4
-    carbs_g: 74.3
+    carbs_g: 74.7
     fiber_g: 5.6
     sugar_g: 67.2
-    sodium_mg: 1476
-    availableCarb_g: 68.6
+    sodium_mg: 1713
+    availableCarb_g: 69
   glycemic:
     gi: 57
     gl: 38
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 92
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: 0.2
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 8.5
-    nr: 45.6
-    lim: 37
+    nrf: 7.3
+    nr: 45.9
+    lim: 38.6
     penalties:
       satFat: 2.2
-      freeSugar: 23.2
-      sodium: 11.7
+      freeSugar: 23
+      sodium: 13.5
     coverage: 1
     energySources:
       - name: "honey"
@@ -146,25 +146,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 96
-    copper: 81
+    manganese: 99
+    copper: 82
     calcium: 73
     selenium: 48
-    niacin: 42
-    iron: 35
+    niacin: 43
+    iron: 36
     vitK: 31
+    riboflavin: 31
     phosphorus: 30
-    riboflavin: 29
-    thiamin: 28
-    magnesium: 28
+    thiamin: 29
+    magnesium: 29
     zinc: 28
-    folate: 22
-    vitB6: 19
+    folate: 23
+    vitB6: 20
     potassium: 15
     pantothenicAcid: 13
     vitE: 10
   processing:
-    minimallyProcessedPct: 57.5
+    minimallyProcessedPct: 57.1
     ultraProcessedPct: 1
     band: minimally-processed
     containsUltraProcessed: true
@@ -175,21 +175,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.12
+    load: 29.121
     estimatedShare: 0
     ratios:
-      oligos: 4.393
+      oligos: 8.393
       fructose: 29.118
       polyols: 0.279
       lactose: 0
     perServing:
-      fructan_g: 0.756
+      fructan_g: 1.566
       gos_g: 0.234
       excessFructose_g: 4.368
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0.056
-      total_g: 5.415
+      total_g: 6.225
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

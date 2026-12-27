@@ -133,23 +133,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 369
-    energyKj: 1545
-    protein_g: 26.9
+    energyKcal: 370
+    energyKj: 1548
+    protein_g: 27
     fat_g: 15
     satFat_g: 2
-    carbs_g: 37.7
+    carbs_g: 37.8
     fiber_g: 12.5
     sugar_g: 6.2
-    sodium_mg: 434
-    availableCarb_g: 25.2
+    sodium_mg: 477
+    availableCarb_g: 25.3
   glycemic:
     gi: 42
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -9
@@ -157,20 +157,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.027
+    method: fii v11
+    aromaticAdjustment: -0.028
   balance:
     score: 7
     band: moderate
-    nrf: 55.1
-    nr: 64.1
-    lim: 9
+    nrf: 54.6
+    nr: 64.2
+    lim: 9.5
     penalties:
       satFat: 2.7
       freeSugar: 1.2
-      sodium: 5.1
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "tempeh"
@@ -182,7 +182,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 102
+    manganese: 103
     copper: 96
     niacin: 60
     riboflavin: 43
@@ -201,7 +201,7 @@ nutrition:
     pantothenicAcid: 13
     folate: 12
   processing:
-    minimallyProcessedPct: 74.7
+    minimallyProcessedPct: 74.5
     ultraProcessedPct: 14.9
     band: moderately-processed
     containsUltraProcessed: true
@@ -209,24 +209,24 @@ nutrition:
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.664
-    estimatedShare: 0.132
+    load: 4.673
+    estimatedShare: 0.131
     ratios:
-      oligos: 4.664
+      oligos: 4.673
       fructose: 1.877
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.925
+      fructan_g: 0.929
       gos_g: 0.096
       excessFructose_g: 0.282
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.303
+      total_g: 1.307
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

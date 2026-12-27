@@ -190,7 +190,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 338
-    energyKj: 1414
+    energyKj: 1412
     protein_g: 15.4
     fat_g: 5.9
     satFat_g: 0.7
@@ -200,12 +200,12 @@ nutrition:
     sodium_mg: 158
     availableCarb_g: 49.8
   glycemic:
-    gi: 44
-    gl: 21
+    gi: 50
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -1
@@ -215,13 +215,13 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.017
+    method: fii v11
+    aromaticAdjustment: -0.018
   balance:
     score: 7
     band: moderate
-    nrf: 61.5
-    nr: 66.4
+    nrf: 61.6
+    nr: 66.5
     lim: 4.9
     penalties:
       satFat: 1
@@ -232,7 +232,7 @@ nutrition:
       - name: "red kidney beans"
         pct: 22
       - name: "lentils"
-        pct: 21
+        pct: 22
       - name: "potatoes"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -267,21 +267,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.158
+    load: 5.497
     estimatedShare: 0
     ratios:
-      oligos: 5.158
+      oligos: 5.497
       fructose: 3.278
       polyols: 2.282
       lactose: 0
     perServing:
-      fructan_g: 0.77
+      fructan_g: 0.848
       gos_g: 0.446
       excessFructose_g: 0.492
       lactose_g: 0
       sorbitol_g: 0.023
       mannitol_g: 0.456
-      total_g: 2.187
+      total_g: 2.265
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -86,9 +86,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -135,24 +135,24 @@ nutrition:
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.411
-    estimatedShare: 0.929
+    load: 3.49
+    estimatedShare: 0.931
     ratios:
-      oligos: 3.411
+      oligos: 3.49
       fructose: 0
       polyols: 0.168
       lactose: 0
     perServing:
-      fructan_g: 0.657
+      fructan_g: 0.673
       gos_g: 0.042
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.034
       mannitol_g: 0
-      total_g: 0.732
+      total_g: 0.748
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

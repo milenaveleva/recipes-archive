@@ -121,7 +121,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 5
@@ -159,32 +159,31 @@ nutrition:
     vitB12: 14
   processing:
     minimallyProcessedPct: 51.5
-    ultraProcessedPct: 33.8
-    band: highly-processed
+    ultraProcessedPct: 3.5
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "mild cheddar"
       - "whole-wheat panko breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.758
-    estimatedShare: 0.768
+    load: 2.922
+    estimatedShare: 0.697
     ratios:
-      oligos: 2.758
+      oligos: 2.922
       fructose: 0.06
       polyols: 0.005
       lactose: 0.068
     perServing:
-      fructan_g: 0.653
+      fructan_g: 0.686
       gos_g: 0.153
       excessFructose_g: 0.009
       lactose_g: 0.068
       sorbitol_g: 0
       mannitol_g: 0.001
-      total_g: 0.884
+      total_g: 0.917
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

@@ -78,8 +78,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 314
-    energyKj: 1315
+    energyKcal: 312
+    energyKj: 1307
     protein_g: 1.4
     fat_g: 0.5
     satFat_g: 0.1
@@ -104,16 +104,16 @@ nutrition:
   inflammation:
     score: 0.4
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 2
     band: poor
     nrf: -3.5
-    nr: 22.9
-    lim: 26.4
+    nr: 23
+    lim: 26.5
     penalties:
       satFat: 0.1
-      freeSugar: 26.2
+      freeSugar: 26.3
       sodium: 0.1
     coverage: 1
     energySources:

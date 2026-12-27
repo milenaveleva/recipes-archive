@@ -225,23 +225,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 746
-    energyKj: 3120
-    protein_g: 47.4
+    energyKcal: 747
+    energyKj: 3125
+    protein_g: 47.6
     fat_g: 25.3
     satFat_g: 8.5
-    carbs_g: 92.5
+    carbs_g: 92.6
     fiber_g: 20.7
     sugar_g: 14.1
-    sodium_mg: 1363
-    availableCarb_g: 71.5
+    sodium_mg: 1428
+    availableCarb_g: 71.6
   glycemic:
     gi: 39
     gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: 0
@@ -251,18 +251,18 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.029
+    method: fii v11
+    aromaticAdjustment: -0.03
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 57.7
-    lim: 15.1
+    nrf: 42.4
+    nr: 57.8
+    lim: 15.4
     penalties:
       satFat: 5.7
       freeSugar: 1.4
-      sodium: 7.9
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -285,10 +285,10 @@ nutrition:
     riboflavin: 64
     iron: 57
     zinc: 53
-    magnesium: 51
+    magnesium: 52
     vitB6: 49
     potassium: 26
-    pantothenicAcid: 23
+    pantothenicAcid: 24
     vitE: 21
     vitB12: 18
     choline: 15
@@ -296,7 +296,7 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 31.1
-    ultraProcessedPct: 43.8
+    ultraProcessedPct: 43.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -307,21 +307,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.227
-    estimatedShare: 0.07
+    load: 14.886
+    estimatedShare: 0.067
     ratios:
-      oligos: 14.227
+      oligos: 14.886
       fructose: 2.508
       polyols: 1.154
       lactose: 2.26
     perServing:
-      fructan_g: 2.576
+      fructan_g: 2.733
       gos_g: 0.735
       excessFructose_g: 0.376
       lactose_g: 2.26
       sorbitol_g: 0.015
       mannitol_g: 0.231
-      total_g: 6.193
+      total_g: 6.35
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

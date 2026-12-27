@@ -136,16 +136,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 302
-    energyKj: 1265
+    energyKcal: 305
+    energyKj: 1278
     protein_g: 6.9
-    fat_g: 20.7
-    satFat_g: 11.6
-    carbs_g: 22.1
-    fiber_g: 0.6
-    sugar_g: 16.8
+    fat_g: 20.9
+    satFat_g: 11.7
+    carbs_g: 22.4
+    fiber_g: 0.7
+    sugar_g: 17
     sodium_mg: 213
-    availableCarb_g: 21.4
+    availableCarb_g: 21.8
   glycemic:
     gi: 60
     gl: 13
@@ -154,32 +154,32 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: D
-    points: 15
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 1
     band: poor
     nrf: -4.9
-    nr: 22.7
-    lim: 27.7
+    nr: 22.6
+    lim: 27.6
     penalties:
       satFat: 19.1
-      freeSugar: 5.5
-      sodium: 3.1
+      freeSugar: 5.4
+      sodium: 3
     coverage: 1
     energySources:
       - name: "lactose-free cream cheese"
-        pct: 58
+        pct: 57
       - name: "gingersnap cookies"
-        pct: 14
+        pct: 15
       - name: "sugar"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -189,34 +189,33 @@ nutrition:
     selenium: 16
     riboflavin: 14
   processing:
-    minimallyProcessedPct: 21.1
-    ultraProcessedPct: 73.9
+    minimallyProcessedPct: 20.8
+    ultraProcessedPct: 72.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "gingersnap cookies"
       - "lactose-free cream cheese"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.451
-    estimatedShare: 0.451
+    load: 0.517
+    estimatedShare: 0.311
     ratios:
-      oligos: 0.451
+      oligos: 0.517
       fructose: 0.003
       polyols: 0
       lactose: 0.023
     perServing:
-      fructan_g: 0.05
+      fructan_g: 0.063
       gos_g: 0.077
       excessFructose_g: 0
       lactose_g: 0.023
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.15
+      total_g: 0.163
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

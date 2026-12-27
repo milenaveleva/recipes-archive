@@ -114,7 +114,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 156
-    energyKj: 651
+    energyKj: 652
     protein_g: 1.7
     fat_g: 5.9
     satFat_g: 0.9
@@ -122,7 +122,7 @@ nutrition:
     fiber_g: 0.5
     sugar_g: 13
     sodium_mg: 74
-    availableCarb_g: 23.2
+    availableCarb_g: 23.3
   glycemic:
     gi: 72
     gl: 17
@@ -132,14 +132,14 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: D
-    points: 12
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
@@ -155,7 +155,7 @@ nutrition:
       - name: "sugar"
         pct: 32
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 30
       - name: "brown rice flour"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)

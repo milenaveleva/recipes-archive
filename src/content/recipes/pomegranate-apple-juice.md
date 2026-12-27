@@ -61,7 +61,7 @@ nutrition:
   inflammation:
     score: 0.5
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
@@ -73,6 +73,8 @@ nutrition:
       freeSugar: 39.1
       sodium: 0.1
     coverage: 0
+    underReported:
+      - vitE
     energySources:
       - name: "pomegranates"
         pct: 57
@@ -97,18 +99,18 @@ nutrition:
     load: 36.852
     estimatedShare: 0
     ratios:
-      oligos: 0.775
+      oligos: 0.983
       fructose: 34.037
       polyols: 2.816
       lactose: 0
     perServing:
-      fructan_g: 0.155
+      fructan_g: 0.197
       gos_g: 0
       excessFructose_g: 5.106
       lactose_g: 0
       sorbitol_g: 0.563
       mannitol_g: 0.169
-      total_g: 5.993
+      total_g: 6.035
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

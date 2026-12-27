@@ -125,23 +125,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 697
-    energyKj: 2917
-    protein_g: 18.9
+    energyKcal: 699
+    energyKj: 2923
+    protein_g: 19.1
     fat_g: 43
     satFat_g: 4.6
-    carbs_g: 63.4
+    carbs_g: 63.5
     fiber_g: 11.6
     sugar_g: 8.7
-    sodium_mg: 502
-    availableCarb_g: 51.8
+    sodium_mg: 589
+    availableCarb_g: 51.9
   glycemic:
     gi: 49
     gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 1
@@ -151,18 +151,18 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.005
   balance:
     score: 6
     band: moderate
-    nrf: 35.8
-    nr: 42.4
-    lim: 6.6
+    nrf: 35.4
+    nr: 42.5
+    lim: 7.1
     penalties:
       satFat: 3.3
       freeSugar: 0.1
-      sodium: 3.1
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -174,17 +174,17 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 161
+    manganese: 162
     copper: 110
     magnesium: 57
     folate: 53
     thiamin: 45
     vitE: 43
+    phosphorus: 43
     vitC: 42
-    phosphorus: 42
     zinc: 42
-    niacin: 34
-    vitB6: 33
+    niacin: 35
+    vitB6: 34
     riboflavin: 31
     iron: 31
     potassium: 24
@@ -194,30 +194,30 @@ nutrition:
     selenium: 15
     vitA: 11
   processing:
-    minimallyProcessedPct: 98.8
+    minimallyProcessedPct: 98.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.298
+    load: 2.813
     estimatedShare: 0
     ratios:
-      oligos: 2.298
+      oligos: 2.813
       fructose: 2.171
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.288
+      fructan_g: 0.395
       gos_g: 0.399
       excessFructose_g: 0.326
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.013
+      total_g: 1.12
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

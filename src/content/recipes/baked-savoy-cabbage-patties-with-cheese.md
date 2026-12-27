@@ -121,7 +121,7 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 7
     band: moderate
@@ -165,11 +165,10 @@ nutrition:
     iron: 10
   processing:
     minimallyProcessedPct: 60
-    ultraProcessedPct: 40
-    band: highly-processed
+    ultraProcessedPct: 15.5
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "edam"
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:

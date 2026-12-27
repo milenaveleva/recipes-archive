@@ -104,8 +104,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2326
+    energyKcal: 554
+    energyKj: 2318
     protein_g: 35
     fat_g: 26.6
     satFat_g: 5.4
@@ -128,15 +128,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.029
+    method: fii v11
+    aromaticAdjustment: -0.03
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
-    nr: 51.5
+    nrf: 44.6
+    nr: 51.6
     lim: 7
     penalties:
       satFat: 4.9
@@ -145,7 +145,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sea bream fillets"
-        pct: 32
+        pct: 33
       - name: "new potatoes"
         pct: 30
       - name: "extra virgin olive oil"
@@ -181,21 +181,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.306
+    load: 22.655
     estimatedShare: 0.003
     ratios:
-      oligos: 22.306
+      oligos: 22.655
       fructose: 0.439
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 4.42
+      fructan_g: 4.49
       gos_g: 0.041
       excessFructose_g: 0.066
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.527
+      total_g: 4.597
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

@@ -150,8 +150,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 366
-    energyKj: 1530
+    energyKcal: 365
+    energyKj: 1528
     protein_g: 15
     fat_g: 22.1
     satFat_g: 3.6
@@ -166,7 +166,7 @@ nutrition:
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 75
   nutriScore:
     grade: C
     points: 3
@@ -176,19 +176,19 @@ nutrition:
   inflammation:
     score: -1.7
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.002
   dietaryAge:
     rating: 3
     band: low
-    cmlPer100kcal: 0.098
+    cmlPer100kcal: 0.099
     coverage: 0.5
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 7
     band: moderate
-    nrf: 56.1
-    nr: 71
+    nrf: 56.2
+    nr: 71.2
     lim: 15
     penalties:
       satFat: 4.9
@@ -201,7 +201,7 @@ nutrition:
       - name: "small waxy potatoes"
         pct: 21
       - name: "smoked trout"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -240,18 +240,18 @@ nutrition:
     load: 1.305
     estimatedShare: 0
     ratios:
-      oligos: 0.193
+      oligos: 0.156
       fructose: 0.807
       polyols: 0.498
       lactose: 0
     perServing:
-      fructan_g: 0.035
+      fructan_g: 0.027
       gos_g: 0.004
       excessFructose_g: 0.121
       lactose_g: 0
       sorbitol_g: 0.1
       mannitol_g: 0.05
-      total_g: 0.309
+      total_g: 0.302
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

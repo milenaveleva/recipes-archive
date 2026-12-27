@@ -113,16 +113,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 741
-    energyKj: 3099
-    protein_g: 48.5
+    energyKcal: 743
+    energyKj: 3108
+    protein_g: 48.8
     fat_g: 51.2
     satFat_g: 7.4
-    carbs_g: 27.3
-    fiber_g: 11.4
+    carbs_g: 27.5
+    fiber_g: 11.5
     sugar_g: 10.7
-    sodium_mg: 775
-    availableCarb_g: 15.8
+    sodium_mg: 906
+    availableCarb_g: 16
   glycemic:
     gi: 22
     gl: 3
@@ -137,32 +137,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 7
     band: moderate
-    nrf: 52.7
-    nr: 62.4
-    lim: 9.6
+    nrf: 52.1
+    nr: 62.5
+    lim: 10.4
     penalties:
       satFat: 5
       freeSugar: 0.1
-      sodium: 4.5
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 42
+        pct: 41
       - name: "smooth peanut butter"
         pct: 20
       - name: "sunflower oil"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 158
+    manganese: 160
     copper: 130
     calcium: 113
     niacin: 93
@@ -175,13 +175,13 @@ nutrition:
     iron: 47
     zinc: 44
     folate: 40
-    riboflavin: 35
+    riboflavin: 36
     vitB6: 35
+    potassium: 25
     vitC: 24
     pantothenicAcid: 24
-    potassium: 24
   processing:
-    minimallyProcessedPct: 56.8
+    minimallyProcessedPct: 56.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -190,21 +190,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.569
-    estimatedShare: 0.25
+    load: 8.919
+    estimatedShare: 0.241
     ratios:
-      oligos: 8.569
+      oligos: 8.919
       fructose: 0.071
-      polyols: 0.874
+      polyols: 0.875
       lactose: 0
     perServing:
-      fructan_g: 1.458
+      fructan_g: 1.534
       gos_g: 0.497
       excessFructose_g: 0.011
       lactose_g: 0
       sorbitol_g: 0.175
       mannitol_g: 0.112
-      total_g: 2.252
+      total_g: 2.328
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

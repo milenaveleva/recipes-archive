@@ -111,10 +111,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   dietaryAge:
     rating: 3
     band: low
@@ -132,6 +132,14 @@ nutrition:
       freeSugar: 1.2
       sodium: 53.4
     coverage: 0.89
+    underReported:
+      - vitA
+      - vitC
+      - vitE
+      - calcium
+      - iron
+      - potassium
+      - magnesium
     energySources:
       - name: "all-purpose potatoes"
         pct: 53
@@ -156,21 +164,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.993
-    estimatedShare: 0.112
+    load: 6.134
+    estimatedShare: 0.133
     ratios:
-      oligos: 5.993
+      oligos: 6.134
       fructose: 0.08
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.179
+      fructan_g: 1.207
       gos_g: 0.02
       excessFructose_g: 0.012
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.211
+      total_g: 1.239
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

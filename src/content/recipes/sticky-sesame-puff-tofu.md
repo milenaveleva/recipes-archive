@@ -175,23 +175,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 499
-    energyKj: 2088
-    protein_g: 18.7
+    energyKcal: 502
+    energyKj: 2101
+    protein_g: 18.9
     fat_g: 29.6
     satFat_g: 4.7
-    carbs_g: 42.3
-    fiber_g: 6.1
+    carbs_g: 42.9
+    fiber_g: 6.2
     sugar_g: 21.2
-    sodium_mg: 792
-    availableCarb_g: 36
+    sodium_mg: 881
+    availableCarb_g: 36.6
   glycemic:
     gi: 63
-    gl: 22
+    gl: 23
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 37
   nutriScore:
     grade: C
     points: 3
@@ -201,22 +201,22 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.04
+    method: fii v11
+    aromaticAdjustment: -0.042
   balance:
     score: 6
     band: moderate
-    nrf: 32.3
-    nr: 50.4
-    lim: 18.1
+    nrf: 31.6
+    nr: 50.3
+    lim: 18.8
     penalties:
-      satFat: 4.7
+      satFat: 4.6
       freeSugar: 6.5
-      sodium: 6.9
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "vegetable oil"
-        pct: 25
+        pct: 24
       - name: "block extra-firm tofu"
         pct: 20
       - name: "sesame seeds"
@@ -224,8 +224,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    manganese: 67
     copper: 66
-    manganese: 65
     vitC: 60
     vitK: 53
     selenium: 39
@@ -235,18 +235,18 @@ nutrition:
     magnesium: 28
     thiamin: 27
     pantothenicAcid: 27
+    phosphorus: 27
     folate: 26
-    phosphorus: 26
     zinc: 26
     riboflavin: 24
     iron: 24
     vitA: 22
-    potassium: 14
+    potassium: 15
     vitE: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 71.2
-    ultraProcessedPct: 6.9
+    minimallyProcessedPct: 71.1
+    ultraProcessedPct: 6.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -256,21 +256,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.694
-    estimatedShare: 0.181
+    load: 8.186
+    estimatedShare: 0.169
     ratios:
-      oligos: 7.694
+      oligos: 8.186
       fructose: 6.017
       polyols: 0.582
       lactose: 0.079
     perServing:
-      fructan_g: 1.259
+      fructan_g: 1.361
       gos_g: 0.452
       excessFructose_g: 0.902
       lactose_g: 0.079
       sorbitol_g: 0.116
       mannitol_g: 0
-      total_g: 2.809
+      total_g: 2.911
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

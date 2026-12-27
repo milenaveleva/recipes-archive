@@ -84,8 +84,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1259
+    energyKcal: 300
+    energyKj: 1257
     protein_g: 21.6
     fat_g: 16.4
     satFat_g: 6.4
@@ -110,13 +110,13 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 38.3
-    nr: 51.5
+    nrf: 38.4
+    nr: 51.6
     lim: 13.2
     penalties:
       satFat: 10.6
@@ -155,8 +155,8 @@ nutrition:
     iron: 12
     magnesium: 12
   processing:
-    minimallyProcessedPct: 75.2
-    ultraProcessedPct: 24.8
+    minimallyProcessedPct: 75.1
+    ultraProcessedPct: 24.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

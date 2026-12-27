@@ -51,16 +51,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 161
-    energyKj: 673
-    protein_g: 2.9
-    fat_g: 10.6
-    satFat_g: 3.9
-    carbs_g: 14
+    energyKcal: 173
+    energyKj: 724
+    protein_g: 3
+    fat_g: 11.6
+    satFat_g: 4.3
+    carbs_g: 14.6
     fiber_g: 1
     sugar_g: 0.1
     sodium_mg: 4
-    availableCarb_g: 13.1
+    availableCarb_g: 13.7
   glycemic:
     gi: 55
     gl: 7
@@ -69,29 +69,29 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 3
+    grade: D
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
-    nrf: 14.2
-    nr: 26.4
-    lim: 12.2
+    nrf: 13.2
+    nr: 25.6
+    lim: 12.5
     penalties:
-      satFat: 12.1
+      satFat: 12.4
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
-        pct: 85
+        pct: 86
       - name: "egg yolks"
         pct: 8
       - name: "whole-wheat flour"
@@ -99,10 +99,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 13
+    vitA: 15
   processing:
-    minimallyProcessedPct: 14.9
-    ultraProcessedPct: 85.1
+    minimallyProcessedPct: 13.8
+    ultraProcessedPct: 86.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -112,21 +112,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.392
+    load: 0.399
     estimatedShare: 0.02
     ratios:
-      oligos: 0.392
+      oligos: 0.399
       fructose: 0
       polyols: 0.001
       lactose: 0.003
     perServing:
-      fructan_g: 0.104
+      fructan_g: 0.106
       gos_g: 0.012
       excessFructose_g: 0
       lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.119
+      total_g: 0.122
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

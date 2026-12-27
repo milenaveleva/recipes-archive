@@ -52,8 +52,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 92
-    energyKj: 386
+    energyKcal: 90
+    energyKj: 376
     protein_g: 1
     fat_g: 0.3
     satFat_g: 0.1
@@ -78,24 +78,24 @@ nutrition:
   inflammation:
     score: 0.4
     band: mildly-pro-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 3
     band: low
-    nrf: 3.3
-    nr: 40.2
-    lim: 36.8
+    nrf: 3.4
+    nr: 41.2
+    lim: 37.8
     penalties:
       satFat: 0.4
-      freeSugar: 36.2
+      freeSugar: 37.2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "cane sugar"
-        pct: 73
+        pct: 74
       - name: "rhubarb"
-        pct: 20
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -129,7 +129,7 @@ nutrition:
     availableCarb_g: 24.1
   glycemic:
     gi: 48
-    gl: 12
+    gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -143,7 +143,7 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.005
   balance:
     score: 6
@@ -176,32 +176,31 @@ nutrition:
     magnesium: 11
   processing:
     minimallyProcessedPct: 38.2
-    ultraProcessedPct: 61.8
+    ultraProcessedPct: 54.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "soft corn tortillas"
-      - "plain soy yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.452
+    load: 0.532
     estimatedShare: 0
     ratios:
-      oligos: 0.452
+      oligos: 0.532
       fructose: 0.187
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.089
+      fructan_g: 0.113
       gos_g: 0.002
       excessFructose_g: 0.028
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.119
+      total_g: 0.143
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

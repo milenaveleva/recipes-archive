@@ -128,44 +128,44 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 510
-    energyKj: 2134
-    protein_g: 26.5
+    energyKcal: 511
+    energyKj: 2140
+    protein_g: 26.8
     fat_g: 20.2
     satFat_g: 4.1
-    carbs_g: 62.8
+    carbs_g: 62.9
     fiber_g: 15.3
     sugar_g: 17.1
-    sodium_mg: 797
-    availableCarb_g: 47.5
+    sodium_mg: 884
+    availableCarb_g: 47.7
   glycemic:
     gi: 57
     gl: 26
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 89
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.017
   balance:
     score: 6
     band: moderate
-    nrf: 35.2
-    nr: 51.5
-    lim: 16.3
+    nrf: 34.6
+    nr: 51.6
+    lim: 17
     penalties:
       satFat: 4
       freeSugar: 5.5
-      sodium: 6.8
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "tempeh"
@@ -173,22 +173,22 @@ nutrition:
       - name: "slices whole-wheat bread"
         pct: 30
       - name: "avocado"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 119
+    manganese: 120
     copper: 86
-    niacin: 72
+    niacin: 73
     thiamin: 59
-    riboflavin: 43
+    riboflavin: 44
     pantothenicAcid: 37
     vitB6: 37
     magnesium: 36
     phosphorus: 36
     vitK: 34
     folate: 34
-    vitE: 31
+    vitE: 32
     selenium: 31
     zinc: 27
     iron: 25
@@ -196,8 +196,8 @@ nutrition:
     calcium: 17
     vitC: 16
   processing:
-    minimallyProcessedPct: 66.2
-    ultraProcessedPct: 32.2
+    minimallyProcessedPct: 66
+    ultraProcessedPct: 32.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -211,18 +211,18 @@ nutrition:
     load: 10.302
     estimatedShare: 0
     ratios:
-      oligos: 4.069
+      oligos: 4.007
       fructose: 10.301
       polyols: 0.001
       lactose: 0.095
     perServing:
-      fructan_g: 0.896
+      fructan_g: 0.887
       gos_g: 0.075
       excessFructose_g: 1.545
       lactose_g: 0.095
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.611
+      total_g: 2.602
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

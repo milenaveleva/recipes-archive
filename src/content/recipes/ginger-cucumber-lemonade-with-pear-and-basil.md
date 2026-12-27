@@ -110,7 +110,7 @@ nutrition:
   inflammation:
     score: 0.8
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
@@ -156,8 +156,8 @@ nutrition:
       excessFructose_g: 2.379
       lactose_g: 0
       sorbitol_g: 0.698
-      mannitol_g: 0
-      total_g: 3.09
+      mannitol_g: 0.003
+      total_g: 3.093
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

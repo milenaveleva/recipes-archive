@@ -116,7 +116,7 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -151,11 +151,9 @@ nutrition:
     selenium: 11
   processing:
     minimallyProcessedPct: 65.2
-    ultraProcessedPct: 30.2
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based Greek-style yogurt"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -164,18 +162,18 @@ nutrition:
     load: 9.354
     estimatedShare: 0.032
     ratios:
-      oligos: 2.836
+      oligos: 2.923
       fructose: 9.129
       polyols: 0.585
       lactose: 0.011
     perServing:
-      fructan_g: 0.418
+      fructan_g: 0.435
       gos_g: 0.319
       excessFructose_g: 1.369
       lactose_g: 0.011
       sorbitol_g: 0.045
       mannitol_g: 0.117
-      total_g: 2.278
+      total_g: 2.296
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

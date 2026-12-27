@@ -127,10 +127,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 8
     band: high
@@ -170,20 +170,18 @@ nutrition:
     pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 88.7
-    ultraProcessedPct: 11.3
-    band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.272
+    load: 4.275
     estimatedShare: 0.085
     ratios:
-      oligos: 4.272
+      oligos: 4.275
       fructose: 0.197
       polyols: 1.045
       lactose: 0.135

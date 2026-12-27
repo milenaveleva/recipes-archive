@@ -124,8 +124,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 669
-    energyKj: 2799
+    energyKcal: 668
+    energyKj: 2794
     protein_g: 42.6
     fat_g: 35.2
     satFat_g: 7.5
@@ -140,7 +140,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: 0
@@ -150,20 +150,20 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.006
   dietaryAge:
     rating: 4
     band: moderate
-    cmlPer100kcal: 0.166
+    cmlPer100kcal: 0.167
     coverage: 0.54
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 45.9
-    nr: 54.1
-    lim: 8.1
+    nrf: 46
+    nr: 54.2
+    lim: 8.2
     penalties:
       satFat: 5.6
       freeSugar: 0
@@ -199,32 +199,31 @@ nutrition:
     vitA: 14
   processing:
     minimallyProcessedPct: 63.6
-    ultraProcessedPct: 36.4
+    ultraProcessedPct: 23.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
-      - "edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.519
-    estimatedShare: 0.002
+    load: 13.926
+    estimatedShare: 0.001
     ratios:
-      oligos: 12.519
+      oligos: 13.926
       fructose: 0
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.507
+      fructan_g: 1.788
       gos_g: 1.409
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.916
+      total_g: 3.197
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

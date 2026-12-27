@@ -64,14 +64,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 12
-    energyKj: 51
-    protein_g: 0.5
+    energyKj: 52
+    protein_g: 0.6
     fat_g: 0.1
     satFat_g: 0
     carbs_g: 2.5
     fiber_g: 0.8
     sugar_g: 1.6
-    sodium_mg: 3
+    sodium_mg: 4
     availableCarb_g: 1.7
   glycemic:
     gi: 31
@@ -79,7 +79,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 0
   nutriScore:
     grade: A
     points: -5
@@ -89,27 +89,27 @@ nutrition:
   inflammation:
     score: -1.5
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 1
     band: low
     cmlPer100kcal: 0
-    coverage: 0.93
+    coverage: 0.91
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 10
     band: excellent
-    nrf: 203.8
-    nr: 206.1
+    nrf: 208.4
+    nr: 210.8
     lim: 2.4
     penalties:
       satFat: 0.8
-      freeSugar: 0.4
-      sodium: 1.2
+      freeSugar: 0.3
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "ripe plum tomatoes"
-        pct: 89
+        pct: 88
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -127,12 +127,12 @@ nutrition:
     load: 0.52
     estimatedShare: 0
     ratios:
-      oligos: 0.006
+      oligos: 0.007
       fructose: 0.52
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0
+      fructan_g: 0.001
       gos_g: 0.001
       excessFructose_g: 0.078
       lactose_g: 0

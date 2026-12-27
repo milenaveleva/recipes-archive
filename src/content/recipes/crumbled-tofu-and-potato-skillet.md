@@ -124,16 +124,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 499
-    energyKj: 2088
-    protein_g: 34.9
+    energyKcal: 500
+    energyKj: 2094
+    protein_g: 35.2
     fat_g: 28.9
     satFat_g: 3.8
-    carbs_g: 28.3
+    carbs_g: 28.4
     fiber_g: 8.4
     sugar_g: 4
-    sodium_mg: 567
-    availableCarb_g: 19.9
+    sodium_mg: 655
+    availableCarb_g: 20.1
   glycemic:
     gi: 58
     gl: 11
@@ -142,30 +142,30 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.021
+    method: fii v11
+    aromaticAdjustment: -0.022
   balance:
     score: 8
     band: high
-    nrf: 76.2
+    nrf: 75.5
     nr: 85
-    lim: 8.8
+    lim: 9.5
     penalties:
       satFat: 3.8
       freeSugar: 0
-      sodium: 4.9
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 53
+        pct: 52
       - name: "avocado oil"
         pct: 24
       - name: "Yukon Gold potato"
@@ -174,7 +174,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 265
-    manganese: 131
+    manganese: 132
     copper: 97
     calcium: 96
     selenium: 56
@@ -184,16 +184,16 @@ nutrition:
     folate: 43
     vitE: 41
     vitC: 38
-    vitB6: 37
+    vitB6: 38
     phosphorus: 36
     vitA: 33
     thiamin: 33
     zinc: 32
+    riboflavin: 28
     potassium: 28
-    riboflavin: 27
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 45.9
+    minimallyProcessedPct: 45.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -202,21 +202,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.496
-    estimatedShare: 0.712
+    load: 1.433
+    estimatedShare: 0.728
     ratios:
-      oligos: 1.496
+      oligos: 1.433
       fructose: 0.791
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.113
+      fructan_g: 0.104
       gos_g: 0.297
       excessFructose_g: 0.119
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.528
+      total_g: 0.519
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

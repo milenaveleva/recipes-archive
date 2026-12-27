@@ -97,7 +97,7 @@ nutrition:
   inflammation:
     score: 0.8
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
@@ -137,7 +137,7 @@ nutrition:
     ratios:
       oligos: 0.052
       fructose: 0.094
-      polyols: 0
+      polyols: 0.002
       lactose: 0
     perServing:
       fructan_g: 0.01

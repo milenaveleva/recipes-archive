@@ -143,15 +143,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 176
-    energyKj: 738
+    energyKcal: 177
+    energyKj: 739
     protein_g: 4
     fat_g: 7.2
     satFat_g: 1.2
     carbs_g: 24.7
     fiber_g: 2.3
     sugar_g: 4.4
-    sodium_mg: 180
+    sodium_mg: 193
     availableCarb_g: 22
   glycemic:
     gi: 69
@@ -159,17 +159,17 @@ nutrition:
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 77
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   dietaryAge:
     rating: 1
@@ -180,13 +180,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.3
+    nrf: 76
     nr: 84.4
-    lim: 8.1
+    lim: 8.4
     penalties:
       satFat: 3.4
       freeSugar: 0.3
-      sodium: 4.4
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "hulled millet"
@@ -200,15 +200,15 @@ nutrition:
   micronutrients:
     vitC: 76
     vitK: 48
+    vitA: 13
     vitE: 13
-    vitA: 12
     vitB6: 11
     niacin: 10
     iron: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 98.2
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 98.1
+    ultraProcessedPct: 1.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -221,18 +221,18 @@ nutrition:
     load: 0.754
     estimatedShare: 0
     ratios:
-      oligos: 0.309
+      oligos: 0.325
       fructose: 0.754
-      polyols: 0
+      polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 0.077
+      fructan_g: 0.08
       gos_g: 0.012
       excessFructose_g: 0.113
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 0.202
+      mannitol_g: 0.001
+      total_g: 0.206
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -162,34 +162,34 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 634
-    energyKj: 2652
+    energyKcal: 640
+    energyKj: 2678
     protein_g: 26.7
     fat_g: 11.6
     satFat_g: 1.5
-    carbs_g: 109.1
+    carbs_g: 110.6
     fiber_g: 7.2
     sugar_g: 13.3
     sodium_mg: 1836
-    availableCarb_g: 101.9
+    availableCarb_g: 103.3
   glycemic:
-    gi: 54
-    gl: 54
-    giBand: low
+    gi: 66
+    gl: 67
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 11
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.016
+    method: fii v11
+    aromaticAdjustment: -0.017
   dietaryAge:
     rating: 4
     band: moderate
@@ -199,19 +199,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.5
-    nr: 47.8
-    lim: 16.3
+    nrf: 31.3
+    nr: 47.4
+    lim: 16.1
     penalties:
       satFat: 1.2
       freeSugar: 2.5
-      sodium: 12.6
+      sodium: 12.5
     coverage: 1
     energySources:
       - name: "brown rice noodles"
         pct: 43
       - name: "rice paper wrappers"
-        pct: 18
+        pct: 19
       - name: "unsalted roasted peanuts"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -235,7 +235,7 @@ nutrition:
     riboflavin: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 81.2
+    minimallyProcessedPct: 80.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -244,21 +244,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.758
-    estimatedShare: 0.093
+    load: 4.012
+    estimatedShare: 0.087
     ratios:
-      oligos: 3.758
+      oligos: 4.012
       fructose: 2.913
-      polyols: 0
+      polyols: 0.014
       lactose: 0
     perServing:
-      fructan_g: 0.678
-      gos_g: 0.123
+      fructan_g: 0.729
+      gos_g: 0.124
       excessFructose_g: 0.437
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 1.239
+      mannitol_g: 0.003
+      total_g: 1.292
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

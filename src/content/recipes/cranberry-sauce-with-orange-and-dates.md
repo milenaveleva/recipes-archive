@@ -92,8 +92,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 72
-    energyKj: 301
+    energyKcal: 71
+    energyKj: 296
     protein_g: 0.9
     fat_g: 0.5
     satFat_g: 0
@@ -116,26 +116,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.002
   balance:
     score: 7
     band: moderate
-    nrf: 59.3
-    nr: 64
-    lim: 4.8
+    nrf: 60.4
+    nr: 65.3
+    lim: 4.9
     penalties:
       satFat: 0.3
-      freeSugar: 4.4
+      freeSugar: 4.5
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 59
+        pct: 60
       - name: "cranberries"
-        pct: 21
+        pct: 20
       - name: "orange juice"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,18 +157,18 @@ nutrition:
     load: 0.974
     estimatedShare: 0.415
     ratios:
-      oligos: 0.274
+      oligos: 0.404
       fructose: 0.636
       polyols: 0.338
       lactose: 0
     perServing:
-      fructan_g: 0.043
+      fructan_g: 0.07
       gos_g: 0.018
       excessFructose_g: 0.095
       lactose_g: 0
       sorbitol_g: 0.068
       mannitol_g: 0
-      total_g: 0.225
+      total_g: 0.251
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

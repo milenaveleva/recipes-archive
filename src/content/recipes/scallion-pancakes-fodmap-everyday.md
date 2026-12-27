@@ -170,44 +170,44 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 333
-    energyKj: 1393
-    protein_g: 3.7
-    fat_g: 17.6
+    energyKcal: 335
+    energyKj: 1402
+    protein_g: 3.9
+    fat_g: 17.7
     satFat_g: 1.6
-    carbs_g: 40.6
-    fiber_g: 2.2
-    sugar_g: 3.6
-    sodium_mg: 367
-    availableCarb_g: 38.4
+    carbs_g: 41
+    fiber_g: 2.3
+    sugar_g: 3.7
+    sodium_mg: 426
+    availableCarb_g: 38.8
   glycemic:
     gi: 78
     gl: 30
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.007
+    method: fii v11
+    aromaticAdjustment: -0.008
   balance:
     score: 4
     band: low
-    nrf: 10.8
-    nr: 19.5
-    lim: 8.8
+    nrf: 10.2
+    nr: 19.7
+    lim: 9.5
     penalties:
       satFat: 2.5
       freeSugar: 1.5
-      sodium: 4.8
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -215,22 +215,23 @@ nutrition:
       - name: "vegetable oil"
         pct: 38
       - name: "cornstarch"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 69
+    manganese: 70
     vitK: 40
+    niacin: 19
     vitE: 18
-    niacin: 18
     vitB6: 17
     magnesium: 13
     phosphorus: 12
     copper: 12
     thiamin: 11
     pantothenicAcid: 11
+    zinc: 10
   processing:
-    minimallyProcessedPct: 97.8
+    minimallyProcessedPct: 97.6
     ultraProcessedPct: 0.5
     band: minimally-processed
     containsUltraProcessed: true
@@ -245,18 +246,18 @@ nutrition:
     load: 0.93
     estimatedShare: 0.001
     ratios:
-      oligos: 0.273
+      oligos: 0.295
       fructose: 0.929
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.039
+      fructan_g: 0.046
       gos_g: 0.032
       excessFructose_g: 0.139
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.211
+      total_g: 0.218
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

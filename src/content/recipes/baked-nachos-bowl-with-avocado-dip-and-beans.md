@@ -138,7 +138,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 5
@@ -183,33 +183,31 @@ nutrition:
     vitC: 12
   processing:
     minimallyProcessedPct: 28
-    ultraProcessedPct: 59.6
+    ultraProcessedPct: 45.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat tortillas"
-      - "plant-based sour cream"
-      - "cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.285
+    load: 3.293
     estimatedShare: 0
     ratios:
-      oligos: 3.285
+      oligos: 3.293
       fructose: 0.003
       polyols: 0.625
       lactose: 0.038
     perServing:
-      fructan_g: 0.693
+      fructan_g: 0.695
       gos_g: 0.291
       excessFructose_g: 0
       lactose_g: 0.038
       sorbitol_g: 0.125
       mannitol_g: 0
-      total_g: 1.148
+      total_g: 1.149
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

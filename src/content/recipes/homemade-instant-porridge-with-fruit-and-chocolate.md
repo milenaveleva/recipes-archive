@@ -100,7 +100,7 @@ nutrition:
   inflammation:
     score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
@@ -143,24 +143,24 @@ nutrition:
       - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.285
-    estimatedShare: 0.209
+    load: 2.982
+    estimatedShare: 0.384
     ratios:
-      oligos: 2.285
+      oligos: 2.982
       fructose: 0.496
       polyols: 0.444
       lactose: 0
     perServing:
-      fructan_g: 0.377
+      fructan_g: 0.516
       gos_g: 0.293
       excessFructose_g: 0.074
       lactose_g: 0
       sorbitol_g: 0.089
       mannitol_g: 0
-      total_g: 0.833
+      total_g: 0.973
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

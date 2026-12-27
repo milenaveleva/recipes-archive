@@ -93,7 +93,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 458
-    energyKj: 1917
+    energyKj: 1915
     protein_g: 22
     fat_g: 15.5
     satFat_g: 5.1
@@ -118,11 +118,11 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 5
     band: moderate
-    cmlPer100kcal: 0.19
+    cmlPer100kcal: 0.191
     coverage: 0.75
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:

@@ -147,7 +147,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 18
   nutriScore:
     grade: C
     points: 4
@@ -155,10 +155,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.011
+    method: fii v11
+    aromaticAdjustment: -0.012
   balance:
     score: 6
     band: moderate
@@ -202,14 +202,12 @@ nutrition:
     choline: 13
   processing:
     minimallyProcessedPct: 42.7
-    ultraProcessedPct: 57.3
+    ultraProcessedPct: 23.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "trappista cheese"
       - "whole-wheat breadcrumbs"
       - "sheets filo pastry"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -218,18 +216,18 @@ nutrition:
     load: 7.935
     estimatedShare: 0
     ratios:
-      oligos: 5.239
+      oligos: 6.039
       fructose: 0.857
       polyols: 7.935
       lactose: 0.068
     perServing:
-      fructan_g: 0.907
+      fructan_g: 1.067
       gos_g: 0.26
       excessFructose_g: 0.128
       lactose_g: 0.068
       sorbitol_g: 0.171
       mannitol_g: 1.587
-      total_g: 3.121
+      total_g: 3.281
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

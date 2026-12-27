@@ -162,7 +162,7 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.011
   balance:
     score: 6
@@ -204,32 +204,31 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 41.5
-    ultraProcessedPct: 41
+    ultraProcessedPct: 35.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "corn tortillas"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.762
+    load: 6.23
     estimatedShare: 0.002
     ratios:
-      oligos: 5.762
+      oligos: 6.23
       fructose: 0.182
       polyols: 0
       lactose: 0.074
     perServing:
-      fructan_g: 0.833
+      fructan_g: 0.935
       gos_g: 0.529
       excessFructose_g: 0.027
       lactose_g: 0.074
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.463
+      total_g: 1.565
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -109,7 +109,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 8
   nutriScore:
     grade: B
     points: 2
@@ -117,9 +117,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 7
@@ -172,24 +172,24 @@ nutrition:
       - "sheets filo dough"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.598
+    load: 0.469
     estimatedShare: 0
     ratios:
-      oligos: 0.598
+      oligos: 0.469
       fructose: 0.373
       polyols: 0
       lactose: 0.003
     perServing:
-      fructan_g: 0.129
+      fructan_g: 0.103
       gos_g: 0.004
       excessFructose_g: 0.056
       lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.192
+      total_g: 0.166
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

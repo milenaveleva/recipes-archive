@@ -149,8 +149,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 440
-    energyKj: 1839
+    energyKcal: 439
+    energyKj: 1838
     protein_g: 15.2
     fat_g: 10.7
     satFat_g: 1.4
@@ -165,7 +165,7 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 1
@@ -175,7 +175,7 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.007
   dietaryAge:
     rating: 4
@@ -187,8 +187,8 @@ nutrition:
     score: 7
     band: moderate
     nrf: 53.4
-    nr: 61.1
-    lim: 7.7
+    nr: 61.2
+    lim: 7.8
     penalties:
       satFat: 1.6
       freeSugar: 1.2
@@ -224,31 +224,29 @@ nutrition:
     potassium: 15
   processing:
     minimallyProcessedPct: 94.6
-    ultraProcessedPct: 3.7
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.305
-    estimatedShare: 0.445
+    load: 5.928
+    estimatedShare: 0.411
     ratios:
-      oligos: 5.305
+      oligos: 5.928
       fructose: 1.949
       polyols: 2.755
       lactose: 0.068
     perServing:
-      fructan_g: 1.039
+      fructan_g: 1.163
       gos_g: 0.283
       excessFructose_g: 0.292
       lactose_g: 0.068
       sorbitol_g: 0
       mannitol_g: 0.551
-      total_g: 2.233
+      total_g: 2.357
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

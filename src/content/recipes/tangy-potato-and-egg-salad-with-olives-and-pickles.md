@@ -111,8 +111,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 150
-    energyKj: 627
+    energyKcal: 149
+    energyKj: 625
     protein_g: 7.9
     fat_g: 4.6
     satFat_g: 1.4
@@ -137,7 +137,7 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   dietaryAge:
     rating: 4
@@ -148,8 +148,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51
-    nr: 61.2
+    nrf: 51.1
+    nr: 61.5
     lim: 10.3
     penalties:
       satFat: 4.8
@@ -180,13 +180,12 @@ nutrition:
     potassium: 12
     manganese: 10
   processing:
-    minimallyProcessedPct: 88.1
-    ultraProcessedPct: 5.1
+    minimallyProcessedPct: 88
+    ultraProcessedPct: 1.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "cornichons"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

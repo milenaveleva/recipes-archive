@@ -96,11 +96,11 @@ nutrition:
     protein_g: 35.2
     fat_g: 18.9
     satFat_g: 4.3
-    carbs_g: 16.4
+    carbs_g: 16.5
     fiber_g: 1.5
     sugar_g: 8.5
-    sodium_mg: 658
-    availableCarb_g: 14.9
+    sodium_mg: 661
+    availableCarb_g: 15
   glycemic:
     gi: 81
     gl: 11
@@ -117,18 +117,18 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.004
   balance:
     score: 5
     band: moderate
     nrf: 27.6
     nr: 44.6
-    lim: 17
+    lim: 17.1
     penalties:
       satFat: 5.7
       freeSugar: 3.7
-      sodium: 7.6
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "salmon fillets"
@@ -158,7 +158,7 @@ nutrition:
     vitA: 10
     vitC: 10
   processing:
-    minimallyProcessedPct: 88
+    minimallyProcessedPct: 87.9
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -170,7 +170,7 @@ nutrition:
     band: low
     lowFodmap: true
     load: 0.026
-    estimatedShare: 0.073
+    estimatedShare: 0.078
     ratios:
       oligos: 0.026
       fructose: 0.006

@@ -192,14 +192,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 348
-    energyKj: 1454
+    energyKj: 1456
     protein_g: 19.9
     fat_g: 17
     satFat_g: 4.8
     carbs_g: 30.7
     fiber_g: 3.9
-    sugar_g: 3
-    sodium_mg: 522
+    sugar_g: 3.1
+    sodium_mg: 541
     availableCarb_g: 26.8
   glycemic:
     gi: 57
@@ -217,18 +217,18 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 5
     band: moderate
-    nrf: 20.6
-    nr: 34.3
-    lim: 13.7
+    nrf: 20.4
+    nr: 34.4
+    lim: 13.9
     penalties:
-      satFat: 6.9
+      satFat: 6.8
       freeSugar: 0.3
-      sodium: 6.5
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "whole-wheat elbow pasta"
@@ -242,11 +242,11 @@ nutrition:
   micronutrients:
     selenium: 97
     niacin: 66
-    manganese: 55
+    manganese: 56
     vitB12: 36
     phosphorus: 26
-    copper: 25
-    vitK: 23
+    copper: 26
+    vitK: 24
     zinc: 19
     riboflavin: 18
     thiamin: 17
@@ -259,33 +259,32 @@ nutrition:
     iron: 11
   processing:
     minimallyProcessedPct: 52
-    ultraProcessedPct: 24.6
-    band: highly-processed
+    ultraProcessedPct: 8.8
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "low-FODMAP vegetable stock"
-      - "sharp cheddar"
       - "fresh whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.283
-    estimatedShare: 0.499
+    load: 1.488
+    estimatedShare: 0.446
     ratios:
-      oligos: 1.283
+      oligos: 1.488
       fructose: 0.348
       polyols: 0.127
       lactose: 0.025
     perServing:
-      fructan_g: 0.317
+      fructan_g: 0.359
       gos_g: 0.031
       excessFructose_g: 0.052
       lactose_g: 0.025
       sorbitol_g: 0.015
       mannitol_g: 0.025
-      total_g: 0.465
+      total_g: 0.507
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

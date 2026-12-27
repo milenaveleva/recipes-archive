@@ -144,7 +144,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 203
-    energyKj: 848
+    energyKj: 847
     protein_g: 4.9
     fat_g: 5.9
     satFat_g: 0.9
@@ -169,7 +169,7 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 2
     band: low
@@ -189,7 +189,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 63
+        pct: 64
       - name: "sesame oil"
         pct: 10
       - name: "extra virgin olive oil"
@@ -217,18 +217,18 @@ nutrition:
     load: 0.577
     estimatedShare: 0.002
     ratios:
-      oligos: 0.401
+      oligos: 0.439
       fructose: 0.576
-      polyols: 0.001
+      polyols: 0.007
       lactose: 0
     perServing:
-      fructan_g: 0.06
+      fructan_g: 0.068
       gos_g: 0.047
       excessFructose_g: 0.086
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 0.194
+      mannitol_g: 0.001
+      total_g: 0.203
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -95,7 +95,7 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 99
   nutriScore:
     grade: B
     points: 2
@@ -105,7 +105,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.002
   dietaryAge:
     rating: 4
@@ -161,24 +161,24 @@ nutrition:
       - "low-FODMAP hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 1.953
-    estimatedShare: 0.944
+    load: 2.815
+    estimatedShare: 0.729
     ratios:
-      oligos: 1.953
+      oligos: 2.815
       fructose: 0.701
       polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 0.552
+      fructan_g: 0.724
       gos_g: 0.033
       excessFructose_g: 0.105
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.001
-      total_g: 0.692
+      total_g: 0.864
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

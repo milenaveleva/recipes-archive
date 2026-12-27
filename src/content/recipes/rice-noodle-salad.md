@@ -163,22 +163,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 627
-    energyKj: 2621
-    protein_g: 23.5
+    energyKj: 2623
+    protein_g: 23.6
     fat_g: 18.4
     satFat_g: 2.6
     carbs_g: 98.7
     fiber_g: 14
     sugar_g: 23.3
-    sodium_mg: 208
+    sodium_mg: 237
     availableCarb_g: 84.3
   glycemic:
-    gi: 48
-    gl: 40
-    giBand: low
+    gi: 62
+    gl: 52
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 25
   nutriScore:
     grade: A
     points: -1
@@ -188,23 +188,23 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 4
     band: moderate
-    cmlPer100kcal: 0.174
+    cmlPer100kcal: 0.175
     coverage: 0.52
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 7
     band: moderate
-    nrf: 59.4
+    nrf: 59.3
     nr: 64.9
-    lim: 5.4
+    lim: 5.6
     penalties:
       satFat: 2.1
       freeSugar: 1.9
-      sodium: 1.4
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"
@@ -236,7 +236,7 @@ nutrition:
     choline: 15
     calcium: 10
   processing:
-    minimallyProcessedPct: 99.6
+    minimallyProcessedPct: 99.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -248,18 +248,18 @@ nutrition:
     load: 16.438
     estimatedShare: 0
     ratios:
-      oligos: 3.11
+      oligos: 3.38
       fructose: 16.438
-      polyols: 0
+      polyols: 0.012
       lactose: 0
     perServing:
-      fructan_g: 0.227
+      fructan_g: 0.283
       gos_g: 0.595
       excessFructose_g: 2.466
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 3.288
+      mannitol_g: 0.002
+      total_g: 3.346
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

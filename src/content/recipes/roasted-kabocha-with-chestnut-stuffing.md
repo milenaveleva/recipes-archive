@@ -192,8 +192,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 751
-    energyKj: 3140
+    energyKcal: 750
+    energyKj: 3139
     protein_g: 15.3
     fat_g: 4.4
     satFat_g: 0.9
@@ -216,15 +216,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.029
+    method: fii v11
+    aromaticAdjustment: -0.03
   balance:
     score: 8
     band: high
-    nrf: 98.1
-    nr: 100.6
+    nrf: 98.2
+    nr: 100.7
     lim: 2.5
     penalties:
       satFat: 0.6
@@ -268,21 +268,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.478
-    estimatedShare: 0.111
+    load: 18.64
+    estimatedShare: 0.106
     ratios:
-      oligos: 17.478
+      oligos: 18.64
       fructose: 0.266
       polyols: 11.908
       lactose: 0
     perServing:
-      fructan_g: 3.172
+      fructan_g: 3.404
       gos_g: 0.616
       excessFructose_g: 0.04
       lactose_g: 0
       sorbitol_g: 0.032
       mannitol_g: 2.382
-      total_g: 6.242
+      total_g: 6.474
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

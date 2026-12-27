@@ -134,9 +134,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v10
+    score: -0.2
+    band: neutral
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -179,11 +179,10 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 46.4
-    ultraProcessedPct: 53.3
-    band: highly-processed
+    ultraProcessedPct: 8.8
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "Gouda"
       - "plant-based crème fraîche"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
@@ -191,21 +190,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.124
+    load: 2.198
     estimatedShare: 0
     ratios:
-      oligos: 2.124
+      oligos: 2.198
       fructose: 0.113
       polyols: 0.488
       lactose: 0
     perServing:
-      fructan_g: 0.271
+      fructan_g: 0.293
       gos_g: 0.366
       excessFructose_g: 0.017
       lactose_g: 0
       sorbitol_g: 0.027
       mannitol_g: 0.098
-      total_g: 0.779
+      total_g: 0.8
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

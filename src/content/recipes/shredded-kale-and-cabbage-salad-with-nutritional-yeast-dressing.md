@@ -123,22 +123,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 322
-    energyKj: 1346
-    protein_g: 9.4
+    energyKj: 1349
+    protein_g: 9.5
     fat_g: 23.1
     satFat_g: 3
-    carbs_g: 22.3
+    carbs_g: 22.4
     fiber_g: 6.6
-    sugar_g: 5
-    sodium_mg: 364
-    availableCarb_g: 15.7
+    sugar_g: 5.1
+    sodium_mg: 408
+    availableCarb_g: 15.8
   glycemic:
     gi: 50
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 72
   nutriScore:
     grade: B
     points: 1
@@ -146,20 +146,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.002
   balance:
     score: 6
     band: moderate
-    nrf: 47.1
-    nr: 58
-    lim: 10.9
+    nrf: 46.6
+    nr: 58.1
+    lim: 11.5
     penalties:
       satFat: 4.7
       freeSugar: 1.2
-      sodium: 4.9
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -173,7 +173,7 @@ nutrition:
   micronutrients:
     vitK: 134
     thiamin: 66
-    manganese: 60
+    manganese: 61
     vitC: 48
     vitE: 29
     magnesium: 29
@@ -188,7 +188,7 @@ nutrition:
     pantothenicAcid: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 96.8
+    minimallyProcessedPct: 96.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -197,21 +197,21 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.843
-    estimatedShare: 0.304
+    load: 0.899
+    estimatedShare: 0.285
     ratios:
-      oligos: 0.843
+      oligos: 0.899
       fructose: 0.273
       polyols: 0.352
       lactose: 0.007
     perServing:
-      fructan_g: 0.095
+      fructan_g: 0.112
       gos_g: 0.152
       excessFructose_g: 0.041
       lactose_g: 0.007
       sorbitol_g: 0.07
       mannitol_g: 0
-      total_g: 0.365
+      total_g: 0.382
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

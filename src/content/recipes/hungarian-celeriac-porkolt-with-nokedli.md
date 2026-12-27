@@ -159,8 +159,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 576
-    energyKj: 2409
+    energyKcal: 575
+    energyKj: 2406
     protein_g: 24.6
     fat_g: 13.9
     satFat_g: 2.3
@@ -175,7 +175,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: -1
@@ -185,12 +185,12 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 7
     band: moderate
-    nrf: 62.9
+    nrf: 63
     nr: 66.8
     lim: 3.9
     penalties:
@@ -200,7 +200,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 58
+        pct: 59
       - name: "celeriac"
         pct: 12
       - name: "sunflower oil"
@@ -230,11 +230,9 @@ nutrition:
     calcium: 14
   processing:
     minimallyProcessedPct: 97.2
-    ultraProcessedPct: 2.8
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -243,18 +241,18 @@ nutrition:
     load: 22
     estimatedShare: 0.001
     ratios:
-      oligos: 11.724
+      oligos: 12.815
       fructose: 4.102
       polyols: 22
       lactose: 0.068
     perServing:
-      fructan_g: 2.312
+      fructan_g: 2.559
       gos_g: 0.538
       excessFructose_g: 0.615
       lactose_g: 0.068
       sorbitol_g: 0.005
       mannitol_g: 4.4
-      total_g: 7.938
+      total_g: 8.185
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

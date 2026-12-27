@@ -138,8 +138,8 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.002
+    method: fii v11
+    aromaticAdjustment: -0.003
   balance:
     score: 6
     band: moderate
@@ -181,11 +181,9 @@ nutrition:
     manganese: 10
   processing:
     minimallyProcessedPct: 68.4
-    ultraProcessedPct: 31.6
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "cheddar"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3
@@ -194,18 +192,18 @@ nutrition:
     load: 0.889
     estimatedShare: 0
     ratios:
-      oligos: 0.129
+      oligos: 0.121
       fructose: 0.889
       polyols: 0
       lactose: 0.023
     perServing:
-      fructan_g: 0.022
+      fructan_g: 0.02
       gos_g: 0.004
       excessFructose_g: 0.133
       lactose_g: 0.023
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.182
+      total_g: 0.181
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

@@ -100,22 +100,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 63
-    energyKj: 262
-    protein_g: 7.2
+    energyKj: 263
+    protein_g: 7.3
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 9.1
+    carbs_g: 9.2
     fiber_g: 2.2
     sugar_g: 4.4
-    sodium_mg: 180
-    availableCarb_g: 6.9
+    sodium_mg: 202
+    availableCarb_g: 7
   glycemic:
     gi: 35
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 84
   nutriScore:
     grade: B
     points: 1
@@ -123,24 +123,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v10
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v11
     aromaticAdjustment: -0.008
   balance:
     score: 7
     band: moderate
-    nrf: 52.1
-    nr: 75.1
-    lim: 22.9
+    nrf: 50.9
+    nr: 75.2
+    lim: 24.3
     penalties:
       satFat: 0.1
-      freeSugar: 10.3
-      sodium: 12.5
+      freeSugar: 10.2
+      sodium: 14
     coverage: 1
     energySources:
       - name: "powdered peanut butter"
-        pct: 67
+        pct: 66
       - name: "honey"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -151,7 +151,7 @@ nutrition:
     copper: 27
     magnesium: 12
   processing:
-    minimallyProcessedPct: 94.5
+    minimallyProcessedPct: 93.9
     ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true
@@ -165,18 +165,18 @@ nutrition:
     load: 1.396
     estimatedShare: 0
     ratios:
-      oligos: 1.116
+      oligos: 1.123
       fructose: 1.396
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.247
+      fructan_g: 0.25
       gos_g: 0.013
       excessFructose_g: 0.209
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.47
+      total_g: 0.473
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

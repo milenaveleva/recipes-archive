@@ -126,7 +126,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 623
-    energyKj: 2607
+    energyKj: 2606
     protein_g: 36.7
     fat_g: 45.8
     satFat_g: 8.1
@@ -141,7 +141,7 @@ nutrition:
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: B
     points: 1
@@ -149,15 +149,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v10
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v11
     aromaticAdjustment: -0.002
   balance:
     score: 6
     band: moderate
-    nrf: 34.5
-    nr: 43
+    nrf: 34.6
+    nr: 43.1
     lim: 8.5
     penalties:
       satFat: 6.5
@@ -170,7 +170,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 39
       - name: "small new potatoes"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -206,18 +206,18 @@ nutrition:
     load: 2.75
     estimatedShare: 0
     ratios:
-      oligos: 2.174
+      oligos: 2.585
       fructose: 0.361
       polyols: 2.75
       lactose: 0
     perServing:
-      fructan_g: 0.381
+      fructan_g: 0.463
       gos_g: 0.054
       excessFructose_g: 0.054
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.55
-      total_g: 1.039
+      total_g: 1.121
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

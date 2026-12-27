@@ -137,10 +137,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    score: -0.2
+    band: neutral
+    method: fii v11
+    aromaticAdjustment: -0.024
   balance:
     score: 5
     band: moderate
@@ -185,12 +185,11 @@ nutrition:
     vitC: 14
   processing:
     minimallyProcessedPct: 28.3
-    ultraProcessedPct: 42.7
+    ultraProcessedPct: 38.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "stale whole-wheat bread"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -199,18 +198,18 @@ nutrition:
     load: 9.546
     estimatedShare: 0.001
     ratios:
-      oligos: 7.814
+      oligos: 7.886
       fructose: 9.54
       polyols: 0.006
       lactose: 0.17
     perServing:
-      fructan_g: 1.519
+      fructan_g: 1.541
       gos_g: 0.559
       excessFructose_g: 1.431
       lactose_g: 0.17
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 3.681
+      total_g: 3.702
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

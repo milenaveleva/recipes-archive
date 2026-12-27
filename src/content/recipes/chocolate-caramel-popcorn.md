@@ -92,15 +92,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 158
-    energyKj: 659
-    protein_g: 1.6
+    energyKj: 662
+    protein_g: 1.7
     fat_g: 9.2
     satFat_g: 4.1
-    carbs_g: 18.1
+    carbs_g: 18.2
     fiber_g: 2
     sugar_g: 12.5
     sodium_mg: 25
-    availableCarb_g: 16.1
+    availableCarb_g: 16.2
   glycemic:
     gi: 53
     gl: 9
@@ -110,34 +110,34 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: E
-    points: 19
+    points: 22
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: 0.3
     band: neutral
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 8
     band: high
-    cmlPer100kcal: 0.466
-    coverage: 0.86
+    cmlPer100kcal: 0.467
+    coverage: 0.85
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 1
     band: poor
-    nrf: -5.5
+    nrf: -5.4
     nr: 23.8
-    lim: 29.3
+    lim: 29.2
     penalties:
-      satFat: 12.9
-      freeSugar: 15.8
+      satFat: 12.8
+      freeSugar: 15.7
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 56
+        pct: 55
       - name: "granulated sugar"
         pct: 21
       - name: "extra virgin olive oil"
@@ -149,8 +149,8 @@ nutrition:
     manganese: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 44.5
-    ultraProcessedPct: 55.5
+    minimallyProcessedPct: 44.8
+    ultraProcessedPct: 55.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -160,21 +160,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0
+    load: 0.01
     estimatedShare: 0
     ratios:
-      oligos: 0
+      oligos: 0.01
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0
+      fructan_g: 0.003
       gos_g: 0
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0
+      total_g: 0.003
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-27"
   dataSources:

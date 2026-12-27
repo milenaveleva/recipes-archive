@@ -83,8 +83,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 271
-    energyKj: 1134
+    energyKcal: 270
+    energyKj: 1129
     protein_g: 5.6
     fat_g: 9.9
     satFat_g: 0.9
@@ -109,19 +109,19 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 3
     band: low
-    cmlPer100kcal: 0.127
+    cmlPer100kcal: 0.128
     coverage: 0.92
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
-    nr: 52.1
-    lim: 6.3
+    nrf: 45.9
+    nr: 52.3
+    lim: 6.4
     penalties:
       satFat: 1.6
       freeSugar: 0.1
@@ -131,7 +131,7 @@ nutrition:
       - name: "waxy potatoes"
         pct: 62
       - name: "vegetable oil"
-        pct: 31
+        pct: 32
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -155,24 +155,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.444
-    estimatedShare: 0.057
+    load: 2.86
+    estimatedShare: 0.059
     ratios:
-      oligos: 2.444
+      oligos: 2.86
       fructose: 0
-      polyols: 0
+      polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 0.44
+      fructan_g: 0.523
       gos_g: 0.049
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 0.489
+      mannitol_g: 0.001
+      total_g: 0.573
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

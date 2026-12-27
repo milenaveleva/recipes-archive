@@ -127,11 +127,11 @@ nutrition:
     protein_g: 3.9
     fat_g: 9.9
     satFat_g: 4.1
-    carbs_g: 22.2
+    carbs_g: 22.3
     fiber_g: 1
     sugar_g: 12.3
     sodium_mg: 177
-    availableCarb_g: 21.2
+    availableCarb_g: 21.3
   glycemic:
     gi: 50
     gl: 11
@@ -148,7 +148,7 @@ nutrition:
   inflammation:
     score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
@@ -156,7 +156,7 @@ nutrition:
     nr: 19.5
     lim: 24.1
     penalties:
-      satFat: 10.5
+      satFat: 10.4
       freeSugar: 9.6
       sodium: 4
     coverage: 1

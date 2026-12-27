@@ -135,7 +135,7 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 6
@@ -182,13 +182,11 @@ nutrition:
     vitD: 12
   processing:
     minimallyProcessedPct: 39.9
-    ultraProcessedPct: 59.4
+    ultraProcessedPct: 28.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "slices whole-wheat bread"
-      - "trappista cheese"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -197,18 +195,18 @@ nutrition:
     load: 6.76
     estimatedShare: 0
     ratios:
-      oligos: 3.577
+      oligos: 3.801
       fructose: 6.76
       polyols: 0
       lactose: 0.053
     perServing:
-      fructan_g: 0.667
+      fructan_g: 0.712
       gos_g: 0.261
       excessFructose_g: 1.014
       lactose_g: 0.053
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.995
+      total_g: 2.04
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

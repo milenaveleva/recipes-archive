@@ -112,9 +112,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v10
+    score: -1
+    band: anti-inflammatory
+    method: fii v11
   dietaryAge:
     rating: 5
     band: moderate

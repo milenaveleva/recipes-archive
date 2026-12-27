@@ -118,8 +118,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 341
-    energyKj: 1426
+    energyKcal: 340
+    energyKj: 1422
     protein_g: 18.5
     fat_g: 19.4
     satFat_g: 4.7
@@ -144,7 +144,7 @@ nutrition:
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 2
     band: low
@@ -154,9 +154,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.6
-    nr: 70.6
-    lim: 12
+    nrf: 58.7
+    nr: 70.8
+    lim: 12.1
     penalties:
       satFat: 6.9
       freeSugar: 0
@@ -194,33 +194,32 @@ nutrition:
     magnesium: 15
     calcium: 11
   processing:
-    minimallyProcessedPct: 93.1
-    ultraProcessedPct: 6.1
+    minimallyProcessedPct: 93
+    ultraProcessedPct: 1.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "pickled gherkins"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.196
+    load: 2.33
     estimatedShare: 0
     ratios:
-      oligos: 2.196
+      oligos: 2.33
       fructose: 0.675
-      polyols: 0
+      polyols: 0.006
       lactose: 1.568
     perServing:
-      fructan_g: 0.289
+      fructan_g: 0.316
       gos_g: 0.216
       excessFructose_g: 0.101
       lactose_g: 1.568
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 2.174
+      mannitol_g: 0.001
+      total_g: 2.202
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

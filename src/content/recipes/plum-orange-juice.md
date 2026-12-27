@@ -61,7 +61,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 7
     band: moderate
@@ -73,6 +73,8 @@ nutrition:
       freeSugar: 40.9
       sodium: 0.1
     coverage: 0.57
+    underReported:
+      - vitE
     energySources:
       - name: "oranges"
         pct: 57
@@ -101,18 +103,18 @@ nutrition:
     load: 13.167
     estimatedShare: 0
     ratios:
-      oligos: 0.949
+      oligos: 0.654
       fructose: 4.587
       polyols: 8.58
       lactose: 0
     perServing:
-      fructan_g: 0.189
+      fructan_g: 0.13
       gos_g: 0.001
       excessFructose_g: 0.688
       lactose_g: 0
       sorbitol_g: 1.716
       mannitol_g: 0
-      total_g: 2.594
+      total_g: 2.535
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

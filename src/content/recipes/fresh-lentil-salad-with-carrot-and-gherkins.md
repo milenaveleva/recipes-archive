@@ -123,9 +123,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 7
@@ -173,24 +173,24 @@ nutrition:
       - "pickled gherkins"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.475
+    load: 6.505
     estimatedShare: 0
     ratios:
-      oligos: 5.475
+      oligos: 6.505
       fructose: 1.013
-      polyols: 0
+      polyols: 0.012
       lactose: 0
     perServing:
-      fructan_g: 0.548
+      fructan_g: 0.799
       gos_g: 0.791
       excessFructose_g: 0.152
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 1.491
+      mannitol_g: 0.002
+      total_g: 1.745
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

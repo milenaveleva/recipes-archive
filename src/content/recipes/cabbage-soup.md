@@ -127,7 +127,7 @@ nutrition:
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   dietaryAge:
     rating: 4
@@ -177,24 +177,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.013
-    estimatedShare: 0.149
+    load: 3.445
+    estimatedShare: 0.158
     ratios:
-      oligos: 3.013
+      oligos: 3.445
       fructose: 0.435
       polyols: 0.245
       lactose: 0
     perServing:
-      fructan_g: 0.544
+      fructan_g: 0.631
       gos_g: 0.058
       excessFructose_g: 0.065
       lactose_g: 0
       sorbitol_g: 0.049
       mannitol_g: 0
-      total_g: 0.717
+      total_g: 0.803
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

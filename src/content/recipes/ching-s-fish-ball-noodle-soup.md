@@ -212,22 +212,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 422
-    energyKj: 1765
-    protein_g: 42.7
+    energyKj: 1768
+    protein_g: 42.8
     fat_g: 10.5
     satFat_g: 2
-    carbs_g: 39.8
+    carbs_g: 39.9
     fiber_g: 1.8
     sugar_g: 3
-    sodium_mg: 1921
-    availableCarb_g: 38
+    sodium_mg: 1964
+    availableCarb_g: 38.1
   glycemic:
     gi: 59
     gl: 22
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: B
     points: 1
@@ -237,17 +237,17 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
-    nrf: 27.9
-    nr: 50.2
-    lim: 22.3
+    nrf: 27.6
+    nr: 50.3
+    lim: 22.7
     penalties:
       satFat: 2.4
       freeSugar: 0
-      sodium: 19.8
+      sodium: 20.2
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"
@@ -263,7 +263,7 @@ nutrition:
     copper: 98
     vitB12: 45
     selenium: 38
-    riboflavin: 32
+    riboflavin: 33
     vitC: 27
     phosphorus: 25
     potassium: 25
@@ -276,7 +276,7 @@ nutrition:
     vitE: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 68.2
+    minimallyProcessedPct: 68.1
     ultraProcessedPct: 0.4
     band: minimally-processed
     containsUltraProcessed: true
@@ -285,24 +285,24 @@ nutrition:
       - "oyster sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.332
-    estimatedShare: 0.583
+    load: 0.577
+    estimatedShare: 0.345
     ratios:
-      oligos: 0.332
+      oligos: 0.577
       fructose: 0.042
       polyols: 0.197
       lactose: 0.012
     perServing:
-      fructan_g: 0.055
+      fructan_g: 0.106
       gos_g: 0.018
       excessFructose_g: 0.006
       lactose_g: 0.012
       sorbitol_g: 0.039
       mannitol_g: 0
-      total_g: 0.13
+      total_g: 0.181
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

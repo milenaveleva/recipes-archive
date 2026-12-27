@@ -53,7 +53,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 91
-    energyKj: 382
+    energyKj: 380
     protein_g: 1.2
     fat_g: 5.4
     satFat_g: 0.8
@@ -76,9 +76,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.002
   dietaryAge:
     rating: 1
@@ -89,13 +89,13 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 146.7
-    nr: 155.2
+    nrf: 147
+    nr: 155.6
     lim: 8.5
     penalties:
-      satFat: 4.5
+      satFat: 4.6
       freeSugar: 0
-      sodium: 3.9
+      sodium: 4
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
@@ -116,24 +116,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.348
-    estimatedShare: 0.034
+    load: 0.683
+    estimatedShare: 0.017
     ratios:
-      oligos: 0.348
+      oligos: 0.683
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.067
+      fructan_g: 0.134
       gos_g: 0.002
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.07
+      total_g: 0.137
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

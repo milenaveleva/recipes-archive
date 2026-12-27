@@ -179,14 +179,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 303
-    energyKj: 1267
+    energyKj: 1266
     protein_g: 18.8
     fat_g: 17.7
     satFat_g: 3.4
-    carbs_g: 17.4
+    carbs_g: 17.5
     fiber_g: 2.6
     sugar_g: 1.7
-    sodium_mg: 123
+    sodium_mg: 124
     availableCarb_g: 14.8
   glycemic:
     gi: 68
@@ -204,19 +204,19 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.002
   dietaryAge:
     rating: 5
     band: moderate
-    cmlPer100kcal: 0.188
+    cmlPer100kcal: 0.189
     coverage: 0.91
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 51.1
+    nrf: 44.2
+    nr: 51.7
     lim: 7.6
     penalties:
       satFat: 5.7
@@ -234,7 +234,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 114
-    niacin: 72
+    niacin: 73
     vitB6: 48
     vitK: 42
     selenium: 41
@@ -248,26 +248,25 @@ nutrition:
     choline: 17
     potassium: 17
     riboflavin: 15
-    magnesium: 13
+    magnesium: 14
     manganese: 12
     folate: 11
   processing:
     minimallyProcessedPct: 95
-    ultraProcessedPct: 4.9
+    ultraProcessedPct: 0.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "plant-based sour cream"
       - "prepared horseradish"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.551
+    load: 0.552
     estimatedShare: 0
     ratios:
-      oligos: 0.551
+      oligos: 0.552
       fructose: 0.188
       polyols: 0
       lactose: 0.054

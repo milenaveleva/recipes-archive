@@ -75,8 +75,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 233
-    energyKj: 975
+    energyKcal: 232
+    energyKj: 972
     protein_g: 10.1
     fat_g: 3.8
     satFat_g: 1
@@ -101,19 +101,19 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.026
+    method: fii v11
+    aromaticAdjustment: -0.027
   dietaryAge:
     rating: 6
     band: moderate
-    cmlPer100kcal: 0.269
-    coverage: 0.6
+    cmlPer100kcal: 0.27
+    coverage: 0.59
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 7
     band: moderate
-    nrf: 50.7
-    nr: 53.6
+    nrf: 50.8
+    nr: 53.8
     lim: 2.9
     penalties:
       satFat: 2.1
@@ -124,7 +124,7 @@ nutrition:
       - name: "potatoes"
         pct: 43
       - name: "whole-wheat flour"
-        pct: 37
+        pct: 38
       - name: "eggs"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -155,21 +155,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.759
+    load: 3.831
     estimatedShare: 0
     ratios:
-      oligos: 3.759
+      oligos: 3.831
       fructose: 0.04
       polyols: 0.006
       lactose: 0
     perServing:
-      fructan_g: 0.798
+      fructan_g: 0.819
       gos_g: 0.064
       excessFructose_g: 0.006
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.869
+      total_g: 0.89
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

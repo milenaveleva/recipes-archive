@@ -122,8 +122,8 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 641
-    energyKj: 2683
+    energyKcal: 640
+    energyKj: 2678
     protein_g: 27.9
     fat_g: 26.8
     satFat_g: 9.1
@@ -134,7 +134,7 @@ nutrition:
     availableCarb_g: 65.1
   glycemic:
     gi: 52
-    gl: 33
+    gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -148,19 +148,19 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.025
+    method: fii v11
+    aromaticAdjustment: -0.026
   dietaryAge:
     rating: 5
     band: moderate
-    cmlPer100kcal: 0.189
+    cmlPer100kcal: 0.19
     coverage: 0.6
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
     nrf: 39.8
-    nr: 49.7
+    nr: 49.8
     lim: 10
     penalties:
       satFat: 7.1
@@ -199,31 +199,29 @@ nutrition:
     vitA: 11
   processing:
     minimallyProcessedPct: 76.2
-    ultraProcessedPct: 12.1
-    band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "grated Gouda"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.279
-    estimatedShare: 0.219
+    load: 11.814
+    estimatedShare: 0.21
     ratios:
-      oligos: 11.279
+      oligos: 11.814
       fructose: 1.667
       polyols: 1.099
       lactose: 0.232
     perServing:
-      fructan_g: 2.295
+      fructan_g: 2.407
       gos_g: 0.221
       excessFructose_g: 0.25
       lactose_g: 0.232
       sorbitol_g: 0.22
       mannitol_g: 0.001
-      total_g: 3.219
+      total_g: 3.331
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

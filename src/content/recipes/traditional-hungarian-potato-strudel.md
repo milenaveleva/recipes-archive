@@ -81,8 +81,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 476
-    energyKj: 1992
+    energyKcal: 475
+    energyKj: 1986
     protein_g: 12.1
     fat_g: 18.5
     satFat_g: 2.9
@@ -97,7 +97,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 56
   nutriScore:
     grade: A
     points: 0
@@ -105,21 +105,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.007
   dietaryAge:
     rating: 3
     band: low
-    cmlPer100kcal: 0.126
+    cmlPer100kcal: 0.127
     coverage: 0.56
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 32.4
-    nr: 38
+    nrf: 32.5
+    nr: 38.1
     lim: 5.6
     penalties:
       satFat: 3
@@ -132,7 +132,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 28
       - name: "sheets whole-wheat filo pastry"
-        pct: 25
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -156,32 +156,31 @@ nutrition:
     zinc: 11
   processing:
     minimallyProcessedPct: 72.2
-    ultraProcessedPct: 27.8
+    ultraProcessedPct: 25.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "sheets whole-wheat filo pastry"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.383
+    load: 6.156
     estimatedShare: 0
     ratios:
-      oligos: 5.383
+      oligos: 6.156
       fructose: 0
       polyols: 0
       lactose: 0.045
     perServing:
-      fructan_g: 0.925
+      fructan_g: 1.079
       gos_g: 0.229
       excessFructose_g: 0
       lactose_g: 0.045
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.199
+      total_g: 1.354
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

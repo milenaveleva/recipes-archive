@@ -92,7 +92,7 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -104,6 +104,8 @@ nutrition:
       freeSugar: 1.9
       sodium: 1.5
     coverage: 0.72
+    underReported:
+      - vitE
     energySources:
       - name: "egg"
         pct: 32
@@ -144,18 +146,18 @@ nutrition:
     load: 23.084
     estimatedShare: 0
     ratios:
-      oligos: 1.025
+      oligos: 1.081
       fructose: 23.08
       polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 0.245
+      fructan_g: 0.261
       gos_g: 0.046
       excessFructose_g: 3.462
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 3.754
+      total_g: 3.771
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

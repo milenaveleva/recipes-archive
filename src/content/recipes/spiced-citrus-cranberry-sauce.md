@@ -61,8 +61,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 51
-    energyKj: 213
+    energyKcal: 50
+    energyKj: 211
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
@@ -85,25 +85,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.7
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
-    nrf: -28.9
-    nr: 14.3
-    lim: 43.3
+    nrf: -29.2
+    nr: 14.5
+    lim: 43.7
     penalties:
       satFat: 0
-      freeSugar: 43.2
+      freeSugar: 43.6
       sodium: 0
     coverage: 1
     energySources:
       - name: "sugar"
         pct: 87
       - name: "fresh cranberries"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

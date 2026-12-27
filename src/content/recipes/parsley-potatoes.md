@@ -48,8 +48,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 959
+    energyKcal: 228
+    energyKj: 954
     protein_g: 4.9
     fat_g: 6.9
     satFat_g: 1
@@ -74,18 +74,18 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 4
     band: moderate
-    cmlPer100kcal: 0.137
+    cmlPer100kcal: 0.138
     coverage: 1
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 7
     band: moderate
-    nrf: 53.8
-    nr: 56.2
+    nrf: 54.1
+    nr: 56.5
     lim: 2.5
     penalties:
       satFat: 2.2
@@ -94,7 +94,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 74
+        pct: 73
       - name: "extra virgin olive oil"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)

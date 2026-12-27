@@ -102,16 +102,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 77
-    energyKj: 322
+    energyKcal: 78
+    energyKj: 325
     protein_g: 2.3
     fat_g: 1.1
     satFat_g: 0.2
-    carbs_g: 15.6
+    carbs_g: 15.7
     fiber_g: 2.6
-    sugar_g: 4.7
-    sodium_mg: 525
-    availableCarb_g: 13
+    sugar_g: 4.8
+    sodium_mg: 559
+    availableCarb_g: 13.1
   glycemic:
     gi: 50
     gl: 6
@@ -128,8 +128,8 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.008
+    method: fii v11
+    aromaticAdjustment: -0.009
   dietaryAge:
     rating: 3
     band: low
@@ -139,13 +139,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.5
-    nr: 115.4
-    lim: 31.8
+    nrf: 81.4
+    nr: 115
+    lim: 33.6
     penalties:
       satFat: 1.3
-      freeSugar: 0.9
-      sodium: 29.6
+      freeSugar: 1
+      sodium: 31.3
     coverage: 1
     energySources:
       - name: "yellow potatoes"
@@ -157,19 +157,18 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 40
+    vitA: 41
     vitB6: 12
     vitC: 11
     vitK: 11
     copper: 11
   processing:
-    minimallyProcessedPct: 74.5
-    ultraProcessedPct: 25.5
-    band: highly-processed
+    minimallyProcessedPct: 73.9
+    ultraProcessedPct: 12
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "low-FODMAP vegetable broth"
-      - "plain soy yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
@@ -178,18 +177,18 @@ nutrition:
     load: 0.3
     estimatedShare: 0
     ratios:
-      oligos: 0.154
+      oligos: 0.278
       fructose: 0
       polyols: 0.3
       lactose: 0
     perServing:
-      fructan_g: 0.028
+      fructan_g: 0.053
       gos_g: 0.003
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.008
       mannitol_g: 0.06
-      total_g: 0.098
+      total_g: 0.123
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -173,14 +173,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 518
-    energyKj: 2166
+    energyKj: 2167
     protein_g: 21.3
     fat_g: 7.9
     satFat_g: 1.1
-    carbs_g: 98.2
+    carbs_g: 98.3
     fiber_g: 15.8
     sugar_g: 11.7
-    sodium_mg: 266
+    sodium_mg: 285
     availableCarb_g: 81
   glycemic:
     gi: 42
@@ -188,7 +188,7 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: -2
@@ -198,18 +198,18 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.026
+    method: fii v11
+    aromaticAdjustment: -0.027
   balance:
     score: 7
     band: moderate
-    nrf: 53.9
-    nr: 57.5
-    lim: 3.6
+    nrf: 53.8
+    nr: 57.6
+    lim: 3.8
     penalties:
       satFat: 1.1
       freeSugar: 0.3
-      sodium: 2.2
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -223,7 +223,7 @@ nutrition:
   micronutrients:
     copper: 130
     pantothenicAcid: 76
-    manganese: 69
+    manganese: 70
     niacin: 60
     thiamin: 50
     vitB6: 46
@@ -241,7 +241,7 @@ nutrition:
     vitE: 23
     choline: 19
   processing:
-    minimallyProcessedPct: 93.9
+    minimallyProcessedPct: 93.8
     ultraProcessedPct: 0.8
     band: minimally-processed
     containsUltraProcessed: true
@@ -252,21 +252,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.456
-    estimatedShare: 0
+    load: 9.584
+    estimatedShare: 0.005
     ratios:
-      oligos: 8.372
+      oligos: 9.584
       fructose: 3.084
       polyols: 9.456
       lactose: 0
     perServing:
-      fructan_g: 1.12
+      fructan_g: 1.421
       gos_g: 0.802
       excessFructose_g: 0.463
       lactose_g: 0
       sorbitol_g: 0.114
       mannitol_g: 1.891
-      total_g: 4.389
+      total_g: 4.69
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

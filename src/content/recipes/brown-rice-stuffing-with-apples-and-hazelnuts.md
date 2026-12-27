@@ -118,14 +118,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 195
-    energyKj: 816
+    energyKj: 817
     protein_g: 3.5
     fat_g: 8.1
     satFat_g: 0.7
     carbs_g: 28.3
     fiber_g: 2.5
     sugar_g: 4.2
-    sodium_mg: 212
+    sodium_mg: 226
     availableCarb_g: 25.6
   glycemic:
     gi: 64
@@ -143,7 +143,7 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   dietaryAge:
     rating: 1
@@ -154,13 +154,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27
+    nrf: 26.7
     nr: 34.6
-    lim: 7.6
+    lim: 8
     penalties:
       satFat: 1.9
       freeSugar: 1
-      sodium: 4.7
+      sodium: 5
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
@@ -178,12 +178,12 @@ nutrition:
     niacin: 17
     thiamin: 16
     vitC: 13
+    vitB6: 12
     magnesium: 12
     vitE: 11
-    vitB6: 11
   processing:
-    minimallyProcessedPct: 98.1
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 98
+    ultraProcessedPct: 2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

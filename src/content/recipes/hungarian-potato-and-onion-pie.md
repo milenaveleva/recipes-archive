@@ -153,8 +153,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 842
-    energyKj: 3522
+    energyKcal: 841
+    energyKj: 3518
     protein_g: 26.2
     fat_g: 46.6
     satFat_g: 13.2
@@ -165,7 +165,7 @@ nutrition:
     availableCarb_g: 72
   glycemic:
     gi: 73
-    gl: 51
+    gl: 50
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -177,15 +177,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.011
+    method: fii v11
+    aromaticAdjustment: -0.012
   balance:
     score: 6
     band: moderate
     nrf: 30
-    nr: 39.6
+    nr: 39.7
     lim: 9.6
     penalties:
       satFat: 7.9
@@ -225,32 +225,29 @@ nutrition:
     vitA: 13
   processing:
     minimallyProcessedPct: 80.1
-    ultraProcessedPct: 19.9
-    band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
-      - "trappista cheese"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.243
+    load: 12.48
     estimatedShare: 0
     ratios:
-      oligos: 11.243
+      oligos: 12.48
       fructose: 0.177
       polyols: 0.014
       lactose: 0.09
     perServing:
-      fructan_g: 2.07
+      fructan_g: 2.336
       gos_g: 0.541
       excessFructose_g: 0.026
       lactose_g: 0.09
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 2.731
+      total_g: 2.996
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

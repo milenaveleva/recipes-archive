@@ -102,15 +102,15 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: D
-    points: 13
-    category: fat-oil-nut-seed
+    grade: C
+    points: 7
+    category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: 0.5
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor

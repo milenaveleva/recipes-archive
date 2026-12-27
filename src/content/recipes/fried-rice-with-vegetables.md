@@ -135,15 +135,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1809
-    protein_g: 13.1
+    energyKcal: 433
+    energyKj: 1812
+    protein_g: 13.2
     fat_g: 13.4
     satFat_g: 2.7
-    carbs_g: 67.4
+    carbs_g: 67.5
     fiber_g: 5.3
     sugar_g: 4.6
-    sodium_mg: 1039
+    sodium_mg: 1083
     availableCarb_g: 62.1
   glycemic:
     gi: 66
@@ -151,7 +151,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: C
     points: 3
@@ -161,24 +161,24 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.006
   dietaryAge:
     rating: 3
     band: low
     cmlPer100kcal: 0.126
-    coverage: 0.92
+    coverage: 0.91
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 5
     band: moderate
-    nrf: 28.2
-    nr: 41.7
-    lim: 13.5
+    nrf: 27.8
+    nr: 41.8
+    lim: 14
     penalties:
       satFat: 3.1
       freeSugar: 0
-      sodium: 10.5
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -196,10 +196,10 @@ nutrition:
     vitK: 46
     vitB6: 43
     vitA: 42
+    copper: 38
     thiamin: 37
-    copper: 37
     magnesium: 33
-    phosphorus: 29
+    phosphorus: 30
     riboflavin: 26
     pantothenicAcid: 26
     zinc: 24
@@ -210,7 +210,7 @@ nutrition:
     vitB12: 14
     potassium: 13
   processing:
-    minimallyProcessedPct: 98.3
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -219,21 +219,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.009
-    estimatedShare: 0.059
+    load: 9.371
+    estimatedShare: 0.057
     ratios:
-      oligos: 9.009
+      oligos: 9.371
       fructose: 0.31
       polyols: 0.086
       lactose: 0
     perServing:
-      fructan_g: 1.665
+      fructan_g: 1.739
       gos_g: 0.166
       excessFructose_g: 0.047
       lactose_g: 0
       sorbitol_g: 0.017
       mannitol_g: 0
-      total_g: 1.895
+      total_g: 1.969
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

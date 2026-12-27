@@ -91,18 +91,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 110
-    energyKj: 462
-    protein_g: 3.4
+    energyKcal: 111
+    energyKj: 465
+    protein_g: 3.5
     fat_g: 7.3
     satFat_g: 1
     carbs_g: 8.6
     fiber_g: 1.6
     sugar_g: 3.2
-    sodium_mg: 255
+    sodium_mg: 299
     availableCarb_g: 7
   glycemic:
-    gi: 43
+    gi: 42
     gl: 2
     giBand: low
     glBand: low
@@ -110,41 +110,41 @@ nutrition:
     measuredGiPct: 50
   nutriScore:
     grade: C
-    points: 7
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.008
   balance:
     score: 4
     band: low
-    nrf: 10.3
-    nr: 30.6
-    lim: 20.3
+    nrf: 9.2
+    nr: 31
+    lim: 21.9
     penalties:
       satFat: 4.6
       freeSugar: 5.6
-      sodium: 10
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "tahini"
         pct: 80
       - name: "honey"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 28
     thiamin: 17
-    manganese: 13
+    manganese: 14
     niacin: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 96.3
+    minimallyProcessedPct: 95.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -153,21 +153,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.857
-    estimatedShare: 0.235
+    load: 1.877
+    estimatedShare: 0.232
     ratios:
-      oligos: 1.857
+      oligos: 1.877
       fructose: 1.237
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.271
+      fructan_g: 0.276
       gos_g: 0.218
       excessFructose_g: 0.186
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.674
+      total_g: 0.68
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

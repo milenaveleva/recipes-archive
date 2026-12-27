@@ -137,23 +137,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 487
-    energyKj: 2040
-    protein_g: 10.2
-    fat_g: 32.3
-    satFat_g: 5.4
-    carbs_g: 43.3
-    fiber_g: 9.6
+    energyKcal: 500
+    energyKj: 2094
+    protein_g: 10.3
+    fat_g: 33.3
+    satFat_g: 5.5
+    carbs_g: 44.5
+    fiber_g: 9.7
     sugar_g: 9.6
     sodium_mg: 175
-    availableCarb_g: 33.7
+    availableCarb_g: 34.8
   glycemic:
     gi: 54
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 69
   nutriScore:
     grade: A
     points: -1
@@ -161,24 +161,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
-    nr: 49.5
-    lim: 7.2
+    nrf: 41.3
+    nr: 48.4
+    lim: 7
     penalties:
       satFat: 5.5
       freeSugar: 0.1
-      sodium: 1.6
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "taco shells"
-        pct: 34
+        pct: 36
       - name: "ripe avocados"
         pct: 25
       - name: "extra virgin olive oil"
@@ -207,7 +207,7 @@ nutrition:
     zinc: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 65.3
+    minimallyProcessedPct: 63.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -216,15 +216,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.281
-    estimatedShare: 0.221
+    load: 3.285
+    estimatedShare: 0.22
     ratios:
-      oligos: 3.281
+      oligos: 3.285
       fructose: 1.295
       polyols: 0.401
       lactose: 1.75
     perServing:
-      fructan_g: 0.663
+      fructan_g: 0.664
       gos_g: 0.045
       excessFructose_g: 0.194
       lactose_g: 1.75

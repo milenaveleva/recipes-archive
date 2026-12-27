@@ -251,15 +251,15 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 390
-    energyKj: 1633
+    energyKcal: 391
+    energyKj: 1636
     protein_g: 7.8
     fat_g: 18.3
     satFat_g: 6
-    carbs_g: 52.4
+    carbs_g: 52.5
     fiber_g: 8.4
     sugar_g: 13.6
-    sodium_mg: 353
+    sodium_mg: 387
     availableCarb_g: 44
   glycemic:
     gi: 55
@@ -267,28 +267,28 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 86
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.036
+    method: fii v11
+    aromaticAdjustment: -0.038
   balance:
     score: 7
     band: moderate
-    nrf: 50.9
+    nrf: 50.6
     nr: 63.4
-    lim: 12.5
+    lim: 12.8
     penalties:
       satFat: 7.7
       freeSugar: 0.9
-      sodium: 3.9
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -300,7 +300,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 76
+    manganese: 77
     vitA: 67
     vitC: 36
     vitE: 36
@@ -316,9 +316,9 @@ nutrition:
     phosphorus: 14
     pantothenicAcid: 13
     zinc: 12
-    riboflavin: 10
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 87.7
+    minimallyProcessedPct: 87.6
     ultraProcessedPct: 11.8
     band: moderately-processed
     containsUltraProcessed: true
@@ -330,21 +330,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.06
-    estimatedShare: 0.025
+    load: 1.259
+    estimatedShare: 0.022
     ratios:
-      oligos: 1.06
+      oligos: 1.259
       fructose: 0.251
       polyols: 0.86
       lactose: 0
     perServing:
-      fructan_g: 0.119
+      fructan_g: 0.164
       gos_g: 0.157
       excessFructose_g: 0.038
       lactose_g: 0
       sorbitol_g: 0.084
       mannitol_g: 0.172
-      total_g: 0.57
+      total_g: 0.615
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -76,7 +76,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 74
-    energyKj: 312
+    energyKj: 308
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
@@ -101,16 +101,16 @@ nutrition:
   inflammation:
     score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 2
     band: poor
     nrf: -0.9
-    nr: 32.2
-    lim: 33.2
+    nr: 32.6
+    lim: 33.6
     penalties:
       satFat: 0.1
-      freeSugar: 33
+      freeSugar: 33.4
       sodium: 0.1
     coverage: 1
     energySources:
@@ -119,7 +119,7 @@ nutrition:
       - name: "red apple"
         pct: 13
       - name: "cranberries"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

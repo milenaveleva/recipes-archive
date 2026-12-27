@@ -167,15 +167,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 322
-    energyKj: 1348
-    protein_g: 13.4
+    energyKcal: 323
+    energyKj: 1350
+    protein_g: 13.5
     fat_g: 19.8
     satFat_g: 2.1
-    carbs_g: 26.9
+    carbs_g: 27
     fiber_g: 9.4
     sugar_g: 6.6
-    sodium_mg: 231
+    sodium_mg: 253
     availableCarb_g: 17.5
   glycemic:
     gi: 36
@@ -191,20 +191,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.002
   balance:
     score: 7
     band: moderate
-    nrf: 56.8
+    nrf: 56.5
     nr: 64.8
-    lim: 8
+    lim: 8.3
     penalties:
       satFat: 3.3
       freeSugar: 1.6
-      sodium: 3.1
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "almonds"
@@ -230,35 +230,35 @@ nutrition:
     phosphorus: 21
     potassium: 15
     selenium: 14
+    vitB6: 13
     vitC: 12
-    vitB6: 12
     pantothenicAcid: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 96.6
+    minimallyProcessedPct: 96.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 10
     band: high
     lowFodmap: false
-    load: 3.689
-    estimatedShare: 0
+    load: 8.216
+    estimatedShare: 0.035
     ratios:
-      oligos: 2.854
+      oligos: 8.216
       fructose: 3.689
       polyols: 0.372
       lactose: 0
     perServing:
-      fructan_g: 0.413
+      fructan_g: 1.487
       gos_g: 0.382
       excessFructose_g: 0.553
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.074
-      total_g: 1.423
+      total_g: 2.497
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

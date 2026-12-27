@@ -72,8 +72,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 123
-    energyKj: 515
+    energyKcal: 121
+    energyKj: 507
     protein_g: 0.5
     fat_g: 0.2
     satFat_g: 0
@@ -98,26 +98,26 @@ nutrition:
   inflammation:
     score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.002
   balance:
     score: 1
     band: poor
-    nrf: -3.9
-    nr: 34.4
-    lim: 38.3
+    nrf: -4
+    nr: 34.9
+    lim: 38.9
     penalties:
       satFat: 0.1
-      freeSugar: 38.1
+      freeSugar: 38.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "light brown sugar"
-        pct: 72
+        pct: 73
       - name: "tangerines"
         pct: 11
       - name: "cranberries"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

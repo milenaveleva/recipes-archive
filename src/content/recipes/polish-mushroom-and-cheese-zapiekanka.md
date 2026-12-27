@@ -129,10 +129,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   balance:
     score: 4
     band: low
@@ -176,31 +176,29 @@ nutrition:
     manganese: 13
   processing:
     minimallyProcessedPct: 29.8
-    ultraProcessedPct: 35
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "gouda"
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.919
+    load: 10.692
     estimatedShare: 0
     ratios:
-      oligos: 9.919
+      oligos: 10.692
       fructose: 0.04
       polyols: 7.424
       lactose: 0.6
     perServing:
-      fructan_g: 2.065
+      fructan_g: 2.219
       gos_g: 0.184
       excessFructose_g: 0.006
       lactose_g: 0.6
       sorbitol_g: 0.092
       mannitol_g: 1.485
-      total_g: 4.431
+      total_g: 4.586
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

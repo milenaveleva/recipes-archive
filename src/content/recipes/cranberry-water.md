@@ -78,7 +78,7 @@ nutrition:
   inflammation:
     score: 0.5
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
@@ -90,6 +90,8 @@ nutrition:
       freeSugar: 42.6
       sodium: 0.6
     coverage: 0.87
+    underReported:
+      - vitE
     energySources:
       - name: "raw honey"
         pct: 78

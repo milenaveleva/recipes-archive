@@ -104,7 +104,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 158
-    energyKj: 659
+    energyKj: 660
     protein_g: 3.1
     fat_g: 1.2
     satFat_g: 0.5
@@ -114,7 +114,7 @@ nutrition:
     sodium_mg: 36
     availableCarb_g: 30.8
   glycemic:
-    gi: 61
+    gi: 62
     gl: 19
     giBand: medium
     glBand: medium
@@ -129,7 +129,7 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -138,12 +138,12 @@ nutrition:
     lim: 30.3
     penalties:
       satFat: 1.6
-      freeSugar: 27.8
+      freeSugar: 27.7
       sodium: 1
     coverage: 1
     energySources:
       - name: "caster sugar"
-        pct: 56
+        pct: 55
       - name: "kiwi fruit"
         pct: 14
       - name: "lactose-free plain yoghurt"
@@ -166,18 +166,18 @@ nutrition:
     load: 0.838
     estimatedShare: 0
     ratios:
-      oligos: 0.034
+      oligos: 0.063
       fructose: 0.838
       polyols: 0
       lactose: 0.009
     perServing:
-      fructan_g: 0.006
+      fructan_g: 0.012
       gos_g: 0.001
       excessFructose_g: 0.126
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.141
+      total_g: 0.147
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

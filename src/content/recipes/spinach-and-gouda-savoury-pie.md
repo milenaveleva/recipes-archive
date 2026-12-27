@@ -117,10 +117,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.007
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v11
+    aromaticAdjustment: -0.008
   balance:
     score: 4
     band: low
@@ -159,34 +159,32 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 10.2
-    ultraProcessedPct: 89.8
+    ultraProcessedPct: 73.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "puff pastry"
-      - "Gouda cheese"
-      - "plant-based sour cream"
       - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.961
+    load: 3.122
     estimatedShare: 0
     ratios:
-      oligos: 2.961
+      oligos: 3.122
       fructose: 0.063
       polyols: 0
       lactose: 0.713
     perServing:
-      fructan_g: 0.511
+      fructan_g: 0.544
       gos_g: 0.162
       excessFructose_g: 0.01
       lactose_g: 0.713
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.396
+      total_g: 1.428
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

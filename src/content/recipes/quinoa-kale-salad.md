@@ -200,16 +200,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 489
-    energyKj: 2048
-    protein_g: 16.7
+    energyKcal: 490
+    energyKj: 2051
+    protein_g: 16.8
     fat_g: 27.5
     satFat_g: 3.9
     carbs_g: 48.8
     fiber_g: 11.5
     sugar_g: 11.4
-    sodium_mg: 361
-    availableCarb_g: 37.3
+    sodium_mg: 405
+    availableCarb_g: 37.4
   glycemic:
     gi: 42
     gl: 15
@@ -226,24 +226,24 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.013
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 49.3
-    lim: 7.9
+    nrf: 41.1
+    nr: 49.4
+    lim: 8.3
     penalties:
       satFat: 4
       freeSugar: 0.7
-      sodium: 3.2
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 31
       - name: "extra-virgin olive oil"
-        pct: 25
+        pct: 24
       - name: "pumpkin seeds"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -264,10 +264,10 @@ nutrition:
     thiamin: 23
     riboflavin: 23
     pantothenicAcid: 23
-    potassium: 16
+    potassium: 17
     choline: 13
   processing:
-    minimallyProcessedPct: 97.9
+    minimallyProcessedPct: 97.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -276,21 +276,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.874
-    estimatedShare: 0.066
+    load: 4.124
+    estimatedShare: 0.061
     ratios:
-      oligos: 3.874
+      oligos: 4.124
       fructose: 2.57
       polyols: 0.24
       lactose: 0
     perServing:
-      fructan_g: 0.388
+      fructan_g: 0.457
       gos_g: 0.629
       excessFructose_g: 0.385
       lactose_g: 0
       sorbitol_g: 0.026
       mannitol_g: 0.048
-      total_g: 1.477
+      total_g: 1.546
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

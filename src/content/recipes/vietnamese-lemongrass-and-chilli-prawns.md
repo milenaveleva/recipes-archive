@@ -142,22 +142,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 649
-    energyKj: 2714
-    protein_g: 47.2
+    energyKj: 2717
+    protein_g: 47.3
     fat_g: 17.1
     satFat_g: 2
-    carbs_g: 79.6
+    carbs_g: 79.7
     fiber_g: 6.6
     sugar_g: 14
-    sodium_mg: 1909
-    availableCarb_g: 73
+    sodium_mg: 1952
+    availableCarb_g: 73.1
   glycemic:
     gi: 66
     gl: 46
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: B
     points: 2
@@ -165,10 +165,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   dietaryAge:
     rating: 1
     band: low
@@ -178,13 +178,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.4
+    nrf: 29.1
     nr: 46.5
-    lim: 17.1
+    lim: 17.4
     penalties:
       satFat: 1.6
       freeSugar: 2.8
-      sodium: 12.8
+      sodium: 13.1
     coverage: 0.99
     energySources:
       - name: "brown rice"
@@ -196,26 +196,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 139
+    manganese: 140
     copper: 126
-    niacin: 87
+    niacin: 88
     phosphorus: 58
-    magnesium: 52
+    magnesium: 53
     vitE: 47
     zinc: 46
     vitK: 41
     vitB6: 39
     thiamin: 33
     selenium: 30
-    potassium: 23
+    potassium: 24
     vitC: 22
     iron: 22
-    pantothenicAcid: 17
+    pantothenicAcid: 18
     calcium: 14
     folate: 13
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 98.4
+    minimallyProcessedPct: 98.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -224,21 +224,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.794
+    load: 18.013
     estimatedShare: 0.023
     ratios:
-      oligos: 17.794
+      oligos: 18.013
       fructose: 4.338
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.447
+      fructan_g: 3.493
       gos_g: 0.135
       excessFructose_g: 0.651
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.233
+      total_g: 4.279
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

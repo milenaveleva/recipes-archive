@@ -139,10 +139,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.029
+    method: fii v11
+    aromaticAdjustment: -0.03
   balance:
     score: 7
     band: moderate
@@ -186,31 +186,29 @@ nutrition:
     choline: 12
   processing:
     minimallyProcessedPct: 37
-    ultraProcessedPct: 5.2
+    ultraProcessedPct: 0
     band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.072
-    estimatedShare: 0.189
+    load: 12.387
+    estimatedShare: 0.171
     ratios:
-      oligos: 11.072
+      oligos: 12.387
       fructose: 0.353
       polyols: 0
       lactose: 0.15
     perServing:
-      fructan_g: 1.944
+      fructan_g: 2.207
       gos_g: 0.596
       excessFructose_g: 0.053
       lactose_g: 0.15
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.743
+      total_g: 3.006
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

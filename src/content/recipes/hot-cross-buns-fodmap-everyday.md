@@ -177,49 +177,49 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 343
-    energyKj: 1435
+    energyKcal: 347
+    energyKj: 1452
     protein_g: 3.5
     fat_g: 16.3
     satFat_g: 2.8
-    carbs_g: 46.1
+    carbs_g: 47.1
     fiber_g: 2
     sugar_g: 12.1
     sodium_mg: 32
-    availableCarb_g: 44.1
+    availableCarb_g: 45.1
   glycemic:
-    gi: 80
-    gl: 35
+    gi: 81
+    gl: 36
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 43
   nutriScore:
     grade: C
-    points: 5
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
-    nrf: 5.7
-    nr: 16
-    lim: 10.4
+    nrf: 5.6
+    nr: 15.9
+    lim: 10.3
     penalties:
       satFat: 4.1
-      freeSugar: 5.9
+      freeSugar: 5.8
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 37
+        pct: 36
       - name: "cornstarch"
-        pct: 22
+        pct: 23
       - name: "powdered sugar"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -231,7 +231,7 @@ nutrition:
     selenium: 12
     niacin: 10
   processing:
-    minimallyProcessedPct: 96.3
+    minimallyProcessedPct: 96.4
     ultraProcessedPct: 0.4
     band: minimally-processed
     containsUltraProcessed: true

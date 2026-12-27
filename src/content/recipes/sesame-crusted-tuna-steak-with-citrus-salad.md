@@ -136,15 +136,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 586
-    energyKj: 2450
-    protein_g: 42.8
+    energyKj: 2453
+    protein_g: 42.9
     fat_g: 33.5
     satFat_g: 4.9
-    carbs_g: 31.8
+    carbs_g: 31.9
     fiber_g: 7.9
     sugar_g: 21.1
-    sodium_mg: 331
-    availableCarb_g: 23.9
+    sodium_mg: 374
+    availableCarb_g: 24
   glycemic:
     gi: 45
     gl: 10
@@ -161,18 +161,18 @@ nutrition:
   inflammation:
     score: -1.3
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.012
   balance:
     score: 7
     band: moderate
-    nrf: 55.7
+    nrf: 55.5
     nr: 63.4
-    lim: 7.7
+    lim: 8
     penalties:
       satFat: 4.2
       freeSugar: 1
-      sodium: 2.5
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -191,7 +191,7 @@ nutrition:
     vitB6: 89
     copper: 58
     phosphorus: 50
-    magnesium: 39
+    magnesium: 40
     vitE: 38
     thiamin: 36
     vitK: 33
@@ -207,7 +207,7 @@ nutrition:
     vitD: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 99.3
+    minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -216,21 +216,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.923
-    estimatedShare: 0.158
+    load: 9.788
+    estimatedShare: 0.145
     ratios:
-      oligos: 8.923
+      oligos: 9.788
       fructose: 2.789
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.54
-      gos_g: 0.397
+      fructan_g: 1.714
+      gos_g: 0.398
       excessFructose_g: 0.418
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.356
+      total_g: 2.531
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

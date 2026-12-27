@@ -167,16 +167,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1093
-    protein_g: 17.6
+    energyKcal: 263
+    energyKj: 1102
+    protein_g: 17.8
     fat_g: 11.5
-    satFat_g: 1.7
-    carbs_g: 24.3
+    satFat_g: 1.8
+    carbs_g: 24.5
     fiber_g: 7.8
-    sugar_g: 7.9
-    sodium_mg: 1447
-    availableCarb_g: 16.4
+    sugar_g: 8
+    sodium_mg: 1561
+    availableCarb_g: 16.7
   glycemic:
     gi: 42
     gl: 8
@@ -193,50 +193,50 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.016
+    method: fii v11
+    aromaticAdjustment: -0.017
   balance:
     score: 6
     band: moderate
-    nrf: 32.8
-    nr: 62.2
-    lim: 29.3
+    nrf: 31.3
+    nr: 62.3
+    lim: 31
     penalties:
       satFat: 3.3
       freeSugar: 1.9
-      sodium: 24.1
+      sodium: 25.8
     coverage: 1
     energySources:
       - name: "firm tofu"
         pct: 22
       - name: "edamame"
-        pct: 15
+        pct: 14
       - name: "garlic-infused olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 51
-    copper: 45
+    manganese: 52
+    copper: 46
     niacin: 25
-    folate: 24
+    folate: 25
     calcium: 24
     riboflavin: 21
-    vitB6: 20
+    vitB6: 21
     iron: 19
     zinc: 18
     thiamin: 16
     magnesium: 16
     vitC: 15
-    phosphorus: 14
+    phosphorus: 15
     selenium: 13
     vitK: 12
     potassium: 12
+    pantothenicAcid: 11
     vitE: 10
-    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 60.3
-    ultraProcessedPct: 4.7
+    minimallyProcessedPct: 59.9
+    ultraProcessedPct: 5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -249,18 +249,18 @@ nutrition:
     load: 9.031
     estimatedShare: 0.948
     ratios:
-      oligos: 1.018
+      oligos: 1.052
       fructose: 1.368
       polyols: 9.031
       lactose: 0
     perServing:
-      fructan_g: 0.036
+      fructan_g: 0.045
       gos_g: 0.265
       excessFructose_g: 0.205
       lactose_g: 0
       sorbitol_g: 0.099
       mannitol_g: 1.806
-      total_g: 2.411
+      total_g: 2.421
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

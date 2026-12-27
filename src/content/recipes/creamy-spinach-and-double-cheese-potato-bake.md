@@ -137,10 +137,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.026
+    method: fii v11
+    aromaticAdjustment: -0.027
   balance:
     score: 6
     band: moderate
@@ -185,33 +185,29 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 44.1
-    ultraProcessedPct: 55.9
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "Trappist cheese"
-      - "Gouda cheese"
-      - "plant-based sour cream"
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.648
+    load: 4.519
     estimatedShare: 0
     ratios:
-      oligos: 4.648
+      oligos: 4.519
       fructose: 0.24
       polyols: 0
       lactose: 0.158
     perServing:
-      fructan_g: 0.617
+      fructan_g: 0.592
       gos_g: 0.466
       excessFructose_g: 0.036
       lactose_g: 0.158
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.277
+      total_g: 1.251
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -99,50 +99,50 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2320
-    protein_g: 13.7
+    energyKcal: 557
+    energyKj: 2332
+    protein_g: 14.2
     fat_g: 46.4
     satFat_g: 8.2
-    carbs_g: 21.5
+    carbs_g: 21.7
     fiber_g: 2.9
     sugar_g: 12.4
-    sodium_mg: 1005
-    availableCarb_g: 18.6
+    sodium_mg: 1182
+    availableCarb_g: 18.8
   glycemic:
     gi: 29
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: E
-    points: 22
+    points: 21
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.018
+    method: fii v11
+    aromaticAdjustment: -0.019
   dietaryAge:
     rating: 5
     band: moderate
-    cmlPer100kcal: 0.232
+    cmlPer100kcal: 0.235
     coverage: 0.97
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 3
     band: low
-    nrf: 4.5
-    nr: 22.2
-    lim: 17.7
+    nrf: 3.6
+    nr: 22.6
+    lim: 19
     penalties:
       satFat: 7.4
-      freeSugar: 2.5
-      sodium: 7.9
+      freeSugar: 2.4
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "smooth natural peanut butter"
@@ -154,19 +154,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 58
-    manganese: 49
+    niacin: 59
+    manganese: 51
     vitE: 41
-    copper: 26
-    magnesium: 25
-    phosphorus: 17
-    vitB6: 16
-    pantothenicAcid: 14
-    folate: 14
+    copper: 27
+    magnesium: 26
+    phosphorus: 18
+    vitB6: 17
+    pantothenicAcid: 15
+    folate: 15
+    riboflavin: 14
     zinc: 14
-    riboflavin: 13
   processing:
-    minimallyProcessedPct: 97
+    minimallyProcessedPct: 96.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -175,21 +175,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.722
-    estimatedShare: 0.109
+    load: 1.796
+    estimatedShare: 0.104
     ratios:
-      oligos: 1.722
+      oligos: 1.796
       fructose: 0.047
       polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 0.464
+      fructan_g: 0.486
       gos_g: 0.049
       excessFructose_g: 0.007
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.52
+      total_g: 0.542
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

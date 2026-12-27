@@ -51,7 +51,7 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 10
     band: excellent
@@ -63,6 +63,8 @@ nutrition:
       freeSugar: 21.6
       sodium: 0.5
     coverage: 0
+    underReported:
+      - vitE
     energySources:
       - name: "asparagus spears"
         pct: 100
@@ -95,21 +97,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.93
+    load: 13.793
     estimatedShare: 0
     ratios:
-      oligos: 0
+      oligos: 13.793
       fructose: 6.93
       polyols: 0.973
       lactose: 0
     perServing:
-      fructan_g: 0
+      fructan_g: 2.759
       gos_g: 0
       excessFructose_g: 1.04
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.195
-      total_g: 1.234
+      total_g: 3.993
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

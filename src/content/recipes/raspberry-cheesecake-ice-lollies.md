@@ -93,8 +93,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 693
+    energyKcal: 165
+    energyKj: 688
     protein_g: 6.5
     fat_g: 6
     satFat_g: 2.6
@@ -117,18 +117,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
-    nrf: 20
-    nr: 42.1
-    lim: 22
+    nrf: 20.2
+    nr: 42.4
+    lim: 22.2
     penalties:
       satFat: 8
-      freeSugar: 13.4
+      freeSugar: 13.5
       sodium: 0.7
     coverage: 1
     energySources:
@@ -148,8 +148,8 @@ nutrition:
     niacin: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 62.2
-    ultraProcessedPct: 34.8
+    minimallyProcessedPct: 61.9
+    ultraProcessedPct: 35
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

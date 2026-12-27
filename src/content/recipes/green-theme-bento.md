@@ -143,14 +143,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 575
-    energyKj: 2405
-    protein_g: 21.3
+    energyKj: 2406
+    protein_g: 21.4
     fat_g: 24.7
     satFat_g: 4.5
     carbs_g: 70
     fiber_g: 7.8
     sugar_g: 6.2
-    sodium_mg: 187
+    sodium_mg: 202
     availableCarb_g: 62.1
   glycemic:
     gi: 68
@@ -168,7 +168,7 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 4
     band: moderate
@@ -180,11 +180,11 @@ nutrition:
     band: moderate
     nrf: 44.7
     nr: 50.1
-    lim: 5.4
+    lim: 5.5
     penalties:
       satFat: 3.9
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -227,21 +227,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.066
-    estimatedShare: 0.386
+    load: 1.081
+    estimatedShare: 0.382
     ratios:
-      oligos: 1.066
+      oligos: 1.081
       fructose: 0.56
       polyols: 0.23
       lactose: 0
     perServing:
-      fructan_g: 0.08
+      fructan_g: 0.084
       gos_g: 0.238
       excessFructose_g: 0.084
       lactose_g: 0
       sorbitol_g: 0.046
       mannitol_g: 0
-      total_g: 0.448
+      total_g: 0.452
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -194,9 +194,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
@@ -235,11 +235,10 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 81.1
-    ultraProcessedPct: 18.9
+    ultraProcessedPct: 14.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "plant-based sour cream"
       - "plant-based cooking cream"
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
@@ -250,18 +249,18 @@ nutrition:
     load: 16.771
     estimatedShare: 0
     ratios:
-      oligos: 3.209
+      oligos: 2.927
       fructose: 12.394
       polyols: 4.377
       lactose: 1.965
     perServing:
-      fructan_g: 0.266
+      fructan_g: 0.211
       gos_g: 0.622
       excessFructose_g: 1.859
       lactose_g: 1.965
       sorbitol_g: 0.875
       mannitol_g: 0
-      total_g: 5.588
+      total_g: 5.533
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

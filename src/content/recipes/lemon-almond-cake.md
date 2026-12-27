@@ -61,8 +61,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 127
-    energyKj: 530
+    energyKcal: 126
+    energyKj: 527
     protein_g: 4
     fat_g: 6.7
     satFat_g: 0.8
@@ -85,23 +85,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
-    nrf: 38.6
-    nr: 57.7
-    lim: 19.1
+    nrf: 38.8
+    nr: 58
+    lim: 19.2
     penalties:
       satFat: 3.2
-      freeSugar: 14.8
+      freeSugar: 14.9
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "sliced almonds"
-        pct: 50
+        pct: 51
       - name: "sugar"
         pct: 29
       - name: "eggs"

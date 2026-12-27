@@ -79,7 +79,7 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 301
+    energyKcal: 300
     energyKj: 1257
     protein_g: 19.3
     fat_g: 16.7
@@ -105,7 +105,7 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 5
@@ -157,14 +157,14 @@ nutrition:
     band: low
     lowFodmap: true
     load: 0.481
-    estimatedShare: 0.623
+    estimatedShare: 0.622
     ratios:
       oligos: 0.481
       fructose: 0
       polyols: 0.111
       lactose: 0
     perServing:
-      fructan_g: 0.105
+      fructan_g: 0.106
       gos_g: 0.037
       excessFructose_g: 0
       lactose_g: 0

@@ -86,8 +86,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 442
-    energyKj: 1850
+    energyKcal: 441
+    energyKj: 1845
     protein_g: 18.2
     fat_g: 24.2
     satFat_g: 8.4
@@ -97,12 +97,12 @@ nutrition:
     sodium_mg: 299
     availableCarb_g: 34.5
   glycemic:
-    gi: 65
+    gi: 66
     gl: 21
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 83
   nutriScore:
     grade: B
     points: 2
@@ -112,19 +112,13 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.004
-  dietaryAge:
-    rating: 4
-    band: moderate
-    cmlPer100kcal: 0.15
-    coverage: 0.5
-    method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 39.4
-    nr: 51.8
+    nrf: 39.5
+    nr: 52
     lim: 12.4
     penalties:
       satFat: 9.5
@@ -133,7 +127,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 31
+        pct: 30
       - name: "grated cheese"
         pct: 22
       - name: "plant-based cooking cream"
@@ -163,33 +157,32 @@ nutrition:
     magnesium: 19
     thiamin: 16
   processing:
-    minimallyProcessedPct: 60.4
-    ultraProcessedPct: 39.6
-    band: highly-processed
+    minimallyProcessedPct: 60.3
+    ultraProcessedPct: 17.7
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
-      - "grated cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.044
+    load: 12.483
     estimatedShare: 0
     ratios:
-      oligos: 9.044
+      oligos: 12.483
       fructose: 1.408
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.397
+      fructan_g: 2.085
       gos_g: 0.618
       excessFructose_g: 0.211
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.226
+      total_g: 2.914
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -206,7 +199,6 @@ nutrition:
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
-    - "Dietary AGEs (estimate): Zhang 2024 CML database; Linkens 2022 low- and high-AGE diet arms"
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

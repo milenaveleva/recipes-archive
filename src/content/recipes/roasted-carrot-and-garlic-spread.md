@@ -129,9 +129,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.011
   balance:
     score: 8
@@ -168,24 +168,24 @@ nutrition:
       - "slices whole-grain bread"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.838
+    load: 2.006
     estimatedShare: 0
     ratios:
-      oligos: 1.838
+      oligos: 2.006
       fructose: 1.25
       polyols: 0
       lactose: 0.377
     perServing:
-      fructan_g: 0.388
+      fructan_g: 0.422
       gos_g: 0.013
       excessFructose_g: 0.188
       lactose_g: 0.377
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.966
+      total_g: 0.999
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

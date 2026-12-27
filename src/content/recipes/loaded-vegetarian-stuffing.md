@@ -150,8 +150,8 @@ nutrition:
     carbs_g: 41.2
     fiber_g: 6.4
     sugar_g: 8.3
-    sodium_mg: 414
-    availableCarb_g: 34.6
+    sodium_mg: 424
+    availableCarb_g: 34.7
   glycemic:
     gi: 70
     gl: 24
@@ -166,20 +166,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 39.5
+    nrf: 39.3
     nr: 50.4
-    lim: 10.9
+    lim: 11.1
     penalties:
       satFat: 3.4
       freeSugar: 1.5
-      sodium: 6
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "whole-wheat bread"
@@ -223,21 +223,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.148
-    estimatedShare: 0.09
+    load: 2.366
+    estimatedShare: 0.084
     ratios:
-      oligos: 2.148
+      oligos: 2.366
       fructose: 1.18
       polyols: 0.698
       lactose: 0
     perServing:
-      fructan_g: 0.493
+      fructan_g: 0.536
       gos_g: 0.098
       excessFructose_g: 0.177
       lactose_g: 0
       sorbitol_g: 0.031
       mannitol_g: 0.14
-      total_g: 0.938
+      total_g: 0.982
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -165,9 +165,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.019
   balance:
     score: 5
@@ -209,33 +209,32 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 29.9
-    ultraProcessedPct: 18
+    ultraProcessedPct: 14.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "slices whole-wheat sandwich bread"
-      - "plant-based sour cream"
       - "buttermilk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.038
+    load: 6.155
     estimatedShare: 0
     ratios:
-      oligos: 6.038
+      oligos: 6.155
       fructose: 2.167
       polyols: 0
       lactose: 1.427
     perServing:
-      fructan_g: 1.136
-      gos_g: 0.145
+      fructan_g: 1.157
+      gos_g: 0.147
       excessFructose_g: 0.325
       lactose_g: 1.427
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.033
+      total_g: 3.056
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

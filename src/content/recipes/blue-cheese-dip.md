@@ -91,7 +91,7 @@ nutrition:
   inflammation:
     score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 3
@@ -118,11 +118,9 @@ nutrition:
     riboflavin: 10
   processing:
     minimallyProcessedPct: 21.8
-    ultraProcessedPct: 5.6
+    ultraProcessedPct: 0
     band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3

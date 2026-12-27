@@ -104,23 +104,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 123
-    energyKj: 516
-    protein_g: 3.7
-    fat_g: 6.4
+    energyKcal: 125
+    energyKj: 523
+    protein_g: 3.8
+    fat_g: 6.5
     satFat_g: 0.9
-    carbs_g: 13.3
+    carbs_g: 13.6
     fiber_g: 1.3
-    sugar_g: 4.1
-    sodium_mg: 1342
-    availableCarb_g: 12
+    sugar_g: 4.3
+    sodium_mg: 1434
+    availableCarb_g: 12.3
   glycemic:
-    gi: 42
+    gi: 41
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 66
   nutriScore:
     grade: C
     points: 3
@@ -130,62 +130,62 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
-    nrf: -7.4
-    nr: 45
-    lim: 52.4
+    nrf: -9.8
+    nr: 45.3
+    lim: 55.1
     penalties:
-      satFat: 3.6
-      freeSugar: 1.5
-      sodium: 47.3
+      satFat: 3.5
+      freeSugar: 1.6
+      sodium: 49.9
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 35
-      - name: "whole-wheat matzo meal"
-        pct: 19
+        pct: 34
       - name: "low-FODMAP vegetable stock"
+        pct: 20
+      - name: "whole-wheat matzo meal"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 17
     riboflavin: 14
-    thiamin: 11
+    thiamin: 12
     niacin: 11
     pantothenicAcid: 11
     selenium: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 80.9
-    ultraProcessedPct: 19.1
-    band: moderately-processed
+    minimallyProcessedPct: 79.9
+    ultraProcessedPct: 20.1
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.387
-    estimatedShare: 0.705
+    load: 0.548
+    estimatedShare: 0.517
     ratios:
-      oligos: 0.387
+      oligos: 0.548
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.033
+      fructan_g: 0.065
       gos_g: 0.051
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.084
+      total_g: 0.116
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

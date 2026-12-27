@@ -213,15 +213,15 @@ nutrition:
     carbs_g: 19.4
     fiber_g: 1.9
     sugar_g: 8.7
-    sodium_mg: 117
-    availableCarb_g: 17.3
+    sodium_mg: 122
+    availableCarb_g: 17.4
   glycemic:
     gi: 50
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 44
   nutriScore:
     grade: A
     points: 0
@@ -231,18 +231,18 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.009
   balance:
     score: 7
     band: moderate
-    nrf: 59
+    nrf: 58.9
     nr: 67.8
-    lim: 8.8
+    lim: 9
     penalties:
       satFat: 3.8
       freeSugar: 1.6
-      sodium: 3.4
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "creamy peanut butter"
@@ -278,18 +278,18 @@ nutrition:
     load: 8.19
     estimatedShare: 0
     ratios:
-      oligos: 1.414
+      oligos: 1.381
       fructose: 8.19
-      polyols: 0
+      polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 0.272
+      fructan_g: 0.266
       gos_g: 0.036
       excessFructose_g: 1.229
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 1.537
+      mannitol_g: 0.001
+      total_g: 1.531
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

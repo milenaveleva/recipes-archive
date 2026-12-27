@@ -83,9 +83,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.006
   balance:
     score: 6
@@ -109,32 +109,31 @@ nutrition:
     vitK: 11
   processing:
     minimallyProcessedPct: 4.1
-    ultraProcessedPct: 95.9
+    ultraProcessedPct: 61.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "plant-based sour cream"
       - "curd cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.499
+    load: 2.217
     estimatedShare: 0
     ratios:
-      oligos: 1.499
+      oligos: 2.217
       fructose: 0.058
       polyols: 0
       lactose: 1.087
     perServing:
-      fructan_g: 0.132
+      fructan_g: 0.275
       gos_g: 0.252
       excessFructose_g: 0.009
       lactose_g: 1.087
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.479
+      total_g: 1.622
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

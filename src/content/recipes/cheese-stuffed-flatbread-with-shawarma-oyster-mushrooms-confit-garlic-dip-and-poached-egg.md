@@ -238,8 +238,8 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.025
+    method: fii v11
+    aromaticAdjustment: -0.026
   balance:
     score: 5
     band: moderate
@@ -284,32 +284,31 @@ nutrition:
     vitD: 11
   processing:
     minimallyProcessedPct: 88.4
-    ultraProcessedPct: 11.6
-    band: moderately-processed
+    ultraProcessedPct: 0.5
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "balsamic glaze"
-      - "gouda"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.835
-    estimatedShare: 0.002
+    load: 12.422
+    estimatedShare: 0.001
     ratios:
-      oligos: 11.835
+      oligos: 12.422
       fructose: 3.935
       polyols: 1.5
       lactose: 5.3
     perServing:
-      fructan_g: 2.564
+      fructan_g: 2.711
       gos_g: 0.265
       excessFructose_g: 0.59
       lactose_g: 5.3
       sorbitol_g: 0.179
       mannitol_g: 0.3
-      total_g: 9.198
+      total_g: 9.346
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

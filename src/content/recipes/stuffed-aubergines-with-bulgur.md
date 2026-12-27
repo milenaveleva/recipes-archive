@@ -173,7 +173,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 441
-    energyKj: 1847
+    energyKj: 1844
     protein_g: 11.4
     fat_g: 23.5
     satFat_g: 4.4
@@ -188,7 +188,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 53
   nutriScore:
     grade: A
     points: -5
@@ -198,13 +198,13 @@ nutrition:
   inflammation:
     score: -1.2
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 6
     band: moderate
     nrf: 44.8
-    nr: 53.2
+    nr: 53.3
     lim: 8.4
     penalties:
       satFat: 5
@@ -217,7 +217,7 @@ nutrition:
       - name: "aubergines"
         pct: 22
       - name: "bulgur"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -240,7 +240,7 @@ nutrition:
     calcium: 12
     selenium: 10
   processing:
-    minimallyProcessedPct: 91.4
+    minimallyProcessedPct: 91.3
     ultraProcessedPct: 2.9
     band: minimally-processed
     containsUltraProcessed: true
@@ -251,21 +251,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.46
-    estimatedShare: 0.016
+    load: 7.083
+    estimatedShare: 0.018
     ratios:
-      oligos: 6.46
+      oligos: 7.083
       fructose: 0.992
       polyols: 2.42
       lactose: 0.007
     perServing:
-      fructan_g: 1.282
+      fructan_g: 1.413
       gos_g: 0.132
       excessFructose_g: 0.149
       lactose_g: 0.007
       sorbitol_g: 0.484
       mannitol_g: 0
-      total_g: 2.053
+      total_g: 2.184
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

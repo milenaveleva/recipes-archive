@@ -62,17 +62,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 83
-    energyKj: 347
-    protein_g: 0.5
+    energyKj: 349
+    protein_g: 0.6
     fat_g: 6.8
     satFat_g: 1
     carbs_g: 4.9
     fiber_g: 0.1
     sugar_g: 3.3
-    sodium_mg: 183
+    sodium_mg: 216
     availableCarb_g: 4.8
   glycemic:
-    gi: 50
+    gi: 49
     gl: 2
     giBand: low
     glBand: low
@@ -80,29 +80,29 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: D
-    points: 16
+    points: 17
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: 0.3
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.007
+    method: fii v11
+    aromaticAdjustment: -0.008
   balance:
     score: 1
     band: poor
-    nrf: -11.1
-    nr: 12.1
-    lim: 23.2
+    nrf: -12.1
+    nr: 12.6
+    lim: 24.8
     penalties:
-      satFat: 5.9
-      freeSugar: 7.8
-      sodium: 9.6
+      satFat: 5.8
+      freeSugar: 7.7
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "toasted sesame oil"
-        pct: 74
+        pct: 73
       - name: "maple syrup"
         pct: 16
       - name: "lime juice"
@@ -110,7 +110,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 96.3
+    minimallyProcessedPct: 95.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -119,21 +119,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.069
+    load: 0.082
     estimatedShare: 0
     ratios:
-      oligos: 0.069
+      oligos: 0.082
       fructose: 0.008
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.019
+      fructan_g: 0.023
       gos_g: 0
       excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.02
+      total_g: 0.024
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

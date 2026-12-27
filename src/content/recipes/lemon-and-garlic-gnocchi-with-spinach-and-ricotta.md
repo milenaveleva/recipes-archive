@@ -102,7 +102,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 830
-    energyKj: 3475
+    energyKj: 3474
     protein_g: 26.1
     fat_g: 37.7
     satFat_g: 12.3
@@ -119,16 +119,16 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   balance:
     score: 5
     band: moderate
@@ -181,21 +181,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.484
-    estimatedShare: 0.715
+    load: 10.399
+    estimatedShare: 0.721
     ratios:
-      oligos: 10.484
+      oligos: 10.399
       fructose: 0.293
       polyols: 0
       lactose: 4.307
     perServing:
-      fructan_g: 2.092
+      fructan_g: 2.075
       gos_g: 0.005
       excessFructose_g: 0.044
       lactose_g: 4.307
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 6.447
+      total_g: 6.43
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

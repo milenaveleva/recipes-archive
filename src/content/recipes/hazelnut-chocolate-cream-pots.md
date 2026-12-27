@@ -117,9 +117,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
@@ -152,12 +152,11 @@ nutrition:
     niacin: 10
   processing:
     minimallyProcessedPct: 50.8
-    ultraProcessedPct: 39.3
+    ultraProcessedPct: 23.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "dark baking chocolate"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

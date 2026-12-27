@@ -171,16 +171,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 748
-    energyKj: 3128
-    protein_g: 28.7
+    energyKcal: 750
+    energyKj: 3138
+    protein_g: 29
     fat_g: 32
     satFat_g: 4.9
-    carbs_g: 91.2
+    carbs_g: 91.6
     fiber_g: 10.5
-    sugar_g: 14.4
-    sodium_mg: 721
-    availableCarb_g: 80.1
+    sugar_g: 14.5
+    sodium_mg: 840
+    availableCarb_g: 80.4
   glycemic:
     gi: 62
     gl: 49
@@ -189,32 +189,32 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   dietaryAge:
     rating: 1
     band: low
     cmlPer100kcal: 0.046
-    coverage: 0.52
+    coverage: 0.51
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 48.8
-    nr: 57.3
-    lim: 8.5
+    nrf: 48.2
+    nr: 57.4
+    lim: 9.2
     penalties:
       satFat: 3.3
       freeSugar: 1
-      sodium: 4.2
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
@@ -226,13 +226,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 179
+    manganese: 181
     vitC: 120
     vitK: 108
-    niacin: 94
+    niacin: 95
     copper: 81
-    vitB6: 55
-    magnesium: 53
+    vitB6: 56
+    magnesium: 54
     selenium: 53
     thiamin: 51
     phosphorus: 46
@@ -243,11 +243,11 @@ nutrition:
     riboflavin: 33
     folate: 31
     vitA: 30
-    iron: 26
-    potassium: 23
+    iron: 27
+    potassium: 24
     choline: 11
   processing:
-    minimallyProcessedPct: 84.8
+    minimallyProcessedPct: 84.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -256,21 +256,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.41
-    estimatedShare: 0.093
+    load: 10.185
+    estimatedShare: 0.086
     ratios:
-      oligos: 9.41
+      oligos: 10.185
       fructose: 2.524
       polyols: 0.848
       lactose: 0.14
     perServing:
-      fructan_g: 1.666
+      fructan_g: 1.826
       gos_g: 0.364
       excessFructose_g: 0.379
       lactose_g: 0.14
       sorbitol_g: 0.17
       mannitol_g: 0.015
-      total_g: 2.733
+      total_g: 2.893
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

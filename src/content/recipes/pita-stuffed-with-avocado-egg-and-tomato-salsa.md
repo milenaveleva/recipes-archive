@@ -155,7 +155,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 76
   nutriScore:
     grade: C
     points: 3
@@ -165,14 +165,14 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.004
   balance:
     score: 6
     band: moderate
     nrf: 33.1
     nr: 49
-    lim: 15.9
+    lim: 16
     penalties:
       satFat: 10.2
       freeSugar: 0.8
@@ -211,12 +211,11 @@ nutrition:
     potassium: 22
   processing:
     minimallyProcessedPct: 47.6
-    ultraProcessedPct: 51.6
+    ultraProcessedPct: 26.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat pitas"
-      - "cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
@@ -225,18 +224,18 @@ nutrition:
     load: 3.25
     estimatedShare: 0
     ratios:
-      oligos: 2.809
+      oligos: 3.025
       fructose: 3.25
       polyols: 0
       lactose: 0.653
     perServing:
-      fructan_g: 0.632
+      fructan_g: 0.676
       gos_g: 0.075
       excessFructose_g: 0.488
       lactose_g: 0.653
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.847
+      total_g: 1.891
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

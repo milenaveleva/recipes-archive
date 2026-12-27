@@ -127,23 +127,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 766
-    energyKj: 3207
-    protein_g: 22
+    energyKcal: 768
+    energyKj: 3215
+    protein_g: 22.3
     fat_g: 39.8
     satFat_g: 7.2
-    carbs_g: 83.2
+    carbs_g: 83.4
     fiber_g: 6.5
     sugar_g: 13
-    sodium_mg: 810
-    availableCarb_g: 76.7
+    sodium_mg: 928
+    availableCarb_g: 76.9
   glycemic:
-    gi: 45
-    gl: 34
-    giBand: low
+    gi: 61
+    gl: 46
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 20
   nutriScore:
     grade: C
     points: 6
@@ -151,30 +151,30 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.026
+    method: fii v11
+    aromaticAdjustment: -0.027
   dietaryAge:
     rating: 6
     band: moderate
-    cmlPer100kcal: 0.264
+    cmlPer100kcal: 0.266
     coverage: 0.94
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 4
     band: low
-    nrf: 13.9
-    nr: 24.9
-    lim: 11
+    nrf: 13.4
+    nr: 25.1
+    lim: 11.6
     penalties:
       satFat: 4.7
       freeSugar: 1.7
-      sodium: 4.6
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "creamy peanut butter"
-        pct: 47
+        pct: 46
       - name: "brown rice noodles"
         pct: 36
       - name: "extra virgin olive oil"
@@ -183,20 +183,20 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     niacin: 72
-    manganese: 55
+    manganese: 56
+    magnesium: 46
     vitE: 45
-    magnesium: 45
     copper: 31
     vitB6: 24
     phosphorus: 19
     pantothenicAcid: 16
+    zinc: 16
+    riboflavin: 15
     folate: 15
-    zinc: 15
-    riboflavin: 14
-    iron: 14
+    iron: 15
     potassium: 10
   processing:
-    minimallyProcessedPct: 97.8
+    minimallyProcessedPct: 97.6
     ultraProcessedPct: 0.7
     band: minimally-processed
     containsUltraProcessed: true
@@ -207,21 +207,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.111
-    estimatedShare: 0.058
+    load: 8.153
+    estimatedShare: 0.056
     ratios:
-      oligos: 8.111
+      oligos: 8.153
       fructose: 3.18
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.7
+      fructan_g: 1.713
       gos_g: 0.117
       excessFructose_g: 0.477
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.294
+      total_g: 2.307
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

@@ -53,16 +53,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 75
-    energyKj: 313
+    energyKcal: 76
+    energyKj: 317
     protein_g: 0.6
     fat_g: 4.9
     satFat_g: 0.6
-    carbs_g: 7.4
+    carbs_g: 7.6
     fiber_g: 0.5
     sugar_g: 2.6
     sodium_mg: 43
-    availableCarb_g: 6.9
+    availableCarb_g: 7.2
   glycemic:
     gi: 75
     gl: 5
@@ -71,37 +71,37 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 17
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v10
+    score: 0
+    band: neutral
+    method: fii v11
   balance:
     score: 3
     band: low
-    nrf: 3.4
+    nrf: 3.5
     nr: 16
-    lim: 12.7
+    lim: 12.5
     penalties:
       satFat: 4.1
-      freeSugar: 6.1
-      sodium: 2.5
+      freeSugar: 6
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 40
       - name: "corn flakes"
-        pct: 28
+        pct: 29
       - name: "toasted pecan halves"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 72.4
+    minimallyProcessedPct: 71.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -110,21 +110,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.061
+    load: 0.077
     estimatedShare: 0
     ratios:
-      oligos: 0.061
+      oligos: 0.077
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.015
+      fructan_g: 0.02
       gos_g: 0.003
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.018
+      total_g: 0.023
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

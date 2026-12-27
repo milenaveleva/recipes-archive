@@ -116,9 +116,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 7
     band: moderate
@@ -148,12 +148,11 @@ nutrition:
     niacin: 10
   processing:
     minimallyProcessedPct: 17.1
-    ultraProcessedPct: 82.9
+    ultraProcessedPct: 69.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "cold plant-based whipping cream"
-      - "plant-based sour cream"
       - "ladyfingers"
     method: NOVA (energy-weighted)
   fodmap:

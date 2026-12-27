@@ -124,11 +124,11 @@ nutrition:
     availableCarb_g: 46.4
   glycemic:
     gi: 75
-    gl: 34
+    gl: 33
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 83
   nutriScore:
     grade: B
     points: 2
@@ -136,10 +136,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.011
+    method: fii v11
+    aromaticAdjustment: -0.012
   balance:
     score: 7
     band: moderate
@@ -183,31 +183,29 @@ nutrition:
     vitE: 12
   processing:
     minimallyProcessedPct: 65.3
-    ultraProcessedPct: 34.7
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "trappista cheese"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.969
+    load: 6.774
     estimatedShare: 0
     ratios:
-      oligos: 5.969
+      oligos: 6.774
       fructose: 1.083
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.098
+      fructan_g: 1.259
       gos_g: 0.096
       excessFructose_g: 0.162
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.356
+      total_g: 1.517
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

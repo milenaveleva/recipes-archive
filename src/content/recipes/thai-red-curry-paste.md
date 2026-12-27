@@ -106,7 +106,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 5
+    measuredGiPct: 0
   nutriScore:
     grade: B
     points: 1
@@ -116,8 +116,8 @@ nutrition:
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 8
     band: high
@@ -129,6 +129,8 @@ nutrition:
       freeSugar: 0.8
       sodium: 20.3
     coverage: 0.85
+    underReported:
+      - vitE
     energySources:
       - name: "dried red chillies"
         pct: 48
@@ -160,21 +162,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.125
+    load: 16.194
     estimatedShare: 0.002
     ratios:
-      oligos: 16.125
+      oligos: 16.194
       fructose: 0.521
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.207
+      fructan_g: 3.221
       gos_g: 0.018
       excessFructose_g: 0.078
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.303
+      total_g: 3.317
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

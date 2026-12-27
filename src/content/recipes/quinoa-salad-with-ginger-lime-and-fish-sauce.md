@@ -152,8 +152,8 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.012
+    method: fii v11
+    aromaticAdjustment: -0.013
   balance:
     score: 8
     band: high
@@ -203,24 +203,24 @@ nutrition:
       - "low-FODMAP low-sodium vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.359
-    estimatedShare: 0.258
+    load: 1.505
+    estimatedShare: 0.238
     ratios:
-      oligos: 1.359
+      oligos: 1.505
       fructose: 0.555
-      polyols: 0
+      polyols: 0.011
       lactose: 0
     perServing:
-      fructan_g: 0.099
+      fructan_g: 0.128
       gos_g: 0.248
       excessFructose_g: 0.083
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 0.43
+      mannitol_g: 0.002
+      total_g: 0.461
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

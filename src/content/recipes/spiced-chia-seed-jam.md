@@ -90,8 +90,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 54
-    energyKj: 228
+    energyKcal: 53
+    energyKj: 223
     protein_g: 1.1
     fat_g: 1.4
     satFat_g: 0.1
@@ -116,26 +116,26 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 37.5
-    nr: 49.6
-    lim: 12.1
+    nrf: 38.2
+    nr: 50.6
+    lim: 12.4
     penalties:
       satFat: 1.2
-      freeSugar: 10.9
+      freeSugar: 11.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "frozen blueberries"
-        pct: 44
+        pct: 43
       - name: "chia seeds"
-        pct: 30
+        pct: 31
       - name: "honey"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

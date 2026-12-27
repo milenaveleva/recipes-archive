@@ -131,15 +131,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 201
-    energyKj: 840
+    energyKj: 843
     protein_g: 3.8
-    fat_g: 10.1
+    fat_g: 10.2
     satFat_g: 1.5
-    carbs_g: 25.7
+    carbs_g: 25.8
     fiber_g: 5.2
-    sugar_g: 11.9
-    sodium_mg: 559
-    availableCarb_g: 20.6
+    sugar_g: 12
+    sodium_mg: 591
+    availableCarb_g: 20.7
   glycemic:
     gi: 42
     gl: 8
@@ -154,20 +154,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.021
+    method: fii v11
+    aromaticAdjustment: -0.022
   balance:
     score: 9
     band: high
-    nrf: 147
-    nr: 163.3
-    lim: 16.3
+    nrf: 146.1
+    nr: 163
+    lim: 16.9
     penalties:
       satFat: 3.8
-      freeSugar: 0.3
-      sodium: 12.1
+      freeSugar: 0.4
+      sodium: 12.8
     coverage: 1
     energySources:
       - name: "pumpkin"
@@ -189,16 +189,16 @@ nutrition:
     riboflavin: 22
     niacin: 19
     pantothenicAcid: 18
+    vitB6: 18
     thiamin: 17
-    vitB6: 17
     iron: 14
     folate: 11
     magnesium: 11
     phosphorus: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 95.9
-    ultraProcessedPct: 4.1
+    minimallyProcessedPct: 95.6
+    ultraProcessedPct: 4.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -211,18 +211,18 @@ nutrition:
     load: 2.242
     estimatedShare: 0
     ratios:
-      oligos: 0.758
+      oligos: 1.481
       fructose: 2.241
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.127
+      fructan_g: 0.271
       gos_g: 0.025
       excessFructose_g: 0.336
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.488
+      total_g: 0.633
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

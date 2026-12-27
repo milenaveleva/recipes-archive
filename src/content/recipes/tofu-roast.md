@@ -166,76 +166,76 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 537
-    energyKj: 2246
-    protein_g: 28.6
-    fat_g: 15.2
+    energyKcal: 540
+    energyKj: 2259
+    protein_g: 28.7
+    fat_g: 15.3
     satFat_g: 2.4
-    carbs_g: 75.6
+    carbs_g: 76.3
     fiber_g: 8.8
     sugar_g: 12.6
-    sodium_mg: 672
-    availableCarb_g: 66.8
+    sodium_mg: 716
+    availableCarb_g: 67.5
   glycemic:
     gi: 72
-    gl: 47
+    gl: 48
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 74
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.029
+    method: fii v11
+    aromaticAdjustment: -0.03
   balance:
     score: 6
     band: moderate
-    nrf: 39.5
-    nr: 50.2
-    lim: 10.7
+    nrf: 39
+    nr: 50
+    lim: 11
     penalties:
       satFat: 2.2
       freeSugar: 3.1
-      sodium: 5.4
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
         pct: 29
       - name: "russet potatoes"
-        pct: 25
+        pct: 24
       - name: "whole-wheat breadcrumbs"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 115
+    manganese: 116
     copper: 79
     calcium: 62
-    niacin: 58
-    thiamin: 57
-    selenium: 55
+    niacin: 59
+    thiamin: 58
+    selenium: 56
     vitB6: 51
-    magnesium: 35
+    magnesium: 36
     phosphorus: 35
-    iron: 33
-    zinc: 29
+    iron: 34
+    zinc: 30
     potassium: 26
+    folate: 22
     riboflavin: 21
-    folate: 21
     pantothenicAcid: 19
     vitC: 12
     vitE: 12
     vitK: 12
   processing:
-    minimallyProcessedPct: 47
-    ultraProcessedPct: 18.8
+    minimallyProcessedPct: 46.9
+    ultraProcessedPct: 18.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -246,21 +246,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.382
-    estimatedShare: 0.102
+    load: 8.743
+    estimatedShare: 0.097
     ratios:
-      oligos: 8.382
+      oligos: 8.743
       fructose: 2.938
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.558
+      fructan_g: 1.632
       gos_g: 0.269
       excessFructose_g: 0.441
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.268
+      total_g: 2.342
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

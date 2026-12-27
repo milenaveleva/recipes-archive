@@ -121,16 +121,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 213
-    energyKj: 892
-    protein_g: 10.2
+    energyKcal: 214
+    energyKj: 894
+    protein_g: 10.3
     fat_g: 10.5
     satFat_g: 1.6
     carbs_g: 23
     fiber_g: 5.7
     sugar_g: 4.7
-    sodium_mg: 415
-    availableCarb_g: 15
+    sodium_mg: 437
+    availableCarb_g: 15.1
   glycemic:
     gi: 38
     gl: 6
@@ -147,17 +147,17 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 7
     band: moderate
-    nrf: 53.8
+    nrf: 53.5
     nr: 66.1
-    lim: 12.3
+    lim: 12.7
     penalties:
       satFat: 3.8
       freeSugar: 0
-      sodium: 8.5
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -172,8 +172,8 @@ nutrition:
     copper: 76
     vitK: 47
     pantothenicAcid: 45
+    manganese: 35
     niacin: 34
-    manganese: 34
     riboflavin: 25
     calcium: 22
     phosphorus: 21
@@ -188,7 +188,7 @@ nutrition:
     iron: 13
     vitC: 10
   processing:
-    minimallyProcessedPct: 71.4
+    minimallyProcessedPct: 71.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -200,18 +200,18 @@ nutrition:
     load: 14.858
     estimatedShare: 0.147
     ratios:
-      oligos: 0.525
+      oligos: 0.711
       fructose: 3.133
       polyols: 14.858
       lactose: 0
     perServing:
-      fructan_g: 0.018
+      fructan_g: 0.057
       gos_g: 0.109
       excessFructose_g: 0.47
       lactose_g: 0
       sorbitol_g: 0.106
       mannitol_g: 2.972
-      total_g: 3.674
+      total_g: 3.713
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

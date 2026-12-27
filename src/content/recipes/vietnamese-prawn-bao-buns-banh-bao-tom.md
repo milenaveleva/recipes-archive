@@ -225,7 +225,7 @@ nutrition:
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: 0
@@ -235,8 +235,8 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.016
+    method: fii v11
+    aromaticAdjustment: -0.017
   balance:
     score: 6
     band: moderate
@@ -286,24 +286,24 @@ nutrition:
       - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.292
-    estimatedShare: 0.049
+    load: 6.643
+    estimatedShare: 0.045
     ratios:
-      oligos: 6.292
+      oligos: 6.643
       fructose: 2.623
       polyols: 0.017
       lactose: 0.45
     perServing:
-      fructan_g: 1.371
+      fructan_g: 1.463
       gos_g: 0.221
       excessFructose_g: 0.393
       lactose_g: 0.45
       sorbitol_g: 0.003
-      mannitol_g: 0
-      total_g: 2.439
+      mannitol_g: 0.001
+      total_g: 2.533
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

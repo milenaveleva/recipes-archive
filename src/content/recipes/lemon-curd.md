@@ -71,8 +71,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 949
+    energyKcal: 226
+    energyKj: 946
     protein_g: 2
     fat_g: 12.9
     satFat_g: 2.3
@@ -95,24 +95,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 1
     band: low
     cmlPer100kcal: 0.01
-    coverage: 0.91
+    coverage: 0.93
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 1
     band: poor
-    nrf: -12.4
-    nr: 14.9
-    lim: 27.4
+    nrf: -12.5
+    nr: 15
+    lim: 27.5
     penalties:
       satFat: 5.1
-      freeSugar: 22
+      freeSugar: 22.1
       sodium: 0.3
     coverage: 1
     energySources:

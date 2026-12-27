@@ -98,7 +98,7 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 6
@@ -151,24 +151,24 @@ nutrition:
       - "plant-based crème fraîche"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.048
-    estimatedShare: 0.304
+    load: 10.692
+    estimatedShare: 0.201
     ratios:
-      oligos: 6.048
+      oligos: 10.692
       fructose: 2.873
       polyols: 0.333
       lactose: 0
     perServing:
-      fructan_g: 0.559
+      fructan_g: 1.488
       gos_g: 1.251
       excessFructose_g: 0.431
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.067
-      total_g: 2.308
+      total_g: 3.237
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

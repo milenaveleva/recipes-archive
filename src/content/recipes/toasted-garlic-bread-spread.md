@@ -118,10 +118,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 5
     band: moderate
@@ -155,12 +155,11 @@ nutrition:
     vitB6: 10
   processing:
     minimallyProcessedPct: 48.4
-    ultraProcessedPct: 51.6
+    ultraProcessedPct: 48.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "stale whole-wheat bread"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

@@ -130,7 +130,7 @@ nutrition:
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 66
   nutriScore:
     grade: C
     points: 4
@@ -138,10 +138,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.026
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v11
+    aromaticAdjustment: -0.027
   balance:
     score: 5
     band: moderate
@@ -185,24 +185,24 @@ nutrition:
       - "whole-wheat croutons"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.221
-    estimatedShare: 0.053
+    load: 6.678
+    estimatedShare: 0.06
     ratios:
-      oligos: 6.221
+      oligos: 6.678
       fructose: 1.014
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.208
+      fructan_g: 1.3
       gos_g: 0.061
       excessFructose_g: 0.152
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.422
+      total_g: 1.513
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -117,7 +117,7 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 6
@@ -160,13 +160,11 @@ nutrition:
     folate: 13
   processing:
     minimallyProcessedPct: 10.3
-    ultraProcessedPct: 72.1
+    ultraProcessedPct: 45.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "slices whole-wheat bread"
-      - "Edam cheese"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
@@ -175,18 +173,18 @@ nutrition:
     load: 5.674
     estimatedShare: 0
     ratios:
-      oligos: 2.689
+      oligos: 2.788
       fructose: 5.51
       polyols: 0.164
       lactose: 0.083
     perServing:
-      fructan_g: 0.5
+      fructan_g: 0.519
       gos_g: 0.229
       excessFructose_g: 0.826
       lactose_g: 0.083
       sorbitol_g: 0.033
       mannitol_g: 0
-      total_g: 1.672
+      total_g: 1.692
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

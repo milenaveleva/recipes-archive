@@ -247,14 +247,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 438
-    energyKj: 1831
+    energyKj: 1833
     protein_g: 26
     fat_g: 20.5
     satFat_g: 3.4
-    carbs_g: 40.3
+    carbs_g: 40.4
     fiber_g: 6.7
     sugar_g: 13.7
-    sodium_mg: 947
+    sodium_mg: 968
     availableCarb_g: 33.7
   glycemic:
     gi: 62
@@ -262,7 +262,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 85
   nutriScore:
     grade: C
     points: 3
@@ -272,18 +272,18 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 6
     band: moderate
-    nrf: 47.1
+    nrf: 46.9
     nr: 63.4
-    lim: 16.3
+    lim: 16.5
     penalties:
       satFat: 3.9
       freeSugar: 3
-      sodium: 9.4
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "firm tofu"
@@ -295,7 +295,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 64
+    manganese: 65
     selenium: 63
     calcium: 60
     copper: 60
@@ -324,24 +324,24 @@ nutrition:
       - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.808
-    estimatedShare: 0.443
+    load: 1.909
+    estimatedShare: 0.421
     ratios:
-      oligos: 1.808
+      oligos: 1.909
       fructose: 1.267
-      polyols: 0
+      polyols: 0.007
       lactose: 1.6
     perServing:
-      fructan_g: 0.305
+      fructan_g: 0.326
       gos_g: 0.2
       excessFructose_g: 0.19
       lactose_g: 1.6
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 2.295
+      mannitol_g: 0.001
+      total_g: 2.318
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

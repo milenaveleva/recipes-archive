@@ -115,8 +115,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 518
-    energyKj: 2169
+    energyKcal: 517
+    energyKj: 2163
     protein_g: 22.9
     fat_g: 28.1
     satFat_g: 11.3
@@ -139,14 +139,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
-    nrf: 33.3
-    nr: 48.1
+    nrf: 33.4
+    nr: 48.2
     lim: 14.8
     penalties:
       satFat: 10.9
@@ -155,7 +155,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 33
+        pct: 32
       - name: "trappista cheese"
         pct: 28
       - name: "extra virgin olive oil"
@@ -185,13 +185,11 @@ nutrition:
     folate: 18
     vitA: 17
   processing:
-    minimallyProcessedPct: 62.4
-    ultraProcessedPct: 37.6
-    band: highly-processed
+    minimallyProcessedPct: 62.3
+    ultraProcessedPct: 5.3
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "plant-based sour cream"
-      - "trappista cheese"
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:

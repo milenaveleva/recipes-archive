@@ -141,19 +141,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 643
-    energyKj: 2690
-    protein_g: 38.7
-    fat_g: 20.1
+    energyKcal: 647
+    energyKj: 2706
+    protein_g: 39.2
+    fat_g: 20.2
     satFat_g: 3
-    carbs_g: 80.8
+    carbs_g: 81.2
     fiber_g: 10.7
-    sugar_g: 11.4
-    sodium_mg: 1607
-    availableCarb_g: 70.1
+    sugar_g: 11.5
+    sodium_mg: 1826
+    availableCarb_g: 70.4
   glycemic:
     gi: 52
-    gl: 37
+    gl: 36
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -167,24 +167,24 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.006
   dietaryAge:
     rating: 8
     band: high
-    cmlPer100kcal: 0.56
-    coverage: 0.56
+    cmlPer100kcal: 0.561
+    coverage: 0.57
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 43.9
-    nr: 58.3
-    lim: 14.5
+    nrf: 42.7
+    nr: 58.6
+    lim: 15.8
     penalties:
       satFat: 2.3
-      freeSugar: 1.3
-      sodium: 10.9
+      freeSugar: 1.2
+      sodium: 12.3
     coverage: 1
     energySources:
       - name: "soba noodles"
@@ -196,50 +196,50 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 145
+    manganese: 147
     copper: 88
     vitA: 71
-    niacin: 64
+    niacin: 65
     calcium: 61
+    folate: 49
+    magnesium: 49
     thiamin: 48
-    folate: 48
-    magnesium: 48
-    phosphorus: 43
-    riboflavin: 40
+    phosphorus: 44
+    riboflavin: 41
     zinc: 40
-    iron: 35
+    iron: 36
     selenium: 34
-    pantothenicAcid: 29
-    vitB6: 29
+    pantothenicAcid: 30
+    vitB6: 30
     vitK: 27
     potassium: 21
-    vitE: 13
+    vitE: 14
     vitC: 11
   processing:
-    minimallyProcessedPct: 30.6
+    minimallyProcessedPct: 30.4
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.044
-    estimatedShare: 0.32
+    load: 2.573
+    estimatedShare: 0.259
     ratios:
-      oligos: 2.044
+      oligos: 2.573
       fructose: 1.007
-      polyols: 0.201
+      polyols: 0.208
       lactose: 0
     perServing:
-      fructan_g: 0.16
+      fructan_g: 0.298
       gos_g: 0.433
       excessFructose_g: 0.151
       lactose_g: 0
       sorbitol_g: 0.016
-      mannitol_g: 0.04
-      total_g: 0.8
+      mannitol_g: 0.042
+      total_g: 0.94
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

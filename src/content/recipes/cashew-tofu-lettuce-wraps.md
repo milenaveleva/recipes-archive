@@ -133,23 +133,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 638
-    energyKj: 2669
-    protein_g: 37
+    energyKcal: 641
+    energyKj: 2680
+    protein_g: 37.3
     fat_g: 38.3
     satFat_g: 5.9
-    carbs_g: 40.9
-    fiber_g: 9.6
+    carbs_g: 41.2
+    fiber_g: 9.7
     sugar_g: 15.8
-    sodium_mg: 934
-    availableCarb_g: 31.2
+    sodium_mg: 1053
+    availableCarb_g: 31.5
   glycemic:
     gi: 38
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 45
   nutriScore:
     grade: B
     points: 1
@@ -157,10 +157,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.017
+    method: fii v11
+    aromaticAdjustment: -0.018
   dietaryAge:
     rating: 7
     band: high
@@ -170,17 +170,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.9
-    nr: 57.2
-    lim: 12.4
+    nrf: 44.2
+    nr: 57.3
+    lim: 13.1
     penalties:
       satFat: 4.6
       freeSugar: 1.4
-      sodium: 6.4
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 43
+        pct: 42
       - name: "extra-firm tofu"
         pct: 32
       - name: "canola oil"
@@ -190,25 +190,25 @@ nutrition:
   micronutrients:
     copper: 189
     vitK: 153
-    manganese: 131
-    calcium: 78
-    magnesium: 62
+    manganese: 132
+    calcium: 79
+    magnesium: 63
     selenium: 62
+    zinc: 52
     niacin: 51
-    zinc: 51
     iron: 50
-    phosphorus: 47
+    phosphorus: 48
     thiamin: 44
     folate: 39
-    vitB6: 29
+    vitB6: 30
     riboflavin: 27
     potassium: 26
     pantothenicAcid: 19
     vitC: 17
-    vitE: 13
+    vitE: 14
     vitA: 10
   processing:
-    minimallyProcessedPct: 62.2
+    minimallyProcessedPct: 62
     ultraProcessedPct: 3.9
     band: minimally-processed
     containsUltraProcessed: true
@@ -220,21 +220,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.576
-    estimatedShare: 0.587
+    load: 13.286
+    estimatedShare: 0.56
     ratios:
-      oligos: 12.576
+      oligos: 13.286
       fructose: 2.557
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.36
-      gos_g: 1.805
+      fructan_g: 1.504
+      gos_g: 1.808
       excessFructose_g: 0.384
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.549
+      total_g: 3.696
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

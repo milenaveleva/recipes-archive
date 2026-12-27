@@ -168,8 +168,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 624
-    energyKj: 2610
+    energyKcal: 622
+    energyKj: 2604
     protein_g: 27.1
     fat_g: 24.7
     satFat_g: 8
@@ -184,7 +184,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 2
@@ -192,15 +192,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   balance:
     score: 6
     band: moderate
-    nrf: 41.1
-    nr: 56.1
+    nrf: 41.2
+    nr: 56.2
     lim: 15
     penalties:
       satFat: 6.4
@@ -209,7 +209,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 40
+        pct: 41
       - name: "sheep's curd cheese"
         pct: 16
       - name: "sunflower oil"
@@ -239,32 +239,30 @@ nutrition:
     calcium: 20
     choline: 19
   processing:
-    minimallyProcessedPct: 80.7
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 80.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.578
-    estimatedShare: 0.01
+    load: 17.623
+    estimatedShare: 0.011
     ratios:
-      oligos: 16.578
+      oligos: 17.623
       fructose: 3.888
       polyols: 0.017
       lactose: 0.079
     perServing:
-      fructan_g: 3.017
+      fructan_g: 3.247
       gos_g: 0.695
       excessFructose_g: 0.583
       lactose_g: 0.079
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 4.377
+      total_g: 4.607
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

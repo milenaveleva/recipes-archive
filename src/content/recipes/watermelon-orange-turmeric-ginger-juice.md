@@ -82,10 +82,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 7
     band: moderate
@@ -97,6 +97,8 @@ nutrition:
       freeSugar: 36.8
       sodium: 0.1
     coverage: 0.45
+    underReported:
+      - vitE
     energySources:
       - name: "watermelon"
         pct: 51

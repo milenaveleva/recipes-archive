@@ -123,16 +123,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 216
-    energyKj: 905
-    protein_g: 15.8
+    energyKcal: 217
+    energyKj: 910
+    protein_g: 16
     fat_g: 11.6
     satFat_g: 2.6
-    carbs_g: 16.1
+    carbs_g: 16.2
     fiber_g: 7.9
     sugar_g: 7
-    sodium_mg: 484
-    availableCarb_g: 8.1
+    sodium_mg: 549
+    availableCarb_g: 8.2
   glycemic:
     gi: 39
     gl: 3
@@ -147,48 +147,49 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 7
     band: moderate
-    nrf: 60.1
-    nr: 76.7
-    lim: 16.7
+    nrf: 58.9
+    nr: 76.8
+    lim: 17.9
     penalties:
       satFat: 6
       freeSugar: 0.9
-      sodium: 9.7
+      sodium: 11
     coverage: 0.91
     energySources:
       - name: "super-firm tofu"
-        pct: 42
-      - name: "shiitake mushrooms"
-        pct: 10
+        pct: 41
       - name: "chili crisp"
         pct: 10
+      - name: "olive oil"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 50
+    manganese: 51
     pantothenicAcid: 49
     vitK: 47
     copper: 47
     niacin: 45
     selenium: 37
     vitB6: 28
-    riboflavin: 26
+    riboflavin: 27
     calcium: 25
     vitC: 24
+    phosphorus: 23
     zinc: 23
-    phosphorus: 22
     iron: 18
     magnesium: 18
     potassium: 14
+    folate: 10
   processing:
-    minimallyProcessedPct: 32.5
+    minimallyProcessedPct: 32.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -197,21 +198,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.907
-    estimatedShare: 0.271
+    load: 8.488
+    estimatedShare: 0.278
     ratios:
-      oligos: 7.907
+      oligos: 8.488
       fructose: 0.06
       polyols: 1.46
       lactose: 0
     perServing:
-      fructan_g: 1.371
+      fructan_g: 1.49
       gos_g: 0.254
       excessFructose_g: 0.009
       lactose_g: 0
       sorbitol_g: 0.108
       mannitol_g: 0.292
-      total_g: 2.034
+      total_g: 2.153
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

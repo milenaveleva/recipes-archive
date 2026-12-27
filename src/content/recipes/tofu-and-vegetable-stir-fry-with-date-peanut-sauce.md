@@ -163,14 +163,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 554
-    energyKj: 2318
+    energyKj: 2319
     protein_g: 30.3
     fat_g: 30.3
     satFat_g: 5.4
-    carbs_g: 44.7
+    carbs_g: 44.8
     fiber_g: 10.1
     sugar_g: 26.7
-    sodium_mg: 182
+    sodium_mg: 196
     availableCarb_g: 33.8
   glycemic:
     gi: 37
@@ -188,18 +188,18 @@ nutrition:
   inflammation:
     score: -1.2
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 8
     band: high
-    nrf: 86.5
+    nrf: 86.4
     nr: 92.9
-    lim: 6.3
+    lim: 6.4
     penalties:
       satFat: 4.9
       freeSugar: 0.1
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -226,12 +226,12 @@ nutrition:
     thiamin: 31
     riboflavin: 31
     zinc: 30
-    folate: 28
+    folate: 29
     iron: 28
     potassium: 26
     pantothenicAcid: 24
   processing:
-    minimallyProcessedPct: 68.1
+    minimallyProcessedPct: 68
     ultraProcessedPct: 0.1
     band: minimally-processed
     containsUltraProcessed: true
@@ -242,21 +242,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.323
-    estimatedShare: 0.189
+    load: 5.615
+    estimatedShare: 0.18
     ratios:
-      oligos: 5.323
+      oligos: 5.615
       fructose: 0.134
       polyols: 0.739
       lactose: 0
     perServing:
-      fructan_g: 0.972
+      fructan_g: 1.03
       gos_g: 0.251
       excessFructose_g: 0.02
       lactose_g: 0
       sorbitol_g: 0.148
       mannitol_g: 0
-      total_g: 1.391
+      total_g: 1.449
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -105,13 +105,13 @@ nutrition:
   perServing:
     energyKcal: 296
     energyKj: 1239
-    protein_g: 10.8
+    protein_g: 10.9
     fat_g: 12.3
     satFat_g: 1.7
     carbs_g: 39.4
     fiber_g: 7.7
     sugar_g: 2.8
-    sodium_mg: 94
+    sodium_mg: 105
     availableCarb_g: 31.7
   glycemic:
     gi: 55
@@ -129,18 +129,18 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.012
+    method: fii v11
+    aromaticAdjustment: -0.013
   balance:
     score: 7
     band: moderate
-    nrf: 55.3
-    nr: 59.4
-    lim: 4.2
+    nrf: 55.2
+    nr: 59.5
+    lim: 4.3
     penalties:
       satFat: 2.8
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "rolled oats"
@@ -175,21 +175,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.281
-    estimatedShare: 0.136
+    load: 3.331
+    estimatedShare: 0.135
     ratios:
-      oligos: 3.281
+      oligos: 3.331
       fructose: 0.01
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.645
+      fructan_g: 0.656
       gos_g: 0.179
       excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.825
+      total_g: 0.836
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

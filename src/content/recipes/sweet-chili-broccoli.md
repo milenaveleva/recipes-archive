@@ -137,8 +137,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 297
-    energyKj: 1244
+    energyKcal: 295
+    energyKj: 1236
     protein_g: 8.8
     fat_g: 1.3
     satFat_g: 0.3
@@ -153,7 +153,7 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: -2
@@ -163,22 +163,22 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.031
+    method: fii v11
+    aromaticAdjustment: -0.033
   balance:
     score: 8
     band: high
-    nrf: 110.8
-    nr: 139.8
-    lim: 29
+    nrf: 111.5
+    nr: 140.7
+    lim: 29.2
     penalties:
       satFat: 0.6
-      freeSugar: 26.9
+      freeSugar: 27.1
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 47
+        pct: 48
       - name: "broccoli"
         pct: 28
       - name: "orange juice"
@@ -219,18 +219,18 @@ nutrition:
     load: 22.671
     estimatedShare: 0
     ratios:
-      oligos: 6.439
+      oligos: 6.865
       fructose: 19.933
       polyols: 2.739
       lactose: 0.525
     perServing:
-      fructan_g: 1.024
+      fructan_g: 1.109
       gos_g: 0.267
       excessFructose_g: 2.99
       lactose_g: 0.525
       sorbitol_g: 0.548
       mannitol_g: 0
-      total_g: 5.354
+      total_g: 5.439
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

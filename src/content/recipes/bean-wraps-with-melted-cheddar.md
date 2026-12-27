@@ -151,7 +151,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 71
   nutriScore:
     grade: B
     points: 1
@@ -161,8 +161,8 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.011
+    method: fii v11
+    aromaticAdjustment: -0.012
   balance:
     score: 6
     band: moderate
@@ -205,34 +205,32 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 26.8
-    ultraProcessedPct: 55.6
+    ultraProcessedPct: 29.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat tortillas"
-      - "cheddar"
-      - "plant-based sour cream"
       - "Mexican salsa"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.16
-    estimatedShare: 0.044
+    load: 8.721
+    estimatedShare: 0.043
     ratios:
-      oligos: 8.16
+      oligos: 8.721
       fructose: 1.283
       polyols: 0
       lactose: 0.113
     perServing:
-      fructan_g: 1.417
+      fructan_g: 1.529
       gos_g: 0.54
       excessFructose_g: 0.193
       lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.262
+      total_g: 2.374
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

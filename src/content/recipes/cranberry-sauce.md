@@ -63,8 +63,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 94
-    energyKj: 395
+    energyKcal: 93
+    energyKj: 391
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
@@ -89,23 +89,23 @@ nutrition:
   inflammation:
     score: 0.6
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
-    nrf: -26.8
-    nr: 15.6
-    lim: 42.4
+    nrf: -27.1
+    nr: 15.8
+    lim: 42.8
     penalties:
       satFat: 0
-      freeSugar: 42.3
+      freeSugar: 42.8
       sodium: 0
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 85
+        pct: 86
       - name: "cranberries"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

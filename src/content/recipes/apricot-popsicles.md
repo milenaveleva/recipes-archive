@@ -50,7 +50,7 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -62,6 +62,8 @@ nutrition:
       freeSugar: 40.1
       sodium: 0.1
     coverage: 0
+    underReported:
+      - vitE
     energySources:
       - name: "fresh apricots"
         pct: 100
@@ -77,21 +79,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.195
-    estimatedShare: 0.709
+    load: 0.126
+    estimatedShare: 0
     ratios:
-      oligos: 0.195
+      oligos: 0.126
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.028
+      fructan_g: 0.014
       gos_g: 0.011
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.039
+      total_g: 0.025
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

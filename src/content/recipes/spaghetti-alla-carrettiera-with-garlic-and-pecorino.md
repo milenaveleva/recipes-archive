@@ -102,10 +102,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.029
+    method: fii v11
+    aromaticAdjustment: -0.03
   dietaryAge:
     rating: 4
     band: moderate
@@ -160,10 +160,10 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.276
+    load: 5.278
     estimatedShare: 0.441
     ratios:
-      oligos: 5.276
+      oligos: 5.278
       fructose: 0.37
       polyols: 0.005
       lactose: 0

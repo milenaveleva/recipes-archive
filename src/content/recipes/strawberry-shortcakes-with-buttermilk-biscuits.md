@@ -149,8 +149,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 363
-    energyKj: 1519
+    energyKcal: 362
+    energyKj: 1515
     protein_g: 4.8
     fat_g: 18.9
     satFat_g: 2.8
@@ -173,15 +173,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
     nrf: 22.4
-    nr: 37.3
-    lim: 14.9
+    nr: 37.4
+    lim: 15
     penalties:
       satFat: 3.8
       freeSugar: 8.2
@@ -209,8 +209,8 @@ nutrition:
     pantothenicAcid: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 78.8
-    ultraProcessedPct: 19.3
+    minimallyProcessedPct: 78.7
+    ultraProcessedPct: 19.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

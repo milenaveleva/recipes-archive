@@ -160,7 +160,7 @@ nutrition:
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 88
   nutriScore:
     grade: C
     points: 6
@@ -168,10 +168,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   dietaryAge:
     rating: 6
     band: moderate
@@ -222,32 +222,31 @@ nutrition:
     magnesium: 16
   processing:
     minimallyProcessedPct: 74.4
-    ultraProcessedPct: 20.7
-    band: highly-processed
+    ultraProcessedPct: 1.7
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "cheddar cheese"
       - "sriracha sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.457
-    estimatedShare: 0.083
+    load: 6.823
+    estimatedShare: 0.075
     ratios:
-      oligos: 6.457
+      oligos: 6.823
       fructose: 1.389
       polyols: 2.875
       lactose: 0.043
     perServing:
-      fructan_g: 1.224
+      fructan_g: 1.298
       gos_g: 0.067
       excessFructose_g: 0.208
       lactose_g: 0.043
       sorbitol_g: 0
       mannitol_g: 0.575
-      total_g: 2.118
+      total_g: 2.191
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

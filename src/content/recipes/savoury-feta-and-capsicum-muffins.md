@@ -157,7 +157,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 55
   nutriScore:
     grade: C
     points: 7
@@ -167,7 +167,7 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -205,33 +205,32 @@ nutrition:
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 69.5
-    ultraProcessedPct: 14.9
+    ultraProcessedPct: 10.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "xanthan gum"
       - "plant-based cooking cream"
-      - "cheddar"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.174
-    estimatedShare: 0.034
+    load: 1.53
+    estimatedShare: 0.027
     ratios:
-      oligos: 1.174
+      oligos: 1.53
       fructose: 0.025
       polyols: 0
       lactose: 0.007
     perServing:
-      fructan_g: 0.089
+      fructan_g: 0.165
       gos_g: 0.227
       excessFructose_g: 0.004
       lactose_g: 0.007
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.327
+      total_g: 0.403
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

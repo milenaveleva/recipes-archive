@@ -162,7 +162,7 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
@@ -203,33 +203,31 @@ nutrition:
     vitB6: 10
   processing:
     minimallyProcessedPct: 33.1
-    ultraProcessedPct: 52.3
-    band: highly-processed
+    ultraProcessedPct: 12.3
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "cheddar"
-      - "gouda"
       - "plain cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.524
-    estimatedShare: 0.7
+    load: 2.545
+    estimatedShare: 0.695
     ratios:
-      oligos: 2.524
+      oligos: 2.545
       fructose: 0
       polyols: 0.005
       lactose: 1.662
     perServing:
-      fructan_g: 0.657
+      fructan_g: 0.663
       gos_g: 0.099
       excessFructose_g: 0
       lactose_g: 1.662
       sorbitol_g: 0
       mannitol_g: 0.001
-      total_g: 2.419
+      total_g: 2.425
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

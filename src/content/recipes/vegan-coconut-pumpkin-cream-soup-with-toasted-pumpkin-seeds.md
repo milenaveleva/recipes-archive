@@ -143,11 +143,11 @@ nutrition:
     availableCarb_g: 38.7
   glycemic:
     gi: 56
-    gl: 21
+    gl: 20
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: C
     points: 3
@@ -157,7 +157,7 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.015
   balance:
     score: 7
@@ -206,24 +206,24 @@ nutrition:
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.707
-    estimatedShare: 0.147
+    load: 6.791
+    estimatedShare: 0.133
     ratios:
-      oligos: 5.707
+      oligos: 6.791
       fructose: 1.951
       polyols: 5.436
       lactose: 0
     perServing:
-      fructan_g: 0.971
+      fructan_g: 1.188
       gos_g: 0.299
       excessFructose_g: 0.293
       lactose_g: 0
       sorbitol_g: 0.083
       mannitol_g: 1.087
-      total_g: 2.733
+      total_g: 2.95
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

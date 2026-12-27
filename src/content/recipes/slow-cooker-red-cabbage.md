@@ -95,7 +95,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 149
-    energyKj: 624
+    energyKj: 623
     protein_g: 2.2
     fat_g: 2.9
     satFat_g: 0.5
@@ -120,12 +120,12 @@ nutrition:
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 7
     band: moderate
-    nrf: 55.5
-    nr: 75.2
+    nrf: 55.6
+    nr: 75.4
     lim: 19.7
     penalties:
       satFat: 1.6
@@ -136,7 +136,7 @@ nutrition:
       - name: "honey"
         pct: 28
       - name: "red cabbage"
-        pct: 25
+        pct: 24
       - name: "Granny Smith apples"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -159,18 +159,18 @@ nutrition:
     load: 27.008
     estimatedShare: 0
     ratios:
-      oligos: 3.041
+      oligos: 3.474
       fructose: 25.203
       polyols: 1.805
       lactose: 0
     perServing:
-      fructan_g: 0.539
+      fructan_g: 0.625
       gos_g: 0.07
       excessFructose_g: 3.781
       lactose_g: 0
       sorbitol_g: 0.361
       mannitol_g: 0
-      total_g: 4.75
+      total_g: 4.836
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

@@ -144,44 +144,44 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 814
-    energyKj: 3405
+    energyKcal: 816
+    energyKj: 3413
     protein_g: 30.4
     fat_g: 37.3
     satFat_g: 5.2
-    carbs_g: 92.8
+    carbs_g: 93.3
     fiber_g: 7.5
     sugar_g: 13.3
     sodium_mg: 1116
-    availableCarb_g: 85.3
+    availableCarb_g: 85.8
   glycemic:
     gi: 73
-    gl: 61
+    gl: 62
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 5
     band: moderate
-    nrf: 22.5
+    nrf: 22.4
     nr: 34.2
-    lim: 11.8
+    lim: 11.7
     penalties:
       satFat: 3.2
       freeSugar: 2.6
-      sodium: 6
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -212,7 +212,7 @@ nutrition:
     potassium: 15
     folate: 14
   processing:
-    minimallyProcessedPct: 71.6
+    minimallyProcessedPct: 71.7
     ultraProcessedPct: 5.1
     band: minimally-processed
     containsUltraProcessed: true
@@ -223,21 +223,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.76
-    estimatedShare: 0.239
+    load: 8.063
+    estimatedShare: 0.23
     ratios:
-      oligos: 7.76
+      oligos: 8.063
       fructose: 2.655
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.242
+      fructan_g: 1.304
       gos_g: 0.446
       excessFructose_g: 0.398
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.086
+      total_g: 2.148
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

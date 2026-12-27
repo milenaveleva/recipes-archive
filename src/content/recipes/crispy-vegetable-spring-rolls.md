@@ -184,48 +184,48 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2393
-    protein_g: 3.5
+    energyKcal: 583
+    energyKj: 2441
+    protein_g: 3.6
     fat_g: 22.9
-    satFat_g: 2.8
-    carbs_g: 89.8
+    satFat_g: 2.9
+    carbs_g: 92.5
     fiber_g: 5.2
     sugar_g: 27.6
-    sodium_mg: 1519
-    availableCarb_g: 84.5
+    sodium_mg: 1554
+    availableCarb_g: 87.3
   glycemic:
     gi: 57
-    gl: 48
+    gl: 50
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 33
+    measuredGiPct: 23
   nutriScore:
     grade: C
-    points: 5
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.006
+    method: fii v11
+    aromaticAdjustment: -0.007
   balance:
     score: 4
     band: low
-    nrf: 16
-    nr: 37
-    lim: 21
+    nrf: 15.5
+    nr: 36.4
+    lim: 20.9
     penalties:
-      satFat: 2.5
-      freeSugar: 7
-      sodium: 11.5
+      satFat: 2.4
+      freeSugar: 6.9
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "rice paper sheets"
-        pct: 36
+        pct: 37
       - name: "sunflower oil"
         pct: 18
       - name: "sesame oil"
@@ -237,7 +237,7 @@ nutrition:
     vitC: 62
     vitA: 40
     vitE: 32
-    manganese: 26
+    manganese: 27
     potassium: 22
     vitB6: 20
     copper: 20
@@ -250,7 +250,7 @@ nutrition:
     vitB12: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 57.1
+    minimallyProcessedPct: 56
     ultraProcessedPct: 1.6
     band: minimally-processed
     containsUltraProcessed: true
@@ -264,18 +264,18 @@ nutrition:
     load: 8.319
     estimatedShare: 0
     ratios:
-      oligos: 2.196
+      oligos: 2.564
       fructose: 7.992
       polyols: 0.326
       lactose: 0
     perServing:
-      fructan_g: 0.373
+      fructan_g: 0.448
       gos_g: 0.072
       excessFructose_g: 1.199
       lactose_g: 0
       sorbitol_g: 0.065
       mannitol_g: 0
-      total_g: 1.709
+      total_g: 1.784
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -227,44 +227,44 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 958
-    energyKj: 4009
-    protein_g: 45.1
+    energyKcal: 960
+    energyKj: 4017
+    protein_g: 45.4
     fat_g: 61
     satFat_g: 8.3
-    carbs_g: 64.4
+    carbs_g: 64.5
     fiber_g: 17.3
     sugar_g: 22.5
-    sodium_mg: 859
-    availableCarb_g: 47.1
+    sodium_mg: 978
+    availableCarb_g: 47.3
   glycemic:
     gi: 38
     gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.025
+    score: -0.2
+    band: neutral
+    method: fii v11
+    aromaticAdjustment: -0.026
   balance:
     score: 5
     band: moderate
-    nrf: 27.4
-    nr: 39.4
-    lim: 12
+    nrf: 27
+    nr: 39.5
+    lim: 12.5
     penalties:
       satFat: 4.3
       freeSugar: 3.8
-      sodium: 3.9
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "tempeh"
@@ -276,25 +276,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 149
-    manganese: 147
+    copper: 150
+    manganese: 148
     niacin: 88
     vitE: 84
-    riboflavin: 69
+    riboflavin: 70
     vitB6: 55
-    phosphorus: 53
+    phosphorus: 54
     vitK: 51
     magnesium: 49
     iron: 38
     zinc: 28
-    potassium: 22
+    potassium: 23
     calcium: 21
     thiamin: 19
     pantothenicAcid: 17
     folate: 17
     vitC: 10
   processing:
-    minimallyProcessedPct: 97.8
+    minimallyProcessedPct: 97.6
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -308,18 +308,18 @@ nutrition:
     load: 8.785
     estimatedShare: 0
     ratios:
-      oligos: 6.51
+      oligos: 6.652
       fructose: 8.782
       polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 1.244
+      fructan_g: 1.278
       gos_g: 0.102
       excessFructose_g: 1.317
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 2.664
+      total_g: 2.698
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

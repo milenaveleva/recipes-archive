@@ -108,23 +108,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 836
+    energyKcal: 202
+    energyKj: 845
     protein_g: 5.8
     fat_g: 9
     satFat_g: 0.8
-    carbs_g: 24.5
+    carbs_g: 25
     fiber_g: 1.7
     sugar_g: 3.9
     sodium_mg: 35
-    availableCarb_g: 22.9
+    availableCarb_g: 23.4
   glycemic:
     gi: 77
-    gl: 17
+    gl: 18
     giBand: high
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 55
   nutriScore:
     grade: A
     points: 0
@@ -132,26 +132,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v10
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 5
     band: moderate
-    nrf: 27.9
-    nr: 33.3
+    nrf: 27.7
+    nr: 33
     lim: 5.3
     penalties:
       satFat: 2
       freeSugar: 2.6
-      sodium: 0.8
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 34
+        pct: 33
       - name: "cornstarch"
-        pct: 19
+        pct: 20
       - name: "white rice flour"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -165,7 +165,7 @@ nutrition:
     vitB12: 13
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 83.6
+    minimallyProcessedPct: 83.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -174,10 +174,10 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.088
-    estimatedShare: 0.598
+    load: 0.089
+    estimatedShare: 0.592
     ratios:
-      oligos: 0.088
+      oligos: 0.089
       fructose: 0
       polyols: 0
       lactose: 0

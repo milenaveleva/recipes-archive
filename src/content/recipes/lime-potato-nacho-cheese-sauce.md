@@ -95,21 +95,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.012
+    method: fii v11
+    aromaticAdjustment: -0.013
   dietaryAge:
     rating: 4
     band: moderate
-    cmlPer100kcal: 0.156
+    cmlPer100kcal: 0.157
     coverage: 0.78
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 8
     band: high
     nrf: 87.3
-    nr: 88.8
+    nr: 88.9
     lim: 1.5
     penalties:
       satFat: 0.3
@@ -135,21 +135,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.734
+    load: 2.82
     estimatedShare: 0
     ratios:
-      oligos: 2.734
+      oligos: 2.82
       fructose: 0.161
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.527
+      fructan_g: 0.544
       gos_g: 0.02
       excessFructose_g: 0.024
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.571
+      total_g: 0.588
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

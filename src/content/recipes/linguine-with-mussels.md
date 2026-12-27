@@ -121,18 +121,18 @@ nutrition:
     protein_g: 19.3
     fat_g: 13.5
     satFat_g: 3.4
-    carbs_g: 63.5
+    carbs_g: 63.6
     fiber_g: 8.8
     sugar_g: 5.5
-    sodium_mg: 595
-    availableCarb_g: 54.7
+    sodium_mg: 603
+    availableCarb_g: 54.8
   glycemic:
     gi: 50
     gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 1
@@ -140,9 +140,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v10
+    score: -1
+    band: anti-inflammatory
+    method: fii v11
     aromaticAdjustment: -0.001
   dietaryAge:
     rating: 5
@@ -153,13 +153,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.8
+    nrf: 32.7
     nr: 42.7
-    lim: 9.9
+    lim: 10
     penalties:
       satFat: 3.9
       freeSugar: 0.1
-      sodium: 5.9
+      sodium: 6
     coverage: 1
     energySources:
       - name: "whole-wheat linguine"
@@ -191,7 +191,7 @@ nutrition:
     calcium: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 86.2
+    minimallyProcessedPct: 86.1
     ultraProcessedPct: 0.5
     band: minimally-processed
     containsUltraProcessed: true

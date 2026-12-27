@@ -153,7 +153,7 @@ nutrition:
   inflammation:
     score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
@@ -188,11 +188,10 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 51.7
-    ultraProcessedPct: 17.6
+    ultraProcessedPct: 15.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "plant-based sour cream"
       - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
@@ -202,18 +201,18 @@ nutrition:
     load: 13.303
     estimatedShare: 0
     ratios:
-      oligos: 2.842
+      oligos: 2.797
       fructose: 12.647
       polyols: 0.656
       lactose: 2.05
     perServing:
-      fructan_g: 0.061
+      fructan_g: 0.052
       gos_g: 0.779
       excessFructose_g: 1.897
       lactose_g: 2.05
       sorbitol_g: 0.131
       mannitol_g: 0.031
-      total_g: 4.95
+      total_g: 4.941
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

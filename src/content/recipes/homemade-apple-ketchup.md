@@ -110,7 +110,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 31
-    energyKj: 131
+    energyKj: 129
     protein_g: 0.7
     fat_g: 0.2
     satFat_g: 0
@@ -125,7 +125,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 63
   nutriScore:
     grade: A
     points: -4
@@ -133,25 +133,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 8
     band: high
-    nrf: 81.8
-    nr: 100.3
-    lim: 18.5
+    nrf: 83
+    nr: 101.9
+    lim: 18.8
     penalties:
       satFat: 0.5
-      freeSugar: 17.5
+      freeSugar: 17.8
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "tomatoes"
         pct: 37
       - name: "honey"
-        pct: 35
+        pct: 36
       - name: "apples"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -171,18 +171,18 @@ nutrition:
     load: 4.316
     estimatedShare: 0
     ratios:
-      oligos: 0.886
+      oligos: 1.027
       fructose: 4.098
       polyols: 0.218
       lactose: 0
     perServing:
-      fructan_g: 0.16
+      fructan_g: 0.189
       gos_g: 0.017
       excessFructose_g: 0.615
       lactose_g: 0
       sorbitol_g: 0.044
       mannitol_g: 0
-      total_g: 0.835
+      total_g: 0.864
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -72,16 +72,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 821
-    protein_g: 18.6
+    energyKcal: 197
+    energyKj: 824
+    protein_g: 18.7
     fat_g: 12.2
     satFat_g: 1.8
-    carbs_g: 4.4
+    carbs_g: 4.5
     fiber_g: 2.8
     sugar_g: 1.3
-    sodium_mg: 259
-    availableCarb_g: 1.6
+    sodium_mg: 304
+    availableCarb_g: 1.7
   glycemic:
     gi: 4
     gl: 0
@@ -91,35 +91,35 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.012
+    method: fii v11
+    aromaticAdjustment: -0.013
   balance:
     score: 7
     band: moderate
-    nrf: 62.1
-    nr: 72.4
-    lim: 10.3
+    nrf: 61.2
+    nr: 72.5
+    lim: 11.3
     penalties:
       satFat: 4.6
       freeSugar: 0
-      sodium: 5.7
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 79
+        pct: 78
       - name: "olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 55
+    manganese: 56
     calcium: 53
     copper: 44
     selenium: 32
@@ -141,21 +141,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.507
-    estimatedShare: 0.302
+    load: 2.448
+    estimatedShare: 0.308
     ratios:
-      oligos: 2.507
+      oligos: 2.448
       fructose: 0.013
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.391
+      fructan_g: 0.381
       gos_g: 0.174
       excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.567
+      total_g: 0.557
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

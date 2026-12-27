@@ -191,44 +191,44 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1254
-    protein_g: 13.4
+    energyKcal: 302
+    energyKj: 1265
+    protein_g: 13.8
     fat_g: 10.4
     satFat_g: 1.5
-    carbs_g: 40.4
+    carbs_g: 40.6
     fiber_g: 4.5
     sugar_g: 7
-    sodium_mg: 1062
-    availableCarb_g: 35.9
+    sodium_mg: 1223
+    availableCarb_g: 36.1
   glycemic:
-    gi: 75
+    gi: 74
     gl: 26
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 57
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.02
   balance:
     score: 5
     band: moderate
-    nrf: 20.1
-    nr: 42
-    lim: 21.9
+    nrf: 18.5
+    nr: 42.5
+    lim: 24
     penalties:
       satFat: 2.5
       freeSugar: 4
-      sodium: 15.4
+      sodium: 17.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -240,47 +240,49 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 68
-    niacin: 27
+    manganese: 70
+    niacin: 28
     vitK: 22
+    magnesium: 22
     copper: 22
-    magnesium: 21
     selenium: 16
     vitC: 15
     iron: 15
+    phosphorus: 15
     vitE: 14
     thiamin: 14
     vitB6: 14
-    phosphorus: 14
     zinc: 13
     folate: 12
+    riboflavin: 10
+    potassium: 10
   processing:
-    minimallyProcessedPct: 87.7
-    ultraProcessedPct: 7.3
+    minimallyProcessedPct: 87
+    ultraProcessedPct: 7.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "sweet chilli sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.485
-    estimatedShare: 0.119
+    load: 4.695
+    estimatedShare: 0.109
     ratios:
-      oligos: 4.485
+      oligos: 4.695
       fructose: 0.027
       polyols: 0.087
       lactose: 0
     perServing:
-      fructan_g: 0.955
+      fructan_g: 1.013
       gos_g: 0.113
       excessFructose_g: 0.004
       lactose_g: 0
       sorbitol_g: 0.017
       mannitol_g: 0
-      total_g: 1.089
+      total_g: 1.148
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

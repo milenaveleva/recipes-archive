@@ -68,7 +68,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 161
-    energyKj: 675
+    energyKj: 673
     protein_g: 6.5
     fat_g: 3.2
     satFat_g: 0.4
@@ -91,18 +91,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
-    nrf: 24.1
-    nr: 51.9
-    lim: 27.8
+    nrf: 24.2
+    nr: 52.1
+    lim: 27.9
     penalties:
       satFat: 1.1
-      freeSugar: 25.1
+      freeSugar: 25.2
       sodium: 1.5
     coverage: 1
     energySources:
@@ -111,7 +111,7 @@ nutrition:
       - name: "honey"
         pct: 44
       - name: "orange juice"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -120,12 +120,10 @@ nutrition:
     manganese: 17
     folate: 10
   processing:
-    minimallyProcessedPct: 56.4
-    ultraProcessedPct: 43.6
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    minimallyProcessedPct: 56.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

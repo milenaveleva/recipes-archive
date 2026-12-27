@@ -162,7 +162,7 @@ nutrition:
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 87
   nutriScore:
     grade: C
     points: 6
@@ -170,9 +170,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -216,32 +216,29 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 68.2
-    ultraProcessedPct: 20.3
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
-      - "cheddar"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.985
+    load: 2.079
     estimatedShare: 0
     ratios:
-      oligos: 1.985
+      oligos: 2.079
       fructose: 0.6
       polyols: 0.007
       lactose: 0.088
     perServing:
-      fructan_g: 0.352
+      fructan_g: 0.38
       gos_g: 0.244
       excessFructose_g: 0.09
       lactose_g: 0.088
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.775
+      total_g: 0.803
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -154,23 +154,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 344
-    energyKj: 1440
+    energyKcal: 345
+    energyKj: 1442
     protein_g: 10.3
-    fat_g: 10
+    fat_g: 10.1
     satFat_g: 2
-    carbs_g: 58.8
+    carbs_g: 58.9
     fiber_g: 10.3
     sugar_g: 16.3
-    sodium_mg: 1302
-    availableCarb_g: 46.2
+    sodium_mg: 1331
+    availableCarb_g: 46.3
   glycemic:
     gi: 56
     gl: 26
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 78
   nutriScore:
     grade: B
     points: 1
@@ -180,18 +180,18 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.006
   balance:
     score: 8
     band: high
-    nrf: 99.8
+    nrf: 99.4
     nr: 119.3
-    lim: 19.6
+    lim: 19.9
     penalties:
       satFat: 2.8
       freeSugar: 0.3
-      sodium: 16.4
+      sodium: 16.8
     coverage: 0.98
     energySources:
       - name: "butternut squash"
@@ -210,20 +210,20 @@ nutrition:
     pantothenicAcid: 40
     vitB6: 38
     folate: 38
+    copper: 38
     niacin: 37
-    copper: 37
     thiamin: 32
     vitE: 30
     magnesium: 30
     potassium: 30
     iron: 21
     phosphorus: 19
+    choline: 16
     riboflavin: 15
-    choline: 15
     calcium: 13
     zinc: 12
   processing:
-    minimallyProcessedPct: 76
+    minimallyProcessedPct: 75.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -235,18 +235,18 @@ nutrition:
     load: 25.918
     estimatedShare: 0.127
     ratios:
-      oligos: 5.536
+      oligos: 8.377
       fructose: 1.771
       polyols: 25.918
       lactose: 0
     perServing:
-      fructan_g: 1.075
+      fructan_g: 1.646
       gos_g: 0.084
       excessFructose_g: 0.266
       lactose_g: 0
       sorbitol_g: 0.157
       mannitol_g: 5.184
-      total_g: 6.766
+      total_g: 7.337
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

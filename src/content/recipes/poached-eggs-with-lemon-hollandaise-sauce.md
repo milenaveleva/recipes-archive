@@ -102,8 +102,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 375
-    energyKj: 1568
+    energyKcal: 374
+    energyKj: 1565
     protein_g: 20
     fat_g: 25.4
     satFat_g: 6.6
@@ -126,10 +126,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.003
+    method: fii v11
+    aromaticAdjustment: -0.004
   dietaryAge:
     rating: 1
     band: low
@@ -139,13 +139,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.8
-    nr: 42.4
+    nrf: 28.9
+    nr: 42.5
     lim: 13.5
     penalties:
       satFat: 8.8
       freeSugar: 1
-      sodium: 3.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "eggs"
@@ -177,8 +177,8 @@ nutrition:
     calcium: 12
     magnesium: 12
   processing:
-    minimallyProcessedPct: 77.6
-    ultraProcessedPct: 22.4
+    minimallyProcessedPct: 77.5
+    ultraProcessedPct: 22.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

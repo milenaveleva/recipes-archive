@@ -128,16 +128,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 666
-    energyKj: 2787
-    protein_g: 44
+    energyKcal: 667
+    energyKj: 2789
+    protein_g: 44.1
     fat_g: 36.4
     satFat_g: 5.9
-    carbs_g: 45.3
+    carbs_g: 45.4
     fiber_g: 9.7
     sugar_g: 11.6
-    sodium_mg: 503
-    availableCarb_g: 35.6
+    sodium_mg: 532
+    availableCarb_g: 35.7
   glycemic:
     gi: 62
     gl: 21
@@ -152,26 +152,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.008
+    score: -0.2
+    band: neutral
+    method: fii v11
+    aromaticAdjustment: -0.009
   balance:
     score: 6
     band: moderate
-    nrf: 47.2
+    nrf: 47.1
     nr: 56.7
-    lim: 9.4
+    lim: 9.6
     penalties:
       satFat: 4.4
       freeSugar: 1.7
-      sodium: 3.3
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "extra firm tofu"
         pct: 39
       - name: "slices whole-wheat bread"
-        pct: 25
+        pct: 24
       - name: "natural peanut butter"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
@@ -180,7 +180,7 @@ nutrition:
     manganese: 181
     copper: 105
     calcium: 100
-    niacin: 89
+    niacin: 90
     selenium: 88
     thiamin: 50
     magnesium: 48
@@ -191,8 +191,8 @@ nutrition:
     riboflavin: 33
     folate: 27
     vitB6: 26
+    pantothenicAcid: 23
     vitK: 22
-    pantothenicAcid: 22
     potassium: 18
   processing:
     minimallyProcessedPct: 35.7
@@ -209,18 +209,18 @@ nutrition:
     load: 5.538
     estimatedShare: 0
     ratios:
-      oligos: 3.128
+      oligos: 3.14
       fructose: 5.538
-      polyols: 0
+      polyols: 0.009
       lactose: 0.007
     perServing:
-      fructan_g: 0.578
+      fructan_g: 0.581
       gos_g: 0.36
       excessFructose_g: 0.831
       lactose_g: 0.007
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 1.775
+      mannitol_g: 0.002
+      total_g: 1.78
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

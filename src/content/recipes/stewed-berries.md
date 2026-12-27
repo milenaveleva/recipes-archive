@@ -70,8 +70,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 200
-    energyKj: 837
+    energyKcal: 197
+    energyKj: 825
     protein_g: 1.7
     fat_g: 1
     satFat_g: 0.1
@@ -96,25 +96,25 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
-    nrf: 26.7
-    nr: 52.8
-    lim: 26.1
+    nrf: 27.1
+    nr: 53.6
+    lim: 26.5
     penalties:
       satFat: 0.1
-      freeSugar: 25.8
+      freeSugar: 26.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 52
+        pct: 53
       - name: "frozen wild blueberries"
-        pct: 20
+        pct: 21
       - name: "raspberries"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

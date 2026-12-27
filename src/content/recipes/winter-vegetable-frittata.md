@@ -112,7 +112,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 42
   nutriScore:
     grade: C
     points: 4
@@ -122,7 +122,8 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
+    aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
@@ -169,18 +170,18 @@ nutrition:
     load: 4.813
     estimatedShare: 0
     ratios:
-      oligos: 0.242
+      oligos: 0.388
       fructose: 0.583
       polyols: 4.813
       lactose: 0
     perServing:
-      fructan_g: 0.008
+      fructan_g: 0.037
       gos_g: 0.04
       excessFructose_g: 0.087
       lactose_g: 0
       sorbitol_g: 0.006
       mannitol_g: 0.963
-      total_g: 1.105
+      total_g: 1.134
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -198,6 +199,7 @@ nutrition:
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

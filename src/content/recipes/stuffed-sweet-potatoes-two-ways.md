@@ -230,14 +230,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 458
-    energyKj: 1916
-    protein_g: 23.5
+    energyKj: 1918
+    protein_g: 23.6
     fat_g: 13
     satFat_g: 1.8
     carbs_g: 66.6
     fiber_g: 10.6
-    sugar_g: 17.8
-    sodium_mg: 644
+    sugar_g: 17.9
+    sodium_mg: 673
     availableCarb_g: 56
   glycemic:
     gi: 68
@@ -253,20 +253,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 7
     band: moderate
-    nrf: 56.6
+    nrf: 56.4
     nr: 67.4
-    lim: 10.8
+    lim: 11
     penalties:
       satFat: 2
       freeSugar: 2.7
-      sodium: 6.1
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "sweet potatoes"
@@ -298,7 +298,7 @@ nutrition:
     riboflavin: 23
     vitE: 13
   processing:
-    minimallyProcessedPct: 71.2
+    minimallyProcessedPct: 71.1
     ultraProcessedPct: 4.3
     band: minimally-processed
     containsUltraProcessed: true
@@ -309,21 +309,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.711
-    estimatedShare: 0.376
+    load: 3.884
+    estimatedShare: 0.36
     ratios:
-      oligos: 3.711
+      oligos: 3.884
       fructose: 2.659
       polyols: 1.701
       lactose: 0
     perServing:
-      fructan_g: 0.478
-      gos_g: 0.488
+      fructan_g: 0.518
+      gos_g: 0.489
       excessFructose_g: 0.399
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.34
-      total_g: 1.705
+      total_g: 1.747
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

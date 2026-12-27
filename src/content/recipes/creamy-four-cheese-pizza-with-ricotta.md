@@ -104,57 +104,58 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1151
-    energyKj: 4818
-    protein_g: 47.4
-    fat_g: 59.5
-    satFat_g: 26.9
-    carbs_g: 108.7
-    fiber_g: 4.3
-    sugar_g: 6.5
+    energyKcal: 1185
+    energyKj: 4956
+    protein_g: 48.2
+    fat_g: 60.5
+    satFat_g: 27
+    carbs_g: 114.1
+    fiber_g: 4.5
+    sugar_g: 6.8
     sodium_mg: 1491
-    availableCarb_g: 104.4
+    availableCarb_g: 109.6
   glycemic:
-    gi: 71
-    gl: 74
+    gi: 72
+    gl: 78
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 4
+    grade: D
+    points: 11
     category: general
     version: "2023"
+    isCheese: true
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.006
   balance:
     score: 4
     band: low
     nrf: 10.7
-    nr: 28
-    lim: 17.3
+    nr: 27.5
+    lim: 16.9
     penalties:
-      satFat: 11.7
+      satFat: 11.4
       freeSugar: 0
-      sodium: 5.6
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "whole-wheat pizza dough"
-        pct: 47
+        pct: 49
       - name: "mozzarella"
-        pct: 14
+        pct: 13
       - name: "gorgonzola or other blue cheese"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 78
-    niacin: 60
+    niacin: 61
     riboflavin: 50
     vitA: 49
     vitB12: 49
@@ -169,8 +170,8 @@ nutrition:
     vitB6: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 10.7
-    ultraProcessedPct: 6.5
+    minimallyProcessedPct: 10.4
+    ultraProcessedPct: 6.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

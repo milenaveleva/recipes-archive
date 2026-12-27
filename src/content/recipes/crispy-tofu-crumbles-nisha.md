@@ -119,23 +119,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 994
-    protein_g: 19.6
+    energyKcal: 240
+    energyKj: 1004
+    protein_g: 19.9
     fat_g: 12.3
     satFat_g: 1.8
-    carbs_g: 13.4
-    fiber_g: 3.2
-    sugar_g: 6.3
-    sodium_mg: 810
-    availableCarb_g: 10.1
+    carbs_g: 13.7
+    fiber_g: 3.3
+    sugar_g: 6.4
+    sodium_mg: 928
+    availableCarb_g: 10.4
   glycemic:
     gi: 51
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 39
   nutriScore:
     grade: C
     points: 5
@@ -145,22 +145,22 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 6
     band: moderate
-    nrf: 46.5
-    nr: 68.6
-    lim: 22.1
+    nrf: 44.7
+    nr: 68.7
+    lim: 24.1
     penalties:
       satFat: 3.7
       freeSugar: 3.6
-      sodium: 14.8
+      sodium: 16.8
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 65
+        pct: 64
       - name: "sesame oil"
         pct: 13
       - name: "honey"
@@ -168,22 +168,22 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 64
+    manganese: 65
     calcium: 54
     copper: 47
     vitK: 33
     selenium: 33
-    niacin: 25
+    niacin: 26
     iron: 19
+    magnesium: 19
     phosphorus: 19
-    magnesium: 18
     zinc: 17
     thiamin: 16
-    riboflavin: 13
+    riboflavin: 14
     vitB6: 12
     folate: 12
   processing:
-    minimallyProcessedPct: 28.5
+    minimallyProcessedPct: 28.4
     ultraProcessedPct: 2
     band: moderately-processed
     containsUltraProcessed: true
@@ -195,21 +195,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.028
-    estimatedShare: 0.232
+    load: 6.32
+    estimatedShare: 0.22
     ratios:
-      oligos: 6.028
+      oligos: 6.32
       fructose: 2.003
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.01
+      fructan_g: 1.073
       gos_g: 0.271
       excessFructose_g: 0.301
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.582
+      total_g: 1.645
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

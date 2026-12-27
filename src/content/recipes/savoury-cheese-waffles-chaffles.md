@@ -60,7 +60,7 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
@@ -92,11 +92,9 @@ nutrition:
     pantothenicAcid: 16
   processing:
     minimallyProcessedPct: 19.2
-    ultraProcessedPct: 80.8
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "grated gouda"
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

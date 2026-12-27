@@ -96,8 +96,8 @@ nutrition:
   inflammation:
     score: -1.7
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.025
+    method: fii v11
+    aromaticAdjustment: -0.026
   balance:
     score: 10
     band: excellent
@@ -109,6 +109,8 @@ nutrition:
       freeSugar: 7.9
       sodium: 2.8
     coverage: 0.61
+    underReported:
+      - vitE
     energySources:
       - name: "oregano"
         pct: 30

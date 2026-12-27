@@ -92,8 +92,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 635
-    energyKj: 2656
+    energyKcal: 634
+    energyKj: 2651
     protein_g: 20.2
     fat_g: 18.9
     satFat_g: 2.7
@@ -103,8 +103,8 @@ nutrition:
     sodium_mg: 49
     availableCarb_g: 86.9
   glycemic:
-    gi: 70
-    gl: 60
+    gi: 71
+    gl: 59
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -118,13 +118,13 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.007
   balance:
     score: 6
     band: moderate
-    nrf: 44.3
-    nr: 46.8
+    nrf: 44.4
+    nr: 46.9
     lim: 2.5
     penalties:
       satFat: 2.1
@@ -135,7 +135,7 @@ nutrition:
       - name: "whole-wheat flour"
         pct: 41
       - name: "potatoes"
-        pct: 27
+        pct: 26
       - name: "extra virgin olive oil"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -161,31 +161,29 @@ nutrition:
     choline: 11
   processing:
     minimallyProcessedPct: 94.9
-    ultraProcessedPct: 5.1
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.531
+    load: 12.909
     estimatedShare: 0
     ratios:
-      oligos: 11.531
+      oligos: 12.909
       fructose: 0.156
       polyols: 0.017
       lactose: 0.135
     perServing:
-      fructan_g: 2.055
+      fructan_g: 2.352
       gos_g: 0.713
       excessFructose_g: 0.023
       lactose_g: 0.135
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 2.93
+      total_g: 3.227
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

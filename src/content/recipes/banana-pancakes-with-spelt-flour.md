@@ -130,7 +130,7 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -163,21 +163,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.272
-    estimatedShare: 0.952
+    load: 1.302
+    estimatedShare: 0.953
     ratios:
-      oligos: 1.272
+      oligos: 1.302
       fructose: 0.611
       polyols: 0.028
       lactose: 0.369
     perServing:
-      fructan_g: 0.258
+      fructan_g: 0.264
       gos_g: 0.011
       excessFructose_g: 0.092
       lactose_g: 0.369
       sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 0.736
+      total_g: 0.742
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

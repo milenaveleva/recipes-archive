@@ -81,7 +81,7 @@ nutrition:
     sodium_mg: 8
     availableCarb_g: 10.9
   glycemic:
-    gi: 64
+    gi: 61
     gl: 7
     giBand: medium
     glBand: low
@@ -96,7 +96,7 @@ nutrition:
   inflammation:
     score: 0.4
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 1
     band: low

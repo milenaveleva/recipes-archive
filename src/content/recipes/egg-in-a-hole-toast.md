@@ -106,9 +106,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 5
@@ -148,12 +148,11 @@ nutrition:
     thiamin: 11
   processing:
     minimallyProcessedPct: 54
-    ultraProcessedPct: 46
+    ultraProcessedPct: 22.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "slices whole-wheat sandwich bread"
-      - "slices Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
@@ -162,18 +161,18 @@ nutrition:
     load: 2.176
     estimatedShare: 0
     ratios:
-      oligos: 0.615
+      oligos: 1.333
       fructose: 2.176
       polyols: 0
       lactose: 0.003
     perServing:
-      fructan_g: 0.161
+      fructan_g: 0.305
       gos_g: 0.021
       excessFructose_g: 0.326
       lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.511
+      total_g: 0.655
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

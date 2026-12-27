@@ -198,16 +198,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 479
-    energyKj: 2005
-    protein_g: 21.5
+    energyKcal: 481
+    energyKj: 2011
+    protein_g: 21.8
     fat_g: 26.3
     satFat_g: 3.4
-    carbs_g: 44.4
+    carbs_g: 44.6
     fiber_g: 11
     sugar_g: 9.1
-    sodium_mg: 543
-    availableCarb_g: 33.3
+    sodium_mg: 633
+    availableCarb_g: 33.4
   glycemic:
     gi: 42
     gl: 14
@@ -224,18 +224,18 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.009
+    method: fii v11
+    aromaticAdjustment: -0.01
   balance:
     score: 7
     band: moderate
-    nrf: 54.8
-    nr: 63.7
-    lim: 9
+    nrf: 54.1
+    nr: 63.8
+    lim: 9.7
     penalties:
       satFat: 3.6
-      freeSugar: 0.5
-      sodium: 4.9
+      freeSugar: 0.4
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "raw peanuts"
@@ -247,11 +247,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 103
+    manganese: 104
     copper: 90
     niacin: 63
     vitC: 54
-    folate: 51
+    folate: 52
     magnesium: 42
     vitE: 39
     thiamin: 39
@@ -261,13 +261,13 @@ nutrition:
     vitB6: 30
     zinc: 29
     pantothenicAcid: 27
-    iron: 26
-    riboflavin: 22
+    iron: 27
+    riboflavin: 23
     potassium: 20
     choline: 13
     selenium: 13
   processing:
-    minimallyProcessedPct: 98.2
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0.1
     band: minimally-processed
     containsUltraProcessed: true
@@ -275,24 +275,24 @@ nutrition:
       - "chilli paste"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.42
-    estimatedShare: 0.085
+    load: 2.609
+    estimatedShare: 0.08
     ratios:
-      oligos: 2.42
+      oligos: 2.609
       fructose: 0.652
       polyols: 0.51
       lactose: 0
     perServing:
-      fructan_g: 0.358
+      fructan_g: 0.406
       gos_g: 0.349
       excessFructose_g: 0.098
       lactose_g: 0
       sorbitol_g: 0.102
       mannitol_g: 0.031
-      total_g: 0.938
+      total_g: 0.985
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

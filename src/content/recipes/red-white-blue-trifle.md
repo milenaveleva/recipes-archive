@@ -176,7 +176,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 225
-    energyKj: 943
+    energyKj: 940
     protein_g: 7
     fat_g: 5.3
     satFat_g: 1.2
@@ -199,17 +199,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
     nrf: 2.3
-    nr: 28.6
-    lim: 26.3
+    nr: 28.7
+    lim: 26.4
     penalties:
-      satFat: 2.6
+      satFat: 2.7
       freeSugar: 22.6
       sodium: 1.1
     coverage: 1

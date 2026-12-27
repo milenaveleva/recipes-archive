@@ -124,7 +124,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -161,32 +161,31 @@ nutrition:
     calcium: 11
   processing:
     minimallyProcessedPct: 62.8
-    ultraProcessedPct: 17.5
-    band: moderately-processed
+    ultraProcessedPct: 6.9
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "plant-based Greek-style yogurt"
       - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.313
-    estimatedShare: 0.184
+    load: 1.488
+    estimatedShare: 0.169
     ratios:
-      oligos: 1.313
+      oligos: 1.488
       fructose: 0.003
       polyols: 0.451
       lactose: 0
     perServing:
-      fructan_g: 0.246
+      fructan_g: 0.281
       gos_g: 0.127
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.09
       mannitol_g: 0
-      total_g: 0.464
+      total_g: 0.499
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

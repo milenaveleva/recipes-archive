@@ -52,8 +52,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 63
-    energyKj: 263
+    energyKcal: 62
+    energyKj: 261
     protein_g: 0.2
     fat_g: 0
     satFat_g: 0
@@ -71,35 +71,35 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: 0.4
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
     nrf: -10.4
-    nr: 22.6
-    lim: 33
+    nr: 22.8
+    lim: 33.2
     penalties:
       satFat: 0
-      freeSugar: 32.5
+      freeSugar: 32.7
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "bitter orange marmalade"
         pct: 88
       - name: "cranberries"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 12.2
-    ultraProcessedPct: 87.8
+    minimallyProcessedPct: 11.6
+    ultraProcessedPct: 88.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

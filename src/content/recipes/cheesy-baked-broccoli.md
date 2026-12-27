@@ -79,8 +79,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 299
-    energyKj: 1250
+    energyKcal: 296
+    energyKj: 1240
     protein_g: 21
     fat_g: 18.2
     satFat_g: 10.5
@@ -105,26 +105,26 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 8
     band: high
-    nrf: 84.2
-    nr: 112.6
-    lim: 28.4
+    nrf: 84.9
+    nr: 113.5
+    lim: 28.6
     penalties:
-      satFat: 17.6
+      satFat: 17.8
       freeSugar: 0
-      sodium: 10.7
+      sodium: 10.8
     coverage: 1
     energySources:
       - name: "blue cheese"
         pct: 34
       - name: "Parmesan"
-        pct: 31
+        pct: 32
       - name: "broccoli florets"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -150,7 +150,7 @@ nutrition:
     copper: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 30.2
+    minimallyProcessedPct: 29.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

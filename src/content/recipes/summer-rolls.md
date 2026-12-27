@@ -260,16 +260,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 201
-    energyKj: 843
-    protein_g: 5.7
+    energyKcal: 202
+    energyKj: 845
+    protein_g: 5.8
     fat_g: 1.3
     satFat_g: 0.3
     carbs_g: 42
     fiber_g: 1
     sugar_g: 21.5
-    sodium_mg: 490
-    availableCarb_g: 40.9
+    sodium_mg: 520
+    availableCarb_g: 41
   glycemic:
     gi: 61
     gl: 25
@@ -286,23 +286,23 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 5
     band: moderate
-    cmlPer100kcal: 0.195
+    cmlPer100kcal: 0.197
     coverage: 0.69
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 2
     band: poor
-    nrf: -1.6
-    nr: 29.7
-    lim: 31.3
+    nrf: -2
+    nr: 29.8
+    lim: 31.8
     penalties:
       satFat: 0.7
-      freeSugar: 20
-      sodium: 10.6
+      freeSugar: 19.9
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "sugar"
@@ -319,7 +319,7 @@ nutrition:
     vitB12: 16
     selenium: 11
   processing:
-    minimallyProcessedPct: 74.4
+    minimallyProcessedPct: 74.2
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -333,18 +333,18 @@ nutrition:
     load: 0.326
     estimatedShare: 0.001
     ratios:
-      oligos: 0.13
+      oligos: 0.171
       fructose: 0.305
       polyols: 0.02
       lactose: 0
     perServing:
-      fructan_g: 0.03
+      fructan_g: 0.04
       gos_g: 0.004
       excessFructose_g: 0.046
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 0.084
+      total_g: 0.094
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

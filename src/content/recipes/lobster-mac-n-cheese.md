@@ -163,7 +163,7 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 5
@@ -205,12 +205,11 @@ nutrition:
     folate: 12
   processing:
     minimallyProcessedPct: 59.3
-    ultraProcessedPct: 16.7
-    band: moderately-processed
+    ultraProcessedPct: 4.2
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat panko breadcrumbs"
-      - "white cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6

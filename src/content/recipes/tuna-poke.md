@@ -135,16 +135,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 557
-    energyKj: 2332
-    protein_g: 32.1
+    energyKcal: 558
+    energyKj: 2335
+    protein_g: 32.2
     fat_g: 18
     satFat_g: 5
-    carbs_g: 67.5
+    carbs_g: 67.6
     fiber_g: 5.1
     sugar_g: 4.6
-    sodium_mg: 303
-    availableCarb_g: 62.4
+    sodium_mg: 347
+    availableCarb_g: 62.5
   glycemic:
     gi: 70
     gl: 43
@@ -161,31 +161,31 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 2
     band: low
-    cmlPer100kcal: 0.088
+    cmlPer100kcal: 0.09
     coverage: 0.5
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 38.8
-    nr: 46.8
-    lim: 8
+    nrf: 38.5
+    nr: 46.9
+    lim: 8.3
     penalties:
       satFat: 4.5
       freeSugar: 1.1
-      sodium: 2.4
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "short-grain brown sushi rice"
         pct: 48
       - name: "sushi-grade raw tuna"
-        pct: 33
+        pct: 32
       - name: "ripe avocado flesh"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -195,8 +195,8 @@ nutrition:
     niacin: 117
     vitB6: 92
     vitA: 57
+    magnesium: 41
     thiamin: 40
-    magnesium: 40
     phosphorus: 37
     pantothenicAcid: 36
     copper: 30
@@ -208,7 +208,7 @@ nutrition:
     riboflavin: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 95.4
+    minimallyProcessedPct: 95.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -220,18 +220,18 @@ nutrition:
     load: 0.88
     estimatedShare: 0.001
     ratios:
-      oligos: 0.63
+      oligos: 0.682
       fructose: 0.494
       polyols: 0.386
       lactose: 0
     perServing:
-      fructan_g: 0.073
+      fructan_g: 0.085
       gos_g: 0.089
       excessFructose_g: 0.074
       lactose_g: 0
       sorbitol_g: 0.077
-      mannitol_g: 0
-      total_g: 0.314
+      mannitol_g: 0.001
+      total_g: 0.327
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

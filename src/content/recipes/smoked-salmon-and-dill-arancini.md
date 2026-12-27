@@ -159,23 +159,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 696
-    energyKj: 2912
+    energyKcal: 698
+    energyKj: 2919
     protein_g: 23.9
     fat_g: 28.4
     satFat_g: 8.6
-    carbs_g: 88.3
+    carbs_g: 88.8
     fiber_g: 4.9
-    sugar_g: 2.8
-    sodium_mg: 1356
-    availableCarb_g: 83.4
+    sugar_g: 2.9
+    sodium_mg: 1395
+    availableCarb_g: 83.9
   glycemic:
     gi: 70
-    gl: 58
+    gl: 59
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: C
     points: 3
@@ -183,19 +183,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
-    nrf: 13.4
+    nrf: 13.2
     nr: 28.3
-    lim: 14.9
+    lim: 15.1
     penalties:
       satFat: 6.1
-      freeSugar: 0.2
-      sodium: 8.5
+      freeSugar: 0.3
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -208,10 +208,10 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 134
-    niacin: 48
+    niacin: 49
     magnesium: 35
     pantothenicAcid: 33
-    copper: 30
+    copper: 31
     vitE: 29
     vitB6: 29
     phosphorus: 28
@@ -227,8 +227,8 @@ nutrition:
     choline: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 78.1
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 78
+    ultraProcessedPct: 1.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -239,21 +239,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.236
-    estimatedShare: 0.152
+    load: 0.291
+    estimatedShare: 0.125
     ratios:
-      oligos: 0.236
+      oligos: 0.291
       fructose: 0.184
       polyols: 0
       lactose: 0.124
     perServing:
-      fructan_g: 0.01
+      fructan_g: 0.027
       gos_g: 0.054
       excessFructose_g: 0.028
       lactose_g: 0.124
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.216
+      total_g: 0.232
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

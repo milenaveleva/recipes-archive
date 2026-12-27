@@ -96,16 +96,16 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 150
-    energyKj: 628
+    energyKcal: 151
+    energyKj: 630
     protein_g: 2.8
     fat_g: 4
     satFat_g: 0.4
-    carbs_g: 26
+    carbs_g: 26.1
     fiber_g: 2.1
     sugar_g: 21.6
     sodium_mg: 31
-    availableCarb_g: 23.9
+    availableCarb_g: 24
   glycemic:
     gi: 60
     gl: 14
@@ -120,14 +120,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
     nrf: 3.1
-    nr: 30.9
+    nr: 30.8
     lim: 27.8
     penalties:
       satFat: 1.4
@@ -139,7 +139,7 @@ nutrition:
         pct: 50
       - name: "plant-based whipping cream"
         pct: 26
-      - name: "frozen mixed berries"
+      - name: "cornflour"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -147,8 +147,8 @@ nutrition:
     manganese: 18
     vitE: 12
   processing:
-    minimallyProcessedPct: 74
-    ultraProcessedPct: 26
+    minimallyProcessedPct: 74.1
+    ultraProcessedPct: 25.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

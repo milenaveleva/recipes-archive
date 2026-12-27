@@ -97,67 +97,68 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1317
-    protein_g: 5
+    energyKcal: 316
+    energyKj: 1323
+    protein_g: 5.3
     fat_g: 29
     satFat_g: 4.8
-    carbs_g: 9
+    carbs_g: 9.2
     fiber_g: 1
     sugar_g: 5.5
-    sodium_mg: 497
-    availableCarb_g: 8
+    sodium_mg: 586
+    availableCarb_g: 8.1
   glycemic:
-    gi: 36
+    gi: 35
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.007
+    method: fii v11
+    aromaticAdjustment: -0.008
   dietaryAge:
     rating: 4
     band: moderate
-    cmlPer100kcal: 0.145
+    cmlPer100kcal: 0.148
     coverage: 0.96
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 3
     band: low
-    nrf: 2.4
-    nr: 19.2
-    lim: 16.7
+    nrf: 1.7
+    nr: 19.5
+    lim: 17.9
     penalties:
       satFat: 7.6
       freeSugar: 2.2
-      sodium: 6.9
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 39
+        pct: 38
       - name: "smooth peanut butter"
-        pct: 34
+        pct: 33
       - name: "toasted sesame oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 26
-    niacin: 20
-    manganese: 20
+    niacin: 21
+    manganese: 21
+    magnesium: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 97.4
+    minimallyProcessedPct: 96.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -166,21 +167,21 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.622
-    estimatedShare: 0.087
+    load: 0.659
+    estimatedShare: 0.082
     ratios:
-      oligos: 0.622
+      oligos: 0.659
       fructose: 0.248
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.169
+      fructan_g: 0.18
       gos_g: 0.016
       excessFructose_g: 0.037
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.222
+      total_g: 0.234
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

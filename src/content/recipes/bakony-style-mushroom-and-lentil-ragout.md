@@ -167,7 +167,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -1
@@ -175,10 +175,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.018
+    method: fii v11
+    aromaticAdjustment: -0.019
   balance:
     score: 6
     band: moderate
@@ -218,31 +218,29 @@ nutrition:
     magnesium: 14
   processing:
     minimallyProcessedPct: 94.1
-    ultraProcessedPct: 4.1
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.663
-    estimatedShare: 0.042
+    load: 8.673
+    estimatedShare: 0.044
     ratios:
-      oligos: 7.663
+      oligos: 8.673
       fructose: 2.073
       polyols: 4.64
       lactose: 0.068
     perServing:
-      fructan_g: 0.807
+      fructan_g: 1.062
       gos_g: 1.088
       excessFructose_g: 0.311
       lactose_g: 0.068
       sorbitol_g: 0.058
       mannitol_g: 0.928
-      total_g: 3.259
+      total_g: 3.514
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

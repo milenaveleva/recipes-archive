@@ -91,7 +91,7 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.003
   balance:
     score: 8
@@ -104,6 +104,8 @@ nutrition:
       freeSugar: 9.1
       sodium: 0.3
     coverage: 0.56
+    underReported:
+      - vitC
     energySources:
       - name: "dried lemon peel"
         pct: 44

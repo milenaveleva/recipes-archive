@@ -96,16 +96,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 120
-    energyKj: 501
-    protein_g: 3
-    fat_g: 9.3
+    energyKcal: 122
+    energyKj: 509
+    protein_g: 3.1
+    fat_g: 9.4
     satFat_g: 1.7
-    carbs_g: 6.4
-    fiber_g: 0.9
-    sugar_g: 0.1
+    carbs_g: 6.7
+    fiber_g: 1
+    sugar_g: 0.2
     sodium_mg: 80
-    availableCarb_g: 5.5
+    availableCarb_g: 5.7
   glycemic:
     gi: 61
     gl: 3
@@ -114,38 +114,38 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 6
+    grade: D
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 4
     band: low
-    nrf: 12.8
-    nr: 23
-    lim: 10.1
+    nrf: 12.9
+    nr: 22.9
+    lim: 10
     penalties:
-      satFat: 7.2
+      satFat: 7.1
       freeSugar: 0
       sodium: 2.9
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 31
+        pct: 30
       - name: "popcorn kernels"
-        pct: 28
+        pct: 29
       - name: "garlic-infused olive oil"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 83.8
+    minimallyProcessedPct: 84.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -157,18 +157,18 @@ nutrition:
     load: 0.042
     estimatedShare: 1
     ratios:
-      oligos: 0.001
+      oligos: 0.026
       fructose: 0
       polyols: 0
       lactose: 0.042
     perServing:
-      fructan_g: 0
+      fructan_g: 0.008
       gos_g: 0
       excessFructose_g: 0
       lactose_g: 0.042
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.043
+      total_g: 0.05
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

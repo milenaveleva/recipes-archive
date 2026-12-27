@@ -165,8 +165,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 778
-    energyKj: 3253
+    energyKcal: 775
+    energyKj: 3243
     protein_g: 10.5
     fat_g: 37.6
     satFat_g: 8.9
@@ -181,7 +181,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 89
   nutriScore:
     grade: D
     points: 12
@@ -189,14 +189,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
     nrf: 2.2
-    nr: 21.7
+    nr: 21.8
     lim: 19.5
     penalties:
       satFat: 5.7
@@ -207,7 +207,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 22
       - name: "raw cashews"
-        pct: 17
+        pct: 18
       - name: "+ 2 tbsp raw honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)

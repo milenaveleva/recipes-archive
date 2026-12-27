@@ -174,8 +174,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 698
-    energyKj: 2921
+    energyKcal: 697
+    energyKj: 2917
     protein_g: 43.7
     fat_g: 48.9
     satFat_g: 7.5
@@ -190,7 +190,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 40
+    measuredGiPct: 42
   nutriScore:
     grade: A
     points: -1
@@ -198,15 +198,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.2
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.002
   balance:
     score: 6
     band: moderate
     nrf: 39.1
-    nr: 46.9
+    nr: 47
     lim: 7.9
     penalties:
       satFat: 5.4
@@ -252,21 +252,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.858
-    estimatedShare: 0.013
+    load: 12.565
+    estimatedShare: 0.011
     ratios:
-      oligos: 8.858
+      oligos: 12.565
       fructose: 2.939
       polyols: 3.099
       lactose: 0
     perServing:
-      fructan_g: 1.74
+      fructan_g: 2.481
       gos_g: 0.031
       excessFructose_g: 0.441
       lactose_g: 0
       sorbitol_g: 0.02
       mannitol_g: 0.62
-      total_g: 2.852
+      total_g: 3.594
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

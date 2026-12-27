@@ -136,11 +136,11 @@ nutrition:
     availableCarb_g: 156.9
   glycemic:
     gi: 73
-    gl: 113
+    gl: 112
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 97
   nutriScore:
     grade: C
     points: 3
@@ -150,8 +150,8 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.005
+    method: fii v11
+    aromaticAdjustment: -0.006
   balance:
     score: 5
     band: moderate
@@ -195,31 +195,29 @@ nutrition:
     choline: 17
   processing:
     minimallyProcessedPct: 63
-    ultraProcessedPct: 9.7
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "gouda"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.993
+    load: 11.71
     estimatedShare: 0
     ratios:
-      oligos: 10.993
+      oligos: 11.71
       fructose: 1.55
       polyols: 0.056
       lactose: 0.293
     perServing:
-      fructan_g: 2.706
+      fructan_g: 2.92
       gos_g: 0.593
       excessFructose_g: 0.233
       lactose_g: 0.293
       sorbitol_g: 0.011
       mannitol_g: 0
-      total_g: 3.835
+      total_g: 4.05
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

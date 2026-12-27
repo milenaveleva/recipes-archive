@@ -104,7 +104,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 568
-    energyKj: 2378
+    energyKj: 2377
     protein_g: 15.8
     fat_g: 32.5
     satFat_g: 7
@@ -127,9 +127,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -172,32 +172,29 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 89.5
-    ultraProcessedPct: 9.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
-      - "trappista cheese"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.994
+    load: 3.174
     estimatedShare: 0
     ratios:
-      oligos: 2.994
+      oligos: 3.174
       fructose: 0.307
       polyols: 0.014
       lactose: 0.023
     perServing:
-      fructan_g: 0.681
+      fructan_g: 0.734
       gos_g: 0.218
       excessFructose_g: 0.046
       lactose_g: 0.023
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 0.97
+      total_g: 1.023
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

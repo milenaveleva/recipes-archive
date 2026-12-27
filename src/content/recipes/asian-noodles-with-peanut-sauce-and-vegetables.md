@@ -169,23 +169,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 792
-    energyKj: 3314
-    protein_g: 24.3
+    energyKcal: 794
+    energyKj: 3323
+    protein_g: 24.6
     fat_g: 35.6
     satFat_g: 5.9
-    carbs_g: 98.6
+    carbs_g: 98.8
     fiber_g: 10.4
     sugar_g: 23.3
-    sodium_mg: 888
-    availableCarb_g: 88.2
+    sodium_mg: 1019
+    availableCarb_g: 88.3
   glycemic:
-    gi: 48
-    gl: 41
-    giBand: low
+    gi: 62
+    gl: 53
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 26
   nutriScore:
     grade: C
     points: 4
@@ -193,26 +193,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   dietaryAge:
     rating: 5
     band: moderate
-    cmlPer100kcal: 0.227
+    cmlPer100kcal: 0.229
     coverage: 0.73
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 31.4
-    nr: 43.3
-    lim: 11.9
+    nrf: 30.8
+    nr: 43.4
+    lim: 12.6
     penalties:
       satFat: 3.7
       freeSugar: 3.3
-      sodium: 4.9
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "wide brown rice noodles"
@@ -226,27 +226,27 @@ nutrition:
   micronutrients:
     vitA: 90
     vitK: 65
-    niacin: 55
-    manganese: 51
+    niacin: 56
+    manganese: 53
     copper: 49
-    magnesium: 44
+    magnesium: 45
     vitE: 43
     selenium: 37
-    riboflavin: 32
+    riboflavin: 33
+    choline: 30
     pantothenicAcid: 29
     vitB6: 29
-    choline: 29
     vitC: 27
-    folate: 26
-    phosphorus: 26
+    folate: 27
+    phosphorus: 27
     iron: 25
+    zinc: 23
     thiamin: 22
-    zinc: 22
-    potassium: 18
+    potassium: 19
     vitB12: 16
     calcium: 10
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -255,21 +255,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.551
-    estimatedShare: 0.088
+    load: 11.979
+    estimatedShare: 0.078
     ratios:
-      oligos: 10.551
+      oligos: 11.979
       fructose: 5.544
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.867
+      fructan_g: 2.158
       gos_g: 0.392
       excessFructose_g: 0.832
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.091
+      total_g: 3.382
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

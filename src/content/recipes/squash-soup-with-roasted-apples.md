@@ -149,16 +149,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 551
-    energyKj: 2305
-    protein_g: 9.6
+    energyKcal: 552
+    energyKj: 2311
+    protein_g: 9.9
     fat_g: 37
     satFat_g: 9.7
-    carbs_g: 49.8
+    carbs_g: 50
     fiber_g: 9.8
     sugar_g: 18
-    sodium_mg: 532
-    availableCarb_g: 39.5
+    sodium_mg: 620
+    availableCarb_g: 39.6
   glycemic:
     gi: 47
     gl: 18
@@ -167,26 +167,26 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.021
+    method: fii v11
+    aromaticAdjustment: -0.022
   balance:
     score: 7
     band: moderate
-    nrf: 61.4
-    nr: 74.5
-    lim: 13.1
+    nrf: 60.8
+    nr: 74.6
+    lim: 13.8
     penalties:
-      satFat: 8.8
+      satFat: 8.7
       freeSugar: 0.2
-      sodium: 4.2
+      sodium: 4.9
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
@@ -200,24 +200,24 @@ nutrition:
   micronutrients:
     vitA: 158
     thiamin: 71
-    manganese: 64
+    manganese: 65
     vitC: 52
     vitE: 47
     copper: 44
     niacin: 39
-    magnesium: 38
-    vitB6: 31
+    magnesium: 39
+    vitB6: 32
     pantothenicAcid: 28
     folate: 28
     potassium: 27
+    phosphorus: 23
     iron: 22
-    phosphorus: 22
     vitK: 17
     riboflavin: 17
     zinc: 16
-    calcium: 11
+    calcium: 12
   processing:
-    minimallyProcessedPct: 87.5
+    minimallyProcessedPct: 87.3
     ultraProcessedPct: 9.3
     band: minimally-processed
     containsUltraProcessed: true
@@ -231,18 +231,18 @@ nutrition:
     load: 33.948
     estimatedShare: 0.008
     ratios:
-      oligos: 6.28
+      oligos: 7.422
       fructose: 32.498
       polyols: 4.077
       lactose: 0
     perServing:
-      fructan_g: 1.147
+      fructan_g: 1.379
       gos_g: 0.195
       excessFructose_g: 4.875
       lactose_g: 0
       sorbitol_g: 0.29
       mannitol_g: 0.815
-      total_g: 7.321
+      total_g: 7.554
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

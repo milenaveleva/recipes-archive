@@ -121,10 +121,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.011
+    method: fii v11
+    aromaticAdjustment: -0.012
   balance:
     score: 10
     band: excellent
@@ -136,6 +136,8 @@ nutrition:
       freeSugar: 0.8
       sodium: 1.4
     coverage: 0.88
+    underReported:
+      - vitE
     energySources:
       - name: "sunflower seeds"
         pct: 55
@@ -159,10 +161,10 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.963
+    load: 0.964
     estimatedShare: 0.101
     ratios:
-      oligos: 0.963
+      oligos: 0.964
       fructose: 0.041
       polyols: 0
       lactose: 0

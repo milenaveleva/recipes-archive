@@ -107,14 +107,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 41
-    energyKj: 172
+    energyKj: 173
     protein_g: 0.6
     fat_g: 3.1
     satFat_g: 0.6
     carbs_g: 2.8
     fiber_g: 0.4
     sugar_g: 0.2
-    sodium_mg: 374
+    sodium_mg: 386
     availableCarb_g: 2.4
   glycemic:
     gi: 58
@@ -122,7 +122,7 @@ nutrition:
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 0
   nutriScore:
     grade: C
     points: 6
@@ -130,32 +130,32 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.003
   balance:
     score: 1
     band: poor
-    nrf: -26
-    nr: 21.6
-    lim: 47.6
+    nrf: -26.7
+    nr: 22
+    lim: 48.6
     penalties:
-      satFat: 7.3
+      satFat: 7.2
       freeSugar: 0.7
-      sodium: 39.6
-    coverage: 0.93
+      sodium: 40.7
+    coverage: 0.94
     energySources:
       - name: "olive oil"
-        pct: 64
+        pct: 63
       - name: "tapioca flour"
         pct: 18
       - name: "vegetable broth"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 89.2
+    minimallyProcessedPct: 88.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -164,21 +164,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.287
-    estimatedShare: 0.518
+    load: 0.344
+    estimatedShare: 0.523
     ratios:
-      oligos: 0.287
+      oligos: 0.344
       fructose: 0.01
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.055
+      fructan_g: 0.067
       gos_g: 0.005
       excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.061
+      total_g: 0.073
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

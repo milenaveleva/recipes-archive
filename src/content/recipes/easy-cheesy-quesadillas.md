@@ -72,7 +72,7 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
@@ -109,11 +109,10 @@ nutrition:
     vitK: 12
   processing:
     minimallyProcessedPct: 0.3
-    ultraProcessedPct: 99.7
+    ultraProcessedPct: 53.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "cheddar"
       - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:

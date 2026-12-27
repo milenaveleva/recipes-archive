@@ -64,8 +64,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 84
-    energyKj: 352
+    energyKcal: 83
+    energyKj: 348
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
@@ -90,21 +90,21 @@ nutrition:
   inflammation:
     score: 0.8
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
-    nrf: -23.6
-    nr: 22.7
-    lim: 46.3
+    nrf: -23.9
+    nr: 22.9
+    lim: 46.8
     penalties:
       satFat: 0.1
-      freeSugar: 46
+      freeSugar: 46.5
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "caster sugar"
-        pct: 89
+        pct: 90
       - name: "rhubarb"
         pct: 6
       - name: "orange juice"

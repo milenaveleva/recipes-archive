@@ -71,15 +71,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 43
-    energyKj: 178
-    protein_g: 1.1
+    energyKj: 180
+    protein_g: 1.2
     fat_g: 0.2
     satFat_g: 0
     carbs_g: 8.9
     fiber_g: 0.5
     sugar_g: 4.9
-    sodium_mg: 278
-    availableCarb_g: 8.3
+    sodium_mg: 300
+    availableCarb_g: 8.4
   glycemic:
     gi: 61
     gl: 5
@@ -96,18 +96,18 @@ nutrition:
   inflammation:
     score: 0.4
     band: mildly-pro-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.029
+    method: fii v11
+    aromaticAdjustment: -0.03
   balance:
     score: 1
     band: poor
-    nrf: -25.1
-    nr: 24.2
-    lim: 49.3
+    nrf: -26.3
+    nr: 24.8
+    lim: 51.1
     penalties:
       satFat: 0.5
-      freeSugar: 20.4
-      sodium: 28.4
+      freeSugar: 20.3
+      sodium: 30.3
     coverage: 1
     energySources:
       - name: "honey"
@@ -119,7 +119,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 64
+    minimallyProcessedPct: 63.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -131,18 +131,18 @@ nutrition:
     load: 1.854
     estimatedShare: 0
     ratios:
-      oligos: 1.367
+      oligos: 1.376
       fructose: 1.854
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.274
+      fructan_g: 0.276
       gos_g: 0.003
       excessFructose_g: 0.278
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.555
+      total_g: 0.558
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

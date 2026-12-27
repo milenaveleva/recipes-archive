@@ -169,8 +169,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 369
-    energyKj: 1544
+    energyKcal: 366
+    energyKj: 1532
     protein_g: 11.1
     fat_g: 1.5
     satFat_g: 0.5
@@ -185,7 +185,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: 0
@@ -193,26 +193,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.027
+    score: -1
+    band: anti-inflammatory
+    method: fii v11
+    aromaticAdjustment: -0.028
   dietaryAge:
     rating: 5
     band: moderate
-    cmlPer100kcal: 0.181
+    cmlPer100kcal: 0.182
     coverage: 0.89
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 8
     band: high
-    nrf: 96.7
-    nr: 104.1
+    nrf: 97.4
+    nr: 104.8
     lim: 7.4
     penalties:
       satFat: 0.7
       freeSugar: 0.2
-      sodium: 6.5
+      sodium: 6.6
     coverage: 0.99
     energySources:
       - name: "potatoes"
@@ -250,21 +250,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.399
-    estimatedShare: 0.055
+    load: 7.047
+    estimatedShare: 0.058
     ratios:
-      oligos: 6.399
+      oligos: 7.047
       fructose: 0.456
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.194
+      fructan_g: 1.324
       gos_g: 0.085
       excessFructose_g: 0.068
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.348
+      total_g: 1.478
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

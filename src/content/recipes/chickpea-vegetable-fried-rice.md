@@ -222,16 +222,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 488
-    energyKj: 2042
-    protein_g: 13.6
+    energyKcal: 491
+    energyKj: 2053
+    protein_g: 14
     fat_g: 11.5
     satFat_g: 1.7
-    carbs_g: 85.6
+    carbs_g: 85.8
     fiber_g: 6.5
-    sugar_g: 9.8
-    sodium_mg: 929
-    availableCarb_g: 78.7
+    sugar_g: 9.9
+    sodium_mg: 1092
+    availableCarb_g: 78.9
   glycemic:
     gi: 62
     gl: 48
@@ -240,51 +240,51 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.013
+    method: fii v11
+    aromaticAdjustment: -0.014
   balance:
     score: 6
     band: moderate
-    nrf: 34.8
-    nr: 46.7
-    lim: 11.9
+    nrf: 33.7
+    nr: 47
+    lim: 13.3
     penalties:
       satFat: 1.8
       freeSugar: 1.8
-      sodium: 8.3
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 56
       - name: "chickpeas"
-        pct: 16
+        pct: 15
       - name: "sesame oil"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 83
-    manganese: 54
+    manganese: 56
     magnesium: 38
-    phosphorus: 27
-    niacin: 20
-    folate: 19
+    phosphorus: 28
+    niacin: 21
+    folate: 20
     vitE: 17
-    iron: 16
+    iron: 17
+    vitB6: 15
     copper: 15
-    vitB6: 14
-    potassium: 13
-    riboflavin: 11
+    potassium: 14
+    riboflavin: 12
   processing:
-    minimallyProcessedPct: 96.8
+    minimallyProcessedPct: 96.2
     ultraProcessedPct: 0.1
     band: minimally-processed
     containsUltraProcessed: true
@@ -295,21 +295,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.603
-    estimatedShare: 0.007
+    load: 3.926
+    estimatedShare: 0.006
     ratios:
-      oligos: 3.603
+      oligos: 3.926
       fructose: 2.681
-      polyols: 0.319
+      polyols: 0.32
       lactose: 0
     perServing:
-      fructan_g: 0.514
+      fructan_g: 0.593
       gos_g: 0.325
       excessFructose_g: 0.402
       lactose_g: 0
       sorbitol_g: 0.064
       mannitol_g: 0
-      total_g: 1.305
+      total_g: 1.385
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

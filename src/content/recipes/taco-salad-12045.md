@@ -175,7 +175,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 68
   nutriScore:
     grade: A
     points: 0
@@ -183,9 +183,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.006
   balance:
     score: 7
@@ -229,33 +229,31 @@ nutrition:
     selenium: 15
   processing:
     minimallyProcessedPct: 42.6
-    ultraProcessedPct: 49.6
+    ultraProcessedPct: 22.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "corn tortillas"
-      - "grated cheddar"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.335
-    estimatedShare: 0.003
+    load: 3.709
+    estimatedShare: 0.002
     ratios:
-      oligos: 3.335
+      oligos: 3.709
       fructose: 2.515
       polyols: 0.741
       lactose: 0.12
     perServing:
-      fructan_g: 0.452
+      fructan_g: 0.534
       gos_g: 0.303
       excessFructose_g: 0.377
       lactose_g: 0.12
       sorbitol_g: 0.148
       mannitol_g: 0
-      total_g: 1.401
+      total_g: 1.483
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

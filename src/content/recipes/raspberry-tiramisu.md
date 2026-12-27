@@ -92,8 +92,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 535
-    energyKj: 2240
+    energyKcal: 534
+    energyKj: 2233
     protein_g: 13.5
     fat_g: 37
     satFat_g: 23.5
@@ -118,13 +118,13 @@ nutrition:
   inflammation:
     score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 2
     band: poor
     nrf: 0.6
-    nr: 30.7
-    lim: 30.1
+    nr: 30.8
+    lim: 30.2
     penalties:
       satFat: 22
       freeSugar: 7.2
@@ -134,7 +134,7 @@ nutrition:
       - name: "mascarpone"
         pct: 58
       - name: "whole-wheat ladyfingers"
-        pct: 13
+        pct: 14
       - name: "eggs"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,7 +157,7 @@ nutrition:
     iron: 12
     copper: 11
   processing:
-    minimallyProcessedPct: 29
+    minimallyProcessedPct: 28.8
     ultraProcessedPct: 13.5
     band: moderately-processed
     containsUltraProcessed: true

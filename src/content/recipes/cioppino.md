@@ -201,14 +201,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 324
-    energyKj: 1354
+    energyKj: 1355
     protein_g: 35.4
     fat_g: 10.3
     satFat_g: 1.9
     carbs_g: 23.8
     fiber_g: 3.4
     sugar_g: 8.8
-    sodium_mg: 781
+    sodium_mg: 787
     availableCarb_g: 20.4
   glycemic:
     gi: 63
@@ -216,7 +216,7 @@ nutrition:
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 67
   nutriScore:
     grade: A
     points: -1
@@ -224,20 +224,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 7
     band: moderate
     nrf: 62.3
-    nr: 77.7
-    lim: 15.3
+    nr: 77.6
+    lim: 15.4
     penalties:
       satFat: 2.9
       freeSugar: 1.9
-      sodium: 10.5
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "whole-wheat sourdough bread"
@@ -281,24 +281,24 @@ nutrition:
       - "low-FODMAP vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.343
-    estimatedShare: 0.477
+    load: 1.698
+    estimatedShare: 0.395
     ratios:
-      oligos: 1.343
+      oligos: 1.698
       fructose: 0.523
       polyols: 0
       lactose: 0.003
     perServing:
-      fructan_g: 0.281
+      fructan_g: 0.352
       gos_g: 0.027
       excessFructose_g: 0.078
       lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.389
+      total_g: 0.46
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

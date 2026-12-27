@@ -143,7 +143,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 4
@@ -181,32 +181,31 @@ nutrition:
     vitB6: 11
   processing:
     minimallyProcessedPct: 16.7
-    ultraProcessedPct: 78.2
+    ultraProcessedPct: 40.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat tortillas"
-      - "cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.403
+    load: 1.411
     estimatedShare: 0
     ratios:
-      oligos: 1.403
+      oligos: 1.411
       fructose: 0.192
       polyols: 0.001
       lactose: 0.04
     perServing:
-      fructan_g: 0.364
+      fructan_g: 0.366
       gos_g: 0.057
       excessFructose_g: 0.029
       lactose_g: 0.04
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.49
+      total_g: 0.492
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -140,23 +140,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 323
-    energyKj: 1351
+    energyKcal: 325
+    energyKj: 1360
     protein_g: 11
     fat_g: 5.9
     satFat_g: 1.3
-    carbs_g: 60.9
+    carbs_g: 61.4
     fiber_g: 7.8
     sugar_g: 14
     sodium_mg: 576
-    availableCarb_g: 51.1
+    availableCarb_g: 51.7
   glycemic:
     gi: 59
     gl: 31
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 67
   nutriScore:
     grade: B
     points: 2
@@ -166,18 +166,18 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.013
+    method: fii v11
+    aromaticAdjustment: -0.014
   balance:
     score: 6
     band: moderate
-    nrf: 47.8
-    nr: 62.5
-    lim: 14.7
+    nrf: 47.5
+    nr: 62.1
+    lim: 14.6
     penalties:
       satFat: 2
-      freeSugar: 5
-      sodium: 7.8
+      freeSugar: 4.9
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "crackers"
@@ -207,7 +207,7 @@ nutrition:
     potassium: 14
     iron: 13
   processing:
-    minimallyProcessedPct: 60.8
+    minimallyProcessedPct: 61
     ultraProcessedPct: 2.4
     band: minimally-processed
     containsUltraProcessed: true
@@ -221,18 +221,18 @@ nutrition:
     load: 19.719
     estimatedShare: 0
     ratios:
-      oligos: 3.618
+      oligos: 3.876
       fructose: 3.804
       polyols: 19.719
       lactose: 0.96
     perServing:
-      fructan_g: 0.797
+      fructan_g: 0.854
       gos_g: 0.094
       excessFructose_g: 0.571
       lactose_g: 0.96
       sorbitol_g: 0.001
       mannitol_g: 3.944
-      total_g: 6.366
+      total_g: 6.423
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

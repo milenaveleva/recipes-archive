@@ -142,18 +142,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 363
-    energyKj: 1517
+    energyKj: 1518
     protein_g: 25.1
     fat_g: 12.7
     satFat_g: 2.2
     carbs_g: 39
     fiber_g: 6.9
     sugar_g: 21.4
-    sodium_mg: 416
+    sodium_mg: 430
     availableCarb_g: 31.3
   glycemic:
     gi: 49
-    gl: 16
+    gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -165,9 +165,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.018
   dietaryAge:
     rating: 7
@@ -178,13 +178,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 110
+    nrf: 109.8
     nr: 118.9
-    lim: 8.9
+    lim: 9.1
     penalties:
       satFat: 3
       freeSugar: 1
-      sodium: 5
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "peanuts"
@@ -218,7 +218,7 @@ nutrition:
     choline: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 70.5
+    minimallyProcessedPct: 70.4
     ultraProcessedPct: 10.1
     band: moderately-processed
     containsUltraProcessed: true
@@ -232,18 +232,18 @@ nutrition:
     load: 4.529
     estimatedShare: 0
     ratios:
-      oligos: 2.631
+      oligos: 3.249
       fructose: 4.475
       polyols: 0.054
       lactose: 0.8
     perServing:
-      fructan_g: 0.491
+      fructan_g: 0.615
       gos_g: 0.105
       excessFructose_g: 0.671
       lactose_g: 0.8
       sorbitol_g: 0.011
       mannitol_g: 0
-      total_g: 2.078
+      total_g: 2.202
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -106,9 +106,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.007
   balance:
     score: 6
@@ -152,24 +152,24 @@ nutrition:
       - "stale whole-wheat crescent rolls"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.406
+    load: 3.793
     estimatedShare: 0
     ratios:
-      oligos: 3.406
+      oligos: 3.793
       fructose: 0.813
       polyols: 0.652
       lactose: 0
     perServing:
-      fructan_g: 0.678
+      fructan_g: 0.755
       gos_g: 0.102
       excessFructose_g: 0.122
       lactose_g: 0
       sorbitol_g: 0.13
       mannitol_g: 0
-      total_g: 1.032
+      total_g: 1.109
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

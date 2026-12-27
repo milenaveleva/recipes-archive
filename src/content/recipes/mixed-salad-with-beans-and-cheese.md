@@ -164,7 +164,7 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 77
   nutriScore:
     grade: C
     points: 8
@@ -174,8 +174,8 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.016
+    method: fii v11
+    aromaticAdjustment: -0.017
   balance:
     score: 5
     band: moderate
@@ -220,12 +220,9 @@ nutrition:
     choline: 20
   processing:
     minimallyProcessedPct: 70.5
-    ultraProcessedPct: 25.9
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "cheddar cheese"
-      - "smoked Edam cheese"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

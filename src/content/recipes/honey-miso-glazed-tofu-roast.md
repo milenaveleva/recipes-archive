@@ -70,15 +70,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1808
-    protein_g: 36.2
+    energyKcal: 433
+    energyKj: 1811
+    protein_g: 36.4
     fat_g: 21.4
     satFat_g: 3
     carbs_g: 26.3
     fiber_g: 5.1
     sugar_g: 19.4
-    sodium_mg: 591
+    sodium_mg: 635
     availableCarb_g: 21.2
   glycemic:
     gi: 54
@@ -89,24 +89,24 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 48.8
-    nr: 65.8
-    lim: 17
+    nrf: 48.5
+    nr: 65.9
+    lim: 17.4
     penalties:
       satFat: 3.5
       freeSugar: 7.6
-      sodium: 5.9
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "extra firm tofu"
@@ -118,15 +118,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 143
+    manganese: 144
     calcium: 108
     copper: 89
     selenium: 65
     riboflavin: 45
     niacin: 44
     zinc: 35
-    phosphorus: 32
-    iron: 31
+    phosphorus: 33
+    iron: 32
     magnesium: 31
     thiamin: 29
     folate: 16
@@ -143,21 +143,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.45
+    load: 3.451
     estimatedShare: 0
     ratios:
-      oligos: 1.205
+      oligos: 1.223
       fructose: 3.45
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.02
+      fructan_g: 0.026
       gos_g: 0.341
       excessFructose_g: 0.518
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.879
+      total_g: 0.885
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

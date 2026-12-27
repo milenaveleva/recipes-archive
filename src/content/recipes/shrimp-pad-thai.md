@@ -149,22 +149,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 761
-    energyKj: 3182
-    protein_g: 37.4
+    energyKj: 3185
+    protein_g: 37.5
     fat_g: 28.2
     satFat_g: 4.3
-    carbs_g: 92.6
+    carbs_g: 92.7
     fiber_g: 6.5
     sugar_g: 25.9
-    sodium_mg: 1927
+    sodium_mg: 1970
     availableCarb_g: 86.1
   glycemic:
-    gi: 54
-    gl: 45
-    giBand: low
+    gi: 68
+    gl: 57
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 26
   nutriScore:
     grade: C
     points: 5
@@ -174,8 +174,8 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   dietaryAge:
     rating: 5
     band: moderate
@@ -185,13 +185,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.1
-    nr: 42.5
-    lim: 19.4
+    nrf: 22.9
+    nr: 42.6
+    lim: 19.6
     penalties:
       satFat: 2.8
       freeSugar: 5.5
-      sodium: 11
+      sodium: 11.3
     coverage: 1
     energySources:
       - name: "brown rice noodles"
@@ -211,21 +211,21 @@ nutrition:
     iron: 35
     selenium: 35
     vitC: 31
-    riboflavin: 28
-    manganese: 28
+    riboflavin: 29
+    manganese: 29
     choline: 27
     folate: 26
-    pantothenicAcid: 24
+    pantothenicAcid: 25
     vitB6: 21
     vitB12: 19
+    phosphorus: 18
     potassium: 18
     calcium: 17
-    phosphorus: 17
     thiamin: 15
     zinc: 15
     vitA: 13
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -237,18 +237,18 @@ nutrition:
     load: 8.016
     estimatedShare: 0
     ratios:
-      oligos: 5.675
+      oligos: 5.993
       fructose: 8.015
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.016
+      fructan_g: 1.081
       gos_g: 0.183
       excessFructose_g: 1.202
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.401
+      total_g: 2.466
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

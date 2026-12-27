@@ -158,14 +158,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 266
-    energyKj: 1113
-    protein_g: 13.1
+    energyKj: 1115
+    protein_g: 13.2
     fat_g: 5.2
     satFat_g: 0.8
-    carbs_g: 47
-    fiber_g: 10.7
+    carbs_g: 47.1
+    fiber_g: 10.8
     sugar_g: 12.9
-    sodium_mg: 25
+    sodium_mg: 26
     availableCarb_g: 36.3
   glycemic:
     gi: 39
@@ -173,7 +173,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: -5
@@ -183,13 +183,13 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 7
     band: moderate
-    nrf: 63.1
-    nr: 68
+    nrf: 63.7
+    nr: 68.6
     lim: 4.9
     penalties:
       satFat: 1.5
@@ -211,45 +211,44 @@ nutrition:
     iron: 27
     niacin: 26
     folate: 23
+    vitC: 21
     magnesium: 21
     potassium: 21
-    vitC: 20
+    vitB6: 18
     thiamin: 17
-    vitB6: 17
     phosphorus: 17
     vitE: 16
+    vitK: 15
     zinc: 14
-    vitK: 12
     riboflavin: 12
     pantothenicAcid: 12
   processing:
     minimallyProcessedPct: 79.4
-    ultraProcessedPct: 20.6
-    band: highly-processed
+    ultraProcessedPct: 10.3
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "plain soy yogurt"
       - "canned tomato purée"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.426
+    load: 8.959
     estimatedShare: 0.051
     ratios:
-      oligos: 8.426
+      oligos: 8.959
       fructose: 1.515
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.399
+      fructan_g: 1.506
       gos_g: 0.512
       excessFructose_g: 0.227
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.139
+      total_g: 2.246
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

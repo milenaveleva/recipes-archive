@@ -53,7 +53,7 @@ nutrition:
   inflammation:
     score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
@@ -65,6 +65,8 @@ nutrition:
       freeSugar: 45.5
       sodium: 0
     coverage: 0
+    underReported:
+      - vitE
     energySources:
       - name: "pure plum juice"
         pct: 100
@@ -83,18 +85,18 @@ nutrition:
     load: 4.063
     estimatedShare: 0
     ratios:
-      oligos: 0.283
+      oligos: 0.143
       fructose: 0
       polyols: 4.063
       lactose: 0
     perServing:
-      fructan_g: 0.056
+      fructan_g: 0.028
       gos_g: 0.001
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.813
       mannitol_g: 0
-      total_g: 0.869
+      total_g: 0.841
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -91,7 +91,7 @@ nutrition:
   inflammation:
     score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 1
     band: low

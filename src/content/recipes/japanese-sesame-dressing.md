@@ -80,58 +80,58 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 84
-    energyKj: 351
-    protein_g: 3.5
+    energyKcal: 85
+    energyKj: 354
+    protein_g: 3.6
     fat_g: 6.1
     satFat_g: 1.1
-    carbs_g: 4.4
+    carbs_g: 4.5
     fiber_g: 1.2
     sugar_g: 2.8
-    sodium_mg: 316
+    sodium_mg: 359
     availableCarb_g: 3.2
   glycemic:
-    gi: 50
+    gi: 49
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 77
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
-    nrf: 9
-    nr: 36.9
-    lim: 27.9
+    nrf: 7.5
+    nr: 37.4
+    lim: 29.9
     penalties:
       satFat: 6.3
       freeSugar: 5.2
-      sodium: 16.4
+      sodium: 18.4
     coverage: 1
     energySources:
       - name: "white sesame seeds"
         pct: 70
       - name: "Greek yogurt"
-        pct: 12
+        pct: 11
       - name: "honey"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 15
-    manganese: 10
+    manganese: 11
   processing:
-    minimallyProcessedPct: 91.7
+    minimallyProcessedPct: 90.9
     ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true
@@ -145,18 +145,18 @@ nutrition:
     load: 1.168
     estimatedShare: 0.001
     ratios:
-      oligos: 0.809
+      oligos: 0.824
       fructose: 1.167
       polyols: 0.001
       lactose: 0.4
     perServing:
-      fructan_g: 0.105
+      fructan_g: 0.11
       gos_g: 0.13
       excessFructose_g: 0.175
       lactose_g: 0.4
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.81
+      total_g: 0.814
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

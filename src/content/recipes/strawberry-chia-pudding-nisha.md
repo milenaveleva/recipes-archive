@@ -96,8 +96,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 368
-    energyKj: 1539
+    energyKcal: 366
+    energyKj: 1531
     protein_g: 20.7
     fat_g: 16.2
     satFat_g: 3.9
@@ -120,17 +120,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 7
     band: moderate
-    nrf: 68
-    nr: 73.8
-    lim: 5.8
+    nrf: 68.3
+    nr: 74.2
+    lim: 5.9
     penalties:
-      satFat: 5.3
+      satFat: 5.4
       freeSugar: 0
       sodium: 0.5
     coverage: 1
@@ -140,7 +140,7 @@ nutrition:
       - name: "chia seeds"
         pct: 27
       - name: "Medjool dates"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -174,18 +174,18 @@ nutrition:
     load: 4.8
     estimatedShare: 1
     ratios:
-      oligos: 4.45
+      oligos: 4.625
       fructose: 1.002
       polyols: 0.451
       lactose: 4.8
     perServing:
-      fructan_g: 0.366
+      fructan_g: 0.401
       gos_g: 0.949
       excessFructose_g: 0.15
       lactose_g: 4.8
       sorbitol_g: 0.09
       mannitol_g: 0
-      total_g: 6.355
+      total_g: 6.39
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -151,9 +151,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.008
   balance:
     score: 6
@@ -183,21 +183,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.246
-    estimatedShare: 0.19
+    load: 0.283
+    estimatedShare: 0.169
     ratios:
-      oligos: 0.246
+      oligos: 0.283
       fructose: 0.178
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.038
+      fructan_g: 0.046
       gos_g: 0.022
       excessFructose_g: 0.027
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.087
+      total_g: 0.095
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

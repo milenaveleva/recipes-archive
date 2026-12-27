@@ -112,8 +112,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1259
+    energyKcal: 299
+    energyKj: 1251
     protein_g: 2.9
     fat_g: 12
     satFat_g: 1.3
@@ -131,23 +131,23 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
-    nrf: 5.4
-    nr: 15.9
-    lim: 10.5
+    nrf: 5.5
+    nr: 16
+    lim: 10.6
     penalties:
       satFat: 2.2
-      freeSugar: 8.2
+      freeSugar: 8.3
       sodium: 0.1
     coverage: 1
     energySources:
@@ -156,7 +156,7 @@ nutrition:
       - name: "walnuts"
         pct: 29
       - name: "honey"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -110,23 +110,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 409
-    energyKj: 1712
-    protein_g: 16
+    energyKcal: 410
+    energyKj: 1715
+    protein_g: 16.1
     fat_g: 14.9
     satFat_g: 1.9
-    carbs_g: 54.9
-    fiber_g: 4.6
+    carbs_g: 55
+    fiber_g: 4.7
     sugar_g: 2.9
-    sodium_mg: 1051
-    availableCarb_g: 50.3
+    sodium_mg: 1095
+    availableCarb_g: 50.4
   glycemic:
-    gi: 50
-    gl: 25
-    giBand: low
+    gi: 70
+    gl: 35
+    giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 0
   nutriScore:
     grade: C
     points: 3
@@ -136,8 +136,8 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.007
+    method: fii v11
+    aromaticAdjustment: -0.008
   dietaryAge:
     rating: 2
     band: low
@@ -147,13 +147,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.4
-    nr: 46.9
-    lim: 13.5
+    nrf: 33.1
+    nr: 47
+    lim: 13.9
     penalties:
       satFat: 2.3
       freeSugar: 0
-      sodium: 11.2
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "blocks brown rice ramen noodles"
@@ -173,13 +173,14 @@ nutrition:
     niacin: 21
     copper: 20
     vitA: 16
-    iron: 15
-    riboflavin: 14
+    iron: 16
+    riboflavin: 15
     phosphorus: 12
     calcium: 11
+    folate: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 76.7
+    minimallyProcessedPct: 76.6
     ultraProcessedPct: 1.7
     band: minimally-processed
     containsUltraProcessed: true
@@ -193,18 +194,18 @@ nutrition:
     load: 0.606
     estimatedShare: 0.001
     ratios:
-      oligos: 0.574
+      oligos: 0.592
       fructose: 0.36
       polyols: 0.246
       lactose: 0
     perServing:
-      fructan_g: 0.024
+      fructan_g: 0.03
       gos_g: 0.138
       excessFructose_g: 0.054
       lactose_g: 0
       sorbitol_g: 0.049
       mannitol_g: 0
-      total_g: 0.266
+      total_g: 0.271
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

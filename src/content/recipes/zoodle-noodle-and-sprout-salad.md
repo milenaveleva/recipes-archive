@@ -164,15 +164,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 354
-    energyKj: 1482
-    protein_g: 18.2
+    energyKcal: 355
+    energyKj: 1485
+    protein_g: 18.3
     fat_g: 20.8
     satFat_g: 3.3
-    carbs_g: 26.5
+    carbs_g: 26.6
     fiber_g: 6.4
     sugar_g: 6.7
-    sodium_mg: 272
+    sodium_mg: 316
     availableCarb_g: 20.2
   glycemic:
     gi: 38
@@ -190,22 +190,22 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.004
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
-    nr: 50.3
-    lim: 9
+    nrf: 40.8
+    nr: 50.4
+    lim: 9.5
     penalties:
       satFat: 4.7
       freeSugar: 1
-      sodium: 3.3
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "chickpea spaghetti"
-        pct: 28
+        pct: 27
       - name: "extra-firm tofu"
         pct: 22
       - name: "garlic-infused olive oil"
@@ -213,7 +213,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 40
+    manganese: 41
     copper: 33
     niacin: 31
     calcium: 29
@@ -227,12 +227,12 @@ nutrition:
     folate: 13
     phosphorus: 13
     thiamin: 12
+    riboflavin: 12
     zinc: 12
-    riboflavin: 11
     vitB6: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 77.1
+    minimallyProcessedPct: 76.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -241,21 +241,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.273
-    estimatedShare: 0.167
+    load: 2.497
+    estimatedShare: 0.152
     ratios:
-      oligos: 2.273
+      oligos: 2.497
       fructose: 0.871
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.126
+      fructan_g: 0.19
       gos_g: 0.534
       excessFructose_g: 0.131
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.791
+      total_g: 0.854
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

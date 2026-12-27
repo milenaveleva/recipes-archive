@@ -89,9 +89,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v10
+    score: -1
+    band: anti-inflammatory
+    method: fii v11
   balance:
     score: 9
     band: high
@@ -103,6 +103,8 @@ nutrition:
       freeSugar: 30.4
       sodium: 1
     coverage: 0
+    underReported:
+      - vitE
     energySources:
       - name: "strawberries"
         pct: 30

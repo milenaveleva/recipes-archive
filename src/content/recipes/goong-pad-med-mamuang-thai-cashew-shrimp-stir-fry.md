@@ -131,23 +131,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 909
-    energyKj: 3803
-    protein_g: 43.7
+    energyKcal: 910
+    energyKj: 3808
+    protein_g: 43.9
     fat_g: 39.6
     satFat_g: 6.4
-    carbs_g: 98.1
+    carbs_g: 98.2
     fiber_g: 6.7
     sugar_g: 18
-    sodium_mg: 1124
-    availableCarb_g: 90.7
+    sodium_mg: 1183
+    availableCarb_g: 90.8
   glycemic:
     gi: 63
     gl: 55
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 91
   nutriScore:
     grade: B
     points: 2
@@ -157,8 +157,8 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   dietaryAge:
     rating: 5
     band: moderate
@@ -168,13 +168,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
+    nrf: 43.3
     nr: 54.7
-    lim: 11.2
+    lim: 11.4
     penalties:
       satFat: 3.5
       freeSugar: 2.2
-      sodium: 5.4
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "raw cashews"
@@ -187,13 +187,13 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 160
-    manganese: 151
+    manganese: 152
     vitC: 120
-    niacin: 89
+    niacin: 90
     magnesium: 81
     vitE: 71
     vitK: 71
-    vitB6: 53
+    vitB6: 54
     thiamin: 50
     iron: 50
     selenium: 47
@@ -206,7 +206,7 @@ nutrition:
     folate: 17
     vitA: 13
   processing:
-    minimallyProcessedPct: 98.4
+    minimallyProcessedPct: 98.3
     ultraProcessedPct: 1
     band: minimally-processed
     containsUltraProcessed: true
@@ -217,21 +217,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.368
-    estimatedShare: 0.447
+    load: 14.821
+    estimatedShare: 0.435
     ratios:
-      oligos: 14.368
+      oligos: 14.821
       fructose: 1.914
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.873
+      fructan_g: 1.966
       gos_g: 1.614
       excessFructose_g: 0.287
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.774
+      total_g: 3.868
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

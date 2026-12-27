@@ -148,23 +148,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1268
-    protein_g: 13.7
+    energyKcal: 304
+    energyKj: 1271
+    protein_g: 13.8
     fat_g: 14.7
     satFat_g: 2
-    carbs_g: 34.6
+    carbs_g: 34.7
     fiber_g: 10.2
     sugar_g: 8.9
-    sodium_mg: 276
-    availableCarb_g: 21.2
+    sodium_mg: 320
+    availableCarb_g: 21.3
   glycemic:
     gi: 25
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 56
   nutriScore:
     grade: A
     points: -5
@@ -172,20 +172,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 8
     band: high
-    nrf: 82.9
+    nrf: 82.3
     nr: 90.4
-    lim: 7.5
+    lim: 8.1
     penalties:
       satFat: 3.3
       freeSugar: 0.2
-      sodium: 4
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -198,24 +198,24 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 114
-    manganese: 82
+    manganese: 83
     folate: 50
     copper: 49
     vitK: 48
     vitB6: 40
     pantothenicAcid: 38
+    niacin: 30
     thiamin: 29
-    niacin: 29
     vitE: 25
     choline: 24
+    riboflavin: 22
+    phosphorus: 22
     potassium: 22
-    riboflavin: 21
-    phosphorus: 21
     magnesium: 18
     zinc: 18
     iron: 16
   processing:
-    minimallyProcessedPct: 95.3
+    minimallyProcessedPct: 95.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -227,18 +227,18 @@ nutrition:
     load: 31.691
     estimatedShare: 0
     ratios:
-      oligos: 10.881
+      oligos: 11.388
       fructose: 1.873
       polyols: 31.691
       lactose: 0
     perServing:
-      fructan_g: 1.927
+      fructan_g: 2.04
       gos_g: 0.406
       excessFructose_g: 0.281
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 6.338
-      total_g: 8.952
+      total_g: 9.065
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

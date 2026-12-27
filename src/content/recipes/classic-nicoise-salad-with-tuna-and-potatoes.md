@@ -131,7 +131,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 329
-    energyKj: 1377
+    energyKj: 1375
     protein_g: 18.5
     fat_g: 20.4
     satFat_g: 3.5
@@ -146,7 +146,7 @@ nutrition:
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: 0
@@ -156,7 +156,7 @@ nutrition:
   inflammation:
     score: -1.4
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.006
   dietaryAge:
     rating: 4
@@ -168,7 +168,7 @@ nutrition:
     score: 7
     band: moderate
     nrf: 54.4
-    nr: 64.7
+    nr: 64.8
     lim: 10.3
     penalties:
       satFat: 5.4
@@ -177,7 +177,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 37
       - name: "eggs"
         pct: 16
       - name: "baby potatoes"
@@ -218,18 +218,18 @@ nutrition:
     load: 2.152
     estimatedShare: 0
     ratios:
-      oligos: 0.717
+      oligos: 0.721
       fructose: 1.977
       polyols: 0.175
       lactose: 0
     perServing:
       fructan_g: 0.142
-      gos_g: 0.001
+      gos_g: 0.002
       excessFructose_g: 0.297
       lactose_g: 0
       sorbitol_g: 0.035
       mannitol_g: 0.022
-      total_g: 0.497
+      total_g: 0.498
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

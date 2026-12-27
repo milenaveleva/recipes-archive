@@ -189,16 +189,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 288
-    energyKj: 1204
-    protein_g: 17.9
+    energyKcal: 289
+    energyKj: 1208
+    protein_g: 18.1
     fat_g: 11.7
     satFat_g: 1.7
-    carbs_g: 31.4
+    carbs_g: 31.5
     fiber_g: 8.1
     sugar_g: 11.4
-    sodium_mg: 496
-    availableCarb_g: 23.3
+    sodium_mg: 550
+    availableCarb_g: 23.4
   glycemic:
     gi: 50
     gl: 11
@@ -215,18 +215,18 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.04
+    method: fii v11
+    aromaticAdjustment: -0.042
   balance:
     score: 7
     band: moderate
-    nrf: 59.8
+    nrf: 59.1
     nr: 73.3
-    lim: 13.5
+    lim: 14.3
     penalties:
       satFat: 3
       freeSugar: 3
-      sodium: 7.5
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "super-firm tofu"
@@ -239,8 +239,8 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     niacin: 63
-    manganese: 58
-    copper: 47
+    manganese: 59
+    copper: 48
     pantothenicAcid: 44
     selenium: 31
     riboflavin: 30
@@ -248,18 +248,18 @@ nutrition:
     vitK: 28
     phosphorus: 27
     vitA: 26
+    vitB6: 25
     calcium: 25
     magnesium: 25
     zinc: 25
     thiamin: 24
-    vitB6: 24
     iron: 21
     vitC: 17
     potassium: 17
     vitE: 15
     choline: 10
   processing:
-    minimallyProcessedPct: 62.3
+    minimallyProcessedPct: 62.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -268,21 +268,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.023
-    estimatedShare: 0.134
+    load: 4.042
+    estimatedShare: 0.133
     ratios:
-      oligos: 4.023
+      oligos: 4.042
       fructose: 1.867
       polyols: 1.822
       lactose: 0
     perServing:
-      fructan_g: 0.691
+      fructan_g: 0.697
       gos_g: 0.186
       excessFructose_g: 0.28
       lactose_g: 0
       sorbitol_g: 0.12
       mannitol_g: 0.364
-      total_g: 1.642
+      total_g: 1.648
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

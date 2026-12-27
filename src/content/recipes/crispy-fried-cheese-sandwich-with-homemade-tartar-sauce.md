@@ -129,7 +129,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -173,33 +173,31 @@ nutrition:
     vitK: 13
   processing:
     minimallyProcessedPct: 26.9
-    ultraProcessedPct: 53.6
-    band: highly-processed
+    ultraProcessedPct: 11.9
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "trappista cheese"
       - "whole-wheat breadcrumbs"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.637
-    estimatedShare: 0.123
+    load: 9.524
+    estimatedShare: 0.113
     ratios:
-      oligos: 8.637
+      oligos: 9.524
       fructose: 0
       polyols: 0.003
       lactose: 1.298
     perServing:
-      fructan_g: 1.599
+      fructan_g: 1.781
       gos_g: 0.489
       excessFructose_g: 0
       lactose_g: 1.298
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 3.387
+      total_g: 3.569
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -167,8 +167,8 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   balance:
     score: 6
     band: moderate
@@ -213,32 +213,29 @@ nutrition:
     folate: 19
   processing:
     minimallyProcessedPct: 64.5
-    ultraProcessedPct: 35.5
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "trappista cheese"
-      - "plant-based sour cream"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.262
+    load: 6.909
     estimatedShare: 0
     ratios:
-      oligos: 6.262
+      oligos: 6.909
       fructose: 0.187
       polyols: 0.005
       lactose: 0.09
     perServing:
-      fructan_g: 1.067
+      fructan_g: 1.202
       gos_g: 0.361
       excessFructose_g: 0.028
       lactose_g: 0.09
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 1.547
+      total_g: 1.682
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

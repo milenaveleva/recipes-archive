@@ -131,7 +131,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.007
   balance:
     score: 5
@@ -182,24 +182,24 @@ nutrition:
       - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.397
+    load: 4.684
     estimatedShare: 0
     ratios:
-      oligos: 4.397
+      oligos: 4.684
       fructose: 0
       polyols: 0.023
       lactose: 1.943
     perServing:
-      fructan_g: 1.082
+      fructan_g: 1.168
       gos_g: 0.237
       excessFructose_g: 0
       lactose_g: 1.943
       sorbitol_g: 0.005
       mannitol_g: 0
-      total_g: 3.266
+      total_g: 3.352
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

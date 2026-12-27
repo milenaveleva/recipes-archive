@@ -154,23 +154,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 215
-    energyKj: 901
-    protein_g: 8
+    energyKcal: 216
+    energyKj: 902
+    protein_g: 8.1
     fat_g: 13.5
     satFat_g: 1.3
     carbs_g: 17.4
     fiber_g: 4.2
     sugar_g: 3.1
-    sodium_mg: 185
+    sodium_mg: 207
     availableCarb_g: 13.2
   glycemic:
-    gi: 21
-    gl: 3
+    gi: 37
+    gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: -1
@@ -178,10 +178,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.009
+    score: -1
+    band: anti-inflammatory
+    method: fii v11
+    aromaticAdjustment: -0.01
   dietaryAge:
     rating: 6
     band: moderate
@@ -191,13 +191,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.7
-    nr: 36.8
-    lim: 7.1
+    nrf: 29.3
+    nr: 36.9
+    lim: 7.5
     penalties:
       satFat: 3
       freeSugar: 0.4
-      sodium: 3.7
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "walnuts"
@@ -220,7 +220,7 @@ nutrition:
     zinc: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 98.8
+    minimallyProcessedPct: 98.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -229,21 +229,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.698
-    estimatedShare: 0.174
+    load: 2.957
+    estimatedShare: 0.16
     ratios:
-      oligos: 2.698
+      oligos: 2.957
       fructose: 0.467
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.445
+      fructan_g: 0.505
       gos_g: 0.17
       excessFructose_g: 0.07
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.686
+      total_g: 0.746
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

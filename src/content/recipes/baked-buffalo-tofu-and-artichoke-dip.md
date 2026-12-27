@@ -109,7 +109,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 18
   nutriScore:
     grade: C
     points: 7
@@ -119,7 +119,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -156,24 +156,24 @@ nutrition:
       - "vegan cheese shreds"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
+    rating: 9
+    band: high
     lowFodmap: false
-    load: 1.361
-    estimatedShare: 0.994
+    load: 5.463
+    estimatedShare: 0.074
     ratios:
-      oligos: 1.361
+      oligos: 5.463
       fructose: 0.148
       polyols: 0.25
       lactose: 0.75
     perServing:
-      fructan_g: 0.219
+      fructan_g: 1.04
       gos_g: 0.077
       excessFructose_g: 0.022
       lactose_g: 0.75
       sorbitol_g: 0
       mannitol_g: 0.05
-      total_g: 1.119
+      total_g: 1.939
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

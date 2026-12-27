@@ -190,7 +190,7 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -217,32 +217,31 @@ nutrition:
     folate: 11
   processing:
     minimallyProcessedPct: 17.6
-    ultraProcessedPct: 28.4
+    ultraProcessedPct: 26.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "lactose-free cream cheese"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
-    band: low
-    lowFodmap: true
-    load: 0.632
-    estimatedShare: 0.704
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.728
+    estimatedShare: 0.137
     ratios:
-      oligos: 0.632
+      oligos: 1.728
       fructose: 0.045
       polyols: 0
       lactose: 0.171
     perServing:
-      fructan_g: 0.121
+      fructan_g: 0.34
       gos_g: 0.034
       excessFructose_g: 0.007
       lactose_g: 0.171
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.333
+      total_g: 0.552
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

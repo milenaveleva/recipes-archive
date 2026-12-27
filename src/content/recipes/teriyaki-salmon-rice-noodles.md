@@ -112,23 +112,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 794
-    energyKj: 3321
-    protein_g: 42.3
+    energyKcal: 797
+    energyKj: 3334
+    protein_g: 42.7
     fat_g: 31.6
     satFat_g: 6
-    carbs_g: 88.3
+    carbs_g: 88.6
     fiber_g: 6.3
     sugar_g: 21.1
-    sodium_mg: 1073
-    availableCarb_g: 82
+    sodium_mg: 1250
+    availableCarb_g: 82.2
   glycemic:
-    gi: 51
-    gl: 41
-    giBand: low
+    gi: 66
+    gl: 53
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 26
   nutriScore:
     grade: C
     points: 3
@@ -138,18 +138,18 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 5
     band: moderate
-    nrf: 23.3
-    nr: 37.3
-    lim: 14.1
+    nrf: 22.6
+    nr: 37.5
+    lim: 15
     penalties:
       satFat: 3.8
       freeSugar: 4.4
-      sodium: 5.9
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -165,25 +165,25 @@ nutrition:
     niacin: 133
     selenium: 71
     vitD: 66
-    vitB6: 64
+    vitB6: 65
     vitC: 51
     pantothenicAcid: 51
+    magnesium: 44
     vitK: 43
-    magnesium: 43
-    phosphorus: 39
+    phosphorus: 40
     vitE: 35
     thiamin: 35
-    riboflavin: 30
+    riboflavin: 31
+    manganese: 30
     copper: 29
-    manganese: 28
     choline: 26
-    iron: 23
+    iron: 24
     folate: 21
     potassium: 20
     vitA: 13
     zinc: 13
   processing:
-    minimallyProcessedPct: 98
+    minimallyProcessedPct: 97.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -195,18 +195,18 @@ nutrition:
     load: 7.377
     estimatedShare: 0
     ratios:
-      oligos: 4.867
+      oligos: 5.138
       fructose: 7.375
       polyols: 1.342
       lactose: 0
     perServing:
-      fructan_g: 0.854
+      fructan_g: 0.916
       gos_g: 0.197
       excessFructose_g: 1.106
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.268
-      total_g: 2.427
+      total_g: 2.488
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

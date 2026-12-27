@@ -60,15 +60,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 69
-    energyKj: 289
+    energyKcal: 70
+    energyKj: 291
     protein_g: 5
     fat_g: 3
     satFat_g: 0.7
     carbs_g: 5.8
     fiber_g: 0.3
     sugar_g: 0.3
-    sodium_mg: 266
+    sodium_mg: 295
     availableCarb_g: 5.5
   glycemic:
     gi: 67
@@ -84,31 +84,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 1
     band: low
-    cmlPer100kcal: 0.063
+    cmlPer100kcal: 0.068
     coverage: 0.92
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
-    score: 5
-    band: moderate
-    nrf: 18
-    nr: 39.5
-    lim: 21.6
+    score: 4
+    band: low
+    nrf: 16.7
+    nr: 39.9
+    lim: 23.2
     penalties:
       satFat: 4.8
       freeSugar: 0
-      sodium: 16.7
+      sodium: 18.4
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 59
+        pct: 58
       - name: "short-grain brown rice"
         pct: 30
+      - name: "low-sodium soy sauce"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -116,8 +118,8 @@ nutrition:
     niacin: 16
     vitD: 11
   processing:
-    minimallyProcessedPct: 88.3
-    ultraProcessedPct: 7.8
+    minimallyProcessedPct: 87.7
+    ultraProcessedPct: 7.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -128,21 +130,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.064
-    estimatedShare: 0.067
+    load: 0.076
+    estimatedShare: 0.056
     ratios:
-      oligos: 0.064
+      oligos: 0.076
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.014
+      fructan_g: 0.018
       gos_g: 0.004
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.019
+      total_g: 0.022
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

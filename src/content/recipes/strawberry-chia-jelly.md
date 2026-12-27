@@ -57,7 +57,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 31
-    energyKj: 130
+    energyKj: 129
     protein_g: 0.6
     fat_g: 0.9
     satFat_g: 0.1
@@ -80,27 +80,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 7
     band: moderate
-    nrf: 59.3
-    nr: 80.3
-    lim: 21
+    nrf: 59.7
+    nr: 80.9
+    lim: 21.1
     penalties:
       satFat: 1.3
-      freeSugar: 19.5
+      freeSugar: 19.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "pure maple syrup"
-        pct: 43
+        pct: 44
       - name: "chia seeds"
         pct: 40
       - name: "strawberries"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

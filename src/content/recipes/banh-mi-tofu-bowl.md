@@ -187,15 +187,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 804
-    energyKj: 3366
-    protein_g: 45.5
+    energyKcal: 805
+    energyKj: 3369
+    protein_g: 45.7
     fat_g: 30.6
     satFat_g: 5
-    carbs_g: 91.4
+    carbs_g: 91.5
     fiber_g: 11.3
     sugar_g: 23.2
-    sodium_mg: 1469
+    sodium_mg: 1512
     availableCarb_g: 80.1
   glycemic:
     gi: 63
@@ -203,7 +203,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 2
@@ -213,17 +213,17 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
-    nrf: 47.4
+    nrf: 47.2
     nr: 61.4
-    lim: 14
+    lim: 14.2
     penalties:
       satFat: 3.1
       freeSugar: 2.9
-      sodium: 7.9
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "firm tofu"
@@ -250,13 +250,13 @@ nutrition:
     iron: 41
     vitK: 40
     riboflavin: 36
-    pantothenicAcid: 26
+    pantothenicAcid: 27
+    potassium: 27
     folate: 26
-    potassium: 26
     vitE: 12
     vitB12: 11
   processing:
-    minimallyProcessedPct: 60.6
+    minimallyProcessedPct: 60.5
     ultraProcessedPct: 0.4
     band: minimally-processed
     containsUltraProcessed: true
@@ -264,24 +264,24 @@ nutrition:
       - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.731
-    estimatedShare: 0.762
+    load: 1.909
+    estimatedShare: 0.705
     ratios:
-      oligos: 1.731
+      oligos: 1.909
       fructose: 0.515
       polyols: 0.201
       lactose: 1.12
     perServing:
-      fructan_g: 0.079
+      fructan_g: 0.117
       gos_g: 0.405
       excessFructose_g: 0.077
       lactose_g: 1.12
       sorbitol_g: 0.04
       mannitol_g: 0
-      total_g: 1.722
+      total_g: 1.759
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

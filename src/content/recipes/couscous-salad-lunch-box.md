@@ -133,7 +133,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 2
@@ -143,7 +143,7 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 5
@@ -188,31 +188,29 @@ nutrition:
     vitE: 13
   processing:
     minimallyProcessedPct: 62.5
-    ultraProcessedPct: 15.8
-    band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "sliced Edam"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.458
+    load: 4.687
     estimatedShare: 0
     ratios:
-      oligos: 4.458
+      oligos: 4.687
       fructose: 1.533
       polyols: 0.872
       lactose: 0.012
     perServing:
-      fructan_g: 0.965
+      fructan_g: 1.034
       gos_g: 0.372
       excessFructose_g: 0.23
       lactose_g: 0.012
       sorbitol_g: 0.174
-      mannitol_g: 0
-      total_g: 1.754
+      mannitol_g: 0.004
+      total_g: 1.826
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

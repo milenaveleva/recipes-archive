@@ -114,16 +114,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 531
-    energyKj: 2223
-    protein_g: 15.5
+    energyKcal: 533
+    energyKj: 2229
+    protein_g: 15.7
     fat_g: 21.4
     satFat_g: 3.1
-    carbs_g: 72.1
+    carbs_g: 72.3
     fiber_g: 6.1
     sugar_g: 5.9
-    sodium_mg: 591
-    availableCarb_g: 66
+    sodium_mg: 679
+    availableCarb_g: 66.1
   glycemic:
     gi: 65
     gl: 41
@@ -140,8 +140,8 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   dietaryAge:
     rating: 3
     band: low
@@ -151,13 +151,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.2
-    nr: 36
-    lim: 7.7
+    nrf: 27.7
+    nr: 36.1
+    lim: 8.4
     penalties:
       satFat: 2.9
       freeSugar: 0
-      sodium: 4.8
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -169,14 +169,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 120
+    manganese: 121
     niacin: 55
     selenium: 55
     copper: 41
     vitB6: 40
     thiamin: 39
     vitA: 38
-    phosphorus: 33
+    phosphorus: 34
     magnesium: 31
     riboflavin: 30
     pantothenicAcid: 30
@@ -190,7 +190,7 @@ nutrition:
     vitC: 14
     potassium: 12
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -199,21 +199,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.58
+    load: 12.305
     estimatedShare: 0
     ratios:
-      oligos: 10.58
+      oligos: 12.305
       fructose: 0.82
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 2.011
+      fructan_g: 2.36
       gos_g: 0.135
       excessFructose_g: 0.123
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.27
+      total_g: 2.618
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

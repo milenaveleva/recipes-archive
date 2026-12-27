@@ -116,8 +116,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 526
-    energyKj: 2203
+    energyKcal: 524
+    energyKj: 2191
     protein_g: 12.7
     fat_g: 26.9
     satFat_g: 4.3
@@ -132,7 +132,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -3
@@ -140,14 +140,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 7
     band: moderate
-    nrf: 70.3
-    nr: 81.6
+    nrf: 70.6
+    nr: 82
     lim: 11.3
     penalties:
       satFat: 4.1
@@ -156,7 +156,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "beets"
-        pct: 30
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 23
       - name: "avocado"
@@ -183,7 +183,7 @@ nutrition:
     phosphorus: 23
     calcium: 18
   processing:
-    minimallyProcessedPct: 97
+    minimallyProcessedPct: 96.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -195,18 +195,18 @@ nutrition:
     load: 17.212
     estimatedShare: 0.006
     ratios:
-      oligos: 15.165
+      oligos: 15.559
       fructose: 17.132
       polyols: 0.079
       lactose: 0
     perServing:
-      fructan_g: 2.421
+      fructan_g: 2.5
       gos_g: 0.64
       excessFructose_g: 2.57
       lactose_g: 0
       sorbitol_g: 0.016
       mannitol_g: 0
-      total_g: 5.646
+      total_g: 5.725
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

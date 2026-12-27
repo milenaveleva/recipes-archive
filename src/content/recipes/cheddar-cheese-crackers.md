@@ -92,9 +92,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v10
+    score: -0.1
+    band: neutral
+    method: fii v11
   balance:
     score: 4
     band: low
@@ -123,11 +123,9 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 57.6
-    ultraProcessedPct: 42
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "sharp cheddar"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

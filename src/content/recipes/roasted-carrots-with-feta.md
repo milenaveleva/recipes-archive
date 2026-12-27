@@ -117,18 +117,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 383
-    energyKj: 1602
-    protein_g: 13
+    energyKcal: 385
+    energyKj: 1611
+    protein_g: 13.3
     fat_g: 25.4
     satFat_g: 9.3
-    carbs_g: 28.8
+    carbs_g: 29
     fiber_g: 7.7
     sugar_g: 15.1
-    sodium_mg: 1830
-    availableCarb_g: 21.1
+    sodium_mg: 1962
+    availableCarb_g: 21.3
   glycemic:
-    gi: 35
+    gi: 34
     gl: 7
     giBand: low
     glBand: low
@@ -141,20 +141,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.013
+    method: fii v11
+    aromaticAdjustment: -0.014
   balance:
     score: 7
     band: moderate
-    nrf: 72.9
-    nr: 107.4
-    lim: 34.4
+    nrf: 71.6
+    nr: 107.3
+    lim: 35.7
     penalties:
       satFat: 12.1
       freeSugar: 1.5
-      sodium: 20.8
+      sodium: 22.2
     coverage: 1
     energySources:
       - name: "feta"
@@ -168,26 +168,26 @@ nutrition:
   micronutrients:
     vitA: 232
     vitK: 138
-    riboflavin: 48
+    riboflavin: 49
     vitB6: 36
     vitB12: 35
     vitE: 34
     niacin: 34
-    manganese: 26
+    manganese: 28
     pantothenicAcid: 25
     phosphorus: 24
     vitC: 23
     calcium: 23
+    zinc: 22
     thiamin: 21
     potassium: 21
-    zinc: 21
     folate: 19
     copper: 19
     selenium: 15
-    magnesium: 13
+    magnesium: 14
     iron: 11
   processing:
-    minimallyProcessedPct: 61.5
+    minimallyProcessedPct: 61.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -196,21 +196,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.76
-    estimatedShare: 0.005
+    load: 3.409
+    estimatedShare: 0.004
     ratios:
-      oligos: 2.76
+      oligos: 3.409
       fructose: 1.405
       polyols: 0.001
       lactose: 0.015
     perServing:
-      fructan_g: 0.568
+      fructan_g: 0.704
       gos_g: 0.004
       excessFructose_g: 0.211
       lactose_g: 0.015
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.798
+      total_g: 0.933
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

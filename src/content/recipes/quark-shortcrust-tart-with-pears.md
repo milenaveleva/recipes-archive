@@ -152,16 +152,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 365
-    energyKj: 1528
+    energyKcal: 366
+    energyKj: 1531
     protein_g: 10.8
     fat_g: 17.2
     satFat_g: 4.7
-    carbs_g: 44.8
+    carbs_g: 44.9
     fiber_g: 4.5
     sugar_g: 23.1
     sodium_mg: 41
-    availableCarb_g: 38.1
+    availableCarb_g: 38.2
   glycemic:
     gi: 61
     gl: 23
@@ -176,15 +176,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
     nrf: 11.8
     nr: 26.6
-    lim: 14.9
+    lim: 14.8
     penalties:
       satFat: 6.5
       freeSugar: 7.9
@@ -222,18 +222,18 @@ nutrition:
     load: 32.035
     estimatedShare: 0
     ratios:
-      oligos: 1.938
+      oligos: 1.998
       fructose: 24.106
       polyols: 7.929
       lactose: 1.25
     perServing:
-      fructan_g: 0.258
+      fructan_g: 0.276
       gos_g: 0.307
       excessFructose_g: 3.616
       lactose_g: 1.25
       sorbitol_g: 1.586
       mannitol_g: 0
-      total_g: 7.017
+      total_g: 7.035
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

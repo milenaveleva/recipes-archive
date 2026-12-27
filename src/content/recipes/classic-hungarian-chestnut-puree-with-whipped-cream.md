@@ -68,10 +68,10 @@ nutrition:
     energyKj: 1472
     protein_g: 6
     fat_g: 15.6
-    satFat_g: 3.3
+    satFat_g: 3.4
     carbs_g: 48
-    fiber_g: 3.5
-    sugar_g: 23
+    fiber_g: 3.6
+    sugar_g: 23.2
     sodium_mg: 23
     availableCarb_g: 44.5
   glycemic:
@@ -88,14 +88,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
-    nrf: 21.8
-    nr: 36.8
+    nrf: 22.1
+    nr: 37.2
     lim: 15
     penalties:
       satFat: 4.8
@@ -112,7 +112,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 29
+    vitC: 30
     vitE: 29
     copper: 25
     iron: 17
@@ -120,8 +120,8 @@ nutrition:
     magnesium: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 54.5
-    ultraProcessedPct: 45.5
+    minimallyProcessedPct: 54.4
+    ultraProcessedPct: 45.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

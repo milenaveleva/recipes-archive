@@ -132,8 +132,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1956
+    energyKcal: 466
+    energyKj: 1951
     protein_g: 16.3
     fat_g: 17.8
     satFat_g: 3.1
@@ -156,10 +156,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   dietaryAge:
     rating: 4
     band: moderate
@@ -169,13 +169,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 48.6
-    nr: 54.8
-    lim: 6.2
+    nrf: 48.7
+    nr: 54.9
+    lim: 6.3
     penalties:
       satFat: 3.3
       freeSugar: 0.6
-      sodium: 2.3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -208,33 +208,32 @@ nutrition:
     vitA: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 74.6
-    ultraProcessedPct: 25.4
-    band: highly-processed
+    minimallyProcessedPct: 74.5
+    ultraProcessedPct: 19.7
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat breadcrumbs"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.516
+    load: 9.297
     estimatedShare: 0
     ratios:
-      oligos: 8.516
+      oligos: 9.297
       fructose: 0.493
       polyols: 0
       lactose: 0.112
     perServing:
-      fructan_g: 1.441
+      fructan_g: 1.598
       gos_g: 0.452
       excessFructose_g: 0.074
       lactose_g: 0.112
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.08
+      total_g: 2.236
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

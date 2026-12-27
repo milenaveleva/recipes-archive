@@ -143,15 +143,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 216
-    energyKj: 904
+    energyKcal: 217
+    energyKj: 906
     protein_g: 20.2
     fat_g: 9.3
     satFat_g: 1.3
-    carbs_g: 15.4
-    fiber_g: 5.2
+    carbs_g: 15.5
+    fiber_g: 5.3
     sugar_g: 4.8
-    sodium_mg: 176
+    sodium_mg: 201
     availableCarb_g: 10.2
   glycemic:
     gi: 44
@@ -159,7 +159,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 50
   nutriScore:
     grade: A
     points: -4
@@ -167,24 +167,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 8
     band: high
-    nrf: 81.8
+    nrf: 81.3
     nr: 88.7
-    lim: 6.9
+    lim: 7.4
     penalties:
       satFat: 3
       freeSugar: 0.3
-      sodium: 3.5
+      sodium: 4
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 67
+        pct: 66
       - name: "chickpea flour"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -213,24 +213,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.997
-    estimatedShare: 0.133
+    load: 6.422
+    estimatedShare: 0.124
     ratios:
-      oligos: 5.997
+      oligos: 6.422
       fructose: 0.176
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.908
+      fructan_g: 1.002
       gos_g: 0.416
       excessFructose_g: 0.026
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.351
+      total_g: 1.445
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

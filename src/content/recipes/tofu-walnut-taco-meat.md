@@ -167,50 +167,50 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 428
-    energyKj: 1793
-    protein_g: 19.9
+    energyKcal: 429
+    energyKj: 1795
+    protein_g: 20
     fat_g: 32.9
     satFat_g: 3.7
-    carbs_g: 15.9
+    carbs_g: 16
     fiber_g: 5.4
     sugar_g: 7.5
-    sodium_mg: 220
-    availableCarb_g: 10.5
+    sodium_mg: 255
+    availableCarb_g: 10.6
   glycemic:
     gi: 40
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 37
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.02
+    method: fii v11
+    aromaticAdjustment: -0.021
   dietaryAge:
     rating: 6
     band: moderate
     cmlPer100kcal: 0.259
-    coverage: 0.59
+    coverage: 0.58
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 33.4
-    nr: 41.7
-    lim: 8.3
+    nrf: 33.2
+    nr: 41.8
+    lim: 8.6
     penalties:
-      satFat: 4.4
+      satFat: 4.3
       freeSugar: 1.7
-      sodium: 2.2
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "walnuts"
@@ -222,8 +222,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    manganese: 95
     copper: 94
-    manganese: 94
     calcium: 46
     selenium: 30
     niacin: 28
@@ -238,7 +238,7 @@ nutrition:
     vitE: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 70.5
+    minimallyProcessedPct: 70.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -247,21 +247,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.879
-    estimatedShare: 0.23
+    load: 6.294
+    estimatedShare: 0.216
     ratios:
-      oligos: 5.879
+      oligos: 6.294
       fructose: 1.592
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.042
+      fructan_g: 1.126
       gos_g: 0.235
       excessFructose_g: 0.239
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.516
+      total_g: 1.6
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

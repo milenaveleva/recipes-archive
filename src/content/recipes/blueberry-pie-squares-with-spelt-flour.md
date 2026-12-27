@@ -106,16 +106,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 333
-    energyKj: 1395
+    energyKcal: 334
+    energyKj: 1397
     protein_g: 6.7
     fat_g: 13.1
     satFat_g: 2.4
-    carbs_g: 48.7
+    carbs_g: 48.9
     fiber_g: 4.4
     sugar_g: 16.8
     sodium_mg: 72
-    availableCarb_g: 44.4
+    availableCarb_g: 44.5
   glycemic:
     gi: 61
     gl: 27
@@ -125,14 +125,14 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v10
+    score: -0.1
+    band: neutral
+    method: fii v11
   balance:
     score: 4
     band: low
@@ -148,7 +148,7 @@ nutrition:
       - name: "whole-grain spelt flour"
         pct: 41
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 27
       - name: "honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)

@@ -47,8 +47,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 214
-    energyKj: 895
+    energyKcal: 207
+    energyKj: 865
     protein_g: 3.4
     fat_g: 1
     satFat_g: 0
@@ -71,25 +71,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 9
     band: high
-    nrf: 129.2
-    nr: 145.7
-    lim: 16.4
+    nrf: 130.2
+    nr: 147.2
+    lim: 17
     penalties:
       satFat: 0
-      freeSugar: 16.4
+      freeSugar: 17
       sodium: 0
     coverage: 1
     energySources:
       - name: "fresh strawberries"
-        pct: 66
+        pct: 65
       - name: "honey"
-        pct: 32
+        pct: 34
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

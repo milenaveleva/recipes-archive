@@ -67,71 +67,71 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1343
-    energyKj: 5621
-    protein_g: 45.8
-    fat_g: 58
-    satFat_g: 25.1
-    carbs_g: 164.1
-    fiber_g: 10.9
-    sugar_g: 21.2
+    energyKcal: 1390
+    energyKj: 5815
+    protein_g: 46.9
+    fat_g: 59.3
+    satFat_g: 25.3
+    carbs_g: 171.7
+    fiber_g: 11.2
+    sugar_g: 21.6
     sodium_mg: 1393
-    availableCarb_g: 153.2
+    availableCarb_g: 160.6
   glycemic:
     gi: 69
-    gl: 106
+    gl: 111
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
-    nrf: 16.6
-    nr: 30.5
-    lim: 13.8
+    nrf: 16.3
+    nr: 29.8
+    lim: 13.5
     penalties:
-      satFat: 9.3
+      satFat: 9.1
       freeSugar: 0
-      sodium: 4.5
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "whole-wheat pizza dough"
-        pct: 57
+        pct: 58
       - name: "buffalo mozzarella"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 67
+    niacin: 68
     vitE: 59
     copper: 48
     calcium: 46
     vitK: 42
+    iron: 42
     vitC: 41
-    iron: 41
     vitA: 36
     magnesium: 29
-    potassium: 26
+    potassium: 27
     manganese: 24
     vitB6: 23
     thiamin: 17
     pantothenicAcid: 13
     folate: 11
   processing:
-    minimallyProcessedPct: 11.2
+    minimallyProcessedPct: 10.8
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

@@ -83,15 +83,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 195
-    energyKj: 814
-    protein_g: 14
+    energyKj: 816
+    protein_g: 14.1
     fat_g: 13
     satFat_g: 1.9
     carbs_g: 6.5
-    fiber_g: 2.6
+    fiber_g: 2.7
     sugar_g: 2.8
-    sodium_mg: 213
-    availableCarb_g: 3.8
+    sodium_mg: 242
+    availableCarb_g: 3.9
   glycemic:
     gi: 24
     gl: 1
@@ -106,20 +106,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.033
+    method: fii v11
+    aromaticAdjustment: -0.035
   balance:
     score: 7
     band: moderate
-    nrf: 69.1
-    nr: 78.8
-    lim: 9.7
+    nrf: 68.6
+    nr: 78.9
+    lim: 10.3
     penalties:
       satFat: 4.9
       freeSugar: 0
-      sodium: 4.8
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "firm tofu"
@@ -134,7 +134,7 @@ nutrition:
     manganese: 59
     copper: 38
     vitA: 30
-    magnesium: 27
+    magnesium: 28
     niacin: 20
     phosphorus: 19
     calcium: 17
@@ -143,7 +143,7 @@ nutrition:
     thiamin: 12
     vitB6: 10
   processing:
-    minimallyProcessedPct: 32.9
+    minimallyProcessedPct: 32.8
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -152,21 +152,21 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.769
-    estimatedShare: 0.001
+    load: 0.868
+    estimatedShare: 0.635
     ratios:
-      oligos: 0.754
+      oligos: 0.868
       fructose: 0.768
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.059
+      fructan_g: 0.083
       gos_g: 0.144
       excessFructose_g: 0.115
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.319
+      total_g: 0.343
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

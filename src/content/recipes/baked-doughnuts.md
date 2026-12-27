@@ -177,15 +177,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 318
-    energyKj: 1330
+    energyKj: 1331
     protein_g: 3.8
     fat_g: 7.9
     satFat_g: 1
-    carbs_g: 58
+    carbs_g: 58.1
     fiber_g: 1.3
     sugar_g: 33.7
     sodium_mg: 136
-    availableCarb_g: 56.7
+    availableCarb_g: 56.8
   glycemic:
     gi: 70
     gl: 40
@@ -195,14 +195,14 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 14
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: 0.3
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
@@ -232,11 +232,9 @@ nutrition:
     vitE: 10
   processing:
     minimallyProcessedPct: 96.4
-    ultraProcessedPct: 2.7
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

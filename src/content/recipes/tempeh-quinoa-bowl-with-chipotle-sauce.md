@@ -217,16 +217,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 660
-    energyKj: 2762
-    protein_g: 40.1
+    energyKcal: 661
+    energyKj: 2765
+    protein_g: 40.2
     fat_g: 21.2
     satFat_g: 3.1
-    carbs_g: 86.7
+    carbs_g: 86.8
     fiber_g: 18.9
-    sugar_g: 12.1
-    sodium_mg: 914
-    availableCarb_g: 67.5
+    sugar_g: 12.2
+    sodium_mg: 949
+    availableCarb_g: 67.6
   glycemic:
     gi: 45
     gl: 30
@@ -243,18 +243,18 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.014
+    method: fii v11
+    aromaticAdjustment: -0.015
   balance:
     score: 7
     band: moderate
-    nrf: 57.7
+    nrf: 57.5
     nr: 67.2
-    lim: 9.4
+    lim: 9.7
     penalties:
       satFat: 2.4
-      freeSugar: 1.1
-      sodium: 6
+      freeSugar: 1
+      sodium: 6.2
     coverage: 0.99
     energySources:
       - name: "quinoa"
@@ -266,11 +266,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 161
+    manganese: 162
     copper: 140
     vitC: 87
     folate: 82
-    niacin: 75
+    niacin: 76
     magnesium: 71
     riboflavin: 69
     phosphorus: 61
@@ -280,13 +280,13 @@ nutrition:
     iron: 44
     vitK: 42
     vitE: 36
-    potassium: 32
+    potassium: 33
     pantothenicAcid: 29
     choline: 19
     calcium: 16
     selenium: 13
   processing:
-    minimallyProcessedPct: 94.9
+    minimallyProcessedPct: 94.8
     ultraProcessedPct: 2.7
     band: minimally-processed
     containsUltraProcessed: true
@@ -297,21 +297,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.387
-    estimatedShare: 0.077
+    load: 7.901
+    estimatedShare: 0.084
     ratios:
-      oligos: 7.387
+      oligos: 7.901
       fructose: 2.481
       polyols: 0.036
       lactose: 0
     perServing:
-      fructan_g: 1.004
+      fructan_g: 1.108
       gos_g: 0.699
       excessFructose_g: 0.372
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0
-      total_g: 2.082
+      total_g: 2.187
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -164,7 +164,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 200
-    energyKj: 838
+    energyKj: 837
     protein_g: 2.6
     fat_g: 11.8
     satFat_g: 4.2
@@ -179,7 +179,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 82
   nutriScore:
     grade: C
     points: 4
@@ -189,13 +189,13 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.004
   balance:
     score: 5
     band: moderate
-    nrf: 23
-    nr: 38
+    nrf: 23.1
+    nr: 38.1
     lim: 15
     penalties:
       satFat: 10.6
@@ -208,7 +208,7 @@ nutrition:
       - name: "plant-based feta"
         pct: 22
       - name: "apples"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -232,18 +232,18 @@ nutrition:
     load: 16.199
     estimatedShare: 0.009
     ratios:
-      oligos: 1.797
+      oligos: 1.885
       fructose: 14.832
       polyols: 1.368
       lactose: 0
     perServing:
-      fructan_g: 0.243
+      fructan_g: 0.261
       gos_g: 0.146
       excessFructose_g: 2.225
       lactose_g: 0
       sorbitol_g: 0.274
       mannitol_g: 0.036
-      total_g: 2.923
+      total_g: 2.941
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

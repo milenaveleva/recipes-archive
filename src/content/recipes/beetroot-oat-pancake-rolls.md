@@ -111,7 +111,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 252
-    energyKj: 1055
+    energyKj: 1054
     protein_g: 11.7
     fat_g: 15.5
     satFat_g: 7.1
@@ -136,8 +136,8 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.004
+    method: fii v11
+    aromaticAdjustment: -0.005
   balance:
     score: 4
     band: low
@@ -177,24 +177,24 @@ nutrition:
       - "plain cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.844
-    estimatedShare: 0.678
+    load: 1.967
+    estimatedShare: 0
     ratios:
-      oligos: 1.488
+      oligos: 1.967
       fructose: 0.282
       polyols: 0
       lactose: 1.844
     perServing:
-      fructan_g: 0.276
+      fructan_g: 0.371
       gos_g: 0.078
       excessFructose_g: 0.042
       lactose_g: 1.844
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.24
+      total_g: 2.335
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

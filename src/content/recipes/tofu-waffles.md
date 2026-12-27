@@ -79,18 +79,18 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 231
-    energyKj: 965
+    energyKcal: 232
+    energyKj: 972
     protein_g: 21.4
     fat_g: 11.2
     satFat_g: 1.6
-    carbs_g: 13
+    carbs_g: 13.3
     fiber_g: 3.8
     sugar_g: 1.5
     sodium_mg: 23
-    availableCarb_g: 9.2
+    availableCarb_g: 9.6
   glycemic:
-    gi: 79
+    gi: 80
     gl: 7
     giBand: high
     glBand: low
@@ -105,24 +105,24 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.016
+    method: fii v11
+    aromaticAdjustment: -0.017
   balance:
     score: 7
     band: moderate
-    nrf: 66.1
-    nr: 70.1
+    nrf: 65.7
+    nr: 69.6
     lim: 4
     penalties:
-      satFat: 3.6
+      satFat: 3.5
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 76
+        pct: 75
       - name: "cornstarch"
-        pct: 12
+        pct: 13
       - name: "nutritional yeast"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -141,7 +141,7 @@ nutrition:
     folate: 15
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 24.2
+    minimallyProcessedPct: 24.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -150,21 +150,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.936
-    estimatedShare: 0.297
+    load: 2.928
+    estimatedShare: 0.298
     ratios:
-      oligos: 2.936
+      oligos: 2.928
       fructose: 0.049
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.446
+      fructan_g: 0.445
       gos_g: 0.206
       excessFructose_g: 0.007
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.659
+      total_g: 0.658
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

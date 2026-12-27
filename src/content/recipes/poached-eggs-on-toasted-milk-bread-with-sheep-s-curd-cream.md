@@ -129,9 +129,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 4
@@ -177,12 +177,11 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 36.6
-    ultraProcessedPct: 32.2
+    ultraProcessedPct: 29.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "slices whole-wheat milk bread"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -191,18 +190,18 @@ nutrition:
     load: 6.393
     estimatedShare: 0
     ratios:
-      oligos: 3.819
+      oligos: 4.021
       fructose: 6.393
       polyols: 0
       lactose: 0.103
     perServing:
-      fructan_g: 0.663
+      fructan_g: 0.703
       gos_g: 0.34
       excessFructose_g: 0.959
       lactose_g: 0.103
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.064
+      total_g: 2.104
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

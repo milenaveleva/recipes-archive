@@ -85,7 +85,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 120
-    energyKj: 504
+    energyKj: 503
     protein_g: 5.1
     fat_g: 8.4
     satFat_g: 5.3
@@ -111,13 +111,13 @@ nutrition:
   inflammation:
     score: 0.3
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
     nrf: -4.9
     nr: 28.6
-    lim: 33.4
+    lim: 33.5
     penalties:
       satFat: 22.1
       freeSugar: 5.7
@@ -135,7 +135,7 @@ nutrition:
     calcium: 12
     vitB12: 11
   processing:
-    minimallyProcessedPct: 15.6
+    minimallyProcessedPct: 15.5
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

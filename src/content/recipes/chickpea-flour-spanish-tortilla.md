@@ -76,8 +76,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 239
-    energyKj: 999
+    energyKcal: 238
+    energyKj: 996
     protein_g: 10
     fat_g: 4.4
     satFat_g: 0.6
@@ -102,19 +102,13 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
-  dietaryAge:
-    rating: 4
-    band: moderate
-    cmlPer100kcal: 0.165
-    coverage: 0.5
-    method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 7
     band: moderate
-    nrf: 52.7
-    nr: 54.4
+    nrf: 52.9
+    nr: 54.6
     lim: 1.7
     penalties:
       satFat: 1.2
@@ -154,21 +148,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.639
+    load: 4.135
     estimatedShare: 0
     ratios:
-      oligos: 3.639
+      oligos: 4.135
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.276
+      fructan_g: 0.399
       gos_g: 0.662
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.938
+      total_g: 1.061
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -181,7 +175,6 @@ nutrition:
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
-    - "Dietary AGEs (estimate): Zhang 2024 CML database; Linkens 2022 low- and high-AGE diet arms"
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

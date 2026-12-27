@@ -78,8 +78,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 95
-    energyKj: 398
+    energyKcal: 94
+    energyKj: 393
     protein_g: 6.8
     fat_g: 1.8
     satFat_g: 0.3
@@ -94,7 +94,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 25
+    measuredGiPct: 0
   nutriScore:
     grade: A
     points: -6
@@ -102,16 +102,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.025
+    method: fii v11
+    aromaticAdjustment: -0.026
   balance:
     score: 8
     band: high
-    nrf: 100.3
-    nr: 102.8
-    lim: 2.5
+    nrf: 101.5
+    nr: 104.1
+    lim: 2.6
     penalties:
       satFat: 1.6
       freeSugar: 0
@@ -119,11 +119,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "mushrooms"
-        pct: 40
+        pct: 39
       - name: "onion"
         pct: 20
       - name: "sun-dried tomatoes"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -157,18 +157,18 @@ nutrition:
     load: 17.723
     estimatedShare: 0
     ratios:
-      oligos: 7.32
+      oligos: 8.138
       fructose: 3.703
       polyols: 17.723
       lactose: 0
     perServing:
-      fructan_g: 1.365
+      fructan_g: 1.528
       gos_g: 0.099
       excessFructose_g: 0.556
       lactose_g: 0
       sorbitol_g: 0.176
       mannitol_g: 3.545
-      total_g: 5.741
+      total_g: 5.904
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

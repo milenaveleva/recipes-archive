@@ -121,23 +121,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 884
-    energyKj: 3700
+    energyKcal: 886
+    energyKj: 3708
     protein_g: 44.3
     fat_g: 40.7
     satFat_g: 5.1
-    carbs_g: 90
+    carbs_g: 90.5
     fiber_g: 11
     sugar_g: 15.1
     sodium_mg: 626
-    availableCarb_g: 79.1
+    availableCarb_g: 79.5
   glycemic:
     gi: 68
     gl: 53
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: 0
@@ -147,13 +147,13 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   balance:
     score: 6
     band: moderate
-    nrf: 45.8
-    nr: 53.2
+    nrf: 45.7
+    nr: 53.1
     lim: 7.3
     penalties:
       satFat: 2.9
@@ -164,7 +164,7 @@ nutrition:
       - name: "firm tofu"
         pct: 35
       - name: "brown jasmine rice"
-        pct: 31
+        pct: 30
       - name: "sunflower oil"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -199,21 +199,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.597
-    estimatedShare: 0.272
+    load: 7.905
+    estimatedShare: 0.262
     ratios:
-      oligos: 7.597
+      oligos: 7.905
       fructose: 4.255
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.155
+      fructan_g: 1.218
       gos_g: 0.511
       excessFructose_g: 0.638
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.304
+      total_g: 2.367
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

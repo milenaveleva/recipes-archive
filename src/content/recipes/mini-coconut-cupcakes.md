@@ -176,9 +176,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
-    method: fii v10
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v11
   balance:
     score: 1
     band: poor
@@ -203,11 +203,9 @@ nutrition:
     manganese: 20
   processing:
     minimallyProcessedPct: 97.6
-    ultraProcessedPct: 0.9
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

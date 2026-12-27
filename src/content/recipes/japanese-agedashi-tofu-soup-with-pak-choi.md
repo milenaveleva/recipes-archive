@@ -116,52 +116,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 609
-    energyKj: 2548
+    energyKcal: 614
+    energyKj: 2568
     protein_g: 25.5
     fat_g: 42.6
     satFat_g: 6.3
-    carbs_g: 33.8
+    carbs_g: 35
     fiber_g: 5.8
     sugar_g: 4.4
     sodium_mg: 2962
-    availableCarb_g: 28.1
+    availableCarb_g: 29.2
   glycemic:
-    gi: 77
-    gl: 21
+    gi: 78
+    gl: 23
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 5
     band: moderate
-    nrf: 22.7
-    nr: 49.4
-    lim: 26.7
+    nrf: 22.6
+    nr: 49
+    lim: 26.5
     penalties:
-      satFat: 5.2
+      satFat: 5.1
       freeSugar: 0.3
-      sodium: 21.1
+      sodium: 21
     coverage: 0.97
     energySources:
       - name: "sunflower oil"
         pct: 34
       - name: "tofu"
-        pct: 30
+        pct: 29
       - name: "cornstarch"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -186,7 +186,7 @@ nutrition:
     choline: 14
     potassium: 14
   processing:
-    minimallyProcessedPct: 65.1
+    minimallyProcessedPct: 65.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -195,21 +195,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.838
-    estimatedShare: 0.602
+    load: 4.287
+    estimatedShare: 0.594
     ratios:
-      oligos: 3.838
+      oligos: 4.287
       fructose: 0
       polyols: 0.229
       lactose: 0
     perServing:
-      fructan_g: 0.52
+      fructan_g: 0.612
       gos_g: 0.372
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.046
       mannitol_g: 0
-      total_g: 0.938
+      total_g: 1.03
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

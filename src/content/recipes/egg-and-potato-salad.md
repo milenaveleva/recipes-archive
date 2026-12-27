@@ -73,7 +73,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 382
-    energyKj: 1599
+    energyKj: 1597
     protein_g: 30.4
     fat_g: 19.8
     satFat_g: 7.1
@@ -98,7 +98,7 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   dietaryAge:
     rating: 3
@@ -109,8 +109,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.9
-    nr: 50.6
+    nrf: 37
+    nr: 50.7
     lim: 13.7
     penalties:
       satFat: 9.3
@@ -119,7 +119,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 54
+        pct: 55
       - name: "Greek yogurt"
         pct: 25
       - name: "waxy potatoes"
@@ -162,18 +162,18 @@ nutrition:
     load: 4
     estimatedShare: 1
     ratios:
-      oligos: 0.714
+      oligos: 0.812
       fructose: 0
       polyols: 0
       lactose: 4
     perServing:
-      fructan_g: 0.106
+      fructan_g: 0.125
       gos_g: 0.037
       excessFructose_g: 0
       lactose_g: 4
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.143
+      total_g: 4.162
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

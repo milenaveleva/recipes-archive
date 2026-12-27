@@ -243,8 +243,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 656
-    energyKj: 2746
+    energyKcal: 655
+    energyKj: 2742
     protein_g: 28.1
     fat_g: 19
     satFat_g: 2.6
@@ -259,7 +259,7 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: -1
@@ -267,15 +267,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 7
     band: moderate
-    nrf: 53
-    nr: 56.2
+    nrf: 53.1
+    nr: 56.3
     lim: 3.2
     penalties:
       satFat: 2
@@ -313,31 +313,29 @@ nutrition:
     calcium: 12
   processing:
     minimallyProcessedPct: 95.8
-    ultraProcessedPct: 4.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plain unsweetened soy yogurt"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.085
-    estimatedShare: 0.072
+    load: 7.532
+    estimatedShare: 0.067
     ratios:
-      oligos: 7.085
+      oligos: 7.532
       fructose: 3.502
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.685
+      fructan_g: 0.818
       gos_g: 1.154
       excessFructose_g: 0.525
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.364
+      total_g: 2.497
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

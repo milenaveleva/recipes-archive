@@ -163,14 +163,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 1044
-    energyKj: 4366
-    protein_g: 45.6
+    energyKj: 4368
+    protein_g: 45.7
     fat_g: 49.3
     satFat_g: 12.6
-    carbs_g: 107.4
+    carbs_g: 107.5
     fiber_g: 6.9
     sugar_g: 32.8
-    sodium_mg: 801
+    sodium_mg: 827
     availableCarb_g: 100.6
   glycemic:
     gi: 62
@@ -186,20 +186,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 5
     band: moderate
-    nrf: 23.1
+    nrf: 23
     nr: 37
-    lim: 13.9
+    lim: 14
     penalties:
       satFat: 6.1
       freeSugar: 4.5
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
@@ -221,7 +221,7 @@ nutrition:
     thiamin: 40
     phosphorus: 39
     pantothenicAcid: 38
-    zinc: 32
+    zinc: 33
     selenium: 31
     potassium: 29
     vitK: 22
@@ -245,18 +245,18 @@ nutrition:
     load: 8.721
     estimatedShare: 0.033
     ratios:
-      oligos: 7.145
+      oligos: 7.124
       fructose: 8.506
       polyols: 0.215
       lactose: 0
     perServing:
-      fructan_g: 1.493
+      fructan_g: 1.49
       gos_g: 0.119
       excessFructose_g: 1.276
       lactose_g: 0
       sorbitol_g: 0.043
-      mannitol_g: 0
-      total_g: 2.93
+      mannitol_g: 0.005
+      total_g: 2.933
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

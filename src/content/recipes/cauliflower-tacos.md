@@ -174,8 +174,8 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.012
+    method: fii v11
+    aromaticAdjustment: -0.013
   balance:
     score: 6
     band: moderate
@@ -220,12 +220,11 @@ nutrition:
     iron: 17
   processing:
     minimallyProcessedPct: 41.2
-    ultraProcessedPct: 29.4
+    ultraProcessedPct: 25.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat tortillas"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -234,18 +233,18 @@ nutrition:
     load: 21.128
     estimatedShare: 0
     ratios:
-      oligos: 3.909
+      oligos: 4.133
       fructose: 1.822
       polyols: 21.128
       lactose: 0.096
     perServing:
-      fructan_g: 0.676
-      gos_g: 0.281
+      fructan_g: 0.72
+      gos_g: 0.282
       excessFructose_g: 0.273
       lactose_g: 0.096
       sorbitol_g: 0
       mannitol_g: 4.226
-      total_g: 5.552
+      total_g: 5.597
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

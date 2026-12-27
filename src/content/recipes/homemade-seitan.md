@@ -89,15 +89,15 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 139
-    energyKj: 580
-    protein_g: 24
-    fat_g: 0.8
+    energyKcal: 144
+    energyKj: 604
+    protein_g: 25.2
+    fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 9.5
-    fiber_g: 1.4
+    carbs_g: 9.6
+    fiber_g: 1.5
     sugar_g: 1.8
-    sodium_mg: 452
+    sodium_mg: 496
     availableCarb_g: 8.1
   glycemic:
     gi: 40
@@ -107,67 +107,68 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 21
   nutriScore:
-    grade: A
-    points: -2
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: 0.2
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 6
     band: moderate
-    nrf: 38.5
-    nr: 55.6
-    lim: 17.2
+    nrf: 38
+    nr: 55.8
+    lim: 17.8
     penalties:
       satFat: 0.7
-      freeSugar: 2.2
-      sodium: 14.2
+      freeSugar: 2.1
+      sodium: 14.9
     coverage: 0.99
     energySources:
       - name: "vital wheat gluten"
-        pct: 76
+        pct: 77
       - name: "nutritional yeast"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     thiamin: 37
-    niacin: 30
+    niacin: 31
     selenium: 23
-    iron: 11
+    iron: 12
     phosphorus: 11
+    copper: 10
   processing:
-    minimallyProcessedPct: 19.7
-    ultraProcessedPct: 76.2
+    minimallyProcessedPct: 18.9
+    ultraProcessedPct: 76.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "vital wheat gluten"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.682
-    estimatedShare: 0.021
+    load: 4.634
+    estimatedShare: 0.025
     ratios:
-      oligos: 4.682
+      oligos: 4.634
       fructose: 0.676
-      polyols: 0
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.951
+      fructan_g: 0.944
       gos_g: 0.021
       excessFructose_g: 0.101
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.074
+      total_g: 1.066
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

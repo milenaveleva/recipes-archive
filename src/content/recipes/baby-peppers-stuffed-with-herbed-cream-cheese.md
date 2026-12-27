@@ -82,7 +82,7 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 4
     band: moderate
@@ -133,18 +133,18 @@ nutrition:
     load: 1.069
     estimatedShare: 0
     ratios:
-      oligos: 0.147
+      oligos: 0.259
       fructose: 0.007
       polyols: 0
       lactose: 1.069
     perServing:
-      fructan_g: 0.019
+      fructan_g: 0.042
       gos_g: 0.021
       excessFructose_g: 0.001
       lactose_g: 1.069
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.11
+      total_g: 1.133
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

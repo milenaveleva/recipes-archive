@@ -127,7 +127,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 2
@@ -137,7 +137,7 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -181,32 +181,29 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 79
-    ultraProcessedPct: 17.4
-    band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
-      - "trappista cheese"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.201
+    load: 5.659
     estimatedShare: 0
     ratios:
-      oligos: 5.201
+      oligos: 5.659
       fructose: 0
       polyols: 0.006
       lactose: 0.068
     perServing:
-      fructan_g: 0.805
+      fructan_g: 0.904
       gos_g: 0.524
       excessFructose_g: 0
       lactose_g: 0.068
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 1.398
+      total_g: 1.497
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

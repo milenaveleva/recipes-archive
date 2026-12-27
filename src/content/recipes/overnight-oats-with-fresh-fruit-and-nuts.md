@@ -108,9 +108,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -142,31 +142,29 @@ nutrition:
     niacin: 10
   processing:
     minimallyProcessedPct: 75.9
-    ultraProcessedPct: 9.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plain plant-based yogurt"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.489
-    estimatedShare: 0.4
+    load: 2.52
+    estimatedShare: 0.406
     ratios:
-      oligos: 2.489
+      oligos: 2.52
       fructose: 0.505
       polyols: 0.029
       lactose: 0.072
     perServing:
-      fructan_g: 0.351
+      fructan_g: 0.357
       gos_g: 0.279
       excessFructose_g: 0.076
       lactose_g: 0.072
       sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 0.783
+      total_g: 0.789
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

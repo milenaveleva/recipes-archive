@@ -170,15 +170,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1269
-    protein_g: 30.6
+    energyKcal: 304
+    energyKj: 1273
+    protein_g: 30.7
     fat_g: 12.9
     satFat_g: 2
-    carbs_g: 17
+    carbs_g: 17.1
     fiber_g: 2.4
     sugar_g: 11.2
-    sodium_mg: 363
+    sodium_mg: 416
     availableCarb_g: 14.6
   glycemic:
     gi: 54
@@ -186,7 +186,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 70
   nutriScore:
     grade: A
     points: -2
@@ -196,18 +196,18 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.007
   balance:
     score: 6
     band: moderate
-    nrf: 34.1
-    nr: 49.1
-    lim: 15.1
+    nrf: 33.5
+    nr: 49.3
+    lim: 15.8
     penalties:
       satFat: 3.4
       freeSugar: 6.5
-      sodium: 5.2
+      sodium: 6
     coverage: 1
     energySources:
       - name: "sushi-grade ahi tuna steaks (4"
@@ -228,15 +228,15 @@ nutrition:
     magnesium: 25
     thiamin: 20
     manganese: 20
+    riboflavin: 16
     vitK: 15
-    riboflavin: 15
     choline: 15
     iron: 15
     potassium: 15
     zinc: 15
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 98.4
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -245,21 +245,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.172
-    estimatedShare: 0.332
+    load: 1.194
+    estimatedShare: 0.326
     ratios:
-      oligos: 1.172
+      oligos: 1.194
       fructose: 0.588
-      polyols: 0
+      polyols: 0.011
       lactose: 0
     perServing:
-      fructan_g: 0.142
+      fructan_g: 0.148
       gos_g: 0.204
       excessFructose_g: 0.088
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 0.434
+      mannitol_g: 0.002
+      total_g: 0.443
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

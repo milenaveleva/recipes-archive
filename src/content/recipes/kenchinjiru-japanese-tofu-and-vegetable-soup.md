@@ -117,23 +117,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1897
-    protein_g: 28.3
+    energyKcal: 455
+    energyKj: 1906
+    protein_g: 28.6
     fat_g: 21.5
     satFat_g: 3.7
-    carbs_g: 39.5
-    fiber_g: 10.5
+    carbs_g: 39.7
+    fiber_g: 10.6
     sugar_g: 11.7
-    sodium_mg: 2458
-    availableCarb_g: 28.9
+    sodium_mg: 2577
+    availableCarb_g: 29.1
   glycemic:
     gi: 62
     gl: 18
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 68
   nutriScore:
     grade: B
     points: 2
@@ -141,20 +141,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 6
     band: moderate
-    nrf: 46.7
-    nr: 76
-    lim: 29.3
+    nrf: 45.7
+    nr: 76.1
+    lim: 30.4
     penalties:
       satFat: 4.1
-      freeSugar: 1.7
-      sodium: 23.6
+      freeSugar: 1.6
+      sodium: 24.6
     coverage: 0.97
     energySources:
       - name: "firm tofu"
@@ -166,26 +166,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 91
-    copper: 83
+    manganese: 93
+    copper: 84
     calcium: 70
     vitA: 63
-    niacin: 59
+    niacin: 60
     selenium: 47
-    vitB6: 41
+    vitB6: 42
     vitK: 37
-    phosphorus: 34
+    phosphorus: 35
+    magnesium: 32
     pantothenicAcid: 31
-    magnesium: 31
+    riboflavin: 30
     zinc: 30
-    riboflavin: 29
     thiamin: 28
     iron: 28
     vitC: 26
     potassium: 26
     folate: 22
   processing:
-    minimallyProcessedPct: 45.8
+    minimallyProcessedPct: 45.6
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -194,21 +194,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.432
-    estimatedShare: 0.601
+    load: 4.068
+    estimatedShare: 0.555
     ratios:
-      oligos: 3.432
+      oligos: 4.068
       fructose: 0
       polyols: 0.772
       lactose: 0
     perServing:
-      fructan_g: 0.471
+      fructan_g: 0.603
       gos_g: 0.306
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.041
+      sorbitol_g: 0.042
       mannitol_g: 0.154
-      total_g: 0.973
+      total_g: 1.105
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

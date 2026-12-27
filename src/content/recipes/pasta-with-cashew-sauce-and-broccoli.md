@@ -99,8 +99,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 525
-    energyKj: 2195
+    energyKcal: 524
+    energyKj: 2193
     protein_g: 26.1
     fat_g: 14
     satFat_g: 2.5
@@ -115,7 +115,7 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: -1
@@ -125,19 +125,19 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.002
   dietaryAge:
     rating: 5
     band: moderate
-    cmlPer100kcal: 0.22
+    cmlPer100kcal: 0.221
     coverage: 0.67
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 7
     band: moderate
-    nrf: 74.7
-    nr: 77.7
+    nrf: 74.8
+    nr: 77.8
     lim: 3
     penalties:
       satFat: 2.4
@@ -146,7 +146,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 52
+        pct: 53
       - name: "cashews"
         pct: 22
       - name: "broccoli"
@@ -186,18 +186,18 @@ nutrition:
     load: 5.365
     estimatedShare: 0
     ratios:
-      oligos: 5.324
+      oligos: 5.314
       fructose: 3.722
       polyols: 1.643
       lactose: 0.315
     perServing:
-      fructan_g: 0.741
+      fructan_g: 0.739
       gos_g: 0.769
       excessFructose_g: 0.558
       lactose_g: 0.315
       sorbitol_g: 0.329
       mannitol_g: 0.001
-      total_g: 2.714
+      total_g: 2.712
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

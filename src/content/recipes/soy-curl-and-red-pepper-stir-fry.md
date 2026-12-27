@@ -152,16 +152,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 328
-    energyKj: 1372
-    protein_g: 36.2
+    energyKcal: 330
+    energyKj: 1382
+    protein_g: 36.4
     fat_g: 6.5
     satFat_g: 0.7
-    carbs_g: 32.6
+    carbs_g: 32.9
     fiber_g: 4.7
     sugar_g: 18.3
-    sodium_mg: 1362
-    availableCarb_g: 27.3
+    sodium_mg: 1460
+    availableCarb_g: 27.6
   glycemic:
     gi: 42
     gl: 11
@@ -171,25 +171,25 @@ nutrition:
     measuredGiPct: 56
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.025
+    method: fii v11
+    aromaticAdjustment: -0.027
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 49
-    nr: 75.8
-    lim: 26.8
+    nrf: 47.8
+    nr: 75.7
+    lim: 27.9
     penalties:
       satFat: 1.1
       freeSugar: 7.6
-      sodium: 18.1
+      sodium: 19.2
     coverage: 1
     energySources:
       - name: "soy curls"
@@ -205,13 +205,13 @@ nutrition:
     niacin: 43
     iron: 30
     vitB6: 17
-    manganese: 15
+    manganese: 16
     magnesium: 13
     vitE: 11
     riboflavin: 10
   processing:
     minimallyProcessedPct: 29.5
-    ultraProcessedPct: 64.5
+    ultraProcessedPct: 64
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -222,21 +222,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.026
-    estimatedShare: 0.507
+    load: 15.092
+    estimatedShare: 0.505
     ratios:
-      oligos: 15.026
+      oligos: 15.092
       fructose: 1.871
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 2.769
+      fructan_g: 2.787
       gos_g: 0.866
       excessFructose_g: 0.281
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.916
+      total_g: 3.934
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

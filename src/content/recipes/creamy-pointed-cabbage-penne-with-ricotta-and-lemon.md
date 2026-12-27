@@ -128,10 +128,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   dietaryAge:
     rating: 4
     band: moderate
@@ -205,7 +205,7 @@ nutrition:
       lactose_g: 3.398
       sorbitol_g: 0.187
       mannitol_g: 0.001
-      total_g: 5.08
+      total_g: 5.081
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

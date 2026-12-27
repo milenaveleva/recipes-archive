@@ -107,7 +107,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -144,10 +144,10 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.312
+    load: 2.314
     estimatedShare: 0.351
     ratios:
-      oligos: 2.312
+      oligos: 2.314
       fructose: 1.935
       polyols: 0.003
       lactose: 0

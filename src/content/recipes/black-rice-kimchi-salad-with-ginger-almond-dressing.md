@@ -164,15 +164,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 604
-    energyKj: 2528
-    protein_g: 25.6
+    energyKcal: 605
+    energyKj: 2530
+    protein_g: 25.7
     fat_g: 21
     satFat_g: 3
-    carbs_g: 85.6
+    carbs_g: 85.7
     fiber_g: 15.4
     sugar_g: 11
-    sodium_mg: 231
+    sodium_mg: 253
     availableCarb_g: 70.2
   glycemic:
     gi: 40
@@ -190,18 +190,18 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.007
+    method: fii v11
+    aromaticAdjustment: -0.008
   balance:
     score: 7
     band: moderate
-    nrf: 52.6
-    nr: 57.5
-    lim: 4.9
+    nrf: 52.5
+    nr: 57.6
+    lim: 5.1
     penalties:
       satFat: 2.5
       freeSugar: 0.7
-      sodium: 1.7
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "black rice"
@@ -214,7 +214,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 210
-    folate: 103
+    folate: 104
     vitK: 97
     niacin: 86
     copper: 86
@@ -232,7 +232,7 @@ nutrition:
     choline: 17
     calcium: 14
   processing:
-    minimallyProcessedPct: 99.3
+    minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -241,21 +241,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.945
-    estimatedShare: 0.054
+    load: 4.053
+    estimatedShare: 0.053
     ratios:
-      oligos: 3.945
+      oligos: 4.053
       fructose: 3.299
       polyols: 0.316
       lactose: 0
     perServing:
-      fructan_g: 0.199
+      fructan_g: 0.222
       gos_g: 0.907
       excessFructose_g: 0.495
       lactose_g: 0
       sorbitol_g: 0.063
-      mannitol_g: 0
-      total_g: 1.664
+      mannitol_g: 0.003
+      total_g: 1.689
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

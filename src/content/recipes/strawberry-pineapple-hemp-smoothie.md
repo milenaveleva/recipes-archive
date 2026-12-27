@@ -87,10 +87,10 @@ nutrition:
     sodium_mg: 46
     availableCarb_g: 20.2
   glycemic:
-    gi: 57
-    gl: 11
-    giBand: medium
-    glBand: medium
+    gi: 50
+    gl: 10
+    giBand: low
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
@@ -102,7 +102,7 @@ nutrition:
   inflammation:
     score: -1.2
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 8
     band: high
@@ -140,31 +140,29 @@ nutrition:
     calcium: 14
   processing:
     minimallyProcessedPct: 81.2
-    ultraProcessedPct: 18.8
-    band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "fermented soy probiotic drink"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.736
-    estimatedShare: 0.161
+    load: 4.54
+    estimatedShare: 0.165
     ratios:
-      oligos: 4.736
+      oligos: 4.54
       fructose: 2.8
       polyols: 0
       lactose: 0.021
     perServing:
-      fructan_g: 0.264
+      fructan_g: 0.225
       gos_g: 1.137
       excessFructose_g: 0.42
       lactose_g: 0.021
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.842
+      total_g: 1.803
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

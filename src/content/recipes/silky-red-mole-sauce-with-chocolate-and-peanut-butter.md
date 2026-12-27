@@ -135,14 +135,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 156
-    energyKj: 651
-    protein_g: 3.6
+    energyKj: 652
+    protein_g: 3.7
     fat_g: 12.2
     satFat_g: 3.2
-    carbs_g: 9.1
+    carbs_g: 9.2
     fiber_g: 2.5
-    sugar_g: 4.4
-    sodium_mg: 258
+    sugar_g: 4.5
+    sodium_mg: 274
     availableCarb_g: 6.6
   glycemic:
     gi: 21
@@ -150,7 +150,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 63
   nutriScore:
     grade: C
     points: 4
@@ -158,20 +158,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 5
     band: moderate
-    nrf: 25.9
+    nrf: 25.5
     nr: 45.5
-    lim: 19.6
+    lim: 20
     penalties:
       satFat: 10.2
       freeSugar: 2.2
-      sodium: 7.2
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
@@ -179,7 +179,7 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 26
       - name: "dark chocolate (70 %)"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -190,8 +190,8 @@ nutrition:
     vitK: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 79
-    ultraProcessedPct: 21
+    minimallyProcessedPct: 78.8
+    ultraProcessedPct: 21.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -202,10 +202,10 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.445
-    estimatedShare: 0.383
+    load: 0.447
+    estimatedShare: 0.382
     ratios:
-      oligos: 0.445
+      oligos: 0.447
       fructose: 0.283
       polyols: 0
       lactose: 0

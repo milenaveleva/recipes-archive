@@ -65,8 +65,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 27
-    energyKj: 111
+    energyKcal: 26
+    energyKj: 107
     protein_g: 0.9
     fat_g: 1.1
     satFat_g: 0.1
@@ -91,23 +91,25 @@ nutrition:
   inflammation:
     score: -1.7
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 9
     band: high
-    nrf: 113.6
-    nr: 116.1
-    lim: 2.5
+    nrf: 118
+    nr: 120.6
+    lim: 2.6
     penalties:
-      satFat: 1.7
-      freeSugar: 0.7
+      satFat: 1.8
+      freeSugar: 0.8
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "frozen raspberries"
-        pct: 49
       - name: "chia seeds"
-        pct: 46
+        pct: 48
+      - name: "frozen raspberries"
+        pct: 47
+      - name: "lemon juice"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

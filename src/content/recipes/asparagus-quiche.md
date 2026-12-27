@@ -162,10 +162,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   balance:
     score: 6
     band: moderate
@@ -210,32 +210,31 @@ nutrition:
     potassium: 12
   processing:
     minimallyProcessedPct: 71.6
-    ultraProcessedPct: 28.4
-    band: highly-processed
+    ultraProcessedPct: 10.7
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "gouda cheese"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.828
+    load: 12.753
     estimatedShare: 0
     ratios:
-      oligos: 7.828
+      oligos: 12.753
       fructose: 2.407
       polyols: 0.328
       lactose: 0
     perServing:
-      fructan_g: 1.298
+      fructan_g: 2.293
       gos_g: 0.576
       excessFructose_g: 0.361
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0.066
-      total_g: 2.302
+      total_g: 3.297
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

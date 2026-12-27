@@ -80,23 +80,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 913
+    energyKcal: 219
+    energyKj: 915
     protein_g: 4.8
     fat_g: 6.1
     satFat_g: 1
     carbs_g: 37
     fiber_g: 1.9
     sugar_g: 1.2
-    sodium_mg: 311
-    availableCarb_g: 35.1
+    sodium_mg: 332
+    availableCarb_g: 35.2
   glycemic:
     gi: 73
     gl: 25
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
     grade: B
     points: 2
@@ -106,7 +106,7 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 1
     band: low
@@ -116,13 +116,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.6
+    nrf: 21.2
     nr: 30.4
-    lim: 8.8
+    lim: 9.2
     penalties:
       satFat: 2.3
       freeSugar: 0.3
-      sodium: 6.2
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -143,8 +143,8 @@ nutrition:
     phosphorus: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 97.5
-    ultraProcessedPct: 2.5
+    minimallyProcessedPct: 97.4
+    ultraProcessedPct: 2.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -154,21 +154,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.177
-    estimatedShare: 0.062
+    load: 0.164
+    estimatedShare: 0.071
     ratios:
-      oligos: 0.177
+      oligos: 0.164
       fructose: 0.095
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.014
+      fructan_g: 0.011
       gos_g: 0.032
       excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.06
+      total_g: 0.057
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

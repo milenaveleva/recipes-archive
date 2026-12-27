@@ -238,14 +238,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 337
-    energyKj: 1412
+    energyKj: 1411
     protein_g: 5.9
     fat_g: 15.9
     satFat_g: 2.5
     carbs_g: 45.2
     fiber_g: 5.3
     sugar_g: 4.8
-    sodium_mg: 553
+    sodium_mg: 565
     availableCarb_g: 39.9
   glycemic:
     gi: 70
@@ -263,18 +263,18 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.002
   balance:
     score: 6
     band: moderate
-    nrf: 31
+    nrf: 30.9
     nr: 41.9
-    lim: 10.9
+    lim: 11.1
     penalties:
       satFat: 3.7
       freeSugar: 0.1
-      sodium: 7.1
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -305,7 +305,7 @@ nutrition:
     iron: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 94.3
+    minimallyProcessedPct: 94.2
     ultraProcessedPct: 0.9
     band: minimally-processed
     containsUltraProcessed: true
@@ -319,18 +319,18 @@ nutrition:
     load: 1.453
     estimatedShare: 0
     ratios:
-      oligos: 0.674
+      oligos: 0.925
       fructose: 1.256
       polyols: 0.281
       lactose: 0
     perServing:
-      fructan_g: 0.039
+      fructan_g: 0.09
       gos_g: 0.114
       excessFructose_g: 0.188
       lactose_g: 0
       sorbitol_g: 0.039
       mannitol_g: 0.056
-      total_g: 0.438
+      total_g: 0.488
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

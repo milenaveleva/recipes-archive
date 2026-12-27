@@ -143,10 +143,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 9
     band: high
@@ -158,6 +158,8 @@ nutrition:
       freeSugar: 0
       sodium: 9.4
     coverage: 0.86
+    underReported:
+      - vitE
     energySources:
       - name: "shallot"
         pct: 21
@@ -184,21 +186,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.079
+    load: 16.088
     estimatedShare: 0.002
     ratios:
-      oligos: 16.079
+      oligos: 16.088
       fructose: 0.541
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.196
+      fructan_g: 3.197
       gos_g: 0.02
       excessFructose_g: 0.081
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.297
+      total_g: 3.299
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

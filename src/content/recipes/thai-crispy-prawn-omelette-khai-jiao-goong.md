@@ -125,22 +125,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 593
-    energyKj: 2481
-    protein_g: 39.3
+    energyKj: 2483
+    protein_g: 39.4
     fat_g: 19.3
     satFat_g: 4.4
     carbs_g: 67.2
     fiber_g: 3.9
     sugar_g: 4.2
-    sodium_mg: 1058
-    availableCarb_g: 63.2
+    sodium_mg: 1073
+    availableCarb_g: 63.3
   glycemic:
     gi: 67
     gl: 42
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: B
     points: 1
@@ -150,7 +150,7 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   dietaryAge:
     rating: 5
@@ -161,13 +161,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.7
+    nrf: 30.6
     nr: 42.2
-    lim: 11.5
+    lim: 11.6
     penalties:
       satFat: 3.7
       freeSugar: 0
-      sodium: 7.8
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -187,7 +187,7 @@ nutrition:
     choline: 51
     vitK: 47
     pantothenicAcid: 46
-    riboflavin: 44
+    riboflavin: 45
     magnesium: 43
     zinc: 43
     vitB6: 38
@@ -210,21 +210,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.648
-    estimatedShare: 0.223
+    load: 1.851
+    estimatedShare: 0.2
     ratios:
-      oligos: 1.648
+      oligos: 1.851
       fructose: 1.105
-      polyols: 0
+      polyols: 0.027
       lactose: 0
     perServing:
-      fructan_g: 0.223
+      fructan_g: 0.264
       gos_g: 0.126
       excessFructose_g: 0.166
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 0.515
+      mannitol_g: 0.005
+      total_g: 0.561
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

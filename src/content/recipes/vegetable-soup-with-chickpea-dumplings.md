@@ -188,7 +188,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 75
   nutriScore:
     grade: C
     points: 4
@@ -196,10 +196,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    score: -1
+    band: anti-inflammatory
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 5
     band: moderate
@@ -211,6 +211,14 @@ nutrition:
       freeSugar: 1.4
       sodium: 64.9
     coverage: 0.87
+    underReported:
+      - vitA
+      - vitC
+      - vitE
+      - calcium
+      - iron
+      - potassium
+      - magnesium
     energySources:
       - name: "chickpea flour"
         pct: 58
@@ -249,21 +257,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.186
-    estimatedShare: 0.114
+    load: 19.349
+    estimatedShare: 0.122
     ratios:
-      oligos: 17.186
+      oligos: 19.349
       fructose: 0.288
       polyols: 2.5
       lactose: 0
     perServing:
-      fructan_g: 2.605
+      fructan_g: 3.073
       gos_g: 1.148
       excessFructose_g: 0.043
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.5
-      total_g: 4.296
+      total_g: 4.764
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

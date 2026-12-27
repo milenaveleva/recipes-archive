@@ -77,8 +77,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 395
-    energyKj: 1651
+    energyKcal: 394
+    energyKj: 1647
     protein_g: 2.3
     fat_g: 30.6
     satFat_g: 4.2
@@ -88,7 +88,7 @@ nutrition:
     sodium_mg: 22
     availableCarb_g: 23.8
   glycemic:
-    gi: 51
+    gi: 52
     gl: 12
     giBand: low
     glBand: medium
@@ -101,15 +101,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
-    nrf: 20.4
-    nr: 29.2
-    lim: 8.7
+    nrf: 20.5
+    nr: 29.3
+    lim: 8.8
     penalties:
       satFat: 5.4
       freeSugar: 3.1
@@ -117,7 +117,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 68
+        pct: 69
       - name: "parsnips"
         pct: 17
       - name: "honey"
@@ -147,18 +147,18 @@ nutrition:
     load: 13.985
     estimatedShare: 0
     ratios:
-      oligos: 4.408
+      oligos: 5.674
       fructose: 13.005
       polyols: 0.98
       lactose: 0
     perServing:
-      fructan_g: 0.532
+      fructan_g: 0.785
       gos_g: 0.35
       excessFructose_g: 1.951
       lactose_g: 0
       sorbitol_g: 0.196
       mannitol_g: 0
-      total_g: 3.028
+      total_g: 3.282
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -165,23 +165,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 551
-    energyKj: 2305
-    protein_g: 29
+    energyKcal: 552
+    energyKj: 2309
+    protein_g: 29.2
     fat_g: 17.8
     satFat_g: 3
-    carbs_g: 77.4
+    carbs_g: 77.5
     fiber_g: 17.7
     sugar_g: 12.3
-    sodium_mg: 1659
-    availableCarb_g: 59.4
+    sodium_mg: 1718
+    availableCarb_g: 59.5
   glycemic:
     gi: 43
     gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: 0
@@ -191,18 +191,18 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.029
+    method: fii v11
+    aromaticAdjustment: -0.03
   balance:
     score: 7
     band: moderate
-    nrf: 51
-    nr: 67.3
-    lim: 16.4
+    nrf: 50.6
+    nr: 67.4
+    lim: 16.8
     penalties:
       satFat: 2.7
       freeSugar: 0.5
-      sodium: 13.1
+      sodium: 13.5
     coverage: 0.98
     energySources:
       - name: "tempeh"
@@ -216,24 +216,24 @@ nutrition:
   micronutrients:
     copper: 108
     manganese: 96
-    niacin: 66
+    niacin: 67
     vitC: 64
     potassium: 40
     vitB6: 39
     vitA: 38
-    phosphorus: 37
+    phosphorus: 38
     magnesium: 35
     iron: 34
     vitK: 31
     riboflavin: 31
     thiamin: 30
-    folate: 28
+    folate: 29
     zinc: 27
     vitE: 24
     pantothenicAcid: 20
     calcium: 15
   processing:
-    minimallyProcessedPct: 91.9
+    minimallyProcessedPct: 91.7
     ultraProcessedPct: 1.1
     band: minimally-processed
     containsUltraProcessed: true
@@ -244,21 +244,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.007
-    estimatedShare: 0.069
+    load: 11.216
+    estimatedShare: 0.07
     ratios:
-      oligos: 10.007
+      oligos: 11.216
       fructose: 1.943
       polyols: 1.333
       lactose: 0
     perServing:
-      fructan_g: 1.584
+      fructan_g: 1.858
       gos_g: 0.591
       excessFructose_g: 0.292
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.267
-      total_g: 2.733
+      total_g: 3.007
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

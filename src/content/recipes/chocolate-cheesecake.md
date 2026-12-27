@@ -184,9 +184,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
-    method: fii v10
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v11
   balance:
     score: 1
     band: poor
@@ -214,14 +214,13 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 35.4
-    ultraProcessedPct: 64.6
+    ultraProcessedPct: 63.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "dark chocolate chips"
       - "semisweet chocolate"
       - "lactose-free cream cheese"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

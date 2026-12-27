@@ -156,7 +156,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 80
   nutriScore:
     grade: E
     points: 19
@@ -164,10 +164,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.031
+    method: fii v11
+    aromaticAdjustment: -0.033
   balance:
     score: 4
     band: low
@@ -211,32 +211,31 @@ nutrition:
     manganese: 11
   processing:
     minimallyProcessedPct: 17.6
-    ultraProcessedPct: 64.1
-    band: highly-processed
+    ultraProcessedPct: 16
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat tortillas"
-      - "grated Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.413
+    load: 5.664
     estimatedShare: 0.022
     ratios:
-      oligos: 5.413
+      oligos: 5.664
       fructose: 0.04
       polyols: 1.979
       lactose: 0.221
     perServing:
-      fructan_g: 1.127
+      fructan_g: 1.177
       gos_g: 0.076
       excessFructose_g: 0.006
       lactose_g: 0.221
       sorbitol_g: 0.025
       mannitol_g: 0.396
-      total_g: 1.851
+      total_g: 1.902
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

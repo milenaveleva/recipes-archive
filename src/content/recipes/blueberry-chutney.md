@@ -93,8 +93,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 64
-    energyKj: 267
+    energyKcal: 62
+    energyKj: 260
     protein_g: 0.6
     fat_g: 3.7
     satFat_g: 0.5
@@ -119,24 +119,24 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.002
+    method: fii v11
+    aromaticAdjustment: -0.003
   balance:
     score: 6
     band: moderate
-    nrf: 35.5
-    nr: 40.6
-    lim: 5.1
+    nrf: 36.6
+    nr: 41.8
+    lim: 5.2
     penalties:
-      satFat: 3.9
+      satFat: 4.1
       freeSugar: 0.5
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 47
+        pct: 48
       - name: "blueberries"
-        pct: 45
+        pct: 44
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -154,7 +154,7 @@ nutrition:
     load: 0.465
     estimatedShare: 0
     ratios:
-      oligos: 0.058
+      oligos: 0.057
       fructose: 0.465
       polyols: 0
       lactose: 0

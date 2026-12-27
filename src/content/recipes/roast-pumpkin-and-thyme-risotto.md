@@ -92,16 +92,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 598
-    energyKj: 2503
-    protein_g: 15.8
+    energyKcal: 599
+    energyKj: 2506
+    protein_g: 15.9
     fat_g: 14.6
     satFat_g: 3.9
-    carbs_g: 105.5
+    carbs_g: 105.7
     fiber_g: 10.5
-    sugar_g: 16.5
-    sodium_mg: 866
-    availableCarb_g: 95
+    sugar_g: 16.6
+    sodium_mg: 910
+    availableCarb_g: 95.2
   glycemic:
     gi: 65
     gl: 61
@@ -118,7 +118,7 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.002
   dietaryAge:
     rating: 1
@@ -129,13 +129,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53
+    nrf: 52.7
     nr: 62.7
-    lim: 9.7
+    lim: 10
     penalties:
       satFat: 3.3
       freeSugar: 0.2
-      sodium: 6.3
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -148,7 +148,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 154
-    vitC: 83
+    vitC: 84
     vitE: 63
     magnesium: 56
     vitA: 49
@@ -156,7 +156,7 @@ nutrition:
     copper: 44
     phosphorus: 31
     thiamin: 30
-    pantothenicAcid: 29
+    pantothenicAcid: 30
     vitB6: 28
     zinc: 27
     potassium: 26
@@ -164,8 +164,8 @@ nutrition:
     riboflavin: 15
     calcium: 10
   processing:
-    minimallyProcessedPct: 92.5
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 92.3
+    ultraProcessedPct: 2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -178,18 +178,18 @@ nutrition:
     load: 2.867
     estimatedShare: 0
     ratios:
-      oligos: 1.643
+      oligos: 1.589
       fructose: 0.015
       polyols: 2.867
       lactose: 0.004
     perServing:
-      fructan_g: 0.193
+      fructan_g: 0.182
       gos_g: 0.232
       excessFructose_g: 0.002
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0.573
-      total_g: 1.005
+      total_g: 0.994
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

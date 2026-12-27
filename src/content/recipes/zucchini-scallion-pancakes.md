@@ -182,17 +182,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 243
-    energyKj: 1017
-    protein_g: 14.9
+    energyKj: 1018
+    protein_g: 15
     fat_g: 5.9
     satFat_g: 0.9
-    carbs_g: 36.1
+    carbs_g: 36.2
     fiber_g: 7.5
     sugar_g: 4
-    sodium_mg: 552
-    availableCarb_g: 28.6
+    sodium_mg: 573
+    availableCarb_g: 28.7
   glycemic:
-    gi: 16
+    gi: 15
     gl: 4
     giBand: low
     glBand: low
@@ -207,18 +207,18 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.025
+    method: fii v11
+    aromaticAdjustment: -0.026
   balance:
     score: 6
     band: moderate
-    nrf: 47.8
-    nr: 59.6
-    lim: 11.8
+    nrf: 47.5
+    nr: 59.7
+    lim: 12.2
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 9.9
+      sodium: 10.2
     coverage: 1
     energySources:
       - name: "split red lentils"
@@ -240,12 +240,12 @@ nutrition:
     vitC: 21
     thiamin: 20
     vitB6: 20
-    folate: 19
+    folate: 20
     magnesium: 17
     potassium: 14
     riboflavin: 13
   processing:
-    minimallyProcessedPct: 99.2
+    minimallyProcessedPct: 99
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -254,21 +254,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.041
-    estimatedShare: 0.08
+    load: 7.815
+    estimatedShare: 0.072
     ratios:
-      oligos: 7.041
+      oligos: 7.815
       fructose: 2.087
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.753
+      fructan_g: 0.953
       gos_g: 0.974
       excessFructose_g: 0.313
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.04
+      total_g: 2.24
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

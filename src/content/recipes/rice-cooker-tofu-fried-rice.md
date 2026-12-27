@@ -173,34 +173,34 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1959
-    protein_g: 20.4
+    energyKcal: 469
+    energyKj: 1963
+    protein_g: 20.6
     fat_g: 11.7
     satFat_g: 1.8
-    carbs_g: 74.1
+    carbs_g: 74.2
     fiber_g: 8.2
     sugar_g: 8.8
-    sodium_mg: 589
-    availableCarb_g: 65.9
+    sodium_mg: 648
+    availableCarb_g: 66
   glycemic:
     gi: 67
     gl: 43
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.036
+    method: fii v11
+    aromaticAdjustment: -0.038
   dietaryAge:
     rating: 2
     band: low
@@ -210,13 +210,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.1
-    nr: 45.6
-    lim: 9.5
+    nrf: 35.6
+    nr: 45.7
+    lim: 10
     penalties:
       satFat: 1.9
       freeSugar: 2.1
-      sodium: 5.5
+      sodium: 6
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -244,7 +244,7 @@ nutrition:
     vitA: 14
     potassium: 13
   processing:
-    minimallyProcessedPct: 72.9
+    minimallyProcessedPct: 72.7
     ultraProcessedPct: 0.8
     band: minimally-processed
     containsUltraProcessed: true
@@ -255,21 +255,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.24
-    estimatedShare: 0.192
+    load: 7.631
+    estimatedShare: 0.182
     ratios:
-      oligos: 7.24
+      oligos: 7.631
       fructose: 2.134
       polyols: 0.309
       lactose: 0
     perServing:
-      fructan_g: 1.189
+      fructan_g: 1.27
       gos_g: 0.346
       excessFructose_g: 0.32
       lactose_g: 0
       sorbitol_g: 0.02
       mannitol_g: 0.062
-      total_g: 1.936
+      total_g: 2.017
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

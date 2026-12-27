@@ -110,8 +110,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 297
-    energyKj: 1244
+    energyKcal: 296
+    energyKj: 1240
     protein_g: 3.3
     fat_g: 11.9
     satFat_g: 1.4
@@ -134,25 +134,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
-    method: fii v10
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v11
   balance:
     score: 1
     band: poor
-    nrf: -6.1
-    nr: 21.3
+    nrf: -6.2
+    nr: 21.4
     lim: 27.5
     penalties:
       satFat: 2.4
-      freeSugar: 24.6
+      freeSugar: 24.7
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "sugar"
         pct: 47
       - name: "plant-based whipping cream"
-        pct: 35
+        pct: 36
       - name: "rolled oats"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,8 +163,8 @@ nutrition:
     manganese: 16
     copper: 12
   processing:
-    minimallyProcessedPct: 61.2
-    ultraProcessedPct: 35.4
+    minimallyProcessedPct: 61
+    ultraProcessedPct: 35.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

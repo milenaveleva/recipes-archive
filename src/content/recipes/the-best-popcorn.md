@@ -58,16 +58,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 125
-    energyKj: 522
+    energyKcal: 127
+    energyKj: 533
     protein_g: 1.5
-    fat_g: 8.4
+    fat_g: 8.5
     satFat_g: 1
-    carbs_g: 11.3
+    carbs_g: 11.7
     fiber_g: 1.1
     sugar_g: 3.6
     sodium_mg: 1
-    availableCarb_g: 10.2
+    availableCarb_g: 10.6
   glycemic:
     gi: 59
     gl: 6
@@ -76,32 +76,32 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 6
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v10
+    score: -0.1
+    band: neutral
+    method: fii v11
   balance:
     score: 4
     band: low
-    nrf: 11.1
-    nr: 20.8
-    lim: 9.7
+    nrf: 11.2
+    nr: 20.7
+    lim: 9.5
     penalties:
       satFat: 4.1
-      freeSugar: 5.5
+      freeSugar: 5.4
       sodium: 0
     coverage: 1
     energySources:
       - name: "popcorn kernels"
-        pct: 32
-      - name: "sunflower oil"
-        pct: 28
+        pct: 34
       - name: "extra virgin olive oil"
+        pct: 27
+      - name: "sunflower oil"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -117,21 +117,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.001
+    load: 0.032
     estimatedShare: 0
     ratios:
-      oligos: 0.001
+      oligos: 0.032
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0
+      fructan_g: 0.009
       gos_g: 0
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0
+      total_g: 0.01
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

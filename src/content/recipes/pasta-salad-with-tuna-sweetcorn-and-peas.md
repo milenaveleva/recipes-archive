@@ -130,7 +130,7 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 5
     band: moderate
@@ -175,30 +175,30 @@ nutrition:
     vitC: 18
     pantothenicAcid: 18
   processing:
-    minimallyProcessedPct: 88.4
+    minimallyProcessedPct: 88.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.557
-    estimatedShare: 0.577
+    load: 5.146
+    estimatedShare: 0.521
     ratios:
-      oligos: 4.557
+      oligos: 5.146
       fructose: 0.851
       polyols: 0.436
       lactose: 1.108
     perServing:
-      fructan_g: 0.975
+      fructan_g: 1.092
       gos_g: 0.132
       excessFructose_g: 0.128
       lactose_g: 1.108
       sorbitol_g: 0.087
       mannitol_g: 0.001
-      total_g: 2.43
+      total_g: 2.548
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

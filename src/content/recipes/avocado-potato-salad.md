@@ -86,8 +86,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 329
-    energyKj: 1375
+    energyKcal: 327
+    energyKj: 1370
     protein_g: 7.8
     fat_g: 13.5
     satFat_g: 2.5
@@ -112,18 +112,18 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 5
     band: moderate
-    cmlPer100kcal: 0.185
+    cmlPer100kcal: 0.187
     coverage: 0.51
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 7
     band: moderate
-    nrf: 54.8
-    nr: 59.1
+    nrf: 55
+    nr: 59.3
     lim: 4.3
     penalties:
       satFat: 3.8
@@ -134,7 +134,9 @@ nutrition:
       - name: "all-purpose potatoes"
         pct: 51
       - name: "ripe avocados"
-        pct: 37
+        pct: 38
+      - name: "black sesame seeds"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -156,31 +158,29 @@ nutrition:
     vitE: 11
   processing:
     minimallyProcessedPct: 97.4
-    ultraProcessedPct: 2.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.626
-    estimatedShare: 0.03
+    load: 2.977
+    estimatedShare: 0.026
     ratios:
-      oligos: 2.626
+      oligos: 2.977
       fructose: 0.083
       polyols: 0
       lactose: 0.036
     perServing:
-      fructan_g: 0.397
+      fructan_g: 0.467
       gos_g: 0.18
       excessFructose_g: 0.012
       lactose_g: 0.036
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.625
+      total_g: 0.695
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

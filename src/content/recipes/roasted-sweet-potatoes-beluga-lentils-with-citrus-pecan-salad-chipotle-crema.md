@@ -137,9 +137,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v10
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v11
     aromaticAdjustment: -0.011
   balance:
     score: 7
@@ -191,24 +191,24 @@ nutrition:
       - "dairy-free cashew yogurt"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.205
-    estimatedShare: 0.263
+    load: 6.521
+    estimatedShare: 0.247
     ratios:
-      oligos: 6.205
+      oligos: 6.521
       fructose: 1.753
       polyols: 1.917
       lactose: 0.207
     perServing:
-      fructan_g: 0.607
+      fructan_g: 0.701
       gos_g: 0.839
       excessFructose_g: 0.263
       lactose_g: 0.207
       sorbitol_g: 0
       mannitol_g: 0.383
-      total_g: 2.299
+      total_g: 2.394
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

@@ -100,7 +100,7 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 9
     band: high
@@ -112,6 +112,8 @@ nutrition:
       freeSugar: 26.1
       sodium: 5.5
     coverage: 0.07
+    underReported:
+      - vitE
     energySources:
       - name: "wild blueberries"
         pct: 51
@@ -142,18 +144,18 @@ nutrition:
     load: 2.094
     estimatedShare: 0
     ratios:
-      oligos: 0.051
+      oligos: 1.89
       fructose: 2.094
       polyols: 1.45
       lactose: 0
     perServing:
-      fructan_g: 0.012
+      fructan_g: 0.38
       gos_g: 0.003
       excessFructose_g: 0.314
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.29
-      total_g: 0.619
+      total_g: 0.987
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

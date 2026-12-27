@@ -147,7 +147,8 @@ nutrition:
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
+    aromaticAdjustment: -0.001
   dietaryAge:
     rating: 6
     band: moderate
@@ -190,21 +191,21 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.581
-    estimatedShare: 0.929
+    load: 0.587
+    estimatedShare: 0.923
     ratios:
-      oligos: 0.581
+      oligos: 0.587
       fructose: 0.104
       polyols: 0.073
       lactose: 0.486
     perServing:
-      fructan_g: 0.163
+      fructan_g: 0.164
       gos_g: 0.01
       excessFructose_g: 0.016
       lactose_g: 0.486
       sorbitol_g: 0
       mannitol_g: 0.015
-      total_g: 0.689
+      total_g: 0.69
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -218,6 +219,7 @@ nutrition:
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - "Dietary AGEs (estimate): Zhang 2024 CML database; Linkens 2022 low- and high-AGE diet arms"
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)

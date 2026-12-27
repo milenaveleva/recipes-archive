@@ -131,8 +131,8 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.026
+    method: fii v11
+    aromaticAdjustment: -0.027
   dietaryAge:
     rating: 2
     band: low
@@ -188,21 +188,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.752
-    estimatedShare: 0.228
+    load: 23.822
+    estimatedShare: 0.23
     ratios:
-      oligos: 23.752
+      oligos: 23.822
       fructose: 1.137
       polyols: 1.27
       lactose: 0.45
     perServing:
-      fructan_g: 5.061
+      fructan_g: 5.075
       gos_g: 0.079
       excessFructose_g: 0.171
       lactose_g: 0.45
       sorbitol_g: 0.115
       mannitol_g: 0.254
-      total_g: 6.129
+      total_g: 6.143
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

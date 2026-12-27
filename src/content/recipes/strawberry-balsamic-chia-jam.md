@@ -62,7 +62,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 22
-    energyKj: 94
+    energyKj: 93
     protein_g: 0.6
     fat_g: 0.7
     satFat_g: 0.1
@@ -80,30 +80,30 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 8
     band: high
-    nrf: 109.5
-    nr: 120
-    lim: 10.5
+    nrf: 110.9
+    nr: 121.5
+    lim: 10.6
     penalties:
       satFat: 1.4
-      freeSugar: 9
+      freeSugar: 9.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 41
+        pct: 42
       - name: "strawberries"
-        pct: 31
+        pct: 30
       - name: "maple syrup"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)

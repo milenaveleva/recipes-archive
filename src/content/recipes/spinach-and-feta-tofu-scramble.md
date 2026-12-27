@@ -115,8 +115,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 448
-    energyKj: 1873
+    energyKcal: 447
+    energyKj: 1872
     protein_g: 32.9
     fat_g: 30.4
     satFat_g: 10.2
@@ -126,12 +126,12 @@ nutrition:
     sodium_mg: 337
     availableCarb_g: 7.3
   glycemic:
-    gi: 46
+    gi: 45
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 0
   nutriScore:
     grade: B
     points: 1
@@ -141,12 +141,12 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.037
+    method: fii v11
+    aromaticAdjustment: -0.039
   balance:
     score: 7
     band: moderate
-    nrf: 63.8
+    nrf: 63.9
     nr: 78.6
     lim: 14.8
     penalties:
@@ -184,8 +184,8 @@ nutrition:
     vitC: 13
   processing:
     minimallyProcessedPct: 19.8
-    ultraProcessedPct: 19.9
-    band: moderately-processed
+    ultraProcessedPct: 20
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based feta"
@@ -194,21 +194,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.989
-    estimatedShare: 0.89
+    load: 2.886
+    estimatedShare: 0.917
     ratios:
-      oligos: 2.989
+      oligos: 2.886
       fructose: 0.564
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.134
+      fructan_g: 0.113
       gos_g: 0.564
       excessFructose_g: 0.085
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.782
+      total_g: 0.761
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

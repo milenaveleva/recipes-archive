@@ -223,15 +223,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 657
-    energyKj: 2750
-    protein_g: 30.8
+    energyKcal: 658
+    energyKj: 2752
+    protein_g: 30.9
     fat_g: 27.5
     satFat_g: 4.1
     carbs_g: 78
     fiber_g: 12.7
     sugar_g: 17.2
-    sodium_mg: 733
+    sodium_mg: 749
     availableCarb_g: 65.3
   glycemic:
     gi: 50
@@ -247,26 +247,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.005
+    method: fii v11
+    aromaticAdjustment: -0.006
   dietaryAge:
     rating: 4
     band: moderate
-    cmlPer100kcal: 0.151
+    cmlPer100kcal: 0.152
     coverage: 0.59
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 45
+    nrf: 44.9
     nr: 55.5
-    lim: 10.5
+    lim: 10.6
     penalties:
       satFat: 3.1
       freeSugar: 2.5
-      sodium: 4.8
+      sodium: 5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -282,7 +282,7 @@ nutrition:
     selenium: 147
     copper: 93
     vitK: 83
-    niacin: 67
+    niacin: 68
     vitC: 60
     calcium: 59
     magnesium: 46
@@ -298,7 +298,7 @@ nutrition:
     vitE: 21
     potassium: 15
   processing:
-    minimallyProcessedPct: 75.8
+    minimallyProcessedPct: 75.7
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -309,21 +309,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.819
-    estimatedShare: 0.929
+    load: 2.871
+    estimatedShare: 0.917
     ratios:
-      oligos: 2.819
+      oligos: 2.871
       fructose: 0.584
       polyols: 0.167
       lactose: 0
     perServing:
-      fructan_g: 0.611
-      gos_g: 0.207
+      fructan_g: 0.622
+      gos_g: 0.208
       excessFructose_g: 0.088
       lactose_g: 0
       sorbitol_g: 0.033
       mannitol_g: 0.001
-      total_g: 0.94
+      total_g: 0.951
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

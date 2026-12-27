@@ -196,14 +196,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 491
-    energyKj: 2054
-    protein_g: 29.1
+    energyKj: 2056
+    protein_g: 29.2
     fat_g: 10.9
     satFat_g: 2
     carbs_g: 77.6
-    fiber_g: 17.6
+    fiber_g: 17.7
     sugar_g: 10
-    sodium_mg: 1365
+    sodium_mg: 1394
     availableCarb_g: 59.9
   glycemic:
     gi: 45
@@ -221,8 +221,8 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.025
+    method: fii v11
+    aromaticAdjustment: -0.026
   dietaryAge:
     rating: 5
     band: moderate
@@ -230,15 +230,15 @@ nutrition:
     coverage: 0.59
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 48.6
+    nrf: 48.4
     nr: 63
-    lim: 14.4
+    lim: 14.6
     penalties:
       satFat: 2.1
       freeSugar: 0.2
-      sodium: 12.1
+      sodium: 12.3
     coverage: 0.98
     energySources:
       - name: "whole-wheat ramen noodles"
@@ -250,12 +250,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 162
+    manganese: 163
     selenium: 127
     copper: 112
     niacin: 94
     thiamin: 76
-    folate: 65
+    folate: 66
     magnesium: 60
     pantothenicAcid: 58
     vitB6: 56
@@ -270,7 +270,7 @@ nutrition:
     calcium: 12
     vitE: 11
   processing:
-    minimallyProcessedPct: 81.1
+    minimallyProcessedPct: 81
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -279,21 +279,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.366
-    estimatedShare: 0.247
+    load: 12.681
+    estimatedShare: 0.249
     ratios:
-      oligos: 12.366
+      oligos: 12.681
       fructose: 1.028
       polyols: 1.465
       lactose: 0
     perServing:
-      fructan_g: 1.786
+      fructan_g: 1.85
       gos_g: 1.263
       excessFructose_g: 0.154
       lactose_g: 0
       sorbitol_g: 0.11
       mannitol_g: 0.293
-      total_g: 3.606
+      total_g: 3.67
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

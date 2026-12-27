@@ -138,23 +138,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 333
-    energyKj: 1392
-    protein_g: 14.4
+    energyKcal: 334
+    energyKj: 1396
+    protein_g: 14.5
     fat_g: 17.4
     satFat_g: 3.5
-    carbs_g: 31.4
+    carbs_g: 31.5
     fiber_g: 3.7
-    sugar_g: 4
-    sodium_mg: 1297
-    availableCarb_g: 27.7
+    sugar_g: 4.1
+    sodium_mg: 1354
+    availableCarb_g: 27.8
   glycemic:
     gi: 53
-    gl: 15
+    gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 74
   nutriScore:
     grade: B
     points: 2
@@ -164,7 +164,7 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 3
     band: low
@@ -174,13 +174,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.2
-    nr: 45.1
-    lim: 22.9
+    nrf: 21.6
+    nr: 45.2
+    lim: 23.6
     penalties:
       satFat: 5.3
       freeSugar: 0.7
-      sodium: 17
+      sodium: 17.6
     coverage: 1
     energySources:
       - name: "soba noodles"
@@ -196,25 +196,25 @@ nutrition:
     niacin: 36
     copper: 34
     selenium: 32
-    pantothenicAcid: 30
-    manganese: 30
-    vitA: 28
+    pantothenicAcid: 31
+    manganese: 31
+    vitA: 29
     vitB6: 28
     choline: 26
-    thiamin: 24
-    phosphorus: 22
+    thiamin: 25
+    phosphorus: 23
     folate: 19
-    zinc: 18
+    zinc: 19
     vitC: 17
     iron: 17
     vitB12: 16
     magnesium: 16
     vitE: 12
     vitK: 12
-    potassium: 11
+    potassium: 12
   processing:
-    minimallyProcessedPct: 60.8
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 60.6
+    ultraProcessedPct: 4.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -228,18 +228,18 @@ nutrition:
     load: 3.577
     estimatedShare: 0
     ratios:
-      oligos: 0.514
+      oligos: 0.6
       fructose: 3.174
       polyols: 0.497
       lactose: 0
     perServing:
-      fructan_g: 0.08
+      fructan_g: 0.107
       gos_g: 0.043
       excessFructose_g: 0.476
       lactose_g: 0
       sorbitol_g: 0.081
       mannitol_g: 0.099
-      total_g: 0.78
+      total_g: 0.807
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

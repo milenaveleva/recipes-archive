@@ -88,8 +88,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 620
+    energyKcal: 146
+    energyKj: 609
     protein_g: 7.3
     fat_g: 1.7
     satFat_g: 0.3
@@ -104,7 +104,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 0
   nutriScore:
     grade: A
     points: -5
@@ -114,19 +114,19 @@ nutrition:
   inflammation:
     score: -1.6
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.027
+    method: fii v11
+    aromaticAdjustment: -0.028
   dietaryAge:
     rating: 4
     band: moderate
     cmlPer100kcal: 0.146
-    coverage: 0.62
+    coverage: 0.64
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 10
     band: excellent
-    nrf: 192.4
-    nr: 195.7
+    nrf: 195.8
+    nr: 199.1
     lim: 3.3
     penalties:
       satFat: 1.2
@@ -137,7 +137,7 @@ nutrition:
       - name: "plum tomatoes"
         pct: 53
       - name: "zucchini"
-        pct: 24
+        pct: 25
       - name: "tomato paste"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -171,21 +171,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.921
+    load: 7.963
     estimatedShare: 0
     ratios:
-      oligos: 7.679
+      oligos: 7.963
       fructose: 7.92
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.492
+      fructan_g: 1.549
       gos_g: 0.043
       excessFructose_g: 1.188
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.724
+      total_g: 2.781
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -135,7 +135,7 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 5
     band: moderate
@@ -178,32 +178,31 @@ nutrition:
     folate: 13
   processing:
     minimallyProcessedPct: 77.5
-    ultraProcessedPct: 18
-    band: moderately-processed
+    ultraProcessedPct: 8.5
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "gouda"
       - "plain cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.81
-    estimatedShare: 0.571
+    load: 4.378
+    estimatedShare: 0.511
     ratios:
-      oligos: 3.81
+      oligos: 4.378
       fructose: 0.959
       polyols: 0.005
       lactose: 0.356
     perServing:
-      fructan_g: 0.887
+      fructan_g: 1.001
       gos_g: 0.078
       excessFructose_g: 0.144
       lactose_g: 0.356
       sorbitol_g: 0
       mannitol_g: 0.001
-      total_g: 1.467
+      total_g: 1.58
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

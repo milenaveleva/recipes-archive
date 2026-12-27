@@ -71,8 +71,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1430
+    energyKcal: 339
+    energyKj: 1420
     protein_g: 3.6
     fat_g: 19.4
     satFat_g: 9.1
@@ -95,24 +95,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 7
     band: high
-    cmlPer100kcal: 0.405
+    cmlPer100kcal: 0.404
     coverage: 0.74
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 2
     band: poor
     nrf: -1.1
-    nr: 29.4
-    lim: 30.5
+    nr: 29.6
+    lim: 30.7
     penalties:
-      satFat: 13.3
-      freeSugar: 16.9
+      satFat: 13.4
+      freeSugar: 17
       sodium: 0.3
     coverage: 1
     energySources:
@@ -121,7 +121,7 @@ nutrition:
       - name: "white chocolate"
         pct: 32
       - name: "honey"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -135,8 +135,8 @@ nutrition:
     vitK: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 34.1
-    ultraProcessedPct: 65.9
+    minimallyProcessedPct: 33.7
+    ultraProcessedPct: 66.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

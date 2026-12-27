@@ -146,7 +146,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 431
-    energyKj: 1804
+    energyKj: 1802
     protein_g: 15.7
     fat_g: 16.6
     satFat_g: 2.4
@@ -157,11 +157,11 @@ nutrition:
     availableCarb_g: 48.7
   glycemic:
     gi: 63
-    gl: 30
+    gl: 29
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: 0
@@ -169,15 +169,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.011
+    method: fii v11
+    aromaticAdjustment: -0.012
   balance:
     score: 7
     band: moderate
-    nrf: 71
-    nr: 75.4
+    nrf: 71.1
+    nr: 75.5
     lim: 4.4
     penalties:
       satFat: 2.8
@@ -215,31 +215,29 @@ nutrition:
     folate: 16
   processing:
     minimallyProcessedPct: 85.8
-    ultraProcessedPct: 6.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.213
+    load: 9.167
     estimatedShare: 0
     ratios:
-      oligos: 8.213
+      oligos: 9.167
       fructose: 0.736
       polyols: 0.011
       lactose: 0.112
     perServing:
-      fructan_g: 1.453
+      fructan_g: 1.658
       gos_g: 0.536
       excessFructose_g: 0.11
       lactose_g: 0.112
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 2.213
+      total_g: 2.418
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

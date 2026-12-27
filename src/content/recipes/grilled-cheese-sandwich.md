@@ -66,9 +66,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -107,12 +107,11 @@ nutrition:
     vitB6: 10
   processing:
     minimallyProcessedPct: 15.9
-    ultraProcessedPct: 84.1
+    ultraProcessedPct: 38.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "slices whole-wheat bread"
-      - "sliced Edam"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

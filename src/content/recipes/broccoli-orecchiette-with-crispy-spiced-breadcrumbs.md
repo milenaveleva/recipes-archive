@@ -102,8 +102,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2328
+    energyKcal: 555
+    energyKj: 2322
     protein_g: 22.8
     fat_g: 21
     satFat_g: 4.8
@@ -128,8 +128,8 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   dietaryAge:
     rating: 5
     band: moderate
@@ -139,9 +139,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.1
-    nr: 57.2
-    lim: 7.1
+    nrf: 50.2
+    nr: 57.3
+    lim: 7.2
     penalties:
       satFat: 4.3
       freeSugar: 0.3
@@ -149,7 +149,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat orecchiette"
-        pct: 49
+        pct: 50
       - name: "extra virgin olive oil"
         pct: 22
       - name: "whole-wheat breadcrumbs"
@@ -187,21 +187,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.511
+    load: 6.513
     estimatedShare: 0.357
     ratios:
-      oligos: 6.511
+      oligos: 6.513
       fructose: 1.966
       polyols: 1.369
       lactose: 0.279
     perServing:
-      fructan_g: 1.385
+      fructan_g: 1.386
       gos_g: 0.16
       excessFructose_g: 0.295
       lactose_g: 0.279
       sorbitol_g: 0.274
       mannitol_g: 0.001
-      total_g: 2.394
+      total_g: 2.395
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

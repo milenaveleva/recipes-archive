@@ -137,45 +137,45 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 807
-    energyKj: 3376
+    energyKcal: 808
+    energyKj: 3382
     protein_g: 31.6
     fat_g: 36.7
     satFat_g: 5.1
-    carbs_g: 92.5
+    carbs_g: 92.9
     fiber_g: 11.3
     sugar_g: 14.4
     sodium_mg: 888
-    availableCarb_g: 81.1
+    availableCarb_g: 81.5
   glycemic:
     gi: 67
-    gl: 53
+    gl: 54
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   dietaryAge:
     rating: 1
     band: low
-    cmlPer100kcal: 0.027
+    cmlPer100kcal: 0.028
     coverage: 0.51
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 30.3
-    nr: 39.7
+    nrf: 30.2
+    nr: 39.6
     lim: 9.4
     penalties:
       satFat: 3.2
@@ -212,7 +212,7 @@ nutrition:
     choline: 19
     vitC: 18
   processing:
-    minimallyProcessedPct: 75.9
+    minimallyProcessedPct: 76
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -221,21 +221,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.87
-    estimatedShare: 0.181
+    load: 9.189
+    estimatedShare: 0.175
     ratios:
-      oligos: 8.87
+      oligos: 9.189
       fructose: 2.52
       polyols: 0.909
       lactose: 0
     perServing:
-      fructan_g: 1.477
+      fructan_g: 1.543
       gos_g: 0.437
       excessFructose_g: 0.378
       lactose_g: 0
       sorbitol_g: 0.182
       mannitol_g: 0
-      total_g: 2.474
+      total_g: 2.54
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

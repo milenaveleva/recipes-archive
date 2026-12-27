@@ -201,8 +201,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 299
-    energyKj: 1252
+    energyKcal: 298
+    energyKj: 1245
     protein_g: 3.5
     fat_g: 13.6
     satFat_g: 2.1
@@ -225,18 +225,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
-    nrf: 27.6
-    nr: 39
-    lim: 11.3
+    nrf: 27.8
+    nr: 39.2
+    lim: 11.4
     penalties:
       satFat: 3.5
-      freeSugar: 7.7
+      freeSugar: 7.8
       sodium: 0.2
     coverage: 1
     energySources:

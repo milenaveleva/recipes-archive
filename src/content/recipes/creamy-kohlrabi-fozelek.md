@@ -110,8 +110,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 784
+    energyKcal: 186
+    energyKj: 780
     protein_g: 7.3
     fat_g: 8.2
     satFat_g: 1.4
@@ -134,20 +134,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.011
+    method: fii v11
+    aromaticAdjustment: -0.012
   balance:
     score: 9
     band: high
-    nrf: 116.9
-    nr: 135.3
-    lim: 18.4
+    nrf: 117.5
+    nr: 136
+    lim: 18.5
     penalties:
       satFat: 3.6
       freeSugar: 0.3
-      sodium: 14.5
+      sodium: 14.6
     coverage: 0.97
     energySources:
       - name: "extra virgin olive oil"
@@ -174,31 +174,29 @@ nutrition:
     phosphorus: 12
   processing:
     minimallyProcessedPct: 88.7
-    ultraProcessedPct: 8.7
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.119
-    estimatedShare: 0.05
+    load: 5.717
+    estimatedShare: 0.055
     ratios:
-      oligos: 5.119
+      oligos: 5.717
       fructose: 0.02
       polyols: 1.501
       lactose: 0.068
     perServing:
-      fructan_g: 0.824
+      fructan_g: 0.945
       gos_g: 0.293
       excessFructose_g: 0.003
       lactose_g: 0.068
       sorbitol_g: 0.3
       mannitol_g: 0
-      total_g: 1.488
+      total_g: 1.609
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

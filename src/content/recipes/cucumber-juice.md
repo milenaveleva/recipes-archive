@@ -51,7 +51,7 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 7
     band: moderate
@@ -63,6 +63,8 @@ nutrition:
       freeSugar: 20.8
       sodium: 0.5
     coverage: 0
+    underReported:
+      - vitE
     energySources:
       - name: "cucumbers"
         pct: 100
@@ -83,15 +85,15 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 1.089
+    load: 2.904
     estimatedShare: 0
     ratios:
       oligos: 0
-      fructose: 1.089
-      polyols: 0
+      fructose: 2.904
+      polyols: 0.071
       lactose: 0
     perServing:
       fructan_g: 0
@@ -99,8 +101,8 @@ nutrition:
       excessFructose_g: 0.436
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 0.436
+      mannitol_g: 0.014
+      total_g: 0.45
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

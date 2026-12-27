@@ -134,7 +134,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 94
   nutriScore:
     grade: C
     points: 3
@@ -144,7 +144,7 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.011
   balance:
     score: 5
@@ -188,31 +188,29 @@ nutrition:
     vitA: 11
   processing:
     minimallyProcessedPct: 24.3
-    ultraProcessedPct: 25.4
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "grated gouda"
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.591
+    load: 8.057
     estimatedShare: 0.001
     ratios:
-      oligos: 7.591
+      oligos: 8.057
       fructose: 0.793
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.551
+      fructan_g: 1.644
       gos_g: 0.314
       excessFructose_g: 0.119
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.984
+      total_g: 2.077
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

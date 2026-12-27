@@ -116,15 +116,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 414
-    energyKj: 1731
-    protein_g: 18.8
+    energyKcal: 415
+    energyKj: 1736
+    protein_g: 19
     fat_g: 24.2
     satFat_g: 3.2
-    carbs_g: 35.3
+    carbs_g: 35.4
     fiber_g: 10.1
     sugar_g: 10.3
-    sodium_mg: 409
+    sodium_mg: 475
     availableCarb_g: 25.2
   glycemic:
     gi: 47
@@ -135,25 +135,25 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 7
     band: moderate
-    nrf: 64.2
+    nrf: 63.6
     nr: 75.5
-    lim: 11.2
+    lim: 11.9
     penalties:
       satFat: 3.8
       freeSugar: 3.1
-      sodium: 4.3
+      sodium: 5
     coverage: 1
     energySources:
       - name: "toasted sesame oil"
@@ -166,26 +166,26 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 306
-    manganese: 134
+    manganese: 135
     vitC: 83
     folate: 65
     copper: 65
     riboflavin: 57
-    magnesium: 46
+    magnesium: 47
     niacin: 39
     phosphorus: 35
     thiamin: 34
     zinc: 29
     vitA: 26
+    iron: 26
     vitB6: 25
-    iron: 25
     potassium: 23
     calcium: 19
     pantothenicAcid: 17
     vitE: 16
     choline: 12
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -194,21 +194,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.347
-    estimatedShare: 0.108
+    load: 2.374
+    estimatedShare: 0.107
     ratios:
-      oligos: 2.347
+      oligos: 2.374
       fructose: 1.309
       polyols: 0.418
       lactose: 0.007
     perServing:
-      fructan_g: 0.112
+      fructan_g: 0.121
       gos_g: 0.58
       excessFructose_g: 0.196
       lactose_g: 0.007
       sorbitol_g: 0.084
       mannitol_g: 0
-      total_g: 0.98
+      total_g: 0.988
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

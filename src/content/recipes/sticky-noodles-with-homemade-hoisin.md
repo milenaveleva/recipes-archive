@@ -188,14 +188,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 575
-    energyKj: 2404
+    energyKj: 2405
     protein_g: 25.6
     fat_g: 15.7
     satFat_g: 2.2
-    carbs_g: 91.1
+    carbs_g: 91.2
     fiber_g: 17.5
     sugar_g: 20.7
-    sodium_mg: 120
+    sodium_mg: 134
     availableCarb_g: 73.5
   glycemic:
     gi: 46
@@ -203,7 +203,7 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 17
+    measuredGiPct: 16
   nutriScore:
     grade: A
     points: -2
@@ -213,8 +213,8 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.025
+    method: fii v11
+    aromaticAdjustment: -0.026
   dietaryAge:
     rating: 6
     band: moderate
@@ -224,13 +224,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 70
+    nrf: 69.9
     nr: 72.8
-    lim: 2.9
+    lim: 3
     penalties:
       satFat: 1.9
       freeSugar: 0.1
-      sodium: 0.9
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat noodles"
@@ -261,7 +261,7 @@ nutrition:
     potassium: 26
     calcium: 11
   processing:
-    minimallyProcessedPct: 99.8
+    minimallyProcessedPct: 99.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -270,21 +270,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.243
-    estimatedShare: 0.158
+    load: 18.222
+    estimatedShare: 0.142
     ratios:
-      oligos: 16.243
+      oligos: 18.222
       fructose: 4.46
       polyols: 0.585
       lactose: 0.105
     perServing:
-      fructan_g: 2.95
+      fructan_g: 3.347
       gos_g: 0.648
       excessFructose_g: 0.669
       lactose_g: 0.105
       sorbitol_g: 0.117
       mannitol_g: 0.001
-      total_g: 4.49
+      total_g: 4.886
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

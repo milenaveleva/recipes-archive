@@ -166,8 +166,8 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.018
+    method: fii v11
+    aromaticAdjustment: -0.019
   balance:
     score: 6
     band: moderate
@@ -212,32 +212,29 @@ nutrition:
     iron: 18
   processing:
     minimallyProcessedPct: 63.6
-    ultraProcessedPct: 36.4
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
-      - "grated Trappist cheese"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.539
-    estimatedShare: 0.285
+    load: 9.224
+    estimatedShare: 0.237
     ratios:
-      oligos: 7.539
+      oligos: 9.224
       fructose: 0.224
       polyols: 0
       lactose: 0.158
     perServing:
-      fructan_g: 0.679
+      fructan_g: 1.016
       gos_g: 0.983
       excessFructose_g: 0.034
       lactose_g: 0.158
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.853
+      total_g: 2.19
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

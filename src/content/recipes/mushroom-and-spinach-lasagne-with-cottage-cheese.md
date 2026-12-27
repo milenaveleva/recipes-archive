@@ -150,7 +150,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 548
-    energyKj: 2294
+    energyKj: 2293
     protein_g: 28.1
     fat_g: 19.6
     satFat_g: 5.9
@@ -165,7 +165,7 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: 0
@@ -175,8 +175,8 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.028
+    method: fii v11
+    aromaticAdjustment: -0.029
   balance:
     score: 6
     band: moderate
@@ -221,32 +221,31 @@ nutrition:
     choline: 13
   processing:
     minimallyProcessedPct: 76.3
-    ultraProcessedPct: 21
-    band: highly-processed
+    ultraProcessedPct: 8.3
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "cottage cheese"
-      - "Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.975
-    estimatedShare: 0.369
+    load: 13.294
+    estimatedShare: 0.362
     ratios:
-      oligos: 12.975
+      oligos: 13.294
       fructose: 1.483
       polyols: 6.6
       lactose: 1.282
     perServing:
-      fructan_g: 2.857
+      fructan_g: 2.92
       gos_g: 0.128
       excessFructose_g: 0.222
       lactose_g: 1.282
       sorbitol_g: 0.084
       mannitol_g: 1.32
-      total_g: 5.893
+      total_g: 5.956
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

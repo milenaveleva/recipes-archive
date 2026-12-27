@@ -116,7 +116,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 36
-    energyKj: 150
+    energyKj: 149
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
@@ -141,22 +141,22 @@ nutrition:
   inflammation:
     score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.004
   balance:
     score: 3
     band: low
     nrf: 1.7
-    nr: 45.9
-    lim: 44.3
+    nr: 46.1
+    lim: 44.5
     penalties:
       satFat: 0.4
-      freeSugar: 34.4
+      freeSugar: 34.6
       sodium: 9.5
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 69
+        pct: 70
       - name: "cucumber"
         pct: 14
       - name: "onion"
@@ -176,18 +176,18 @@ nutrition:
     load: 2.924
     estimatedShare: 0
     ratios:
-      oligos: 0.633
+      oligos: 0.74
       fructose: 2.924
-      polyols: 0
+      polyols: 0.006
       lactose: 0
     perServing:
-      fructan_g: 0.113
+      fructan_g: 0.135
       gos_g: 0.013
       excessFructose_g: 0.439
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 0.565
+      mannitol_g: 0.001
+      total_g: 0.588
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

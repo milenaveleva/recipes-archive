@@ -127,9 +127,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 5
@@ -175,32 +175,29 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 53.3
-    ultraProcessedPct: 41.5
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "Trappista cheese"
-      - "plant-based sour cream"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.391
-    estimatedShare: 0.136
+    load: 2.59
+    estimatedShare: 0.127
     ratios:
-      oligos: 2.391
+      oligos: 2.59
       fructose: 0.15
       polyols: 0.39
       lactose: 0.09
     perServing:
-      fructan_g: 0.212
+      fructan_g: 0.251
       gos_g: 0.354
       excessFructose_g: 0.022
       lactose_g: 0.09
       sorbitol_g: 0.078
       mannitol_g: 0
-      total_g: 0.756
+      total_g: 0.796
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

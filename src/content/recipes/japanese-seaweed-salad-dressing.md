@@ -109,17 +109,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 55
-    energyKj: 228
-    protein_g: 1.2
+    energyKj: 230
+    protein_g: 1.3
     fat_g: 2.2
     satFat_g: 0.3
-    carbs_g: 6.5
+    carbs_g: 6.6
     fiber_g: 0.6
     sugar_g: 2.8
-    sodium_mg: 193
-    availableCarb_g: 5.9
+    sodium_mg: 215
+    availableCarb_g: 6
   glycemic:
-    gi: 79
+    gi: 78
     gl: 4
     giBand: high
     glBand: low
@@ -132,34 +132,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.007
   balance:
     score: 6
     band: moderate
-    nrf: 37.1
-    nr: 62.5
-    lim: 25.4
+    nrf: 35.8
+    nr: 62.7
+    lim: 26.9
     penalties:
       satFat: 2.9
-      freeSugar: 7.1
-      sodium: 15.4
+      freeSugar: 7
+      sodium: 17
     coverage: 1
     energySources:
       - name: "mirin"
         pct: 30
-      - name: "toasted sesame oil"
-        pct: 19
       - name: "sesame seeds"
+        pct: 18
+      - name: "toasted sesame oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 21
   processing:
-    minimallyProcessedPct: 55.7
+    minimallyProcessedPct: 55.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -168,21 +168,21 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.837
-    estimatedShare: 0.062
+    load: 0.853
+    estimatedShare: 0.061
     ratios:
-      oligos: 0.837
+      oligos: 0.853
       fructose: 0.015
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.157
+      fructan_g: 0.161
       gos_g: 0.026
       excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.185
+      total_g: 0.189
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

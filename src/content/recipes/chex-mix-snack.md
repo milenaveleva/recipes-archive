@@ -73,54 +73,54 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 46
-    energyKj: 190
+    energyKj: 194
     protein_g: 1
     fat_g: 2.7
     satFat_g: 0.4
-    carbs_g: 4.6
+    carbs_g: 4.7
     fiber_g: 0.4
     sugar_g: 0.3
     sodium_mg: 16
-    availableCarb_g: 4.2
+    availableCarb_g: 4.3
   glycemic:
-    gi: 72
+    gi: 73
     gl: 3
     giBand: high
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 87
   nutriScore:
     grade: C
-    points: 4
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
-    nrf: 18.1
-    nr: 24.5
-    lim: 6.4
+    nrf: 17.9
+    nr: 24.2
+    lim: 6.3
     penalties:
       satFat: 4.5
-      freeSugar: 0.4
+      freeSugar: 0.3
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "mixed nuts"
-        pct: 41
+        pct: 40
       - name: "puffed rice cereal squares"
-        pct: 30
+        pct: 31
       - name: "garlic-infused olive oil"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 87.1
+    minimallyProcessedPct: 87.3
     ultraProcessedPct: 1.1
     band: minimally-processed
     containsUltraProcessed: true
@@ -139,7 +139,7 @@ nutrition:
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.034
+      fructan_g: 0.035
       gos_g: 0.019
       excessFructose_g: 0.003
       lactose_g: 0
@@ -156,7 +156,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

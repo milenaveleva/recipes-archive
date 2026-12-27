@@ -239,22 +239,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 461
-    energyKj: 1928
+    energyKj: 1929
     protein_g: 33.1
     fat_g: 12.7
     satFat_g: 1.9
-    carbs_g: 60.6
+    carbs_g: 60.7
     fiber_g: 14.4
     sugar_g: 9.9
-    sodium_mg: 690
+    sodium_mg: 712
     availableCarb_g: 46.2
   glycemic:
     gi: 49
-    gl: 21
+    gl: 20
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 12
+    measuredGiPct: 13
   nutriScore:
     grade: A
     points: 0
@@ -264,18 +264,18 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.019
+    method: fii v11
+    aromaticAdjustment: -0.02
   balance:
     score: 7
     band: moderate
-    nrf: 65.9
+    nrf: 65.7
     nr: 74.5
-    lim: 8.6
+    lim: 8.8
     penalties:
       satFat: 2.1
       freeSugar: 0.1
-      sodium: 6.5
+      sodium: 6.7
     coverage: 0.99
     energySources:
       - name: "super firm tofu"
@@ -315,21 +315,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.982
-    estimatedShare: 0.153
+    load: 20.604
+    estimatedShare: 0.121
     ratios:
-      oligos: 15.982
+      oligos: 20.604
       fructose: 3.416
       polyols: 0.052
       lactose: 0
     perServing:
-      fructan_g: 3.106
+      fructan_g: 4.032
       gos_g: 0.261
       excessFructose_g: 0.512
       lactose_g: 0
       sorbitol_g: 0.01
       mannitol_g: 0.001
-      total_g: 3.89
+      total_g: 4.816
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -148,8 +148,8 @@ nutrition:
     carbs_g: 4.1
     fiber_g: 1.3
     sugar_g: 1.6
-    sodium_mg: 1083
-    availableCarb_g: 2.5
+    sodium_mg: 1089
+    availableCarb_g: 2.6
   glycemic:
     gi: 31
     gl: 1
@@ -166,19 +166,27 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.004
   balance:
     score: 1
     band: poor
-    nrf: -13.8
+    nrf: -14
     nr: 60.2
-    lim: 74
+    lim: 74.3
     penalties:
       satFat: 6.6
       freeSugar: 3
-      sodium: 64.4
+      sodium: 64.7
     coverage: 0.87
+    underReported:
+      - vitA
+      - vitC
+      - vitE
+      - calcium
+      - iron
+      - potassium
+      - magnesium
     energySources:
       - name: "rapeseed oil"
         pct: 33
@@ -195,7 +203,7 @@ nutrition:
     manganese: 13
     selenium: 10
   processing:
-    minimallyProcessedPct: 57.8
+    minimallyProcessedPct: 57.7
     ultraProcessedPct: 0.4
     band: minimally-processed
     containsUltraProcessed: true
@@ -206,21 +214,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.214
-    estimatedShare: 0
+    load: 1.296
+    estimatedShare: 0.581
     ratios:
-      oligos: 1.2
+      oligos: 1.296
       fructose: 0.313
       polyols: 1.214
       lactose: 0
     perServing:
-      fructan_g: 0.216
+      fructan_g: 0.236
       gos_g: 0.032
       excessFructose_g: 0.047
       lactose_g: 0
       sorbitol_g: 0.027
       mannitol_g: 0.243
-      total_g: 0.566
+      total_g: 0.585
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

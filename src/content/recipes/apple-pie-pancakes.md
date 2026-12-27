@@ -170,8 +170,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 518
-    energyKj: 2166
+    energyKcal: 516
+    energyKj: 2159
     protein_g: 8.4
     fat_g: 5.7
     satFat_g: 1
@@ -196,16 +196,16 @@ nutrition:
   inflammation:
     score: 0.3
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
     nrf: 2.1
-    nr: 25.5
-    lim: 23.4
+    nr: 25.6
+    lim: 23.5
     penalties:
       satFat: 0.9
-      freeSugar: 20.4
+      freeSugar: 20.5
       sodium: 2.1
     coverage: 1
     energySources:
@@ -214,7 +214,7 @@ nutrition:
       - name: "whole-grain gluten-free oat flour"
         pct: 38
       - name: "red apples"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

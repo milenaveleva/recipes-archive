@@ -61,49 +61,49 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 103
-    energyKj: 430
-    protein_g: 1.4
-    fat_g: 5.4
-    satFat_g: 0.4
-    carbs_g: 12.7
+    energyKcal: 105
+    energyKj: 440
+    protein_g: 1.5
+    fat_g: 5.5
+    satFat_g: 0.5
+    carbs_g: 13.1
     fiber_g: 1.1
     sugar_g: 5.5
     sodium_mg: 0
-    availableCarb_g: 11.6
+    availableCarb_g: 11.9
   glycemic:
     gi: 64
-    gl: 7
+    gl: 8
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 5
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
-    nrf: 2.4
-    nr: 15.1
-    lim: 12.7
+    nrf: 2.8
+    nr: 15.2
+    lim: 12.4
     penalties:
       satFat: 2.1
-      freeSugar: 10.5
+      freeSugar: 10.3
       sodium: 0
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 41
+        pct: 40
       - name: "popcorn kernels"
-        pct: 38
+        pct: 39
       - name: "sugar"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -118,21 +118,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.001
+    load: 0.031
     estimatedShare: 0
     ratios:
-      oligos: 0.001
+      oligos: 0.031
       fructose: 0.001
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0
+      fructan_g: 0.009
       gos_g: 0
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0
+      total_g: 0.009
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

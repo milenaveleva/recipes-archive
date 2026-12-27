@@ -93,23 +93,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 165
-    energyKj: 691
+    energyKcal: 166
+    energyKj: 692
     protein_g: 6.4
     fat_g: 9.6
     satFat_g: 3.5
     carbs_g: 14.3
     fiber_g: 2.3
     sugar_g: 1.6
-    sodium_mg: 459
+    sodium_mg: 476
     availableCarb_g: 12
   glycemic:
-    gi: 59
+    gi: 58
     gl: 7
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 4
@@ -119,17 +119,17 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
+    nrf: 45.3
     nr: 68.6
-    lim: 22.8
+    lim: 23.3
     penalties:
       satFat: 10.5
       freeSugar: 0.2
-      sodium: 12.1
+      sodium: 12.5
     coverage: 1
     energySources:
       - name: "polenta"
@@ -152,8 +152,8 @@ nutrition:
     niacin: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 66.9
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 66.8
+    ultraProcessedPct: 2.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -166,18 +166,18 @@ nutrition:
     load: 0.369
     estimatedShare: 0
     ratios:
-      oligos: 0.257
+      oligos: 0.223
       fructose: 0.369
       polyols: 0
       lactose: 0.035
     perServing:
-      fructan_g: 0.051
+      fructan_g: 0.047
       gos_g: 0.001
       excessFructose_g: 0.055
       lactose_g: 0.035
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.142
+      total_g: 0.139
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

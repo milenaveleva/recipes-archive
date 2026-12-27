@@ -110,8 +110,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 201
-    energyKj: 841
+    energyKcal: 200
+    energyKj: 835
     protein_g: 6.1
     fat_g: 0.9
     satFat_g: 0.2
@@ -136,19 +136,19 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.011
   dietaryAge:
-    rating: 4
+    rating: 5
     band: moderate
-    cmlPer100kcal: 0.178
-    coverage: 0.83
+    cmlPer100kcal: 0.179
+    coverage: 0.82
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 9
     band: high
-    nrf: 134.1
-    nr: 135
+    nrf: 134.9
+    nr: 135.8
     lim: 0.9
     penalties:
       satFat: 0.5
@@ -157,7 +157,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 76
+        pct: 75
       - name: "red bell pepper"
         pct: 9
       - name: "onion"
@@ -191,21 +191,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.753
-    estimatedShare: 0.005
+    load: 5.358
+    estimatedShare: 0.004
     ratios:
-      oligos: 4.753
+      oligos: 5.358
       fructose: 0.635
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.876
+      fructan_g: 0.997
       gos_g: 0.075
       excessFructose_g: 0.095
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.046
+      total_g: 1.167
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

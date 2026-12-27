@@ -117,7 +117,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 86
   nutriScore:
     grade: D
     points: 18
@@ -127,7 +127,7 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
@@ -157,13 +157,12 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 11.9
-    ultraProcessedPct: 85.6
+    ultraProcessedPct: 75.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "sheet puff pastry"
       - "cream cheese"
-      - "cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
@@ -172,18 +171,18 @@ nutrition:
     load: 3.125
     estimatedShare: 0
     ratios:
-      oligos: 0.29
+      oligos: 0.31
       fructose: 3.125
       polyols: 0
       lactose: 0.801
     perServing:
-      fructan_g: 0.08
+      fructan_g: 0.084
       gos_g: 0.004
       excessFructose_g: 0.469
       lactose_g: 0.801
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.353
+      total_g: 1.357
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

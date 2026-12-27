@@ -98,7 +98,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 171
-    energyKj: 716
+    energyKj: 713
     protein_g: 12
     fat_g: 5.2
     satFat_g: 1
@@ -123,13 +123,13 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.004
   balance:
     score: 7
     band: moderate
-    nrf: 67.4
-    nr: 73.2
+    nrf: 67.7
+    nr: 73.5
     lim: 5.8
     penalties:
       satFat: 2.9
@@ -140,9 +140,9 @@ nutrition:
       - name: "waxy potatoes"
         pct: 44
       - name: "extra firm tofu"
-        pct: 39
+        pct: 40
       - name: "Greek yogurt"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -161,7 +161,7 @@ nutrition:
     riboflavin: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 55.7
+    minimallyProcessedPct: 55.5
     ultraProcessedPct: 1.3
     band: minimally-processed
     containsUltraProcessed: true
@@ -177,7 +177,7 @@ nutrition:
     ratios:
       oligos: 0.249
       fructose: 0.06
-      polyols: 0
+      polyols: 0.004
       lactose: 0.6
     perServing:
       fructan_g: 0
@@ -185,8 +185,8 @@ nutrition:
       excessFructose_g: 0.009
       lactose_g: 0.6
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 0.684
+      mannitol_g: 0.001
+      total_g: 0.685
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

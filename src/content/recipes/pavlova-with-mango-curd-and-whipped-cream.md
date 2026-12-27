@@ -124,16 +124,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1431
+    energyKcal: 343
+    energyKj: 1434
     protein_g: 4.7
     fat_g: 17
     satFat_g: 2.8
-    carbs_g: 42.6
+    carbs_g: 42.8
     fiber_g: 0.7
     sugar_g: 37.9
     sodium_mg: 46
-    availableCarb_g: 41.9
+    availableCarb_g: 42.1
   glycemic:
     gi: 62
     gl: 26
@@ -143,14 +143,14 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 2
     band: poor
@@ -166,7 +166,7 @@ nutrition:
       - name: "honey"
         pct: 38
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 28
       - name: "plant-based whipping cream"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -193,18 +193,18 @@ nutrition:
     load: 20.375
     estimatedShare: 0
     ratios:
-      oligos: 1.127
+      oligos: 1.135
       fructose: 20.375
       polyols: 0
       lactose: 0.019
     perServing:
-      fructan_g: 0.019
+      fructan_g: 0.02
       gos_g: 0.31
       excessFructose_g: 3.056
       lactose_g: 0.019
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.404
+      total_g: 3.405
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

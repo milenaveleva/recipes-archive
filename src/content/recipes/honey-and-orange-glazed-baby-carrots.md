@@ -90,8 +90,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 848
+    energyKcal: 202
+    energyKj: 846
     protein_g: 1
     fat_g: 10.7
     satFat_g: 1.5
@@ -114,24 +114,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.004
   balance:
     score: 6
     band: moderate
-    nrf: 30.5
-    nr: 56.2
+    nrf: 30.6
+    nr: 56.3
     lim: 25.7
     penalties:
       satFat: 3.7
-      freeSugar: 18.4
+      freeSugar: 18.5
       sodium: 3.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 45
       - name: "pure maple syrup"
         pct: 36
       - name: "baby carrots"
@@ -159,18 +159,18 @@ nutrition:
     load: 0.877
     estimatedShare: 0.001
     ratios:
-      oligos: 0.208
+      oligos: 0.346
       fructose: 0.877
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.042
+      fructan_g: 0.069
       gos_g: 0
       excessFructose_g: 0.131
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.173
+      total_g: 0.201
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

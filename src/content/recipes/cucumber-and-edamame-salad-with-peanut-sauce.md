@@ -139,16 +139,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 522
-    energyKj: 2184
-    protein_g: 24.8
+    energyKcal: 523
+    energyKj: 2188
+    protein_g: 25
     fat_g: 34.6
     satFat_g: 6.3
-    carbs_g: 32.1
+    carbs_g: 32.2
     fiber_g: 8.9
     sugar_g: 16.3
-    sodium_mg: 390
-    availableCarb_g: 23.2
+    sodium_mg: 456
+    availableCarb_g: 23.3
   glycemic:
     gi: 28
     gl: 6
@@ -165,24 +165,24 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.012
+    method: fii v11
+    aromaticAdjustment: -0.013
   dietaryAge:
     rating: 7
     band: high
-    cmlPer100kcal: 0.35
+    cmlPer100kcal: 0.351
     coverage: 0.62
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 35.9
-    nr: 47.5
-    lim: 11.6
+    nrf: 35.5
+    nr: 47.6
+    lim: 12.2
     penalties:
       satFat: 6
       freeSugar: 2.4
-      sodium: 3.3
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "natural peanut butter"
@@ -194,26 +194,26 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 98
-    niacin: 80
+    manganese: 99
+    niacin: 81
     copper: 70
     folate: 66
     vitK: 57
-    magnesium: 42
-    vitE: 41
+    magnesium: 43
+    vitE: 42
     riboflavin: 39
     phosphorus: 29
     vitC: 28
     pantothenicAcid: 28
     zinc: 28
+    vitB6: 27
     thiamin: 26
-    vitB6: 26
     iron: 21
     potassium: 21
     choline: 17
     calcium: 10
   processing:
-    minimallyProcessedPct: 85.2
+    minimallyProcessedPct: 85
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -222,21 +222,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.069
-    estimatedShare: 0.062
+    load: 3.096
+    estimatedShare: 0.061
     ratios:
-      oligos: 3.069
+      oligos: 3.096
       fructose: 1.832
       polyols: 0.115
       lactose: 0
     perServing:
-      fructan_g: 0.477
+      fructan_g: 0.485
       gos_g: 0.44
       excessFructose_g: 0.275
       lactose_g: 0
       sorbitol_g: 0.023
-      mannitol_g: 0
-      total_g: 1.215
+      mannitol_g: 0.003
+      total_g: 1.226
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

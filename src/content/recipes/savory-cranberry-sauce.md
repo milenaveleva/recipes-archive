@@ -90,14 +90,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 55
-    energyKj: 230
+    energyKj: 228
     protein_g: 0.1
     fat_g: 2.3
     satFat_g: 0.4
     carbs_g: 8.4
     fiber_g: 0.6
     sugar_g: 7.4
-    sodium_mg: 30
+    sodium_mg: 31
     availableCarb_g: 7.8
   glycemic:
     gi: 62
@@ -113,19 +113,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
-    nrf: -7.7
-    nr: 19.4
-    lim: 27.1
+    nrf: -7.9
+    nr: 19.6
+    lim: 27.4
     penalties:
-      satFat: 3.2
-      freeSugar: 21.5
-      sodium: 2.3
+      satFat: 3.3
+      freeSugar: 21.6
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "light brown sugar"
@@ -133,12 +133,12 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 37
       - name: "cranberries"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 99.1
-    ultraProcessedPct: 0.9
+    minimallyProcessedPct: 99
+    ultraProcessedPct: 1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -151,7 +151,7 @@ nutrition:
     load: 0.288
     estimatedShare: 0.001
     ratios:
-      oligos: 0.004
+      oligos: 0.005
       fructose: 0.288
       polyols: 0
       lactose: 0

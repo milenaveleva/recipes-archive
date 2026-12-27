@@ -66,23 +66,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1957
+    energyKcal: 470
+    energyKj: 1965
     protein_g: 5
     fat_g: 18.4
     satFat_g: 1.4
-    carbs_g: 73.8
+    carbs_g: 74.3
     fiber_g: 6.4
     sugar_g: 13.7
     sodium_mg: 107
-    availableCarb_g: 67.5
+    availableCarb_g: 67.9
   glycemic:
     gi: 74
     gl: 49
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: B
     points: 2
@@ -92,13 +92,13 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.029
+    method: fii v11
+    aromaticAdjustment: -0.03
   balance:
     score: 7
     band: moderate
-    nrf: 51.5
-    nr: 54
+    nrf: 51.3
+    nr: 53.8
     lim: 2.5
     penalties:
       satFat: 1.5
@@ -109,9 +109,9 @@ nutrition:
       - name: "sweet potato"
         pct: 55
       - name: "rapeseed oil"
-        pct: 35
+        pct: 34
       - name: "cornstarch"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -127,8 +127,8 @@ nutrition:
     thiamin: 17
     niacin: 15
     riboflavin: 14
+    phosphorus: 13
     magnesium: 12
-    phosphorus: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -139,21 +139,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.271
+    load: 7.979
     estimatedShare: 0
     ratios:
-      oligos: 8.271
+      oligos: 7.979
       fructose: 0.048
       polyols: 3.834
       lactose: 0
     perServing:
-      fructan_g: 1.627
+      fructan_g: 1.568
       gos_g: 0.027
       excessFructose_g: 0.007
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.767
-      total_g: 2.428
+      total_g: 2.37
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

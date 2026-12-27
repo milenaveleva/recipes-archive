@@ -124,7 +124,7 @@ nutrition:
     carbs_g: 16.4
     fiber_g: 2.2
     sugar_g: 6.2
-    sodium_mg: 192
+    sodium_mg: 204
     availableCarb_g: 14.2
   glycemic:
     gi: 61
@@ -142,24 +142,24 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   dietaryAge:
     rating: 3
     band: low
-    cmlPer100kcal: 0.115
+    cmlPer100kcal: 0.116
     coverage: 0.66
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 7
     band: moderate
-    nrf: 57.5
-    nr: 71
-    lim: 13.5
+    nrf: 57.2
+    nr: 71.3
+    lim: 14.1
     penalties:
       satFat: 1.3
       freeSugar: 3.4
-      sodium: 8.9
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "small waxy potatoes"
@@ -177,8 +177,8 @@ nutrition:
     vitB6: 12
     copper: 12
   processing:
-    minimallyProcessedPct: 96.8
-    ultraProcessedPct: 3.2
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 3.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -191,18 +191,18 @@ nutrition:
     load: 2.154
     estimatedShare: 0
     ratios:
-      oligos: 0.131
+      oligos: 0.235
       fructose: 2.135
       polyols: 0.019
       lactose: 0
     perServing:
-      fructan_g: 0.022
+      fructan_g: 0.043
       gos_g: 0.004
       excessFructose_g: 0.32
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 0.35
+      total_g: 0.371
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

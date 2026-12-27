@@ -127,8 +127,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 66
-    energyKj: 277
+    energyKcal: 65
+    energyKj: 274
     protein_g: 1.8
     fat_g: 2.9
     satFat_g: 0.4
@@ -143,7 +143,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 25
   nutriScore:
     grade: A
     points: -5
@@ -153,28 +153,28 @@ nutrition:
   inflammation:
     score: -1.2
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   dietaryAge:
     rating: 3
     band: low
-    cmlPer100kcal: 0.101
-    coverage: 0.63
+    cmlPer100kcal: 0.1
+    coverage: 0.64
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 9
     band: high
-    nrf: 112.7
-    nr: 121.7
-    lim: 9
+    nrf: 114.1
+    nr: 123.2
+    lim: 9.1
     penalties:
       satFat: 3.3
-      freeSugar: 4.6
+      freeSugar: 4.7
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "tomatoes"
-        pct: 39
+        pct: 38
       - name: "olive oil"
         pct: 31
       - name: "honey"
@@ -197,15 +197,15 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.064
+    load: 2.065
     estimatedShare: 0.031
     ratios:
-      oligos: 2.064
+      oligos: 2.065
       fructose: 1.892
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.404
+      fructan_g: 0.405
       gos_g: 0.009
       excessFructose_g: 0.284
       lactose_g: 0

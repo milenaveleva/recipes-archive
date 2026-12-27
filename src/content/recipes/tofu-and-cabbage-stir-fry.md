@@ -143,48 +143,48 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 362
-    energyKj: 1515
-    protein_g: 28.7
+    energyKcal: 364
+    energyKj: 1525
+    protein_g: 29
     fat_g: 16.5
     satFat_g: 2.4
-    carbs_g: 28.8
+    carbs_g: 29.1
     fiber_g: 9.1
-    sugar_g: 14.6
-    sodium_mg: 818
-    availableCarb_g: 19.5
+    sugar_g: 14.7
+    sodium_mg: 937
+    availableCarb_g: 19.8
   glycemic:
-    gi: 48
+    gi: 47
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 42
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.028
+    method: fii v11
+    aromaticAdjustment: -0.03
   balance:
     score: 7
     band: moderate
-    nrf: 69.7
-    nr: 87.4
-    lim: 17.7
+    nrf: 68.3
+    nr: 87.3
+    lim: 19
     penalties:
       satFat: 3.3
-      freeSugar: 4.6
-      sodium: 9.8
+      freeSugar: 4.5
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 57
+        pct: 56
       - name: "savoy cabbage"
         pct: 11
       - name: "honey"
@@ -193,26 +193,26 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 145
-    manganese: 94
+    manganese: 96
     calcium: 77
     copper: 73
     vitC: 53
     selenium: 46
     folate: 43
-    niacin: 39
+    niacin: 40
     magnesium: 34
     vitB6: 30
     phosphorus: 30
     thiamin: 29
-    iron: 28
+    iron: 29
     zinc: 26
-    riboflavin: 20
+    riboflavin: 21
     potassium: 18
     pantothenicAcid: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 39.2
-    ultraProcessedPct: 1.1
+    minimallyProcessedPct: 39
+    ultraProcessedPct: 1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -222,21 +222,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.943
-    estimatedShare: 0.288
+    load: 7.424
+    estimatedShare: 0.268
     ratios:
-      oligos: 6.943
+      oligos: 7.424
       fructose: 3.735
       polyols: 0.628
       lactose: 0
     perServing:
-      fructan_g: 1.083
+      fructan_g: 1.184
       gos_g: 0.4
       excessFructose_g: 0.56
       lactose_g: 0
       sorbitol_g: 0.126
       mannitol_g: 0
-      total_g: 2.169
+      total_g: 2.27
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

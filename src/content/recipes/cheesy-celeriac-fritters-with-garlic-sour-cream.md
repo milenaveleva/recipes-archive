@@ -165,8 +165,8 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.026
+    method: fii v11
+    aromaticAdjustment: -0.027
   balance:
     score: 5
     band: moderate
@@ -211,13 +211,11 @@ nutrition:
     folate: 14
   processing:
     minimallyProcessedPct: 56
-    ultraProcessedPct: 44
-    band: highly-processed
+    ultraProcessedPct: 9.9
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "Trappista cheese"
       - "whole-wheat breadcrumbs"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -226,18 +224,18 @@ nutrition:
     load: 13.75
     estimatedShare: 0
     ratios:
-      oligos: 6.921
+      oligos: 7.336
       fructose: 1.707
       polyols: 13.75
       lactose: 0.112
     perServing:
-      fructan_g: 1.158
+      fructan_g: 1.244
       gos_g: 0.421
       excessFructose_g: 0.256
       lactose_g: 0.112
       sorbitol_g: 0
       mannitol_g: 2.75
-      total_g: 4.697
+      total_g: 4.783
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

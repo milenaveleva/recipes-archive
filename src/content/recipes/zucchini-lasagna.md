@@ -148,8 +148,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 947
+    energyKcal: 225
+    energyKj: 942
     protein_g: 8.1
     fat_g: 1.3
     satFat_g: 0.3
@@ -164,7 +164,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 63
   nutriScore:
     grade: A
     points: -2
@@ -172,21 +172,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   dietaryAge:
     rating: 4
     band: moderate
-    cmlPer100kcal: 0.167
+    cmlPer100kcal: 0.168
     coverage: 0.73
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 8
     band: high
-    nrf: 110.2
-    nr: 111.6
+    nrf: 110.8
+    nr: 112.2
     lim: 1.5
     penalties:
       satFat: 0.6
@@ -199,7 +199,7 @@ nutrition:
       - name: "zucchini"
         pct: 16
       - name: "fresh tomatoes"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -228,24 +228,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.295
-    estimatedShare: 0.013
+    load: 6.892
+    estimatedShare: 0.012
     ratios:
-      oligos: 6.295
+      oligos: 6.892
       fructose: 5.919
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.186
+      fructan_g: 1.306
       gos_g: 0.078
       excessFructose_g: 0.888
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.152
+      total_g: 2.272
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

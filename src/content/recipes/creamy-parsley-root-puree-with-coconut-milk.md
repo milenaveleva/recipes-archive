@@ -48,7 +48,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 163
-    energyKj: 682
+    energyKj: 680
     protein_g: 4.4
     fat_g: 4.9
     satFat_g: 3.9
@@ -73,15 +73,15 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 7
     band: moderate
-    nrf: 73.9
-    nr: 86.5
+    nrf: 74.2
+    nr: 86.8
     lim: 12.6
     penalties:
-      satFat: 11.9
+      satFat: 12
       freeSugar: 0
       sodium: 0.7
     coverage: 1
@@ -105,8 +105,8 @@ nutrition:
     vitE: 12
     niacin: 12
   processing:
-    minimallyProcessedPct: 74.1
-    ultraProcessedPct: 25.9
+    minimallyProcessedPct: 74
+    ultraProcessedPct: 26
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

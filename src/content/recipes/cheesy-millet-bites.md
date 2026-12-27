@@ -116,9 +116,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.002
   dietaryAge:
     rating: 4
@@ -151,11 +151,10 @@ nutrition:
     manganese: 12
   processing:
     minimallyProcessedPct: 70.5
-    ultraProcessedPct: 29.5
-    band: highly-processed
+    ultraProcessedPct: 4.7
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "grated trappista cheese"
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:

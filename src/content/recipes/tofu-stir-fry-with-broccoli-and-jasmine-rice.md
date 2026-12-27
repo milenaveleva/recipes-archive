@@ -155,8 +155,8 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 785
-    energyKj: 3283
+    energyKcal: 783
+    energyKj: 3276
     protein_g: 40.7
     fat_g: 31.3
     satFat_g: 4.7
@@ -181,13 +181,13 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 6
     band: moderate
-    nrf: 47.8
-    nr: 63.9
+    nrf: 47.9
+    nr: 64
     lim: 16.1
     penalties:
       satFat: 3
@@ -198,9 +198,9 @@ nutrition:
       - name: "brown jasmine rice"
         pct: 34
       - name: "plain firm tofu"
-        pct: 29
+        pct: 30
       - name: "sesame oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -225,7 +225,7 @@ nutrition:
     vitE: 18
     choline: 12
   processing:
-    minimallyProcessedPct: 67.3
+    minimallyProcessedPct: 67.2
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -239,18 +239,18 @@ nutrition:
     load: 8.543
     estimatedShare: 0
     ratios:
-      oligos: 8.036
+      oligos: 8.343
       fructose: 7.171
       polyols: 1.372
       lactose: 0.263
     perServing:
-      fructan_g: 1.189
+      fructan_g: 1.254
       gos_g: 0.578
       excessFructose_g: 1.076
       lactose_g: 0.263
       sorbitol_g: 0.274
       mannitol_g: 0
-      total_g: 3.38
+      total_g: 3.444
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

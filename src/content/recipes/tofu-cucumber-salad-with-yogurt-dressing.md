@@ -209,16 +209,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 338
-    energyKj: 1416
-    protein_g: 28
+    energyKcal: 339
+    energyKj: 1419
+    protein_g: 28.2
     fat_g: 13.8
     satFat_g: 2
-    carbs_g: 29.4
+    carbs_g: 29.5
     fiber_g: 8.3
     sugar_g: 10.2
-    sodium_mg: 422
-    availableCarb_g: 21.1
+    sodium_mg: 474
+    availableCarb_g: 21.2
   glycemic:
     gi: 41
     gl: 8
@@ -235,18 +235,18 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.007
+    method: fii v11
+    aromaticAdjustment: -0.008
   balance:
     score: 7
     band: moderate
-    nrf: 68.8
+    nrf: 68.2
     nr: 77.9
-    lim: 9.1
+    lim: 9.8
     penalties:
       satFat: 2.9
       freeSugar: 0.8
-      sodium: 5.4
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -258,7 +258,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 91
+    manganese: 92
     copper: 76
     calcium: 55
     folate: 48
@@ -277,33 +277,32 @@ nutrition:
     vitA: 14
     pantothenicAcid: 14
   processing:
-    minimallyProcessedPct: 46.2
-    ultraProcessedPct: 11
+    minimallyProcessedPct: 46.1
+    ultraProcessedPct: 0.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "hot sauce"
-      - "plant-based Greek-style yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.378
-    estimatedShare: 0.18
+    load: 5.755
+    estimatedShare: 0.169
     ratios:
-      oligos: 5.378
+      oligos: 5.755
       fructose: 1.891
-      polyols: 0
+      polyols: 0.01
       lactose: 0
     perServing:
-      fructan_g: 0.668
+      fructan_g: 0.746
       gos_g: 0.592
       excessFructose_g: 0.284
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 1.544
+      mannitol_g: 0.002
+      total_g: 1.623
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

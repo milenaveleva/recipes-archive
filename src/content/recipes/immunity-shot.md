@@ -93,10 +93,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.036
+    method: fii v11
+    aromaticAdjustment: -0.037
   balance:
     score: 8
     band: high
@@ -108,6 +108,8 @@ nutrition:
       freeSugar: 10.4
       sodium: 0.4
     coverage: 0.51
+    underReported:
+      - vitE
     energySources:
       - name: "lemon juice"
         pct: 50

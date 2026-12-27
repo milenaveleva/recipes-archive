@@ -116,15 +116,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 346
-    energyKj: 1448
+    energyKj: 1447
     protein_g: 26.4
     fat_g: 13.4
     satFat_g: 2.4
-    carbs_g: 30.7
+    carbs_g: 30.8
     fiber_g: 2.3
     sugar_g: 5.3
-    sodium_mg: 520
-    availableCarb_g: 28.4
+    sodium_mg: 526
+    availableCarb_g: 28.5
   glycemic:
     gi: 79
     gl: 22
@@ -141,18 +141,18 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.014
+    method: fii v11
+    aromaticAdjustment: -0.015
   balance:
     score: 6
     band: moderate
-    nrf: 38.3
+    nrf: 38.2
     nr: 51.3
-    lim: 13
+    lim: 13.1
     penalties:
       satFat: 3.5
       freeSugar: 3
-      sodium: 6.5
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "extra-large prawns"
@@ -178,7 +178,7 @@ nutrition:
     riboflavin: 10
   processing:
     minimallyProcessedPct: 66.2
-    ultraProcessedPct: 0.4
+    ultraProcessedPct: 0.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

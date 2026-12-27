@@ -89,9 +89,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 5
     band: moderate
@@ -101,9 +101,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.3
-    nr: 73.7
-    lim: 17.4
+    nrf: 56.4
+    nr: 73.8
+    lim: 17.5
     penalties:
       satFat: 9.2
       freeSugar: 0
@@ -115,7 +115,7 @@ nutrition:
       - name: "feta cheese"
         pct: 25
       - name: "beetroot"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -131,11 +131,9 @@ nutrition:
     zinc: 11
   processing:
     minimallyProcessedPct: 71.5
-    ultraProcessedPct: 4
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5

@@ -113,52 +113,52 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1187
-    protein_g: 21.8
+    energyKcal: 287
+    energyKj: 1202
+    protein_g: 22.4
     fat_g: 10.4
     satFat_g: 1.5
-    carbs_g: 24.2
-    fiber_g: 1.4
+    carbs_g: 24.5
+    fiber_g: 1.5
     sugar_g: 19.8
-    sodium_mg: 1666
-    availableCarb_g: 22.7
+    sodium_mg: 1886
+    availableCarb_g: 23
   glycemic:
     gi: 54
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
-    score: 5
-    band: moderate
-    nrf: 18.5
-    nr: 59.5
-    lim: 41
+    score: 4
+    band: low
+    nrf: 16.2
+    nr: 59.9
+    lim: 43.8
     penalties:
       satFat: 2.6
-      freeSugar: 12.8
-      sodium: 25.5
+      freeSugar: 12.7
+      sodium: 28.5
     coverage: 1
     energySources:
       - name: "flounder fillets"
         pct: 34
       - name: "honey"
-        pct: 25
+        pct: 24
       - name: "sunflower oil"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -166,21 +166,22 @@ nutrition:
     selenium: 75
     vitB12: 64
     vitC: 45
-    niacin: 37
-    phosphorus: 37
+    niacin: 38
+    phosphorus: 38
     vitE: 25
-    manganese: 23
+    manganese: 25
     choline: 21
+    vitB6: 20
     vitD: 19
-    vitB6: 19
-    magnesium: 15
-    riboflavin: 13
+    magnesium: 16
+    riboflavin: 14
     copper: 13
     pantothenicAcid: 12
     potassium: 12
     folate: 11
+    zinc: 10
   processing:
-    minimallyProcessedPct: 92.9
+    minimallyProcessedPct: 91.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -192,18 +193,18 @@ nutrition:
     load: 7.625
     estimatedShare: 0
     ratios:
-      oligos: 4.43
+      oligos: 4.528
       fructose: 7.622
       polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 0.912
+      fructan_g: 0.941
       gos_g: 0.008
       excessFructose_g: 1.143
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.063
+      total_g: 2.092
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -152,7 +152,7 @@ nutrition:
     sodium_mg: 1073
     availableCarb_g: 44.6
   glycemic:
-    gi: 67
+    gi: 66
     gl: 28
     giBand: medium
     glBand: high
@@ -165,10 +165,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 6
     band: moderate
@@ -180,6 +180,8 @@ nutrition:
       freeSugar: 0
       sodium: 8
     coverage: 0.68
+    underReported:
+      - vitE
     energySources:
       - name: "Roquefort"
         pct: 32
@@ -221,10 +223,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.146
+    load: 15.075
     estimatedShare: 0
     ratios:
-      oligos: 15.146
+      oligos: 15.075
       fructose: 0.794
       polyols: 3.712
       lactose: 0

@@ -127,15 +127,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2445
-    protein_g: 28.2
+    energyKcal: 585
+    energyKj: 2447
+    protein_g: 28.3
     fat_g: 16.9
     satFat_g: 2.6
     carbs_g: 86
     fiber_g: 11.4
     sugar_g: 11.9
-    sodium_mg: 729
+    sodium_mg: 750
     availableCarb_g: 73.2
   glycemic:
     gi: 66
@@ -153,8 +153,8 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.033
+    method: fii v11
+    aromaticAdjustment: -0.034
   dietaryAge:
     rating: 2
     band: low
@@ -164,13 +164,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.6
+    nrf: 44.5
     nr: 53.3
-    lim: 8.7
+    lim: 8.8
     penalties:
       satFat: 2.2
       freeSugar: 1.1
-      sodium: 5.4
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -202,7 +202,7 @@ nutrition:
     vitE: 15
     vitC: 14
   processing:
-    minimallyProcessedPct: 67.3
+    minimallyProcessedPct: 67.2
     ultraProcessedPct: 5
     band: minimally-processed
     containsUltraProcessed: true
@@ -213,21 +213,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.606
-    estimatedShare: 0.159
+    load: 10.711
+    estimatedShare: 0.143
     ratios:
-      oligos: 9.606
+      oligos: 10.711
       fructose: 0.628
       polyols: 6.745
       lactose: 0
     perServing:
-      fructan_g: 1.595
+      fructan_g: 1.816
       gos_g: 0.421
       excessFructose_g: 0.094
       lactose_g: 0
       sorbitol_g: 0.163
       mannitol_g: 1.349
-      total_g: 3.622
+      total_g: 3.844
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

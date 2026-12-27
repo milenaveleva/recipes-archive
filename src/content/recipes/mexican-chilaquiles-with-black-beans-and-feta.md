@@ -139,7 +139,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 353
-    energyKj: 1477
+    energyKj: 1475
     protein_g: 13.5
     fat_g: 14.6
     satFat_g: 4.9
@@ -154,7 +154,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: 0
@@ -162,15 +162,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.011
   balance:
     score: 6
     band: moderate
     nrf: 38.1
-    nr: 51.2
+    nr: 51.3
     lim: 13.1
     penalties:
       satFat: 7
@@ -207,33 +207,32 @@ nutrition:
     pantothenicAcid: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 45.2
-    ultraProcessedPct: 35.7
+    minimallyProcessedPct: 45.1
+    ultraProcessedPct: 32.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "corn tortillas"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.327
+    load: 9.36
     estimatedShare: 0.001
     ratios:
-      oligos: 8.327
+      oligos: 9.36
       fructose: 1.113
       polyols: 0
       lactose: 0.053
     perServing:
-      fructan_g: 1.376
+      fructan_g: 1.591
       gos_g: 0.421
       excessFructose_g: 0.167
       lactose_g: 0.053
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.016
+      total_g: 2.231
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

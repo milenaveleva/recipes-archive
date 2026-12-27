@@ -120,22 +120,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 248
-    energyKj: 1037
-    protein_g: 8.8
+    energyKj: 1039
+    protein_g: 8.9
     fat_g: 6.5
     satFat_g: 1.4
-    carbs_g: 40.1
+    carbs_g: 40.2
     fiber_g: 3.4
-    sugar_g: 3.1
-    sodium_mg: 370
-    availableCarb_g: 36.7
+    sugar_g: 3.2
+    sodium_mg: 391
+    availableCarb_g: 36.8
   glycemic:
     gi: 65
     gl: 24
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: 0
@@ -143,29 +143,29 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v10
+    score: -1
+    band: anti-inflammatory
+    method: fii v11
   dietaryAge:
     rating: 2
     band: low
-    cmlPer100kcal: 0.075
+    cmlPer100kcal: 0.076
     coverage: 0.71
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
-    nr: 50.2
-    lim: 9.8
+    nrf: 40.1
+    nr: 50.3
+    lim: 10.2
     penalties:
       satFat: 2.9
       freeSugar: 0.5
-      sodium: 6.5
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 61
+        pct: 60
       - name: "sesame seeds"
         pct: 6
       - name: "black sesame seeds"
@@ -175,11 +175,11 @@ nutrition:
   micronutrients:
     vitK: 88
     vitB12: 36
-    magnesium: 27
+    magnesium: 28
     manganese: 23
     phosphorus: 20
+    niacin: 19
     vitA: 18
-    niacin: 18
     copper: 17
     riboflavin: 14
     potassium: 14
@@ -191,7 +191,7 @@ nutrition:
     vitC: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 95
+    minimallyProcessedPct: 94.9
     ultraProcessedPct: 4.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -207,18 +207,18 @@ nutrition:
     load: 1.534
     estimatedShare: 0
     ratios:
-      oligos: 0.7
+      oligos: 0.706
       fructose: 1.534
-      polyols: 0
+      polyols: 0.014
       lactose: 0.5
     perServing:
-      fructan_g: 0.09
+      fructan_g: 0.091
       gos_g: 0.098
       excessFructose_g: 0.23
       lactose_g: 0.5
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 0.917
+      mannitol_g: 0.003
+      total_g: 0.922
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

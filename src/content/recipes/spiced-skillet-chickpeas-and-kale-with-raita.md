@@ -184,7 +184,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -5
@@ -194,8 +194,8 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 7
     band: moderate
@@ -237,31 +237,29 @@ nutrition:
     choline: 12
   processing:
     minimallyProcessedPct: 88.5
-    ultraProcessedPct: 11.4
-    band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based yogurt"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.658
+    load: 10.56
     estimatedShare: 0.003
     ratios:
-      oligos: 9.658
+      oligos: 10.56
       fructose: 0.584
       polyols: 0.23
       lactose: 0
     perServing:
-      fructan_g: 1.427
+      fructan_g: 1.63
       gos_g: 0.707
       excessFructose_g: 0.088
       lactose_g: 0
       sorbitol_g: 0.046
-      mannitol_g: 0
-      total_g: 2.267
+      mannitol_g: 0.002
+      total_g: 2.473
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

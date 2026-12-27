@@ -134,23 +134,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 182
-    energyKj: 761
+    energyKcal: 183
+    energyKj: 764
     protein_g: 9.1
     fat_g: 5.8
     satFat_g: 1.1
-    carbs_g: 24.5
+    carbs_g: 24.7
     fiber_g: 3
-    sugar_g: 7.6
-    sodium_mg: 715
-    availableCarb_g: 21.6
+    sugar_g: 7.7
+    sodium_mg: 761
+    availableCarb_g: 21.7
   glycemic:
-    gi: 57
+    gi: 56
     gl: 12
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 83
   nutriScore:
     grade: B
     points: 2
@@ -160,7 +160,7 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   dietaryAge:
     rating: 4
@@ -171,13 +171,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
+    nrf: 39.7
     nr: 62.5
-    lim: 21.8
+    lim: 22.8
     penalties:
       satFat: 3
       freeSugar: 1.7
-      sodium: 17.1
+      sodium: 18.1
     coverage: 1
     energySources:
       - name: "fresh sweet corn"
@@ -202,8 +202,8 @@ nutrition:
     vitE: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 93.6
-    ultraProcessedPct: 6.4
+    minimallyProcessedPct: 93.2
+    ultraProcessedPct: 6.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -216,18 +216,18 @@ nutrition:
     load: 1.971
     estimatedShare: 0
     ratios:
-      oligos: 0.123
+      oligos: 0.151
       fructose: 0.848
       polyols: 1.123
       lactose: 0
     perServing:
-      fructan_g: 0.021
-      gos_g: 0.003
+      fructan_g: 0.027
+      gos_g: 0.004
       excessFructose_g: 0.127
       lactose_g: 0
       sorbitol_g: 0.225
       mannitol_g: 0.033
-      total_g: 0.41
+      total_g: 0.415
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

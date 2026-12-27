@@ -154,23 +154,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1620
-    protein_g: 16.8
+    energyKcal: 390
+    energyKj: 1633
+    protein_g: 17.3
     fat_g: 10.4
     satFat_g: 1.5
-    carbs_g: 59.8
+    carbs_g: 60
     fiber_g: 7.5
     sugar_g: 17.2
-    sodium_mg: 1377
-    availableCarb_g: 52.3
+    sodium_mg: 1555
+    availableCarb_g: 52.5
   glycemic:
-    gi: 52
+    gi: 51
     gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 21
+    measuredGiPct: 20
   nutriScore:
     grade: C
     points: 3
@@ -180,18 +180,18 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.018
+    method: fii v11
+    aromaticAdjustment: -0.019
   balance:
     score: 7
     band: moderate
-    nrf: 60.5
-    nr: 81.5
-    lim: 21
+    nrf: 58.8
+    nr: 81.6
+    lim: 22.8
     penalties:
       satFat: 2
-      freeSugar: 3.6
-      sodium: 15.5
+      freeSugar: 3.5
+      sodium: 17.3
     coverage: 1
     energySources:
       - name: "rice paper wrappers"
@@ -204,24 +204,25 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 96
+    manganese: 52
     vitA: 49
-    manganese: 49
     copper: 31
     calcium: 30
+    niacin: 27
     magnesium: 27
-    niacin: 26
     selenium: 25
-    pantothenicAcid: 23
+    pantothenicAcid: 24
     iron: 22
     potassium: 21
+    phosphorus: 16
     vitB6: 15
-    phosphorus: 15
     zinc: 15
-    riboflavin: 13
+    riboflavin: 14
     vitE: 11
     vitK: 10
+    thiamin: 10
   processing:
-    minimallyProcessedPct: 38.8
+    minimallyProcessedPct: 38.5
     ultraProcessedPct: 0.7
     band: moderately-processed
     containsUltraProcessed: true
@@ -235,18 +236,18 @@ nutrition:
     load: 3.752
     estimatedShare: 0.001
     ratios:
-      oligos: 2.403
+      oligos: 2.635
       fructose: 3.094
       polyols: 0.658
       lactose: 0
     perServing:
-      fructan_g: 0.408
+      fructan_g: 0.462
       gos_g: 0.139
       excessFructose_g: 0.464
       lactose_g: 0
       sorbitol_g: 0.132
       mannitol_g: 0
-      total_g: 1.143
+      total_g: 1.197
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

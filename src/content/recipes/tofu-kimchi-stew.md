@@ -114,18 +114,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 112
-    energyKj: 467
-    protein_g: 9.8
-    fat_g: 6.3
+    energyKcal: 113
+    energyKj: 471
+    protein_g: 9.9
+    fat_g: 6.4
     satFat_g: 1
-    carbs_g: 4.9
+    carbs_g: 5
     fiber_g: 2.1
-    sugar_g: 2.3
-    sodium_mg: 577
-    availableCarb_g: 2.8
+    sugar_g: 2.4
+    sodium_mg: 633
+    availableCarb_g: 3
   glycemic:
-    gi: 16
+    gi: 15
     gl: 0
     giBand: low
     glBand: low
@@ -140,40 +140,40 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.006
   balance:
     score: 7
     band: moderate
-    nrf: 55.6
+    nrf: 53.6
     nr: 82.8
-    lim: 27.2
+    lim: 29.2
     penalties:
       satFat: 4.3
-      freeSugar: 0.4
-      sodium: 22.5
+      freeSugar: 0.5
+      sodium: 24.4
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 69
+        pct: 68
       - name: "garlic-infused olive oil"
-        pct: 14
+        pct: 13
       - name: "low-FODMAP vegetable stock"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 29
+    manganese: 30
     calcium: 28
-    copper: 23
+    copper: 24
     vitK: 16
     selenium: 16
     niacin: 13
-    iron: 10
+    iron: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 21.8
-    ultraProcessedPct: 5.3
+    minimallyProcessedPct: 21.7
+    ultraProcessedPct: 5.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -183,21 +183,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.376
-    estimatedShare: 0.813
+    load: 0.398
+    estimatedShare: 0.774
     ratios:
-      oligos: 0.376
+      oligos: 0.398
       fructose: 0.288
       polyols: 0.019
       lactose: 0
     perServing:
-      fructan_g: 0.019
+      fructan_g: 0.024
       gos_g: 0.09
       excessFructose_g: 0.043
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 0.156
+      total_g: 0.161
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

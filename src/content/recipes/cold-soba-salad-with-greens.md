@@ -116,15 +116,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 168
-    energyKj: 703
-    protein_g: 6.5
+    energyKcal: 169
+    energyKj: 706
+    protein_g: 6.7
     fat_g: 5.2
     satFat_g: 0.8
-    carbs_g: 24.7
+    carbs_g: 24.8
     fiber_g: 2.4
     sugar_g: 1.3
-    sodium_mg: 386
+    sodium_mg: 430
     availableCarb_g: 22.4
   glycemic:
     gi: 55
@@ -142,23 +142,23 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 8
     band: high
-    cmlPer100kcal: 0.542
+    cmlPer100kcal: 0.543
     coverage: 0.77
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 54.8
-    lim: 12.4
+    nrf: 41.5
+    nr: 55
+    lim: 13.4
     penalties:
       satFat: 2.3
       freeSugar: 0.1
-      sodium: 10
+      sodium: 11.1
     coverage: 1
     energySources:
       - name: "soba noodles"
@@ -181,7 +181,7 @@ nutrition:
     vitA: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 39.1
+    minimallyProcessedPct: 39
     ultraProcessedPct: 0.2
     band: moderately-processed
     containsUltraProcessed: true
@@ -195,18 +195,18 @@ nutrition:
     load: 0.491
     estimatedShare: 0.001
     ratios:
-      oligos: 0.321
+      oligos: 0.426
       fructose: 0.463
-      polyols: 0.072
+      polyols: 0.077
       lactose: 0
     perServing:
-      fructan_g: 0.05
-      gos_g: 0.038
+      fructan_g: 0.081
+      gos_g: 0.039
       excessFructose_g: 0.069
       lactose_g: 0
       sorbitol_g: 0.006
-      mannitol_g: 0.014
-      total_g: 0.178
+      mannitol_g: 0.015
+      total_g: 0.211
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

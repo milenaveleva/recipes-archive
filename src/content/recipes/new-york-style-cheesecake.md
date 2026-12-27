@@ -159,7 +159,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 241
-    energyKj: 1010
+    energyKj: 1009
     protein_g: 5.6
     fat_g: 16.3
     satFat_g: 8.2
@@ -182,9 +182,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
@@ -213,12 +213,11 @@ nutrition:
     riboflavin: 11
   processing:
     minimallyProcessedPct: 31.6
-    ultraProcessedPct: 55.8
+    ultraProcessedPct: 54.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "lactose-free cream cheese"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

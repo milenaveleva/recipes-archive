@@ -96,15 +96,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 870
-    protein_g: 5.9
+    energyKcal: 209
+    energyKj: 872
+    protein_g: 6
     fat_g: 11.1
     satFat_g: 2.2
     carbs_g: 22.2
     fiber_g: 2.6
     sugar_g: 16.2
-    sodium_mg: 479
+    sodium_mg: 508
     availableCarb_g: 19.6
   glycemic:
     gi: 44
@@ -112,34 +112,34 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 91
   nutriScore:
     grade: E
-    points: 21
+    points: 20
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.019
+    method: fii v11
+    aromaticAdjustment: -0.02
   dietaryAge:
     rating: 7
     band: high
-    cmlPer100kcal: 0.364
-    coverage: 0.66
+    cmlPer100kcal: 0.365
+    coverage: 0.67
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 4
     band: low
-    nrf: 14.9
-    nr: 30.8
-    lim: 15.9
+    nrf: 14.5
+    nr: 30.9
+    lim: 16.5
     penalties:
       satFat: 5.4
       freeSugar: 0.5
-      sodium: 10
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "creamy peanut butter"
@@ -150,13 +150,13 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     niacin: 27
-    manganese: 21
+    manganese: 22
     copper: 20
     vitE: 14
     magnesium: 13
     vitB6: 11
   processing:
-    minimallyProcessedPct: 97
+    minimallyProcessedPct: 96.8
     ultraProcessedPct: 1.7
     band: minimally-processed
     containsUltraProcessed: true
@@ -168,21 +168,21 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.862
-    estimatedShare: 0.084
+    load: 2.016
+    estimatedShare: 0.077
     ratios:
-      oligos: 1.862
+      oligos: 2.016
       fructose: 0.232
       polyols: 0.376
       lactose: 0
     perServing:
-      fructan_g: 0.397
+      fructan_g: 0.429
       gos_g: 0.046
       excessFructose_g: 0.035
       lactose_g: 0
       sorbitol_g: 0.075
       mannitol_g: 0
-      total_g: 0.554
+      total_g: 0.586
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

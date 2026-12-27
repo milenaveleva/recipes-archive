@@ -136,8 +136,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 604
-    energyKj: 2529
+    energyKcal: 603
+    energyKj: 2523
     protein_g: 29
     fat_g: 34.8
     satFat_g: 18.1
@@ -160,15 +160,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v10
+    score: -0.2
+    band: neutral
+    method: fii v11
     aromaticAdjustment: -0.007
   balance:
     score: 5
     band: moderate
-    nrf: 24.3
-    nr: 46
+    nrf: 24.4
+    nr: 46.1
     lim: 21.7
     penalties:
       satFat: 15
@@ -181,7 +181,7 @@ nutrition:
       - name: "Trappist cheese"
         pct: 24
       - name: "quark"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -206,33 +206,30 @@ nutrition:
     vitE: 17
     folate: 16
   processing:
-    minimallyProcessedPct: 57.6
-    ultraProcessedPct: 28.6
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
-      - "Trappist cheese"
+    minimallyProcessedPct: 57.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 3.884
-    estimatedShare: 0.003
+    load: 5.073
+    estimatedShare: 0.002
     ratios:
-      oligos: 3.884
+      oligos: 5.073
       fructose: 0.511
       polyols: 0
       lactose: 1.997
     perServing:
-      fructan_g: 0.499
+      fructan_g: 0.737
       gos_g: 0.388
       excessFructose_g: 0.077
       lactose_g: 1.997
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.96
+      total_g: 3.198
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

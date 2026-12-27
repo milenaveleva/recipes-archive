@@ -135,7 +135,7 @@ nutrition:
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 88
   nutriScore:
     grade: C
     points: 3
@@ -145,7 +145,7 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.006
   balance:
     score: 5
@@ -181,32 +181,31 @@ nutrition:
     riboflavin: 10
   processing:
     minimallyProcessedPct: 65.7
-    ultraProcessedPct: 29.8
-    band: highly-processed
+    ultraProcessedPct: 14.8
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plain cream cheese"
-      - "Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.897
-    estimatedShare: 0.113
+    load: 8.189
+    estimatedShare: 0.083
     ratios:
-      oligos: 5.897
+      oligos: 8.189
       fructose: 0.894
       polyols: 0
       lactose: 0.396
     perServing:
-      fructan_g: 1.187
+      fructan_g: 1.645
       gos_g: 0.087
       excessFructose_g: 0.134
       lactose_g: 0.396
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.804
+      total_g: 2.262
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

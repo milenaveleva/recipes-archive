@@ -116,7 +116,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 63
-    energyKj: 265
+    energyKj: 263
     protein_g: 0.7
     fat_g: 3.7
     satFat_g: 0.5
@@ -139,24 +139,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v10
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v11
     aromaticAdjustment: -0.011
   balance:
     score: 7
     band: moderate
-    nrf: 52.4
-    nr: 59.2
+    nrf: 52.8
+    nr: 59.6
     lim: 6.8
     penalties:
       satFat: 4.3
       freeSugar: 0.4
-      sodium: 2.1
+      sodium: 2.2
     coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 47
+        pct: 48
       - name: "ripe mango"
         pct: 41
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,7 +176,7 @@ nutrition:
     load: 8.962
     estimatedShare: 0
     ratios:
-      oligos: 1.356
+      oligos: 1.357
       fructose: 8.962
       polyols: 0
       lactose: 0

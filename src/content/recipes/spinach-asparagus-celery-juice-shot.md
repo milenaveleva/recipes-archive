@@ -111,7 +111,7 @@ nutrition:
   inflammation:
     score: -1.3
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 10
     band: excellent
@@ -123,6 +123,8 @@ nutrition:
       freeSugar: 12.7
       sodium: 7.7
     coverage: 0.23
+    underReported:
+      - vitE
     energySources:
       - name: "lime"
         pct: 23
@@ -145,24 +147,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
-    band: low
-    lowFodmap: true
-    load: 0.729
-    estimatedShare: 0
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.04
+    estimatedShare: 0.003
     ratios:
-      oligos: 0.07
+      oligos: 1.04
       fructose: 0.555
       polyols: 0.729
       lactose: 0
     perServing:
-      fructan_g: 0.012
+      fructan_g: 0.206
       gos_g: 0.002
       excessFructose_g: 0.083
       lactose_g: 0
       sorbitol_g: 0.006
       mannitol_g: 0.146
-      total_g: 0.25
+      total_g: 0.444
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

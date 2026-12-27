@@ -144,15 +144,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 323
-    energyKj: 1353
-    protein_g: 8
+    energyKcal: 324
+    energyKj: 1356
+    protein_g: 8.1
     fat_g: 10.5
     satFat_g: 1.3
-    carbs_g: 51.8
-    fiber_g: 5.1
-    sugar_g: 30.6
-    sodium_mg: 601
+    carbs_g: 51.9
+    fiber_g: 5.2
+    sugar_g: 30.7
+    sodium_mg: 624
     availableCarb_g: 46.7
   glycemic:
     gi: 54
@@ -160,7 +160,7 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: C
     points: 3
@@ -170,18 +170,18 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.005
   balance:
     score: 6
     band: moderate
-    nrf: 43.2
-    nr: 53.5
-    lim: 10.3
+    nrf: 43.8
+    nr: 54.3
+    lim: 10.5
     penalties:
       satFat: 2
       freeSugar: 0.2
-      sodium: 8.1
+      sodium: 8.4
     coverage: 0.99
     energySources:
       - name: "canned pumpkin purée"
@@ -193,18 +193,20 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 69
-    manganese: 56
+    vitA: 70
+    manganese: 57
     copper: 29
     vitE: 21
     folate: 21
+    pantothenicAcid: 15
     niacin: 14
-    pantothenicAcid: 14
     magnesium: 13
-    riboflavin: 11
+    riboflavin: 12
+    vitK: 11
     iron: 11
     phosphorus: 11
     potassium: 11
+    vitC: 10
     zinc: 10
   processing:
     minimallyProcessedPct: 52
@@ -216,21 +218,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.696
-    estimatedShare: 0.208
+    load: 6.269
+    estimatedShare: 0.12
     ratios:
-      oligos: 5.696
+      oligos: 6.269
       fructose: 0.179
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.959
+      fructan_g: 1.083
       gos_g: 0.305
       excessFructose_g: 0.027
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.291
+      total_g: 1.415
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -86,7 +86,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -129,24 +129,24 @@ nutrition:
       - "cottage cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.766
-    estimatedShare: 0.034
+    load: 1.87
+    estimatedShare: 0.032
     ratios:
-      oligos: 1.766
+      oligos: 1.87
       fructose: 0
       polyols: 0.008
       lactose: 1.335
     perServing:
-      fructan_g: 0.41
+      fructan_g: 0.441
       gos_g: 0.12
       excessFructose_g: 0
       lactose_g: 1.335
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 1.866
+      total_g: 1.898
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

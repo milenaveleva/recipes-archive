@@ -125,23 +125,23 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 414
-    energyKj: 1734
-    protein_g: 33.9
+    energyKcal: 419
+    energyKj: 1752
+    protein_g: 34.5
     fat_g: 15.6
     satFat_g: 2.2
-    carbs_g: 38.1
+    carbs_g: 38.6
     fiber_g: 10.4
     sugar_g: 21
-    sodium_mg: 1347
-    availableCarb_g: 27.8
+    sodium_mg: 1583
+    availableCarb_g: 28.2
   glycemic:
-    gi: 55
+    gi: 54
     gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 57
   nutriScore:
     grade: C
     points: 3
@@ -151,22 +151,22 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.027
+    method: fii v11
+    aromaticAdjustment: -0.028
   balance:
     score: 8
     band: high
-    nrf: 92.8
-    nr: 117.6
-    lim: 24.8
+    nrf: 90.3
+    nr: 117.3
+    lim: 27
     penalties:
       satFat: 2.7
-      freeSugar: 8
-      sodium: 14.1
+      freeSugar: 7.9
+      sodium: 16.4
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 50
+        pct: 49
       - name: "honey"
         pct: 15
       - name: "broccoli florets"
@@ -175,24 +175,24 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 177
-    manganese: 88
+    manganese: 91
     calcium: 76
-    copper: 61
+    copper: 62
     selenium: 44
-    niacin: 42
-    magnesium: 34
+    niacin: 43
+    magnesium: 35
     iron: 33
     vitE: 28
-    phosphorus: 26
-    potassium: 23
+    phosphorus: 27
+    potassium: 24
     zinc: 23
     thiamin: 20
-    riboflavin: 18
+    riboflavin: 19
+    folate: 15
     vitB6: 14
-    folate: 14
     vitA: 11
   processing:
-    minimallyProcessedPct: 42.8
+    minimallyProcessedPct: 42.5
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -204,18 +204,18 @@ nutrition:
     load: 12.901
     estimatedShare: 0
     ratios:
-      oligos: 5.401
+      oligos: 5.499
       fructose: 11.014
-      polyols: 1.886
+      polyols: 1.887
       lactose: 0
     perServing:
-      fructan_g: 0.811
+      fructan_g: 0.841
       gos_g: 0.382
       excessFructose_g: 1.652
       lactose_g: 0
       sorbitol_g: 0.377
       mannitol_g: 0
-      total_g: 3.223
+      total_g: 3.252
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

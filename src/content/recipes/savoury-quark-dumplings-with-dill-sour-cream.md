@@ -135,9 +135,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v10
+    score: -0.2
+    band: neutral
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -181,12 +181,11 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 81
-    ultraProcessedPct: 19
+    ultraProcessedPct: 14.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat breadcrumbs"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
@@ -195,18 +194,18 @@ nutrition:
     load: 3.84
     estimatedShare: 0.977
     ratios:
-      oligos: 3.339
+      oligos: 3.512
       fructose: 0.156
       polyols: 0.006
       lactose: 3.84
     perServing:
-      fructan_g: 0.549
+      fructan_g: 0.591
       gos_g: 0.381
       excessFructose_g: 0.023
       lactose_g: 3.84
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 4.795
+      total_g: 4.836
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

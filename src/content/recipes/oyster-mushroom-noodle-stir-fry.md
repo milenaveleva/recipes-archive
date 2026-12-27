@@ -126,49 +126,49 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 500
-    energyKj: 2092
-    protein_g: 16.9
+    energyKcal: 502
+    energyKj: 2100
+    protein_g: 17.2
     fat_g: 13.2
     satFat_g: 1.9
-    carbs_g: 84.8
+    carbs_g: 85
     fiber_g: 13.3
     sugar_g: 19.1
-    sodium_mg: 1063
-    availableCarb_g: 71.4
+    sodium_mg: 1182
+    availableCarb_g: 71.5
   glycemic:
     gi: 49
     gl: 35
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 6
     band: moderate
-    cmlPer100kcal: 0.305
-    coverage: 0.72
+    cmlPer100kcal: 0.307
+    coverage: 0.73
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 39.7
-    nr: 56.1
-    lim: 16.3
+    nrf: 38.9
+    nr: 56.2
+    lim: 17.3
     penalties:
       satFat: 1.9
       freeSugar: 5.2
-      sodium: 9.2
+      sodium: 10.2
     coverage: 1
     energySources:
       - name: "whole-wheat noodles"
@@ -182,25 +182,25 @@ nutrition:
   micronutrients:
     vitA: 59
     vitK: 57
-    niacin: 44
+    niacin: 45
     vitC: 37
-    riboflavin: 36
+    riboflavin: 37
     vitB6: 35
-    magnesium: 34
-    copper: 33
+    magnesium: 35
+    copper: 34
     folate: 28
-    iron: 27
-    manganese: 27
+    iron: 28
+    manganese: 28
     pantothenicAcid: 22
     thiamin: 21
     potassium: 21
-    phosphorus: 15
+    phosphorus: 16
     zinc: 13
     vitE: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 43.2
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 43.1
+    ultraProcessedPct: 2.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -210,21 +210,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.574
-    estimatedShare: 0
+    load: 5.889
+    estimatedShare: 0.516
     ratios:
-      oligos: 5.349
+      oligos: 5.889
       fructose: 4.89
       polyols: 0.762
       lactose: 0
     perServing:
-      fructan_g: 1.074
+      fructan_g: 1.187
       gos_g: 0.222
       excessFructose_g: 0.734
       lactose_g: 0
       sorbitol_g: 0.137
       mannitol_g: 0.152
-      total_g: 2.319
+      total_g: 2.432
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

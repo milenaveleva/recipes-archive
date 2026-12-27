@@ -145,9 +145,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.006
   balance:
     score: 5
@@ -190,11 +190,10 @@ nutrition:
     folate: 10
   processing:
     minimallyProcessedPct: 63.6
-    ultraProcessedPct: 35.5
+    ultraProcessedPct: 31.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "plant-based sour cream"
       - "whole-wheat bread rolls"
     method: NOVA (energy-weighted)
   fodmap:
@@ -204,7 +203,7 @@ nutrition:
     load: 1.568
     estimatedShare: 0.957
     ratios:
-      oligos: 1.547
+      oligos: 1.549
       fructose: 1.13
       polyols: 0
       lactose: 1.568

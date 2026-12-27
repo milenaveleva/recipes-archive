@@ -134,8 +134,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2157
+    energyKcal: 515
+    energyKj: 2155
     protein_g: 25.2
     fat_g: 10.8
     satFat_g: 1.8
@@ -160,7 +160,7 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.005
   balance:
     score: 6
@@ -204,31 +204,29 @@ nutrition:
     choline: 11
   processing:
     minimallyProcessedPct: 96.6
-    ultraProcessedPct: 3.4
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.033
-    estimatedShare: 0.186
+    load: 6.696
+    estimatedShare: 0.168
     ratios:
-      oligos: 6.033
+      oligos: 6.696
       fructose: 0.009
       polyols: 0
       lactose: 0.072
     perServing:
-      fructan_g: 0.631
+      fructan_g: 0.805
       gos_g: 1.003
       excessFructose_g: 0.001
       lactose_g: 0.072
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.707
+      total_g: 1.881
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

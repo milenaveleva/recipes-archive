@@ -81,9 +81,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -95,6 +95,8 @@ nutrition:
       freeSugar: 0
       sodium: 0
     coverage: 0.68
+    underReported:
+      - vitE
     energySources:
       - name: "whole-wheat flour"
         pct: 36
@@ -122,21 +124,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.733
-    estimatedShare: 0.18
+    load: 1.829
+    estimatedShare: 0.174
     ratios:
-      oligos: 1.733
+      oligos: 1.829
       fructose: 0
       polyols: 0.017
       lactose: 0
     perServing:
-      fructan_g: 0.407
+      fructan_g: 0.435
       gos_g: 0.07
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 0.481
+      total_g: 0.508
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

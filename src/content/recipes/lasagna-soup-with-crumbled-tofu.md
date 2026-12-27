@@ -189,23 +189,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 397
-    energyKj: 1661
-    protein_g: 23.9
+    energyKcal: 398
+    energyKj: 1667
+    protein_g: 24.1
     fat_g: 19.2
     satFat_g: 2.8
-    carbs_g: 36.1
+    carbs_g: 36.3
     fiber_g: 8.6
     sugar_g: 10.3
-    sodium_mg: 725
-    availableCarb_g: 27.5
+    sodium_mg: 814
+    availableCarb_g: 27.7
   glycemic:
     gi: 43
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 66
   nutriScore:
     grade: A
     points: 0
@@ -213,20 +213,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.005
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v11
+    aromaticAdjustment: -0.006
   balance:
     score: 7
     band: moderate
-    nrf: 62.4
-    nr: 75.1
-    lim: 12.7
+    nrf: 61.6
+    nr: 75.2
+    lim: 13.6
     penalties:
       satFat: 3.5
       freeSugar: 1.2
-      sodium: 7.9
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "extra firm tofu"
@@ -239,26 +239,26 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 141
-    manganese: 109
+    manganese: 110
     copper: 84
     selenium: 66
     niacin: 55
     calcium: 54
     thiamin: 48
     iron: 40
-    magnesium: 35
+    magnesium: 36
     vitE: 30
     folate: 29
     phosphorus: 29
     zinc: 27
     vitB6: 26
     riboflavin: 25
+    potassium: 22
     vitC: 21
-    potassium: 21
     vitA: 19
-    pantothenicAcid: 16
+    pantothenicAcid: 17
   processing:
-    minimallyProcessedPct: 55.4
+    minimallyProcessedPct: 55.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -270,18 +270,18 @@ nutrition:
     load: 2.711
     estimatedShare: 0.001
     ratios:
-      oligos: 2.023
+      oligos: 2.021
       fructose: 2.71
       polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 0.416
+      fructan_g: 0.419
       gos_g: 0.174
       excessFructose_g: 0.406
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.997
+      total_g: 1
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -81,8 +81,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 89
-    energyKj: 372
+    energyKcal: 87
+    energyKj: 366
     protein_g: 0.5
     fat_g: 0.4
     satFat_g: 0.1
@@ -107,17 +107,17 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
-    nrf: 33.6
-    nr: 38.9
-    lim: 5.3
+    nrf: 34.1
+    nr: 39.5
+    lim: 5.4
     penalties:
       satFat: 0.5
       freeSugar: 4.7
-      sodium: 0.1
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "red apples"

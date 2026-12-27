@@ -93,7 +93,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 412
-    energyKj: 1723
+    energyKj: 1722
     protein_g: 35.1
     fat_g: 27.8
     satFat_g: 4.4
@@ -116,9 +116,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -132,9 +132,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "skin-on carp fillets"
-        pct: 52
+        pct: 53
       - name: "extra virgin olive oil"
-        pct: 40
+        pct: 41
       - name: "whole-wheat flour"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -168,21 +168,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.391
-    estimatedShare: 0.101
+    load: 0.424
+    estimatedShare: 0.113
     ratios:
-      oligos: 0.391
+      oligos: 0.424
       fructose: 0.028
       polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 0.093
+      fructan_g: 0.101
       gos_g: 0.019
       excessFructose_g: 0.004
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.116
+      total_g: 0.125
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

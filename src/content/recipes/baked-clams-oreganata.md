@@ -91,14 +91,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 167
-    energyKj: 697
+    energyKj: 698
     protein_g: 5.5
     fat_g: 10
     satFat_g: 1.6
     carbs_g: 14.6
     fiber_g: 1.8
     sugar_g: 0.7
-    sodium_mg: 220
+    sodium_mg: 223
     availableCarb_g: 12.8
   glycemic:
     gi: 54
@@ -114,20 +114,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.002
   balance:
     score: 5
     band: moderate
-    nrf: 24.3
+    nrf: 24.2
     nr: 34.8
-    lim: 10.5
+    lim: 10.6
     penalties:
       satFat: 4.7
       freeSugar: 0
-      sodium: 5.7
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
@@ -148,8 +148,8 @@ nutrition:
     copper: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 99.6
-    ultraProcessedPct: 0.4
+    minimallyProcessedPct: 99.5
+    ultraProcessedPct: 0.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

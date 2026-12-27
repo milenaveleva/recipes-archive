@@ -175,16 +175,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 413
-    energyKj: 1728
-    protein_g: 51.1
+    energyKcal: 414
+    energyKj: 1731
+    protein_g: 51.2
     fat_g: 16
     satFat_g: 2.5
-    carbs_g: 17.1
+    carbs_g: 17.2
     fiber_g: 3.4
     sugar_g: 12.2
-    sodium_mg: 358
-    availableCarb_g: 13.7
+    sodium_mg: 402
+    availableCarb_g: 13.8
   glycemic:
     gi: 51
     gl: 7
@@ -201,18 +201,18 @@ nutrition:
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.011
   balance:
     score: 6
     band: moderate
-    nrf: 47.7
-    nr: 58.5
-    lim: 10.9
+    nrf: 47.3
+    nr: 58.6
+    lim: 11.3
     penalties:
       satFat: 3.1
       freeSugar: 4
-      sodium: 3.8
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "fresh tuna steaks"
@@ -246,7 +246,7 @@ nutrition:
     vitA: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 99
+    minimallyProcessedPct: 98.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -258,18 +258,18 @@ nutrition:
     load: 5.302
     estimatedShare: 0
     ratios:
-      oligos: 2.003
+      oligos: 2.076
       fructose: 5.255
       polyols: 0.207
       lactose: 0
     perServing:
-      fructan_g: 0.317
+      fructan_g: 0.333
       gos_g: 0.182
       excessFructose_g: 0.788
       lactose_g: 0
       sorbitol_g: 0.009
       mannitol_g: 0.041
-      total_g: 1.338
+      total_g: 1.354
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -114,9 +114,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 10
     band: excellent
@@ -128,6 +128,8 @@ nutrition:
       freeSugar: 28.2
       sodium: 5.6
     coverage: 0.46
+    underReported:
+      - vitE
     energySources:
       - name: "orange, peeled"
         pct: 46

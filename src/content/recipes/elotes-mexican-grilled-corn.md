@@ -127,7 +127,7 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.015
   balance:
     score: 6
@@ -167,12 +167,9 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 72.8
-    ultraProcessedPct: 19.2
-    band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
-      - "cheddar cheese"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
@@ -181,18 +178,18 @@ nutrition:
     load: 3.4
     estimatedShare: 0
     ratios:
-      oligos: 2.315
+      oligos: 2.321
       fructose: 0.032
       polyols: 3.368
       lactose: 1.266
     perServing:
-      fructan_g: 0.354
+      fructan_g: 0.356
       gos_g: 0.161
       excessFructose_g: 0.005
       lactose_g: 1.266
       sorbitol_g: 0.674
       mannitol_g: 0
-      total_g: 2.46
+      total_g: 2.462
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

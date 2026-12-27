@@ -113,7 +113,7 @@ nutrition:
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: -1
@@ -123,7 +123,7 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -169,24 +169,24 @@ nutrition:
       - "low-FODMAP tomato sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.45
+    load: 2.616
     estimatedShare: 0
     ratios:
-      oligos: 2.45
+      oligos: 2.616
       fructose: 0
       polyols: 0.013
       lactose: 0.423
     perServing:
-      fructan_g: 0.603
+      fructan_g: 0.652
       gos_g: 0.132
       excessFructose_g: 0
       lactose_g: 0.423
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 1.16
+      total_g: 1.209
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

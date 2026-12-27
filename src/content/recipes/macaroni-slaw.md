@@ -155,9 +155,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
+    aromaticAdjustment: -0.001
   dietaryAge:
     rating: 5
     band: moderate
@@ -192,31 +193,29 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 98.5
-    ultraProcessedPct: 1.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.718
-    estimatedShare: 0.799
+    load: 0.744
+    estimatedShare: 0.78
     ratios:
-      oligos: 0.718
+      oligos: 0.744
       fructose: 0.192
       polyols: 0.287
       lactose: 0.653
     perServing:
-      fructan_g: 0.172
+      fructan_g: 0.178
       gos_g: 0.038
       excessFructose_g: 0.029
       lactose_g: 0.653
       sorbitol_g: 0.023
       mannitol_g: 0.057
-      total_g: 0.973
+      total_g: 0.978
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -232,6 +231,7 @@ nutrition:
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - "Dietary AGEs (estimate): Zhang 2024 CML database; Linkens 2022 low- and high-AGE diet arms"
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)

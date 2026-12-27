@@ -192,16 +192,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 501
-    energyKj: 2098
-    protein_g: 23.3
+    energyKcal: 503
+    energyKj: 2104
+    protein_g: 23.5
     fat_g: 13.3
     satFat_g: 2.4
-    carbs_g: 74.6
+    carbs_g: 74.8
     fiber_g: 5.1
-    sugar_g: 10.8
-    sodium_mg: 784
-    availableCarb_g: 69.5
+    sugar_g: 10.9
+    sodium_mg: 871
+    availableCarb_g: 69.7
   glycemic:
     gi: 69
     gl: 48
@@ -218,8 +218,8 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.012
+    method: fii v11
+    aromaticAdjustment: -0.013
   dietaryAge:
     rating: 1
     band: low
@@ -229,44 +229,44 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.6
-    nr: 46
-    lim: 12.4
+    nrf: 33
+    nr: 46.1
+    lim: 13.1
     penalties:
       satFat: 2.4
       freeSugar: 3.2
-      sodium: 6.8
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "wide brown rice noodles"
         pct: 54
       - name: "medium prawns"
-        pct: 16
+        pct: 15
       - name: "garlic-infused olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 106
+    manganese: 107
     niacin: 60
     vitC: 42
-    magnesium: 37
+    magnesium: 38
     vitE: 31
     thiamin: 31
     copper: 28
     selenium: 25
+    vitB6: 24
     iron: 24
-    vitB6: 23
     phosphorus: 21
     zinc: 18
+    potassium: 16
     pantothenicAcid: 15
-    potassium: 15
     calcium: 12
     vitK: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 97.9
-    ultraProcessedPct: 0.7
+    minimallyProcessedPct: 97.6
+    ultraProcessedPct: 0.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -280,18 +280,18 @@ nutrition:
     load: 1.583
     estimatedShare: 0.001
     ratios:
-      oligos: 0.455
+      oligos: 0.487
       fructose: 1.182
       polyols: 0.401
       lactose: 0
     perServing:
-      fructan_g: 0.035
+      fructan_g: 0.045
       gos_g: 0.084
       excessFructose_g: 0.177
       lactose_g: 0
       sorbitol_g: 0.08
       mannitol_g: 0
-      total_g: 0.377
+      total_g: 0.386
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

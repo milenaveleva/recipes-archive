@@ -166,7 +166,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 84
   nutriScore:
     grade: C
     points: 3
@@ -176,8 +176,8 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.011
+    method: fii v11
+    aromaticAdjustment: -0.012
   balance:
     score: 6
     band: moderate
@@ -222,33 +222,31 @@ nutrition:
     potassium: 14
   processing:
     minimallyProcessedPct: 29.8
-    ultraProcessedPct: 66
+    ultraProcessedPct: 34.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "stale whole-wheat bread"
-      - "plant-based sour cream"
-      - "trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.828
+    load: 7.37
     estimatedShare: 0
     ratios:
-      oligos: 6.828
+      oligos: 7.37
       fructose: 6.357
       polyols: 0
       lactose: 0.075
     perServing:
-      fructan_g: 1.271
+      fructan_g: 1.379
       gos_g: 0.329
       excessFructose_g: 0.953
       lactose_g: 0.075
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.628
+      total_g: 2.737
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

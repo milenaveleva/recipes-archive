@@ -185,13 +185,13 @@ nutrition:
   inflammation:
     score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
     nrf: 4.6
     nr: 28
-    lim: 23.4
+    lim: 23.3
     penalties:
       satFat: 2
       freeSugar: 19.8
@@ -199,7 +199,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 40
+        pct: 39
       - name: "whole-wheat flour"
         pct: 29
       - name: "plant-based cooking cream"
@@ -235,18 +235,18 @@ nutrition:
     load: 14.451
     estimatedShare: 0.001
     ratios:
-      oligos: 2.621
+      oligos: 2.701
       fructose: 14.445
       polyols: 0.006
       lactose: 0
     perServing:
-      fructan_g: 0.307
+      fructan_g: 0.331
       gos_g: 0.479
       excessFructose_g: 2.167
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 2.953
+      total_g: 2.977
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

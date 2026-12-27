@@ -161,16 +161,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 688
-    energyKj: 2880
-    protein_g: 34.9
+    energyKcal: 692
+    energyKj: 2894
+    protein_g: 35.4
     fat_g: 20.8
     satFat_g: 2.8
-    carbs_g: 97.6
-    fiber_g: 14.9
+    carbs_g: 97.9
+    fiber_g: 15
     sugar_g: 13.2
-    sodium_mg: 1093
-    availableCarb_g: 82.7
+    sodium_mg: 1287
+    availableCarb_g: 83
   glycemic:
     gi: 72
     gl: 57
@@ -179,26 +179,26 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 82
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.034
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v11
+    aromaticAdjustment: -0.035
   balance:
     score: 6
     band: moderate
-    nrf: 35.9
-    nr: 47.3
-    lim: 11.4
+    nrf: 34.9
+    nr: 47.5
+    lim: 12.6
     penalties:
       satFat: 2
       freeSugar: 2.5
-      sodium: 6.9
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -210,25 +210,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 224
-    copper: 100
+    manganese: 226
+    copper: 101
+    niacin: 75
     selenium: 75
-    niacin: 74
-    magnesium: 54
+    magnesium: 55
     calcium: 53
     thiamin: 51
-    phosphorus: 49
+    phosphorus: 50
     vitK: 48
     zinc: 48
     iron: 41
     vitB6: 30
-    riboflavin: 25
+    riboflavin: 26
     folate: 23
     vitE: 22
     pantothenicAcid: 19
     potassium: 19
   processing:
-    minimallyProcessedPct: 77.3
+    minimallyProcessedPct: 76.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -237,21 +237,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.009
-    estimatedShare: 0.072
+    load: 15.349
+    estimatedShare: 0.066
     ratios:
-      oligos: 14.009
+      oligos: 15.349
       fructose: 3.708
-      polyols: 0.024
+      polyols: 0.025
       lactose: 0
     perServing:
-      fructan_g: 2.749
+      fructan_g: 3.053
       gos_g: 0.585
       excessFructose_g: 0.556
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0
-      total_g: 3.894
+      total_g: 4.199
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

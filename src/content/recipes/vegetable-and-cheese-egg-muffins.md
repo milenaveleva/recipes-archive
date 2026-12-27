@@ -100,7 +100,7 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -135,11 +135,9 @@ nutrition:
     folate: 11
   processing:
     minimallyProcessedPct: 63.5
-    ultraProcessedPct: 23.9
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "grated cheddar"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
@@ -148,18 +146,18 @@ nutrition:
     load: 0.194
     estimatedShare: 0
     ratios:
-      oligos: 0.109
+      oligos: 0.096
       fructose: 0.02
       polyols: 0.174
       lactose: 0.012
     perServing:
-      fructan_g: 0.019
+      fructan_g: 0.017
       gos_g: 0.009
       excessFructose_g: 0.003
       lactose_g: 0.012
       sorbitol_g: 0.035
       mannitol_g: 0
-      total_g: 0.078
+      total_g: 0.075
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -87,18 +87,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1577
-    protein_g: 35.6
+    energyKcal: 378
+    energyKj: 1580
+    protein_g: 35.7
     fat_g: 19.7
     satFat_g: 4.4
-    carbs_g: 11.9
+    carbs_g: 12
     fiber_g: 1.3
     sugar_g: 3.9
-    sodium_mg: 758
+    sodium_mg: 801
     availableCarb_g: 10.6
   glycemic:
-    gi: 95
+    gi: 94
     gl: 10
     giBand: high
     glBand: low
@@ -113,21 +113,21 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
-    nrf: 28.5
-    nr: 44.4
-    lim: 15.9
+    nrf: 28.2
+    nr: 44.5
+    lim: 16.4
     penalties:
       satFat: 5.8
       freeSugar: 1.4
-      sodium: 8.7
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "skin-on salmon fillets"
-        pct: 79
+        pct: 78
       - name: "white miso"
         pct: 9
       - name: "mirin"
@@ -147,36 +147,36 @@ nutrition:
     choline: 25
     riboflavin: 24
     copper: 17
+    potassium: 16
     vitK: 15
-    potassium: 15
-    magnesium: 14
+    magnesium: 15
     folate: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 81.7
+    minimallyProcessedPct: 81.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.885
-    estimatedShare: 0.265
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.001
+    estimatedShare: 0.234
     ratios:
-      oligos: 0.885
+      oligos: 1.001
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.137
+      fructan_g: 0.162
       gos_g: 0.053
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.19
+      total_g: 0.215
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

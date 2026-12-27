@@ -128,14 +128,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 371
-    energyKj: 1554
+    energyKj: 1553
     protein_g: 15.3
     fat_g: 16.6
     satFat_g: 2.6
     carbs_g: 42.3
     fiber_g: 4.9
     sugar_g: 5.1
-    sodium_mg: 773
+    sodium_mg: 779
     availableCarb_g: 37.4
   glycemic:
     gi: 70
@@ -143,7 +143,7 @@ nutrition:
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 84
   nutriScore:
     grade: B
     points: 2
@@ -153,7 +153,7 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.004
   balance:
     score: 6
@@ -164,7 +164,7 @@ nutrition:
     penalties:
       satFat: 3.4
       freeSugar: 0.1
-      sodium: 9
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -196,7 +196,7 @@ nutrition:
     potassium: 15
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 51.3
+    minimallyProcessedPct: 51.2
     ultraProcessedPct: 0.4
     band: minimally-processed
     containsUltraProcessed: true

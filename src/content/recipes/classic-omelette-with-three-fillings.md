@@ -130,7 +130,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 0
   nutriScore:
     grade: B
     points: 1
@@ -138,9 +138,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
-    band: anti-inflammatory
-    method: fii v10
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v11
     aromaticAdjustment: -0.001
   dietaryAge:
     rating: 7
@@ -193,11 +193,9 @@ nutrition:
     magnesium: 13
   processing:
     minimallyProcessedPct: 77.8
-    ultraProcessedPct: 22.2
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "sliced Cheddar or Gouda"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
@@ -206,18 +204,18 @@ nutrition:
     load: 2.638
     estimatedShare: 0
     ratios:
-      oligos: 0.02
+      oligos: 0.471
       fructose: 1.229
       polyols: 2.638
       lactose: 0.036
     perServing:
-      fructan_g: 0.004
+      fructan_g: 0.094
       gos_g: 0
       excessFructose_g: 0.184
       lactose_g: 0.036
       sorbitol_g: 0.034
       mannitol_g: 0.528
-      total_g: 0.786
+      total_g: 0.876
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

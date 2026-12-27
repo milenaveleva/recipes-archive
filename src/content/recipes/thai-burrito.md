@@ -213,7 +213,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 440
-    energyKj: 1842
+    energyKj: 1841
     protein_g: 18.6
     fat_g: 3.6
     satFat_g: 0.7
@@ -236,20 +236,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.021
   balance:
     score: 8
     band: high
     nrf: 75.3
-    nr: 80.2
+    nr: 80.3
     lim: 5
     penalties:
       satFat: 0.8
       freeSugar: 1.3
-      sodium: 2.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "black beans"
@@ -293,18 +293,18 @@ nutrition:
     load: 15.92
     estimatedShare: 0.005
     ratios:
-      oligos: 7.748
+      oligos: 7.988
       fructose: 15.29
       polyols: 0.629
       lactose: 0.095
     perServing:
-      fructan_g: 1.058
+      fructan_g: 1.106
       gos_g: 0.983
       excessFructose_g: 2.294
       lactose_g: 0.095
       sorbitol_g: 0.126
       mannitol_g: 0
-      total_g: 4.555
+      total_g: 4.603
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

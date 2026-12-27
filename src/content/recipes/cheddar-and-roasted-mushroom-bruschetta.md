@@ -118,7 +118,7 @@ nutrition:
     availableCarb_g: 30.6
   glycemic:
     gi: 66
-    gl: 21
+    gl: 20
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -132,8 +132,8 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.018
+    method: fii v11
+    aromaticAdjustment: -0.019
   balance:
     score: 5
     band: moderate
@@ -172,11 +172,9 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 27.5
-    ultraProcessedPct: 30.4
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "cheddar cheese"
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -185,18 +183,18 @@ nutrition:
     load: 8.244
     estimatedShare: 0
     ratios:
-      oligos: 4.72
+      oligos: 5.065
       fructose: 0.075
       polyols: 8.244
       lactose: 0.03
     perServing:
-      fructan_g: 0.91
+      fructan_g: 0.979
       gos_g: 0.11
       excessFructose_g: 0.011
       lactose_g: 0.03
       sorbitol_g: 0.105
       mannitol_g: 1.649
-      total_g: 2.816
+      total_g: 2.885
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

@@ -168,16 +168,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 787
-    energyKj: 3292
-    protein_g: 23.9
+    energyKcal: 789
+    energyKj: 3299
+    protein_g: 24.1
     fat_g: 36.1
     satFat_g: 4.9
-    carbs_g: 97.6
-    fiber_g: 11.4
+    carbs_g: 97.7
+    fiber_g: 11.5
     sugar_g: 15.5
-    sodium_mg: 620
-    availableCarb_g: 85.5
+    sodium_mg: 722
+    availableCarb_g: 85.6
   glycemic:
     gi: 34
     gl: 28
@@ -194,18 +194,18 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.016
+    method: fii v11
+    aromaticAdjustment: -0.017
   balance:
     score: 6
     band: moderate
-    nrf: 44.9
-    nr: 52.9
-    lim: 8.1
+    nrf: 44.4
+    nr: 53
+    lim: 8.6
     penalties:
       satFat: 3.1
       freeSugar: 1.5
-      sodium: 3.4
+      sodium: 4
     coverage: 1
     energySources:
       - name: "glass noodles"
@@ -219,26 +219,26 @@ nutrition:
   micronutrients:
     vitC: 125
     copper: 99
-    manganese: 88
+    manganese: 89
     folate: 87
     vitK: 83
-    niacin: 68
+    niacin: 69
     vitA: 53
     thiamin: 46
     magnesium: 40
     vitE: 38
-    riboflavin: 36
-    vitB6: 35
-    iron: 35
+    riboflavin: 37
+    vitB6: 36
+    iron: 36
+    pantothenicAcid: 31
     phosphorus: 31
     zinc: 31
-    pantothenicAcid: 30
     choline: 29
     potassium: 25
     selenium: 19
     calcium: 12
   processing:
-    minimallyProcessedPct: 98.8
+    minimallyProcessedPct: 98.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -247,21 +247,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.573
-    estimatedShare: 0.089
+    load: 8.079
+    estimatedShare: 0.085
     ratios:
-      oligos: 7.573
+      oligos: 8.079
       fructose: 3.916
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.712
+      fructan_g: 0.818
       gos_g: 1.307
       excessFructose_g: 0.587
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.606
+      total_g: 2.712
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

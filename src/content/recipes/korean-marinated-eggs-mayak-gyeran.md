@@ -127,72 +127,72 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 617
-    protein_g: 8.4
+    energyKcal: 150
+    energyKj: 626
+    protein_g: 8.7
     fat_g: 6.4
     satFat_g: 1.8
-    carbs_g: 14.3
+    carbs_g: 14.5
     fiber_g: 0.5
-    sugar_g: 12.3
-    sodium_mg: 730
-    availableCarb_g: 13.8
+    sugar_g: 12.4
+    sodium_mg: 849
+    availableCarb_g: 14
   glycemic:
-    gi: 54
+    gi: 53
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.011
   dietaryAge:
     rating: 5
     band: moderate
-    cmlPer100kcal: 0.186
-    coverage: 0.58
+    cmlPer100kcal: 0.198
+    coverage: 0.59
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -1.8
-    nr: 41.8
-    lim: 43.6
+    nrf: -3.9
+    nr: 42.5
+    lim: 46.4
     penalties:
-      satFat: 6.1
-      freeSugar: 15.9
-      sodium: 21.5
+      satFat: 6
+      freeSugar: 15.7
+      sodium: 24.7
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 47
+        pct: 46
       - name: "honey"
         pct: 32
       - name: "low-sodium soy sauce"
-        pct: 7
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 29
     choline: 23
-    riboflavin: 21
+    riboflavin: 22
     vitB12: 16
-    pantothenicAcid: 14
-    niacin: 11
-    phosphorus: 11
-    manganese: 11
+    pantothenicAcid: 15
+    manganese: 13
+    niacin: 12
+    phosphorus: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 92.6
+    minimallyProcessedPct: 91.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -204,18 +204,18 @@ nutrition:
     load: 4.978
     estimatedShare: 0
     ratios:
-      oligos: 1.925
+      oligos: 2.026
       fructose: 4.977
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.377
+      fructan_g: 0.402
       gos_g: 0.032
       excessFructose_g: 0.746
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.155
+      total_g: 1.18
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

@@ -122,15 +122,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 364
-    energyKj: 1523
-    protein_g: 17.1
+    energyKcal: 365
+    energyKj: 1525
+    protein_g: 17.2
     fat_g: 15.5
     satFat_g: 2.5
-    carbs_g: 44.8
+    carbs_g: 44.9
     fiber_g: 11.5
     sugar_g: 21.1
-    sodium_mg: 333
+    sodium_mg: 365
     availableCarb_g: 33.3
   glycemic:
     gi: 37
@@ -146,20 +146,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.011
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v11
+    aromaticAdjustment: -0.012
   balance:
     score: 7
     band: moderate
-    nrf: 61.8
+    nrf: 61.5
     nr: 72.8
-    lim: 11
+    lim: 11.3
     penalties:
-      satFat: 3.5
+      satFat: 3.4
       freeSugar: 3.5
-      sodium: 4
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "spaghetti squash"
@@ -185,14 +185,14 @@ nutrition:
     selenium: 30
     potassium: 26
     folate: 25
-    riboflavin: 23
+    riboflavin: 24
     zinc: 23
-    phosphorus: 21
+    phosphorus: 22
     choline: 17
     vitA: 16
     vitC: 13
   processing:
-    minimallyProcessedPct: 52.2
+    minimallyProcessedPct: 52.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -201,21 +201,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.037
-    estimatedShare: 0.685
+    load: 5.867
+    estimatedShare: 0.508
     ratios:
-      oligos: 5.037
+      oligos: 5.867
       fructose: 0.153
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.885
+      fructan_g: 1.052
       gos_g: 0.161
       excessFructose_g: 0.023
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.069
+      total_g: 1.236
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

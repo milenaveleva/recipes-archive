@@ -156,49 +156,49 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 400
-    energyKj: 1672
-    protein_g: 4.6
-    fat_g: 24.6
-    satFat_g: 10
-    carbs_g: 40.8
+    energyKcal: 403
+    energyKj: 1686
+    protein_g: 4.7
+    fat_g: 24.8
+    satFat_g: 10.1
+    carbs_g: 41.2
     fiber_g: 2.2
-    sugar_g: 33.8
+    sugar_g: 34
     sodium_mg: 66
-    availableCarb_g: 38.6
+    availableCarb_g: 39
   glycemic:
     gi: 64
-    gl: 24
+    gl: 25
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: D
-    points: 17
+    grade: E
+    points: 21
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
-    nrf: -10.1
+    nrf: -10
     nr: 17.8
-    lim: 27.9
+    lim: 27.8
     penalties:
-      satFat: 12.5
-      freeSugar: 14.7
+      satFat: 12.6
+      freeSugar: 14.5
       sodium: 0.7
     coverage: 1
     energySources:
-      - name: "extra virgin olive oil"
-        pct: 26
       - name: "sugar"
         pct: 26
+      - name: "extra virgin olive oil"
+        pct: 25
       - name: "shredded coconut"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -210,8 +210,8 @@ nutrition:
     copper: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 83.9
-    ultraProcessedPct: 16.1
+    minimallyProcessedPct: 83.3
+    ultraProcessedPct: 16.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

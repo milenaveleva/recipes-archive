@@ -153,7 +153,7 @@ nutrition:
     sodium_mg: 753
     availableCarb_g: 48.2
   glycemic:
-    gi: 70
+    gi: 71
     gl: 33
     giBand: high
     glBand: high
@@ -166,10 +166,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   balance:
     score: 5
     band: moderate
@@ -214,34 +214,32 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 29.2
-    ultraProcessedPct: 65.8
+    ultraProcessedPct: 44.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "stale whole-wheat bread"
-      - "Trappist cheese"
       - "whole-wheat breadcrumbs"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.54
+    load: 7.932
     estimatedShare: 0
     ratios:
-      oligos: 7.54
+      oligos: 7.932
       fructose: 6.043
       polyols: 0
       lactose: 0.098
     perServing:
-      fructan_g: 1.428
+      fructan_g: 1.506
       gos_g: 0.404
       excessFructose_g: 0.906
       lactose_g: 0.098
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.836
+      total_g: 2.914
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

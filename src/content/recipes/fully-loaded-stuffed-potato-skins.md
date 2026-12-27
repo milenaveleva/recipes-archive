@@ -102,9 +102,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 5
@@ -128,32 +128,29 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 39.8
-    ultraProcessedPct: 60.2
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "extra sharp cheddar cheese"
-      - "plant-based sour cream"
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.267
+    load: 0.506
     estimatedShare: 0
     ratios:
-      oligos: 0.267
+      oligos: 0.506
       fructose: 0.08
       polyols: 0
       lactose: 0.041
     perServing:
-      fructan_g: 0
+      fructan_g: 0.048
       gos_g: 0.08
       excessFructose_g: 0.012
       lactose_g: 0.041
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.133
+      total_g: 0.181
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

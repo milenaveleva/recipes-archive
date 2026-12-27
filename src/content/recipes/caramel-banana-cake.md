@@ -250,7 +250,7 @@ nutrition:
   inflammation:
     score: 0.4
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
@@ -284,24 +284,24 @@ nutrition:
       - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.729
-    estimatedShare: 0.621
+    load: 0.743
+    estimatedShare: 0.627
     ratios:
-      oligos: 0.729
+      oligos: 0.743
       fructose: 0.002
       polyols: 0.013
       lactose: 0
     perServing:
-      fructan_g: 0.127
+      fructan_g: 0.13
       gos_g: 0.04
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 0.17
+      total_g: 0.173
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-27"
   dataSources:

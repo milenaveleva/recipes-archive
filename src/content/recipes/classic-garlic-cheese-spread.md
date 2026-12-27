@@ -78,8 +78,8 @@ nutrition:
   inflammation:
     score: 0.1
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 4
     band: low
@@ -111,11 +111,9 @@ nutrition:
     vitB6: 10
   processing:
     minimallyProcessedPct: 36.8
-    ultraProcessedPct: 63.2
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "Edam cheese"
+    ultraProcessedPct: 0
+    band: moderately-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

@@ -128,8 +128,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 655
-    energyKj: 2741
+    energyKcal: 653
+    energyKj: 2733
     protein_g: 12.8
     fat_g: 6.5
     satFat_g: 1
@@ -144,7 +144,7 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 94
   nutriScore:
     grade: C
     points: 4
@@ -154,12 +154,12 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
-    nrf: 33.8
-    nr: 55.6
+    nrf: 33.9
+    nr: 55.8
     lim: 21.9
     penalties:
       satFat: 0.8
@@ -168,7 +168,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 42
+        pct: 43
       - name: "raw honey"
         pct: 32
       - name: "strawberries"
@@ -205,18 +205,18 @@ nutrition:
     load: 23.307
     estimatedShare: 0
     ratios:
-      oligos: 3.65
+      oligos: 3.695
       fructose: 23.265
       polyols: 0.042
       lactose: 0
     perServing:
-      fructan_g: 0.698
+      fructan_g: 0.707
       gos_g: 0.229
       excessFructose_g: 3.49
       lactose_g: 0
       sorbitol_g: 0.008
       mannitol_g: 0
-      total_g: 4.424
+      total_g: 4.433
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

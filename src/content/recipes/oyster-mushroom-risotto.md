@@ -119,7 +119,7 @@ nutrition:
     carbs_g: 31.2
     fiber_g: 3.4
     sugar_g: 2.7
-    sodium_mg: 848
+    sodium_mg: 851
     availableCarb_g: 27.4
   glycemic:
     gi: 60
@@ -137,7 +137,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   dietaryAge:
     rating: 1
@@ -148,13 +148,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.5
+    nrf: 12.4
     nr: 31.9
     lim: 19.5
     penalties:
       satFat: 4.8
       freeSugar: 0.5
-      sodium: 14.2
+      sodium: 14.3
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -179,7 +179,7 @@ nutrition:
     vitE: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 89.7
+    minimallyProcessedPct: 89.6
     ultraProcessedPct: 5.4
     band: minimally-processed
     containsUltraProcessed: true
@@ -194,18 +194,18 @@ nutrition:
     load: 2.485
     estimatedShare: 0
     ratios:
-      oligos: 1.418
+      oligos: 1.492
       fructose: 0.206
       polyols: 2.485
       lactose: 0.028
     perServing:
-      fructan_g: 0.253
+      fructan_g: 0.268
       gos_g: 0.037
       excessFructose_g: 0.031
       lactose_g: 0.028
       sorbitol_g: 0.082
       mannitol_g: 0.497
-      total_g: 0.928
+      total_g: 0.943
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

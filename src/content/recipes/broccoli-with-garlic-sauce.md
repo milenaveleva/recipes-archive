@@ -120,8 +120,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 147
-    energyKj: 614
+    energyKcal: 146
+    energyKj: 612
     protein_g: 5.2
     fat_g: 4.6
     satFat_g: 0.8
@@ -136,7 +136,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 12
+    measuredGiPct: 0
   nutriScore:
     grade: B
     points: 2
@@ -144,20 +144,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.027
+    score: -1
+    band: anti-inflammatory
+    method: fii v11
+    aromaticAdjustment: -0.028
   balance:
     score: 8
     band: high
-    nrf: 108
-    nr: 143.3
-    lim: 35.2
+    nrf: 108.4
+    nr: 143.8
+    lim: 35.4
     penalties:
       satFat: 2.6
       freeSugar: 10.4
-      sodium: 22.2
+      sodium: 22.3
     coverage: 1
     energySources:
       - name: "broccoli florets"
@@ -184,7 +184,7 @@ nutrition:
     phosphorus: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 72.8
+    minimallyProcessedPct: 72.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -193,21 +193,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.418
-    estimatedShare: 0.081
+    load: 4.499
+    estimatedShare: 0.079
     ratios:
-      oligos: 4.418
+      oligos: 4.499
       fructose: 1.85
       polyols: 1.759
       lactose: 0.299
     perServing:
-      fructan_g: 0.708
+      fructan_g: 0.724
       gos_g: 0.233
       excessFructose_g: 0.278
       lactose_g: 0.299
       sorbitol_g: 0.352
       mannitol_g: 0
-      total_g: 1.87
+      total_g: 1.886
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -123,7 +123,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 47
   nutriScore:
     grade: A
     points: -1
@@ -131,9 +131,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.003
   balance:
     score: 6
@@ -177,13 +177,12 @@ nutrition:
     vitB12: 14
   processing:
     minimallyProcessedPct: 29.9
-    ultraProcessedPct: 53.3
+    ultraProcessedPct: 25.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
       - "slices whole-wheat bread"
-      - "cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10

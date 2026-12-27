@@ -161,12 +161,12 @@ nutrition:
   inflammation:
     score: 0.4
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
     nrf: -8.7
-    nr: 32.3
+    nr: 32.2
     lim: 41
     penalties:
       satFat: 12.1

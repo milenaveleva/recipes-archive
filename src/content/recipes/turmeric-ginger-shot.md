@@ -81,8 +81,8 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 8
     band: high
@@ -94,6 +94,8 @@ nutrition:
       freeSugar: 8
       sodium: 1.3
     coverage: 0.52
+    underReported:
+      - vitE
     energySources:
       - name: "fresh ginger"
         pct: 48

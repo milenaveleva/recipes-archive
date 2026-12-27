@@ -137,8 +137,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 146
-    energyKj: 610
+    energyKcal: 144
+    energyKj: 604
     protein_g: 5
     fat_g: 0.8
     satFat_g: 0.1
@@ -153,7 +153,7 @@ nutrition:
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: -2
@@ -163,19 +163,19 @@ nutrition:
   inflammation:
     score: -1.2
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.011
   dietaryAge:
     rating: 4
     band: moderate
-    cmlPer100kcal: 0.17
-    coverage: 0.82
+    cmlPer100kcal: 0.172
+    coverage: 0.81
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 9
     band: high
-    nrf: 146.3
-    nr: 147.8
+    nrf: 147.8
+    nr: 149.4
     lim: 1.6
     penalties:
       satFat: 0.5
@@ -218,21 +218,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.725
+    load: 5.306
     estimatedShare: 0.005
     ratios:
-      oligos: 4.725
+      oligos: 5.306
       fructose: 1.385
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.87
+      fructan_g: 0.986
       gos_g: 0.075
       excessFructose_g: 0.208
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.153
+      total_g: 1.269
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

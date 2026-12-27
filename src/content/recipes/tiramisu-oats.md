@@ -121,7 +121,7 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -152,31 +152,29 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 61
-    ultraProcessedPct: 22.2
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based Greek-style yogurt"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.044
-    estimatedShare: 0.02
+    load: 1.219
+    estimatedShare: 0.017
     ratios:
-      oligos: 1.044
+      oligos: 1.219
       fructose: 0
       polyols: 0.451
       lactose: 0
     perServing:
-      fructan_g: 0.182
+      fructan_g: 0.217
       gos_g: 0.108
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.09
       mannitol_g: 0
-      total_g: 0.38
+      total_g: 0.415
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

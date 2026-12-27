@@ -164,16 +164,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 314
-    energyKj: 1315
+    energyKcal: 315
+    energyKj: 1319
     protein_g: 6.8
     fat_g: 15.2
     satFat_g: 5.3
-    carbs_g: 40.6
+    carbs_g: 40.7
     fiber_g: 7.3
-    sugar_g: 9.4
-    sodium_mg: 740
-    availableCarb_g: 33.3
+    sugar_g: 9.5
+    sodium_mg: 789
+    availableCarb_g: 33.4
   glycemic:
     gi: 58
     gl: 19
@@ -190,24 +190,24 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.033
+    method: fii v11
+    aromaticAdjustment: -0.035
   dietaryAge:
     rating: 3
     band: low
     cmlPer100kcal: 0.104
-    coverage: 0.58
+    coverage: 0.57
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 7
     band: moderate
-    nrf: 56.3
+    nrf: 55.7
     nr: 75.3
-    lim: 18.9
+    lim: 19.6
     penalties:
       satFat: 8.4
       freeSugar: 0.3
-      sodium: 10.2
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "yellow potatoes"
@@ -230,15 +230,15 @@ nutrition:
     thiamin: 24
     magnesium: 23
     iron: 21
+    pantothenicAcid: 18
     folate: 18
-    pantothenicAcid: 17
     phosphorus: 16
     vitE: 14
     riboflavin: 14
     zinc: 12
   processing:
-    minimallyProcessedPct: 83.8
-    ultraProcessedPct: 16.2
+    minimallyProcessedPct: 83.6
+    ultraProcessedPct: 16.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -252,18 +252,18 @@ nutrition:
     load: 3.029
     estimatedShare: 0.066
     ratios:
-      oligos: 0.925
+      oligos: 1.051
       fructose: 2.878
       polyols: 0.151
       lactose: 0
     perServing:
-      fructan_g: 0.181
+      fructan_g: 0.206
       gos_g: 0.019
       excessFructose_g: 0.432
       lactose_g: 0
       sorbitol_g: 0.03
       mannitol_g: 0
-      total_g: 0.662
+      total_g: 0.687
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

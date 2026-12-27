@@ -70,8 +70,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 58
-    energyKj: 242
+    energyKcal: 57
+    energyKj: 240
     protein_g: 0.9
     fat_g: 1.9
     satFat_g: 0.3
@@ -96,18 +96,18 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 8
     band: high
-    nrf: 96.8
-    nr: 108.4
-    lim: 11.7
+    nrf: 97.5
+    nr: 109.2
+    lim: 11.8
     penalties:
       satFat: 2.4
       freeSugar: 7
-      sodium: 2.3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "parsnips"
@@ -115,7 +115,7 @@ nutrition:
       - name: "olive oil"
         pct: 26
       - name: "carrots"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -128,24 +128,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.543
-    estimatedShare: 0.815
+    load: 0.886
+    estimatedShare: 0.499
     ratios:
-      oligos: 0.543
+      oligos: 0.886
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.02
+      fructan_g: 0.089
       gos_g: 0.088
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.109
+      total_g: 0.177
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

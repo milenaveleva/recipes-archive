@@ -172,8 +172,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1023
+    energyKcal: 244
+    energyKj: 1022
     protein_g: 2.5
     fat_g: 6.3
     satFat_g: 1.1
@@ -198,7 +198,7 @@ nutrition:
   inflammation:
     score: 0.5
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.009
   balance:
     score: 1
@@ -208,7 +208,7 @@ nutrition:
     lim: 29.8
     penalties:
       satFat: 2.3
-      freeSugar: 26.6
+      freeSugar: 26.7
       sodium: 0.9
     coverage: 1
     energySources:

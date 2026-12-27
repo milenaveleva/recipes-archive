@@ -141,8 +141,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 276
-    energyKj: 1154
+    energyKcal: 275
+    energyKj: 1149
     protein_g: 7.2
     fat_g: 16.3
     satFat_g: 3.3
@@ -167,15 +167,15 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
-    nrf: 36.5
-    nr: 45.4
+    nrf: 36.6
+    nr: 45.6
     lim: 9
     penalties:
-      satFat: 5.9
+      satFat: 6
       freeSugar: 2.6
       sodium: 0.5
     coverage: 1
@@ -185,7 +185,7 @@ nutrition:
       - name: "dates"
         pct: 23
       - name: "almonds"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -213,18 +213,18 @@ nutrition:
     load: 1.607
     estimatedShare: 0.406
     ratios:
-      oligos: 1.174
+      oligos: 1.329
       fructose: 1.062
       polyols: 0.545
       lactose: 0
     perServing:
-      fructan_g: 0.203
+      fructan_g: 0.234
       gos_g: 0.131
       excessFructose_g: 0.159
       lactose_g: 0
       sorbitol_g: 0.109
       mannitol_g: 0.031
-      total_g: 0.634
+      total_g: 0.665
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

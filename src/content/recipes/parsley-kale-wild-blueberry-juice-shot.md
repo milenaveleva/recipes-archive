@@ -96,10 +96,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.039
+    method: fii v11
+    aromaticAdjustment: -0.04
   balance:
     score: 10
     band: excellent
@@ -111,6 +111,8 @@ nutrition:
       freeSugar: 12
       sodium: 3.7
     coverage: 0.21
+    underReported:
+      - vitE
     energySources:
       - name: "parsley"
         pct: 37

@@ -79,8 +79,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 151
-    energyKj: 631
+    energyKcal: 148
+    energyKj: 618
     protein_g: 1.5
     fat_g: 0.5
     satFat_g: 0.1
@@ -103,25 +103,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 7
     band: moderate
-    nrf: 53.5
-    nr: 95.2
-    lim: 41.7
+    nrf: 54.6
+    nr: 97.2
+    lim: 42.6
     penalties:
       satFat: 0.2
-      freeSugar: 41.4
+      freeSugar: 42.3
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "orange juice"
-        pct: 51
+        pct: 50
       - name: "honey"
-        pct: 46
+        pct: 47
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -182,23 +182,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 643
-    energyKj: 2690
-    protein_g: 46.2
+    energyKcal: 644
+    energyKj: 2695
+    protein_g: 46.4
     fat_g: 36.5
     satFat_g: 4
-    carbs_g: 33.1
+    carbs_g: 33.2
     fiber_g: 3.4
     sugar_g: 7.1
-    sodium_mg: 1812
-    availableCarb_g: 29.7
+    sodium_mg: 1884
+    availableCarb_g: 29.8
   glycemic:
     gi: 57
     gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 59
   nutriScore:
     grade: B
     points: 2
@@ -208,30 +208,30 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.019
+    method: fii v11
+    aromaticAdjustment: -0.02
   dietaryAge:
     rating: 5
     band: moderate
-    cmlPer100kcal: 0.225
+    cmlPer100kcal: 0.226
     coverage: 0.82
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 5
     band: moderate
-    nrf: 24.7
-    nr: 41.2
-    lim: 16.5
+    nrf: 24.3
+    nr: 41.3
+    lim: 17
     penalties:
       satFat: 3.1
       freeSugar: 1.2
-      sodium: 12.3
+      sodium: 12.7
     coverage: 1
     energySources:
       - name: "canola oil"
         pct: 29
       - name: "skin-on cod fillets"
-        pct: 26
+        pct: 25
       - name: "soba noodles"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -239,8 +239,8 @@ nutrition:
   micronutrients:
     niacin: 56
     vitE: 35
-    manganese: 31
-    magnesium: 29
+    manganese: 32
+    magnesium: 30
     vitB6: 28
     potassium: 28
     vitC: 24
@@ -248,13 +248,13 @@ nutrition:
     vitK: 20
     copper: 20
     thiamin: 18
-    folate: 17
+    folate: 18
     riboflavin: 14
     iron: 13
+    phosphorus: 11
     zinc: 11
-    phosphorus: 10
   processing:
-    minimallyProcessedPct: 68.6
+    minimallyProcessedPct: 68.5
     ultraProcessedPct: 1.6
     band: minimally-processed
     containsUltraProcessed: true
@@ -266,21 +266,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.157
-    estimatedShare: 0.788
+    load: 1.298
+    estimatedShare: 0.68
     ratios:
-      oligos: 1.157
+      oligos: 1.298
       fructose: 0.16
-      polyols: 0.196
+      polyols: 0.197
       lactose: 0
     perServing:
-      fructan_g: 0.181
+      fructan_g: 0.22
       gos_g: 0.063
       excessFructose_g: 0.024
       lactose_g: 0
       sorbitol_g: 0.039
       mannitol_g: 0.013
-      total_g: 0.32
+      total_g: 0.359
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

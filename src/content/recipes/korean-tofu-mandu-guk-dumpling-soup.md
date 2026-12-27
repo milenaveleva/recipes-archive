@@ -138,8 +138,8 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.035
+    method: fii v11
+    aromaticAdjustment: -0.036
   balance:
     score: 3
     band: low
@@ -186,24 +186,24 @@ nutrition:
       - "wonton wrappers"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.427
-    estimatedShare: 0.266
+    load: 4.722
+    estimatedShare: 0.278
     ratios:
-      oligos: 4.427
+      oligos: 4.722
       fructose: 0.03
       polyols: 0.088
       lactose: 0
     perServing:
-      fructan_g: 0.812
+      fructan_g: 0.871
       gos_g: 0.141
       excessFructose_g: 0.005
       lactose_g: 0
       sorbitol_g: 0.018
       mannitol_g: 0
-      total_g: 0.975
+      total_g: 1.034
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

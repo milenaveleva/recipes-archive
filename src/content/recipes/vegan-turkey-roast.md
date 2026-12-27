@@ -167,66 +167,66 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 269
-    energyKj: 1125
-    protein_g: 27.4
-    fat_g: 6
+    energyKcal: 275
+    energyKj: 1150
+    protein_g: 28.6
+    fat_g: 6.1
     satFat_g: 1
-    carbs_g: 27.7
+    carbs_g: 27.9
     fiber_g: 3.1
     sugar_g: 9.5
     sodium_mg: 499
-    availableCarb_g: 24.6
+    availableCarb_g: 24.8
   glycemic:
     gi: 48
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 56
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.002
+    method: fii v11
+    aromaticAdjustment: -0.003
   balance:
     score: 5
     band: moderate
-    nrf: 24
-    nr: 39.5
-    lim: 15.5
+    nrf: 24.5
+    nr: 39.7
+    lim: 15.2
     penalties:
       satFat: 1.8
-      freeSugar: 5.6
-      sodium: 8.1
+      freeSugar: 5.5
+      sodium: 7.9
     coverage: 0.99
     energySources:
       - name: "vital wheat gluten"
-        pct: 42
+        pct: 43
       - name: "chickpeas"
         pct: 23
       - name: "olive oil"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 35
-    niacin: 32
+    niacin: 33
     selenium: 24
     thiamin: 20
     copper: 17
     iron: 15
     folate: 14
-    phosphorus: 11
+    phosphorus: 12
   processing:
-    minimallyProcessedPct: 47.9
-    ultraProcessedPct: 42.5
+    minimallyProcessedPct: 46.8
+    ultraProcessedPct: 43.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -240,18 +240,18 @@ nutrition:
     load: 2.472
     estimatedShare: 0.028
     ratios:
-      oligos: 1.633
+      oligos: 1.723
       fructose: 2.419
       polyols: 0.053
       lactose: 0
     perServing:
-      fructan_g: 0.228
+      fructan_g: 0.253
       gos_g: 0.198
       excessFructose_g: 0.363
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0
-      total_g: 0.799
+      total_g: 0.824
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

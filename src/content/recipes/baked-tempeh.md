@@ -63,15 +63,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1034
-    protein_g: 22.8
+    energyKcal: 248
+    energyKj: 1037
+    protein_g: 22.9
     fat_g: 9.9
     satFat_g: 1.3
-    carbs_g: 20.7
+    carbs_g: 20.8
     fiber_g: 8.5
     sugar_g: 0.8
-    sodium_mg: 308
+    sodium_mg: 352
     availableCarb_g: 12.2
   glycemic:
     gi: 19
@@ -79,7 +79,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -10
@@ -87,20 +87,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 7
     band: moderate
-    nrf: 51.1
-    nr: 59.5
-    lim: 8.3
+    nrf: 50.5
+    nr: 59.6
+    lim: 9.1
     penalties:
       satFat: 2.7
       freeSugar: 0.2
-      sodium: 5.4
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "tempeh"
@@ -113,17 +113,18 @@ nutrition:
     niacin: 46
     riboflavin: 35
     thiamin: 28
-    phosphorus: 27
+    phosphorus: 28
     magnesium: 23
     vitK: 19
     vitB6: 19
     iron: 16
     zinc: 14
+    folate: 12
     vitE: 11
-    folate: 11
     potassium: 11
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 97.5
+    minimallyProcessedPct: 97.2
     ultraProcessedPct: 0.9
     band: minimally-processed
     containsUltraProcessed: true
@@ -134,21 +135,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.096
-    estimatedShare: 0.07
+    load: 3.952
+    estimatedShare: 0.071
     ratios:
-      oligos: 4.096
+      oligos: 3.952
       fructose: 0.274
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.792
+      fructan_g: 0.765
       gos_g: 0.047
       excessFructose_g: 0.041
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.88
+      total_g: 0.853
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

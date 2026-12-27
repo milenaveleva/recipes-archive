@@ -137,16 +137,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 532
-    energyKj: 2228
-    protein_g: 25.6
+    energyKcal: 534
+    energyKj: 2236
+    protein_g: 25.9
     fat_g: 16.4
     satFat_g: 3.4
-    carbs_g: 72.2
+    carbs_g: 72.3
     fiber_g: 3.5
-    sugar_g: 8.9
-    sodium_mg: 699
-    availableCarb_g: 68.5
+    sugar_g: 9
+    sodium_mg: 809
+    availableCarb_g: 68.7
   glycemic:
     gi: 67
     gl: 46
@@ -163,24 +163,24 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.007
+    method: fii v11
+    aromaticAdjustment: -0.008
   dietaryAge:
     rating: 3
     band: low
-    cmlPer100kcal: 0.122
+    cmlPer100kcal: 0.124
     coverage: 0.96
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 5
     band: moderate
-    nrf: 28.1
-    nr: 39.5
-    lim: 11.4
+    nrf: 27.4
+    nr: 39.7
+    lim: 12.3
     penalties:
       satFat: 3.2
-      freeSugar: 2.6
-      sodium: 5.7
+      freeSugar: 2.5
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -192,28 +192,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 141
+    manganese: 142
     vitB12: 131
     niacin: 104
-    vitB6: 63
+    vitB6: 64
     pantothenicAcid: 52
     selenium: 45
     vitD: 44
     thiamin: 41
-    phosphorus: 39
+    phosphorus: 40
+    magnesium: 39
     vitC: 38
-    magnesium: 38
-    copper: 33
+    copper: 34
     vitE: 28
-    riboflavin: 21
+    riboflavin: 22
     zinc: 21
     choline: 18
     potassium: 15
     folate: 14
-    iron: 13
+    iron: 14
     vitA: 11
   processing:
-    minimallyProcessedPct: 98.1
+    minimallyProcessedPct: 97.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: true
@@ -224,21 +224,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.354
+    load: 0.408
     estimatedShare: 0.001
     ratios:
-      oligos: 0.354
+      oligos: 0.408
       fructose: 0.096
       polyols: 0.251
       lactose: 0
     perServing:
-      fructan_g: 0.052
+      fructan_g: 0.068
       gos_g: 0.052
       excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.05
-      total_g: 0.17
+      total_g: 0.185
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

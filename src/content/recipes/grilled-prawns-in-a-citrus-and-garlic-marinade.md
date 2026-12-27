@@ -100,14 +100,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 386
-    energyKj: 1616
+    energyKj: 1613
     protein_g: 14.2
     fat_g: 34.1
     satFat_g: 5
     carbs_g: 5.3
-    fiber_g: 0.2
-    sugar_g: 4.2
-    sodium_mg: 158
+    fiber_g: 0.3
+    sugar_g: 4.3
+    sodium_mg: 159
     availableCarb_g: 5
   glycemic:
     gi: 83
@@ -123,15 +123,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 5
     band: moderate
-    nrf: 25.1
-    nr: 35.5
+    nrf: 25.6
+    nr: 36
     lim: 10.4
     penalties:
       satFat: 6.5
@@ -146,10 +146,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 52
-    vitK: 18
+    vitE: 53
+    vitK: 22
     vitC: 16
-    niacin: 15
+    niacin: 16
     iron: 11
     magnesium: 11
   processing:
@@ -162,10 +162,10 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.034
+    load: 2.035
     estimatedShare: 0
     ratios:
-      oligos: 2.034
+      oligos: 2.035
       fructose: 0.395
       polyols: 0
       lactose: 0

@@ -133,23 +133,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 240
-    energyKj: 1004
-    protein_g: 17
+    energyKcal: 242
+    energyKj: 1011
+    protein_g: 17.2
     fat_g: 6.6
     satFat_g: 1
-    carbs_g: 29.9
+    carbs_g: 30.1
     fiber_g: 3.9
     sugar_g: 4.8
-    sodium_mg: 1033
-    availableCarb_g: 26
+    sodium_mg: 1134
+    availableCarb_g: 26.2
   glycemic:
-    gi: 51
+    gi: 50
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: B
     points: 2
@@ -159,53 +159,54 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.004
   dietaryAge:
     rating: 8
     band: high
-    cmlPer100kcal: 0.603
+    cmlPer100kcal: 0.604
     coverage: 0.51
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 48.5
-    nr: 70.7
-    lim: 22.2
+    nrf: 46.9
+    nr: 70.8
+    lim: 23.9
     penalties:
       satFat: 2.1
       freeSugar: 1.4
-      sodium: 18.7
+      sodium: 20.4
     coverage: 1
     energySources:
       - name: "soba noodles"
-        pct: 41
+        pct: 40
       - name: "extra-firm tofu"
         pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 88
-    manganese: 57
+    vitK: 89
+    manganese: 58
     copper: 39
     calcium: 36
     vitC: 28
     thiamin: 28
-    niacin: 27
-    magnesium: 19
+    niacin: 28
+    magnesium: 20
+    phosphorus: 19
     selenium: 19
-    phosphorus: 18
     riboflavin: 16
-    iron: 15
-    zinc: 15
+    iron: 16
+    zinc: 16
+    pantothenicAcid: 13
     vitB6: 13
-    pantothenicAcid: 12
     vitA: 11
     folate: 11
+    potassium: 10
   processing:
-    minimallyProcessedPct: 16.4
-    ultraProcessedPct: 4.2
+    minimallyProcessedPct: 16.3
+    ultraProcessedPct: 4.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -213,24 +214,24 @@ nutrition:
       - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.559
-    estimatedShare: 0.713
+    load: 0.811
+    estimatedShare: 0.51
     ratios:
-      oligos: 0.559
+      oligos: 0.811
       fructose: 0.22
       polyols: 0.072
       lactose: 0
     perServing:
-      fructan_g: 0.047
+      fructan_g: 0.108
       gos_g: 0.108
       excessFructose_g: 0.033
       lactose_g: 0
       sorbitol_g: 0.006
       mannitol_g: 0.014
-      total_g: 0.208
+      total_g: 0.269
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

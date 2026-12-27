@@ -139,40 +139,40 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 936
-    energyKj: 3916
+    energyKcal: 937
+    energyKj: 3919
     protein_g: 58.8
     fat_g: 26.1
     satFat_g: 3.9
-    carbs_g: 120.6
+    carbs_g: 120.7
     fiber_g: 8.6
     sugar_g: 20.4
     sodium_mg: 1235
-    availableCarb_g: 112
+    availableCarb_g: 112.2
   glycemic:
     gi: 70
     gl: 77
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 78
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 5
     band: moderate
     nrf: 28.6
     nr: 40.2
-    lim: 11.6
+    lim: 11.5
     penalties:
       satFat: 2.1
       freeSugar: 3.7
@@ -180,7 +180,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 31
+        pct: 30
       - name: "whole-wheat panko breadcrumbs"
         pct: 20
       - name: "shrimp"
@@ -210,7 +210,7 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 72.8
-    ultraProcessedPct: 26.7
+    ultraProcessedPct: 26.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -221,21 +221,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.409
-    estimatedShare: 0.183
+    load: 7.357
+    estimatedShare: 0.177
     ratios:
-      oligos: 7.409
+      oligos: 7.357
       fructose: 0.805
-      polyols: 0
+      polyols: 0.018
       lactose: 0
     perServing:
-      fructan_g: 1.548
+      fructan_g: 1.538
       gos_g: 0.12
       excessFructose_g: 0.121
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 1.789
+      mannitol_g: 0.004
+      total_g: 1.783
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

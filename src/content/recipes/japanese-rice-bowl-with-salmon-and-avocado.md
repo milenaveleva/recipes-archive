@@ -139,44 +139,44 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 818
-    energyKj: 3422
-    protein_g: 34.7
+    energyKcal: 820
+    energyKj: 3431
+    protein_g: 35
     fat_g: 40.1
     satFat_g: 7.6
-    carbs_g: 84.5
-    fiber_g: 10.3
+    carbs_g: 84.7
+    fiber_g: 10.4
     sugar_g: 13
-    sodium_mg: 842
-    availableCarb_g: 74.2
+    sodium_mg: 973
+    availableCarb_g: 74.4
   glycemic:
-    gi: 65
-    gl: 48
+    gi: 64
+    gl: 47
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.011
   balance:
     score: 5
     band: moderate
-    nrf: 28
-    nr: 39.3
-    lim: 11.2
+    nrf: 27.5
+    nr: 39.4
+    lim: 11.9
     penalties:
       satFat: 4.6
       freeSugar: 2.1
-      sodium: 4.5
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
@@ -190,17 +190,17 @@ nutrition:
   micronutrients:
     niacin: 151
     vitB12: 126
-    manganese: 120
+    manganese: 122
     vitB6: 86
     selenium: 81
-    pantothenicAcid: 79
+    pantothenicAcid: 80
+    copper: 59
     thiamin: 58
-    copper: 58
     vitD: 55
     vitE: 55
     phosphorus: 52
     vitA: 50
-    magnesium: 42
+    magnesium: 43
     riboflavin: 38
     vitK: 35
     folate: 35
@@ -210,7 +210,7 @@ nutrition:
     vitC: 19
     iron: 14
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -220,20 +220,20 @@ nutrition:
     band: high
     lowFodmap: false
     load: 4.056
-    estimatedShare: 0
+    estimatedShare: 0.001
     ratios:
-      oligos: 2.153
+      oligos: 2.375
       fructose: 4.054
-      polyols: 0.001
+      polyols: 0.009
       lactose: 0
     perServing:
-      fructan_g: 0.397
+      fructan_g: 0.447
       gos_g: 0.07
       excessFructose_g: 0.608
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 1.076
+      mannitol_g: 0.002
+      total_g: 1.128
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

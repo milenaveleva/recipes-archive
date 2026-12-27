@@ -98,7 +98,7 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -125,31 +125,29 @@ nutrition:
     thiamin: 11
   processing:
     minimallyProcessedPct: 77.9
-    ultraProcessedPct: 22.1
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "soy yogurt"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.694
-    estimatedShare: 0.347
+    load: 0.699
+    estimatedShare: 0.346
     ratios:
-      oligos: 0.694
+      oligos: 0.699
       fructose: 0.07
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.073
+      fructan_g: 0.074
       gos_g: 0.133
       excessFructose_g: 0.011
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.216
+      total_g: 0.217
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

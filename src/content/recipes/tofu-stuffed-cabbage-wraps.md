@@ -116,18 +116,18 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 214
-    energyKj: 896
-    protein_g: 18.9
+    energyKcal: 215
+    energyKj: 900
+    protein_g: 19
     fat_g: 11.5
     satFat_g: 2
-    carbs_g: 11.5
+    carbs_g: 11.6
     fiber_g: 5.3
     sugar_g: 4
-    sodium_mg: 385
+    sodium_mg: 444
     availableCarb_g: 6.2
   glycemic:
-    gi: 26
+    gi: 25
     gl: 1
     giBand: low
     glBand: low
@@ -135,25 +135,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 8
     band: high
-    nrf: 76.3
-    nr: 88.7
-    lim: 12.4
+    nrf: 75.3
+    nr: 88.8
+    lim: 13.5
     penalties:
-      satFat: 4.6
+      satFat: 4.5
       freeSugar: 0
-      sodium: 7.8
+      sodium: 9
     coverage: 1
     energySources:
       - name: "super-firm tofu"
@@ -161,18 +161,18 @@ nutrition:
       - name: "olive oil"
         pct: 13
       - name: "green cabbage leaves"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 80
-    manganese: 57
+    manganese: 58
     thiamin: 44
     copper: 42
+    selenium: 38
     calcium: 37
-    selenium: 37
     pantothenicAcid: 33
-    niacin: 29
+    niacin: 30
     vitC: 27
     iron: 24
     phosphorus: 21
@@ -185,7 +185,7 @@ nutrition:
     potassium: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 34.5
+    minimallyProcessedPct: 34.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -194,21 +194,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.536
-    estimatedShare: 0.194
+    load: 6.695
+    estimatedShare: 0.189
     ratios:
-      oligos: 6.536
+      oligos: 6.695
       fructose: 0.252
       polyols: 0.229
       lactose: 0
     perServing:
-      fructan_g: 1.11
+      fructan_g: 1.144
       gos_g: 0.257
       excessFructose_g: 0.038
       lactose_g: 0
       sorbitol_g: 0.046
       mannitol_g: 0
-      total_g: 1.45
+      total_g: 1.484
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

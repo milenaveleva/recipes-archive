@@ -114,17 +114,17 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 79
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.004
   balance:
     score: 6
@@ -171,7 +171,7 @@ nutrition:
     load: 3.684
     estimatedShare: 0
     ratios:
-      oligos: 3.44
+      oligos: 3.442
       fructose: 3.684
       polyols: 0
       lactose: 0.056

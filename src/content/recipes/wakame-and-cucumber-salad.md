@@ -125,18 +125,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 70
-    energyKj: 295
+    energyKcal: 71
+    energyKj: 296
     protein_g: 2
     fat_g: 2.9
     satFat_g: 0.4
     carbs_g: 8.7
     fiber_g: 1.6
     sugar_g: 3.2
-    sodium_mg: 396
+    sodium_mg: 417
     availableCarb_g: 7.1
   glycemic:
-    gi: 73
+    gi: 72
     gl: 5
     giBand: high
     glBand: low
@@ -151,18 +151,18 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.008
   balance:
     score: 5
     band: moderate
-    nrf: 29.7
-    nr: 62.7
-    lim: 33
+    nrf: 28.7
+    nr: 62.9
+    lim: 34.2
     penalties:
       satFat: 3
       freeSugar: 5.6
-      sodium: 24.4
+      sodium: 25.6
     coverage: 1
     energySources:
       - name: "mirin"
@@ -176,7 +176,7 @@ nutrition:
   micronutrients:
     vitC: 13
   processing:
-    minimallyProcessedPct: 65.7
+    minimallyProcessedPct: 65.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -185,21 +185,21 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.849
-    estimatedShare: 0.069
+    load: 0.861
+    estimatedShare: 0.068
     ratios:
-      oligos: 0.849
+      oligos: 0.861
       fructose: 0.307
-      polyols: 0.186
+      polyols: 0.193
       lactose: 0
     perServing:
-      fructan_g: 0.158
+      fructan_g: 0.161
       gos_g: 0.028
       excessFructose_g: 0.046
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.037
-      total_g: 0.269
+      mannitol_g: 0.039
+      total_g: 0.274
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

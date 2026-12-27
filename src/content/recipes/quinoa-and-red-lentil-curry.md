@@ -225,7 +225,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -1
@@ -235,8 +235,8 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 7
     band: moderate
@@ -277,31 +277,29 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 85.9
-    ultraProcessedPct: 14.1
-    band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "soy yogurt"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.972
-    estimatedShare: 0.203
+    load: 7.452
+    estimatedShare: 0.19
     ratios:
-      oligos: 6.972
+      oligos: 7.452
       fructose: 0.218
       polyols: 0.086
       lactose: 0
     perServing:
-      fructan_g: 0.889
+      fructan_g: 1.007
       gos_g: 0.781
       excessFructose_g: 0.033
       lactose_g: 0
       sorbitol_g: 0.017
       mannitol_g: 0
-      total_g: 1.72
+      total_g: 1.838
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

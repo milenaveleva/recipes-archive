@@ -132,7 +132,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -169,12 +169,11 @@ nutrition:
     vitE: 11
   processing:
     minimallyProcessedPct: 60.5
-    ultraProcessedPct: 39.5
+    ultraProcessedPct: 37.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "dark chocolate"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9

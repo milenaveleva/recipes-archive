@@ -83,15 +83,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 123
-    energyKj: 515
+    energyKj: 516
     protein_g: 3.3
     fat_g: 7.7
     satFat_g: 1.1
     carbs_g: 10.8
     fiber_g: 1.6
     sugar_g: 5.4
-    sodium_mg: 145
-    availableCarb_g: 9.1
+    sodium_mg: 168
+    availableCarb_g: 9.2
   glycemic:
     gi: 46
     gl: 4
@@ -101,29 +101,29 @@ nutrition:
     measuredGiPct: 61
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: 0.2
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.014
+    method: fii v11
+    aromaticAdjustment: -0.015
   balance:
     score: 3
     band: low
-    nrf: 6.2
-    nr: 24.4
-    lim: 18.2
+    nrf: 5.7
+    nr: 24.6
+    lim: 18.9
     penalties:
-      satFat: 4.5
+      satFat: 4.4
       freeSugar: 8.6
-      sodium: 5.1
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 77
+        pct: 76
       - name: "honey"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -135,7 +135,7 @@ nutrition:
     niacin: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 98.2
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -147,18 +147,18 @@ nutrition:
     load: 2.23
     estimatedShare: 0
     ratios:
-      oligos: 1.224
+      oligos: 1.234
       fructose: 2.229
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.135
+      fructan_g: 0.138
       gos_g: 0.232
       excessFructose_g: 0.334
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.701
+      total_g: 0.704
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

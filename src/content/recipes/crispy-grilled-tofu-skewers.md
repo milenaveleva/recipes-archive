@@ -71,18 +71,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 179
-    energyKj: 747
+    energyKj: 750
     protein_g: 15
     fat_g: 10.8
     satFat_g: 1.5
-    carbs_g: 6.4
+    carbs_g: 6.6
     fiber_g: 2.2
     sugar_g: 1.1
     sodium_mg: 13
-    availableCarb_g: 4.2
+    availableCarb_g: 4.4
   glycemic:
-    gi: 82
-    gl: 3
+    gi: 83
+    gl: 4
     giBand: high
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -96,13 +96,13 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.007
   balance:
     score: 7
     band: moderate
-    nrf: 64.6
-    nr: 69.1
+    nrf: 64.4
+    nr: 68.8
     lim: 4.4
     penalties:
       satFat: 4.1
@@ -131,7 +131,7 @@ nutrition:
     magnesium: 12
     vitE: 10
   processing:
-    minimallyProcessedPct: 26.6
+    minimallyProcessedPct: 26.9
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

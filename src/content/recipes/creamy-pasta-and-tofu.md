@@ -189,18 +189,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 665
-    energyKj: 2780
+    energyKj: 2782
     protein_g: 29.9
     fat_g: 25.2
     satFat_g: 3.8
-    carbs_g: 86.5
+    carbs_g: 86.6
     fiber_g: 14.1
     sugar_g: 10.6
-    sodium_mg: 298
-    availableCarb_g: 72.4
+    sodium_mg: 312
+    availableCarb_g: 72.5
   glycemic:
     gi: 55
-    gl: 38
+    gl: 39
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -214,8 +214,8 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   dietaryAge:
     rating: 4
     band: moderate
@@ -225,9 +225,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.8
+    nrf: 49.7
     nr: 54.6
-    lim: 4.8
+    lim: 4.9
     penalties:
       satFat: 2.9
       freeSugar: 0
@@ -256,7 +256,7 @@ nutrition:
     vitE: 34
     iron: 33
     vitB6: 22
-    riboflavin: 20
+    riboflavin: 21
     pantothenicAcid: 19
     folate: 19
     potassium: 16
@@ -271,21 +271,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.093
+    load: 10.095
     estimatedShare: 0.288
     ratios:
-      oligos: 10.093
+      oligos: 10.095
       fructose: 2.927
       polyols: 0.849
       lactose: 0
     perServing:
-      fructan_g: 2.004
+      fructan_g: 2.007
       gos_g: 0.305
       excessFructose_g: 0.439
       lactose_g: 0
       sorbitol_g: 0.17
       mannitol_g: 0.001
-      total_g: 2.919
+      total_g: 2.922
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

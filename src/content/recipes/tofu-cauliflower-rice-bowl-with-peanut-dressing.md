@@ -196,23 +196,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 540
-    energyKj: 2259
-    protein_g: 36.3
+    energyKcal: 542
+    energyKj: 2266
+    protein_g: 36.5
     fat_g: 27.3
     satFat_g: 5
-    carbs_g: 45
+    carbs_g: 45.2
     fiber_g: 14.6
     sugar_g: 21.2
-    sodium_mg: 654
-    availableCarb_g: 27.2
+    sodium_mg: 732
+    availableCarb_g: 27.4
   glycemic:
     gi: 30
-    gl: 8
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 62
   nutriScore:
     grade: A
     points: -1
@@ -220,20 +220,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 8
     band: high
-    nrf: 82.5
+    nrf: 81.9
     nr: 94.8
-    lim: 12.3
+    lim: 12.9
     penalties:
       satFat: 4.6
       freeSugar: 2.5
-      sodium: 5.3
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "creamy peanut butter"
@@ -246,7 +246,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 124
-    manganese: 123
+    manganese: 124
     folate: 96
     copper: 89
     niacin: 79
@@ -266,7 +266,7 @@ nutrition:
     thiamin: 33
     vitE: 29
   processing:
-    minimallyProcessedPct: 75.4
+    minimallyProcessedPct: 75.2
     ultraProcessedPct: 1.1
     band: minimally-processed
     containsUltraProcessed: true
@@ -280,18 +280,18 @@ nutrition:
     load: 31.926
     estimatedShare: 0
     ratios:
-      oligos: 10.495
+      oligos: 11.066
       fructose: 5.821
       polyols: 31.926
       lactose: 0
     perServing:
-      fructan_g: 1.696
+      fructan_g: 1.813
       gos_g: 0.704
       excessFructose_g: 0.873
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 6.385
-      total_g: 9.658
+      total_g: 9.776
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

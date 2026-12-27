@@ -191,23 +191,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 768
-    energyKj: 3215
-    protein_g: 47.4
-    fat_g: 29.5
+    energyKcal: 770
+    energyKj: 3221
+    protein_g: 47.6
+    fat_g: 29.6
     satFat_g: 5.1
-    carbs_g: 83.8
+    carbs_g: 83.9
     fiber_g: 11.5
     sugar_g: 14.5
-    sodium_mg: 1066
-    availableCarb_g: 72.3
+    sodium_mg: 1153
+    availableCarb_g: 72.4
   glycemic:
     gi: 52
     gl: 37
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: 0
@@ -217,8 +217,8 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   dietaryAge:
     rating: 8
     band: high
@@ -228,13 +228,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.8
-    nr: 55
-    lim: 11.2
+    nrf: 43.4
+    nr: 55.1
+    lim: 11.6
     penalties:
       satFat: 3.3
       freeSugar: 1.8
-      sodium: 6
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "soba noodles"
@@ -242,23 +242,23 @@ nutrition:
       - name: "extra-firm tofu"
         pct: 30
       - name: "creamy peanut butter"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 169
+    manganese: 170
     copper: 107
     niacin: 90
     calcium: 89
-    magnesium: 56
+    magnesium: 57
     thiamin: 53
     selenium: 53
     phosphorus: 51
     iron: 48
     vitB6: 47
     zinc: 46
-    folate: 38
-    riboflavin: 33
+    folate: 39
+    riboflavin: 34
     vitE: 28
     pantothenicAcid: 27
     vitC: 25
@@ -276,21 +276,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.332
-    estimatedShare: 0.223
+    load: 7.388
+    estimatedShare: 0.216
     ratios:
-      oligos: 7.332
+      oligos: 7.388
       fructose: 3.45
-      polyols: 0.238
+      polyols: 0.239
       lactose: 0
     perServing:
-      fructan_g: 1.335
+      fructan_g: 1.373
       gos_g: 0.313
       excessFructose_g: 0.517
       lactose_g: 0
       sorbitol_g: 0.048
       mannitol_g: 0.04
-      total_g: 2.253
+      total_g: 2.292
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

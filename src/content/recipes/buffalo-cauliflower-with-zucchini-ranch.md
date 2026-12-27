@@ -204,8 +204,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 588
-    energyKj: 2461
+    energyKcal: 587
+    energyKj: 2455
     protein_g: 12.5
     fat_g: 5.7
     satFat_g: 1.1
@@ -215,12 +215,12 @@ nutrition:
     sodium_mg: 150
     availableCarb_g: 109.1
   glycemic:
-    gi: 59
+    gi: 58
     gl: 65
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 18
   nutriScore:
     grade: A
     points: -1
@@ -230,13 +230,13 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 7
     band: moderate
-    nrf: 62.7
-    nr: 71.2
+    nrf: 62.9
+    nr: 71.4
     lim: 8.5
     penalties:
       satFat: 0.9
@@ -245,7 +245,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "cassava flour"
-        pct: 51
+        pct: 52
       - name: "head cauliflower"
         pct: 12
       - name: "raw honey"
@@ -286,18 +286,18 @@ nutrition:
     load: 46.846
     estimatedShare: 0
     ratios:
-      oligos: 9.391
+      oligos: 11.713
       fructose: 11.206
       polyols: 46.846
       lactose: 0
     perServing:
-      fructan_g: 1.628
+      fructan_g: 2.093
       gos_g: 0.361
       excessFructose_g: 1.681
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 9.369
-      total_g: 13.04
+      total_g: 13.504
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

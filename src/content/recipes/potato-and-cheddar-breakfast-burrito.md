@@ -102,7 +102,7 @@ nutrition:
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   dietaryAge:
     rating: 5
@@ -155,32 +155,31 @@ nutrition:
     manganese: 10
   processing:
     minimallyProcessedPct: 57.6
-    ultraProcessedPct: 42.4
+    ultraProcessedPct: 22
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "cheddar"
       - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.096
+    load: 1.098
     estimatedShare: 0
     ratios:
-      oligos: 1.096
+      oligos: 1.098
       fructose: 0.15
       polyols: 0
       lactose: 0.036
     perServing:
       fructan_g: 0.293
-      gos_g: 0.035
+      gos_g: 0.036
       excessFructose_g: 0.022
       lactose_g: 0.036
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.386
+      total_g: 0.387
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

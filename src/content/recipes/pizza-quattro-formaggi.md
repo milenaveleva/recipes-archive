@@ -149,7 +149,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.004
   balance:
     score: 5
@@ -193,31 +193,29 @@ nutrition:
     potassium: 16
   processing:
     minimallyProcessedPct: 53.9
-    ultraProcessedPct: 11.5
-    band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "gouda"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.596
+    load: 7.026
     estimatedShare: 0
     ratios:
-      oligos: 6.596
+      oligos: 7.026
       fructose: 1.228
       polyols: 0.034
       lactose: 0.293
     perServing:
-      fructan_g: 1.623
+      fructan_g: 1.752
       gos_g: 0.356
       excessFructose_g: 0.184
       lactose_g: 0.293
       sorbitol_g: 0.007
       mannitol_g: 0
-      total_g: 2.463
+      total_g: 2.592
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

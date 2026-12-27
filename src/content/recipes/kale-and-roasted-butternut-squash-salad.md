@@ -210,15 +210,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 629
-    energyKj: 2633
-    protein_g: 34
+    energyKcal: 630
+    energyKj: 2636
+    protein_g: 34.1
     fat_g: 29.4
     satFat_g: 4.5
-    carbs_g: 64.5
-    fiber_g: 17.3
+    carbs_g: 64.6
+    fiber_g: 17.4
     sugar_g: 19.8
-    sodium_mg: 351
+    sodium_mg: 384
     availableCarb_g: 47.2
   glycemic:
     gi: 53
@@ -234,20 +234,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 8
     band: high
-    nrf: 106.3
+    nrf: 106.1
     nr: 113.3
-    lim: 7
+    lim: 7.2
     penalties:
       satFat: 3.6
       freeSugar: 1
-      sodium: 2.4
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -262,7 +262,7 @@ nutrition:
     vitK: 254
     vitA: 177
     manganese: 168
-    copper: 143
+    copper: 144
     vitC: 126
     thiamin: 82
     calcium: 82
@@ -288,21 +288,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.41
-    estimatedShare: 0.106
+    load: 19.981
+    estimatedShare: 0.103
     ratios:
-      oligos: 19.41
+      oligos: 19.981
       fructose: 4.72
       polyols: 5.343
       lactose: 0
     perServing:
-      fructan_g: 3.451
+      fructan_g: 3.567
       gos_g: 0.755
       excessFructose_g: 0.708
       lactose_g: 0
       sorbitol_g: 0.09
       mannitol_g: 1.069
-      total_g: 6.073
+      total_g: 6.189
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -35,8 +35,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 53
-    energyKj: 222
+    energyKcal: 52
+    energyKj: 219
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
@@ -54,30 +54,32 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 10
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: 0.9
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
-    nrf: -26.3
-    nr: 20.1
-    lim: 46.3
+    nrf: -26.7
+    nr: 20.3
+    lim: 47
     penalties:
       satFat: 0.1
-      freeSugar: 46.2
+      freeSugar: 46.9
       sodium: 0.1
-    coverage: 0.83
+    coverage: 0.84
+    underReported:
+      - vitE
     energySources:
       - name: "honey"
-        pct: 83
+        pct: 84
       - name: "redcurrants"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

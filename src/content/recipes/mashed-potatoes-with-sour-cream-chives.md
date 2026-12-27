@@ -77,9 +77,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   dietaryAge:
     rating: 4
@@ -111,31 +111,29 @@ nutrition:
     niacin: 10
   processing:
     minimallyProcessedPct: 92.6
-    ultraProcessedPct: 7.4
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.264
+    load: 0.317
     estimatedShare: 0
     ratios:
-      oligos: 0.264
+      oligos: 0.317
       fructose: 0.004
       polyols: 0
       lactose: 0.027
     perServing:
-      fructan_g: 0
+      fructan_g: 0.011
       gos_g: 0.079
       excessFructose_g: 0.001
       lactose_g: 0.027
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.107
+      total_g: 0.117
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

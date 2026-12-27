@@ -156,15 +156,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 653
-    energyKj: 2732
-    protein_g: 24.1
+    energyKcal: 654
+    energyKj: 2736
+    protein_g: 24.3
     fat_g: 49.3
     satFat_g: 8
-    carbs_g: 34.7
+    carbs_g: 34.8
     fiber_g: 13.7
     sugar_g: 14
-    sodium_mg: 401
+    sodium_mg: 460
     availableCarb_g: 21.1
   glycemic:
     gi: 27
@@ -172,32 +172,32 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 75
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
+    nrf: 41.5
     nr: 52.6
-    lim: 10.7
+    lim: 11.1
     penalties:
       satFat: 6.1
       freeSugar: 1.9
-      sodium: 2.7
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 42
+        pct: 41
       - name: "avocado"
         pct: 17
       - name: "slivered almonds"
@@ -206,15 +206,15 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 117
-    manganese: 96
+    manganese: 97
     vitE: 88
     copper: 88
     niacin: 79
     folate: 62
+    riboflavin: 51
     magnesium: 51
-    riboflavin: 50
     vitC: 39
-    pantothenicAcid: 38
+    pantothenicAcid: 39
     vitB6: 35
     phosphorus: 34
     zinc: 30
@@ -224,7 +224,7 @@ nutrition:
     choline: 15
     calcium: 14
   processing:
-    minimallyProcessedPct: 98.9
+    minimallyProcessedPct: 98.7
     ultraProcessedPct: 0.3
     band: minimally-processed
     containsUltraProcessed: true
@@ -235,21 +235,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.858
-    estimatedShare: 0.085
+    load: 4.879
+    estimatedShare: 0.084
     ratios:
-      oligos: 4.858
+      oligos: 4.879
       fructose: 3.534
       polyols: 0.14
       lactose: 0
     perServing:
-      fructan_g: 0.896
+      fructan_g: 0.902
       gos_g: 0.372
       excessFructose_g: 0.53
       lactose_g: 0
       sorbitol_g: 0.028
       mannitol_g: 0
-      total_g: 1.826
+      total_g: 1.832
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

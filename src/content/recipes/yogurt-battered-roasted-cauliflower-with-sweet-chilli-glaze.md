@@ -113,23 +113,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 366
-    energyKj: 1532
-    protein_g: 17.7
+    energyKcal: 369
+    energyKj: 1544
+    protein_g: 18.1
     fat_g: 6.5
     satFat_g: 3.1
-    carbs_g: 64.6
-    fiber_g: 10.4
+    carbs_g: 64.9
+    fiber_g: 10.5
     sugar_g: 31.5
-    sodium_mg: 1293
-    availableCarb_g: 49.9
+    sodium_mg: 1469
+    availableCarb_g: 50.1
   glycemic:
-    gi: 50
+    gi: 49
     gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 57
   nutriScore:
     grade: B
     points: 2
@@ -139,22 +139,22 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.039
+    method: fii v11
+    aromaticAdjustment: -0.041
   balance:
     score: 7
     band: moderate
-    nrf: 61.6
+    nrf: 59.8
     nr: 91.8
-    lim: 30.2
+    lim: 32.1
     penalties:
       satFat: 4.3
-      freeSugar: 10.6
-      sodium: 15.3
+      freeSugar: 10.5
+      sodium: 17.3
     coverage: 1
     energySources:
       - name: "plain yogurt"
-        pct: 25
+        pct: 24
       - name: "whole-wheat flour"
         pct: 24
       - name: "cauliflower"
@@ -163,15 +163,15 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 144
-    manganese: 78
+    manganese: 80
     pantothenicAcid: 50
     vitB6: 45
     vitK: 44
     folate: 44
-    niacin: 40
-    riboflavin: 37
-    copper: 33
-    phosphorus: 32
+    niacin: 41
+    riboflavin: 38
+    copper: 34
+    phosphorus: 33
     choline: 31
     magnesium: 30
     potassium: 30
@@ -179,12 +179,12 @@ nutrition:
     zinc: 25
     selenium: 21
     calcium: 20
-    iron: 18
+    iron: 19
     vitB12: 15
     vitA: 12
   processing:
-    minimallyProcessedPct: 82.1
-    ultraProcessedPct: 13.5
+    minimallyProcessedPct: 81.5
+    ultraProcessedPct: 13.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -197,18 +197,18 @@ nutrition:
     load: 42.255
     estimatedShare: 0
     ratios:
-      oligos: 6.647
+      oligos: 7.243
       fructose: 6.079
       polyols: 42.255
       lactose: 3.694
     perServing:
-      fructan_g: 1.375
+      fructan_g: 1.508
       gos_g: 0.091
       excessFructose_g: 0.912
       lactose_g: 3.694
-      sorbitol_g: 0.001
+      sorbitol_g: 0.002
       mannitol_g: 8.451
-      total_g: 14.524
+      total_g: 14.658
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

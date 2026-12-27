@@ -105,15 +105,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 465
-    energyKj: 1947
-    protein_g: 24.5
+    energyKcal: 466
+    energyKj: 1950
+    protein_g: 24.6
     fat_g: 18.7
     satFat_g: 4.3
-    carbs_g: 52.7
+    carbs_g: 52.8
     fiber_g: 5.9
     sugar_g: 2.7
-    sodium_mg: 1601
+    sodium_mg: 1644
     availableCarb_g: 46.8
   glycemic:
     gi: 54
@@ -131,24 +131,24 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   dietaryAge:
     rating: 7
     band: high
-    cmlPer100kcal: 0.376
+    cmlPer100kcal: 0.377
     coverage: 0.91
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 5
     band: moderate
-    nrf: 24
-    nr: 43.8
-    lim: 19.7
+    nrf: 23.7
+    nr: 43.9
+    lim: 20.1
     penalties:
       satFat: 4.6
       freeSugar: 0.2
-      sodium: 15
+      sodium: 15.3
     coverage: 0.98
     energySources:
       - name: "soba noodles"
@@ -167,13 +167,13 @@ nutrition:
     choline: 48
     manganese: 48
     vitB6: 36
-    phosphorus: 33
+    phosphorus: 34
     copper: 33
     thiamin: 32
     vitB12: 32
     vitA: 31
     folate: 28
-    zinc: 26
+    zinc: 27
     vitC: 25
     iron: 22
     magnesium: 20
@@ -181,7 +181,7 @@ nutrition:
     potassium: 12
     vitD: 10
   processing:
-    minimallyProcessedPct: 53.4
+    minimallyProcessedPct: 53.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -190,21 +190,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.71
-    estimatedShare: 0.135
+    load: 4.015
+    estimatedShare: 0.147
     ratios:
-      oligos: 3.71
+      oligos: 4.015
       fructose: 0.047
       polyols: 0.479
       lactose: 0
     perServing:
-      fructan_g: 0.729
+      fructan_g: 0.81
       gos_g: 0.02
       excessFructose_g: 0.007
       lactose_g: 0
       sorbitol_g: 0.096
       mannitol_g: 0.08
-      total_g: 0.932
+      total_g: 1.013
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

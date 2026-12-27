@@ -107,7 +107,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 335
-    energyKj: 1404
+    energyKj: 1403
     protein_g: 28.7
     fat_g: 14.7
     satFat_g: 2.2
@@ -122,7 +122,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 64
   nutriScore:
     grade: A
     points: -1
@@ -130,10 +130,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.029
+    method: fii v11
+    aromaticAdjustment: -0.03
   dietaryAge:
     rating: 5
     band: moderate
@@ -149,7 +149,7 @@ nutrition:
     penalties:
       satFat: 3.2
       freeSugar: 5.2
-      sodium: 5.1
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -185,18 +185,18 @@ nutrition:
     load: 5.776
     estimatedShare: 0
     ratios:
-      oligos: 5.269
+      oligos: 5.684
       fructose: 5.774
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.013
+      fructan_g: 1.097
       gos_g: 0.066
       excessFructose_g: 0.866
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.945
+      total_g: 2.029
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

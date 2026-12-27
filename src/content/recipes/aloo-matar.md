@@ -116,8 +116,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 407
-    energyKj: 1704
+    energyKcal: 405
+    energyKj: 1696
     protein_g: 14.9
     fat_g: 1.2
     satFat_g: 0.2
@@ -132,7 +132,7 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -1
@@ -142,19 +142,19 @@ nutrition:
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.036
+    method: fii v11
+    aromaticAdjustment: -0.038
   dietaryAge:
     rating: 4
     band: moderate
-    cmlPer100kcal: 0.164
+    cmlPer100kcal: 0.165
     coverage: 0.91
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 8
     band: high
-    nrf: 87.5
-    nr: 91.2
+    nrf: 87.8
+    nr: 91.6
     lim: 3.7
     penalties:
       satFat: 0.3
@@ -167,7 +167,7 @@ nutrition:
       - name: "frozen peas"
         pct: 18
       - name: "cherry tomatoes"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -199,21 +199,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.498
+    load: 12.272
     estimatedShare: 0
     ratios:
-      oligos: 11.498
+      oligos: 12.272
       fructose: 6.315
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.148
+      fructan_g: 2.303
       gos_g: 0.151
       excessFructose_g: 0.947
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.247
+      total_g: 3.402
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

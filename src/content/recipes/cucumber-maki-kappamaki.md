@@ -72,15 +72,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 180
-    energyKj: 753
-    protein_g: 5.1
+    energyKj: 754
+    protein_g: 5.2
     fat_g: 1.4
     satFat_g: 0.3
     carbs_g: 38.2
     fiber_g: 3.3
     sugar_g: 1.3
-    sodium_mg: 320
-    availableCarb_g: 34.9
+    sodium_mg: 341
+    availableCarb_g: 35
   glycemic:
     gi: 66
     gl: 23
@@ -97,23 +97,23 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 2
     band: low
-    cmlPer100kcal: 0.081
+    cmlPer100kcal: 0.083
     coverage: 0.89
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
-    nr: 48.3
-    lim: 8.5
+    nrf: 39.3
+    nr: 48.4
+    lim: 9
     penalties:
       satFat: 0.8
       freeSugar: 0
-      sodium: 7.7
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
@@ -127,11 +127,11 @@ nutrition:
   micronutrients:
     vitB12: 81
     magnesium: 23
-    iron: 15
+    iron: 16
     phosphorus: 14
     manganese: 12
   processing:
-    minimallyProcessedPct: 95.5
+    minimallyProcessedPct: 95.3
     ultraProcessedPct: 3.4
     band: minimally-processed
     containsUltraProcessed: true
@@ -146,18 +146,18 @@ nutrition:
     load: 0.385
     estimatedShare: 0.001
     ratios:
-      oligos: 0.143
+      oligos: 0.152
       fructose: 0.385
-      polyols: 0
+      polyols: 0.009
       lactose: 0
     perServing:
-      fructan_g: 0.011
+      fructan_g: 0.014
       gos_g: 0.031
       excessFructose_g: 0.058
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 0.099
+      mannitol_g: 0.002
+      total_g: 0.104
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

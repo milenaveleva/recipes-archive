@@ -56,8 +56,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 375
-    energyKj: 1571
+    energyKcal: 374
+    energyKj: 1566
     protein_g: 14.9
     fat_g: 2.9
     satFat_g: 0.7
@@ -80,20 +80,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-  dietaryAge:
-    rating: 5
-    band: moderate
-    cmlPer100kcal: 0.179
-    coverage: 0.5
-    method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
+    method: fii v11
   balance:
     score: 7
     band: moderate
-    nrf: 52.1
-    nr: 53.5
+    nrf: 52.3
+    nr: 53.6
     lim: 1.3
     penalties:
       satFat: 0.9
@@ -102,7 +96,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 50
+        pct: 51
       - name: "floury potatoes"
         pct: 45
       - name: "egg"
@@ -133,24 +127,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.474
+    load: 2.635
     estimatedShare: 0
     ratios:
-      oligos: 2.474
+      oligos: 2.635
       fructose: 0
       polyols: 0.013
       lactose: 0
     perServing:
-      fructan_g: 0.609
+      fructan_g: 0.657
       gos_g: 0.133
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 0.745
+      total_g: 0.793
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
@@ -161,7 +155,6 @@ nutrition:
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - "Dietary AGEs (estimate): Zhang 2024 CML database; Linkens 2022 low- and high-AGE diet arms"
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

@@ -319,43 +319,43 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 218
-    energyKj: 911
+    energyKj: 913
     protein_g: 6.8
     fat_g: 10.5
     satFat_g: 1.7
-    carbs_g: 28
+    carbs_g: 28.1
     fiber_g: 8.3
-    sugar_g: 8.8
-    sodium_mg: 672
-    availableCarb_g: 19.6
+    sugar_g: 8.9
+    sodium_mg: 695
+    availableCarb_g: 19.7
   glycemic:
     gi: 43
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 43
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.011
   balance:
     score: 7
     band: moderate
-    nrf: 74.5
+    nrf: 74
     nr: 92.8
-    lim: 18.4
+    lim: 18.8
     penalties:
       satFat: 3.9
       freeSugar: 1.1
-      sodium: 13.4
+      sodium: 13.8
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
@@ -380,14 +380,14 @@ nutrition:
     magnesium: 20
     riboflavin: 18
     folate: 18
+    pantothenicAcid: 17
     potassium: 17
-    pantothenicAcid: 16
     phosphorus: 12
     zinc: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 83
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 82.8
+    ultraProcessedPct: 3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -395,24 +395,24 @@ nutrition:
       - "low-FODMAP hot sauce, to serve"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.272
-    estimatedShare: 0.217
+    load: 3.706
+    estimatedShare: 0.075
     ratios:
-      oligos: 1.707
+      oligos: 3.706
       fructose: 3.199
       polyols: 0.554
       lactose: 0
     perServing:
-      fructan_g: 0.245
+      fructan_g: 0.645
       gos_g: 0.169
       excessFructose_g: 0.48
       lactose_g: 0
       sorbitol_g: 0.015
       mannitol_g: 0.111
-      total_g: 1.019
+      total_g: 1.419
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

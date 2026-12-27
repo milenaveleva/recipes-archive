@@ -143,17 +143,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 320
-    energyKj: 1337
+    energyKj: 1339
     protein_g: 6.3
     fat_g: 15
     satFat_g: 1.8
-    carbs_g: 40.2
+    carbs_g: 40.3
     fiber_g: 4
     sugar_g: 26.7
     sodium_mg: 6
-    availableCarb_g: 36.2
+    availableCarb_g: 36.3
   glycemic:
-    gi: 62
+    gi: 63
     gl: 22
     giBand: medium
     glBand: high
@@ -166,9 +166,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v10
+    score: -0.2
+    band: neutral
+    method: fii v11
     aromaticAdjustment: -0.004
   balance:
     score: 4
@@ -184,10 +184,10 @@ nutrition:
     energySources:
       - name: "cane sugar"
         pct: 31
-      - name: "hulled hemp seeds"
-        pct: 19
       - name: "extra virgin olive oil"
         pct: 19
+      - name: "hulled hemp seeds"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

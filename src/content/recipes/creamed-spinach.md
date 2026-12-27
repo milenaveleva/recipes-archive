@@ -102,9 +102,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 10
     band: excellent
@@ -145,24 +145,24 @@ nutrition:
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.833
+    load: 0.707
     estimatedShare: 0
     ratios:
-      oligos: 0.833
+      oligos: 0.707
       fructose: 0.196
       polyols: 0
       lactose: 0.012
     perServing:
-      fructan_g: 0.089
+      fructan_g: 0.063
       gos_g: 0.117
       excessFructose_g: 0.029
       lactose_g: 0.012
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.247
+      total_g: 0.222
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -80,8 +80,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 54
-    energyKj: 228
+    energyKcal: 55
+    energyKj: 229
     protein_g: 4.3
     fat_g: 2.5
     satFat_g: 1.1
@@ -104,33 +104,33 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.007
+    method: fii v11
+    aromaticAdjustment: -0.008
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 27.5
-    nr: 40.1
+    nrf: 30.5
+    nr: 43.2
     lim: 12.6
     penalties:
-      satFat: 10.2
+      satFat: 10.1
       freeSugar: 0.7
-      sodium: 1.7
+      sodium: 1.8
     coverage: 0.99
     energySources:
       - name: "Greek yogurt"
         pct: 80
       - name: "oat milk"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 14
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 87.5
+    minimallyProcessedPct: 87.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

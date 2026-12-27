@@ -71,8 +71,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 106
-    energyKj: 442
+    energyKcal: 104
+    energyKj: 437
     protein_g: 0.6
     fat_g: 0.3
     satFat_g: 0.1
@@ -97,24 +97,24 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.012
+    method: fii v11
+    aromaticAdjustment: -0.013
   balance:
     score: 5
     band: moderate
-    nrf: 16.9
-    nr: 36.5
-    lim: 19.6
+    nrf: 17.1
+    nr: 36.9
+    lim: 19.8
     penalties:
       satFat: 0.3
-      freeSugar: 19
+      freeSugar: 19.3
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "apples"
         pct: 72
       - name: "honey"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

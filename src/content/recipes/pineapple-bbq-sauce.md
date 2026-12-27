@@ -106,7 +106,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 56
-    energyKj: 235
+    energyKj: 234
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
@@ -116,12 +116,12 @@ nutrition:
     sodium_mg: 87
     availableCarb_g: 13.7
   glycemic:
-    gi: 67
+    gi: 66
     gl: 9
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 75
   nutriScore:
     grade: D
     points: 16
@@ -129,19 +129,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.8
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
-    nrf: -24.9
+    nrf: -25.1
     nr: 25.8
-    lim: 50.6
+    lim: 50.9
     penalties:
       satFat: 0
-      freeSugar: 43.9
-      sodium: 6.7
+      freeSugar: 44.1
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "light brown sugar"
@@ -154,7 +154,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 89.5
-    ultraProcessedPct: 0.2
+    ultraProcessedPct: 0.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -167,18 +167,18 @@ nutrition:
     load: 0.346
     estimatedShare: 0
     ratios:
-      oligos: 0.113
+      oligos: 0.101
       fructose: 0.346
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.02
+      fructan_g: 0.017
       gos_g: 0.003
       excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.074
+      total_g: 0.072
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

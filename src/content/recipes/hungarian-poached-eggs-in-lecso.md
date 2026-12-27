@@ -116,8 +116,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 570
-    energyKj: 2386
+    energyKcal: 569
+    energyKj: 2382
     protein_g: 28.2
     fat_g: 27.7
     satFat_g: 5.3
@@ -132,7 +132,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 67
   nutriScore:
     grade: A
     points: 0
@@ -140,22 +140,22 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.023
+    method: fii v11
+    aromaticAdjustment: -0.024
   dietaryAge:
     rating: 4
     band: moderate
-    cmlPer100kcal: 0.133
+    cmlPer100kcal: 0.134
     coverage: 0.86
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 8
     band: high
-    nrf: 81.3
-    nr: 91.1
-    lim: 9.8
+    nrf: 81.4
+    nr: 91.3
+    lim: 9.9
     penalties:
       satFat: 4.7
       freeSugar: 1
@@ -195,31 +195,29 @@ nutrition:
     vitD: 11
   processing:
     minimallyProcessedPct: 62.5
-    ultraProcessedPct: 3.8
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.237
-    estimatedShare: 0.126
+    load: 10.062
+    estimatedShare: 0.116
     ratios:
-      oligos: 9.237
+      oligos: 10.062
       fructose: 1.793
       polyols: 0
       lactose: 0.098
     perServing:
-      fructan_g: 1.622
+      fructan_g: 1.787
       gos_g: 0.417
       excessFructose_g: 0.269
       lactose_g: 0.098
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.406
+      total_g: 2.571
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

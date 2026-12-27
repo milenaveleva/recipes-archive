@@ -150,38 +150,38 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 311
-    energyKj: 1302
+    energyKcal: 314
+    energyKj: 1312
     protein_g: 18.7
     fat_g: 13.1
     satFat_g: 2.6
-    carbs_g: 30.2
+    carbs_g: 30.8
     fiber_g: 2.5
     sugar_g: 3.3
     sodium_mg: 332
-    availableCarb_g: 27.7
+    availableCarb_g: 28.3
   glycemic:
     gi: 83
-    gl: 22
+    gl: 23
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 54
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.2
-    nr: 40.6
+    nrf: 29.9
+    nr: 40.3
     lim: 10.4
     penalties:
       satFat: 4.1
@@ -190,7 +190,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat panko breadcrumbs"
-        pct: 30
+        pct: 29
       - name: "vegetable oil"
         pct: 19
       - name: "egg yolks"
@@ -217,33 +217,32 @@ nutrition:
     calcium: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 67.6
-    ultraProcessedPct: 30.6
+    minimallyProcessedPct: 67.8
+    ultraProcessedPct: 29.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat panko breadcrumbs"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.059
-    estimatedShare: 0.064
+    load: 1.064
+    estimatedShare: 0.066
     ratios:
-      oligos: 1.059
+      oligos: 1.064
       fructose: 0.187
       polyols: 0
       lactose: 0.175
     perServing:
-      fructan_g: 0.237
+      fructan_g: 0.238
       gos_g: 0.068
       excessFructose_g: 0.028
       lactose_g: 0.175
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.509
+      total_g: 0.51
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

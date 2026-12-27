@@ -127,15 +127,15 @@ nutrition:
     carbs_g: 15.4
     fiber_g: 1.9
     sugar_g: 12.3
-    sodium_mg: 27
-    availableCarb_g: 13.5
+    sodium_mg: 30
+    availableCarb_g: 13.6
   glycemic:
     gi: 50
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -2
@@ -145,18 +145,18 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.005
   balance:
     score: 7
     band: moderate
-    nrf: 53.4
-    nr: 57
-    lim: 3.6
+    nrf: 53.3
+    nr: 57.1
+    lim: 3.8
     penalties:
       satFat: 0.2
       freeSugar: 1.6
-      sodium: 1.8
+      sodium: 2
     coverage: 1
     energySources:
       - name: "Medjool dates"
@@ -168,30 +168,30 @@ nutrition:
   micronutrients:
     copper: 15
   processing:
-    minimallyProcessedPct: 99.6
+    minimallyProcessedPct: 99.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.253
+    load: 1.419
     estimatedShare: 0.001
     ratios:
-      oligos: 1.253
+      oligos: 1.419
       fructose: 0.147
       polyols: 0.361
       lactose: 0
     perServing:
-      fructan_g: 0.238
+      fructan_g: 0.271
       gos_g: 0.013
       excessFructose_g: 0.022
       lactose_g: 0
       sorbitol_g: 0.072
       mannitol_g: 0
-      total_g: 0.345
+      total_g: 0.379
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -182,8 +182,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 307
-    energyKj: 1284
+    energyKcal: 306
+    energyKj: 1280
     protein_g: 5.1
     fat_g: 12.1
     satFat_g: 5.9
@@ -208,7 +208,7 @@ nutrition:
   inflammation:
     score: 0.5
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 2
     band: low
@@ -220,10 +220,10 @@ nutrition:
     band: poor
     nrf: -16.2
     nr: 18
-    lim: 34.2
+    lim: 34.3
     penalties:
       satFat: 9.7
-      freeSugar: 22.8
+      freeSugar: 22.9
       sodium: 1.7
     coverage: 1
     energySources:
@@ -242,8 +242,8 @@ nutrition:
     vitA: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 59.1
-    ultraProcessedPct: 40.9
+    minimallyProcessedPct: 58.9
+    ultraProcessedPct: 41.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

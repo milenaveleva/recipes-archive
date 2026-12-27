@@ -247,16 +247,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 410
-    energyKj: 1716
-    protein_g: 17.9
+    energyKcal: 411
+    energyKj: 1719
+    protein_g: 18.1
     fat_g: 22.5
     satFat_g: 2.4
-    carbs_g: 38.8
+    carbs_g: 38.9
     fiber_g: 9.6
-    sugar_g: 16.1
-    sodium_mg: 576
-    availableCarb_g: 27.7
+    sugar_g: 16.2
+    sodium_mg: 649
+    availableCarb_g: 27.8
   glycemic:
     gi: 42
     gl: 12
@@ -273,18 +273,18 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 6
     band: moderate
-    nrf: 37.7
-    nr: 50.1
-    lim: 12.4
+    nrf: 37.1
+    nr: 50.2
+    lim: 13.1
     penalties:
       satFat: 2.9
       freeSugar: 3.4
-      sodium: 6.1
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "walnuts"
@@ -298,7 +298,7 @@ nutrition:
   micronutrients:
     copper: 123
     vitK: 97
-    manganese: 90
+    manganese: 91
     niacin: 57
     riboflavin: 55
     folate: 53
@@ -308,14 +308,14 @@ nutrition:
     vitB6: 28
     phosphorus: 28
     selenium: 27
-    thiamin: 25
+    thiamin: 26
     zinc: 25
     potassium: 23
     iron: 22
     choline: 13
     calcium: 10
   processing:
-    minimallyProcessedPct: 95.1
+    minimallyProcessedPct: 94.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -327,18 +327,18 @@ nutrition:
     load: 7.485
     estimatedShare: 0.014
     ratios:
-      oligos: 6.537
+      oligos: 6.644
       fructose: 3.863
       polyols: 7.485
       lactose: 0
     perServing:
-      fructan_g: 1.133
+      fructan_g: 1.158
       gos_g: 0.471
       excessFructose_g: 0.58
       lactose_g: 0
       sorbitol_g: 0.128
       mannitol_g: 1.497
-      total_g: 3.809
+      total_g: 3.833
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

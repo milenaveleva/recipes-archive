@@ -122,8 +122,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 103
-    energyKj: 429
+    energyKcal: 102
+    energyKj: 426
     protein_g: 0.6
     fat_g: 2.2
     satFat_g: 0.3
@@ -138,7 +138,7 @@ nutrition:
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 40
   nutriScore:
     grade: C
     points: 9
@@ -148,30 +148,31 @@ nutrition:
   inflammation:
     score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
+    aromaticAdjustment: -0.001
   balance:
     score: 1
     band: poor
-    nrf: -15.3
-    nr: 27.3
-    lim: 42.6
+    nrf: -15.4
+    nr: 27.5
+    lim: 42.9
     penalties:
       satFat: 1.7
-      freeSugar: 32.2
+      freeSugar: 32.4
       sodium: 8.8
     coverage: 1
     energySources:
       - name: "low-FODMAP barbecue sauce"
         pct: 35
       - name: "light brown sugar"
-        pct: 29
+        pct: 30
       - name: "garlic-infused olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 64.8
-    ultraProcessedPct: 35.2
+    minimallyProcessedPct: 64.5
+    ultraProcessedPct: 35.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -184,18 +185,18 @@ nutrition:
     load: 1.425
     estimatedShare: 0.096
     ratios:
-      oligos: 0.481
+      oligos: 0.674
       fructose: 1.425
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.091
+      fructan_g: 0.129
       gos_g: 0.005
       excessFructose_g: 0.214
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.31
+      total_g: 0.348
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
@@ -213,6 +214,7 @@ nutrition:
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

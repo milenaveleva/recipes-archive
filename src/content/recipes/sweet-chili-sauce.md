@@ -90,7 +90,7 @@ nutrition:
   inflammation:
     score: 1.1
     band: pro-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
@@ -119,10 +119,10 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.001
+    load: 0.002
     estimatedShare: 0
     ratios:
-      oligos: 0.001
+      oligos: 0.002
       fructose: 0
       polyols: 0
       lactose: 0

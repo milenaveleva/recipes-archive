@@ -133,23 +133,23 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1486
-    protein_g: 15.7
-    fat_g: 23.1
+    energyKcal: 356
+    energyKj: 1490
+    protein_g: 15.8
+    fat_g: 23.2
     satFat_g: 9.4
-    carbs_g: 22.1
+    carbs_g: 22.2
     fiber_g: 2.1
-    sugar_g: 3
-    sodium_mg: 1115
-    availableCarb_g: 20
+    sugar_g: 3.1
+    sodium_mg: 1164
+    availableCarb_g: 20.1
   glycemic:
-    gi: 60
+    gi: 61
     gl: 11
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 73
   nutriScore:
     grade: C
     points: 5
@@ -157,24 +157,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v10
+    score: -0.2
+    band: neutral
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 4
     band: low
-    nrf: 10.9
-    nr: 38.1
-    lim: 27.2
+    nrf: 10.5
+    nr: 38.2
+    lim: 27.7
     penalties:
       satFat: 13.2
       freeSugar: 0.3
-      sodium: 13.6
+      sodium: 14.2
     coverage: 1
     energySources:
       - name: "Gruyère"
-        pct: 49
+        pct: 48
       - name: "slices whole-wheat baguette"
         pct: 19
       - name: "extra virgin olive oil"
@@ -195,35 +195,35 @@ nutrition:
     folate: 15
     copper: 15
     vitE: 12
+    magnesium: 11
     vitB6: 10
-    magnesium: 10
   processing:
-    minimallyProcessedPct: 28.5
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 28.4
+    ultraProcessedPct: 3.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.543
-    estimatedShare: 0.048
+    load: 7.611
+    estimatedShare: 0.036
     ratios:
-      oligos: 5.543
+      oligos: 7.611
       fructose: 0.91
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.098
+      fructan_g: 1.511
       gos_g: 0.073
       excessFructose_g: 0.136
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.308
+      total_g: 1.721
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

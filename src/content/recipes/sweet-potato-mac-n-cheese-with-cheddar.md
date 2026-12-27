@@ -111,7 +111,7 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 6
     band: moderate
@@ -159,12 +159,11 @@ nutrition:
     potassium: 12
   processing:
     minimallyProcessedPct: 70.3
-    ultraProcessedPct: 29.7
-    band: highly-processed
+    ultraProcessedPct: 14.5
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
-      - "cheddar"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8

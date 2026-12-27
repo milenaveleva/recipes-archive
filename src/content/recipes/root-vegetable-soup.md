@@ -106,23 +106,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1260
+    energyKcal: 302
+    energyKj: 1262
     protein_g: 5.9
     fat_g: 11.7
     satFat_g: 1.8
-    carbs_g: 47
+    carbs_g: 47.1
     fiber_g: 9.9
     sugar_g: 13.2
-    sodium_mg: 619
-    availableCarb_g: 37
+    sodium_mg: 654
+    availableCarb_g: 37.2
   glycemic:
     gi: 56
-    gl: 21
+    gl: 20
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: B
     points: 1
@@ -132,7 +132,7 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.002
   dietaryAge:
     rating: 2
@@ -143,13 +143,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.8
-    nr: 73.9
-    lim: 12.1
+    nrf: 61.3
+    nr: 73.8
+    lim: 12.6
     penalties:
       satFat: 2.9
-      freeSugar: 0.2
-      sodium: 8.9
+      freeSugar: 0.3
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
@@ -165,7 +165,7 @@ nutrition:
     vitA: 56
     vitC: 39
     vitB6: 33
-    copper: 32
+    copper: 33
     niacin: 30
     potassium: 29
     folate: 25
@@ -173,37 +173,37 @@ nutrition:
     thiamin: 19
     pantothenicAcid: 19
     magnesium: 18
-    riboflavin: 15
+    riboflavin: 16
     vitE: 14
     phosphorus: 14
     iron: 11
   processing:
-    minimallyProcessedPct: 93.7
-    ultraProcessedPct: 3
+    minimallyProcessedPct: 93.5
+    ultraProcessedPct: 3.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 1.837
-    estimatedShare: 0.826
+    load: 2.841
+    estimatedShare: 0.539
     ratios:
-      oligos: 1.837
+      oligos: 2.841
       fructose: 0.512
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.053
-      gos_g: 0.323
+      fructan_g: 0.254
+      gos_g: 0.324
       excessFructose_g: 0.077
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.453
+      total_g: 0.654
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

@@ -76,15 +76,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 274
-    energyKj: 1144
+    energyKj: 1147
     protein_g: 6.5
     fat_g: 12.8
     satFat_g: 6.4
-    carbs_g: 34.1
+    carbs_g: 34.2
     fiber_g: 1.9
     sugar_g: 11.3
     sodium_mg: 228
-    availableCarb_g: 32.1
+    availableCarb_g: 32.3
   glycemic:
     gi: 57
     gl: 18
@@ -94,14 +94,14 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: D
-    points: 11
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 2
     band: poor
@@ -126,8 +126,8 @@ nutrition:
     manganese: 12
     niacin: 10
   processing:
-    minimallyProcessedPct: 35.9
-    ultraProcessedPct: 64.1
+    minimallyProcessedPct: 36
+    ultraProcessedPct: 64
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

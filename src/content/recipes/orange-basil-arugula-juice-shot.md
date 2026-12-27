@@ -105,10 +105,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.039
+    method: fii v11
+    aromaticAdjustment: -0.04
   balance:
     score: 9
     band: high
@@ -120,6 +120,8 @@ nutrition:
       freeSugar: 26.7
       sodium: 1.1
     coverage: 0.71
+    underReported:
+      - vitE
     energySources:
       - name: "orange"
         pct: 65
@@ -150,18 +152,18 @@ nutrition:
     load: 2.481
     estimatedShare: 0
     ratios:
-      oligos: 1.371
+      oligos: 1.374
       fructose: 2.48
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.272
-      gos_g: 0.002
+      gos_g: 0.003
       excessFructose_g: 0.372
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.646
+      total_g: 0.647
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

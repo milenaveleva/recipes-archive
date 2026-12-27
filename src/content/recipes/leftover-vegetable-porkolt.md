@@ -110,8 +110,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 194
-    energyKj: 810
+    energyKcal: 193
+    energyKj: 809
     protein_g: 5.2
     fat_g: 11.4
     satFat_g: 1.2
@@ -126,7 +126,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 6
+    measuredGiPct: 0
   nutriScore:
     grade: A
     points: -1
@@ -134,20 +134,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.016
+    method: fii v11
+    aromaticAdjustment: -0.017
   balance:
     score: 8
     band: high
-    nrf: 100.2
-    nr: 111.2
+    nrf: 100.4
+    nr: 111.4
     lim: 11
     penalties:
       satFat: 3.2
       freeSugar: 0
-      sodium: 7.7
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -186,21 +186,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.665
-    estimatedShare: 0.006
+    load: 7.461
+    estimatedShare: 0.005
     ratios:
-      oligos: 6.665
+      oligos: 7.461
       fructose: 1.195
       polyols: 4.122
       lactose: 0
     perServing:
-      fructan_g: 1.229
+      fructan_g: 1.388
       gos_g: 0.104
       excessFructose_g: 0.179
       lactose_g: 0
       sorbitol_g: 0.053
       mannitol_g: 0.824
-      total_g: 2.389
+      total_g: 2.548
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

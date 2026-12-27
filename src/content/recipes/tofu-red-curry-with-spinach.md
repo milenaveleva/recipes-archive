@@ -169,22 +169,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 427
-    energyKj: 1785
+    energyKj: 1786
     protein_g: 28.3
     fat_g: 23.7
     satFat_g: 10.2
-    carbs_g: 28.4
+    carbs_g: 28.5
     fiber_g: 7.7
     sugar_g: 14.1
-    sodium_mg: 940
-    availableCarb_g: 20.7
+    sodium_mg: 959
+    availableCarb_g: 20.8
   glycemic:
     gi: 35
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 16
   nutriScore:
     grade: B
     points: 2
@@ -194,18 +194,18 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.042
+    method: fii v11
+    aromaticAdjustment: -0.043
   balance:
     score: 7
     band: moderate
-    nrf: 53.4
+    nrf: 53.2
     nr: 76.4
-    lim: 23
+    lim: 23.2
     penalties:
       satFat: 12
       freeSugar: 1.5
-      sodium: 9.6
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -217,10 +217,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 113
+    manganese: 114
     copper: 104
     vitK: 88
-    calcium: 77
+    calcium: 78
     niacin: 47
     iron: 47
     selenium: 46
@@ -248,21 +248,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.079
-    estimatedShare: 0.295
+    load: 10.517
+    estimatedShare: 0.279
     ratios:
-      oligos: 10.079
+      oligos: 10.517
       fructose: 4.27
       polyols: 0.358
       lactose: 0
     perServing:
-      fructan_g: 1.812
+      fructan_g: 1.9
       gos_g: 0.318
       excessFructose_g: 0.64
       lactose_g: 0
       sorbitol_g: 0.072
       mannitol_g: 0
-      total_g: 2.842
+      total_g: 2.93
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

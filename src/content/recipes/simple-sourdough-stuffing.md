@@ -125,14 +125,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 125
-    energyKj: 521
+    energyKj: 522
     protein_g: 3.7
     fat_g: 7.8
     satFat_g: 1.3
-    carbs_g: 10.8
+    carbs_g: 10.9
     fiber_g: 1.7
     sugar_g: 1.6
-    sodium_mg: 249
+    sodium_mg: 258
     availableCarb_g: 9.1
   glycemic:
     gi: 70
@@ -148,20 +148,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
-    method: fii v10
+    score: -0.2
+    band: neutral
+    method: fii v11
     aromaticAdjustment: -0.001
   balance:
     score: 5
     band: moderate
-    nrf: 19.3
-    nr: 34.9
-    lim: 15.6
+    nrf: 19.1
+    nr: 35
+    lim: 15.9
     penalties:
       satFat: 5.4
       freeSugar: 1.5
-      sodium: 8.7
+      sodium: 9
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -179,32 +179,32 @@ nutrition:
     niacin: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 54.3
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 54.2
+    ultraProcessedPct: 2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.509
-    estimatedShare: 0.564
+    load: 0.61
+    estimatedShare: 0.49
     ratios:
-      oligos: 0.509
+      oligos: 0.61
       fructose: 0.149
       polyols: 0.3
       lactose: 0.002
     perServing:
-      fructan_g: 0.115
+      fructan_g: 0.135
       gos_g: 0.017
       excessFructose_g: 0.022
       lactose_g: 0.002
       sorbitol_g: 0
       mannitol_g: 0.06
-      total_g: 0.216
+      total_g: 0.236
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

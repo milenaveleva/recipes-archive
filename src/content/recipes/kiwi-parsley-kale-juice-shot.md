@@ -110,8 +110,8 @@ nutrition:
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 10
     band: excellent
@@ -123,6 +123,8 @@ nutrition:
       freeSugar: 26.4
       sodium: 2.6
     coverage: 0
+    underReported:
+      - vitE
     energySources:
       - name: "kiwi"
         pct: 65

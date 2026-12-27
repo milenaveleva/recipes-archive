@@ -130,8 +130,8 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   dietaryAge:
     rating: 4
     band: moderate
@@ -187,15 +187,15 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.52
+    load: 5.522
     estimatedShare: 0.424
     ratios:
-      oligos: 5.52
+      oligos: 5.522
       fructose: 0.484
       polyols: 0.005
       lactose: 0.028
     perServing:
-      fructan_g: 1.259
+      fructan_g: 1.26
       gos_g: 0.039
       excessFructose_g: 0.073
       lactose_g: 0.028

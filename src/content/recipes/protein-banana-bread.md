@@ -152,7 +152,7 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -195,24 +195,24 @@ nutrition:
       - "pea protein powder"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.479
-    estimatedShare: 0.525
+    load: 2.654
+    estimatedShare: 0.507
     ratios:
-      oligos: 2.479
+      oligos: 2.654
       fructose: 0.017
       polyols: 0.394
       lactose: 0.291
     perServing:
-      fructan_g: 0.406
+      fructan_g: 0.441
       gos_g: 0.186
       excessFructose_g: 0.003
       lactose_g: 0.291
       sorbitol_g: 0.079
       mannitol_g: 0
-      total_g: 0.964
+      total_g: 0.999
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

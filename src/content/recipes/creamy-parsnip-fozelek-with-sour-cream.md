@@ -110,8 +110,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 224
-    energyKj: 939
+    energyKcal: 223
+    energyKj: 932
     protein_g: 6.9
     fat_g: 7.3
     satFat_g: 1.2
@@ -126,7 +126,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: 0
@@ -136,22 +136,22 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.022
   balance:
     score: 7
     band: moderate
-    nrf: 50.7
-    nr: 67.3
-    lim: 16.5
+    nrf: 51.1
+    nr: 67.8
+    lim: 16.6
     penalties:
       satFat: 2.6
       freeSugar: 0.3
-      sodium: 13.6
+      sodium: 13.7
     coverage: 0.97
     energySources:
       - name: "parsnips"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
         pct: 20
       - name: "whole-wheat flour"
@@ -176,31 +176,29 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 87.7
-    ultraProcessedPct: 9.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "plant-based sour cream"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.987
-    estimatedShare: 0.314
+    load: 9.76
+    estimatedShare: 0.267
     ratios:
-      oligos: 7.987
+      oligos: 9.76
       fructose: 0.055
       polyols: 0.002
       lactose: 0.09
     perServing:
-      fructan_g: 0.91
+      fructan_g: 1.267
       gos_g: 0.808
       excessFructose_g: 0.008
       lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.817
+      total_g: 2.174
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

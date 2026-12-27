@@ -84,14 +84,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 148
-    energyKj: 618
+    energyKj: 620
     protein_g: 6.1
     fat_g: 6.9
     satFat_g: 0.9
     carbs_g: 17.1
     fiber_g: 3.5
     sugar_g: 4.8
-    sodium_mg: 308
+    sodium_mg: 331
     availableCarb_g: 13.6
   glycemic:
     gi: 41
@@ -99,27 +99,27 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 75
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
-    nrf: 20.5
-    nr: 36.3
-    lim: 15.8
+    nrf: 20
+    nr: 36.5
+    lim: 16.4
     penalties:
       satFat: 3.1
       freeSugar: 3.6
-      sodium: 9.1
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "tahini"
@@ -131,39 +131,39 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 41
+    manganese: 42
     copper: 31
     thiamin: 16
     folate: 14
     niacin: 13
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 93.9
-    ultraProcessedPct: 4.7
+    minimallyProcessedPct: 93.6
+    ultraProcessedPct: 4.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.83
-    estimatedShare: 0.293
+    load: 1.897
+    estimatedShare: 0.277
     ratios:
-      oligos: 1.83
+      oligos: 1.897
       fructose: 1.548
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.162
+      fructan_g: 0.183
       gos_g: 0.357
       excessFructose_g: 0.232
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.751
+      total_g: 0.772
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

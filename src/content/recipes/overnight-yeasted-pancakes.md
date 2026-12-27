@@ -148,7 +148,7 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 5
     band: moderate
@@ -187,32 +187,31 @@ nutrition:
     choline: 10
   processing:
     minimallyProcessedPct: 74.6
-    ultraProcessedPct: 13.7
+    ultraProcessedPct: 11.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plum jam"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.004
+    load: 4.219
     estimatedShare: 0
     ratios:
-      oligos: 4.004
+      oligos: 4.219
       fructose: 1.837
       polyols: 0.017
       lactose: 0.795
     perServing:
-      fructan_g: 0.855
+      fructan_g: 0.92
       gos_g: 0.346
       excessFructose_g: 0.276
       lactose_g: 0.795
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 2.275
+      total_g: 2.339
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -109,7 +109,7 @@ nutrition:
   inflammation:
     score: -1.4
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 10
     band: excellent
@@ -121,6 +121,8 @@ nutrition:
       freeSugar: 21.8
       sodium: 1.2
     coverage: 0.27
+    underReported:
+      - vitE
     energySources:
       - name: "yellow squash"
         pct: 30

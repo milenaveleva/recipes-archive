@@ -156,8 +156,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 533
-    energyKj: 2229
+    energyKcal: 531
+    energyKj: 2224
     protein_g: 21.7
     fat_g: 15.9
     satFat_g: 2.5
@@ -182,12 +182,12 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
-    nr: 46.2
+    nrf: 40.5
+    nr: 46.3
     lim: 5.9
     penalties:
       satFat: 2.4
@@ -196,7 +196,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 32
+        pct: 33
       - name: "floury potatoes"
         pct: 32
       - name: "rapeseed or sunflower oil"
@@ -231,24 +231,24 @@ nutrition:
       - "pickled gherkins"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.405
-    estimatedShare: 0.016
+    load: 5.159
+    estimatedShare: 0.014
     ratios:
-      oligos: 4.405
+      oligos: 5.159
       fructose: 0
-      polyols: 0
+      polyols: 0.012
       lactose: 1.5
     perServing:
-      fructan_g: 0.338
+      fructan_g: 0.535
       gos_g: 0.801
       excessFructose_g: 0
       lactose_g: 1.5
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 2.639
+      mannitol_g: 0.002
+      total_g: 2.838
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

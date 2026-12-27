@@ -142,9 +142,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.012
   dietaryAge:
     rating: 1
@@ -195,18 +195,18 @@ nutrition:
     load: 0.937
     estimatedShare: 0
     ratios:
-      oligos: 0.242
+      oligos: 0.271
       fructose: 0.91
       polyols: 0.119
       lactose: 0
     perServing:
-      fructan_g: 0.032
+      fructan_g: 0.038
       gos_g: 0.037
       excessFructose_g: 0.137
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0.024
-      total_g: 0.235
+      total_g: 0.241
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

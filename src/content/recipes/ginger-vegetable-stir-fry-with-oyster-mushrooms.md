@@ -142,23 +142,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 329
-    energyKj: 1375
-    protein_g: 7.8
+    energyKcal: 331
+    energyKj: 1383
+    protein_g: 8.1
     fat_g: 25.3
     satFat_g: 2.8
-    carbs_g: 20.2
+    carbs_g: 20.4
     fiber_g: 5.8
     sugar_g: 9.6
-    sodium_mg: 711
-    availableCarb_g: 14.4
+    sodium_mg: 830
+    availableCarb_g: 14.5
   glycemic:
     gi: 32
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 23
+    measuredGiPct: 22
   nutriScore:
     grade: A
     points: -2
@@ -168,18 +168,18 @@ nutrition:
   inflammation:
     score: -1.2
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 7
     band: moderate
-    nrf: 65.7
-    nr: 79.3
-    lim: 13.7
+    nrf: 64.3
+    nr: 79.4
+    lim: 15.1
     penalties:
       satFat: 4.2
       freeSugar: 0
-      sodium: 9.4
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "canola oil"
@@ -193,23 +193,23 @@ nutrition:
   micronutrients:
     vitC: 101
     vitK: 58
-    copper: 46
+    copper: 47
     vitA: 43
-    niacin: 35
-    riboflavin: 34
-    manganese: 32
+    niacin: 36
+    riboflavin: 35
+    manganese: 34
     vitB6: 30
-    pantothenicAcid: 26
+    pantothenicAcid: 27
     vitE: 25
     folate: 22
+    potassium: 19
     thiamin: 18
     magnesium: 18
-    potassium: 18
-    phosphorus: 16
+    phosphorus: 17
     iron: 14
     zinc: 13
   processing:
-    minimallyProcessedPct: 96.7
+    minimallyProcessedPct: 96.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -221,18 +221,18 @@ nutrition:
     load: 2.336
     estimatedShare: 0.001
     ratios:
-      oligos: 0.936
+      oligos: 1.146
       fructose: 2.043
       polyols: 0.5
       lactose: 0
     perServing:
-      fructan_g: 0.189
+      fructan_g: 0.236
       gos_g: 0.034
       excessFructose_g: 0.306
       lactose_g: 0
       sorbitol_g: 0.058
       mannitol_g: 0.1
-      total_g: 0.687
+      total_g: 0.734
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

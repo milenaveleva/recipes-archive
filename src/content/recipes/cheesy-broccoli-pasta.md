@@ -122,8 +122,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 640
-    energyKj: 2677
+    energyKcal: 639
+    energyKj: 2673
     protein_g: 25.2
     fat_g: 30.3
     satFat_g: 9.6
@@ -146,21 +146,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.029
+    method: fii v11
+    aromaticAdjustment: -0.03
   dietaryAge:
     rating: 3
     band: low
-    cmlPer100kcal: 0.106
+    cmlPer100kcal: 0.107
     coverage: 0.53
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
     nrf: 35.5
-    nr: 48.7
+    nr: 48.8
     lim: 13.3
     penalties:
       satFat: 7.5
@@ -198,32 +198,31 @@ nutrition:
     potassium: 17
   processing:
     minimallyProcessedPct: 55.5
-    ultraProcessedPct: 41.9
-    band: highly-processed
+    ultraProcessedPct: 18.3
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
-      - "cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.064
-    estimatedShare: 0.349
+    load: 13.587
+    estimatedShare: 0.342
     ratios:
-      oligos: 13.064
+      oligos: 13.587
       fructose: 1.338
       polyols: 0.822
       lactose: 0.203
     perServing:
-      fructan_g: 2.189
+      fructan_g: 2.293
       gos_g: 1.128
       excessFructose_g: 0.201
       lactose_g: 0.203
       sorbitol_g: 0.164
       mannitol_g: 0.001
-      total_g: 3.885
+      total_g: 3.99
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

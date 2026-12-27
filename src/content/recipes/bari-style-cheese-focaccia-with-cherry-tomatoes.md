@@ -123,8 +123,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 635
-    energyKj: 2655
+    energyKcal: 634
+    energyKj: 2654
     protein_g: 25.8
     fat_g: 24.1
     satFat_g: 9.3
@@ -139,7 +139,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 95
   nutriScore:
     grade: B
     points: 2
@@ -149,8 +149,8 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.005
+    method: fii v11
+    aromaticAdjustment: -0.006
   balance:
     score: 5
     band: moderate
@@ -158,7 +158,7 @@ nutrition:
     nr: 38.4
     lim: 10.6
     penalties:
-      satFat: 7.3
+      satFat: 7.4
       freeSugar: 0.2
       sodium: 3
     coverage: 1
@@ -202,21 +202,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.326
+    load: 4.609
     estimatedShare: 0
     ratios:
-      oligos: 4.326
+      oligos: 4.609
       fructose: 1.329
       polyols: 0.014
       lactose: 0.133
     perServing:
-      fructan_g: 1.065
+      fructan_g: 1.149
       gos_g: 0.233
       excessFructose_g: 0.199
       lactose_g: 0.133
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 1.633
+      total_g: 1.717
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

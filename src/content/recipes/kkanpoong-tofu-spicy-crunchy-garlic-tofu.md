@@ -165,15 +165,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 738
-    energyKj: 3086
-    protein_g: 26
+    energyKj: 3089
+    protein_g: 26.1
     fat_g: 52.5
     satFat_g: 5.6
     carbs_g: 42
     fiber_g: 5.7
     sugar_g: 23.2
-    sodium_mg: 263
-    availableCarb_g: 36.3
+    sodium_mg: 306
+    availableCarb_g: 36.4
   glycemic:
     gi: 68
     gl: 23
@@ -182,26 +182,26 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 51
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   balance:
     score: 5
     band: moderate
-    nrf: 27.1
-    nr: 37.4
-    lim: 10.4
+    nrf: 26.9
+    nr: 37.5
+    lim: 10.6
     penalties:
       satFat: 3.8
       freeSugar: 5
-      sodium: 1.6
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "rapeseed oil"
@@ -225,9 +225,9 @@ nutrition:
     vitC: 30
     zinc: 29
     magnesium: 28
+    phosphorus: 28
     vitB6: 27
-    phosphorus: 27
-    riboflavin: 17
+    riboflavin: 18
     thiamin: 16
     choline: 16
     potassium: 13
@@ -243,21 +243,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.679
-    estimatedShare: 0.117
+    load: 14.22
+    estimatedShare: 0.113
     ratios:
-      oligos: 13.679
+      oligos: 14.22
       fructose: 7.476
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 2.433
+      fructan_g: 2.543
       gos_g: 0.418
       excessFructose_g: 1.121
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.973
+      total_g: 4.083
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

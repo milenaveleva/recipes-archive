@@ -145,8 +145,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1497
+    energyKcal: 357
+    energyKj: 1494
     protein_g: 19
     fat_g: 19
     satFat_g: 3.7
@@ -161,7 +161,7 @@ nutrition:
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: 0
@@ -171,7 +171,7 @@ nutrition:
   inflammation:
     score: -1.4
     band: anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 3
     band: low
@@ -182,7 +182,7 @@ nutrition:
     score: 7
     band: moderate
     nrf: 55
-    nr: 68.8
+    nr: 68.9
     lim: 13.9
     penalties:
       satFat: 5.2
@@ -193,7 +193,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 25
       - name: "potatoes"
-        pct: 24
+        pct: 23
       - name: "eggs"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -233,7 +233,7 @@ nutrition:
     load: 1.724
     estimatedShare: 0
     ratios:
-      oligos: 0.041
+      oligos: 0.044
       fructose: 1.2
       polyols: 0.524
       lactose: 0.08
@@ -244,7 +244,7 @@ nutrition:
       lactose_g: 0.08
       sorbitol_g: 0.105
       mannitol_g: 0.067
-      total_g: 0.44
+      total_g: 0.441
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

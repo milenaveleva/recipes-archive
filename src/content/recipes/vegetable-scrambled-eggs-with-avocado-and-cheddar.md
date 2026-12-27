@@ -142,7 +142,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 20
+    measuredGiPct: 0
   nutriScore:
     grade: B
     points: 1
@@ -152,7 +152,7 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   dietaryAge:
     rating: 7
@@ -205,31 +205,29 @@ nutrition:
     vitD: 10
   processing:
     minimallyProcessedPct: 79.3
-    ultraProcessedPct: 20.7
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "cheddar cheese"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.856
+    load: 2.032
     estimatedShare: 0
     ratios:
-      oligos: 1.752
+      oligos: 2.032
       fructose: 0.427
       polyols: 1.856
       lactose: 0.024
     perServing:
-      fructan_g: 0.317
+      fructan_g: 0.373
       gos_g: 0.034
       excessFructose_g: 0.064
       lactose_g: 0.024
       sorbitol_g: 0.023
       mannitol_g: 0.371
-      total_g: 0.833
+      total_g: 0.889
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -105,7 +105,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 399
-    energyKj: 1671
+    energyKj: 1668
     protein_g: 16.1
     fat_g: 9.9
     satFat_g: 1.4
@@ -130,8 +130,8 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   dietaryAge:
     rating: 4
     band: moderate
@@ -141,8 +141,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.3
-    nr: 51.6
+    nrf: 49.4
+    nr: 51.7
     lim: 2.3
     penalties:
       satFat: 1.8
@@ -190,18 +190,18 @@ nutrition:
     load: 16.203
     estimatedShare: 0
     ratios:
-      oligos: 7.85
+      oligos: 8.423
       fructose: 1.081
       polyols: 16.203
       lactose: 0
     perServing:
-      fructan_g: 1.672
+      fructan_g: 1.786
       gos_g: 0.098
       excessFructose_g: 0.162
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 3.241
-      total_g: 5.172
+      total_g: 5.287
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

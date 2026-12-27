@@ -113,9 +113,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
@@ -171,7 +171,7 @@ nutrition:
     load: 20.408
     estimatedShare: 0
     ratios:
-      oligos: 1.563
+      oligos: 1.564
       fructose: 19.046
       polyols: 1.362
       lactose: 0.006

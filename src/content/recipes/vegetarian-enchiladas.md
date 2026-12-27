@@ -120,7 +120,7 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 78
   nutriScore:
     grade: B
     points: 1
@@ -128,9 +128,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 7
     band: moderate
@@ -174,33 +174,32 @@ nutrition:
     choline: 17
   processing:
     minimallyProcessedPct: 42.1
-    ultraProcessedPct: 46.4
+    ultraProcessedPct: 38
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat tortillas"
-      - "cheddar cheese"
       - "enchilada sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.441
-    estimatedShare: 0.05
+    load: 10.42
+    estimatedShare: 0.047
     ratios:
-      oligos: 9.441
+      oligos: 10.42
       fructose: 5.107
       polyols: 0
       lactose: 1.493
     perServing:
-      fructan_g: 1.699
+      fructan_g: 1.895
       gos_g: 0.596
       excessFructose_g: 0.766
       lactose_g: 1.493
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.554
+      total_g: 4.75
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

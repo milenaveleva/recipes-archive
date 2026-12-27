@@ -71,14 +71,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 251
-    energyKj: 1049
-    protein_g: 15.5
+    energyKj: 1050
+    protein_g: 15.6
     fat_g: 5.4
     satFat_g: 1.8
     carbs_g: 36.5
     fiber_g: 3
     sugar_g: 0.5
-    sodium_mg: 340
+    sodium_mg: 362
     availableCarb_g: 33.5
   glycemic:
     gi: 68
@@ -96,23 +96,23 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   dietaryAge:
     rating: 2
     band: low
-    cmlPer100kcal: 0.086
+    cmlPer100kcal: 0.088
     coverage: 0.61
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 47.6
-    nr: 57
-    lim: 9.4
+    nrf: 47.3
+    nr: 57.1
+    lim: 9.8
     penalties:
       satFat: 3.5
       freeSugar: 0
-      sodium: 5.9
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
@@ -135,7 +135,7 @@ nutrition:
     riboflavin: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 96.8
+    minimallyProcessedPct: 96.6
     ultraProcessedPct: 2.4
     band: minimally-processed
     containsUltraProcessed: true
@@ -147,21 +147,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.143
-    estimatedShare: 0.078
+    load: 0.152
+    estimatedShare: 0.073
     ratios:
-      oligos: 0.143
+      oligos: 0.152
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.011
+      fructan_g: 0.014
       gos_g: 0.031
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.041
+      total_g: 0.044
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

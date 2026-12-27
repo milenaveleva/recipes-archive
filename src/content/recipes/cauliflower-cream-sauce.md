@@ -158,7 +158,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 103
-    energyKj: 433
+    energyKj: 432
     protein_g: 6.8
     fat_g: 1.5
     satFat_g: 0.2
@@ -181,20 +181,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.025
+    method: fii v11
+    aromaticAdjustment: -0.026
   balance:
     score: 9
     band: high
-    nrf: 125
-    nr: 145.2
+    nrf: 125.1
+    nr: 145.3
     lim: 20.2
     penalties:
       satFat: 1.1
       freeSugar: 0.5
-      sodium: 18.5
+      sodium: 18.6
     coverage: 1
     energySources:
       - name: "cauliflower florets"
@@ -233,18 +233,18 @@ nutrition:
     load: 14.085
     estimatedShare: 0
     ratios:
-      oligos: 5.12
+      oligos: 12.974
       fructose: 0.753
       polyols: 14.085
       lactose: 0
     perServing:
-      fructan_g: 1.004
+      fructan_g: 2.575
       gos_g: 0.028
       excessFructose_g: 0.113
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 2.817
-      total_g: 3.963
+      total_g: 5.533
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -147,7 +147,7 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 71
   nutriScore:
     grade: C
     points: 5
@@ -155,9 +155,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
@@ -198,11 +198,10 @@ nutrition:
     vitB12: 10
   processing:
     minimallyProcessedPct: 81.6
-    ultraProcessedPct: 18.4
+    ultraProcessedPct: 16.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "plant-based sour cream"
       - "sheets whole-wheat filo pastry"
     method: NOVA (energy-weighted)
   fodmap:
@@ -212,18 +211,18 @@ nutrition:
     load: 13.125
     estimatedShare: 0
     ratios:
-      oligos: 1.835
+      oligos: 1.686
       fructose: 8.791
       polyols: 4.333
       lactose: 2.545
     perServing:
-      fructan_g: 0.37
+      fructan_g: 0.34
       gos_g: 0.15
       excessFructose_g: 1.319
       lactose_g: 2.545
       sorbitol_g: 0.867
       mannitol_g: 0
-      total_g: 5.251
+      total_g: 5.221
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

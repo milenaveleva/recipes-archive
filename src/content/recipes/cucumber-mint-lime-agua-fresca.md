@@ -92,7 +92,7 @@ nutrition:
   inflammation:
     score: 0.3
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 4
     band: low
@@ -104,6 +104,8 @@ nutrition:
       freeSugar: 36.2
       sodium: 1.1
     coverage: 0.82
+    underReported:
+      - vitE
     energySources:
       - name: "simple syrup"
         pct: 61
@@ -130,7 +132,7 @@ nutrition:
     ratios:
       oligos: 0.049
       fructose: 0.432
-      polyols: 0
+      polyols: 0.01
       lactose: 0
     perServing:
       fructan_g: 0.01
@@ -138,8 +140,8 @@ nutrition:
       excessFructose_g: 0.065
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 0.075
+      mannitol_g: 0.002
+      total_g: 0.077
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

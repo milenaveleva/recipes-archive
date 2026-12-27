@@ -148,23 +148,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 690
-    energyKj: 2888
-    protein_g: 35.6
+    energyKcal: 692
+    energyKj: 2894
+    protein_g: 35.8
     fat_g: 26.6
     satFat_g: 7.8
-    carbs_g: 80.9
+    carbs_g: 81.1
     fiber_g: 7.2
-    sugar_g: 13
-    sodium_mg: 1038
-    availableCarb_g: 73
+    sugar_g: 13.1
+    sodium_mg: 1127
+    availableCarb_g: 73.1
   glycemic:
     gi: 66
     gl: 47
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 2
@@ -174,8 +174,8 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.022
+    method: fii v11
+    aromaticAdjustment: -0.023
   dietaryAge:
     rating: 3
     band: low
@@ -183,15 +183,15 @@ nutrition:
     coverage: 0.67
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 49
-    nr: 62.8
-    lim: 13.8
+    nrf: 48.5
+    nr: 62.9
+    lim: 14.4
     penalties:
-      satFat: 5.7
+      satFat: 5.6
       freeSugar: 1.6
-      sodium: 6.5
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -203,7 +203,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 137
+    manganese: 138
     vitC: 112
     niacin: 79
     vitE: 70
@@ -213,20 +213,20 @@ nutrition:
     magnesium: 49
     vitB6: 48
     thiamin: 39
+    riboflavin: 38
     iron: 38
-    riboflavin: 37
     phosphorus: 36
     pantothenicAcid: 34
     choline: 29
-    zinc: 28
+    zinc: 29
     potassium: 24
     vitA: 23
     folate: 22
     calcium: 20
     vitB12: 17
   processing:
-    minimallyProcessedPct: 92
-    ultraProcessedPct: 6.9
+    minimallyProcessedPct: 91.8
+    ultraProcessedPct: 6.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -237,21 +237,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.248
-    estimatedShare: 0.05
+    load: 12.384
+    estimatedShare: 0.045
     ratios:
-      oligos: 11.248
+      oligos: 12.384
       fructose: 0.597
       polyols: 0.169
       lactose: 0
     perServing:
-      fructan_g: 2.026
+      fructan_g: 2.256
       gos_g: 0.271
       excessFructose_g: 0.089
       lactose_g: 0
       sorbitol_g: 0.034
       mannitol_g: 0
-      total_g: 2.42
+      total_g: 2.651
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

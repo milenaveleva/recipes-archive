@@ -172,19 +172,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 678
-    energyKj: 2838
-    protein_g: 36.2
-    fat_g: 24.5
+    energyKcal: 681
+    energyKj: 2847
+    protein_g: 36.5
+    fat_g: 24.6
     satFat_g: 4.1
-    carbs_g: 82.9
+    carbs_g: 83.1
     fiber_g: 10.2
     sugar_g: 9.9
-    sodium_mg: 1258
-    availableCarb_g: 72.7
+    sodium_mg: 1388
+    availableCarb_g: 72.9
   glycemic:
     gi: 61
-    gl: 44
+    gl: 43
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -196,26 +196,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   dietaryAge:
     rating: 3
     band: low
-    cmlPer100kcal: 0.123
-    coverage: 0.63
+    cmlPer100kcal: 0.127
+    coverage: 0.64
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 6
     band: moderate
-    nrf: 46.8
-    nr: 58
-    lim: 11.2
+    nrf: 46.1
+    nr: 58.1
+    lim: 12
     penalties:
       satFat: 3
       freeSugar: 0.1
-      sodium: 8.1
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "brown rice noodles"
@@ -227,50 +227,50 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 195
+    manganese: 197
     copper: 97
     niacin: 94
     calcium: 69
     selenium: 66
-    magnesium: 56
+    magnesium: 57
     thiamin: 55
     vitA: 51
     phosphorus: 50
     vitB6: 47
-    zinc: 43
+    zinc: 44
     vitC: 38
-    riboflavin: 33
+    riboflavin: 34
     folate: 33
     vitK: 32
-    iron: 31
-    pantothenicAcid: 30
+    iron: 32
+    pantothenicAcid: 31
     potassium: 22
     vitE: 17
   processing:
-    minimallyProcessedPct: 67.7
+    minimallyProcessedPct: 67.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.485
-    estimatedShare: 0.305
+    load: 2.825
+    estimatedShare: 0.271
     ratios:
-      oligos: 2.485
+      oligos: 2.825
       fructose: 0.323
-      polyols: 0.161
+      polyols: 0.162
       lactose: 0
     perServing:
-      fructan_g: 0.209
+      fructan_g: 0.297
       gos_g: 0.517
       excessFructose_g: 0.049
       lactose_g: 0
       sorbitol_g: 0.032
       mannitol_g: 0
-      total_g: 0.807
+      total_g: 0.896
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

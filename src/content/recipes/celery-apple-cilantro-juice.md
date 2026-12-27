@@ -80,8 +80,8 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 6
     band: moderate
@@ -93,6 +93,8 @@ nutrition:
       freeSugar: 37.4
       sodium: 7.1
     coverage: 0
+    underReported:
+      - vitE
     energySources:
       - name: "apples"
         pct: 73

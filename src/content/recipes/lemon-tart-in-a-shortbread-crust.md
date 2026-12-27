@@ -82,8 +82,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1038
+    energyKcal: 247
+    energyKj: 1035
     protein_g: 3.6
     fat_g: 12.5
     satFat_g: 2.5
@@ -106,17 +106,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
     nrf: -7.3
     nr: 16.9
-    lim: 24.1
+    lim: 24.2
     penalties:
-      satFat: 4.9
+      satFat: 5
       freeSugar: 18.5
       sodium: 0.7
     coverage: 1
@@ -134,8 +134,8 @@ nutrition:
     riboflavin: 11
     vitB12: 11
   processing:
-    minimallyProcessedPct: 70.9
-    ultraProcessedPct: 29.1
+    minimallyProcessedPct: 70.8
+    ultraProcessedPct: 29.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

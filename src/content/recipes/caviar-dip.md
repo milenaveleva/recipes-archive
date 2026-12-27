@@ -85,9 +85,9 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 92
-    energyKj: 387
-    protein_g: 4.6
+    energyKcal: 93
+    energyKj: 388
+    protein_g: 4.7
     fat_g: 7.6
     satFat_g: 3.9
     carbs_g: 1.3
@@ -104,14 +104,14 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: D
-    points: 17
+    points: 16
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.001
   dietaryAge:
     rating: 4
@@ -122,11 +122,11 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.6
-    nr: 37.4
-    lim: 27.8
+    nrf: 11
+    nr: 38.7
+    lim: 27.7
     penalties:
-      satFat: 21.3
+      satFat: 21.2
       freeSugar: 0
       sodium: 6.4
     coverage: 1
@@ -139,14 +139,15 @@ nutrition:
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
+  micronutrients:
+    vitA: 10
   processing:
-    minimallyProcessedPct: 0.5
-    ultraProcessedPct: 75.1
+    minimallyProcessedPct: 0.7
+    ultraProcessedPct: 70.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "lactose-free cream cheese"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1

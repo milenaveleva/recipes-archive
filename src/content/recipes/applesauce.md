@@ -72,8 +72,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 108
-    energyKj: 452
+    energyKcal: 106
+    energyKj: 445
     protein_g: 0.6
     fat_g: 0.4
     satFat_g: 0.1
@@ -98,12 +98,12 @@ nutrition:
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
-    nrf: 39.9
-    nr: 40.4
+    nrf: 40.6
+    nr: 41.1
     lim: 0.5
     penalties:
       satFat: 0.3
@@ -112,7 +112,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "apples"
-        pct: 97
+        pct: 98
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

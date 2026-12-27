@@ -101,7 +101,7 @@ nutrition:
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -131,31 +131,29 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 90
-    ultraProcessedPct: 10
-    band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "grated Trappist cheese"
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.964
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.037
     estimatedShare: 0
     ratios:
-      oligos: 0.964
+      oligos: 1.037
       fructose: 0.413
       polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 0.233
+      fructan_g: 0.254
       gos_g: 0.047
       excessFructose_g: 0.062
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.344
+      total_g: 0.364
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

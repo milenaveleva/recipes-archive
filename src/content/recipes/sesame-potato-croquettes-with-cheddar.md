@@ -74,8 +74,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 723
+    energyKcal: 172
+    energyKj: 722
     protein_g: 8
     fat_g: 7.7
     satFat_g: 2.8
@@ -100,13 +100,13 @@ nutrition:
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
     nrf: 36
-    nr: 49.5
-    lim: 13.5
+    nr: 49.6
+    lim: 13.6
     penalties:
       satFat: 8.2
       freeSugar: 0.9
@@ -134,14 +134,12 @@ nutrition:
     thiamin: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 39.3
-    ultraProcessedPct: 60.7
+    minimallyProcessedPct: 39.1
+    ultraProcessedPct: 25.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat breadcrumbs"
-      - "cheddar cheese"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4

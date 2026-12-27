@@ -160,23 +160,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 564
-    energyKj: 2361
-    protein_g: 26.2
-    fat_g: 15.4
+    energyKcal: 566
+    energyKj: 2368
+    protein_g: 26.4
+    fat_g: 15.5
     satFat_g: 2.2
-    carbs_g: 82.7
-    fiber_g: 5.1
+    carbs_g: 82.8
+    fiber_g: 5.2
     sugar_g: 16
-    sodium_mg: 522
-    availableCarb_g: 77.5
+    sodium_mg: 611
+    availableCarb_g: 77.7
   glycemic:
     gi: 57
     gl: 44
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: B
     points: 1
@@ -186,7 +186,7 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.016
   dietaryAge:
     rating: 6
@@ -197,13 +197,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26
-    nr: 36.6
-    lim: 10.6
+    nrf: 25.5
+    nr: 36.7
+    lim: 11.3
     penalties:
       satFat: 2
       freeSugar: 4.6
-      sodium: 4
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"
@@ -215,9 +215,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 64
+    manganese: 65
     calcium: 56
-    copper: 49
+    copper: 50
     vitK: 41
     thiamin: 41
     niacin: 36
@@ -233,7 +233,7 @@ nutrition:
     pantothenicAcid: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 71.2
+    minimallyProcessedPct: 71.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -242,21 +242,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.638
+    load: 5.639
     estimatedShare: 0
     ratios:
-      oligos: 4.9
+      oligos: 5.09
       fructose: 5.567
       polyols: 0.071
       lactose: 0
     perServing:
-      fructan_g: 0.775
+      fructan_g: 0.816
       gos_g: 0.281
       excessFructose_g: 0.835
       lactose_g: 0
       sorbitol_g: 0.014
       mannitol_g: 0
-      total_g: 1.905
+      total_g: 1.947
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

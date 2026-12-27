@@ -111,7 +111,7 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
     aromaticAdjustment: -0.002
   balance:
     score: 6
@@ -155,32 +155,31 @@ nutrition:
     vitA: 11
   processing:
     minimallyProcessedPct: 68.3
-    ultraProcessedPct: 31.1
-    band: highly-processed
+    ultraProcessedPct: 14.9
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "grated cheese"
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.625
-    estimatedShare: 0.195
+    load: 2.92
+    estimatedShare: 0.176
     ratios:
-      oligos: 2.625
+      oligos: 2.92
       fructose: 0
       polyols: 0
       lactose: 0.018
     perServing:
-      fructan_g: 0.446
+      fructan_g: 0.505
       gos_g: 0.127
       excessFructose_g: 0
       lactose_g: 0.018
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.591
+      total_g: 0.65
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

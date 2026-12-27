@@ -126,66 +126,66 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 593
-    energyKj: 2479
-    protein_g: 20
-    fat_g: 28.2
+    energyKcal: 605
+    energyKj: 2532
+    protein_g: 20.4
+    fat_g: 28.3
     satFat_g: 3.5
-    carbs_g: 67.7
+    carbs_g: 70.4
     fiber_g: 7.4
     sugar_g: 7.3
-    sodium_mg: 1209
-    availableCarb_g: 60.2
+    sodium_mg: 1339
+    availableCarb_g: 62.9
   glycemic:
     gi: 54
-    gl: 32
+    gl: 33
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 7
+    measuredGiPct: 6
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.024
+    method: fii v11
+    aromaticAdjustment: -0.025
   balance:
     score: 6
     band: moderate
-    nrf: 39
-    nr: 50.9
-    lim: 11.8
+    nrf: 37.7
+    nr: 50.2
+    lim: 12.5
     penalties:
-      satFat: 3
+      satFat: 2.9
       freeSugar: 0
-      sodium: 8.9
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "rice paper sheets"
-        pct: 33
+        pct: 34
       - name: "firm tofu"
-        pct: 21
+        pct: 20
       - name: "sunflower oil"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 62
-    manganese: 62
+    manganese: 64
+    copper: 63
     niacin: 50
     vitA: 49
     calcium: 47
-    vitE: 33
+    vitE: 34
+    riboflavin: 33
     vitC: 32
-    riboflavin: 32
     selenium: 29
+    magnesium: 27
     iron: 26
-    magnesium: 26
     pantothenicAcid: 25
     phosphorus: 25
     thiamin: 22
@@ -195,30 +195,30 @@ nutrition:
     vitB6: 17
     folate: 16
   processing:
-    minimallyProcessedPct: 44.4
+    minimallyProcessedPct: 43.5
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.955
-    estimatedShare: 0.001
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.09
+    estimatedShare: 0.472
     ratios:
-      oligos: 0.875
+      oligos: 1.09
       fructose: 0.32
       polyols: 0.75
       lactose: 0
     perServing:
-      fructan_g: 0.093
+      fructan_g: 0.141
       gos_g: 0.149
       excessFructose_g: 0.048
       lactose_g: 0
       sorbitol_g: 0.127
       mannitol_g: 0.15
-      total_g: 0.566
+      total_g: 0.615
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

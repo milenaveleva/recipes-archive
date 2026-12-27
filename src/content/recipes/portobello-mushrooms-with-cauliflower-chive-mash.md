@@ -79,7 +79,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 101
-    energyKj: 423
+    energyKj: 422
     protein_g: 8.5
     fat_g: 1.3
     satFat_g: 0.1
@@ -104,13 +104,13 @@ nutrition:
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v10
-    aromaticAdjustment: -0.013
+    method: fii v11
+    aromaticAdjustment: -0.014
   balance:
     score: 10
     band: excellent
-    nrf: 189.2
-    nr: 191.8
+    nrf: 189.7
+    nr: 192.2
     lim: 2.5
     penalties:
       satFat: 0.7
@@ -119,7 +119,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "portobello mushrooms"
-        pct: 48
+        pct: 49
       - name: "cauliflower"
         pct: 45
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,18 +154,18 @@ nutrition:
     load: 41.699
     estimatedShare: 0
     ratios:
-      oligos: 1.294
+      oligos: 2.191
       fructose: 1.239
       polyols: 41.699
       lactose: 0
     perServing:
-      fructan_g: 0.245
+      fructan_g: 0.424
       gos_g: 0.016
       excessFructose_g: 0.186
       lactose_g: 0
       sorbitol_g: 0.167
       mannitol_g: 8.34
-      total_g: 8.954
+      total_g: 9.134
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -104,16 +104,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2049
-    protein_g: 10.2
-    fat_g: 32.2
-    satFat_g: 6.7
-    carbs_g: 45.8
-    fiber_g: 10.6
+    energyKcal: 505
+    energyKj: 2111
+    protein_g: 10.3
+    fat_g: 33.4
+    satFat_g: 7.2
+    carbs_g: 46.5
+    fiber_g: 10.7
     sugar_g: 16.4
     sodium_mg: 58
-    availableCarb_g: 33
+    availableCarb_g: 33.7
   glycemic:
     gi: 50
     gl: 18
@@ -123,32 +123,32 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: C
-    points: 3
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
-    nrf: 32.7
-    nr: 45.3
-    lim: 12.6
+    nrf: 31.8
+    nr: 44.5
+    lim: 12.7
     penalties:
-      satFat: 6.9
-      freeSugar: 5.2
+      satFat: 7.1
+      freeSugar: 5.1
       sodium: 0.5
     coverage: 1
     energySources:
-      - name: "ground poppy seeds"
-        pct: 35
       - name: "sheet whole-wheat puff pastry"
+        pct: 36
+      - name: "ground poppy seeds"
         pct: 34
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -156,20 +156,20 @@ nutrition:
     copper: 72
     calcium: 40
     magnesium: 33
-    iron: 29
+    iron: 30
     vitE: 28
     thiamin: 28
     zinc: 28
     phosphorus: 26
     niacin: 17
-    vitA: 15
+    vitA: 16
     selenium: 14
     vitK: 12
     vitC: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 60.8
-    ultraProcessedPct: 39.2
+    minimallyProcessedPct: 59
+    ultraProcessedPct: 41
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

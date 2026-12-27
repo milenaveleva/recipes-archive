@@ -141,12 +141,12 @@ nutrition:
     sodium_mg: 429
     availableCarb_g: 75.3
   glycemic:
-    gi: 57
-    gl: 42
-    giBand: medium
+    gi: 54
+    gl: 40
+    giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 53
   nutriScore:
     grade: C
     points: 6
@@ -154,9 +154,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
-    method: fii v10
+    method: fii v11
   balance:
     score: 3
     band: low
@@ -191,12 +191,11 @@ nutrition:
     thiamin: 10
   processing:
     minimallyProcessedPct: 68.5
-    ultraProcessedPct: 31.5
+    ultraProcessedPct: 29.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "filo pastry"
-      - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -205,18 +204,18 @@ nutrition:
     load: 11.401
     estimatedShare: 0
     ratios:
-      oligos: 1.739
+      oligos: 1.758
       fructose: 9.524
       polyols: 1.876
       lactose: 3.045
     perServing:
-      fructan_g: 0.318
+      fructan_g: 0.324
       gos_g: 0.154
       excessFructose_g: 1.429
       lactose_g: 3.045
       sorbitol_g: 0.375
       mannitol_g: 0
-      total_g: 5.322
+      total_g: 5.327
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

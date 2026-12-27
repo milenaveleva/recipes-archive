@@ -158,22 +158,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 74
-    energyKj: 309
+    energyKj: 310
     protein_g: 0.6
     fat_g: 0.1
     satFat_g: 0
     carbs_g: 17.9
-    fiber_g: 0.4
+    fiber_g: 0.5
     sugar_g: 13.1
-    sodium_mg: 199
-    availableCarb_g: 17.4
+    sodium_mg: 221
+    availableCarb_g: 17.5
   glycemic:
     gi: 58
     gl: 10
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 94
   nutriScore:
     grade: D
     points: 16
@@ -183,17 +183,17 @@ nutrition:
   inflammation:
     score: 0.7
     band: mildly-pro-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 1
     band: poor
-    nrf: -27.2
-    nr: 18.7
-    lim: 45.9
+    nrf: -27.9
+    nr: 19.1
+    lim: 47
     penalties:
       satFat: 0.1
-      freeSugar: 34.1
-      sodium: 11.7
+      freeSugar: 34
+      sodium: 13
     coverage: 1
     energySources:
       - name: "orange marmalade"
@@ -205,8 +205,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 18.9
-    ultraProcessedPct: 77.8
+    minimallyProcessedPct: 18.8
+    ultraProcessedPct: 77.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -221,18 +221,18 @@ nutrition:
     load: 0.217
     estimatedShare: 0.002
     ratios:
-      oligos: 0.157
+      oligos: 0.176
       fructose: 0.216
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.033
+      fructan_g: 0.038
       gos_g: 0.002
       excessFructose_g: 0.032
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.067
+      total_g: 0.072
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

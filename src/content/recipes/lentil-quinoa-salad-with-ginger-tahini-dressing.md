@@ -180,14 +180,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 415
-    energyKj: 1736
-    protein_g: 21.5
+    energyKj: 1738
+    protein_g: 21.6
     fat_g: 21.7
     satFat_g: 2.9
     carbs_g: 39.1
     fiber_g: 11.7
-    sugar_g: 8.1
-    sodium_mg: 197
+    sugar_g: 8.2
+    sodium_mg: 226
     availableCarb_g: 27.4
   glycemic:
     gi: 39
@@ -198,25 +198,25 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
-    method: fii v10
+    score: -1
+    band: anti-inflammatory
+    method: fii v11
     aromaticAdjustment: -0.018
   balance:
     score: 7
     band: moderate
-    nrf: 53.1
+    nrf: 52.8
     nr: 60.8
-    lim: 7.8
+    lim: 8.1
     penalties:
       satFat: 3.5
       freeSugar: 2.1
-      sodium: 2.1
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "tahini"
@@ -228,7 +228,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 123
+    manganese: 124
     copper: 103
     vitK: 95
     magnesium: 53
@@ -247,7 +247,7 @@ nutrition:
     pantothenicAcid: 14
     vitE: 10
   processing:
-    minimallyProcessedPct: 99.4
+    minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -256,21 +256,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.553
-    estimatedShare: 0.239
+    load: 7.004
+    estimatedShare: 0.225
     ratios:
-      oligos: 6.553
+      oligos: 7.004
       fructose: 2.564
       polyols: 0.141
       lactose: 0.007
     perServing:
-      fructan_g: 0.655
+      fructan_g: 0.757
       gos_g: 1.07
       excessFructose_g: 0.385
       lactose_g: 0.007
       sorbitol_g: 0.028
       mannitol_g: 0
-      total_g: 2.144
+      total_g: 2.247
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

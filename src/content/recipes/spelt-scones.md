@@ -120,9 +120,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v10
+    method: fii v11
   balance:
     score: 6
     band: moderate
@@ -149,11 +149,10 @@ nutrition:
     vitE: 10
   processing:
     minimallyProcessedPct: 79.3
-    ultraProcessedPct: 19.3
+    ultraProcessedPct: 14.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "plant-based sour cream"
       - "strawberry or raspberry fruit spread"
     method: NOVA (energy-weighted)
   fodmap:
