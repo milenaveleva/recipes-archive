@@ -56,7 +56,7 @@ nutrition:
     availableCarb_g: 53.5
   glycemic:
     gi: 45
-    gl: 24
+    gl: 23
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -107,24 +107,24 @@ nutrition:
       - "fruit jam"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
+    rating: 9
+    band: high
     lowFodmap: false
-    load: 1.012
-    estimatedShare: 0
+    load: 5.06
+    estimatedShare: 1
     ratios:
-      oligos: 1.012
+      oligos: 5.06
       fructose: 0
       polyols: 0.126
       lactose: 0
     perServing:
-      fructan_g: 0.202
+      fructan_g: 1.012
       gos_g: 0
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.025
       mannitol_g: 0
-      total_g: 0.228
+      total_g: 1.037
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

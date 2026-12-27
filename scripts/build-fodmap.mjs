@@ -442,8 +442,10 @@ for (const f of targets) {
     if (zero) { rec.v[field] = 0; rec.q[field] = 'estimated'; rec.s[field] = `none:${zero}`; tally[field].zero++; continue; }
     let hit = null;
     if (f.sp && dmShare != null) {
-      const p = pooled(pools.species.get(f.sp.id)?.[field]);
-      if (p) hit = { v: p.dm * 100 * scaledShare(f, dmShare, p.share), s: `species:${f.sp.id} (n ${p.n}; ${p.refs.join(', ')})`, t: 'species', refs: p.refs };
+      const only = f.sp.prefer?.[field];
+      const entries = pools.species.get(f.sp.id)?.[field];
+      const p = pooled(only ? entries?.filter((e) => only.includes(e.ref.split(':')[0])) : entries);
+      if (p) hit = { v: p.dm * 100 * scaledShare(f, dmShare, p.share), s: `species:${f.sp.id} (n ${p.n}; ${p.refs.join(', ')}${only ? `; ${f.sp.preferNote}` : ''})`, t: 'species', refs: p.refs };
       for (const b of f.sp.borrow) {
         const q = !hit && pooled(pools.species.get(b)?.[field]);
         if (q) hit = { v: q.dm * 100 * scaledShare(f, dmShare, q.share), s: `species:${b} (n ${q.n}; ${q.refs.join(', ')}; borrowed by ${f.sp.id})`, t: 'species', refs: q.refs };

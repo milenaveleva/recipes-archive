@@ -15,7 +15,8 @@
  * itself a drink (soy milk): its drinks lend their values, which other drinks and sauces do not.
  * `borrow` names species whose values come before the family's (a whole spring onion takes the
  * onion bulb's); `estimate` gives per-100 g values, with `estimateNote` saying why, for a
- * species no source has measured, used before any family value.
+ * species no source has measured, used before any family value. `prefer` limits a component's
+ * species pool to the named sources (an owner rule, `preferNote` saying which).
  */
 
 /** [id, family, pattern, options] */
@@ -211,7 +212,10 @@ export const SPECIES = [
   ['fig', 'dried-fruit', /\bfigs?\b/],
   ['raisin', 'dried-fruit', /\b(raisins?|sultanas?|currants?,? (dried|zante))\b/],
   ['grape', 'other-fruit', /\bgrapes?\b(?!fruit)/],
-  ['banana', 'other-fruit', /\b(bananas?|plantains?)\b/],
+  // Banana fructan follows Monash, whose current analyses rate a ripe banana high in fructans
+  // (owner rule): only the sources that measured fructans at that level lend it. Muir 2007's
+  // older assay found none, Chumpitazi 2018 and Ferjančič 2024 about 0.1 g.
+  ['banana', 'other-fruit', /\b(bananas?|plantains?)\b/, { prefer: { fructan_g: ['neyrinck-2020'] }, preferNote: 'fructan from the sources consistent with the Monash ripe-banana rating' }],
   ['mango', 'other-fruit', /\bmangos?(es)?\b/],
   ['persimmon', 'other-fruit', /\b(persimmons?|kaki)\b/],
   ['pomegranate', 'other-fruit', /\bpomegranates?\b/],
@@ -239,6 +243,7 @@ export const FAMILY_FALLBACK = {
 const compiled = SPECIES.map(([id, family, re, opts = {}]) => ({
   id, family, re, cat: opts.cat ?? null, factor: opts.factor ?? 1, derived: opts.derived ?? false,
   borrow: opts.borrow ?? [], estimate: opts.estimate ?? null, estimateNote: opts.estimateNote ?? null,
+  prefer: opts.prefer ?? null, preferNote: opts.preferNote ?? null,
 }));
 
 /** The species a food name (and USDA category, when known) resolves to, or null. */

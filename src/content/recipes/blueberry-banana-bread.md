@@ -152,24 +152,24 @@ nutrition:
       - "gluten-free all-purpose flour"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.91
-    estimatedShare: 0
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.734
+    estimatedShare: 0.497
     ratios:
-      oligos: 0.91
+      oligos: 1.734
       fructose: 0.099
       polyols: 0.526
       lactose: 0
     perServing:
-      fructan_g: 0.189
+      fructan_g: 0.354
       gos_g: 0.06
       excessFructose_g: 0.015
       lactose_g: 0
       sorbitol_g: 0.105
       mannitol_g: 0
-      total_g: 0.369
+      total_g: 0.534
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

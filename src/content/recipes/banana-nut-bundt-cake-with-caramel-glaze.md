@@ -229,24 +229,24 @@ nutrition:
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.492
-    estimatedShare: 0
+    load: 0.942
+    estimatedShare: 0.497
     ratios:
-      oligos: 0.492
+      oligos: 0.942
       fructose: 0
       polyols: 0.014
       lactose: 0.009
     perServing:
-      fructan_g: 0.058
+      fructan_g: 0.147
       gos_g: 0.079
       excessFructose_g: 0
       lactose_g: 0.009
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 0.148
+      total_g: 0.238
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-27"
   dataSources:

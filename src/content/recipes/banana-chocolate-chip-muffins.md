@@ -150,24 +150,24 @@ nutrition:
       - "semisweet chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.172
-    estimatedShare: 0
+    load: 0.744
+    estimatedShare: 0.942
     ratios:
-      oligos: 0.172
+      oligos: 0.744
       fructose: 0
       polyols: 0.018
       lactose: 0
     perServing:
-      fructan_g: 0.029
+      fructan_g: 0.143
       gos_g: 0.009
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 0.041
+      total_g: 0.155
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

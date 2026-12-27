@@ -187,24 +187,24 @@ nutrition:
       - "dried banana chips"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.804
-    estimatedShare: 0.189
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.742
+    estimatedShare: 0.68
     ratios:
-      oligos: 0.804
+      oligos: 1.742
       fructose: 0.207
       polyols: 0.096
       lactose: 0
     perServing:
-      fructan_g: 0.139
+      fructan_g: 0.327
       gos_g: 0.078
       excessFructose_g: 0.031
       lactose_g: 0
       sorbitol_g: 0.019
       mannitol_g: 0
-      total_g: 0.268
+      total_g: 0.456
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
