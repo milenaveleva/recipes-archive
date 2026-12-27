@@ -1,6 +1,10 @@
 {
   "description": "monashfodmap.com recipe ids the import must never (re)build: recipes removed by the owner (value = \"removed: <reason>\").",
   "ids": {
-    "homemade-teriyaki-sauce": "removed: deleted by the owner, pro-inflammatory (Homemade Teriyaki Sauce)"
+    "homemade-teriyaki-sauce": "removed: deleted by the owner, pro-inflammatory (Homemade Teriyaki Sauce)",
+    "chocolate-pavlova": "removed: deleted by the owner, mildly pro-inflammatory (Chocolate Pavlova)",
+    "chocolate-wattleseed-self-saucing-pudding": "removed: deleted by the owner, mildly pro-inflammatory (Chocolate Wattleseed Self-Saucing Pudding)",
+    "lemon-myrtle-sorbet": "removed: deleted by the owner, mildly pro-inflammatory (Lemon Myrtle Sorbet)",
+    "vanilla-flan-with-caramel-sauce": "removed: deleted by the owner, mildly pro-inflammatory (Vanilla Flan with Caramel Sauce)"
   }
 }
