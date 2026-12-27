@@ -145,7 +145,7 @@ nutrition:
   inflammation:
     score: 0.5
     band: mildly-pro-inflammatory
-    method: fii v7
+    method: fii v8
     aromaticAdjustment: -0.006
   balance:
     score: 1

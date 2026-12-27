@@ -146,7 +146,8 @@ nutrition:
   inflammation:
     score: 0.3
     band: neutral
-    method: fii v7
+    method: fii v8
+    upfAdjustment: 0.039
   balance:
     score: 3
     band: low
@@ -212,6 +213,7 @@ nutrition:
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - "Ultra-processing penalty (estimate): NOVA 4 energy share, Millar 2025 quartile anchors"
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
