@@ -57,10 +57,10 @@ export function identityGi(index, identity, key = '?') {
   return Math.round(v);
 }
 
-/** Every identity a key's variants point to (cooking, mashed, dough, biscuit, juice). */
+/** Every identity a key's variants point to (cooking, mashed, dough, biscuit, juice, canned). */
 export function variantKeys(identity) {
   const v = identity.variants ?? {};
-  return [...Object.values(v.cooking ?? {}), v.mashed, v.dough, v.biscuit, v.juice].filter(Boolean);
+  return [...Object.values(v.cooking ?? {}), v.mashed, v.dough, v.biscuit, v.juice, v.canned].filter(Boolean);
 }
 
 const TABLE = { 2021: 'Atkinson 2021', 2008: 'Atkinson 2008 Table A1', '2008-A2': 'Atkinson 2008 Table A2', lit: 'literature (gi-literature.json)' };

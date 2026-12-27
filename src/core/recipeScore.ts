@@ -58,7 +58,7 @@ export interface FoodScoring {
   /** Set when the record has no reviewed identity and carries its name's suggestion. */
   giUnreviewed?: boolean;
   /** GI when eaten as boiled dough, baked into a biscuit, mashed, or juiced. */
-  giForms?: Partial<Record<StarchForm | 'juice', GiVariant>>;
+  giForms?: Partial<Record<StarchForm | 'juice' | 'canned', GiVariant>>;
   /** GI by cooking method, where the method changes it (potato baked, fried …). */
   giCooking?: Partial<Record<CookingMethod, GiVariant>>;
   /** Non-glycemic carbohydrate inside available carbohydrate, g / 100 g raw (fructans, GOS, organic acids). */
@@ -84,21 +84,24 @@ export interface GiLine {
   starchForm?: string | null;
   cooking?: CookingMethod | string | null;
   prep?: string | null;
+  /** The pulse was bought canned, stored as its dry equivalent. */
+  canned?: boolean | null;
 }
 
 /**
  * The GI a food takes in one ingredient line. GI is a property of the food as eaten: a
  * flour rolled into pasta, baked into a biscuit or a potato mashed (`starchForm`), a
- * juiced fruit (`prep: juiced`), and a potato baked rather than boiled (`cooking`) each
+ * juiced fruit (`prep: juiced`), a pulse bought canned (`canned`), and a potato baked rather than boiled (`cooking`) each
  * take their own measured value when the food's identity has one; otherwise the line
  * takes the food's default as-eaten GI.
  */
 export function giFor(scoring: FoodScoring | undefined, line: GiLine = {}): { gi: number | null; measured: boolean } {
   const form = isStarchForm(line.starchForm) ? scoring?.giForms?.[line.starchForm] : undefined;
   const juice = line.prep === 'juiced' ? scoring?.giForms?.juice : undefined;
+  const canned = line.canned === true ? scoring?.giForms?.canned : undefined;
   // A line with no cooking method is raw, the stored convention.
   const cooked = scoring?.giCooking?.[(line.cooking || 'raw') as CookingMethod];
-  const v = form ?? juice ?? cooked ?? scoring;
+  const v = form ?? juice ?? canned ?? cooked ?? scoring;
   return { gi: v?.gi ?? null, measured: isMeasuredGi(v) };
 }
 

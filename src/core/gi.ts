@@ -13,9 +13,11 @@
  * The formula over-predicts measured meal GI (by 22–50 % for starch + chicken meals,
  * Dodd 2011; 103 calculated vs 54 measured for a mashed-potato meal, Hätönen 2011), and
  * protein and fat lowered the response of a rice meal (Sun 2014), but in composite
- * breakfasts with ordinary amounts their effect was negligible (Wolever 2006), added
- * animal protein showed no dose-response (Wolever 2024), and no published correction has
- * been validated across meals (Flint 2004). The GI shown is therefore the table formula's
+ * breakfasts with ordinary amounts their effect was negligible (Wolever 2006). Pooled trials
+ * put the fall in glucose response per gram of protein per gram of carbohydrate at about half
+ * for dairy and plant protein and a third for animal protein, the last without a dose-response
+ * (Wolever 2024). A meal GI adjusted for fat and protein predicted 15 of 17 mixed meals
+ * (Ballance 2019) but has not been validated by other groups, so none is applied. The GI shown is therefore the table formula's
  * estimate, which can read high for a dish rich in protein or fat.
  *
  * GL = GI × glycemic carbohydrate per serving / 100, banded on the classic per-serving

@@ -34,6 +34,13 @@ describe('giFor (GI of the food as eaten)', () => {
     expect(giFor(orange).gi).toBe(orange.gi);
   });
 
+  it('gives lentils bought canned their canned GI, and no other food a canned one', () => {
+    const lentils = scoring['172420'];
+    expect(giFor(lentils, { cooking: 'boiled', canned: true })).toEqual({ gi: 42, measured: true });
+    expect(giFor(lentils, { cooking: 'boiled' }).gi).toBe(lentils.gi);
+    expect(giFor(scoring['173756'], { cooking: 'boiled', canned: true }).gi).toBe(scoring['173756'].gi);
+  });
+
   it('ignores a form the food carries no GI for', () => {
     const rice = { gi: 68, giConfidence: 'measured' };
     expect(giFor(rice, { starchForm: 'dough', cooking: 'baked' })).toEqual({ gi: 68, measured: true });

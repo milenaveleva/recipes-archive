@@ -120,7 +120,7 @@ for (const food of foods) {
     }
     const v = identities[idKey].variants ?? {};
     const forms = {};
-    for (const form of ['dough', 'biscuit', 'mashed', 'juice']) if (v[form]) forms[form] = entryOf(resolved.get(v[form]));
+    for (const form of ['dough', 'biscuit', 'mashed', 'juice', 'canned']) if (v[form]) forms[form] = entryOf(resolved.get(v[form]));
     if (Object.keys(forms).length) gi.giForms = forms;
     const cooking = {};
     for (const [method, target] of Object.entries(v.cooking ?? {})) cooking[method] = entryOf(resolved.get(target));

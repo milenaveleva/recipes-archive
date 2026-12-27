@@ -151,6 +151,22 @@ describe('food-scoring.json GI fields (match-gi.mjs)', () => {
       expect(scoring[id].gi).toBeLessThan(25);
     }
   });
+  it('gives lentils bought canned the tested canned value', () => {
+    for (const id of ['172420', '174284', '84005178']) expect(scoring[id].giForms.canned, id).toMatchObject({ gi: 42, giIdentity: 'lentils-canned' });
+  });
+  it('reads brown-rice pasta from both rice-pasta tests, and raw peach and pineapple from every raw test', () => {
+    expect(scoring['9000172']).toMatchObject({ gi: 72, giConfidence: 'related' });
+    expect(scoring['169928'].gi).toBe(53);
+    expect(scoring['169124'].gi).toBe(66);
+    for (const ref of [...identities.peach.refs, ...identities.pineapple.refs]) expect(resolveRef(index, ref).food).toMatch(/^(Peach|Pineapple)\b(?!.*(canned|dried|juice))/);
+  });
+  it('calls a stand-in related, and only the tested food measured', () => {
+    const basis = (id) => scoring[id].giConfidence;
+    for (const id of ['170457', '171186', '172886', '9000121', '84003983', '84006497', '83110851']) expect(basis(id), foodById.get(id).description).toBe('related');
+    for (const id of ['170545', '169655', '172790']) expect(basis(id), foodById.get(id).description).toBe('measured');
+    expect(scoring['81001157'].giForms.biscuit.giConfidence).toBe('related'); // rice flour in a wheat biscuit's value
+    expect(scoring['790085'].giForms.biscuit.giConfidence).toBe('measured');
+  });
   it('carries the cooking, form and juice variants of an identity', () => {
     const potato = scoring['170026'];
     expect(potato.giCooking.baked.gi).toBeGreaterThan(potato.gi);

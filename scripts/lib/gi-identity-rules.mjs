@@ -26,7 +26,8 @@ const RULES = [
   [/soy "?cream|soy dessert/, 'milk-soy'],
   [/^peppers?,|sweet pepper|chil+i pepper|pimento/, 'vegetables-other'],
   [/pasta sauce|marinara/, 'tomato-pasta-sauce'],
-  [/tomato chil+i sauce/, 'sucrose'],
+  [/tomato chil+i sauce/, 'sucrose-foods'],
+  [/^tomato juice/, 'tomato-juice'],
   [/\btomato(es)?\b|salsa|pico de gallo|clam and tomato|sauce, pizza/, 'tomato'],
   [/sweet potato starch|glass noodles/, 'noodles-glass'],
   [/sweet potato/, 'sweet-potato'],
@@ -36,7 +37,7 @@ const RULES = [
   // Soy sauce and rice vinegar are seasonings used by the spoon: minor sources, as mustard is.
   [/rice vinegar|^soy sauce(?!.*(sweet|paste))|shoyu(?!.*(glaze|teri))|tamari/, 'minor-source'],
   [/mirin|\bsake\b|miso|gochujang|soy sauce|shoyu(?!.*glaze)|doubanjiang/, 'rice-malt-syrup'],
-  [/sauce, (barbecue|hoisin|teriyaki|worcestershire|sweet chil|hot chile)|sauce, fish|fish sauce|nuoc mam|sauce, oyster|sweet chil+i|teri shoyu|sweet soy|sriracha|ketchup|pickle relish, sweet|sweet vinegar|ginger, crystal|candied|almond paste|marzipan|vanilla extract|salad dressing/, 'sucrose'],
+  [/sauce, (barbecue|hoisin|teriyaki|worcestershire|sweet chil|hot chile)|sauce, fish|fish sauce|nuoc mam|sauce, oyster|sweet chil+i|teri shoyu|sweet soy|sriracha|ketchup|pickle relish, sweet|sweet vinegar|ginger, crystal|candied|almond paste|marzipan|vanilla extract|salad dressing/, 'sucrose-foods'],
   [/coconut aminos/, 'coconut-aminos'],
   [/coconut (cream|milk|beverage|drink)|milk, coconut|coconut-based/, 'coconut'],
   [/\bmilk, oat|\boat (milk|drink|beverage)|plant-based dessert/, 'milk-oat'],
@@ -60,7 +61,8 @@ const RULES = [
   [/gnocchi.*semolina/, 'semolina'],
   [/gnocchi/, 'gnocchi'],
   [/croissant/, 'croissant'],
-  [/\bpastry|filo|phyllo/, 'pastry'],
+  [/filo|phyllo|shortcrust/, 'pastry-other'],
+  [/\bpastry/, 'pastry'],
   [/pizza dough/, 'bread-white'],
   [/ice cream cone|wafer/, 'wafer'],
   [/digestive/, 'biscuit-digestive'],
@@ -149,6 +151,7 @@ const RULES = [
   [/potato flour|potato ?flake|instant mashed|dehydrated potato/, 'potato-instant'],
   // Pulses.
   [/black bean sauce|soybeans?\b|\bsoya?\b/, 'soybeans'],
+  [/lentil.*\bcanned\b/, 'lentils-canned'],
   [/lentil/, 'lentils'],
   [/chickpea|garbanzo/, 'chickpeas'],
   [/black turtle|black beans?|beans, black/, 'beans-black'],
@@ -168,7 +171,7 @@ const RULES = [
   [/chestnuts?.*roasted/, 'chestnut-roasted'],
   [/chestnut/, 'chestnut'],
   [/\byam\b/, 'yam'],
-  [/carob/, 'sucrose'],
+  [/carob/, 'sucrose-foods'],
   // Dairy.
   [/\bmilk\b|cheese|cream\b|curds?\b|cottage|mascarpone|ricotta|quark|burrata|mozzarella|provolone|havarti|brie|cheddar|parmesan|queso/, 'milk'],
   // Sugars, sweet products and fermented seasonings.
@@ -181,7 +184,7 @@ const RULES = [
   [/rice vinegar|^soy sauce(?!.*(sweet|paste))|shoyu(?!.*(glaze|teri))|tamari/, 'minor-source'],
   [/mirin|\bsake\b|miso|gochujang|soy sauce|shoyu|doubanjiang/, 'rice-malt-syrup'],
   [/balsamic|grape must/, 'grape-juice'],
-  [/sauce, (barbecue|hoisin|teriyaki|worcestershire|sweet chil|tomato chili|hot chile)|sweet chilli|teri shoyu|sriracha|ketchup|pickle relish, sweet|ginger, crystal|candied|almond paste|marzipan|vanilla extract|fish sauce|nuoc mam|sauce, fish|sauce, oyster|salad dressing/, 'sucrose'],
+  [/sauce, (barbecue|hoisin|teriyaki|worcestershire|sweet chil|tomato chili|hot chile)|sweet chilli|teri shoyu|sriracha|ketchup|pickle relish, sweet|ginger, crystal|candied|almond paste|marzipan|vanilla extract|fish sauce|nuoc mam|sauce, fish|sauce, oyster|salad dressing/, 'sucrose-foods'],
   // Fruit.
   [/\bapple juice|juice, apple/, 'apple-juice'],
   [/applesauce|apple sauce|\bapples?, (canned|cooked|stewed)|fruit butters, apple/, 'apple-cooked'],
