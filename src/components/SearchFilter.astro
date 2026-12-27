@@ -75,8 +75,9 @@ const docsJson = JSON.stringify(docs)
 
     {facets.length > 0 && (
       <div data-search-facets class="rounded-xl border border-line bg-paper/60 p-2">
-        <!-- One row of group tabs; each opens its panel of value chips below. -->
-        <div role="group" aria-label="Filter groups" class="flex flex-wrap items-center gap-1">
+        <!-- Always one row of group tabs: it fits the full-width card, and slides sideways on a
+             narrower screen. Each tab opens its panel of value chips below. -->
+        <div role="group" aria-label="Filter groups" class="flex items-center gap-1 overflow-x-auto [scrollbar-width:none] lg:justify-between lg:gap-0 [&::-webkit-scrollbar]:hidden">
           {facets.map((group) => {
             const icon = facetIconName(group.key);
             return (
@@ -85,7 +86,7 @@ const docsJson = JSON.stringify(docs)
                 data-facet-tab={group.key}
                 aria-expanded="false"
                 aria-controls={`facet-panel-${group.key}`}
-                class="group/tab inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 font-ui text-sm text-ink-soft transition-colors hover:bg-card hover:text-spice aria-expanded:bg-card aria-expanded:text-spice"
+                class="group/tab inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-lg px-2.5 focus-visible:-outline-offset-2 py-1.5 font-ui text-sm lg:gap-1 lg:px-1.5 lg:text-[0.8rem] text-ink-soft transition-colors hover:bg-card hover:text-spice aria-expanded:bg-card aria-expanded:text-spice"
               >
                 {icon && <Icon name={icon} class="h-3.5 w-3.5 text-ink-faint group-aria-expanded/tab:text-spice" />}
                 {group.label}
@@ -93,9 +94,10 @@ const docsJson = JSON.stringify(docs)
                   data-summary-count={group.key}
                   hidden
                   aria-hidden="true"
-                  class="min-w-4 rounded-full bg-spice px-1.5 text-center font-ui text-[0.65rem] font-semibold leading-4 text-paper"
+                  class="min-w-4 max-w-20 truncate rounded-full bg-spice px-1.5 text-center font-ui text-[0.65rem] font-semibold leading-4 text-paper lg:h-2 lg:w-2 lg:min-w-0 lg:px-0 lg:text-[0px]"
                 ></span>
-                <span class="text-ink-faint transition-transform duration-200 group-aria-expanded/tab:rotate-90" aria-hidden="true">›</span>
+                <!-- A chosen filter takes the arrow's place: its value where the row slides, a dot where it must fit. -->
+                <span class="text-ink-faint [[data-summary-count]:not([hidden])+&]:hidden transition-transform duration-200 group-aria-expanded/tab:rotate-90" aria-hidden="true">›</span>
               </button>
             );
           })}
@@ -431,6 +433,9 @@ const docsJson = JSON.stringify(docs)
         if (!panel) continue;
         panel.toggleAttribute('data-open', on);
         panel.inert = !on;
+        // On a narrow screen the row slides: bring the opened tab into it, leaving the page's own scroll alone.
+        const row = tab.parentElement;
+        if (on && row) row.scrollLeft = tab.offsetLeft - row.offsetLeft - (row.clientWidth - tab.offsetWidth) / 2;
       }
     }
     for (const tab of tabs) {
