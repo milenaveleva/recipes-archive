@@ -1,0 +1,2047 @@
+{
+  "_doc": "Hand-reviewed mapping of recipe foods (fdcId of src/data/usda-foods.json) and their cooking method to rows of Zhang 2024 Supplementary Table 1 (scripts/lib/fii/age-zhang-2024.json), read by scripts/build-dietary-age.mjs. A food and method pair is listed only when a row measures the same food in the same state; every other pair is unknown (no value), never zero. `match` is `same` (the row names this food) or `variant` (the same species and state, but a cultivar, milling, fat content, brand or packing the row does not name; `note` says which). Several rows of one food and state are averaged. `rows` keys are the recipe cooking methods (src/core/cooking.ts; `raw` = no cooking, the food as bought); `*` is every method and is allowed only for a protein-free fat. The states a method may read are fixed in `stateRules`, and the build rejects any other pairing. Foods with no defensible row stay unknown, among them every pulse but soy and peas, every sugar and syrup, honey (the only honey measured is Manuka, whose methylglyoxal content is atypical of honey), tahini (the row is Chinese sesame paste from roasted seed, the record raw seed), Greek yogurt and firm tofu (strained or pressed, so more protein per gram than the yogurt and soft tofu rows), mushrooms other than enoki (the row names no species), canned tomato products, and every food baked into a dough or batter except nuts and seeds (read roasted, an upper bound).",
+  "stateRules": {
+    "raw": "the row as bought (no state named) or raw, or the cooked row of the state the record itself was bought in (\"dry roasted\", \"boiled, in brine\")",
+    "boiled": "boiled, or steamed (moist heat at about 100 °C)",
+    "steamed": "steamed, or boiled (moist heat at about 100 °C)",
+    "blanched": "boiled or steamed: a shorter moist-heat cook than the row, so the row is an upper bound",
+    "fried": "stir-fried or pan-fried; for nuts and seeds, roasted (nuts are dry-toasted in a pan)",
+    "baked": "roasted (dry oven heat); nuts baked inside a dough or batter read roasted as an upper bound",
+    "grilled": "roasted (dry radiant heat)",
+    "microwaved": "no row",
+    "*": "a protein-free fat (vegetable oil) at its as-bought value whatever the method: the AGEs measured are protein-bound, and an oil carries no protein for heat to glycate. The fat speeds AGE formation in the food it cooks, which that food's own fried or roasted row carries"
+  },
+  "foods": {
+    "167571": {
+      "food": "Candies, white chocolate",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Chocolate (white)"
+        ]
+      }
+    },
+    "167587": {
+      "food": "Candies, milk chocolate",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Chocolate (milk)"
+        ]
+      }
+    },
+    "168162": {
+      "food": "Plums, dried (prunes), uncooked",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Prunes"
+        ]
+      }
+    },
+    "168164": {
+      "food": "Raisins, golden, seedless",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Raisin"
+        ]
+      },
+      "note": "golden raisins are dried with sulphite and partly by machine; the row does not name the colour"
+    },
+    "168165": {
+      "food": "Raisins, dark, seedless",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Raisin"
+        ]
+      }
+    },
+    "168389": {
+      "food": "Asparagus, raw",
+      "match": "same",
+      "rows": {
+        "fried": [
+          "Asparagus (pan-fried)"
+        ]
+      }
+    },
+    "168409": {
+      "food": "Cucumber, with peel, raw",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Cucumber (raw)"
+        ],
+        "fried": [
+          "Cucumber (stir-fried)"
+        ]
+      }
+    },
+    "168429": {
+      "food": "Lettuce, butterhead, raw",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Lettuce (raw)"
+        ],
+        "boiled": [
+          "Lettuce (boiled)"
+        ],
+        "blanched": [
+          "Lettuce (boiled)"
+        ],
+        "steamed": [
+          "Lettuce (boiled)"
+        ]
+      },
+      "note": "a Lactuca sativa cultivar; the row names none"
+    },
+    "168431": {
+      "food": "Lettuce, red leaf, raw",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Lettuce (raw)"
+        ],
+        "boiled": [
+          "Lettuce (boiled)"
+        ],
+        "blanched": [
+          "Lettuce (boiled)"
+        ],
+        "steamed": [
+          "Lettuce (boiled)"
+        ]
+      },
+      "note": "a Lactuca sativa cultivar; the row names none"
+    },
+    "168482": {
+      "food": "Sweet potato, raw, unprepared",
+      "match": "same",
+      "rows": {
+        "baked": [
+          "Sweet potato (roasted)"
+        ],
+        "grilled": [
+          "Sweet potato (roasted)"
+        ],
+        "steamed": [
+          "Sweet potato (steamed)"
+        ],
+        "boiled": [
+          "Sweet potato (steamed)"
+        ]
+      }
+    },
+    "168568": {
+      "food": "Carrots, baby, raw",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Carrot (raw)"
+        ],
+        "boiled": [
+          "Carrot (boiled)"
+        ],
+        "steamed": [
+          "Carrot (boiled)"
+        ],
+        "blanched": [
+          "Carrot (boiled)"
+        ],
+        "fried": [
+          "Carrot (stir-fried)"
+        ]
+      },
+      "note": "baby-cut carrots"
+    },
+    "168906": {
+      "food": "Noodles, japanese, soba, dry",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Soba noodles (boiled)"
+        ]
+      }
+    },
+    "168915": {
+      "food": "Pasta, whole grain, 51% whole wheat",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Spaghetti (boiled)",
+          "Penne (boiled)"
+        ]
+      },
+      "note": "part whole-wheat pasta; the rows are durum pasta of unstated extraction"
+    },
+    "169079": {
+      "food": "Cheese, cream, low fat",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Cream cheese"
+        ]
+      },
+      "note": "low-fat"
+    },
+    "169086": {
+      "food": "Litchis, raw",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "litchi"
+        ]
+      }
+    },
+    "169092": {
+      "food": "Melons, cantaloupe, raw",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Cantaloupe"
+        ]
+      }
+    },
+    "169096": {
+      "food": "Olives, pickled, canned or bottled, green",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Olive (green, pickled)"
+        ]
+      }
+    },
+    "169097": {
+      "food": "Oranges, raw, all commercial varieties",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Orange"
+        ]
+      }
+    },
+    "169098": {
+      "food": "Orange juice, raw",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Orange juice"
+        ]
+      },
+      "note": "freshly squeezed; the row is a retail juice, which is pasteurised"
+    },
+    "169124": {
+      "food": "Pineapple, raw, all varieties",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Pineapple"
+        ]
+      }
+    },
+    "169228": {
+      "food": "Eggplant, raw",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Eggplant (boiled)"
+        ],
+        "steamed": [
+          "Eggplant (boiled)"
+        ],
+        "fried": [
+          "Eggplant (stir-fried)"
+        ]
+      }
+    },
+    "169247": {
+      "food": "Lettuce, cos or romaine, raw",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Lettuce (raw)"
+        ],
+        "boiled": [
+          "Lettuce (boiled)"
+        ],
+        "blanched": [
+          "Lettuce (boiled)"
+        ],
+        "steamed": [
+          "Lettuce (boiled)"
+        ]
+      },
+      "note": "a Lactuca sativa cultivar; the row names none"
+    },
+    "169248": {
+      "food": "Lettuce, iceberg, raw",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Lettuce (raw)"
+        ],
+        "boiled": [
+          "Lettuce (boiled)"
+        ],
+        "blanched": [
+          "Lettuce (boiled)"
+        ],
+        "steamed": [
+          "Lettuce (boiled)"
+        ]
+      },
+      "note": "a Lactuca sativa cultivar; the row names none"
+    },
+    "169249": {
+      "food": "Lettuce, green leaf, raw",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Lettuce (raw)"
+        ],
+        "boiled": [
+          "Lettuce (boiled)"
+        ],
+        "blanched": [
+          "Lettuce (boiled)"
+        ],
+        "steamed": [
+          "Lettuce (boiled)"
+        ]
+      },
+      "note": "a Lactuca sativa cultivar; the row names none"
+    },
+    "169697": {
+      "food": "Cornmeal, whole-grain, yellow",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Corn flour (boiled)"
+        ]
+      },
+      "note": "whole-grain cornmeal; the row is corn flour of unstated milling, boiled"
+    },
+    "169703": {
+      "food": "Rice, brown, long-grain, raw",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Rice (South of China, boiled)",
+          "Rice (Northeast of China, boiled)"
+        ],
+        "steamed": [
+          "Rice (South of China, boiled)",
+          "Rice (Northeast of China, boiled)"
+        ]
+      },
+      "note": "brown rice; the rows are milled rice (two regional samples averaged)"
+    },
+    "169706": {
+      "food": "Rice, brown, medium-grain, raw",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Rice (South of China, boiled)",
+          "Rice (Northeast of China, boiled)"
+        ],
+        "steamed": [
+          "Rice (South of China, boiled)",
+          "Rice (Northeast of China, boiled)"
+        ]
+      },
+      "note": "brown rice; the rows are milled rice (two regional samples averaged)"
+    },
+    "169738": {
+      "food": "Pasta, whole-wheat, dry",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Spaghetti (boiled)",
+          "Penne (boiled)"
+        ]
+      },
+      "note": "whole-wheat pasta; the rows are durum pasta of unstated extraction (Zhang reads wholemeal bread above white bread, so this may understate)"
+    },
+    "169755": {
+      "food": "Noodles, egg, dry, unenriched",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Noodles (boiled)"
+        ]
+      },
+      "note": "egg noodles; the row is wheat noodles that may or may not contain egg"
+    },
+    "169979": {
+      "food": "Cabbage, chinese (pe-tsai), raw",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Chinese cabbage (boiled)"
+        ],
+        "steamed": [
+          "Chinese cabbage (boiled)"
+        ],
+        "blanched": [
+          "Chinese cabbage (boiled)"
+        ],
+        "fried": [
+          "Chinese cabbage (stir-fried)"
+        ]
+      }
+    },
+    "169998": {
+      "food": "Corn, sweet, yellow, raw",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Corn (boiled)"
+        ],
+        "steamed": [
+          "Corn (boiled)"
+        ]
+      }
+    },
+    "170000": {
+      "food": "Onions, raw",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Onion (boiled)"
+        ],
+        "steamed": [
+          "Onion (boiled)"
+        ],
+        "blanched": [
+          "Onion (boiled)"
+        ],
+        "fried": [
+          "Onion (stir-fried)"
+        ]
+      }
+    },
+    "170008": {
+      "food": "Onions, sweet, raw",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Onion (boiled)"
+        ],
+        "steamed": [
+          "Onion (boiled)"
+        ],
+        "blanched": [
+          "Onion (boiled)"
+        ],
+        "fried": [
+          "Onion (stir-fried)"
+        ]
+      },
+      "note": "a bulb-onion cultivar; the row names none"
+    },
+    "170026": {
+      "food": "Potatoes, flesh and skin, raw",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Potato (boiled)"
+        ],
+        "steamed": [
+          "Potato (boiled)"
+        ],
+        "blanched": [
+          "Potato (boiled)"
+        ],
+        "fried": [
+          "Potato (stir-fried)"
+        ]
+      }
+    },
+    "170027": {
+      "food": "Potatoes, russet, flesh and skin, raw",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Potato (boiled)"
+        ],
+        "steamed": [
+          "Potato (boiled)"
+        ],
+        "blanched": [
+          "Potato (boiled)"
+        ],
+        "fried": [
+          "Potato (stir-fried)"
+        ]
+      },
+      "note": "a potato cultivar; the row names none"
+    },
+    "170029": {
+      "food": "Potatoes, red, flesh and skin, raw",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Potato (boiled)"
+        ],
+        "steamed": [
+          "Potato (boiled)"
+        ],
+        "blanched": [
+          "Potato (boiled)"
+        ],
+        "fried": [
+          "Potato (stir-fried)"
+        ]
+      },
+      "note": "a potato cultivar; the row names none"
+    },
+    "170096": {
+      "food": "Tomatoes, yellow, raw",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Tomato (raw)"
+        ],
+        "boiled": [
+          "Tomato (boiled)"
+        ],
+        "steamed": [
+          "Tomato (boiled)"
+        ],
+        "blanched": [
+          "Tomato (boiled)"
+        ],
+        "fried": [
+          "Tomato (stir-fried)"
+        ]
+      },
+      "note": "a ripe-tomato cultivar; the row names none"
+    },
+    "170162": {
+      "food": "Nuts, cashew nuts, raw",
+      "match": "same",
+      "rows": {
+        "baked": [
+          "Cashew (roasted)"
+        ],
+        "fried": [
+          "Cashew (roasted)"
+        ]
+      }
+    },
+    "170182": {
+      "food": "Nuts, pecans",
+      "match": "same",
+      "rows": {
+        "baked": [
+          "Pecans (roasted)"
+        ],
+        "fried": [
+          "Pecans (roasted)"
+        ]
+      }
+    },
+    "170184": {
+      "food": "Nuts, pistachio nuts, raw",
+      "match": "same",
+      "rows": {
+        "baked": [
+          "Pistachios (roasted)"
+        ],
+        "fried": [
+          "Pistachios (roasted)"
+        ]
+      }
+    },
+    "170187": {
+      "food": "Nuts, walnuts, english",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Walnuts (raw)"
+        ],
+        "baked": [
+          "Walnuts (roasted)"
+        ],
+        "fried": [
+          "Walnuts (roasted)"
+        ]
+      }
+    },
+    "170272": {
+      "food": "Chocolate, dark, 60-69% cacao solids",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Chocolate (dark)"
+        ]
+      },
+      "note": "the row names no cacao share"
+    },
+    "170273": {
+      "food": "Chocolate, dark, 70-85% cacao solids",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Chocolate (dark)"
+        ]
+      },
+      "note": "the row names no cacao share"
+    },
+    "170379": {
+      "food": "Broccoli, raw",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Broccoli (boiled)"
+        ],
+        "steamed": [
+          "Broccoli (boiled)"
+        ],
+        "blanched": [
+          "Broccoli (boiled)"
+        ],
+        "fried": [
+          "Broccoli (stir-fried)"
+        ]
+      }
+    },
+    "170392": {
+      "food": "Cabbage, kimchi",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Kimchi"
+        ]
+      }
+    },
+    "170393": {
+      "food": "Carrots, raw",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Carrot (raw)"
+        ],
+        "boiled": [
+          "Carrot (boiled)"
+        ],
+        "steamed": [
+          "Carrot (boiled)"
+        ],
+        "blanched": [
+          "Carrot (boiled)"
+        ],
+        "fried": [
+          "Carrot (stir-fried)"
+        ]
+      }
+    },
+    "170419": {
+      "food": "Peas, green, raw",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Peas (boiled)"
+        ],
+        "steamed": [
+          "Peas (boiled)"
+        ],
+        "blanched": [
+          "Peas (boiled)"
+        ]
+      }
+    },
+    "170457": {
+      "food": "Tomatoes, red, ripe, raw",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Tomato (raw)"
+        ],
+        "boiled": [
+          "Tomato (boiled)"
+        ],
+        "steamed": [
+          "Tomato (boiled)"
+        ],
+        "blanched": [
+          "Tomato (boiled)"
+        ],
+        "fried": [
+          "Tomato (stir-fried)"
+        ]
+      }
+    },
+    "170563": {
+      "food": "Seeds, sunflower seed kernels, dry roasted, without salt",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Sunflower seeds (roasted)"
+        ]
+      }
+    },
+    "170581": {
+      "food": "Nuts, hazelnuts or filberts",
+      "match": "same",
+      "rows": {
+        "baked": [
+          "Hazelnuts (roasted)"
+        ],
+        "fried": [
+          "Hazelnuts (roasted)"
+        ]
+      }
+    },
+    "170847": {
+      "food": "Cheese, mozzarella, part skim milk",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Cheese (mozzarella)"
+        ]
+      },
+      "note": "part-skim"
+    },
+    "170886": {
+      "food": "Yogurt, plain, low fat",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Yogurt (sugar-free)"
+        ]
+      },
+      "note": "low-fat; the row names no fat content"
+    },
+    "171017": {
+      "food": "Oil, sunflower, linoleic (less than 60%)",
+      "match": "same",
+      "rows": {
+        "*": [
+          "Sunflower oil"
+        ]
+      }
+    },
+    "171287": {
+      "food": "Egg, whole, raw, fresh",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Egg (boiled)"
+        ],
+        "steamed": [
+          "Egg (boiled)"
+        ],
+        "fried": [
+          "Egg (pan-fried)"
+        ]
+      }
+    },
+    "171410": {
+      "food": "Oil, peanut, salad or cooking",
+      "match": "same",
+      "rows": {
+        "*": [
+          "Peanut oil"
+        ]
+      }
+    },
+    "171411": {
+      "food": "Oil, soybean, salad or cooking",
+      "match": "same",
+      "rows": {
+        "*": [
+          "Soya bean oil"
+        ]
+      }
+    },
+    "171688": {
+      "food": "Apples, raw, with skin",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Apple"
+        ]
+      }
+    },
+    "171719": {
+      "food": "Cherries, sweet, raw",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Cherry"
+        ]
+      }
+    },
+    "171890": {
+      "food": "Beverages, coffee, brewed, prepared with tap water",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Americano"
+        ]
+      },
+      "note": "filter-brewed coffee; the row is espresso diluted with water"
+    },
+    "171917": {
+      "food": "Beverages, tea, green, brewed, regular",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Green tea"
+        ]
+      }
+    },
+    "171952": {
+      "food": "Fish, carp, raw",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Carp (boiled)"
+        ],
+        "steamed": [
+          "Carp (boiled)"
+        ]
+      }
+    },
+    "172015": {
+      "food": "Cornmeal, degermed, unenriched, white",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Corn flour (boiled)"
+        ]
+      },
+      "note": "degermed white cornmeal; the row is corn flour of unstated milling, boiled"
+    },
+    "172183": {
+      "food": "Egg, white, raw, fresh",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Egg white (boiled)"
+        ],
+        "steamed": [
+          "Egg white (boiled)"
+        ]
+      }
+    },
+    "172184": {
+      "food": "Egg, yolk, raw, fresh",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Egg yolk (boiled)"
+        ],
+        "steamed": [
+          "Egg yolk (boiled)"
+        ]
+      }
+    },
+    "172430": {
+      "food": "Peanuts, all types, raw",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Peanuts (boiled)"
+        ],
+        "baked": [
+          "Peanuts (roasted)"
+        ],
+        "fried": [
+          "Peanuts (roasted)"
+        ]
+      }
+    },
+    "172449": {
+      "food": "Tofu, soft, prepared with calcium sulfate and magnesium chloride",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Tofu (soft)"
+        ]
+      }
+    },
+    "172469": {
+      "food": "Peanut butter, chunk style, without salt",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Peanut butter"
+        ]
+      },
+      "note": "chunky"
+    },
+    "172470": {
+      "food": "Peanut butter, smooth style, without salt",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Peanut butter"
+        ]
+      }
+    },
+    "172473": {
+      "food": "Soy sauce made from soy and wheat (shoyu), low sodium",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Soy sauce (light)"
+        ]
+      },
+      "note": "Japanese low-sodium shoyu; the row is Chinese light soy sauce"
+    },
+    "172688": {
+      "food": "Bread, whole-wheat, commercially prepared",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Wholemeal bread (Shanghai)"
+        ]
+      },
+      "note": "a retail wholemeal loaf; the row is one Chinese wholemeal loaf with crust"
+    },
+    "173042": {
+      "food": "Grape juice, canned or bottled, unsweetened",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Grape juice"
+        ]
+      }
+    },
+    "173227": {
+      "food": "Beverages, tea, black, brewed",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Black tea"
+        ]
+      }
+    },
+    "173414": {
+      "food": "Cheese, cheddar",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Cheese (cheddar)"
+        ]
+      }
+    },
+    "173418": {
+      "food": "Cheese, cream",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Cream cheese"
+        ]
+      }
+    },
+    "173687": {
+      "food": "Fish, salmon, chinook, smoked",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Salmon (smoked)"
+        ]
+      },
+      "note": "chinook; the row names no species"
+    },
+    "173708": {
+      "food": "Fish, tuna, light, canned in oil, drained solids",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Tuna (canned)"
+        ]
+      },
+      "note": "packed in oil; the row does not name the packing medium"
+    },
+    "173709": {
+      "food": "Fish, tuna, light, canned in water, drained solids",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Tuna (canned)"
+        ]
+      },
+      "note": "packed in water; the row does not name the packing medium"
+    },
+    "173933": {
+      "food": "Apple juice, canned or bottled, unsweetened",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Apple juice"
+        ]
+      }
+    },
+    "173944": {
+      "food": "Bananas, raw",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Banana"
+        ]
+      }
+    },
+    "174683": {
+      "food": "Grapes, red or green (European type)",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Grape"
+        ]
+      }
+    },
+    "175138": {
+      "food": "Fish, salmon, pink, raw",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Salmon (raw)"
+        ],
+        "boiled": [
+          "Salmon (boiled)"
+        ],
+        "steamed": [
+          "Salmon (boiled)"
+        ]
+      },
+      "note": "pink salmon (Oncorhynchus gorbuscha); the row names no species"
+    },
+    "175167": {
+      "food": "Fish, salmon, Atlantic, farmed, raw",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Salmon (raw)"
+        ],
+        "boiled": [
+          "Salmon (boiled)"
+        ],
+        "steamed": [
+          "Salmon (boiled)"
+        ]
+      }
+    },
+    "175175": {
+      "food": "Fish, salmon, pink, canned, drained solids",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Salmon (canned)"
+        ]
+      }
+    },
+    "175179": {
+      "food": "Crustaceans, shrimp, raw",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Shrimp (boiled)"
+        ],
+        "steamed": [
+          "Shrimp (boiled)"
+        ],
+        "blanched": [
+          "Shrimp (boiled)"
+        ]
+      }
+    },
+    "321360": {
+      "food": "Tomatoes, grape, raw",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Tomato (raw)"
+        ],
+        "boiled": [
+          "Tomato (boiled)"
+        ],
+        "steamed": [
+          "Tomato (boiled)"
+        ],
+        "blanched": [
+          "Tomato (boiled)"
+        ],
+        "fried": [
+          "Tomato (stir-fried)"
+        ]
+      },
+      "note": "a ripe-tomato cultivar; the row names none"
+    },
+    "1104962": {
+      "food": "Onions, white, raw",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Onion (boiled)"
+        ],
+        "steamed": [
+          "Onion (boiled)"
+        ],
+        "blanched": [
+          "Onion (boiled)"
+        ],
+        "fried": [
+          "Onion (stir-fried)"
+        ]
+      },
+      "note": "a bulb-onion cultivar; the row names none"
+    },
+    "1999634": {
+      "food": "Tomato, roma",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Tomato (raw)"
+        ],
+        "boiled": [
+          "Tomato (boiled)"
+        ],
+        "steamed": [
+          "Tomato (boiled)"
+        ],
+        "blanched": [
+          "Tomato (boiled)"
+        ],
+        "fried": [
+          "Tomato (stir-fried)"
+        ]
+      },
+      "note": "a ripe-tomato cultivar; the row names none"
+    },
+    "2258588": {
+      "food": "Peppers, bell, green, raw",
+      "match": "variant",
+      "rows": {
+        "fried": [
+          "Bell pepper (stir-fried)"
+        ]
+      },
+      "note": "the row does not name the colour"
+    },
+    "2258589": {
+      "food": "Peppers, bell, yellow, raw",
+      "match": "variant",
+      "rows": {
+        "fried": [
+          "Bell pepper (stir-fried)"
+        ]
+      },
+      "note": "the row does not name the colour"
+    },
+    "2258590": {
+      "food": "Peppers, bell, red, raw",
+      "match": "variant",
+      "rows": {
+        "fried": [
+          "Bell pepper (stir-fried)"
+        ]
+      },
+      "note": "the row does not name the colour"
+    },
+    "2258591": {
+      "food": "Peppers, bell, orange, raw",
+      "match": "variant",
+      "rows": {
+        "fried": [
+          "Bell pepper (stir-fried)"
+        ]
+      },
+      "note": "the row does not name the colour"
+    },
+    "2346399": {
+      "food": "Cherries, sweet, dark red, raw",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Cherry"
+        ]
+      }
+    },
+    "2346403": {
+      "food": "Potatoes, gold, without skin, raw",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Potato (boiled)"
+        ],
+        "steamed": [
+          "Potato (boiled)"
+        ],
+        "blanched": [
+          "Potato (boiled)"
+        ],
+        "fried": [
+          "Potato (stir-fried)"
+        ]
+      },
+      "note": "a potato cultivar; the row names none"
+    },
+    "2685572": {
+      "food": "Cabbage, bok choy, raw",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Brassica rapa var. chinensis (boiled)"
+        ],
+        "steamed": [
+          "Brassica rapa var. chinensis (boiled)"
+        ],
+        "blanched": [
+          "Brassica rapa var. chinensis (boiled)"
+        ],
+        "fried": [
+          "Brassica rapa var. chinensis (stir-fried)"
+        ]
+      }
+    },
+    "2710826": {
+      "food": "Corn, sweet, yellow and white kernels, fresh, raw",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Corn (boiled)"
+        ],
+        "steamed": [
+          "Corn (boiled)"
+        ]
+      }
+    },
+    "9000102": {
+      "food": "Milk, soy, unsweetened, unfortified",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Soy milk"
+        ]
+      },
+      "note": "unsweetened; the row does not say whether its soy milk is sweetened"
+    },
+    "9000103": {
+      "food": "Milk, oat, unsweetened, unfortified",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Oat milk"
+        ]
+      },
+      "note": "unsweetened; the row does not say whether its oat milk is sweetened"
+    },
+    "9000142": {
+      "food": "Noodles, brown rice, dry",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Rice noodles (boiled"
+        ],
+        "fried": [
+          "Rice noodles (stir-fried)"
+        ]
+      },
+      "note": "brown-rice noodles; the row is rice noodles of unstated milling"
+    },
+    "9000162": {
+      "food": "Ramen noodles, brown rice, dry",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Rice noodles (boiled"
+        ],
+        "fried": [
+          "Rice noodles (stir-fried)"
+        ]
+      },
+      "note": "brown-rice noodles; the row is rice noodles of unstated milling"
+    },
+    "9000172": {
+      "food": "Pasta, brown rice, dry",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Rice noodles (boiled"
+        ],
+        "fried": [
+          "Rice noodles (stir-fried)"
+        ]
+      },
+      "note": "brown-rice noodles; the row is rice noodles of unstated milling"
+    },
+    "81001115": {
+      "food": "Rice vermicelli (bifun), dry",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Rice noodles (boiled"
+        ],
+        "fried": [
+          "Rice noodles (stir-fried)"
+        ]
+      }
+    },
+    "81002005": {
+      "food": "Sweet potato, Japanese (satsumaimo), with skin, raw",
+      "match": "variant",
+      "rows": {
+        "baked": [
+          "Sweet potato (roasted)"
+        ],
+        "grilled": [
+          "Sweet potato (roasted)"
+        ],
+        "steamed": [
+          "Sweet potato (steamed)"
+        ],
+        "boiled": [
+          "Sweet potato (steamed)"
+        ]
+      },
+      "note": "a sweet-potato cultivar; the row names none"
+    },
+    "81006183": {
+      "food": "Tomato, cherry, red, raw",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Tomato (raw)"
+        ],
+        "boiled": [
+          "Tomato (boiled)"
+        ],
+        "steamed": [
+          "Tomato (boiled)"
+        ],
+        "blanched": [
+          "Tomato (boiled)"
+        ],
+        "fried": [
+          "Tomato (stir-fried)"
+        ]
+      },
+      "note": "a ripe-tomato cultivar; the row names none"
+    },
+    "81006263": {
+      "food": "Broccoli, florets, raw",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Broccoli (boiled)"
+        ],
+        "steamed": [
+          "Broccoli (boiled)"
+        ],
+        "blanched": [
+          "Broccoli (boiled)"
+        ],
+        "fried": [
+          "Broccoli (stir-fried)"
+        ]
+      }
+    },
+    "81006361": {
+      "food": "Lettuce, iceberg (head), hydroponic, raw",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Lettuce (raw)"
+        ],
+        "boiled": [
+          "Lettuce (boiled)"
+        ],
+        "blanched": [
+          "Lettuce (boiled)"
+        ],
+        "steamed": [
+          "Lettuce (boiled)"
+        ]
+      },
+      "note": "a Lactuca sativa cultivar; the row names none"
+    },
+    "81007144": {
+      "food": "Lychee, raw",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "litchi"
+        ]
+      }
+    },
+    "81008004": {
+      "food": "Enoki mushrooms (enokitake), raw",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Flammulina filiformis (boiled)"
+        ],
+        "steamed": [
+          "Flammulina filiformis (boiled)"
+        ],
+        "baked": [
+          "Flammulina filiformis (roasted)"
+        ],
+        "grilled": [
+          "Flammulina filiformis (roasted)"
+        ]
+      }
+    },
+    "81013025": {
+      "food": "Yogurt, whole milk, plain, unsweetened",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Yogurt (sugar-free)"
+        ]
+      }
+    },
+    "82007615": {
+      "food": "Croissant, ordinary, from bakery",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Croissant"
+        ]
+      }
+    },
+    "82013033": {
+      "food": "Olive, green, in brine",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Olive (green, pickled)"
+        ]
+      }
+    },
+    "82020906": {
+      "food": "Tofu, silky, prepacked",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Tofu (soft)"
+        ]
+      }
+    },
+    "82024009": {
+      "food": "Speculoos biscuit",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Lotus Biscoff"
+        ]
+      },
+      "note": "speculoos; the row is the Lotus Biscoff brand of speculoos"
+    },
+    "83110799": {
+      "food": "Biscuits, digestive, plain",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Digestive biscuit"
+        ]
+      }
+    },
+    "83110866": {
+      "food": "Rice, brown, basmati, raw",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Rice (South of China, boiled)",
+          "Rice (Northeast of China, boiled)"
+        ],
+        "steamed": [
+          "Rice (South of China, boiled)",
+          "Rice (Northeast of China, boiled)"
+        ]
+      },
+      "note": "brown rice; the rows are milled rice (two regional samples averaged)"
+    },
+    "83120360": {
+      "food": "Cheese, Mozzarella, fresh",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Cheese (mozzarella)"
+        ]
+      }
+    },
+    "83130527": {
+      "food": "Peas, frozen, raw",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Peas (boiled)"
+        ],
+        "steamed": [
+          "Peas (boiled)"
+        ],
+        "blanched": [
+          "Peas (boiled)"
+        ]
+      }
+    },
+    "83140323": {
+      "food": "Grapes, red",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Grape"
+        ]
+      }
+    },
+    "83140339": {
+      "food": "Melon, Canteloupe-type, flesh only",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Cantaloupe"
+        ]
+      }
+    },
+    "84000105": {
+      "food": "Apple, pink lady, unpeeled, raw",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Apple"
+        ]
+      }
+    },
+    "84003324": {
+      "food": "Cucumber, telegraph, unpeeled, raw",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Cucumber (raw)"
+        ],
+        "fried": [
+          "Cucumber (stir-fried)"
+        ]
+      },
+      "note": "a long-cucumber cultivar"
+    },
+    "84006159": {
+      "food": "Oil, canola",
+      "match": "variant",
+      "rows": {
+        "*": [
+          "Colza oil"
+        ]
+      },
+      "note": "canola is the low-erucic cultivar of colza (rapeseed, Brassica napus) oil"
+    },
+    "84006177": {
+      "food": "Oil, olive",
+      "match": "same",
+      "rows": {
+        "*": [
+          "Olive oil"
+        ]
+      }
+    },
+    "84006225": {
+      "food": "Onion, mature, brown skinned, peeled, raw",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Onion (boiled)"
+        ],
+        "steamed": [
+          "Onion (boiled)"
+        ],
+        "blanched": [
+          "Onion (boiled)"
+        ],
+        "fried": [
+          "Onion (stir-fried)"
+        ]
+      },
+      "note": "a bulb-onion cultivar; the row names none"
+    },
+    "84007308": {
+      "food": "Potato, new, peeled, raw",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Potato (boiled)"
+        ],
+        "steamed": [
+          "Potato (boiled)"
+        ],
+        "blanched": [
+          "Potato (boiled)"
+        ],
+        "fried": [
+          "Potato (stir-fried)"
+        ]
+      },
+      "note": "a potato cultivar; the row names none"
+    },
+    "84008215": {
+      "food": "Seed, sunflower",
+      "match": "same",
+      "rows": {
+        "baked": [
+          "Sunflower seeds (roasted)"
+        ],
+        "fried": [
+          "Sunflower seeds (roasted)"
+        ]
+      }
+    },
+    "84009035": {
+      "food": "Sweet potato, orange flesh, peeled, fresh, raw",
+      "match": "variant",
+      "rows": {
+        "baked": [
+          "Sweet potato (roasted)"
+        ],
+        "grilled": [
+          "Sweet potato (roasted)"
+        ],
+        "steamed": [
+          "Sweet potato (steamed)"
+        ],
+        "boiled": [
+          "Sweet potato (steamed)"
+        ]
+      },
+      "note": "a sweet-potato cultivar; the row names none"
+    },
+    "84009039": {
+      "food": "Sweet potato, white flesh, peeled, raw",
+      "match": "variant",
+      "rows": {
+        "baked": [
+          "Sweet potato (roasted)"
+        ],
+        "grilled": [
+          "Sweet potato (roasted)"
+        ],
+        "steamed": [
+          "Sweet potato (steamed)"
+        ],
+        "boiled": [
+          "Sweet potato (steamed)"
+        ]
+      },
+      "note": "a sweet-potato cultivar; the row names none"
+    },
+    "84009115": {
+      "food": "Tea, black, brewed, decaffeinated",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Black tea"
+        ]
+      },
+      "note": "decaffeinated"
+    },
+    "86000076": {
+      "food": "Rice, brown, short-grain (pudding rice), raw",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Rice (South of China, boiled)",
+          "Rice (Northeast of China, boiled)"
+        ],
+        "steamed": [
+          "Rice (South of China, boiled)",
+          "Rice (Northeast of China, boiled)"
+        ]
+      },
+      "note": "brown rice; the rows are milled rice (two regional samples averaged)"
+    },
+    "86001088": {
+      "food": "Tuna, canned in oil",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Tuna (canned)"
+        ]
+      },
+      "note": "packed in oil; the row does not name the packing medium"
+    },
+    "86001548": {
+      "food": "Prawns, tiger, farmed, raw, frozen",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Shrimp (boiled)"
+        ],
+        "steamed": [
+          "Shrimp (boiled)"
+        ],
+        "blanched": [
+          "Shrimp (boiled)"
+        ]
+      },
+      "note": "tiger prawns; the row is shrimp"
+    },
+    "86001654": {
+      "food": "Shrimp, deep-water, boiled, in brine",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Shrimp (boiled)"
+        ]
+      }
+    },
+    "86001659": {
+      "food": "Salmon, Pacific, wild, raw",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Salmon (raw)"
+        ],
+        "boiled": [
+          "Salmon (boiled)"
+        ],
+        "steamed": [
+          "Salmon (boiled)"
+        ]
+      },
+      "note": "Pacific salmon (Oncorhynchus); the row names no species"
+    },
+    "87004065": {
+      "food": "Bread, rye",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Rye bread"
+        ]
+      }
+    },
+    "88544408": {
+      "food": "Lettuce",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Lettuce (raw)"
+        ],
+        "boiled": [
+          "Lettuce (boiled)"
+        ],
+        "blanched": [
+          "Lettuce (boiled)"
+        ],
+        "steamed": [
+          "Lettuce (boiled)"
+        ]
+      },
+      "note": "a Lactuca sativa cultivar; the row names none"
+    },
+    "88747894": {
+      "food": "Soybeans, black, mature seeds, raw",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Soy (boiled)"
+        ]
+      },
+      "note": "black-seeded soybean; the row names no seed colour"
+    },
+    "89000119": {
+      "food": "Macaroni, whole wheat",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Spaghetti (boiled)",
+          "Penne (boiled)"
+        ]
+      },
+      "note": "whole-wheat pasta; the rows are durum pasta of unstated extraction"
+    },
+    "89000158": {
+      "food": "Rice, wholegrain",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Rice (South of China, boiled)",
+          "Rice (Northeast of China, boiled)"
+        ],
+        "steamed": [
+          "Rice (South of China, boiled)",
+          "Rice (Northeast of China, boiled)"
+        ]
+      },
+      "note": "brown rice; the rows are milled rice (two regional samples averaged)"
+    },
+    "89028913": {
+      "food": "Potato, unpeeled, average, raw",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Potato (boiled)"
+        ],
+        "steamed": [
+          "Potato (boiled)"
+        ],
+        "blanched": [
+          "Potato (boiled)"
+        ],
+        "fried": [
+          "Potato (stir-fried)"
+        ]
+      },
+      "note": "a potato cultivar; the row names none"
+    },
+    "89032731": {
+      "food": "Noodle, whole wheat",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Noodles (boiled)"
+        ]
+      },
+      "note": "whole-wheat noodles; the row is wheat noodles of unstated extraction"
+    },
+    "89034234": {
+      "food": "Onion, red onion",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Onion (boiled)"
+        ],
+        "steamed": [
+          "Onion (boiled)"
+        ],
+        "blanched": [
+          "Onion (boiled)"
+        ],
+        "fried": [
+          "Onion (stir-fried)"
+        ]
+      },
+      "note": "a bulb-onion cultivar; the row names none"
+    },
+    "91000344": {
+      "food": "Onion yellow",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Onion (boiled)"
+        ],
+        "steamed": [
+          "Onion (boiled)"
+        ],
+        "blanched": [
+          "Onion (boiled)"
+        ],
+        "fried": [
+          "Onion (stir-fried)"
+        ]
+      },
+      "note": "a bulb-onion cultivar; the row names none"
+    },
+    "91000358": {
+      "food": "Napa cabbage",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Chinese cabbage (boiled)"
+        ],
+        "steamed": [
+          "Chinese cabbage (boiled)"
+        ],
+        "blanched": [
+          "Chinese cabbage (boiled)"
+        ],
+        "fried": [
+          "Chinese cabbage (stir-fried)"
+        ]
+      }
+    },
+    "91000827": {
+      "food": "Millet grains or coarsely-ground grains wholegrain",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Millet (boiled)"
+        ],
+        "steamed": [
+          "Millet (boiled)"
+        ]
+      }
+    },
+    "91006908": {
+      "food": "Dark chocolate 85% cocoa",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Chocolate (dark)"
+        ]
+      },
+      "note": "the row names no cacao share"
+    },
+    "92008112": {
+      "food": "Oil, olive, Extra Virgin",
+      "match": "same",
+      "rows": {
+        "*": [
+          "Olive oil"
+        ]
+      }
+    },
+    "93000161": {
+      "food": "Tomatoes, salad type (beefsteak), raw",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Tomato (raw)"
+        ],
+        "boiled": [
+          "Tomato (boiled)"
+        ],
+        "steamed": [
+          "Tomato (boiled)"
+        ],
+        "blanched": [
+          "Tomato (boiled)"
+        ],
+        "fried": [
+          "Tomato (stir-fried)"
+        ]
+      },
+      "note": "a ripe-tomato cultivar; the row names none"
+    },
+    "93000471": {
+      "food": "Coffee, brewed, 10% infusion",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Americano"
+        ]
+      },
+      "note": "filter-brewed coffee; the row is espresso diluted with water"
+    },
+    "94070055": {
+      "food": "Strawberry dried",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Dried strawberries"
+        ]
+      }
+    },
+    "94662726": {
+      "food": "Dark chocolate",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Chocolate (dark)"
+        ]
+      }
+    },
+    "94704962": {
+      "food": "Millet raw",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Millet (boiled)"
+        ],
+        "steamed": [
+          "Millet (boiled)"
+        ]
+      }
+    },
+    "95236198": {
+      "food": "Scallops, raw",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Scallop (boiled)"
+        ],
+        "steamed": [
+          "Scallop (boiled)"
+        ]
+      }
+    },
+    "95401253": {
+      "food": "Cod, fresh, raw",
+      "match": "same",
+      "rows": {
+        "boiled": [
+          "Cod (boiled)"
+        ],
+        "steamed": [
+          "Cod (boiled)"
+        ],
+        "fried": [
+          "Cod (pan-fried)"
+        ]
+      }
+    },
+    "95577573": {
+      "food": "Pistachio nuts, roasted, unsalted",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Pistachios (roasted)"
+        ]
+      }
+    },
+    "96007230": {
+      "food": "Cantaloupe, fresh",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Cantaloupe"
+        ]
+      }
+    },
+    "96008004": {
+      "food": "Oranges, blood, raw",
+      "match": "variant",
+      "rows": {
+        "raw": [
+          "Orange"
+        ]
+      },
+      "note": "blood orange, a sweet-orange cultivar"
+    },
+    "96122400": {
+      "food": "Salmon, raw",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Salmon (raw)"
+        ],
+        "boiled": [
+          "Salmon (boiled)"
+        ],
+        "steamed": [
+          "Salmon (boiled)"
+        ]
+      }
+    },
+    "96122410": {
+      "food": "Salmon, smoked",
+      "match": "same",
+      "rows": {
+        "raw": [
+          "Salmon (smoked)"
+        ]
+      }
+    },
+    "96128100": {
+      "food": "Prawns, raw",
+      "match": "variant",
+      "rows": {
+        "boiled": [
+          "Shrimp (boiled)"
+        ],
+        "steamed": [
+          "Shrimp (boiled)"
+        ],
+        "blanched": [
+          "Shrimp (boiled)"
+        ]
+      },
+      "note": "prawns; the row is shrimp"
+    }
+  }
+}
