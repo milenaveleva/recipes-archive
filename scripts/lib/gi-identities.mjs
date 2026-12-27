@@ -1,10 +1,12 @@
 /**
  * The reviewed GI food-identity table (src/data/gi-identities.json): each identity is one
  * food in one form and state, its GI the mean (or, for a subgroup, the median) of the
- * Atkinson rows it cites, so the value is a pure function of the reference table.
+ * Atkinson (or reviewed literature) rows it cites, so the value is a pure function of the
+ * reference table.
  *
  * A reference is "<table>#<food number>" for a study row (2021 = Atkinson 2021
- * Supplemental Table 1; 2008 / 2008-A2 = Atkinson 2008 Tables A1 / A2) or
+ * Supplemental Table 1; 2008 / 2008-A2 = Atkinson 2008 Tables A1 / A2; lit = a reviewed
+ * study row of src/data/gi-literature.json) or
  * "<table>|<exact name>" for one of the table's own official means.
  */
 
@@ -61,7 +63,7 @@ export function variantKeys(identity) {
   return [...Object.values(v.cooking ?? {}), v.mashed, v.dough, v.biscuit, v.juice].filter(Boolean);
 }
 
-const TABLE = { 2021: 'Atkinson 2021', 2008: 'Atkinson 2008 Table A1', '2008-A2': 'Atkinson 2008 Table A2' };
+const TABLE = { 2021: 'Atkinson 2021', 2008: 'Atkinson 2008 Table A1', '2008-A2': 'Atkinson 2008 Table A2', lit: 'literature (gi-literature.json)' };
 
 /**
  * Citation line for an identity: its label, then each table it draws on with the rows or
