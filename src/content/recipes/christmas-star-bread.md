@@ -106,24 +106,24 @@ nutrition:
       - "puff pastry"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.566
-    estimatedShare: 0.072
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.84
+    estimatedShare: 0.136
     ratios:
-      oligos: 1.566
+      oligos: 0.84
       fructose: 0
       polyols: 0
       lactose: 0.003
     perServing:
-      fructan_g: 0.398
-      gos_g: 0.056
+      fructan_g: 0.225
+      gos_g: 0.011
       excessFructose_g: 0
       lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.456
+      total_g: 0.239
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

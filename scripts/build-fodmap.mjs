@@ -13,7 +13,8 @@
  *                  species (scripts/lib/fodmap/species.mjs): the table values of the merged foods
  *                  of that species and the literature values of scripts/lib/fodmap/sources/,
  *                  scaled to this food's dry matter, so dried, fresh and flour forms share one
- *                  measurement. Literature values on cooked or canned food count only for
+ *                  measurement; a compilation has a vote only where none of the papers it draws
+ *                  on has a value (scripts/lib/fodmap/pool.mjs). Literature values on cooked or canned food count only for
  *                  species with no uncooked value (cooking water leaches GOS and fructans).
  *   3. borrowed  — the same median over the species' botanical family (then the family's
  *                  fallback family), times the species' processing factor.
@@ -51,6 +52,7 @@ import { fileURLToPath } from 'node:url';
 import { speciesOf, FAMILY_FALLBACK, SPECIES } from './lib/fodmap/species.mjs';
 import { compositeOf, INGREDIENTS } from './lib/fodmap/composites.mjs';
 import { freezeCategoryDefaults, categoryDefault, categoryKey, serializeCategoryDefaults } from './lib/fodmap/category.mjs';
+import { median, supersededBy, pooled, borrowQuality, floorHolds } from './lib/fodmap/pool.mjs';
 import { SOURCES } from './lib/tables/contract.mjs';
 
 const HERE = fileURLToPath(new URL('.', import.meta.url));
@@ -82,11 +84,6 @@ const statedQuality = (f, field) => f.quality?.[field] ?? null;
 const FIELDS_ALL = [...FIELDS, 'water_g'];
 const factorOf = new Map(SPECIES.map(([id, , , o = {}]) => [id, o.factor ?? 1]));
 
-const median = (xs) => {
-  const a = [...xs].sort((x, y) => x - y);
-  const m = a.length >> 1;
-  return a.length % 2 ? a[m] : (a[m - 1] + a[m]) / 2;
-};
 const r4 = (x) => Math.round(x * 1e4) / 1e4;
 
 log('reading merged foods …');
@@ -120,9 +117,11 @@ if (bundledFile) {
 // --- literature sources → normalised components
 const SRC = `${HERE}lib/fodmap/sources/`;
 const lit = [];
+const compiles = {};  // compilation → the source files it draws on
 for (const file of readdirSync(SRC).filter((x) => x.endsWith('.json')).sort()) {
   const src = JSON.parse(readFileSync(SRC + file, 'utf8'));
   const id = file.replace(/\.json$/, '');
+  if (src.compiles) compiles[id] = src.compiles;
   for (const food of src.foods) {
     const v = {};
     // Only a total-fructan assay counts: FOS or inulin alone understate wheat and onion
@@ -138,11 +137,16 @@ for (const file of readdirSync(SRC).filter((x) => x.endsWith('.json')).sort()) {
     lit.push({ ref: id, name: food.name, state: food.state ?? 'raw', basis: food.basis ?? 'fresh', moisture: food.moisture_g ?? null, v, sp: speciesOf(food.name, null) });
   }
 }
+for (const [id, primaries] of Object.entries(compiles)) {
+  for (const p of primaries) if (!lit.some((l) => l.ref === p)) throw new Error(`${id}.json compiles "${p}", which is not a source file`);
+}
 log(`  ${lit.length} literature foods, ${lit.filter((l) => l.sp).length} resolved to a species`);
 
 // --- water per species and state class, to put literature values on a dry-matter basis
 const DRY_STATES = new Set(['dried', 'flour', 'roasted']);
-const COOKED_STATES = new Set(['cooked', 'cooked-drained', 'canned']);
+// A food whose preparation the paper does not state counts, like a cooked one, only for a species
+// with no value known to be uncooked.
+const COOKED_STATES = new Set(['cooked', 'cooked-drained', 'canned', 'unknown']);
 // Drinks, oils, pastes and sauces made from a species are not the species itself: they take its
 // values but lend none, and their water says nothing about the plain food's.
 const DERIVED = /\b(drink|beverage|milk|juice|nectar|oil|butter|paste|sauce|spread|syrup|molasses|jam|marmalade|jelly|soup|broth|stock|dashi|tea|vinegar|wine|beer|liqueur|cider|tsukudani)\b/i;
@@ -151,7 +155,7 @@ const DRINK = /\b(drink|beverage|milk|juice|broth|stock|tea)\b/i;
 const plain = (f) => !DERIVED.test(f.name) || f.sp?.derived === true;
 // Merged foods named cooked or canned count as cooked values, like the literature's cooked states.
 const COOKED_NAME = /\b(cooked|boiled|canned|drained|steamed|simmered|stewed|fried|roasted|rehydrated|desalted)\b/i;
-const SNACK = /\b(cakes?|crackers?|biscuits?|cookies?|chips|crisps|bars?|muesli|granola|cereal)\b/i;
+const SNACK = /\b(cakes?|thins|crackers?|biscuits?|cookies?|chips|crisps|bars?|muesli|granola|cereal)\b/i;
 const waterBy = new Map();
 for (const f of merged) {
   if (!f.sp || f.per100g.water_g == null || !plain(f)) continue;
@@ -200,38 +204,20 @@ for (const f of merged) {
     push(pools.species, f.sp.id, 'sugars', e); push(pools.family, f.sp.family, 'sugars', e);
   }
 }
-for (const l of lit) {
-  // A drink, sauce or snack made from a species says nothing about the plain species.
-  if (!plain(l) || SNACK.test(l.name)) continue;
+// A drink, sauce or snack made from a species says nothing about the plain species.
+const lenders = lit.filter((l) => plain(l) && !SNACK.test(l.name));
+const superseded = supersededBy(lenders, compiles);
+for (const l of lenders) {
   const w = litWater(l);
   const cooked = COOKED_STATES.has(l.state);
   for (const [field, v] of Object.entries(l.v)) {
-    const e = { dm: v / (100 - w), share: (100 - w) / 100, ref: l.ref, cooked };
+    const e = { dm: v / (100 - w), share: (100 - w) / 100, ref: l.ref, cooked, superseded: superseded(l, field) };
     if (l.sp) { push(pools.species, l.sp.id, field, e); push(pools.family, l.sp.family, field, e); }
   }
   if (l.sp && l.v.fructose_g != null && l.v.glucose_g != null) {
     const e = { f: l.v.fructose_g / (100 - w), g: l.v.glucose_g / (100 - w), share: (100 - w) / 100, ref: l.ref, cooked };
     push(pools.species, l.sp.id, 'sugars', e); push(pools.family, l.sp.family, 'sugars', e);
   }
-}
-/**
- * Median per g dry matter of a pool, preferring uncooked values, with the donors' median dry
- * share; null when empty. Each source (a table or a paper) gets one vote: its own values
- * (several cultivars or ripeness stages) are reduced to their median first, so a paper that
- * prints many rows of one food does not outweigh the others. `refs` are those sources.
- */
-function pooled(entries) {
-  if (!entries?.length) return null;
-  const raw = entries.filter((e) => !e.cooked);
-  const use = raw.length ? raw : entries;
-  const bySource = new Map();
-  for (const e of use) {
-    const k = e.ref.split(':')[0];
-    if (!bySource.has(k)) bySource.set(k, []);
-    bySource.get(k).push(e);
-  }
-  const votes = [...bySource.values()].map((es) => ({ dm: median(es.map((e) => e.dm)), share: median(es.map((e) => e.share)) }));
-  return { dm: median(votes.map((v) => v.dm)), share: median(votes.map((v) => v.share)), n: use.length, refs: [...bySource.keys()].sort() };
 }
 /**
  * The donor pair of a fructose + glucose pool: the one donor whose excess fructose per g dry
@@ -257,8 +243,6 @@ function scaledShare(f, dmShare, donorShare) {
   const dryForm = DRY_NAME.test(f.name) || (f.per100g.water_g != null && f.per100g.water_g < 30);
   return !dryForm && donorShare > 0 && dmShare > DM_CAP * donorShare ? DM_CAP * donorShare : dmShare;
 }
-/** A borrowed value's quality: one independent source is a single-source estimate. */
-const borrowQuality = (refs) => (refs.length < 2 ? 'single-source' : 'borrowed');
 
 // --- none by nature
 const ANIMAL = /Finfish|Shellfish|Pork|Beef|Poultry|Lamb|Sausages|Egg/;
@@ -445,15 +429,11 @@ for (const f of targets) {
     let hit = null;
     if (f.sp && dmShare != null) {
       const only = f.sp.prefer?.[field];
-      const entries = pools.species.get(f.sp.id)?.[field];
-      const p = pooled(only ? entries?.filter((e) => only.includes(e.ref.split(':')[0])) : entries);
+      const p = pooled(pools.species.get(f.sp.id)?.[field], only);
       if (p) hit = { v: p.dm * 100 * scaledShare(f, dmShare, p.share), s: `species:${f.sp.id} (n ${p.n}; ${p.refs.join(', ')}${only ? `; ${f.sp.preferNote}` : ''})`, t: 'species', refs: p.refs };
       for (const b of f.sp.borrow) {
         const q = !hit && pooled(pools.species.get(b)?.[field]);
         if (q) hit = { v: q.dm * 100 * scaledShare(f, dmShare, q.share), s: `species:${b} (n ${q.n}; ${q.refs.join(', ')}; borrowed by ${f.sp.id})`, t: 'species', refs: q.refs };
-      }
-      if (!hit && f.sp.estimate?.[field] != null) {
-        rec.v[field] = f.sp.estimate[field]; rec.q[field] = 'estimated'; rec.s[field] = `estimate:${f.sp.id} (${f.sp.estimateNote})`; tally[field].species++; continue;
       }
       let fam = f.sp.family;
       while (!hit && fam) {
@@ -462,7 +442,7 @@ for (const f of targets) {
         fam = FAMILY_FALLBACK[fam];
       }
     }
-    if (hit) { rec.v[field] = r4(hit.v); rec.q[field] = borrowQuality(hit.refs); rec.s[field] = hit.s; tally[field][hit.t]++; applyFloor(rec, field); continue; }
+    if (hit) { rec.v[field] = r4(hit.v); rec.q[field] = borrowQuality(hit.refs); rec.s[field] = hit.s; tally[field][hit.t]++; if (floorHolds(field, f.sp.family, hit.t === 'species')) applyFloor(rec, field); continue; }
     rec.v[field] = null; // category default, second pass
   }
   out[f.fdcId] = rec;
@@ -593,20 +573,21 @@ const SOURDOUGH = {
   rye: lit2('pejcz-2020', 'Bread, rye, sourdough') / lit2('pejcz-2020', 'Bread, rye, yeast (dry leaven)'),
 };
 if (!(SOURDOUGH.wheat > 0 && SOURDOUGH.rye > 0)) throw new Error('sourdough ratios: Pejcz 2019/2020 rows not found');
-const breadPair = pooledPair(pools.species.get('bread')?.sugars);
 for (const f of targets) {
-  if (f.sp?.id !== 'bread' && f.sp?.id !== 'bread-rye') continue;
+  if (!['bread', 'bread-wholegrain', 'bread-rye'].includes(f.sp?.id)) continue;
   const rec = out[f.fdcId];
   const k = f.sp.id === 'bread-rye' ? SOURDOUGH.rye : SOURDOUGH.wheat;
   const v = { ...rec.v, fructan_g: r4(rec.v.fructan_g * k) };
   const q = { ...rec.q, fructan_g: 'estimated' };
   const s = { ...rec.s, fructan_g: `sourdough:${f.sp.id === 'bread-rye' ? 'pejcz-2020' : 'pejcz-2019'} (× ${r4(k)} of ${rec.s.fructan_g})` };
+  const donor = f.sp.id === 'bread-wholegrain' ? 'bread-wholegrain' : 'bread';
+  const breadPair = pooledPair(pools.species.get(donor)?.sugars);
   const share = dryShareOf(f);
   if (breadPair && share != null) {
     const sh = scaledShare(f, share, breadPair.share);
     v.fructose_g = r4(breadPair.f * 100 * sh); v.glucose_g = r4(breadPair.g * 100 * sh);
     q.fructose_g = q.glucose_g = borrowQuality(breadPair.refs);
-    s.fructose_g = s.glucose_g = `species:bread (n ${breadPair.n}; ${breadPair.refs.join(', ')}; pair of ${breadPair.donor})`;
+    s.fructose_g = s.glucose_g = `species:${donor} (n ${breadPair.n}; ${breadPair.refs.join(', ')}; pair of ${breadPair.donor})`;
   }
   (rec.variants ??= {}).sourdough = { v, q, s, c: rec.c };
 }

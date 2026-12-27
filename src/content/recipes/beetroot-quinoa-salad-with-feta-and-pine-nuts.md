@@ -177,24 +177,24 @@ nutrition:
       - "balsamic glaze"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.356
-    estimatedShare: 0.019
+    load: 4.922
+    estimatedShare: 0.017
     ratios:
-      oligos: 4.356
+      oligos: 4.922
       fructose: 1.131
       polyols: 0
       lactose: 0.015
     perServing:
-      fructan_g: 0.756
-      gos_g: 0.24
+      fructan_g: 0.876
+      gos_g: 0.236
       excessFructose_g: 0.17
       lactose_g: 0.015
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.181
+      total_g: 1.297
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

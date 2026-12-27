@@ -231,24 +231,24 @@ nutrition:
       - "pickled gherkins"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.732
-    estimatedShare: 0.015
+    load: 4.405
+    estimatedShare: 0.016
     ratios:
-      oligos: 4.732
+      oligos: 4.405
       fructose: 0
       polyols: 0
       lactose: 1.5
     perServing:
-      fructan_g: 0.397
-      gos_g: 0.808
+      fructan_g: 0.338
+      gos_g: 0.801
       excessFructose_g: 0
       lactose_g: 1.5
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.705
+      total_g: 2.639
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

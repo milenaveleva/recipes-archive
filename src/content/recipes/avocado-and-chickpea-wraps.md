@@ -103,9 +103,9 @@ nutrition:
     availableCarb_g: 47.6
   glycemic:
     gi: 43
-    gl: 19
+    gl: 20
     giBand: low
-    glBand: medium
+    glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
@@ -168,24 +168,24 @@ nutrition:
       - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.735
+    load: 3.068
     estimatedShare: 0
     ratios:
-      oligos: 3.735
+      oligos: 3.068
       fructose: 0.113
       polyols: 0.349
       lactose: 0.591
     perServing:
-      fructan_g: 0.623
-      gos_g: 0.491
+      fructan_g: 0.408
+      gos_g: 0.502
       excessFructose_g: 0.017
       lactose_g: 0.591
       sorbitol_g: 0.07
       mannitol_g: 0
-      total_g: 1.792
+      total_g: 1.588
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

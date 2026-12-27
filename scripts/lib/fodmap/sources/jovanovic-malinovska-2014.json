@@ -7,7 +7,7 @@
   "doi": "10.1080/10942912.2012.680221",
   "licence": "© Taylor & Francis; single values with citation"
  },
- "method": "Fresh fruits and vegetables grown in Macedonia (green markets, grocery stores, producers; April 2010 to March 2011), about 500 g per food, edible part vacuum-dried at 50 C and ground; moisture at 105 C. Low-molecular-weight carbohydrates extracted with 85 % ethanol at 50 C and measured by HPLC-RI (Zorbax NH2 carbohydrate column, acetonitrile/water 75:25): fructose, glucose, sucrose, sorbitol, mannitol, xylitol (Tables 1-2), 1-kestose (GF2), nystose (GF3), 1F-beta-fructofuranosylnystose (GF4), raffinose and stachyose (Tables 3-4). All values g/100 g fresh weight of edible sample, mean of three replicates (n = 3 analyses of one sample). nd = not detected and tr = trace are entered as 0 (noted per food); no LOD stated. Total fructans were not assayed enzymatically: Fig. 4 gives fructan by difference (phenol-sulphuric total water-soluble carbohydrate minus DNS free reducing sugars, after Arrizon) for 12 foods as a bar chart, with numbers printed only for Jerusalem artichoke, chicory root, garlic, white onion and scallion (in the notes, not as fructan_g). fos_g is the printed Total FOS (GF2+GF3+GF4) and lends no fructan value. Verbascose and lactose not analysed.",
+ "method": "Fresh fruits and vegetables grown in Macedonia (green markets, grocery stores, producers; April 2010 to March 2011), about 500 g per food, edible part vacuum-dried at 50 C and ground; moisture at 105 C. Low-molecular-weight carbohydrates extracted with 85 % ethanol at 50 C and measured by HPLC-RI (Zorbax NH2 carbohydrate column, acetonitrile/water 75:25): fructose, glucose, sucrose, sorbitol, mannitol, xylitol (Tables 1-2), 1-kestose (GF2), nystose (GF3), 1F-beta-fructofuranosylnystose (GF4), raffinose and stachyose (Tables 3-4). All values g/100 g fresh weight of edible sample, mean of three replicates (n = 3 analyses of one sample). nd = not detected is entered as 0; tr = trace as 0.03 for raffinose and stachyose, the midpoint of the 0.01–0.05 g/100 g fresh weight the text gives for them, and as 0 for the other components, which have no stated range (noted per food); no LOD stated. Total fructans were not assayed enzymatically: Fig. 4 gives fructan by difference (phenol-sulphuric total water-soluble carbohydrate minus DNS free reducing sugars, after Arrizon) for 12 foods as a bar chart, with numbers printed only for Jerusalem artichoke, chicory root, garlic, white onion and scallion (in the notes, not as fructan_g). fos_g is the printed Total FOS (GF2+GF3+GF4) and lends no fructan value. Verbascose and lactose not analysed.",
  "foods": [
   {
    "name": "Apple, Golden Delicious",
@@ -50,12 +50,12 @@
    "moisture_g": 87,
    "fos_g": 0.29,
    "raffinose_g": 0,
-   "stachyose_g": 0,
+   "stachyose_g": 0.03,
    "fructose_g": 3.96,
    "glucose_g": 2.33,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "FOS components (g/100 g FW): 1-kestose (GF2) 0.11, nystose (GF3) 0.11, 1F-beta-fructofuranosylnystose (GF4) 0.07; fos_g is the printed Total FOS column (0.29). Also reported (g/100 g FW): sucrose 1.93, xylitol 0.21. Not detected (nd), entered as 0: raffinose, sorbitol, mannitol; trace (tr, not quantified), entered as 0: stachyose. Mean of three replicate analyses of one ~500 g sample (Macedonia, April 2010 to March 2011)."
+   "note": "FOS components (g/100 g FW): 1-kestose (GF2) 0.11, nystose (GF3) 0.11, 1F-beta-fructofuranosylnystose (GF4) 0.07; fos_g is the printed Total FOS column (0.29). Also reported (g/100 g FW): sucrose 1.93, xylitol 0.21. Not detected (nd), entered as 0: raffinose, sorbitol, mannitol; trace (tr), entered as 0.03, the midpoint of the 0.01–0.05 g/100 g FW the text gives: stachyose. Mean of three replicate analyses of one ~500 g sample (Macedonia, April 2010 to March 2011)."
   },
   {
    "name": "Apricot",
@@ -65,13 +65,13 @@
    "basis": "fresh",
    "moisture_g": 87,
    "fos_g": 0.08,
-   "raffinose_g": 0,
-   "stachyose_g": 0,
+   "raffinose_g": 0.03,
+   "stachyose_g": 0.03,
    "fructose_g": 0.3,
    "glucose_g": 0.86,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "FOS components (g/100 g FW): 1-kestose (GF2) 0.08, nystose (GF3) nd, 1F-beta-fructofuranosylnystose (GF4) nd; fos_g is the printed Total FOS column (0.08). Also reported (g/100 g FW): sucrose 3.46, xylitol nd. Not detected (nd), entered as 0: sorbitol, mannitol; trace (tr, not quantified), entered as 0: raffinose, stachyose. Mean of three replicate analyses of one ~500 g sample (Macedonia, April 2010 to March 2011)."
+   "note": "FOS components (g/100 g FW): 1-kestose (GF2) 0.08, nystose (GF3) nd, 1F-beta-fructofuranosylnystose (GF4) nd; fos_g is the printed Total FOS column (0.08). Also reported (g/100 g FW): sucrose 3.46, xylitol nd. Not detected (nd), entered as 0: sorbitol, mannitol; trace (tr), entered as 0.03, the midpoint of the 0.01–0.05 g/100 g FW the text gives: raffinose, stachyose. Mean of three replicate analyses of one ~500 g sample (Macedonia, April 2010 to March 2011)."
   },
   {
    "name": "Blackberry",
@@ -245,12 +245,12 @@
    "moisture_g": 87,
    "fos_g": 0.09,
    "raffinose_g": 0,
-   "stachyose_g": 0,
+   "stachyose_g": 0.03,
    "fructose_g": 3.05,
    "glucose_g": 4.53,
    "sorbitol_g": 0.08,
    "mannitol_g": 0,
-   "note": "FOS components (g/100 g FW): 1-kestose (GF2) nd, nystose (GF3) 0.09, 1F-beta-fructofuranosylnystose (GF4) nd; fos_g is the printed Total FOS column (0.09). Also reported (g/100 g FW): sucrose 6.48, xylitol nd. Not detected (nd), entered as 0: raffinose, mannitol; trace (tr, not quantified), entered as 0: stachyose. Mean of three replicate analyses of one ~500 g sample (Macedonia, April 2010 to March 2011)."
+   "note": "FOS components (g/100 g FW): 1-kestose (GF2) nd, nystose (GF3) 0.09, 1F-beta-fructofuranosylnystose (GF4) nd; fos_g is the printed Total FOS column (0.09). Also reported (g/100 g FW): sucrose 6.48, xylitol nd. Not detected (nd), entered as 0: raffinose, mannitol; trace (tr), entered as 0.03, the midpoint of the 0.01–0.05 g/100 g FW the text gives: stachyose. Mean of three replicate analyses of one ~500 g sample (Macedonia, April 2010 to March 2011)."
   },
   {
    "name": "Melon, Polidor",
@@ -260,13 +260,13 @@
    "basis": "fresh",
    "moisture_g": 88,
    "fos_g": 0.3,
-   "raffinose_g": 0,
-   "stachyose_g": 0,
+   "raffinose_g": 0.03,
+   "stachyose_g": 0.03,
    "fructose_g": 2.48,
    "glucose_g": 3.2,
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "FOS components (g/100 g FW): 1-kestose (GF2) 0.19, nystose (GF3) 0.11, 1F-beta-fructofuranosylnystose (GF4) tr; fos_g is the printed Total FOS column (0.30). Also reported (g/100 g FW): sucrose 3.65, xylitol nd. Not detected (nd), entered as 0: sorbitol, mannitol; trace (tr, not quantified), entered as 0: raffinose, stachyose. Mean of three replicate analyses of one ~500 g sample (Macedonia, April 2010 to March 2011)."
+   "note": "FOS components (g/100 g FW): 1-kestose (GF2) 0.19, nystose (GF3) 0.11, 1F-beta-fructofuranosylnystose (GF4) tr; fos_g is the printed Total FOS column (0.30). Also reported (g/100 g FW): sucrose 3.65, xylitol nd. Not detected (nd), entered as 0: sorbitol, mannitol; trace (tr), entered as 0.03, the midpoint of the 0.01–0.05 g/100 g FW the text gives: raffinose, stachyose. Mean of three replicate analyses of one ~500 g sample (Macedonia, April 2010 to March 2011)."
   },
   {
    "name": "Mulberry, black",

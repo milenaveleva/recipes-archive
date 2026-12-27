@@ -213,24 +213,24 @@ nutrition:
       - "white cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.698
-    estimatedShare: 0
+    load: 2.293
+    estimatedShare: 0.801
     ratios:
-      oligos: 1.698
+      oligos: 2.293
       fructose: 0.376
       polyols: 0.005
       lactose: 0.027
     perServing:
-      fructan_g: 0.43
-      gos_g: 0.079
+      fructan_g: 0.616
+      gos_g: 0.072
       excessFructose_g: 0.056
       lactose_g: 0.027
       sorbitol_g: 0
       mannitol_g: 0.001
-      total_g: 0.594
+      total_g: 0.772
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

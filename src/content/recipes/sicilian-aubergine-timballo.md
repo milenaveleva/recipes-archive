@@ -147,7 +147,7 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: 0
@@ -215,24 +215,24 @@ nutrition:
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.112
-    estimatedShare: 0
+    load: 6.488
+    estimatedShare: 0.363
     ratios:
-      oligos: 6.112
+      oligos: 6.488
       fructose: 2.417
       polyols: 1.059
       lactose: 0.29
     perServing:
-      fructan_g: 1.273
-      gos_g: 0.09
+      fructan_g: 1.426
+      gos_g: 0.091
       excessFructose_g: 0.363
       lactose_g: 0.29
       sorbitol_g: 0.212
       mannitol_g: 0.001
-      total_g: 2.228
+      total_g: 2.381
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

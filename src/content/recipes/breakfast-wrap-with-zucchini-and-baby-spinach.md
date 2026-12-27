@@ -165,24 +165,24 @@ nutrition:
       - "reduced-fat Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.18
+    load: 1.496
     estimatedShare: 0
     ratios:
-      oligos: 1.18
+      oligos: 1.496
       fructose: 1.087
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.284
-      gos_g: 0.03
+      fructan_g: 0.381
+      gos_g: 0.039
       excessFructose_g: 0.163
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.477
+      total_g: 0.583
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

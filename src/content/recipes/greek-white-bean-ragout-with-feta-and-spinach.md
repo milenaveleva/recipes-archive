@@ -139,7 +139,7 @@ nutrition:
     sodium_mg: 726
     availableCarb_g: 59.6
   glycemic:
-    gi: 42
+    gi: 41
     gl: 24
     giBand: low
     glBand: high
@@ -207,24 +207,24 @@ nutrition:
       - "whole-wheat pita bread"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.335
+    load: 6.816
     estimatedShare: 0
     ratios:
-      oligos: 6.335
+      oligos: 6.816
       fructose: 4.319
       polyols: 0
       lactose: 0.013
     perServing:
-      fructan_g: 1.057
-      gos_g: 0.581
+      fructan_g: 1.173
+      gos_g: 0.594
       excessFructose_g: 0.648
       lactose_g: 0.013
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.298
+      total_g: 2.428
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

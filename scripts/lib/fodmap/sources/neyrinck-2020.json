@@ -7,7 +7,12 @@
   "doi": "10.3390/nu12092824",
   "licence": "CC BY 4.0"
  },
- "method": "Literature compilation (medians); inulin-type fructans from Van Loo 1995, Moshfegh 1999, Praznik 2014, Kalala 2017, Biesiekierski 2011, Muir 2007; FOS from Van Loo, Moshfegh, Biesiekierski, Muir 2009, Campbell 1997; GOS from Biesiekierski 2011, Muir 2009. nd and tr read as 0.",
+ "method": "Literature compilation (medians); inulin-type fructans from Van Loo 1995, Moshfegh 1999, Praznik 2014, Kalala 2017, Biesiekierski 2011, Muir 2007; FOS from Van Loo, Moshfegh, Biesiekierski, Muir 2009, Campbell 1997; GOS from Biesiekierski 2011, Muir 2009. nd and tr read as 0 (no range is given for a trace).",
+ "compiles": [
+  "biesiekierski-2011",
+  "muir-2007",
+  "muir-2009"
+ ],
  "foods": [
   {
    "name": "Biscuit, chocolate chip",
@@ -166,21 +171,25 @@
    "rangeFos": "[nd - 0,8]"
   },
   {
-   "name": "Corn, whole grain",
-   "state": "as-sold",
+   "name": "Corn, sweet",
+   "state": "raw",
    "basis": "fresh",
    "table": "Table S2",
    "category": "Cereals products / Cereals",
+   "nameOriginal": "Corn, whole grain",
+   "note": "The values are those of Muir 2007 and 2009, raw sweet corn, the only plain corn of the papers it draws on.",
    "fructan_g": 0,
    "fos_g": 0,
    "gos_g": 0
   },
   {
-   "name": "Quinoa",
-   "state": "as-sold",
+   "name": "Pasta, quinoa, boiled",
+   "state": "cooked-drained",
    "basis": "fresh",
    "table": "Table S2",
    "category": "Cereals products / Cereals",
+   "nameOriginal": "Quinoa",
+   "note": "The values are those of Biesiekierski 2011, boiled quinoa pasta, not the grain.",
    "fructan_g": 0.14,
    "fos_g": 0,
    "gos_g": 0
@@ -196,11 +205,13 @@
    "rangeFos": "[nd - 0,38]"
   },
   {
-   "name": "semolina",
-   "state": "as-sold",
+   "name": "Couscous, cooked",
+   "state": "cooked",
    "basis": "fresh",
    "table": "Table S2",
    "category": "Cereals products / Cereals",
+   "nameOriginal": "semolina",
+   "note": "The values are those of Biesiekierski 2011, cooked couscous.",
    "fructan_g": 0.73,
    "fos_g": 0,
    "gos_g": 0
@@ -283,31 +294,37 @@
    "fos_g": 2.4
   },
   {
-   "name": "Pasta, gnocchi",
-   "state": "as-sold",
+   "name": "Gnocchi, potato, boiled",
+   "state": "cooked-drained",
    "basis": "fresh",
    "table": "Table S2",
    "category": "Cereals products / Pasta",
+   "nameOriginal": "Pasta, gnocchi",
+   "note": "The values are those of Biesiekierski 2011, boiled potato gnocchi.",
    "fructan_g": 0.6,
    "fos_g": 0,
    "gos_g": 0
   },
   {
-   "name": "Pasta, wheat",
-   "state": "as-sold",
+   "name": "Pasta, wheat, boiled",
+   "state": "cooked-drained",
    "basis": "fresh",
    "table": "Table S2",
    "category": "Cereals products / Pasta",
+   "nameOriginal": "Pasta, wheat",
+   "note": "The values are those of Biesiekierski 2011, boiled wheat pasta.",
    "fructan_g": 0.34,
    "fos_g": 0,
    "gos_g": 0
   },
   {
-   "name": "Noodles, rice stick",
-   "state": "as-sold",
+   "name": "Noodles, rice stick, boiled",
+   "state": "cooked-drained",
    "basis": "fresh",
    "table": "Table S2",
    "category": "Cereals products / Rice",
+   "nameOriginal": "Noodles, rice stick",
+   "note": "The values are those of Biesiekierski 2011, boiled rice stick noodles.",
    "fructan_g": 0,
    "fos_g": 0,
    "gos_g": 0
@@ -323,11 +340,13 @@
    "gos_g": 0
   },
   {
-   "name": "Rice, polished",
-   "state": "as-sold",
+   "name": "Rice, white, cooked",
+   "state": "cooked",
    "basis": "fresh",
    "table": "Table S2",
    "category": "Cereals products / Rice",
+   "nameOriginal": "Rice, polished",
+   "note": "The values are those of Biesiekierski 2011, cooked white rice.",
    "fructan_g": 0,
    "fos_g": 0,
    "gos_g": 0
@@ -1188,12 +1207,13 @@
    "gos_g": 0
   },
   {
-   "name": "Beans, green",
+   "name": "Beans, haricot, boiled",
    "state": "cooked-drained",
    "basis": "fresh",
    "table": "Table S2",
    "category": "Vegetables / Vegetables",
-   "note": "Cooked",
+   "note": "Cooked. The values are those of Biesiekierski 2011, boiled haricot beans, not green beans.",
+   "nameOriginal": "Beans, green",
    "fructan_g": 0.26,
    "fos_g": 0,
    "gos_g": 1.09
@@ -1513,11 +1533,13 @@
    "fructan_g": 0
   },
   {
-   "name": "Mushroom",
+   "name": "Mushroom, button",
    "state": "raw",
    "basis": "fresh",
    "table": "Table S2",
    "category": "Vegetables / Vegetables",
+   "nameOriginal": "Mushroom",
+   "note": "The values are those of Muir 2007 and 2009, raw button mushroom, the only mushroom of the papers it draws on.",
    "fructan_g": 0,
    "fos_g": 0.33,
    "gos_g": 0

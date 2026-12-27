@@ -189,24 +189,24 @@ nutrition:
       - "cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.983
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.403
     estimatedShare: 0
     ratios:
-      oligos: 0.983
+      oligos: 1.403
       fructose: 0.192
       polyols: 0.001
       lactose: 0.04
     perServing:
-      fructan_g: 0.247
-      gos_g: 0.048
+      fructan_g: 0.364
+      gos_g: 0.057
       excessFructose_g: 0.029
       lactose_g: 0.04
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.364
+      total_g: 0.49
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

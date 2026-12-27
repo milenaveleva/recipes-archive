@@ -7,7 +7,7 @@
   "doi": "10.1021/jf802700e",
   "licence": "© ACS; single values with citation"
  },
- "method": "HPLC with evaporative light scattering detection (Waters 2424). Fructose, glucose, sorbitol and mannitol on a Waters Sugar-Pak column (water + EDTA, 90 °C); raffinose, stachyose, nystose (GF3), kestose (GF2), lactose and sucrose on a Waters High-Performance Carbohydrate column (acetonitrile/water 75:25). Hot-water (80 °C) extraction of 1 g freeze-dried food, filtered (0.22 µm, OASIS HLB). The same pooled Melbourne samples as Muir 2007 (FSANZ protocol, 10 stores); all raw except chickpeas (soaked and boiled). Each food extracted and analysed in triplicate (n 3). Detection limit 0.05 g/L extract (nystose 0.1 g/L); quantification 0.25-0.5 g/L (nystose 0.5-1 g/L). nd = analysed but not detected, recorded 0; tr = trace detected only, left out. No total-fructan assay here: nystose + kestose are short-chain FOS only (longer FOS not separated, verbascose not identified), recorded as nystose_g / kestose_g and their sum fos_g, never fructan_g. Values g/100 g fresh weight as eaten (Tables 1 and 2), with the printed % moisture. The excess-fructose column (fructose − glucose) is derived and not recorded. Table 3 repeats eleven of these rows (rounded) beside other studies' values; those other values are not recorded.",
+ "method": "HPLC with evaporative light scattering detection (Waters 2424). Fructose, glucose, sorbitol and mannitol on a Waters Sugar-Pak column (water + EDTA, 90 °C); raffinose, stachyose, nystose (GF3), kestose (GF2), lactose and sucrose on a Waters High-Performance Carbohydrate column (acetonitrile/water 75:25). Hot-water (80 °C) extraction of 1 g freeze-dried food, filtered (0.22 µm, OASIS HLB). The same pooled Melbourne samples as Muir 2007 (FSANZ protocol, 10 stores); all raw except chickpeas (soaked and boiled). Each food extracted and analysed in triplicate (n 3). Detection limit 0.05 g/L extract (nystose 0.1 g/L); quantification 0.25-0.5 g/L (nystose 0.5-1 g/L). nd = analysed but not detected, recorded 0; tr = trace detected only, recorded 0 (the paper gives no g/100 g range for it). No total-fructan assay here: nystose + kestose are short-chain FOS only (longer FOS not separated, verbascose not identified), recorded as nystose_g / kestose_g and their sum fos_g, never fructan_g. Values g/100 g fresh weight as eaten (Tables 1 and 2), with the printed % moisture. The excess-fructose column (fructose − glucose) is derived and not recorded. Table 3 repeats eleven of these rows (rounded) beside other studies' values; those other values are not recorded.",
  "foods": [
   {
    "name": "Asparagus",
@@ -42,7 +42,9 @@
    "raffinose_g": 0,
    "stachyose_g": 0,
    "lactose_g": 0,
-   "note": "nd (analysed, not detected; recorded 0): sorbitol, mannitol, raffinose, stachyose. tr (trace detected only, not quantified; left out): nystose, kestose. Lactose analysed, none detected in any vegetable (Results text)."
+   "nystose_g": 0,
+   "kestose_g": 0,
+   "note": "nd (analysed, not detected; recorded 0): sorbitol, mannitol, raffinose, stachyose. tr (trace detected only, not quantified, no range given; recorded 0): nystose, kestose. Lactose analysed, none detected in any vegetable (Results text)."
   },
   {
    "name": "Artichoke, Jerusalem",
@@ -59,7 +61,8 @@
    "stachyose_g": 0,
    "nystose_g": 0,
    "lactose_g": 0,
-   "note": "nd (analysed, not detected; recorded 0): fructose, sorbitol, mannitol, raffinose, stachyose, nystose. tr (trace detected only, not quantified; left out): kestose. Lactose analysed, none detected in any vegetable (Results text)."
+   "kestose_g": 0,
+   "note": "nd (analysed, not detected; recorded 0): fructose, sorbitol, mannitol, raffinose, stachyose, nystose. tr (trace detected only, not quantified, no range given; recorded 0): kestose. Lactose analysed, none detected in any vegetable (Results text)."
   },
   {
    "name": "Beans, green",
@@ -304,7 +307,9 @@
    "stachyose_g": 0.57,
    "nystose_g": 0,
    "lactose_g": 0,
-   "note": "nd (analysed, not detected; recorded 0): sorbitol, mannitol, nystose. tr (trace detected only, not quantified; left out): fructose, kestose. Lactose analysed, none detected in any vegetable (Results text). Soaked and then boiled before analysis (the only cooked sample); whether drained is not stated."
+   "fructose_g": 0,
+   "kestose_g": 0,
+   "note": "nd (analysed, not detected; recorded 0): sorbitol, mannitol, nystose. tr (trace detected only, not quantified, no range given; recorded 0): fructose, kestose. Lactose analysed, none detected in any vegetable (Results text). Soaked and then boiled before analysis (the only cooked sample); whether drained is not stated."
   },
   {
    "name": "Chicory, leaves",
@@ -556,7 +561,9 @@
    "stachyose_g": 0,
    "kestose_g": 0,
    "lactose_g": 0,
-   "note": "nd (analysed, not detected; recorded 0): sorbitol, raffinose, stachyose, kestose. tr (trace detected only, not quantified; left out): mannitol, nystose. Lactose analysed, none detected in any vegetable (Results text)."
+   "mannitol_g": 0,
+   "nystose_g": 0,
+   "note": "nd (analysed, not detected; recorded 0): sorbitol, raffinose, stachyose, kestose. tr (trace detected only, not quantified, no range given; recorded 0): mannitol, nystose. Lactose analysed, none detected in any vegetable (Results text)."
   },
   {
    "name": "Lettuce, red coral",
@@ -1003,7 +1010,8 @@
    "raffinose_g": 0,
    "stachyose_g": 0,
    "nystose_g": 0,
-   "note": "nd (analysed, not detected; recorded 0): sorbitol, mannitol, raffinose, stachyose, nystose. tr (trace detected only, not quantified; left out): kestose."
+   "kestose_g": 0,
+   "note": "nd (analysed, not detected; recorded 0): sorbitol, mannitol, raffinose, stachyose, nystose. tr (trace detected only, not quantified, no range given; recorded 0): kestose."
   },
   {
    "name": "Blackberry",
@@ -1019,7 +1027,8 @@
    "raffinose_g": 0,
    "stachyose_g": 0,
    "nystose_g": 0,
-   "note": "nd (analysed, not detected; recorded 0): mannitol, raffinose, stachyose, nystose. tr (trace detected only, not quantified; left out): kestose."
+   "kestose_g": 0,
+   "note": "nd (analysed, not detected; recorded 0): mannitol, raffinose, stachyose, nystose. tr (trace detected only, not quantified, no range given; recorded 0): kestose."
   },
   {
    "name": "Blueberry",
@@ -1453,7 +1462,8 @@
    "raffinose_g": 0,
    "stachyose_g": 0,
    "nystose_g": 0,
-   "note": "nd (analysed, not detected; recorded 0): raffinose, stachyose, nystose. tr (trace detected only, not quantified; left out): kestose."
+   "kestose_g": 0,
+   "note": "nd (analysed, not detected; recorded 0): raffinose, stachyose, nystose. tr (trace detected only, not quantified, no range given; recorded 0): kestose."
   },
   {
    "name": "Peach, white",
@@ -1469,7 +1479,8 @@
    "raffinose_g": 0,
    "stachyose_g": 0,
    "nystose_g": 0,
-   "note": "nd (analysed, not detected; recorded 0): mannitol, raffinose, stachyose, nystose. tr (trace detected only, not quantified; left out): kestose."
+   "kestose_g": 0,
+   "note": "nd (analysed, not detected; recorded 0): mannitol, raffinose, stachyose, nystose. tr (trace detected only, not quantified, no range given; recorded 0): kestose."
   },
   {
    "name": "Peach, yellow",
@@ -1539,7 +1550,8 @@
    "raffinose_g": 0,
    "stachyose_g": 0,
    "nystose_g": 0,
-   "note": "nd (analysed, not detected; recorded 0): sorbitol, mannitol, raffinose, stachyose, nystose. tr (trace detected only, not quantified; left out): kestose."
+   "kestose_g": 0,
+   "note": "nd (analysed, not detected; recorded 0): sorbitol, mannitol, raffinose, stachyose, nystose. tr (trace detected only, not quantified, no range given; recorded 0): kestose."
   },
   {
    "name": "Raspberry",

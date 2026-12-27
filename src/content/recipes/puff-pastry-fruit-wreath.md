@@ -113,24 +113,24 @@ nutrition:
       - "fruit spread or fruit sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.577
-    estimatedShare: 0.144
+    load: 0.847
+    estimatedShare: 0.098
     ratios:
-      oligos: 0.577
+      oligos: 0.847
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.147
-      gos_g: 0.026
+      fructan_g: 0.223
+      gos_g: 0.031
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.173
+      total_g: 0.254
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

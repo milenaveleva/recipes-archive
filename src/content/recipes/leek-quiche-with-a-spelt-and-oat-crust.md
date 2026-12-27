@@ -135,7 +135,7 @@ nutrition:
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: C
     points: 3
@@ -189,24 +189,24 @@ nutrition:
       - "Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.663
-    estimatedShare: 0.101
+    load: 5.897
+    estimatedShare: 0.113
     ratios:
-      oligos: 6.663
+      oligos: 5.897
       fructose: 0.894
       polyols: 0
       lactose: 0.396
     perServing:
-      fructan_g: 1.337
-      gos_g: 0.092
+      fructan_g: 1.187
+      gos_g: 0.087
       excessFructose_g: 0.134
       lactose_g: 0.396
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.959
+      total_g: 1.804
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

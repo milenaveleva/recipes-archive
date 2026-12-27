@@ -151,24 +151,24 @@ nutrition:
       - "plant-based crème fraîche"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 9.958
-    estimatedShare: 0
+    load: 6.048
+    estimatedShare: 0.304
     ratios:
-      oligos: 9.958
+      oligos: 6.048
       fructose: 2.873
       polyols: 0.333
       lactose: 0
     perServing:
-      fructan_g: 1.274
-      gos_g: 1.249
+      fructan_g: 0.559
+      gos_g: 1.251
       excessFructose_g: 0.431
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.067
-      total_g: 3.02
+      total_g: 2.308
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

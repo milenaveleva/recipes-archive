@@ -109,7 +109,7 @@ nutrition:
     sodium_mg: 78
     availableCarb_g: 8.9
   glycemic:
-    gi: 35
+    gi: 36
     gl: 3
     giBand: low
     glBand: low
@@ -159,24 +159,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.053
-    estimatedShare: 0.031
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.581
+    estimatedShare: 0
     ratios:
-      oligos: 1.053
+      oligos: 0.563
       fructose: 0.581
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.144
-      gos_g: 0.167
+      fructan_g: 0
+      gos_g: 0.168
       excessFructose_g: 0.087
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.398
+      total_g: 0.256
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

@@ -186,24 +186,24 @@ nutrition:
       - "wonton wrappers"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.051
-    estimatedShare: 0.243
+    load: 4.427
+    estimatedShare: 0.266
     ratios:
-      oligos: 5.051
+      oligos: 4.427
       fructose: 0.03
       polyols: 0.088
       lactose: 0
     perServing:
-      fructan_g: 0.959
-      gos_g: 0.16
+      fructan_g: 0.812
+      gos_g: 0.141
       excessFructose_g: 0.005
       lactose_g: 0
       sorbitol_g: 0.018
       mannitol_g: 0
-      total_g: 1.141
+      total_g: 0.975
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

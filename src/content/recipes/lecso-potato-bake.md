@@ -124,7 +124,7 @@ nutrition:
     availableCarb_g: 46.4
   glycemic:
     gi: 75
-    gl: 33
+    gl: 34
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -190,24 +190,24 @@ nutrition:
       - "trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.77
+    load: 5.969
     estimatedShare: 0
     ratios:
-      oligos: 6.77
+      oligos: 5.969
       fructose: 1.083
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.247
-      gos_g: 0.107
+      fructan_g: 1.098
+      gos_g: 0.096
       excessFructose_g: 0.162
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.516
+      total_g: 1.356
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

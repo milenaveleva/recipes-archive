@@ -185,24 +185,24 @@ nutrition:
       - "whole-wheat croutons"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.931
+    load: 6.221
     estimatedShare: 0.053
     ratios:
-      oligos: 6.931
+      oligos: 6.221
       fructose: 1.014
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.359
-      gos_g: 0.08
+      fructan_g: 1.208
+      gos_g: 0.061
       excessFructose_g: 0.152
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.591
+      total_g: 1.422
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

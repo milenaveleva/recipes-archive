@@ -150,24 +150,24 @@ nutrition:
       - "vital wheat gluten"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.585
-    estimatedShare: 0.024
+    load: 4.682
+    estimatedShare: 0.021
     ratios:
-      oligos: 4.585
+      oligos: 4.682
       fructose: 0.676
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.938
-      gos_g: 0.016
+      fructan_g: 0.951
+      gos_g: 0.021
       excessFructose_g: 0.101
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.055
+      total_g: 1.074
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -115,7 +115,7 @@ nutrition:
     availableCarb_g: 32
   glycemic:
     gi: 46
-    gl: 14
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -173,24 +173,24 @@ nutrition:
       - "macadamia milk"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.631
-    estimatedShare: 0.153
+    load: 2.291
+    estimatedShare: 0.316
     ratios:
-      oligos: 1.631
+      oligos: 2.291
       fructose: 0.1
       polyols: 0
       lactose: 0.007
     perServing:
-      fructan_g: 0.308
+      fructan_g: 0.44
       gos_g: 0.181
       excessFructose_g: 0.015
       lactose_g: 0.007
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.511
+      total_g: 0.643
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

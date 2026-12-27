@@ -135,7 +135,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 40
+    measuredGiPct: 41
   nutriScore:
     grade: A
     points: 0
@@ -204,18 +204,18 @@ nutrition:
     load: 2.695
     estimatedShare: 1
     ratios:
-      oligos: 1.479
+      oligos: 1.628
       fructose: 0.87
       polyols: 0
       lactose: 2.695
     perServing:
-      fructan_g: 0.296
-      gos_g: 0
+      fructan_g: 0.323
+      gos_g: 0.002
       excessFructose_g: 0.131
       lactose_g: 2.695
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.121
+      total_g: 3.151
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -138,24 +138,24 @@ nutrition:
       - "grated Trappist cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.061
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.964
     estimatedShare: 0
     ratios:
-      oligos: 1.061
+      oligos: 0.964
       fructose: 0.413
       polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 0.265
-      gos_g: 0.037
+      fructan_g: 0.233
+      gos_g: 0.047
       excessFructose_g: 0.062
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.365
+      total_g: 0.344
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

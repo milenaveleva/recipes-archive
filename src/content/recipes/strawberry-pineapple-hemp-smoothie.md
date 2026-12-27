@@ -147,24 +147,24 @@ nutrition:
       - "fermented soy probiotic drink"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.54
-    estimatedShare: 0.165
+    load: 4.736
+    estimatedShare: 0.161
     ratios:
-      oligos: 4.54
+      oligos: 4.736
       fructose: 2.8
       polyols: 0
       lactose: 0.021
     perServing:
-      fructan_g: 0.225
+      fructan_g: 0.264
       gos_g: 1.137
       excessFructose_g: 0.42
       lactose_g: 0.021
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.803
+      total_g: 1.842
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -14,10 +14,13 @@
  * (yeast-leavened bread keeps about half the flour's fructans, Laurent 2020). `derived` marks a species that is
  * itself a drink (soy milk): its drinks lend their values, which other drinks and sauces do not.
  * `borrow` names species whose values come before the family's (a whole spring onion takes the
- * onion bulb's); `estimate` gives per-100 g values, with `estimateNote` saying why, for a
- * species no source has measured, used before any family value. `prefer` limits a component's
- * species pool to the named sources (an owner rule, `preferNote` saying which).
+ * onion bulb's). `prefer` limits a component's species pool to the named sources (an owner rule,
+ * `preferNote` saying which); two entries may share an id, so a rule can hold for some names of a
+ * species only.
  */
+
+// Any bread, roll, cracker, wrap or pastry; not a sauce, "bread and butter" pickles or breadfruit.
+const BREAD = String.raw`(?!.*\b(sauce|pickles?|bread-?fruit)\b).*\b(bread|rolls?|bagels?|baguettes?|buns?|pita|naan|focaccia|ciabatta|brioche|croissants?|mantou|tortillas?|chapati|roti|crackers?|grissini|breadcrumbs?|croutons?|pastry|wonton)\b`;
 
 /** [id, family, pattern, options] */
 export const SPECIES = [
@@ -39,14 +42,14 @@ export const SPECIES = [
   ['rice-noodle', 'rice', /\b(glass|cellophane|bean thread|mung bean|starch) noodles?\b|\bnoodles?,? (glass|cellophane|bean thread)\b|\b(harusame|dangmyeon|fensi)\b/],
   // Pasta made without wheat, before the pulses and grains it is made from
   ['pasta-pulse', 'pulse', /\b(lentil|chickpea|pea|bean|edamame|soy) (pasta|spaghetti|penne|fusilli|noodles?|macaroni)\b/],
-  ['pasta-gf', 'maize', /\b(gluten[- ]free|corn|maize|quinoa|brown rice|rice) (pasta|spaghetti|penne|fusilli|macaroni|lasagn\w*)\b|\bpasta,? (gluten[- ]free|corn|rice)\b/],
+  ['pasta-gf', 'maize', /\b(gluten[- ]free|corn|maize|quinoa|brown rice|rice) (pasta|spaghetti|penne|fusilli|macaroni|lasagn\w*)\b|\bpasta,? (gluten[- ]free|corn|rice|quinoa)\b/],
   // Onion family (fructans)
   ['garlic-chive', 'allium', /\b(garlic chives?|chinese chives?|nira)\b/],
-  // The green leaves of spring onion are the low-FODMAP swap for onion (Iacovou 2015, Monash);
-  // no open source publishes their fructans, so they carry a stated estimate (build-fodmap.mjs)
-  // and never borrow the bulb's.
-  ['spring-onion-green', 'allium', /\bonions?, young green, tops only\b|\b(spring onions?|scallions?|green onions?|welsh onions?|negi)[, ]+(greens?|green tops?|tops?( only)?|green parts?|leaves|leaf[- ]type)\b|\bgreen (parts?|tops?) of (spring onions?|scallions?|green onions?)\b|\bha-?negi\b/,
-    { estimate: { fructan_g: 0.3 }, estimateNote: 'no published total-fructan value for the green leaves is open; set at the level of the low-FODMAP vegetables Monash lists the greens with (Iacovou 2015), an estimate' }],
+  // The green parts of spring onion and leek hold no detectable fructan (Muir 2007), unlike their
+  // bulbs, and the spring-onion greens are the low-FODMAP swap for onion (Iacovou 2015): each is its
+  // own species, which neither takes nor lends the bulb's value.
+  ['spring-onion-green', 'allium', /\bonions?, young green, tops only\b|\bonions?, spring,? (leaves|greens?|tops?)\b|\b(spring onions?|scallions?|green onions?|welsh onions?|negi)[, ]+(greens?|green tops?|tops?( only)?|green parts?|leaves|leaf[- ]type)\b|\bgreen (parts?|tops?) of (spring onions?|scallions?|green onions?)\b|\bha-?negi\b/],
+  ['leek-green', 'allium', /\bleeks?,? (leaves|greens?|green (parts?|tops?)|tops?)\b|\bgreen (parts?|tops?) of leeks?\b/],
   // AFCD's "Shallot" is the Australian name for spring onion (92 % water); wakegi is a leaf onion.
   // A whole spring onion (bulb and leaves) borrows the onion bulb's values, never the allium
   // family's, whose median is lifted by garlic, shallot and chives.
@@ -59,7 +62,7 @@ export const SPECIES = [
   ['garlic', 'allium', /\bgarlic\b/],
   ['onion', 'allium', /\bonions?\b/],
   // Chicory and thistle family roots (inulin)
-  ['jerusalem-artichoke', 'inulin-root', /\b(jerusalem artichokes?|sunchokes?|topinambur)\b/],
+  ['jerusalem-artichoke', 'inulin-root', /\b(jerusalem[- ]artichokes?|artichokes?,? jerusalem|sunchokes?|topinambur)\b/],
   ['artichoke', 'inulin-root', /\bartichokes?\b/],
   ['chicory-root', 'inulin-root', /\bchicory,? root|\bchicory root\b/],
   ['salsify', 'inulin-root', /\b(salsify|scorzonera)\b/],
@@ -70,8 +73,12 @@ export const SPECIES = [
   ['cardoon', 'inulin-root', /\bcardoons?\b/],
   // Pulses (galacto-oligosaccharides)
   ['bean-sprout', 'sprout', /\b(bean ?sprouts?|mung bean sprouts?|soybean sprouts?|moyashi)\b|\bsprouted (mung|soy|lentils?|chickpeas?|beans?)\b|\b(mung|soy) ?beans?,?.*\bsprouted\b|\bsprouts?,? (mung|soy)/],
+  // Pod beans grown to maturity and sold dry (flageolet, French, runner) are pulses; a dried green
+  // pod, filed under vegetables, is not. Mature yardlong beans are cowpeas.
+  ['cowpea', 'pulse', /\byardlong beans?\b.*\b(mature|dried|dry)\b/, { cat: /Legumes/ }],
+  ['bean-dried', 'pulse', /\bflageolets?\b|\b(french|runner|wax) beans?\b.*\b(mature|dried|dry)\b|\bbeans?,? (french|runner|wax)\b.*\b(mature|dried|dry)\b/, { cat: /Legumes/ }],
   ['green-bean', 'pod', /\b(green|string|snap|french|wax|runner|yardlong|haricots? verts?) beans?\b|\bbeans?,? (green|string|snap|french|wax|runner|yardlong)\b/],
-  ['snow-pea', 'pod', /\b(snow ?peas?|sugar ?snap|mange ?tout|mangetout|pea pods?)\b/],
+  ['snow-pea', 'pod', /\b(snow ?peas?|peas?, (snow|edible[- ]podded)|sugar ?snap|mange ?tout|mangetout|pea pods?)\b/],
   ['edamame', 'pulse', /\b(edamame|green soybeans?|soybeans?,? green)\b/],
   ['tofu-silken', 'soymilk', /\b(silken|silky|soft|kinugoshi) tofu\b|\btofu,? (silken|silky|soft)\b|\bdouhua\b/],
   ['tofu', 'soy-product', /\b(tofu|bean ?curd|aburaage|atsuage|yuba|douhua|okara)\b/],
@@ -84,8 +91,8 @@ export const SPECIES = [
   ['mung-bean', 'pulse', /\b(mung|green gram|moong)\b/],
   ['urad', 'pulse', /\b(urad|black gram|mungo)\b/],
   ['adzuki', 'pulse', /\b(adzuki|azuki)\b/],
-  ['broad-bean', 'pulse', /\b(broad ?beans?|fava|faba)\b/],
-  ['lima-bean', 'pulse', /\b(lima|butter) beans?\b/],
+  ['broad-bean', 'pulse', /\b(broad ?beans?|beans?,? broad|fava|faba)\b/],
+  ['lima-bean', 'pulse', /\b(lima|butter) beans?\b|\bbeans?,? (lima|butter)\b/],
   ['cowpea', 'pulse', /\b(cowpeas?|black[- ]?eyed?|blackeye)\b/],
   ['pigeon-pea', 'pulse', /\b(pigeon ?peas?|red gram|toor|tuvar)\b/],
   ['lupin', 'pulse', /\blupin/],
@@ -129,7 +136,13 @@ export const SPECIES = [
   ['teff', 'millet', /\bteff\b/],
   ['bread-sourdough', 'wheat', /\bsourdough\b/, { factor: 0.3 }],
   ['bread-rye', 'wheat', /\b(rye bread|pumpernickel|bread,? rye|rye,? bread|crispbread)\b/, { factor: 0.5 }],
-  ['bread', 'wheat', /^(?!.*\bsauce\b).*\b(bread|rolls?|bagels?|baguettes?|buns?|pita|naan|focaccia|ciabatta|brioche|croissants?|mantou|tortillas?|chapati|roti|crackers?|grissini|breadcrumbs?|croutons?|pastry|wonton)\b/, { factor: 0.5 }],
+  // Bread flour, chapati flour and pastry flour are flours, not breads.
+  ['wheat', 'wheat', /^(?!.*\b(gluten[- ]free|bread ?crumbs?|tortillas?)\b)(flours?|wheat flours?|grains, wheat flour)\b.*\b(bread|pastry|chapati|rolls?)\b/],
+  // A gluten-free bread is made of rice, maize or tapioca flour: it neither takes nor lends a wheat bread's values.
+  ['bread-gf', 'maize', new RegExp(`^(?=.*\\b(gluten|grain)[- ]free\\b)${BREAD}`)],
+  // Wholegrain wheat breads hold more fructan than white ones. The brown soda bread of the sources is a wheatmeal bread.
+  ['bread-wholegrain', 'wheat', new RegExp(`^(?=.*\\b(whole[- ]?(wheat|meal|grain)|graham|soda,? brown)\\b)${BREAD}`), { factor: 0.5 }],
+  ['bread', 'wheat', new RegExp(`^${BREAD}`), { factor: 0.5 }],
   ['pasta', 'wheat', /^(?!.*\bsauce\b).*\b(pasta|spaghetti|macaroni|penne|fusilli|lasagn\w*|noodles?|udon|somen|ramen|vermicelli|tagliatelle|linguine|orzo)\b/],
   ['rye', 'wheat', /\brye\b/],
   ['barley', 'wheat', /\b(barley|pearl barley)\b/],
@@ -214,10 +227,11 @@ export const SPECIES = [
   ['fig', 'dried-fruit', /\bfigs?\b/],
   ['raisin', 'dried-fruit', /\b(raisins?|sultanas?|currants?,? (dried|zante))\b/],
   ['grape', 'other-fruit', /\bgrapes?\b(?!fruit)/],
-  // Banana fructan follows Monash, whose current analyses rate a ripe banana high in fructans
-  // (owner rule): only the sources that measured fructans at that level lend it. Muir 2007's
-  // older assay found none, Chumpitazi 2018 and Ferjančič 2024 about 0.1 g.
-  ['banana', 'other-fruit', /\b(bananas?|plantains?)\b/, { prefer: { fructan_g: ['neyrinck-2020'] }, preferNote: 'fructan from the sources consistent with the Monash ripe-banana rating' }],
+  // Banana fructan: the owner's policy is to follow Monash's rating of a ripe banana as high in
+  // fructans, above what most direct assays find (0.1–0.2 g per 100 g). It holds for the raw, ripe
+  // fruit only: plantain, firm or unripe, dried, chipped and powdered banana take every source.
+  ['banana', 'other-fruit', /\bplantains?\b|\bbananas?\b.*\b(dried|dry|dehydrated|chips?|flour|powder|firm|unripe|underripe|green)\b|\b(dried|dehydrated|firm|unripe|underripe|green) bananas?\b/],
+  ['banana', 'other-fruit', /\bbananas?\b/, { prefer: { fructan_g: ['neyrinck-2020'] }, preferNote: 'owner policy: the ripe fruit follows the Monash high-fructan rating' }],
   ['mango', 'other-fruit', /\bmangos?(es)?\b/],
   ['persimmon', 'other-fruit', /\b(persimmons?|kaki)\b/],
   ['pomegranate', 'other-fruit', /\bpomegranates?\b/],
@@ -244,7 +258,7 @@ export const FAMILY_FALLBACK = {
 
 const compiled = SPECIES.map(([id, family, re, opts = {}]) => ({
   id, family, re, cat: opts.cat ?? null, factor: opts.factor ?? 1, derived: opts.derived ?? false,
-  borrow: opts.borrow ?? [], estimate: opts.estimate ?? null, estimateNote: opts.estimateNote ?? null,
+  borrow: opts.borrow ?? [],
   prefer: opts.prefer ?? null, preferNote: opts.preferNote ?? null,
 }));
 

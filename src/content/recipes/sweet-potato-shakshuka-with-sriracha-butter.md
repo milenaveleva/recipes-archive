@@ -156,7 +156,7 @@ nutrition:
     availableCarb_g: 49.9
   glycemic:
     gi: 82
-    gl: 40
+    gl: 39
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -230,24 +230,24 @@ nutrition:
       - "sriracha sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.871
-    estimatedShare: 0.087
+    load: 6.457
+    estimatedShare: 0.083
     ratios:
-      oligos: 5.871
+      oligos: 6.457
       fructose: 1.389
       polyols: 2.875
       lactose: 0.043
     perServing:
-      fructan_g: 1.117
-      gos_g: 0.057
+      fructan_g: 1.224
+      gos_g: 0.067
       excessFructose_g: 0.208
       lactose_g: 0.043
       sorbitol_g: 0
       mannitol_g: 0.575
-      total_g: 2
+      total_g: 2.118
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

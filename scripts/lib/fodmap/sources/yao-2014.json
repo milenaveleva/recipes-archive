@@ -132,15 +132,14 @@
    "note": "Fresh or canned not stated. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
   },
   {
-   "name": "Beans, green (continental)",
-   "nameOriginal": "Beans, continental",
-   "state": "raw",
+   "name": "Beans, continental",
+   "state": "unknown",
    "table": "Table 1 (Legumes), Present study columns",
    "n": 1,
    "basis": "fresh",
    "sorbitol_g": 0,
    "mannitol_g": 0,
-   "note": "Continental (flat green) beans; preparation not stated. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+   "note": "Listed under Legumes, beside the baked beans, so a pulse, not the green pod; preparation not stated. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
   },
   {
    "name": "Baked beans",

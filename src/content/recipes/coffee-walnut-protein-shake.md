@@ -133,24 +133,24 @@ nutrition:
       - "pea protein powder"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.663
-    estimatedShare: 0.86
+    load: 0.833
+    estimatedShare: 0.73
     ratios:
-      oligos: 0.663
+      oligos: 0.833
       fructose: 0
       polyols: 0.451
       lactose: 0
     perServing:
-      fructan_g: 0.131
-      gos_g: 0.059
+      fructan_g: 0.165
+      gos_g: 0.057
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.09
       mannitol_g: 0
-      total_g: 0.279
+      total_g: 0.313
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

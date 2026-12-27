@@ -187,13 +187,13 @@ nutrition:
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.065
-      gos_g: 0.037
+      fructan_g: 0.066
+      gos_g: 0.036
       excessFructose_g: 0.475
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.578
+      total_g: 0.577
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

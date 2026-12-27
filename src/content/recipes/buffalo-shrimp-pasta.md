@@ -91,7 +91,7 @@ nutrition:
     availableCarb_g: 52.8
   glycemic:
     gi: 53
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -161,24 +161,24 @@ nutrition:
       - "low-FODMAP hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.301
-    estimatedShare: 0.003
+    load: 1.953
+    estimatedShare: 0.944
     ratios:
-      oligos: 1.301
+      oligos: 1.953
       fructose: 0.701
       polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 0.355
-      gos_g: 0.031
+      fructan_g: 0.552
+      gos_g: 0.033
       excessFructose_g: 0.105
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.001
-      total_g: 0.492
+      total_g: 0.692
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

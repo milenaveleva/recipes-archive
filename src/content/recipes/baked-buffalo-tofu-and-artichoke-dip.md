@@ -156,24 +156,24 @@ nutrition:
       - "vegan cheese shreds"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 7.064
-    estimatedShare: 0.067
+    load: 1.361
+    estimatedShare: 0.994
     ratios:
-      oligos: 7.064
+      oligos: 1.361
       fructose: 0.148
       polyols: 0.25
       lactose: 0.75
     perServing:
-      fructan_g: 1.362
-      gos_g: 0.075
+      fructan_g: 0.219
+      gos_g: 0.077
       excessFructose_g: 0.022
       lactose_g: 0.75
       sorbitol_g: 0
       mannitol_g: 0.05
-      total_g: 2.259
+      total_g: 1.119
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

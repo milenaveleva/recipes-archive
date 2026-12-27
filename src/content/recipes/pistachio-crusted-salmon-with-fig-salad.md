@@ -191,24 +191,24 @@ nutrition:
       - "whole-wheat panko breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.423
-    estimatedShare: 0.813
+    load: 2.659
+    estimatedShare: 0.757
     ratios:
-      oligos: 2.423
+      oligos: 2.659
       fructose: 0.202
       polyols: 0.057
       lactose: 0.045
     perServing:
-      fructan_g: 0.131
-      gos_g: 0.595
+      fructan_g: 0.183
+      gos_g: 0.597
       excessFructose_g: 0.03
       lactose_g: 0.045
       sorbitol_g: 0.011
       mannitol_g: 0
-      total_g: 0.813
+      total_g: 0.867
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -148,24 +148,24 @@ nutrition:
       - "plant-based Greek-style yogurt"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.841
-    estimatedShare: 0.326
+    load: 2.19
+    estimatedShare: 0.289
     ratios:
-      oligos: 1.841
+      oligos: 2.19
       fructose: 0.073
       polyols: 0.901
       lactose: 0.007
     perServing:
-      fructan_g: 0.166
+      fructan_g: 0.236
       gos_g: 0.38
       excessFructose_g: 0.011
       lactose_g: 0.007
       sorbitol_g: 0.18
       mannitol_g: 0
-      total_g: 0.745
+      total_g: 0.814
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

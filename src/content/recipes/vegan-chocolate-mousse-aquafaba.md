@@ -126,13 +126,13 @@ nutrition:
     load: 3.027
     estimatedShare: 0
     ratios:
-      oligos: 0.254
+      oligos: 0.251
       fructose: 3.027
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.008
-      gos_g: 0.069
+      gos_g: 0.068
       excessFructose_g: 0.454
       lactose_g: 0
       sorbitol_g: 0

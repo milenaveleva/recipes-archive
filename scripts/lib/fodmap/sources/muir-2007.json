@@ -7,7 +7,7 @@
   "doi": "10.1021/jf070623x",
   "licence": "© ACS; single values with citation"
  },
- "method": "Total fructan by the Megazyme Fructan HK assay (AOAC 999.03 / AACC 32.32; sucrase/maltase then fructanase hydrolysis, HK/PGI/G6P-DH spectrophotometry; a total-fructan assay) in triplicate on freeze-dried samples; free fructose by the Megazyme sucrose/D-fructose/D-glucose kit, g/100 g fw. Sampling per FSANZ protocol: about 500 g edible portion from each of 5 supermarkets and 5 greengrocers in Melbourne, pooled (5 kg), homogenised, freeze-dried; all foods analysed raw. Values are the \"current\" columns of Tables 1 and 2, g/100 g fresh (as eaten) weight; the paper's % dw column gives moisture_g. Results are the average of 2–3 separate extractions (two for ND/trace foods, at least three for foods above 0.9 g/100 g dw), recorded as n 2 or 3 accordingly. Fructan ND = 0–0.4 g/100 g dw (recorded 0); tr = 0.5–0.9 g/100 g dw (not quantified, left out). The tables' \"others\" columns (Van Loo 1995 ranges; Campbell 1997 DP2–4 only) and NUTAB fructose (FSANZ) are other sources and are not recorded as values; rows that carry only those (kidney beans, celery, chicory root, daikon, garlic powder, Welsh, yellow and powdered onion, peas, snap peas, Idaho potato, taro, yam; gooseberry, Bosc and d'Anjou pear, unspecified peach, plantain, rhubarb) are left out. Average DP (Figure 2) is not recorded. Free fructose here is the enzymatic-kit value, which reads well above the HPLC values Muir 2009 measured on the same pooled samples; it is kept in each note and not as fructose_g, so the HPLC pairs of Muir 2009 stand.",
+ "method": "Total fructan by the Megazyme Fructan HK assay (AOAC 999.03 / AACC 32.32; sucrase/maltase then fructanase hydrolysis, HK/PGI/G6P-DH spectrophotometry; a total-fructan assay) in triplicate on freeze-dried samples; free fructose by the Megazyme sucrose/D-fructose/D-glucose kit, g/100 g fw. Sampling per FSANZ protocol: about 500 g edible portion from each of 5 supermarkets and 5 greengrocers in Melbourne, pooled (5 kg), homogenised, freeze-dried; all foods analysed raw. Values are the \"current\" columns of Tables 1 and 2, g/100 g fresh (as eaten) weight; the paper's % dw column gives moisture_g. Results are the average of 2–3 separate extractions (two for ND/trace foods, at least three for foods above 0.9 g/100 g dw), recorded as n 2 or 3 accordingly. Fructan ND = 0–0.4 g/100 g dw (recorded 0); tr = 0.5–0.9 g/100 g dw (not quantified; recorded as the midpoint, 0.7 g/100 g dw). The tables' \"others\" columns (Van Loo 1995 ranges; Campbell 1997 DP2–4 only) and NUTAB fructose (FSANZ) are other sources and are not recorded as values; rows that carry only those (kidney beans, celery, chicory root, daikon, garlic powder, Welsh, yellow and powdered onion, peas, snap peas, Idaho potato, taro, yam; gooseberry, Bosc and d'Anjou pear, unspecified peach, plantain, rhubarb) are left out. Average DP (Figure 2) is not recorded. Free fructose here is the enzymatic-kit value, which reads well above the HPLC values Muir 2009 measured on the same pooled samples; it is kept in each note and not as fructose_g, so the HPLC pairs of Muir 2009 stand.",
  "foods": [
   {
    "name": "Asparagus",
@@ -56,7 +56,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 93,
-   "note": "Dry matter 7 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.04–0.06 g/100 g fw at 7 % dry matter); not quantified, so fructan_g is left out. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.5 g/100 g fw (not this study's value)."
+   "fructan_g": 0.049,
+   "note": "Dry matter 7 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.04–0.06 g/100 g fw at 7 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.5 g/100 g fw (not this study's value)."
   },
   {
    "name": "Beetroot",
@@ -187,7 +188,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 85,
-   "note": "Dry matter 15 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.08–0.14 g/100 g fw at 15 % dry matter); not quantified, so fructan_g is left out. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.3 g/100 g fw (not this study's value)."
+   "fructan_g": 0.105,
+   "note": "Dry matter 15 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.08–0.14 g/100 g fw at 15 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.3 g/100 g fw (not this study's value)."
   },
   {
    "name": "Chives",
@@ -281,7 +283,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 90,
-   "note": "Dry matter 10 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.05–0.09 g/100 g fw at 10 % dry matter); not quantified, so fructan_g is left out. FSANZ NUTAB fructose printed alongside: 0.2 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 0.5 g"
+   "fructan_g": 0.07,
+   "note": "Dry matter 10 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.05–0.09 g/100 g fw at 10 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight. FSANZ NUTAB fructose printed alongside: 0.2 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 0.5 g"
   },
   {
    "name": "Endive, baby",
@@ -290,7 +293,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 90,
-   "note": "Dry matter 10 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.05–0.09 g/100 g fw at 10 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 0.3 g"
+   "fructan_g": 0.07,
+   "note": "Dry matter 10 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.05–0.09 g/100 g fw at 10 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight.; free fructose (enzymatic kit) 0.3 g"
   },
   {
    "name": "Fennel, bulb",
@@ -597,7 +601,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 84,
-   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.08–0.14 g/100 g fw at 16 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 0.9 g"
+   "fructan_g": 0.112,
+   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.08–0.14 g/100 g fw at 16 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight.; free fructose (enzymatic kit) 0.9 g"
   },
   {
    "name": "Pumpkin, butternut",
@@ -636,7 +641,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 89,
-   "note": "Dry matter 11 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.06–0.1 g/100 g fw at 11 % dry matter); not quantified, so fructan_g is left out. FSANZ NUTAB fructose printed alongside: 1.2 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 2.4 g"
+   "fructan_g": 0.077,
+   "note": "Dry matter 11 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.06–0.1 g/100 g fw at 11 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight. FSANZ NUTAB fructose printed alongside: 1.2 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 2.4 g"
   },
   {
    "name": "Tomato, Roma",
@@ -696,7 +702,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 87,
-   "note": "Dry matter 13 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.07–0.12 g/100 g fw at 13 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 1.2 g"
+   "fructan_g": 0.091,
+   "note": "Dry matter 13 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.07–0.12 g/100 g fw at 13 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight.; free fructose (enzymatic kit) 1.2 g"
   },
   {
    "name": "Zucchini",
@@ -716,7 +723,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 82,
-   "note": "Dry matter 18 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.09–0.16 g/100 g fw at 18 % dry matter); not quantified, so fructan_g is left out. FSANZ NUTAB fructose printed alongside: 5.5 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 6.4 g"
+   "fructan_g": 0.126,
+   "note": "Dry matter 18 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.09–0.16 g/100 g fw at 18 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight. FSANZ NUTAB fructose printed alongside: 5.5 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 6.4 g"
   },
   {
    "name": "Apple, Granny Smith, peeled",
@@ -726,7 +734,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 82,
-   "note": "Dry matter 18 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.09–0.16 g/100 g fw at 18 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 6.9 g"
+   "fructan_g": 0.126,
+   "note": "Dry matter 18 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.09–0.16 g/100 g fw at 18 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight.; free fructose (enzymatic kit) 6.9 g"
   },
   {
    "name": "Apple, Jonathan, unpeeled",
@@ -736,7 +745,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 82,
-   "note": "Dry matter 18 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.09–0.16 g/100 g fw at 18 % dry matter); not quantified, so fructan_g is left out. FSANZ NUTAB fructose printed alongside: 6.6 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 6.5 g"
+   "fructan_g": 0.126,
+   "note": "Dry matter 18 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.09–0.16 g/100 g fw at 18 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight. FSANZ NUTAB fructose printed alongside: 6.6 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 6.5 g"
   },
   {
    "name": "Apple, Jonathan, peeled",
@@ -746,7 +756,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 84,
-   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.08–0.14 g/100 g fw at 16 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 6.6 g"
+   "fructan_g": 0.112,
+   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.08–0.14 g/100 g fw at 16 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight.; free fructose (enzymatic kit) 6.6 g"
   },
   {
    "name": "Apple, Pink Lady, unpeeled",
@@ -767,7 +778,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 81,
-   "note": "Dry matter 19 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.1–0.17 g/100 g fw at 19 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 6.3 g"
+   "fructan_g": 0.133,
+   "note": "Dry matter 19 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.1–0.17 g/100 g fw at 19 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight.; free fructose (enzymatic kit) 6.3 g"
   },
   {
    "name": "Avocado",
@@ -872,7 +884,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 65,
-   "note": "Dry matter 35 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.18–0.32 g/100 g fw at 35 % dry matter); not quantified, so fructan_g is left out. FSANZ NUTAB fructose printed alongside: 5.6 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 5.6 g"
+   "fructan_g": 0.245,
+   "note": "Dry matter 35 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.18–0.32 g/100 g fw at 35 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight. FSANZ NUTAB fructose printed alongside: 5.6 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 5.6 g"
   },
   {
    "name": "Dragon fruit",
@@ -881,7 +894,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 80,
-   "note": "Dry matter 20 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.1–0.18 g/100 g fw at 20 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 2.8 g"
+   "fructan_g": 0.14,
+   "note": "Dry matter 20 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.1–0.18 g/100 g fw at 20 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight.; free fructose (enzymatic kit) 2.8 g"
   },
   {
    "name": "Durian",
@@ -901,7 +915,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 78,
-   "note": "Dry matter 22 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.11–0.2 g/100 g fw at 22 % dry matter); not quantified, so fructan_g is left out. FSANZ NUTAB fructose printed alongside: 9.5 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 7.7 g"
+   "fructan_g": 0.154,
+   "note": "Dry matter 22 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.11–0.2 g/100 g fw at 22 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight. FSANZ NUTAB fructose printed alongside: 9.5 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 7.7 g"
   },
   {
    "name": "Grapes, Ralli seedless",
@@ -910,7 +925,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 78,
-   "note": "Dry matter 22 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.11–0.2 g/100 g fw at 22 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 8 g"
+   "fructan_g": 0.154,
+   "note": "Dry matter 22 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.11–0.2 g/100 g fw at 22 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight.; free fructose (enzymatic kit) 8 g"
   },
   {
    "name": "Grapes, Thompson",
@@ -1052,7 +1068,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 84,
-   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.08–0.14 g/100 g fw at 16 % dry matter); not quantified, so fructan_g is left out. FSANZ NUTAB fructose printed alongside: 1.9 g/100 g fw (not this study's value). The current fructan g/serve column prints 0.16 for this row although g/100 g fw is tr.; free fructose (enzymatic kit) 2.5 g"
+   "fructan_g": 0.112,
+   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.08–0.14 g/100 g fw at 16 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight. FSANZ NUTAB fructose printed alongside: 1.9 g/100 g fw (not this study's value). The current fructan g/serve column prints 0.16 for this row although g/100 g fw is tr.; free fructose (enzymatic kit) 2.5 g"
   },
   {
    "name": "Papaya (paw paw)",
@@ -1062,7 +1079,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 87,
-   "note": "Dry matter 13 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.07–0.12 g/100 g fw at 13 % dry matter); not quantified, so fructan_g is left out. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 3.3 g/100 g fw (not this study's value)."
+   "fructan_g": 0.091,
+   "note": "Dry matter 13 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.07–0.12 g/100 g fw at 13 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 3.3 g/100 g fw (not this study's value)."
   },
   {
    "name": "Pear, Packham, firm, unpeeled",
@@ -1135,7 +1153,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 84,
-   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.08–0.14 g/100 g fw at 16 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 1.8 g"
+   "fructan_g": 0.112,
+   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.08–0.14 g/100 g fw at 16 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight.; free fructose (enzymatic kit) 1.8 g"
   },
   {
    "name": "Prickly pear",
@@ -1144,7 +1163,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 82,
-   "note": "Dry matter 18 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.09–0.16 g/100 g fw at 18 % dry matter); not quantified, so fructan_g is left out. FSANZ NUTAB fructose printed alongside: 3.9 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 5.7 g"
+   "fructan_g": 0.126,
+   "note": "Dry matter 18 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.09–0.16 g/100 g fw at 18 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight. FSANZ NUTAB fructose printed alongside: 3.9 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 5.7 g"
   },
   {
    "name": "Persimmon",
@@ -1163,7 +1183,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 81,
-   "note": "Dry matter 19 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.1–0.17 g/100 g fw at 19 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 1.9 g"
+   "fructan_g": 0.133,
+   "note": "Dry matter 19 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.1–0.17 g/100 g fw at 19 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight.; free fructose (enzymatic kit) 1.9 g"
   },
   {
    "name": "Plum, red",
@@ -1172,7 +1193,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 81,
-   "note": "Dry matter 19 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.1–0.17 g/100 g fw at 19 % dry matter); not quantified, so fructan_g is left out. FSANZ NUTAB fructose printed alongside: 2 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 1.6 g"
+   "fructan_g": 0.133,
+   "note": "Dry matter 19 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.1–0.17 g/100 g fw at 19 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight. FSANZ NUTAB fructose printed alongside: 2 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 1.6 g"
   },
   {
    "name": "Rambutan",
@@ -1191,7 +1213,8 @@
    "n": 2,
    "basis": "fresh",
    "moisture_g": 84,
-   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.08–0.14 g/100 g fw at 16 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 3.4 g"
+   "fructan_g": 0.112,
+   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.08–0.14 g/100 g fw at 16 % dry matter); not quantified, so fructan_g is the midpoint, 0.7 g/100 g dry weight.; free fructose (enzymatic kit) 3.4 g"
   },
   {
    "name": "Strawberry",

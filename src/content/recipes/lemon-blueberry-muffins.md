@@ -219,24 +219,24 @@ nutrition:
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.32
-    estimatedShare: 0.22
+    load: 1.372
+    estimatedShare: 0.215
     ratios:
-      oligos: 1.32
+      oligos: 1.372
       fructose: 0.116
       polyols: 0.15
       lactose: 1.2
     perServing:
-      fructan_g: 0.173
-      gos_g: 0.222
+      fructan_g: 0.187
+      gos_g: 0.217
       excessFructose_g: 0.017
       lactose_g: 1.2
       sorbitol_g: 0.03
       mannitol_g: 0
-      total_g: 1.642
+      total_g: 1.651
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

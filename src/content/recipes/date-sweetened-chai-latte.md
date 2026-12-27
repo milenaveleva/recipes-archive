@@ -155,24 +155,24 @@ nutrition:
       - "scoop unsweetened pea protein powder"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.469
-    estimatedShare: 0.971
+    load: 0.592
+    estimatedShare: 0.007
     ratios:
-      oligos: 0.443
+      oligos: 0.592
       fructose: 0.018
       polyols: 0.451
       lactose: 0
     perServing:
-      fructan_g: 0.064
-      gos_g: 0.066
+      fructan_g: 0.098
+      gos_g: 0.058
       excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0.09
       mannitol_g: 0
-      total_g: 0.222
+      total_g: 0.25
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

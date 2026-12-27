@@ -275,24 +275,24 @@ nutrition:
       - "chilli paste"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.015
-    estimatedShare: 0.069
+    load: 2.42
+    estimatedShare: 0.085
     ratios:
-      oligos: 3.015
+      oligos: 2.42
       fructose: 0.652
-      polyols: 0.487
+      polyols: 0.51
       lactose: 0
     perServing:
-      fructan_g: 0.527
-      gos_g: 0.35
+      fructan_g: 0.358
+      gos_g: 0.349
       excessFructose_g: 0.098
       lactose_g: 0
-      sorbitol_g: 0.097
-      mannitol_g: 0.029
-      total_g: 1.101
+      sorbitol_g: 0.102
+      mannitol_g: 0.031
+      total_g: 0.938
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

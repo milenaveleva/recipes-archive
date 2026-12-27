@@ -10,7 +10,8 @@
  *     as analysed for the family when any member is above 0, and its zeros then mean not detected.
  *   - FiberTAG repertoire (Neyrinck 2020, Table S2, CC BY 4.0) → neyrinck-2020.json: medians of
  *     inulin-type fructans, fructo-oligosaccharides and galacto-oligosaccharides compiled from
- *     the literature; "nd" and "tr" are read as 0, "-" as not reported.
+ *     the literature; "nd" and "tr" are read as 0, "-" as not reported. Rows that repeat a primary
+ *     paper's food in another state or under another name are corrected (FIBERTAG_FIXES).
  *
  *   node scripts/import-fodmap-open.mjs
  *
@@ -94,9 +95,26 @@ function cell(v) {
 }
 const STATES = [[/freeze-dried/i, 'dried'], [/boiled|cooked/i, 'cooked-drained'], [/steamed/i, 'cooked'], [/roasted/i, 'roasted'], [/^dry$/i, 'dried'], [/raw|^$|with(out)? peel|without husk/i, 'raw']];
 
+// Rows whose values are those of a primary paper's food in another state, or of another food: the
+// repertoire prints them beside the fibre of the raw or generic food. GOS in the repertoire comes only
+// from Biesiekierski 2011 and Muir 2009, so a row with a GOS cell names one of their foods.
+// Table S2 name (and preparation) → [name, state, the primary's food].
+const FIBERTAG_FIXES = {
+  'Pasta, wheat': ['Pasta, wheat, boiled', 'cooked-drained', 'Biesiekierski 2011, boiled wheat pasta'],
+  'Pasta, gnocchi': ['Gnocchi, potato, boiled', 'cooked-drained', 'Biesiekierski 2011, boiled potato gnocchi'],
+  Quinoa: ['Pasta, quinoa, boiled', 'cooked-drained', 'Biesiekierski 2011, boiled quinoa pasta, not the grain'],
+  semolina: ['Couscous, cooked', 'cooked', 'Biesiekierski 2011, cooked couscous'],
+  'Noodles, rice stick': ['Noodles, rice stick, boiled', 'cooked-drained', 'Biesiekierski 2011, boiled rice stick noodles'],
+  'Rice, polished': ['Rice, white, cooked', 'cooked', 'Biesiekierski 2011, cooked white rice'],
+  'Corn, whole grain': ['Corn, sweet', 'raw', 'Muir 2007 and 2009, raw sweet corn, the only plain corn of the papers it draws on'],
+  Mushroom: ['Mushroom, button', 'raw', 'Muir 2007 and 2009, raw button mushroom, the only mushroom of the papers it draws on'],
+  'Beans, green|Cooked': ['Beans, haricot, boiled', 'cooked-drained', 'Biesiekierski 2011, boiled haricot beans, not green beans'],
+};
+
 function fibertag() {
   const rows = XLSX.utils.sheet_to_json(XLSX.readFile(`${RAW}neyrinck-2020-table-s2.xlsx`).Sheets['FiberTAG repertoire'], { header: 1, defval: '' });
   const foods = [];
+  const fixed = new Set();
   for (const r of rows.slice(3)) {
     const name = String(r[2]).replace(/\s+/g, ' ').trim();
     if (!name || !String(r[0]).trim() || /^\d|^Values/.test(String(r[0]))) continue;
@@ -107,6 +125,11 @@ function fibertag() {
     const state = !prep && !produce ? 'as-sold' : (STATES.find(([re]) => re.test(prep)) ?? [null, 'raw'])[1];
     const food = { name, state, basis: 'fresh', table: 'Table S2', category: `${String(r[0]).trim()} / ${String(r[1]).trim()}` };
     if (prep) food.note = prep;
+    const fix = itf == null ? null : FIBERTAG_FIXES[prep ? `${name}|${prep}` : name];
+    if (fix) {
+      fixed.add(fix[0]);
+      Object.assign(food, { name: fix[0], nameOriginal: name, state: fix[1], note: `${prep ? `${prep}. ` : ''}The values are those of ${fix[2]}.` });
+    }
     if (itf != null) food.fructan_g = itf;
     if (fos != null) food.fos_g = fos;
     if (gos != null) food.gos_g = gos;
@@ -114,13 +137,16 @@ function fibertag() {
     if (r[13]) food.rangeFos = String(r[13]).trim();
     foods.push(food);
   }
+  const missed = Object.values(FIBERTAG_FIXES).filter(([n]) => !fixed.has(n));
+  if (missed.length) throw new Error(`Table S2 rows to correct not found: ${missed.map(([n]) => n).join(', ')}`);
   return {
     ref: {
       authors: 'Neyrinck AM, Nazare JA, Rodriguez J, Jottard R, Dib S, Sothier M, Berger M, Laville M, Cani PD, Delzenne NM', year: 2020,
       title: 'Development of a repertoire and a food frequency questionnaire for estimating dietary fiber intake considering prebiotics: input from the FiberTAG project',
       journal: 'Nutrients 12(9):2824', doi: '10.3390/nu12092824', licence: 'CC BY 4.0',
     },
-    method: 'Literature compilation (medians); inulin-type fructans from Van Loo 1995, Moshfegh 1999, Praznik 2014, Kalala 2017, Biesiekierski 2011, Muir 2007; FOS from Van Loo, Moshfegh, Biesiekierski, Muir 2009, Campbell 1997; GOS from Biesiekierski 2011, Muir 2009. nd and tr read as 0.',
+    method: 'Literature compilation (medians); inulin-type fructans from Van Loo 1995, Moshfegh 1999, Praznik 2014, Kalala 2017, Biesiekierski 2011, Muir 2007; FOS from Van Loo, Moshfegh, Biesiekierski, Muir 2009, Campbell 1997; GOS from Biesiekierski 2011, Muir 2009. nd and tr read as 0 (no range is given for a trace).',
+    compiles: ['biesiekierski-2011', 'muir-2007', 'muir-2009'],
     foods,
   };
 }

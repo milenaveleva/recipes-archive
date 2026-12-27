@@ -109,24 +109,24 @@ nutrition:
       - "whole-wheat puff pastry"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.682
-    estimatedShare: 0.011
+    load: 0.392
+    estimatedShare: 0.02
     ratios:
-      oligos: 0.682
+      oligos: 0.392
       fructose: 0
       polyols: 0.001
       lactose: 0.003
     perServing:
-      fructan_g: 0.175
-      gos_g: 0.029
+      fructan_g: 0.104
+      gos_g: 0.012
       excessFructose_g: 0
       lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.207
+      total_g: 0.119
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
