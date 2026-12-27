@@ -35,10 +35,10 @@ ingredients:
     cooking: raw
   - raw: 3 tbsp maple syrup
     quantity: 3
-    unit: AU tbsp
+    unit: tbsp
     item: maple syrup
-    grams: 81.2
-    milliliters: 60
+    grams: 60
+    milliliters: 44.3604
     fdcId: 169661
     matchConfidence: high
     cooking: raw
@@ -89,69 +89,69 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1468
+    energyKcal: 322
+    energyKj: 1349
     protein_g: 9.1
     fat_g: 15.5
     satFat_g: 2.3
-    carbs_g: 49.9
+    carbs_g: 42.8
     fiber_g: 14.9
-    sugar_g: 30
-    sodium_mg: 114
-    availableCarb_g: 35
+    sugar_g: 23.6
+    sodium_mg: 113
+    availableCarb_g: 27.9
   glycemic:
-    gi: 49
-    gl: 17
+    gi: 48
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 30.6
-    nr: 49.7
-    lim: 19
+    nrf: 36.8
+    nr: 53.4
+    lim: 16.7
     penalties:
-      satFat: 3.3
-      freeSugar: 14.3
-      sodium: 1.4
+      satFat: 3.6
+      freeSugar: 11.6
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 46
+        pct: 50
       - name: "maple syrup"
-        pct: 31
+        pct: 25
       - name: "almond milk"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 131
-    copper: 93
-    riboflavin: 44
-    magnesium: 38
+    manganese: 118
+    copper: 92
+    magnesium: 37
+    riboflavin: 33
     niacin: 28
     phosphorus: 27
-    zinc: 27
+    zinc: 25
     iron: 22
     calcium: 21
-    thiamin: 11
+    thiamin: 10
     potassium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 87.4
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 86.3
+    ultraProcessedPct: 7.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -28,10 +28,10 @@ ingredients:
   - raw: 3 tbsp water
     group: Caramel
     quantity: 3
-    unit: AU tbsp
+    unit: tbsp
     item: water
-    grams: 60.1
-    milliliters: 60
+    grams: 44.4
+    milliliters: 44.3604
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -86,25 +86,25 @@ ingredients:
   - raw: 1 tbsp vanilla extract
     group: Flan
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: vanilla extract
-    grams: 17
-    milliliters: 20
+    grams: 12.6
+    milliliters: 14.7868
     fdcId: 173471
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 948
+    energyKcal: 224
+    energyKj: 939
     protein_g: 4.5
     fat_g: 6.9
     satFat_g: 3.7
-    carbs_g: 35
+    carbs_g: 34.9
     fiber_g: 0.1
-    sugar_g: 34.4
+    sugar_g: 34.3
     sodium_mg: 72
-    availableCarb_g: 34.9
+    availableCarb_g: 34.8
   glycemic:
     gi: 64
     gl: 22
@@ -125,12 +125,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -24.2
-    nr: 14.6
-    lim: 38.8
+    nrf: -24.5
+    nr: 14.8
+    lim: 39.2
     penalties:
-      satFat: 8.1
-      freeSugar: 29.4
+      satFat: 8.2
+      freeSugar: 29.6
       sodium: 1.4
     coverage: 1
     energySources:
@@ -148,8 +148,8 @@ nutrition:
     riboflavin: 12
     vitB12: 11
   processing:
-    minimallyProcessedPct: 85.7
-    ultraProcessedPct: 11.3
+    minimallyProcessedPct: 85.6
+    ultraProcessedPct: 11.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

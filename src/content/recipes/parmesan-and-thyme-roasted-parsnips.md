@@ -35,11 +35,11 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp thyme leaves, fresh
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: thyme leaves
     note: fresh
-    grams: 3.2
-    milliliters: 20
+    grams: 2.4
+    milliliters: 14.7868
     fdcId: 173470
     matchConfidence: high
     cooking: baked
@@ -54,10 +54,10 @@ ingredients:
     cooking: baked
   - raw: 6 tbsp olive oil
     quantity: 6
-    unit: AU tbsp
+    unit: tbsp
     item: olive oil
-    grams: 109.5
-    milliliters: 120
+    grams: 81
+    milliliters: 88.7208
     fdcId: 84006177
     matchConfidence: high
     cooking: baked
@@ -72,11 +72,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1499
+    energyKcal: 326
+    energyKj: 1364
     protein_g: 9.5
-    fat_g: 18.3
-    satFat_g: 4.3
+    fat_g: 14.8
+    satFat_g: 3.8
     carbs_g: 44.4
     fiber_g: 11.1
     sugar_g: 14.2
@@ -103,42 +103,42 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.1
-    nr: 48.2
-    lim: 9.1
+    nrf: 42.4
+    nr: 51.6
+    lim: 9.2
     penalties:
-      satFat: 6
+      satFat: 5.8
       freeSugar: 0
-      sodium: 3.1
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "parsnips"
-        pct: 41
+        pct: 45
       - name: "olive oil"
-        pct: 34
+        pct: 28
       - name: "parmesan"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 71
+    vitK: 69
     folate: 34
-    niacin: 33
+    niacin: 32
     potassium: 26
     vitC: 23
     copper: 22
     calcium: 19
     phosphorus: 19
-    vitE: 18
     magnesium: 18
     manganese: 17
     riboflavin: 16
     pantothenicAcid: 15
     vitB6: 15
+    vitE: 14
     thiamin: 13
     zinc: 11
   processing:
-    minimallyProcessedPct: 85.9
+    minimallyProcessedPct: 84.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

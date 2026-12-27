@@ -99,30 +99,30 @@ ingredients:
   - raw: 1 tbsp black sesame seeds
     group: Salad
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: black sesame seeds
-    grams: 12.7
-    milliliters: 20
+    grams: 9.4
+    milliliters: 14.7868
     fdcId: 169412
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp miso paste
     group: Dressing
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: miso paste
     grams: 6
-    milliliters: 20
+    milliliters: 14.7868
     fdcId: 84005702
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp rice vinegar
     group: Dressing
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: rice vinegar
     grams: 20
-    milliliters: 20
+    milliliters: 14.7868
     fdcId: 81017016
     matchConfidence: high
     cooking: raw
@@ -149,20 +149,20 @@ ingredients:
   - raw: 2 tbsp toasted sesame oil
     group: Dressing
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: toasted sesame oil
-    grams: 36.8
-    milliliters: 40
+    grams: 27.2
+    milliliters: 29.5736
     fdcId: 171016
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp garlic-infused olive oil
     group: Dressing
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 84006177
     matchConfidence: medium
     cooking: raw
@@ -177,13 +177,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 536
-    energyKj: 2243
-    protein_g: 24.7
-    fat_g: 40.6
-    satFat_g: 5.9
-    carbs_g: 21.9
-    fiber_g: 7.8
+    energyKcal: 498
+    energyKj: 2085
+    protein_g: 24.5
+    fat_g: 36.5
+    satFat_g: 5.3
+    carbs_g: 21.8
+    fiber_g: 7.7
     sugar_g: 5.7
     sodium_mg: 501
     availableCarb_g: 14
@@ -201,27 +201,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 7
     band: moderate
-    nrf: 50.9
-    nr: 60.4
-    lim: 9.6
+    nrf: 54.6
+    nr: 64.3
+    lim: 9.7
     penalties:
-      satFat: 5.5
+      satFat: 5.3
       freeSugar: 0
-      sodium: 4.1
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "hot-smoked salmon"
-        pct: 37
-      - name: "toasted sesame oil"
-        pct: 15
+        pct: 40
       - name: "avocado"
+        pct: 13
+      - name: "toasted sesame oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -229,13 +229,13 @@ nutrition:
     vitB12: 164
     niacin: 77
     vitC: 70
-    vitK: 64
+    vitK: 63
     vitA: 59
     vitB6: 44
-    vitE: 38
     manganese: 38
-    copper: 37
+    vitE: 37
     pantothenicAcid: 36
+    copper: 35
     thiamin: 34
     vitD: 30
     folate: 28
@@ -245,10 +245,10 @@ nutrition:
     potassium: 22
     riboflavin: 21
     calcium: 20
-    iron: 15
     zinc: 15
+    iron: 14
   processing:
-    minimallyProcessedPct: 55
+    minimallyProcessedPct: 51.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -260,18 +260,18 @@ nutrition:
     load: 2.813
     estimatedShare: 0.339
     ratios:
-      oligos: 1.373
+      oligos: 1.325
       fructose: 1.861
       polyols: 1.944
       lactose: 0.296
     perServing:
-      fructan_g: 0.137
-      gos_g: 0.189
+      fructan_g: 0.13
+      gos_g: 0.181
       excessFructose_g: 0.279
       lactose_g: 0.296
       sorbitol_g: 0.19
       mannitol_g: 0.389
-      total_g: 1.48
+      total_g: 1.465
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

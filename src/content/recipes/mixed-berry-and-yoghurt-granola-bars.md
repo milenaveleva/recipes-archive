@@ -58,10 +58,10 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp peanut oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: peanut oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 171410
     matchConfidence: high
     cooking: baked
@@ -99,11 +99,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 191
-    energyKj: 800
+    energyKcal: 184
+    energyKj: 770
     protein_g: 5.2
-    fat_g: 9.2
-    satFat_g: 3.2
+    fat_g: 8.4
+    satFat_g: 3.1
     carbs_g: 23.7
     fiber_g: 3.5
     sugar_g: 8.8
@@ -129,21 +129,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.2
-    nr: 28
-    lim: 15.8
+    nrf: 12.6
+    nr: 28.6
+    lim: 16
     penalties:
       satFat: 8.4
-      freeSugar: 7
+      freeSugar: 7.3
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 36
-      - name: "peanut oil"
-        pct: 14
+        pct: 38
       - name: "white chocolate"
         pct: 12
+      - name: "peanut oil"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -151,8 +151,8 @@ nutrition:
     copper: 15
     riboflavin: 13
   processing:
-    minimallyProcessedPct: 88
-    ultraProcessedPct: 12
+    minimallyProcessedPct: 87.6
+    ultraProcessedPct: 12.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

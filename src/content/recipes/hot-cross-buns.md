@@ -36,10 +36,10 @@ ingredients:
     cooking: baked
   - raw: 3 tbsp extra virgin olive oil
     quantity: 3
-    unit: AU tbsp
+    unit: tbsp
     item: extra virgin olive oil
-    grams: 54.8
-    milliliters: 60
+    grams: 40.5
+    milliliters: 44.3604
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
@@ -158,10 +158,10 @@ ingredients:
   - raw: 1 tbsp water
     group: Glaze
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: water
-    grams: 20
-    milliliters: 20
+    grams: 14.8
+    milliliters: 14.7868
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -180,10 +180,10 @@ ingredients:
   - raw: 2 tbsp extra virgin olive oil
     group: Cross
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
     cooking: raw
@@ -200,11 +200,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 401
-    energyKj: 1677
+    energyKcal: 383
+    energyKj: 1604
     protein_g: 3.1
-    fat_g: 8.7
-    satFat_g: 1.3
+    fat_g: 6.7
+    satFat_g: 1.1
     carbs_g: 79.7
     fiber_g: 4.1
     sugar_g: 36.2
@@ -224,41 +224,41 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.02
   balance:
     score: 2
     band: poor
-    nrf: 0.1
+    nrf: -0.3
     nr: 16.3
-    lim: 16.2
+    lim: 16.6
     penalties:
-      satFat: 1.7
-      freeSugar: 14.2
+      satFat: 1.4
+      freeSugar: 14.9
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "cornflour"
-        pct: 19
+        pct: 20
       - name: "pure icing sugar"
-        pct: 19
+        pct: 20
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 34
-    vitE: 16
     thiamin: 16
     copper: 15
+    vitE: 13
     folate: 13
     niacin: 12
     vitB6: 12
   processing:
-    minimallyProcessedPct: 93.1
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 92.8
+    ultraProcessedPct: 4.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

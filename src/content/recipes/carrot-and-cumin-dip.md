@@ -27,10 +27,10 @@ ingredients:
     cooking: boiled
   - raw: 1.5 tbsp garlic-infused olive oil
     quantity: 1.5
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 27.4
-    milliliters: 30
+    grams: 20.2
+    milliliters: 22.1802
     fdcId: 84006177
     matchConfidence: medium
     cooking: raw
@@ -52,11 +52,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 108
-    energyKj: 451
+    energyKcal: 92
+    energyKj: 383
     protein_g: 1.2
-    fat_g: 7.2
-    satFat_g: 1.1
+    fat_g: 5.4
+    satFat_g: 0.8
     carbs_g: 11.2
     fiber_g: 3.3
     sugar_g: 5.3
@@ -71,37 +71,37 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 9
     band: high
-    nrf: 137
-    nr: 145.5
+    nrf: 146.6
+    nr: 155.1
     lim: 8.5
     penalties:
-      satFat: 5.1
+      satFat: 4.5
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 57
+        pct: 50
       - name: "carrots"
-        pct: 40
+        pct: 48
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 104
-    vitK: 17
-    vitE: 13
+    vitK: 16
+    vitE: 11
     vitB6: 10
   processing:
     minimallyProcessedPct: 100

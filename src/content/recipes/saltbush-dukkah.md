@@ -53,19 +53,19 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp coriander seeds
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: coriander seeds
-    grams: 14.6
-    milliliters: 40
+    grams: 10.8
+    milliliters: 29.5736
     fdcId: 92006194
     matchConfidence: high
     cooking: baked
   - raw: ½ tbsp cumin seeds
     quantity: 0.5
-    unit: AU tbsp
+    unit: tbsp
     item: cumin seeds
-    grams: 4.3
-    milliliters: 10
+    grams: 3.2
+    milliliters: 7.3934
     fdcId: 170923
     matchConfidence: medium
     cooking: baked
@@ -80,18 +80,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1120
-    protein_g: 5
-    fat_g: 25.7
+    energyKcal: 265
+    energyKj: 1108
+    protein_g: 4.9
+    fat_g: 25.5
     satFat_g: 3.9
-    carbs_g: 6.2
-    fiber_g: 4.1
+    carbs_g: 5.8
+    fiber_g: 3.9
     sugar_g: 1.3
     sodium_mg: 5
-    availableCarb_g: 2.1
+    availableCarb_g: 2
   glycemic:
-    gi: 16
+    gi: 17
     gl: 0
     giBand: low
     glBand: low
@@ -111,9 +111,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.7
-    nr: 26.1
-    lim: 7.4
+    nrf: 17.4
+    nr: 24.9
+    lim: 7.5
     penalties:
       satFat: 7.4
       freeSugar: 0
@@ -129,15 +129,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 64
+    manganese: 63
     copper: 32
     magnesium: 22
-    iron: 12
-    zinc: 12
     niacin: 11
+    iron: 11
     phosphorus: 11
-    selenium: 11
+    zinc: 11
     thiamin: 10
+    selenium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -148,21 +148,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.341
-    estimatedShare: 0.637
+    load: 1.322
+    estimatedShare: 0.634
     ratios:
-      oligos: 1.341
+      oligos: 1.322
       fructose: 0.008
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.238
-      gos_g: 0.157
+      gos_g: 0.154
       excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.397
+      total_g: 0.393
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

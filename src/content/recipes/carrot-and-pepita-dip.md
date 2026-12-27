@@ -36,10 +36,10 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp balsamic vinegar
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: balsamic vinegar
-    grams: 43.3
-    milliliters: 40
+    grams: 32
+    milliliters: 29.5736
     fdcId: 94975471
     matchConfidence: high
     cooking: baked
@@ -108,17 +108,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 120
-    energyKj: 503
+    energyKj: 500
     protein_g: 3.3
     fat_g: 9.6
     satFat_g: 2.1
-    carbs_g: 6.1
+    carbs_g: 6
     fiber_g: 2
-    sugar_g: 3
+    sugar_g: 2.8
     sodium_mg: 123
-    availableCarb_g: 4.2
+    availableCarb_g: 4
   glycemic:
-    gi: 36
+    gi: 35
     gl: 1
     giBand: low
     glBand: low
@@ -137,17 +137,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63.7
-    nr: 76.8
-    lim: 13
+    nrf: 64
+    nr: 77.1
+    lim: 13.1
     penalties:
-      satFat: 8.5
+      satFat: 8.6
       freeSugar: 0
       sodium: 4.5
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
-        pct: 32
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 20
       - name: "garlic-infused olive oil"
@@ -161,7 +161,7 @@ nutrition:
     vitE: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 89.1
+    minimallyProcessedPct: 89
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -174,17 +174,17 @@ nutrition:
     estimatedShare: 1
     ratios:
       oligos: 0.937
-      fructose: 0.207
+      fructose: 0.155
       polyols: 2.444
       lactose: 0.001
     perServing:
       fructan_g: 0.16
       gos_g: 0.063
-      excessFructose_g: 0.031
+      excessFructose_g: 0.023
       lactose_g: 0.001
       sorbitol_g: 0.051
       mannitol_g: 0.489
-      total_g: 0.796
+      total_g: 0.788
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

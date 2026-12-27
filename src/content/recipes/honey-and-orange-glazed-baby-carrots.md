@@ -18,10 +18,10 @@ lists:
 ingredients:
   - raw: 3 tbsp extra virgin olive oil
     quantity: 3
-    unit: AU tbsp
+    unit: tbsp
     item: extra virgin olive oil
-    grams: 54.8
-    milliliters: 60
+    grams: 40.5
+    milliliters: 44.3604
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
@@ -71,11 +71,11 @@ ingredients:
     cooking: boiled
   - raw: 1 tbsp Dijon mustard (optional)
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: Dijon mustard
     note: optional
     grams: 20
-    milliliters: 20
+    milliliters: 14.7868
     fdcId: 82011013
     matchConfidence: medium
     cooking: boiled
@@ -90,11 +90,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 234
-    energyKj: 980
+    energyKcal: 202
+    energyKj: 847
     protein_g: 1
-    fat_g: 14.3
-    satFat_g: 2
+    fat_g: 10.7
+    satFat_g: 1.5
     carbs_g: 26.5
     fiber_g: 2.1
     sugar_g: 21.5
@@ -109,45 +109,45 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 27.6
-    nr: 50.8
-    lim: 23.3
+    nrf: 30.5
+    nr: 56.2
+    lim: 25.7
     penalties:
-      satFat: 4.2
-      freeSugar: 16
-      sodium: 3.1
+      satFat: 3.7
+      freeSugar: 18.5
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 52
+        pct: 44
       - name: "pure maple syrup"
-        pct: 31
+        pct: 36
       - name: "baby carrots"
-        pct: 7
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 44
     manganese: 41
     riboflavin: 30
-    vitK: 29
-    vitE: 23
+    vitK: 27
     vitC: 21
+    vitE: 18
     copper: 10
   processing:
-    minimallyProcessedPct: 96.7
+    minimallyProcessedPct: 96.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

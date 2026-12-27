@@ -91,10 +91,10 @@ ingredients:
     cooking: raw
   - raw: 1.5 tbsp fish sauce
     quantity: 1.5
-    unit: AU tbsp
+    unit: tbsp
     item: fish sauce
-    grams: 36.5
-    milliliters: 30
+    grams: 27
+    milliliters: 22.1802
     fdcId: 174531
     matchConfidence: high
     cooking: raw
@@ -126,16 +126,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1457
-    protein_g: 12.8
+    energyKcal: 347
+    energyKj: 1454
+    protein_g: 12.7
     fat_g: 7.1
     satFat_g: 0.9
-    carbs_g: 62.8
+    carbs_g: 62.7
     fiber_g: 8.3
-    sugar_g: 9.9
-    sodium_mg: 824
-    availableCarb_g: 54
+    sugar_g: 9.8
+    sodium_mg: 637
+    availableCarb_g: 53.9
   glycemic:
     gi: 49
     gl: 26
@@ -157,17 +157,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.6
-    nr: 97
-    lim: 12.4
+    nrf: 86.7
+    nr: 96.8
+    lim: 10.1
     penalties:
       satFat: 1.3
       freeSugar: 0.8
-      sodium: 10.3
+      sodium: 8
     coverage: 0.99
     energySources:
       - name: "tri-colour quinoa"
-        pct: 76
+        pct: 77
       - name: "sesame oil"
         pct: 6
       - name: "carrot"
@@ -177,9 +177,9 @@ nutrition:
   micronutrients:
     vitC: 105
     manganese: 84
-    copper: 63
+    copper: 62
     vitA: 57
-    magnesium: 47
+    magnesium: 46
     vitB6: 41
     folate: 40
     vitK: 32
@@ -195,7 +195,7 @@ nutrition:
     selenium: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 97.9
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 1.2
     band: minimally-processed
     containsUltraProcessed: true
@@ -209,18 +209,18 @@ nutrition:
     load: 2.769
     estimatedShare: 1
     ratios:
-      oligos: 2.148
+      oligos: 2.144
       fructose: 1.4
       polyols: 2.769
       lactose: 0
     perServing:
-      fructan_g: 0.289
+      fructan_g: 0.288
       gos_g: 0.252
       excessFructose_g: 0.21
       lactose_g: 0
       sorbitol_g: 0.099
       mannitol_g: 0.554
-      total_g: 1.403
+      total_g: 1.402
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

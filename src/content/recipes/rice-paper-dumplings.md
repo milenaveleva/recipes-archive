@@ -63,19 +63,19 @@ ingredients:
     cooking: fried
   - raw: ½ tbsp toasted sesame oil
     quantity: 0.5
-    unit: AU tbsp
+    unit: tbsp
     item: toasted sesame oil
-    grams: 9.2
-    milliliters: 10
+    grams: 6.8
+    milliliters: 7.3934
     fdcId: 171016
     matchConfidence: high
     cooking: fried
   - raw: ½ tbsp low-sodium soy sauce
     quantity: 0.5
-    unit: AU tbsp
+    unit: tbsp
     item: low-sodium soy sauce
-    grams: 9.1
-    milliliters: 10
+    grams: 6.8
+    milliliters: 7.3934
     fdcId: 172473
     matchConfidence: medium
     cooking: fried
@@ -126,16 +126,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 614
-    energyKj: 2568
-    protein_g: 20.3
-    fat_g: 30.6
-    satFat_g: 3.8
-    carbs_g: 68
+    energyKcal: 591
+    energyKj: 2472
+    protein_g: 20
+    fat_g: 28.2
+    satFat_g: 3.5
+    carbs_g: 67.9
     fiber_g: 7.4
     sugar_g: 7.3
-    sodium_mg: 1292
-    availableCarb_g: 60.5
+    sodium_mg: 1209
+    availableCarb_g: 60.4
   glycemic:
     gi: 56
     gl: 33
@@ -157,35 +157,35 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.1
-    nr: 49.3
-    lim: 12.3
+    nrf: 39.1
+    nr: 51
+    lim: 11.9
     penalties:
-      satFat: 3.1
+      satFat: 3
       freeSugar: 0
-      sodium: 9.2
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "rice paper sheets"
-        pct: 32
+        pct: 33
       - name: "firm tofu"
-        pct: 20
+        pct: 21
       - name: "sunflower oil"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 63
     copper: 62
+    manganese: 62
     niacin: 50
     vitA: 49
     calcium: 47
-    vitE: 34
-    riboflavin: 33
+    vitE: 33
     vitC: 32
+    riboflavin: 32
     selenium: 29
-    magnesium: 27
     iron: 26
+    magnesium: 26
     pantothenicAcid: 25
     phosphorus: 25
     thiamin: 22
@@ -195,7 +195,7 @@ nutrition:
     vitB6: 17
     folate: 16
   processing:
-    minimallyProcessedPct: 46.1
+    minimallyProcessedPct: 44.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -207,18 +207,18 @@ nutrition:
     load: 3.861
     estimatedShare: 0.797
     ratios:
-      oligos: 1.75
+      oligos: 1.728
       fructose: 0.32
       polyols: 3.861
       lactose: 0
     perServing:
-      fructan_g: 0.273
+      fructan_g: 0.266
       gos_g: 0.157
       excessFructose_g: 0.048
       lactose_g: 0
       sorbitol_g: 0.128
       mannitol_g: 0.772
-      total_g: 1.378
+      total_g: 1.371
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

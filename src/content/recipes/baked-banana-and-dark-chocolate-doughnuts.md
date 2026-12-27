@@ -52,10 +52,10 @@ ingredients:
     cooking: baked
   - raw: 3 tbsp warm water
     quantity: 3
-    unit: AU tbsp
+    unit: tbsp
     item: warm water
-    grams: 60.1
-    milliliters: 60
+    grams: 44.4
+    milliliters: 44.3604
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -80,11 +80,11 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp cocoa powder, unsweetened
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: cocoa powder
     note: unsweetened
-    grams: 7.3
-    milliliters: 20
+    grams: 5.4
+    milliliters: 14.7868
     fdcId: 169593
     matchConfidence: medium
     cooking: baked
@@ -139,12 +139,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 679
+    energyKcal: 161
+    energyKj: 674
     protein_g: 5.1
-    fat_g: 4.8
+    fat_g: 4.7
     satFat_g: 2
-    carbs_g: 26.7
+    carbs_g: 26.5
     fiber_g: 3.9
     sugar_g: 9.7
     sodium_mg: 81
@@ -169,12 +169,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.6
-    nr: 43.1
+    nrf: 25.3
+    nr: 42.7
     lim: 17.5
     penalties:
-      satFat: 6.3
-      freeSugar: 9
+      satFat: 6.2
+      freeSugar: 9.1
       sodium: 2.2
     coverage: 1
     energySources:
@@ -187,14 +187,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 28
-    manganese: 20
-    magnesium: 17
-    iron: 14
+    copper: 27
+    manganese: 19
+    magnesium: 16
+    iron: 13
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 72.4
-    ultraProcessedPct: 27.6
+    minimallyProcessedPct: 72.2
+    ultraProcessedPct: 27.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

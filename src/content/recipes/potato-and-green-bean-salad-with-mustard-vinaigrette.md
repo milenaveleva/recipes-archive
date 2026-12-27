@@ -60,19 +60,19 @@ ingredients:
     cooking: raw
   - raw: 4 tbsp garlic-infused olive oil
     quantity: 4
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 73
-    milliliters: 80
+    grams: 54
+    milliliters: 59.1472
     fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 2 tbsp balsamic vinegar
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: balsamic vinegar
-    grams: 43.3
-    milliliters: 40
+    grams: 32
+    milliliters: 29.5736
     fdcId: 94975471
     matchConfidence: high
     cooking: raw
@@ -103,23 +103,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1432
+    energyKcal: 297
+    energyKj: 1244
     protein_g: 5.4
-    fat_g: 23.7
-    satFat_g: 3.4
-    carbs_g: 29.6
+    fat_g: 19
+    satFat_g: 2.6
+    carbs_g: 29.1
     fiber_g: 5.6
-    sugar_g: 6.3
-    sodium_mg: 36
-    availableCarb_g: 24
+    sugar_g: 5.7
+    sodium_mg: 35
+    availableCarb_g: 23.4
   glycemic:
     gi: 65
-    gl: 16
+    gl: 15
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: B
     points: 2
@@ -127,71 +127,71 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 6
     band: moderate
-    nrf: 36.7
-    nr: 42.1
-    lim: 5.4
+    nrf: 41.7
+    nr: 46.6
+    lim: 5
     penalties:
-      satFat: 4.9
+      satFat: 4.4
       freeSugar: 0
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 48
+        pct: 41
       - name: "baby potatoes"
-        pct: 25
+        pct: 29
       - name: "roasted walnuts"
-        pct: 15
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 74
-    vitB6: 42
+    vitK: 72
+    vitB6: 39
     copper: 37
     vitC: 35
     manganese: 29
-    vitE: 24
+    vitE: 19
     niacin: 18
     magnesium: 16
-    potassium: 16
     thiamin: 15
+    potassium: 15
     folate: 13
     iron: 13
     riboflavin: 11
     phosphorus: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 99.6
+    minimallyProcessedPct: 99.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.477
-    estimatedShare: 0.589
+    load: 1.296
+    estimatedShare: 0.657
     ratios:
       oligos: 0.809
-      fructose: 0.712
+      fructose: 0.531
       polyols: 0.765
       lactose: 0
     perServing:
       fructan_g: 0.161
       gos_g: 0.014
-      excessFructose_g: 0.107
+      excessFructose_g: 0.08
       lactose_g: 0
       sorbitol_g: 0.153
       mannitol_g: 0.102
-      total_g: 0.536
+      total_g: 0.509
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

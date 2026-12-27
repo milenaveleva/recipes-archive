@@ -25,11 +25,11 @@ ingredients:
     cooking: fried
   - raw: 1 tbsp oat milk, unsweetened
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: oat milk
     note: unsweetened
-    grams: 20.6
-    milliliters: 20
+    grams: 15.2
+    milliliters: 14.7868
     fdcId: 9000103
     matchConfidence: high
     cooking: fried
@@ -77,23 +77,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 361
-    energyKj: 1508
+    energyKcal: 358
+    energyKj: 1499
     protein_g: 20.6
     fat_g: 28.8
     satFat_g: 9.3
-    carbs_g: 5.3
+    carbs_g: 4.9
     fiber_g: 1.3
-    sugar_g: 1.7
-    sodium_mg: 806
-    availableCarb_g: 4
+    sugar_g: 1.5
+    sodium_mg: 804
+    availableCarb_g: 3.6
   glycemic:
-    gi: 36
+    gi: 31
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 36
   nutriScore:
     grade: D
     points: 12
@@ -108,17 +108,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.5
-    nr: 51.1
-    lim: 22.6
+    nrf: 28.6
+    nr: 51.3
+    lim: 22.7
     penalties:
-      satFat: 12.8
+      satFat: 12.9
       freeSugar: 0
-      sodium: 9.7
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 38
+        pct: 39
       - name: "feta"
         pct: 25
       - name: "pine nuts"
@@ -129,17 +129,17 @@ nutrition:
     vitK: 161
     selenium: 66
     riboflavin: 63
-    manganese: 58
+    manganese: 57
     choline: 49
     vitB12: 45
     vitA: 40
     pantothenicAcid: 31
     phosphorus: 31
     copper: 30
-    zinc: 29
     niacin: 28
+    zinc: 28
     folate: 27
-    vitE: 24
+    vitE: 23
     vitB6: 21
     iron: 20
     calcium: 18
@@ -148,7 +148,7 @@ nutrition:
     vitC: 10
     vitD: 10
   processing:
-    minimallyProcessedPct: 72.3
+    minimallyProcessedPct: 72.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -157,21 +157,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.441
-    estimatedShare: 0.771
+    load: 0.428
+    estimatedShare: 0.796
     ratios:
-      oligos: 0.441
+      oligos: 0.428
       fructose: 0.101
       polyols: 0
       lactose: 0.01
     perServing:
-      fructan_g: 0.098
-      gos_g: 0.019
+      fructan_g: 0.096
+      gos_g: 0.018
       excessFructose_g: 0.015
       lactose_g: 0.01
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.143
+      total_g: 0.139
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

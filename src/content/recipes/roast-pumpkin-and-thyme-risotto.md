@@ -47,20 +47,20 @@ ingredients:
     liquid: kept
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 1 tbsp thyme leaves, fresh, chopped
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: thyme leaves
     note: fresh, chopped
-    grams: 3.2
-    milliliters: 20
+    grams: 2.4
+    milliliters: 14.7868
     fdcId: 173470
     matchConfidence: high
     cooking: fried
@@ -92,16 +92,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 607
-    energyKj: 2539
-    protein_g: 15.9
-    fat_g: 15.8
-    satFat_g: 4.1
-    carbs_g: 105.6
+    energyKcal: 596
+    energyKj: 2493
+    protein_g: 15.8
+    fat_g: 14.6
+    satFat_g: 3.9
+    carbs_g: 105.5
     fiber_g: 10.5
     sugar_g: 16.5
     sodium_mg: 866
-    availableCarb_g: 95.1
+    availableCarb_g: 95
   glycemic:
     gi: 65
     gl: 61
@@ -119,31 +119,31 @@ nutrition:
     score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
-    aromaticAdjustment: -0.003
+    aromaticAdjustment: -0.002
   balance:
     score: 7
     band: moderate
-    nrf: 52.4
-    nr: 62.2
+    nrf: 53.3
+    nr: 63
     lim: 9.7
     penalties:
-      satFat: 3.4
+      satFat: 3.3
       freeSugar: 0.2
-      sodium: 6.2
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 46
+        pct: 47
       - name: "kabocha squash"
-        pct: 28
+        pct: 29
       - name: "pumpkin seeds"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 154
-    vitC: 84
-    vitE: 64
+    vitC: 83
+    vitE: 63
     magnesium: 56
     vitA: 49
     niacin: 44
@@ -158,7 +158,7 @@ nutrition:
     riboflavin: 15
     calcium: 10
   processing:
-    minimallyProcessedPct: 92.6
+    minimallyProcessedPct: 92.4
     ultraProcessedPct: 1.9
     band: minimally-processed
     containsUltraProcessed: true

@@ -44,10 +44,10 @@ ingredients:
     cooking: fried
   - raw: 1 tbsp canola oil
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: canola oil
-    grams: 18.9
-    milliliters: 20
+    grams: 14
+    milliliters: 14.7868
     fdcId: 84006159
     matchConfidence: high
     cooking: fried
@@ -129,11 +129,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 578
-    energyKj: 2420
+    energyKcal: 567
+    energyKj: 2374
     protein_g: 37.6
-    fat_g: 10.4
-    satFat_g: 1
+    fat_g: 9.2
+    satFat_g: 0.9
     carbs_g: 86.1
     fiber_g: 5.1
     sugar_g: 14.6
@@ -160,19 +160,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.2
-    nr: 64
+    nrf: 63.3
+    nr: 65
     lim: 1.7
     penalties:
-      satFat: 0.9
+      satFat: 0.8
       freeSugar: 0.1
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 49
+        pct: 50
       - name: "snapper fillets"
-        pct: 23
+        pct: 24
       - name: "fresh pineapple"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -190,7 +190,7 @@ nutrition:
     phosphorus: 29
     copper: 29
     potassium: 23
-    vitE: 22
+    vitE: 21
     choline: 21
     thiamin: 20
     folate: 15

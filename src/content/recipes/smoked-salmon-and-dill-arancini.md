@@ -45,19 +45,19 @@ ingredients:
     cooking: boiled
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
@@ -125,10 +125,10 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp prepared horseradish
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: prepared horseradish
-    grams: 20.3
-    milliliters: 20
+    grams: 15
+    milliliters: 14.7868
     fdcId: 173472
     matchConfidence: high
     cooking: baked
@@ -159,16 +159,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 728
-    energyKj: 3046
+    energyKcal: 696
+    energyKj: 2910
     protein_g: 23.9
-    fat_g: 32
-    satFat_g: 9.1
-    carbs_g: 88.7
-    fiber_g: 5
-    sugar_g: 2.9
-    sodium_mg: 1361
-    availableCarb_g: 83.7
+    fat_g: 28.4
+    satFat_g: 8.6
+    carbs_g: 88.5
+    fiber_g: 4.9
+    sugar_g: 2.8
+    sodium_mg: 1356
+    availableCarb_g: 83.6
   glycemic:
     gi: 70
     gl: 58
@@ -189,45 +189,45 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13
-    nr: 27.6
-    lim: 14.6
+    nrf: 13.4
+    nr: 28.3
+    lim: 14.9
     penalties:
-      satFat: 6.2
+      satFat: 6.1
       freeSugar: 0.2
-      sodium: 8.1
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "brown arborio rice"
-        pct: 39
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 13
       - name: "mozzarella"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 134
-    niacin: 49
+    niacin: 48
     magnesium: 35
-    vitE: 33
     pantothenicAcid: 33
-    copper: 31
+    copper: 30
+    vitE: 29
     vitB6: 29
     phosphorus: 28
-    zinc: 28
     thiamin: 27
+    zinc: 27
     riboflavin: 25
     vitB12: 21
     vitA: 20
     selenium: 19
-    vitK: 17
+    vitK: 16
     calcium: 15
     iron: 14
     choline: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 79
+    minimallyProcessedPct: 78.1
     ultraProcessedPct: 1.7
     band: minimally-processed
     containsUltraProcessed: true

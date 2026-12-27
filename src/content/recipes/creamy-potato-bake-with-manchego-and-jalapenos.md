@@ -46,10 +46,10 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp Dijon mustard
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: Dijon mustard
-    grams: 20.3
-    milliliters: 20
+    grams: 15
+    milliliters: 14.7868
     fdcId: 82011013
     matchConfidence: high
     cooking: baked
@@ -136,16 +136,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 250
-    energyKj: 1048
-    protein_g: 8.4
-    fat_g: 11.4
-    satFat_g: 3.6
-    carbs_g: 30.5
+    energyKcal: 249
+    energyKj: 1042
+    protein_g: 8.3
+    fat_g: 11.3
+    satFat_g: 3.5
+    carbs_g: 30.4
     fiber_g: 3.7
-    sugar_g: 3.3
-    sodium_mg: 296
-    availableCarb_g: 26.8
+    sugar_g: 3.2
+    sodium_mg: 275
+    availableCarb_g: 26.7
   glycemic:
     gi: 79
     gl: 21
@@ -167,13 +167,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.3
-    nr: 50.5
-    lim: 12.2
+    nrf: 38.5
+    nr: 50.4
+    lim: 11.9
     penalties:
       satFat: 7.1
       freeSugar: 0
-      sodium: 5.1
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -199,8 +199,8 @@ nutrition:
     pantothenicAcid: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 54.1
-    ultraProcessedPct: 16.3
+    minimallyProcessedPct: 54.4
+    ultraProcessedPct: 16.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

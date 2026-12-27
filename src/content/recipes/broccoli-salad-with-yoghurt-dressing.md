@@ -96,30 +96,30 @@ ingredients:
   - raw: 1 tbsp apple cider vinegar
     group: Dressing
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: apple cider vinegar
-    grams: 20.3
-    milliliters: 20
+    grams: 15
+    milliliters: 14.7868
     fdcId: 173469
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp pure maple syrup
     group: Dressing
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: pure maple syrup
-    grams: 54.1
-    milliliters: 40
+    grams: 40
+    milliliters: 29.5736
     fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp wholegrain mustard
     group: Dressing
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: wholegrain mustard
     grams: 20
-    milliliters: 20
+    milliliters: 14.7868
     fdcId: 83170365
     matchConfidence: high
     cooking: raw
@@ -133,26 +133,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 665
+    energyKcal: 154
+    energyKj: 646
     protein_g: 7.8
     fat_g: 7.6
     satFat_g: 1.9
-    carbs_g: 17.1
+    carbs_g: 15.9
     fiber_g: 4.6
-    sugar_g: 10.8
+    sugar_g: 9.7
     sodium_mg: 221
-    availableCarb_g: 12.5
+    availableCarb_g: 11.3
   glycemic:
-    gi: 38
-    gl: 5
+    gi: 36
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 75
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -164,29 +164,29 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 121.2
-    nr: 138.3
-    lim: 17.1
+    nrf: 126.1
+    nr: 142.4
+    lim: 16.3
     penalties:
-      satFat: 5.9
-      freeSugar: 5.1
-      sodium: 6.1
+      satFat: 6.1
+      freeSugar: 3.9
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 31
+        pct: 32
       - name: "sun-dried tomatoes"
-        pct: 14
+        pct: 15
       - name: "feta"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 109
     vitK: 58
-    manganese: 34
     copper: 31
-    riboflavin: 23
+    manganese: 31
+    riboflavin: 22
     niacin: 16
     magnesium: 15
     potassium: 15
@@ -195,13 +195,12 @@ nutrition:
     vitB6: 13
     folate: 12
     iron: 12
-    thiamin: 10
     pantothenicAcid: 10
     vitB12: 10
     calcium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 84.7
+    minimallyProcessedPct: 84.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -210,21 +209,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.418
+    load: 7.409
     estimatedShare: 0.203
     ratios:
       oligos: 0.746
-      fructose: 6.227
+      fructose: 6.218
       polyols: 1.191
       lactose: 0.002
     perServing:
       fructan_g: 0.057
       gos_g: 0.104
-      excessFructose_g: 0.934
+      excessFructose_g: 0.933
       lactose_g: 0.002
       sorbitol_g: 0.238
       mannitol_g: 0
-      total_g: 1.335
+      total_g: 1.334
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -104,35 +104,35 @@ ingredients:
     cooking: raw
   - raw: 2 tbsp fish sauce
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: fish sauce
-    grams: 48.7
-    milliliters: 40
+    grams: 36
+    milliliters: 29.5736
     fdcId: 174531
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1152
-    protein_g: 15.7
+    energyKcal: 274
+    energyKj: 1147
+    protein_g: 15.5
     fat_g: 16.2
     satFat_g: 8.4
-    carbs_g: 19.2
+    carbs_g: 19.1
     fiber_g: 5.1
-    sugar_g: 10.4
-    sodium_mg: 1081
-    availableCarb_g: 14
+    sugar_g: 10.3
+    sodium_mg: 831
+    availableCarb_g: 13.9
   glycemic:
     gi: 54
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 62
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -143,43 +143,42 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.4
-    nr: 70.4
-    lim: 36
+    nrf: 37.7
+    nr: 69.9
+    lim: 32.2
     penalties:
-      satFat: 15.3
+      satFat: 15.4
       freeSugar: 3.6
-      sodium: 17.1
+      sodium: 13.2
     coverage: 0.99
     energySources:
       - name: "roasted peanuts"
         pct: 32
       - name: "shredded coconut"
-        pct: 30
+        pct: 31
       - name: "peeled prawns"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 42
-    manganese: 39
     vitC: 38
+    manganese: 38
     vitK: 33
     niacin: 32
-    magnesium: 27
+    magnesium: 25
     iron: 24
     vitE: 23
-    folate: 18
+    folate: 17
     pantothenicAcid: 16
     thiamin: 14
-    vitB6: 14
     potassium: 14
+    vitB6: 13
     calcium: 12
     phosphorus: 10
     zinc: 10
-    selenium: 10
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -191,18 +190,18 @@ nutrition:
     load: 1.302
     estimatedShare: 0.011
     ratios:
-      oligos: 1.001
+      oligos: 0.994
       fructose: 1.292
       polyols: 0.031
       lactose: 0
     perServing:
-      fructan_g: 0.234
+      fructan_g: 0.233
       gos_g: 0.031
       excessFructose_g: 0.194
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0.006
-      total_g: 0.467
+      total_g: 0.466
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

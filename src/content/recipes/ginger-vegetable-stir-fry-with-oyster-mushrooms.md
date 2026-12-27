@@ -27,10 +27,10 @@ ingredients:
     cooking: fried
   - raw: 2 tbsp garlic-infused olive oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 84006177
     matchConfidence: medium
     cooking: fried
@@ -115,10 +115,10 @@ ingredients:
     cooking: fried
   - raw: 1 tbsp apple cider vinegar
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: apple cider vinegar
-    grams: 20.3
-    milliliters: 20
+    grams: 15
+    milliliters: 14.7868
     fdcId: 173469
     matchConfidence: high
     cooking: fried
@@ -133,24 +133,24 @@ ingredients:
     proxyOk: true
   - raw: 1 tbsp toasted sesame seeds
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: toasted sesame seeds
-    grams: 12.7
-    milliliters: 20
+    grams: 9.4
+    milliliters: 14.7868
     fdcId: 169412
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 356
-    energyKj: 1487
-    protein_g: 7.9
-    fat_g: 28.2
-    satFat_g: 3.2
-    carbs_g: 20.5
-    fiber_g: 5.9
+    energyKcal: 329
+    energyKj: 1375
+    protein_g: 7.8
+    fat_g: 25.3
+    satFat_g: 2.8
+    carbs_g: 20.4
+    fiber_g: 5.8
     sugar_g: 9.6
-    sodium_mg: 712
+    sodium_mg: 711
     availableCarb_g: 14.5
   glycemic:
     gi: 38
@@ -173,43 +173,43 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.2
-    nr: 74.4
-    lim: 13.3
+    nrf: 65.7
+    nr: 79.3
+    lim: 13.7
     penalties:
-      satFat: 4.5
+      satFat: 4.2
       freeSugar: 0
-      sodium: 8.7
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 35
+        pct: 38
       - name: "garlic-infused olive oil"
-        pct: 23
+        pct: 18
       - name: "mung bean sprouts"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 101
-    vitK: 59
-    copper: 48
+    vitK: 58
+    copper: 46
     vitA: 43
-    niacin: 36
+    niacin: 35
     riboflavin: 34
-    manganese: 33
+    manganese: 32
     vitB6: 30
-    vitE: 27
     pantothenicAcid: 26
+    vitE: 25
     folate: 22
-    potassium: 19
     thiamin: 18
     magnesium: 18
-    phosphorus: 17
+    potassium: 18
+    phosphorus: 16
     iron: 14
-    zinc: 14
+    zinc: 13
   processing:
-    minimallyProcessedPct: 96.9
+    minimallyProcessedPct: 96.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -218,21 +218,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.345
-    estimatedShare: 0.144
+    load: 4.327
+    estimatedShare: 0.145
     ratios:
-      oligos: 1.309
-      fructose: 3.858
+      oligos: 1.261
+      fructose: 3.84
       polyols: 3.092
       lactose: 0
     perServing:
-      fructan_g: 0.262
-      gos_g: 0.036
-      excessFructose_g: 0.579
+      fructan_g: 0.256
+      gos_g: 0.028
+      excessFructose_g: 0.576
       lactose_g: 0
       sorbitol_g: 0.097
       mannitol_g: 0.618
-      total_g: 1.593
+      total_g: 1.576
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

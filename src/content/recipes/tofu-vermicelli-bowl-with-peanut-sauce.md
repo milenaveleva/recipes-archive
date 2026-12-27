@@ -88,31 +88,31 @@ ingredients:
   - raw: 1 tbsp spring onion greens, chopped
     group: Bowl
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: spring onion greens
     note: chopped
-    grams: 6
-    milliliters: 20
+    grams: 4.4
+    milliliters: 14.7868
     fdcId: 170006
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp peanut butter
     group: Sauce
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: peanut butter
-    grams: 21.8
-    milliliters: 20
+    grams: 16.1
+    milliliters: 14.7868
     fdcId: 172470
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp low-sodium soy sauce
     group: Sauce
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: low-sodium soy sauce
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
@@ -160,26 +160,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 812
-    energyKj: 3398
-    protein_g: 37.5
-    fat_g: 36.9
-    satFat_g: 6.1
-    carbs_g: 87.3
-    fiber_g: 9.4
-    sugar_g: 14.1
-    sodium_mg: 864
-    availableCarb_g: 77.9
+    energyKcal: 773
+    energyKj: 3234
+    protein_g: 35.7
+    fat_g: 33.9
+    satFat_g: 5.5
+    carbs_g: 85.7
+    fiber_g: 9
+    sugar_g: 13.5
+    sodium_mg: 690
+    availableCarb_g: 76.6
   glycemic:
-    gi: 54
-    gl: 42
+    gi: 55
+    gl: 41
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -190,46 +190,45 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.4
-    nr: 45.9
-    lim: 9.5
+    nrf: 37.7
+    nr: 46.4
+    lim: 8.7
     penalties:
-      satFat: 3.7
+      satFat: 3.5
       freeSugar: 1.2
-      sodium: 4.6
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"
-        pct: 34
+        pct: 36
       - name: "firm tofu"
-        pct: 19
+        pct: 20
       - name: "peanut butter"
-        pct: 17
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 114
-    copper: 83
-    niacin: 74
+    manganese: 108
+    copper: 80
+    niacin: 67
     calcium: 60
     vitA: 51
-    folate: 47
-    magnesium: 41
-    zinc: 40
-    phosphorus: 37
-    vitK: 36
-    riboflavin: 35
+    folate: 45
+    magnesium: 38
+    zinc: 38
     selenium: 35
-    vitE: 31
-    thiamin: 31
-    iron: 31
+    vitK: 34
+    phosphorus: 34
+    riboflavin: 33
+    thiamin: 30
+    iron: 30
     vitC: 29
-    vitB6: 27
-    pantothenicAcid: 23
-    potassium: 21
-    choline: 10
+    vitE: 27
+    vitB6: 25
+    pantothenicAcid: 21
+    potassium: 20
   processing:
-    minimallyProcessedPct: 79
+    minimallyProcessedPct: 78.3
     ultraProcessedPct: 0.7
     band: minimally-processed
     containsUltraProcessed: true
@@ -240,21 +239,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.112
-    estimatedShare: 0.547
+    load: 2.899
+    estimatedShare: 0.531
     ratios:
-      oligos: 3.112
-      fructose: 1.488
+      oligos: 2.899
+      fructose: 1.437
       polyols: 2.593
       lactose: 0
     perServing:
-      fructan_g: 0.483
-      gos_g: 0.351
-      excessFructose_g: 0.223
+      fructan_g: 0.429
+      gos_g: 0.344
+      excessFructose_g: 0.216
       lactose_g: 0
       sorbitol_g: 0.074
       mannitol_g: 0.519
-      total_g: 1.649
+      total_g: 1.581
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

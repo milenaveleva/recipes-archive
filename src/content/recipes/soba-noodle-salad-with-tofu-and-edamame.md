@@ -71,20 +71,20 @@ ingredients:
     cooking: raw
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 5 tbsp low-sodium soy sauce
     group: Dressing
     quantity: 5
-    unit: AU tbsp
+    unit: tbsp
     item: low-sodium soy sauce
-    grams: 91.3
-    milliliters: 100
+    grams: 67.5
+    milliliters: 73.934
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
@@ -111,10 +111,10 @@ ingredients:
   - raw: 3 tbsp rice vinegar
     group: Dressing
     quantity: 3
-    unit: AU tbsp
+    unit: tbsp
     item: rice vinegar
     grams: 63
-    milliliters: 60
+    milliliters: 44.3604
     fdcId: 81017016
     matchConfidence: high
     cooking: raw
@@ -141,76 +141,76 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 668
-    energyKj: 2794
-    protein_g: 39.7
-    fat_g: 22.6
-    satFat_g: 3.4
-    carbs_g: 81.8
-    fiber_g: 10.8
-    sugar_g: 11.5
-    sodium_mg: 2035
-    availableCarb_g: 71.1
+    energyKcal: 639
+    energyKj: 2674
+    protein_g: 38.7
+    fat_g: 20.1
+    satFat_g: 3
+    carbs_g: 81.2
+    fiber_g: 10.7
+    sugar_g: 11.4
+    sodium_mg: 1607
+    availableCarb_g: 70.5
   glycemic:
     gi: 58
-    gl: 41
+    gl: 40
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
-    nr: 57.5
-    lim: 17
+    nrf: 44.2
+    nr: 58.7
+    lim: 14.5
     penalties:
-      satFat: 2.5
-      freeSugar: 1.2
-      sodium: 13.2
+      satFat: 2.4
+      freeSugar: 1.3
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "soba noodles"
-        pct: 41
+        pct: 43
       - name: "firm tofu"
-        pct: 23
+        pct: 24
       - name: "garlic-infused olive oil"
-        pct: 12
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 150
-    copper: 89
+    manganese: 145
+    copper: 88
     vitA: 71
-    niacin: 66
+    niacin: 64
     calcium: 61
-    folate: 50
-    magnesium: 50
     thiamin: 48
-    phosphorus: 45
-    riboflavin: 42
+    folate: 48
+    magnesium: 48
+    phosphorus: 43
+    riboflavin: 40
     zinc: 40
-    iron: 36
+    iron: 35
     selenium: 34
-    pantothenicAcid: 30
-    vitB6: 30
-    vitK: 28
-    potassium: 22
-    vitE: 16
+    pantothenicAcid: 29
+    vitB6: 29
+    vitK: 27
+    potassium: 21
+    vitE: 13
     vitC: 11
   processing:
-    minimallyProcessedPct: 32.1
+    minimallyProcessedPct: 30.1
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -222,18 +222,18 @@ nutrition:
     load: 4.305
     estimatedShare: 1
     ratios:
-      oligos: 3.284
+      oligos: 3.168
       fructose: 1.015
       polyols: 4.305
       lactose: 0
     perServing:
-      fructan_g: 0.529
+      fructan_g: 0.494
       gos_g: 0.365
       excessFructose_g: 0.152
       lactose_g: 0
       sorbitol_g: 0.112
       mannitol_g: 0.861
-      total_g: 2.019
+      total_g: 1.984
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

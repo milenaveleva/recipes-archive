@@ -36,28 +36,28 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp garlic-infused olive oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp mustard seeds
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: mustard seeds
-    grams: 8.5
-    milliliters: 20
+    grams: 6.3
+    milliliters: 14.7868
     fdcId: 170929
     matchConfidence: medium
     cooking: fried
@@ -130,12 +130,12 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 969
-    protein_g: 3.9
-    fat_g: 13.4
-    satFat_g: 2
-    carbs_g: 26.5
+    energyKcal: 201
+    energyKj: 843
+    protein_g: 3.8
+    fat_g: 10.1
+    satFat_g: 1.5
+    carbs_g: 26.3
     fiber_g: 5.2
     sugar_g: 11.9
     sodium_mg: 559
@@ -146,7 +146,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: 0
@@ -161,44 +161,44 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 128.8
-    nr: 143.9
-    lim: 15.1
+    nrf: 146.6
+    nr: 162.8
+    lim: 16.2
     penalties:
-      satFat: 4.4
+      satFat: 3.8
       freeSugar: 0.3
-      sodium: 10.5
+      sodium: 12.1
     coverage: 1
     energySources:
-      - name: "garlic-infused olive oil"
-        pct: 24
-      - name: "extra virgin olive oil"
-        pct: 23
+      - name: "carrots"
+        pct: 26
       - name: "pumpkin"
-        pct: 22
+        pct: 25
+      - name: "extra virgin olive oil"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 195
     copper: 36
-    vitE: 34
+    vitE: 30
     manganese: 27
-    vitK: 23
     potassium: 23
     vitC: 22
+    vitK: 22
     riboflavin: 22
-    niacin: 20
+    niacin: 19
     pantothenicAcid: 18
-    vitB6: 18
     thiamin: 17
+    vitB6: 17
     iron: 14
     folate: 11
     magnesium: 11
     phosphorus: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 96.4
-    ultraProcessedPct: 3.6
+    minimallyProcessedPct: 95.9
+    ultraProcessedPct: 4.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -211,18 +211,18 @@ nutrition:
     load: 13.545
     estimatedShare: 1
     ratios:
-      oligos: 2.807
+      oligos: 2.798
       fructose: 2.241
       polyols: 13.545
       lactose: 0
     perServing:
       fructan_g: 0.515
-      gos_g: 0.047
+      gos_g: 0.045
       excessFructose_g: 0.336
       lactose_g: 0
       sorbitol_g: 0.144
       mannitol_g: 2.709
-      total_g: 3.75
+      total_g: 3.749
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

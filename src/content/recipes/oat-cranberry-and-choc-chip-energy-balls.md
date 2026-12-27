@@ -41,10 +41,10 @@ ingredients:
     cooking: raw
   - raw: 3 tbsp maple syrup
     quantity: 3
-    unit: AU tbsp
+    unit: tbsp
     item: maple syrup
-    grams: 81.2
-    milliliters: 60
+    grams: 60
+    milliliters: 44.3604
     fdcId: 169661
     matchConfidence: high
     cooking: raw
@@ -66,58 +66,58 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 114
-    energyKj: 478
+    energyKcal: 109
+    energyKj: 458
     protein_g: 2.5
     fat_g: 4.2
     satFat_g: 1.2
-    carbs_g: 18.4
+    carbs_g: 17.2
     fiber_g: 3
-    sugar_g: 8
+    sugar_g: 7
     sodium_mg: 2
-    availableCarb_g: 14.5
+    availableCarb_g: 13.3
   glycemic:
     gi: 52
-    gl: 8
+    gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 70
   nutriScore:
     grade: C
-    points: 10
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 15.5
-    nr: 30.3
-    lim: 14.8
+    score: 5
+    band: moderate
+    nrf: 17.9
+    nr: 31.3
+    lim: 13.4
     penalties:
-      satFat: 5.3
-      freeSugar: 9.3
+      satFat: 5.6
+      freeSugar: 7.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 29
+        pct: 31
       - name: "rolled oats"
         pct: 22
       - name: "dried cranberries"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 26
+    manganese: 24
   processing:
-    minimallyProcessedPct: 88.9
-    ultraProcessedPct: 11.1
+    minimallyProcessedPct: 88.4
+    ultraProcessedPct: 11.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

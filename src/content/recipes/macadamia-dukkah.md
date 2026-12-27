@@ -34,28 +34,28 @@ ingredients:
     cooking: raw
   - raw: 2 tbsp coriander seeds
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: coriander seeds
-    grams: 14.6
-    milliliters: 40
+    grams: 10.8
+    milliliters: 29.5736
     fdcId: 92006194
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp cumin seeds
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: cumin seeds
-    grams: 8.5
-    milliliters: 20
+    grams: 6.3
+    milliliters: 14.7868
     fdcId: 170923
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp ground cinnamon
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: ground cinnamon
-    grams: 10.5
-    milliliters: 20
+    grams: 7.8
+    milliliters: 14.7868
     fdcId: 171320
     matchConfidence: medium
     cooking: raw
@@ -80,18 +80,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 33
-    energyKj: 139
-    protein_g: 0.7
-    fat_g: 2.9
+    energyKcal: 32
+    energyKj: 133
+    protein_g: 0.6
+    fat_g: 2.8
     satFat_g: 0.4
-    carbs_g: 1.6
-    fiber_g: 1.1
-    sugar_g: 0.2
+    carbs_g: 1.4
+    fiber_g: 0.9
+    sugar_g: 0.1
     sodium_mg: 5
-    availableCarb_g: 0.6
+    availableCarb_g: 0.5
   glycemic:
-    gi: 5
+    gi: 6
     gl: 0
     giBand: low
     glBand: low
@@ -111,25 +111,25 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.9
-    nr: 45
-    lim: 7.1
+    nrf: 33.1
+    nr: 40.4
+    lim: 7.3
     penalties:
-      satFat: 6.4
+      satFat: 6.6
       freeSugar: 0
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "macadamia nuts"
-        pct: 51
+        pct: 53
       - name: "white sesame seeds"
-        pct: 30
+        pct: 31
       - name: "coriander seeds"
-        pct: 8
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 11
+    manganese: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -140,21 +140,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.185
-    estimatedShare: 0.654
+    load: 0.179
+    estimatedShare: 0.645
     ratios:
-      oligos: 0.185
-      fructose: 0.022
+      oligos: 0.179
+      fructose: 0.021
       polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 0.028
-      gos_g: 0.023
+      gos_g: 0.022
       excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.055
+      total_g: 0.054
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

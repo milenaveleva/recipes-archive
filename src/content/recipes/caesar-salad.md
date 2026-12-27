@@ -84,10 +84,10 @@ ingredients:
   - raw: 1½ tbsp wholegrain Dijon mustard
     group: Dressing
     quantity: 1.5
-    unit: AU tbsp
+    unit: tbsp
     item: wholegrain Dijon mustard
     grams: 24
-    milliliters: 30
+    milliliters: 22.1802
     fdcId: 82011013
     matchConfidence: medium
     cooking: raw

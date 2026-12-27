@@ -123,20 +123,20 @@ ingredients:
     cooking: boiled
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp plant-based cooking cream (optional)
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: plant-based cooking cream
     note: optional
-    grams: 40.6
-    milliliters: 40
+    grams: 30
+    milliliters: 29.5736
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
@@ -162,23 +162,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1926
-    protein_g: 18
-    fat_g: 39.3
-    satFat_g: 11.4
-    carbs_g: 10.5
+    energyKcal: 410
+    energyKj: 1715
+    protein_g: 17.8
+    fat_g: 33.8
+    satFat_g: 10.6
+    carbs_g: 10.4
     fiber_g: 3.5
-    sugar_g: 4.3
-    sodium_mg: 35
-    availableCarb_g: 7
+    sugar_g: 4.2
+    sodium_mg: 34
+    availableCarb_g: 6.9
   glycemic:
     gi: 21
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 49
   nutriScore:
     grade: B
     points: 2
@@ -193,44 +193,44 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.4
-    nr: 46.1
-    lim: 12.7
+    nrf: 36.4
+    nr: 49.7
+    lim: 13.3
     penalties:
-      satFat: 12.4
+      satFat: 13
       freeSugar: 0
-      sodium: 0.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "paneer"
-        pct: 36
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 29
       - name: "peanuts"
-        pct: 14
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 44
-    vitE: 41
     vitC: 38
+    vitE: 34
     niacin: 32
     copper: 30
-    vitK: 25
     calcium: 24
+    vitK: 23
     phosphorus: 23
     vitA: 22
     zinc: 22
-    iron: 14
     magnesium: 14
+    iron: 13
     riboflavin: 12
     folate: 12
-    potassium: 11
     thiamin: 10
     vitB6: 10
+    potassium: 10
   processing:
-    minimallyProcessedPct: 57.6
-    ultraProcessedPct: 6.8
+    minimallyProcessedPct: 54.4
+    ultraProcessedPct: 5.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -243,18 +243,18 @@ nutrition:
     load: 1.112
     estimatedShare: 0.041
     ratios:
-      oligos: 0.708
+      oligos: 0.608
       fructose: 1.077
       polyols: 0.035
       lactose: 0.429
     perServing:
-      fructan_g: 0.084
-      gos_g: 0.12
+      fructan_g: 0.083
+      gos_g: 0.092
       excessFructose_g: 0.162
       lactose_g: 0.429
       sorbitol_g: 0.007
       mannitol_g: 0
-      total_g: 0.802
+      total_g: 0.772
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

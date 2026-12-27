@@ -34,10 +34,10 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp baking powder
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: baking powder
-    grams: 18.7
-    milliliters: 20
+    grams: 13.8
+    milliliters: 14.7868
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
@@ -87,15 +87,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 287
-    energyKj: 1201
+    energyKj: 1199
     protein_g: 4.8
     fat_g: 11.8
     satFat_g: 1.9
-    carbs_g: 41.9
+    carbs_g: 41.7
     fiber_g: 2.9
     sugar_g: 9.1
-    sodium_mg: 226
-    availableCarb_g: 39
+    sodium_mg: 187
+    availableCarb_g: 38.9
   glycemic:
     gi: 70
     gl: 27
@@ -105,7 +105,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -116,13 +116,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.1
-    nr: 24.8
-    lim: 11.6
+    nrf: 12.6
+    nr: 23.7
+    lim: 11.1
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 4.9
-      sodium: 3.4
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -135,10 +135,9 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 40
-    phosphorus: 23
+    phosphorus: 19
     vitE: 18
     niacin: 13
-    calcium: 11
     vitB6: 10
     magnesium: 10
   processing:

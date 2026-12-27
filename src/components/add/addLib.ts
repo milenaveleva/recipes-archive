@@ -6,7 +6,7 @@
  * validates against the content schema on rebuild.
  */
 import { parseIngredientLine, estimateMetric } from '../../core/parse';
-import { AU_TABLESPOON, AU_TABLESPOON_ML, TABLESPOON_ML, canonicalUnit, classifyUnit, volumeToMilliliters } from '../../core/units';
+import { canonicalUnit, classifyUnit, volumeToMilliliters } from '../../core/units';
 import { searchFoods, type FoodRecord, type FoodMatch, type MatchConfidence } from '../../core/match';
 import { computeMacros, type MacroComputation } from '../../core/nutrition';
 import { computeScores, type ScoredIngredient, type ScoreResult, type ScoreOptions } from '../../core/score';
@@ -276,12 +276,9 @@ export function initialGrams(
 
   const want = canonicalUnit(parsed.unitId ?? parsed.unit);
   if (want && food?.portions?.length) {
-    // An Australian tablespoon weighs as the food's own tablespoon portion scaled to 20 ml.
-    const portionUnit = want === AU_TABLESPOON ? 'tablespoon' : want;
-    const scale = want === AU_TABLESPOON ? AU_TABLESPOON_ML / TABLESPOON_ML : 1;
     for (const p of food.portions) {
       const lp = parsePortion(p);
-      if (lp && canonicalUnit(lp.unit) === portionUnit) return round1((p.grams / lp.amount) * qty * scale);
+      if (lp && canonicalUnit(lp.unit) === want) return round1((p.grams / lp.amount) * qty);
     }
   }
   // Volume unit with no exact-unit portion: weigh via the food's burnt-in

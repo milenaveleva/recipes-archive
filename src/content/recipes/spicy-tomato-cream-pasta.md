@@ -27,10 +27,10 @@ ingredients:
     liquid: drained
   - raw: 2 tbsp garlic-infused olive oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 84006177
     matchConfidence: medium
     cooking: fried
@@ -114,11 +114,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 627
-    energyKj: 2623
+    energyKcal: 584
+    energyKj: 2445
     protein_g: 20.1
-    fat_g: 33.6
-    satFat_g: 6.9
+    fat_g: 28.8
+    satFat_g: 6.2
     carbs_g: 65.8
     fiber_g: 9.4
     sugar_g: 7.9
@@ -143,23 +143,23 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 28.4
-    nr: 36.8
+    nrf: 30.4
+    nr: 38.8
     lim: 8.4
     penalties:
-      satFat: 5.5
+      satFat: 5.3
       freeSugar: 0.4
-      sodium: 2.6
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 44
+        pct: 47
       - name: "garlic-infused olive oil"
-        pct: 26
+        pct: 21
       - name: "plant-based cooking cream"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -167,8 +167,8 @@ nutrition:
     manganese: 116
     copper: 63
     niacin: 57
-    vitE: 48
-    vitK: 43
+    vitE: 44
+    vitK: 40
     phosphorus: 33
     zinc: 30
     magnesium: 29
@@ -183,8 +183,8 @@ nutrition:
     vitC: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 79.5
-    ultraProcessedPct: 10.6
+    minimallyProcessedPct: 78
+    ultraProcessedPct: 11.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

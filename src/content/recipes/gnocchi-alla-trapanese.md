@@ -38,20 +38,20 @@ ingredients:
   - raw: 1 tbsp garlic-infused olive oil
     group: Pesto
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp extra virgin olive oil
     group: Pesto
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: extra virgin olive oil
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
     cooking: raw
@@ -111,11 +111,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 593
-    energyKj: 2482
+    energyKcal: 550
+    energyKj: 2303
     protein_g: 15.6
-    fat_g: 29.2
-    satFat_g: 6
+    fat_g: 24.4
+    satFat_g: 5.3
     carbs_g: 70.3
     fiber_g: 6.4
     sugar_g: 9.2
@@ -141,30 +141,30 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.9
-    nr: 34.8
-    lim: 9.9
+    nrf: 26.3
+    nr: 36.3
+    lim: 10
     penalties:
-      satFat: 5.1
+      satFat: 4.8
       freeSugar: 0.1
-      sodium: 4.7
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 50
+        pct: 54
+      - name: "pumpkin seeds"
+        pct: 11
       - name: "garlic-infused olive oil"
-        pct: 14
-      - name: "extra virgin olive oil"
-        pct: 14
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 92
+    vitK: 90
     vitC: 37
     manganese: 35
-    vitE: 31
     magnesium: 29
     copper: 28
+    vitE: 25
     niacin: 23
     folate: 15
     calcium: 15
@@ -174,7 +174,7 @@ nutrition:
     potassium: 13
     zinc: 11
   processing:
-    minimallyProcessedPct: 43.8
+    minimallyProcessedPct: 39.4
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

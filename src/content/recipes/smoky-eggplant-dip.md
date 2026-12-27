@@ -52,10 +52,10 @@ ingredients:
     cooking: raw
   - raw: 1½ tbsp garlic-infused olive oil
     quantity: 1.5
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 27.4
-    milliliters: 30
+    grams: 20.2
+    milliliters: 22.1802
     fdcId: 84006177
     matchConfidence: medium
     cooking: raw
@@ -86,11 +86,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 75
-    energyKj: 312
+    energyKcal: 67
+    energyKj: 279
     protein_g: 1.6
-    fat_g: 5.4
-    satFat_g: 0.8
+    fat_g: 4.5
+    satFat_g: 0.7
     carbs_g: 6.4
     fiber_g: 3.1
     sugar_g: 3.2
@@ -110,28 +110,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 43
-    nr: 49
-    lim: 5.9
+    nrf: 47.8
+    nr: 53.4
+    lim: 5.6
     penalties:
-      satFat: 5.5
+      satFat: 5.1
       freeSugar: 0.1
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 41
+        pct: 34
       - name: "tahini"
-        pct: 30
+        pct: 33
       - name: "eggplant"
-        pct: 27
+        pct: 30
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

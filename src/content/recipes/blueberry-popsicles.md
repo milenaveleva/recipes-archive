@@ -53,10 +53,10 @@ ingredients:
     cooking: raw
   - raw: 1 tbsp maple syrup
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: maple syrup
-    grams: 27.1
-    milliliters: 20
+    grams: 20
+    milliliters: 14.7868
     fdcId: 169661
     matchConfidence: high
     cooking: raw
@@ -71,16 +71,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 75
-    energyKj: 314
+    energyKcal: 73
+    energyKj: 306
     protein_g: 2.4
     fat_g: 2.4
     satFat_g: 1.2
-    carbs_g: 11.3
+    carbs_g: 10.8
     fiber_g: 0.9
-    sugar_g: 8
+    sugar_g: 7.5
     sodium_mg: 35
-    availableCarb_g: 10.4
+    availableCarb_g: 9.9
   glycemic:
     gi: 49
     gl: 5
@@ -89,39 +89,39 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 22.3
-    nr: 36.9
-    lim: 14.6
+    nrf: 23.9
+    nr: 37.6
+    lim: 13.8
     penalties:
-      satFat: 8.1
-      freeSugar: 4.4
+      satFat: 8.4
+      freeSugar: 3.3
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "lactose-free plain yoghurt"
-        pct: 49
+        pct: 50
       - name: "blueberries"
         pct: 25
       - name: "oat milk"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 12
+    manganese: 11
   processing:
-    minimallyProcessedPct: 84.9
+    minimallyProcessedPct: 84.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

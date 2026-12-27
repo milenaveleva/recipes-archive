@@ -54,11 +54,11 @@ ingredients:
     cooking: microwaved
   - raw: 1 tbsp cocoa powder, unsweetened
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: cocoa powder
     note: unsweetened
-    grams: 7.3
-    milliliters: 20
+    grams: 5.4
+    milliliters: 14.7868
     fdcId: 169593
     matchConfidence: medium
     cooking: microwaved
@@ -109,23 +109,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1175
+    energyKcal: 279
+    energyKj: 1167
     protein_g: 9.2
-    fat_g: 13.2
-    satFat_g: 5.8
-    carbs_g: 33.4
-    fiber_g: 4.2
+    fat_g: 13.1
+    satFat_g: 5.7
+    carbs_g: 33.2
+    fiber_g: 4
     sugar_g: 16.2
     sodium_mg: 72
-    availableCarb_g: 29.2
+    availableCarb_g: 29.1
   glycemic:
     gi: 57
     gl: 16
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 70
   nutriScore:
     grade: C
     points: 3
@@ -139,11 +139,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.9
-    nr: 38.2
+    nrf: 18.5
+    nr: 37.8
     lim: 19.3
     penalties:
-      satFat: 10.3
+      satFat: 10.2
       freeSugar: 7.9
       sodium: 1.1
     coverage: 1
@@ -151,14 +151,14 @@ nutrition:
       - name: "dark chocolate"
         pct: 41
       - name: "soy milk"
-        pct: 26
+        pct: 27
       - name: "banana"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 75
-    manganese: 45
+    copper: 73
+    manganese: 44
     magnesium: 25
     iron: 21
     phosphorus: 17
@@ -172,8 +172,8 @@ nutrition:
     thiamin: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 32.5
-    ultraProcessedPct: 41.1
+    minimallyProcessedPct: 32
+    ultraProcessedPct: 41.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

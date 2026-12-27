@@ -36,10 +36,10 @@ ingredients:
     cooking: raw
   - raw: 0.75 tbsp garlic-infused olive oil
     quantity: 0.75
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 13.7
-    milliliters: 15
+    grams: 10.1
+    milliliters: 11.0901
     fdcId: 84006177
     matchConfidence: medium
     cooking: raw
@@ -72,10 +72,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 37
-    energyKj: 153
+    energyKcal: 33
+    energyKj: 139
     protein_g: 0.8
-    fat_g: 2.1
+    fat_g: 1.7
     satFat_g: 0.3
     carbs_g: 4.5
     fiber_g: 1.5
@@ -96,27 +96,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 8
+    score: 9
     band: high
-    nrf: 102.9
-    nr: 107.7
-    lim: 4.8
+    nrf: 112.5
+    nr: 116.9
+    lim: 4.5
     penalties:
-      satFat: 4.3
-      freeSugar: 0.1
+      satFat: 3.9
+      freeSugar: 0.2
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "tomatillos"
-        pct: 55
+        pct: 61
       - name: "garlic-infused olive oil"
-        pct: 34
+        pct: 27
       - name: "spring onion greens"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

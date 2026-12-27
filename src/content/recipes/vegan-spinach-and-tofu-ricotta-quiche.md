@@ -70,30 +70,30 @@ ingredients:
   - raw: 3 tbsp garlic-infused olive oil
     group: Filling
     quantity: 3
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 54.8
-    milliliters: 60
+    grams: 40.5
+    milliliters: 44.3604
     fdcId: 84006177
     matchConfidence: medium
     cooking: baked
   - raw: 2½ tbsp lemon juice
     group: Filling
     quantity: 2.5
-    unit: AU tbsp
+    unit: tbsp
     item: lemon juice
-    grams: 51.6
-    milliliters: 50
+    grams: 38.1
+    milliliters: 36.967
     fdcId: 167747
     matchConfidence: high
     cooking: baked
   - raw: 1½ tbsp apple cider vinegar
     group: Filling
     quantity: 1.5
-    unit: AU tbsp
+    unit: tbsp
     item: apple cider vinegar
-    grams: 30.4
-    milliliters: 30
+    grams: 22.5
+    milliliters: 22.1802
     fdcId: 173469
     matchConfidence: high
     cooking: baked
@@ -110,10 +110,10 @@ ingredients:
   - raw: 3 tbsp nutritional yeast
     group: Filling
     quantity: 3
-    unit: AU tbsp
+    unit: tbsp
     item: nutritional yeast
-    grams: 20.3
-    milliliters: 60
+    grams: 15
+    milliliters: 44.3604
     fdcId: 82011009
     matchConfidence: high
     cooking: baked
@@ -147,16 +147,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 552
-    energyKj: 2310
-    protein_g: 17.1
-    fat_g: 37.7
-    satFat_g: 5.5
-    carbs_g: 38.6
-    fiber_g: 4.9
+    energyKcal: 527
+    energyKj: 2205
+    protein_g: 16.8
+    fat_g: 35.2
+    satFat_g: 5.2
+    carbs_g: 38
+    fiber_g: 4.7
     sugar_g: 1.6
-    sodium_mg: 113
-    availableCarb_g: 33.7
+    sodium_mg: 112
+    availableCarb_g: 33.3
   glycemic:
     gi: 76
     gl: 25
@@ -178,45 +178,45 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.3
-    nr: 44.3
-    lim: 6
+    nrf: 39.3
+    nr: 45.2
+    lim: 5.9
     penalties:
-      satFat: 5
+      satFat: 4.9
       freeSugar: 0.1
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 36
       - name: "brown rice flour"
-        pct: 27
+        pct: 28
       - name: "extra-firm tofu"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 115
-    vitE: 54
-    thiamin: 54
-    copper: 46
+    vitE: 51
+    thiamin: 46
+    copper: 45
     calcium: 41
-    niacin: 39
-    vitK: 33
-    phosphorus: 26
+    niacin: 37
+    vitK: 32
     magnesium: 25
-    zinc: 25
-    vitC: 23
+    phosphorus: 25
+    zinc: 24
     vitB6: 23
+    vitC: 22
     selenium: 21
     iron: 20
     vitA: 18
-    pantothenicAcid: 16
-    folate: 16
+    pantothenicAcid: 15
+    folate: 14
     riboflavin: 13
-    potassium: 11
+    potassium: 10
   processing:
-    minimallyProcessedPct: 80.7
+    minimallyProcessedPct: 79.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -225,21 +225,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.166
+    load: 1.132
     estimatedShare: 0
     ratios:
-      oligos: 0.736
-      fructose: 1.166
+      oligos: 0.732
+      fructose: 1.132
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.064
+      fructan_g: 0.063
       gos_g: 0.14
-      excessFructose_g: 0.175
+      excessFructose_g: 0.17
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.378
+      total_g: 0.372
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

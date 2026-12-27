@@ -56,10 +56,10 @@ ingredients:
     cooking: raw
   - raw: 1 tbsp olive oil
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: olive oil
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 84006177
     matchConfidence: high
     cooking: baked
@@ -77,10 +77,10 @@ ingredients:
   - raw: 1 tbsp olive oil
     group: Spice paste
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: olive oil
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 84006177
     matchConfidence: high
     cooking: fried
@@ -137,10 +137,10 @@ ingredients:
   - raw: 1.5 tbsp garlic-infused olive oil
     group: Spice paste
     quantity: 1.5
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 27.4
-    milliliters: 30
+    grams: 20.2
+    milliliters: 22.1802
     fdcId: 84006177
     matchConfidence: medium
     cooking: fried
@@ -183,10 +183,10 @@ ingredients:
     cooking: boiled
   - raw: 1 tbsp low-sodium soy sauce
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: low-sodium soy sauce
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
@@ -251,15 +251,15 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 428
-    energyKj: 1791
-    protein_g: 7.9
-    fat_g: 22.5
-    satFat_g: 6.6
-    carbs_g: 52.7
+    energyKcal: 389
+    energyKj: 1630
+    protein_g: 7.8
+    fat_g: 18.3
+    satFat_g: 6
+    carbs_g: 52.6
     fiber_g: 8.4
     sugar_g: 13.6
-    sodium_mg: 396
+    sodium_mg: 353
     availableCarb_g: 44.2
   glycemic:
     gi: 56
@@ -269,8 +269,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -280,32 +280,32 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.035
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 46.3
-    nr: 58.9
-    lim: 12.6
+    nrf: 51
+    nr: 63.5
+    lim: 12.5
     penalties:
-      satFat: 7.8
-      freeSugar: 0.8
-      sodium: 4
+      satFat: 7.7
+      freeSugar: 0.9
+      sodium: 3.9
     coverage: 1
     energySources:
-      - name: "olive oil"
-        pct: 19
       - name: "brown rice"
-        pct: 19
-      - name: "garlic-infused olive oil"
-        pct: 14
+        pct: 21
+      - name: "olive oil"
+        pct: 16
+      - name: "kabocha squash"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 77
+    manganese: 76
     vitA: 67
-    vitE: 40
     vitC: 36
+    vitE: 36
     copper: 34
-    vitK: 30
+    vitK: 28
     niacin: 28
     magnesium: 21
     thiamin: 19
@@ -316,10 +316,10 @@ nutrition:
     phosphorus: 14
     pantothenicAcid: 13
     zinc: 12
-    riboflavin: 11
+    riboflavin: 10
   processing:
-    minimallyProcessedPct: 88.6
-    ultraProcessedPct: 10.7
+    minimallyProcessedPct: 87.7
+    ultraProcessedPct: 11.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -333,18 +333,18 @@ nutrition:
     load: 8.511
     estimatedShare: 1
     ratios:
-      oligos: 2.296
+      oligos: 2.285
       fructose: 0.268
       polyols: 8.511
       lactose: 0
     perServing:
-      fructan_g: 0.409
+      fructan_g: 0.406
       gos_g: 0.133
       excessFructose_g: 0.04
       lactose_g: 0
       sorbitol_g: 0.065
       mannitol_g: 1.702
-      total_g: 2.35
+      total_g: 2.346
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

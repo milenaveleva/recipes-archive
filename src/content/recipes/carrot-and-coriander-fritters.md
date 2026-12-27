@@ -79,10 +79,10 @@ ingredients:
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
@@ -97,11 +97,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1081
+    energyKcal: 237
+    energyKj: 993
     protein_g: 7.9
-    fat_g: 12.6
-    satFat_g: 2.2
+    fat_g: 10.3
+    satFat_g: 1.9
     carbs_g: 32.3
     fiber_g: 7.8
     sugar_g: 9.6
@@ -116,7 +116,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -125,34 +125,34 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 8
+    score: 9
     band: high
-    nrf: 105.8
-    nr: 113
+    nrf: 114.8
+    nr: 122
     lim: 7.2
     penalties:
-      satFat: 4.3
+      satFat: 4
       freeSugar: 0
-      sodium: 3
+      sodium: 3.2
     coverage: 1
     energySources:
-      - name: "extra virgin olive oil"
-        pct: 31
       - name: "carrots"
-        pct: 29
+        pct: 31
       - name: "whole-wheat flour"
-        pct: 24
+        pct: 26
+      - name: "extra virgin olive oil"
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 161
-    vitK: 51
+    vitK: 50
     manganese: 43
     niacin: 26
     copper: 25
-    vitE: 23
     selenium: 22
     vitB6: 21
+    vitE: 20
     riboflavin: 20
     pantothenicAcid: 18
     thiamin: 17

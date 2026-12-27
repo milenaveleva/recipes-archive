@@ -34,29 +34,29 @@ ingredients:
     cooking: raw
   - raw: 1.5 tbsp garlic-infused olive oil
     quantity: 1.5
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 27.4
-    milliliters: 30
+    grams: 20.2
+    milliliters: 22.1802
     fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp dried mint
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: dried mint
-    grams: 2.7
-    milliliters: 20
+    grams: 2
+    milliliters: 14.7868
     fdcId: 83130837
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 26
-    energyKj: 110
+    energyKcal: 25
+    energyKj: 104
     protein_g: 1.9
-    fat_g: 1.6
-    satFat_g: 0.6
+    fat_g: 1.4
+    satFat_g: 0.5
     carbs_g: 1.2
     fiber_g: 0.1
     sugar_g: 1
@@ -82,19 +82,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.8
-    nr: 34.8
-    lim: 12.1
+    nrf: 23.3
+    nr: 35.5
+    lim: 12.2
     penalties:
-      satFat: 10.8
+      satFat: 11
       freeSugar: 0
-      sodium: 1.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "lactose-free plain Greek yoghurt"
-        pct: 74
+        pct: 78
       - name: "garlic-infused olive oil"
-        pct: 19
+        pct: 15
       - name: "cucumbers"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)

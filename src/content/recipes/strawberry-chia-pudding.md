@@ -44,35 +44,35 @@ ingredients:
     cooking: raw
   - raw: 2 tbsp maple syrup
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: maple syrup
-    grams: 54.1
-    milliliters: 40
+    grams: 40
+    milliliters: 29.5736
     fdcId: 169661
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 183
-    energyKj: 766
+    energyKcal: 174
+    energyKj: 726
     protein_g: 5.6
     fat_g: 9.6
     satFat_g: 0.9
-    carbs_g: 23.7
+    carbs_g: 21.3
     fiber_g: 10
-    sugar_g: 12.2
+    sugar_g: 10.1
     sodium_mg: 101
-    availableCarb_g: 13.6
+    availableCarb_g: 11.3
   glycemic:
-    gi: 44
-    gl: 6
+    gi: 42
+    gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 85
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -83,36 +83,36 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.6
-    nr: 82.3
-    lim: 13.7
+    nrf: 74.4
+    nr: 86.4
+    lim: 12
     penalties:
-      satFat: 2.3
-      freeSugar: 8.9
-      sodium: 2.4
+      satFat: 2.5
+      freeSugar: 7
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 60
+        pct: 63
       - name: "maple syrup"
-        pct: 20
+        pct: 15
       - name: "almond milk"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 73
+    manganese: 68
     copper: 51
     vitC: 42
     magnesium: 22
     niacin: 19
     phosphorus: 18
-    riboflavin: 16
     zinc: 15
     iron: 14
     calcium: 13
+    riboflavin: 12
   processing:
-    minimallyProcessedPct: 88.6
+    minimallyProcessedPct: 88
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

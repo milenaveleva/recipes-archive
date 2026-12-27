@@ -52,11 +52,11 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp almond milk, unsweetened
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: almond milk
     note: unsweetened
-    grams: 22.1
-    milliliters: 20
+    grams: 16.4
+    milliliters: 14.7868
     fdcId: 9000101
     matchConfidence: high
     cooking: baked
@@ -106,15 +106,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 227
-    energyKj: 952
+    energyKj: 950
     protein_g: 16.8
     fat_g: 9
     satFat_g: 3
     carbs_g: 21.3
     fiber_g: 3
-    sugar_g: 2.3
-    sodium_mg: 331
-    availableCarb_g: 18.3
+    sugar_g: 2.2
+    sodium_mg: 329
+    availableCarb_g: 18.2
   glycemic:
     gi: 78
     gl: 14
@@ -171,7 +171,7 @@ nutrition:
     choline: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 47.8
+    minimallyProcessedPct: 47.9
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -183,18 +183,18 @@ nutrition:
     load: 1.6
     estimatedShare: 0
     ratios:
-      oligos: 0.014
+      oligos: 0.01
       fructose: 1.6
       polyols: 0
       lactose: 0.533
     perServing:
       fructan_g: 0.002
-      gos_g: 0.002
+      gos_g: 0.001
       excessFructose_g: 0.24
       lactose_g: 0.533
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.777
+      total_g: 0.776
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

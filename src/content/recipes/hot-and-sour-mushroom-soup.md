@@ -35,10 +35,10 @@ ingredients:
     cooking: fried
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 84006177
     matchConfidence: medium
     cooking: fried
@@ -70,20 +70,20 @@ ingredients:
     liquid: kept
   - raw: 3 tbsp low-sodium soy sauce
     quantity: 3
-    unit: AU tbsp
+    unit: tbsp
     item: low-sodium soy sauce
-    grams: 54.8
-    milliliters: 60
+    grams: 40.5
+    milliliters: 44.3604
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
     liquid: kept
   - raw: 3 tbsp rice vinegar
     quantity: 3
-    unit: AU tbsp
+    unit: tbsp
     item: rice vinegar
     grams: 60
-    milliliters: 60
+    milliliters: 44.3604
     fdcId: 81017016
     matchConfidence: high
     cooking: boiled
@@ -129,10 +129,10 @@ ingredients:
     liquid: kept
   - raw: 3 tbsp warm water
     quantity: 3
-    unit: AU tbsp
+    unit: tbsp
     item: warm water
-    grams: 60.1
-    milliliters: 60
+    grams: 44.4
+    milliliters: 44.3604
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -167,18 +167,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 272
-    energyKj: 1138
-    protein_g: 17.9
-    fat_g: 12.7
-    satFat_g: 1.9
-    carbs_g: 24.5
+    energyKcal: 259
+    energyKj: 1084
+    protein_g: 17.6
+    fat_g: 11.5
+    satFat_g: 1.7
+    carbs_g: 24.3
     fiber_g: 7.8
     sugar_g: 7.9
-    sodium_mg: 1575
-    availableCarb_g: 16.6
+    sodium_mg: 1447
+    availableCarb_g: 16.4
   glycemic:
-    gi: 52
+    gi: 51
     gl: 9
     giBand: low
     glBand: low
@@ -198,45 +198,45 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.3
-    nr: 60.9
-    lim: 30.6
+    nrf: 33.1
+    nr: 62.7
+    lim: 29.6
     penalties:
-      satFat: 3.6
-      freeSugar: 1.8
-      sodium: 25.2
+      satFat: 3.4
+      freeSugar: 1.9
+      sodium: 24.3
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 21
-      - name: "garlic-infused olive oil"
-        pct: 15
+        pct: 22
       - name: "edamame"
-        pct: 14
+        pct: 15
+      - name: "garlic-infused olive oil"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 53
-    copper: 46
-    niacin: 26
-    folate: 25
+    manganese: 51
+    copper: 45
+    niacin: 25
+    folate: 24
     calcium: 24
     riboflavin: 21
-    vitB6: 21
+    vitB6: 20
     iron: 19
     zinc: 18
-    magnesium: 17
     thiamin: 16
+    magnesium: 16
     vitC: 15
-    phosphorus: 15
-    vitK: 13
+    phosphorus: 14
     selenium: 13
+    vitK: 12
     potassium: 12
-    vitE: 11
-    pantothenicAcid: 11
+    vitE: 10
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 61.1
-    ultraProcessedPct: 4.6
+    minimallyProcessedPct: 59.9
+    ultraProcessedPct: 4.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -249,18 +249,18 @@ nutrition:
     load: 9.031
     estimatedShare: 1
     ratios:
-      oligos: 0.95
+      oligos: 0.915
       fructose: 1.519
       polyols: 9.031
       lactose: 0
     perServing:
-      fructan_g: 0.074
+      fructan_g: 0.063
       gos_g: 0.207
       excessFructose_g: 0.228
       lactose_g: 0
       sorbitol_g: 0.103
       mannitol_g: 1.806
-      total_g: 2.417
+      total_g: 2.407
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

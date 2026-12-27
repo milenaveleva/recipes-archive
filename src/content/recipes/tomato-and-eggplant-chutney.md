@@ -62,10 +62,10 @@ ingredients:
     cooking: boiled
   - raw: 3 tbsp garlic-infused olive oil
     quantity: 3
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 54.8
-    milliliters: 60
+    grams: 40.5
+    milliliters: 44.3604
     fdcId: 84006177
     matchConfidence: medium
     cooking: boiled
@@ -81,10 +81,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 40
-    energyKj: 168
+    energyKcal: 37
+    energyKj: 155
     protein_g: 0.3
-    fat_g: 1.5
+    fat_g: 1.2
     satFat_g: 0.2
     carbs_g: 6.6
     fiber_g: 0.6
@@ -111,21 +111,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.3
-    nr: 53
-    lim: 26.7
+    nrf: 28.3
+    nr: 56.5
+    lim: 28.2
     penalties:
-      satFat: 3
-      freeSugar: 23.3
+      satFat: 2.5
+      freeSugar: 25.4
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "soft brown sugar"
-        pct: 47
+        pct: 52
       - name: "garlic-infused olive oil"
-        pct: 31
+        pct: 25
       - name: "roma tomatoes"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

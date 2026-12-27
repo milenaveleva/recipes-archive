@@ -42,11 +42,11 @@ ingredients:
     cooking: raw
   - raw: 1 tbsp cocoa powder, unsweetened
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: cocoa powder
     note: unsweetened
-    grams: 7.3
-    milliliters: 20
+    grams: 5.4
+    milliliters: 14.7868
     fdcId: 169593
     matchConfidence: medium
     cooking: raw
@@ -61,16 +61,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 441
-    energyKj: 1846
-    protein_g: 8.9
-    fat_g: 31.3
+    energyKcal: 440
+    energyKj: 1841
+    protein_g: 8.8
+    fat_g: 31.2
     satFat_g: 14
-    carbs_g: 33.8
+    carbs_g: 33.7
     fiber_g: 5.7
     sugar_g: 22.1
     sodium_mg: 58
-    availableCarb_g: 28.1
+    availableCarb_g: 28
   glycemic:
     gi: 40
     gl: 11
@@ -91,9 +91,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.3
-    nr: 34.3
-    lim: 26
+    nrf: 8.1
+    nr: 34.2
+    lim: 26.1
     penalties:
       satFat: 15.9
       freeSugar: 9.6
@@ -101,7 +101,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 65
+        pct: 66
       - name: "plant-based whipping cream"
         pct: 17
       - name: "eggs"
@@ -109,10 +109,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 112
-    manganese: 49
-    iron: 38
-    magnesium: 32
+    copper: 110
+    manganese: 48
+    iron: 37
+    magnesium: 31
     vitE: 21
     zinc: 20
     selenium: 20
@@ -124,8 +124,8 @@ nutrition:
     riboflavin: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 17.3
-    ultraProcessedPct: 82.7
+    minimallyProcessedPct: 17
+    ultraProcessedPct: 83
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

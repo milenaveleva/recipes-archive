@@ -33,11 +33,11 @@ ingredients:
     cooking: baked
   - raw: 3 tbsp cocoa powder, sifted
     quantity: 3
-    unit: AU tbsp
+    unit: tbsp
     item: cocoa powder
     note: sifted
-    grams: 21.9
-    milliliters: 60
+    grams: 16.2
+    milliliters: 44.3604
     fdcId: 169593
     matchConfidence: medium
     cooking: baked
@@ -71,16 +71,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 206
-    energyKj: 864
-    protein_g: 3.8
-    fat_g: 6.4
+    energyKcal: 204
+    energyKj: 854
+    protein_g: 3.7
+    fat_g: 6.3
     satFat_g: 1.9
-    carbs_g: 34
-    fiber_g: 1.1
+    carbs_g: 33.7
+    fiber_g: 0.9
     sugar_g: 31.9
     sodium_mg: 41
-    availableCarb_g: 32.9
+    availableCarb_g: 32.8
   glycemic:
     gi: 62
     gl: 20
@@ -101,17 +101,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -17.1
-    nr: 18.6
-    lim: 35.8
+    nrf: -18.1
+    nr: 17.9
+    lim: 36
     penalties:
-      satFat: 4.7
-      freeSugar: 30.2
+      satFat: 4.5
+      freeSugar: 30.6
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "caster sugar"
-        pct: 58
+        pct: 59
       - name: "plant-based whipping cream"
         pct: 19
       - name: "dark chocolate"
@@ -119,11 +119,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 23
-    manganese: 10
+    copper: 20
   processing:
-    minimallyProcessedPct: 67.2
-    ultraProcessedPct: 32.8
+    minimallyProcessedPct: 66.8
+    ultraProcessedPct: 33.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

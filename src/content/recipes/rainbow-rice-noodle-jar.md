@@ -31,10 +31,10 @@ ingredients:
   - raw: 1½ tbsp low-sodium soy sauce
     group: Broth
     quantity: 1.5
-    unit: AU tbsp
+    unit: tbsp
     item: low-sodium soy sauce
-    grams: 27.4
-    milliliters: 30
+    grams: 20.3
+    milliliters: 22.1802
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
@@ -172,23 +172,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 682
-    energyKj: 2854
-    protein_g: 36.8
-    fat_g: 24.6
+    energyKcal: 678
+    energyKj: 2836
+    protein_g: 36.2
+    fat_g: 24.5
     satFat_g: 4.1
-    carbs_g: 83.5
+    carbs_g: 83.1
     fiber_g: 10.2
-    sugar_g: 10
-    sodium_mg: 1514
-    availableCarb_g: 73.3
+    sugar_g: 9.9
+    sodium_mg: 1258
+    availableCarb_g: 73
   glycemic:
     gi: 63
-    gl: 45
+    gl: 44
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 1
@@ -203,13 +203,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.5
-    nr: 58.2
-    lim: 12.8
+    nrf: 46.8
+    nr: 58
+    lim: 11.2
     penalties:
       satFat: 3
       freeSugar: 0.1
-      sodium: 9.6
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "brown rice noodles"
@@ -221,27 +221,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 198
-    copper: 98
-    niacin: 95
+    manganese: 195
+    copper: 97
+    niacin: 94
     calcium: 69
     selenium: 66
-    magnesium: 57
+    magnesium: 56
     thiamin: 55
     vitA: 51
-    phosphorus: 51
+    phosphorus: 50
     vitB6: 47
-    zinc: 44
+    zinc: 43
     vitC: 38
-    riboflavin: 35
-    folate: 34
+    riboflavin: 33
+    folate: 33
     vitK: 32
-    iron: 32
-    pantothenicAcid: 31
-    potassium: 23
+    iron: 31
+    pantothenicAcid: 30
+    potassium: 22
     vitE: 17
   processing:
-    minimallyProcessedPct: 67.2
+    minimallyProcessedPct: 67.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -250,21 +250,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.544
-    estimatedShare: 0.432
+    load: 3.474
+    estimatedShare: 0.441
     ratios:
-      oligos: 3.544
+      oligos: 3.474
       fructose: 0.34
       polyols: 2.593
       lactose: 0
     perServing:
-      fructan_g: 0.454
+      fructan_g: 0.433
       gos_g: 0.525
       excessFructose_g: 0.051
       lactose_g: 0
       sorbitol_g: 0.081
       mannitol_g: 0.519
-      total_g: 1.629
+      total_g: 1.609
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

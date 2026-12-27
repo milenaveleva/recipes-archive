@@ -18,19 +18,19 @@ lists:
 ingredients:
   - raw: 2 tbsp garlic-infused olive oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 84006177
     matchConfidence: medium
     cooking: fried
   - raw: 1 tbsp mild chili powder
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: mild chili powder
-    grams: 10.8
-    milliliters: 20
+    grams: 8
+    milliliters: 14.7868
     fdcId: 171319
     matchConfidence: medium
     cooking: fried
@@ -134,23 +134,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 171
-    energyKj: 717
-    protein_g: 3.7
-    fat_g: 13.8
-    satFat_g: 3.4
-    carbs_g: 9.4
-    fiber_g: 2.7
-    sugar_g: 4.5
-    sodium_mg: 270
-    availableCarb_g: 6.7
+    energyKcal: 156
+    energyKj: 651
+    protein_g: 3.6
+    fat_g: 12.2
+    satFat_g: 3.2
+    carbs_g: 9.1
+    fiber_g: 2.5
+    sugar_g: 4.4
+    sodium_mg: 258
+    availableCarb_g: 6.6
   glycemic:
     gi: 21
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: C
     points: 4
@@ -165,35 +165,34 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.3
-    nr: 44.2
-    lim: 18.8
+    nrf: 25.9
+    nr: 45.5
+    lim: 19.6
     penalties:
-      satFat: 10
-      freeSugar: 2
-      sodium: 6.8
+      satFat: 10.2
+      freeSugar: 2.2
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
-        pct: 34
+        pct: 38
       - name: "garlic-infused olive oil"
-        pct: 32
+        pct: 26
       - name: "dark chocolate (70 %)"
-        pct: 17
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 28
-    manganese: 21
-    vitE: 19
+    copper: 27
+    manganese: 20
+    vitE: 17
     niacin: 16
-    vitK: 11
-    magnesium: 11
-    iron: 10
+    vitK: 10
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 80.9
-    ultraProcessedPct: 19.1
-    band: moderately-processed
+    minimallyProcessedPct: 79
+    ultraProcessedPct: 21
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "low-FODMAP vegetable stock"
@@ -203,21 +202,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.515
-    estimatedShare: 0.964
+    load: 0.459
+    estimatedShare: 0.96
     ratios:
-      oligos: 0.515
-      fructose: 0.412
-      polyols: 0.043
+      oligos: 0.459
+      fructose: 0.345
+      polyols: 0.034
       lactose: 0
     perServing:
-      fructan_g: 0.112
+      fructan_g: 0.101
       gos_g: 0.013
-      excessFructose_g: 0.062
+      excessFructose_g: 0.052
       lactose_g: 0
-      sorbitol_g: 0.009
+      sorbitol_g: 0.007
       mannitol_g: 0
-      total_g: 0.196
+      total_g: 0.173
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

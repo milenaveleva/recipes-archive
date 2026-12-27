@@ -124,10 +124,10 @@ ingredients:
   - raw: 1 tbsp cornflour
     group: Sticky tofu
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: cornflour
-    grams: 10.8
-    milliliters: 20
+    grams: 8
+    milliliters: 14.7868
     fdcId: 169698
     matchConfidence: medium
     cooking: fried
@@ -185,10 +185,10 @@ ingredients:
   - raw: 1 tbsp maple syrup
     group: Sticky tofu
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: maple syrup
-    grams: 27.1
-    milliliters: 20
+    grams: 20
+    milliliters: 14.7868
     fdcId: 169661
     matchConfidence: high
     cooking: fried
@@ -205,10 +205,10 @@ ingredients:
   - raw: 1 tbsp water
     group: Sticky tofu
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: water
-    grams: 20
-    milliliters: 20
+    grams: 14.8
+    milliliters: 14.7868
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -217,10 +217,10 @@ ingredients:
   - raw: 1 tbsp garlic-infused olive oil
     group: Sticky tofu
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 84006177
     matchConfidence: medium
     cooking: fried
@@ -237,11 +237,11 @@ ingredients:
   - raw: 1 tbsp spring onion greens, finely sliced
     group: To serve
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: spring onion greens
     note: finely sliced
-    grams: 6
-    milliliters: 20
+    grams: 4.4
+    milliliters: 14.7868
     fdcId: 170006
     matchConfidence: medium
     cooking: raw
@@ -258,23 +258,23 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 843
-    energyKj: 3529
+    energyKcal: 807
+    energyKj: 3377
     protein_g: 32.5
-    fat_g: 29.3
-    satFat_g: 4.4
-    carbs_g: 119.5
-    fiber_g: 14.1
-    sugar_g: 28.4
-    sodium_mg: 131
-    availableCarb_g: 105.5
+    fat_g: 26.9
+    satFat_g: 4
+    carbs_g: 115.9
+    fiber_g: 14
+    sugar_g: 26.2
+    sodium_mg: 130
+    availableCarb_g: 101.9
   glycemic:
     gi: 68
-    gl: 70
+    gl: 67
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: A
     points: 0
@@ -282,35 +282,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
     score: 7
     band: moderate
-    nrf: 49.2
-    nr: 56
-    lim: 6.8
+    nrf: 51.8
+    nr: 58.1
+    lim: 6.4
     penalties:
-      satFat: 2.6
-      freeSugar: 3.6
+      satFat: 2.5
+      freeSugar: 3.2
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 32
+        pct: 33
       - name: "firm tofu"
-        pct: 23
+        pct: 24
       - name: "garlic-infused olive oil"
-        pct: 11
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 217
-    copper: 120
+    manganese: 213
+    copper: 119
     vitA: 99
-    vitK: 95
+    vitK: 93
     niacin: 87
     calcium: 78
     selenium: 69
@@ -318,16 +318,16 @@ nutrition:
     magnesium: 56
     phosphorus: 52
     vitB6: 51
-    riboflavin: 49
     zinc: 46
+    riboflavin: 45
     folate: 37
     pantothenicAcid: 36
     iron: 35
     vitC: 33
     potassium: 32
-    vitE: 23
+    vitE: 21
   processing:
-    minimallyProcessedPct: 77.2
+    minimallyProcessedPct: 76.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -336,21 +336,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.002
-    estimatedShare: 0.529
+    load: 3.987
+    estimatedShare: 0.528
     ratios:
-      oligos: 4.002
-      fructose: 0.495
+      oligos: 3.987
+      fructose: 0.469
       polyols: 3.629
       lactose: 0
     perServing:
-      fructan_g: 0.589
-      gos_g: 0.362
-      excessFructose_g: 0.074
+      fructan_g: 0.587
+      gos_g: 0.361
+      excessFructose_g: 0.07
       lactose_g: 0
       sorbitol_g: 0.079
       mannitol_g: 0.726
-      total_g: 1.83
+      total_g: 1.823
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

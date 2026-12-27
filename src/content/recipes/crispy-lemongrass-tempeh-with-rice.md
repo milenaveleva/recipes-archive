@@ -86,11 +86,11 @@ ingredients:
   - raw: 1 tbsp lemongrass, minced
     group: Batter
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: lemongrass
     note: minced
-    grams: 5.7
-    milliliters: 20
+    grams: 4.2
+    milliliters: 14.7868
     fdcId: 168573
     matchConfidence: medium
     cooking: fried
@@ -126,11 +126,11 @@ ingredients:
   - raw: ½ tbsp lemongrass, minced
     group: Lemongrass oil
     quantity: 0.5
-    unit: AU tbsp
+    unit: tbsp
     item: lemongrass
     note: minced
-    grams: 2.8
-    milliliters: 10
+    grams: 2.1
+    milliliters: 7.3934
     fdcId: 168573
     matchConfidence: medium
     cooking: fried
@@ -147,25 +147,25 @@ ingredients:
   - raw: 4 tbsp rice bran oil
     group: Lemongrass oil
     quantity: 4
-    unit: AU tbsp
+    unit: tbsp
     item: rice bran oil
-    grams: 73.6
-    milliliters: 80
+    grams: 54.4
+    milliliters: 59.1472
     fdcId: 84006185
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1039
-    energyKj: 4349
+    energyKcal: 952
+    energyKj: 3983
     protein_g: 33.3
-    fat_g: 50
-    satFat_g: 10.5
-    carbs_g: 120.8
+    fat_g: 40.4
+    satFat_g: 8.3
+    carbs_g: 120.5
     fiber_g: 13.5
     sugar_g: 3.7
-    sodium_mg: 398
-    availableCarb_g: 107.2
+    sodium_mg: 397
+    availableCarb_g: 107
   glycemic:
     gi: 73
     gl: 78
@@ -174,8 +174,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 84
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 0.99
@@ -187,44 +187,44 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.8
-    nr: 31
-    lim: 7.1
+    nrf: 25.5
+    nr: 32.1
+    lim: 6.6
     penalties:
-      satFat: 5.1
-      freeSugar: 0.4
-      sodium: 1.7
+      satFat: 4.4
+      freeSugar: 0.5
+      sodium: 1.8
     coverage: 1
     energySources:
-      - name: "rice bran oil"
-        pct: 32
       - name: "brown basmati rice"
+        pct: 28
+      - name: "rice bran oil"
         pct: 26
       - name: "tempeh"
-        pct: 19
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 190
+    manganese: 187
     copper: 115
     niacin: 105
-    vitE: 82
-    magnesium: 55
-    phosphorus: 53
+    vitE: 66
+    magnesium: 54
     selenium: 53
+    phosphorus: 52
     thiamin: 48
-    iron: 37
     riboflavin: 36
+    iron: 36
     zinc: 36
-    vitK: 35
+    vitK: 33
     pantothenicAcid: 29
     vitB6: 29
     folate: 17
     calcium: 16
     potassium: 16
   processing:
-    minimallyProcessedPct: 86.6
-    ultraProcessedPct: 13.4
+    minimallyProcessedPct: 85.3
+    ultraProcessedPct: 14.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

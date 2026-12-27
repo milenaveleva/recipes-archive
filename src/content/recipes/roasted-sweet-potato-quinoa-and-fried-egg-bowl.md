@@ -70,10 +70,10 @@ ingredients:
     cooking: fried
   - raw: ¾ tbsp extra virgin olive oil
     quantity: 0.75
-    unit: AU tbsp
+    unit: tbsp
     item: extra virgin olive oil
-    grams: 13.7
-    milliliters: 15
+    grams: 10.1
+    milliliters: 11.0901
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
@@ -86,11 +86,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 577
-    energyKj: 2414
+    energyKcal: 561
+    energyKj: 2347
     protein_g: 25.2
-    fat_g: 23.7
-    satFat_g: 5
+    fat_g: 21.9
+    satFat_g: 4.8
     carbs_g: 69.5
     fiber_g: 7.5
     sugar_g: 7
@@ -105,7 +105,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -117,21 +117,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.5
-    nr: 47.9
+    nrf: 40.5
+    nr: 48.9
     lim: 8.3
     penalties:
-      satFat: 4.4
+      satFat: 4.3
       freeSugar: 0.1
-      sodium: 3.9
+      sodium: 4
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 49
+        pct: 50
       - name: "eggs"
-        pct: 24
+        pct: 25
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -148,7 +148,7 @@ nutrition:
     niacin: 38
     folate: 37
     zinc: 37
-    vitE: 34
+    vitE: 32
     vitB12: 32
     iron: 30
     thiamin: 29

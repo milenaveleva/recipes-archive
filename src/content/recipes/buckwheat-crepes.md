@@ -62,20 +62,20 @@ ingredients:
     cooking: fried
   - raw: 3 tbsp canola oil
     quantity: 3
-    unit: AU tbsp
+    unit: tbsp
     item: canola oil
-    grams: 56.8
-    milliliters: 60
+    grams: 42
+    milliliters: 44.3604
     fdcId: 84006159
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 92
-    energyKj: 384
+    energyKcal: 83
+    energyKj: 347
     protein_g: 2.5
-    fat_g: 5.2
-    satFat_g: 0.7
+    fat_g: 4.2
+    satFat_g: 0.6
     carbs_g: 9
     fiber_g: 0.5
     sugar_g: 0.7
@@ -101,25 +101,25 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.7
-    nr: 24.3
-    lim: 4.6
+    nrf: 21.2
+    nr: 25.8
+    lim: 4.7
     penalties:
       satFat: 3.6
       freeSugar: 0
-      sodium: 1
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 37
+        pct: 30
       - name: "buckwheat flour"
-        pct: 21
+        pct: 23
       - name: "brown rice flour"
-        pct: 18
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 91.4
+    minimallyProcessedPct: 90.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

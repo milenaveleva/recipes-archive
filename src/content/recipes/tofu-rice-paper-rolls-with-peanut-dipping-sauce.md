@@ -39,21 +39,21 @@ ingredients:
   - raw: 2 tbsp sesame oil
     group: Rolls
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: sesame oil
-    grams: 36.8
-    milliliters: 40
+    grams: 27.2
+    milliliters: 29.5736
     fdcId: 171016
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp cornflour (cornstarch)
     group: Rolls
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: cornflour
     note: cornstarch
-    grams: 21.6
-    milliliters: 40
+    grams: 16
+    milliliters: 29.5736
     fdcId: 169698
     matchConfidence: medium
     cooking: fried
@@ -117,50 +117,50 @@ ingredients:
   - raw: 2 tbsp rice vinegar
     group: Dipping sauce
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: rice vinegar
-    grams: 40.6
-    milliliters: 40
+    grams: 30
+    milliliters: 29.5736
     fdcId: 81017016
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp low-sodium soy sauce
     group: Dipping sauce
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: low-sodium soy sauce
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp maple syrup
     group: Dipping sauce
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: maple syrup
-    grams: 27.1
-    milliliters: 20
+    grams: 20
+    milliliters: 14.7868
     fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp sesame oil
     group: Dipping sauce
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: sesame oil
-    grams: 18.4
-    milliliters: 20
+    grams: 13.6
+    milliliters: 14.7868
     fdcId: 171016
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp water
     group: Dipping sauce
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: water
-    grams: 40.1
-    milliliters: 40
+    grams: 29.6
+    milliliters: 29.5736
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -168,20 +168,20 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 616
-    energyKj: 2577
-    protein_g: 19.2
-    fat_g: 34.9
-    satFat_g: 6
-    carbs_g: 58.8
+    energyKcal: 572
+    energyKj: 2392
+    protein_g: 18.9
+    fat_g: 31.2
+    satFat_g: 5.5
+    carbs_g: 56
     fiber_g: 4.8
-    sugar_g: 11
-    sodium_mg: 494
-    availableCarb_g: 54
+    sugar_g: 9.9
+    sodium_mg: 408
+    availableCarb_g: 51.3
   glycemic:
-    gi: 56
-    gl: 30
-    giBand: medium
+    gi: 55
+    gl: 28
+    giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 57
@@ -198,45 +198,45 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.9
-    nr: 34.6
-    lim: 9.7
+    nrf: 27.9
+    nr: 36.9
+    lim: 8.9
     penalties:
-      satFat: 4.9
-      freeSugar: 1.3
-      sodium: 3.5
+      satFat: 4.8
+      freeSugar: 1.1
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 32
+        pct: 34
       - name: "sesame oil"
-        pct: 20
+        pct: 16
       - name: "brown rice vermicelli"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 68
-    niacin: 51
-    copper: 42
+    manganese: 65
+    niacin: 50
+    copper: 41
     vitA: 31
     calcium: 31
     vitK: 26
-    magnesium: 26
-    vitE: 23
-    riboflavin: 21
-    phosphorus: 21
-    zinc: 21
+    magnesium: 25
+    vitE: 22
     vitC: 20
+    phosphorus: 20
+    zinc: 20
     selenium: 19
+    riboflavin: 18
     vitB6: 18
-    folate: 16
-    iron: 16
     thiamin: 15
-    pantothenicAcid: 15
+    folate: 15
+    iron: 15
+    pantothenicAcid: 14
     potassium: 12
   processing:
-    minimallyProcessedPct: 76.7
+    minimallyProcessedPct: 75.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -245,21 +245,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.576
-    estimatedShare: 0.711
+    load: 1.564
+    estimatedShare: 0.954
     ratios:
-      oligos: 1.576
+      oligos: 1.552
       fructose: 0.183
       polyols: 1.564
       lactose: 0
     perServing:
-      fructan_g: 0.313
+      fructan_g: 0.306
       gos_g: 0.122
       excessFructose_g: 0.027
       lactose_g: 0
       sorbitol_g: 0.049
       mannitol_g: 0.313
-      total_g: 0.824
+      total_g: 0.817
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

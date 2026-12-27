@@ -1,5 +1,5 @@
 import type { CollectionEntry } from 'astro:content';
-import { AU_TABLESPOON, AU_TABLESPOON_ML, TABLESPOON_ML, canonicalUnit, classifyUnit } from '../core/units';
+import { canonicalUnit, classifyUnit } from '../core/units';
 import { inflammationBandOf } from '../core/inflammation';
 import { MINIMAL_GOOD, UPF_HIGH_PCT, UPF_MINIMAL_MAX_PCT } from '../core/processing';
 
@@ -205,10 +205,6 @@ export function formatIngredientAmount(ing: IngredientAmountSource): string | nu
   if ((canon === 'teaspoon' || canon === 'tablespoon') && ing.quantity != null) {
     return `${qtyText()} ${canon === 'tablespoon' ? 'tbsp' : 'tsp'}`;
   }
-  // An Australian tablespoon (20 ml) reads as the four teaspoons it holds, a measure every spoon set has.
-  if (canon === AU_TABLESPOON && ing.quantity != null) {
-    return ing.quantity2 != null ? `${formatQuantity(ing.quantity * 4)}–${formatQuantity(ing.quantity2 * 4)} tsp` : `${formatQuantity(ing.quantity * 4)} tsp`;
-  }
   if (isSeasoning(ing.item)) {
     if (ing.quantity == null) return null;
     if (canon === 'pinch' || canon === 'dash') return `${qtyText()} ${ing.unit}`;
@@ -263,7 +259,6 @@ export function oliveOilSpoons(ing: IngredientAmountSource): string | null {
   const canon = canonicalUnit(ing.unit);
   let tbsp: number | null = null;
   if (canon === 'tablespoon' && ing.quantity != null) tbsp = ing.quantity;
-  else if (canon === AU_TABLESPOON && ing.quantity != null) tbsp = (ing.quantity * AU_TABLESPOON_ML) / TABLESPOON_ML;
   else if (canon === 'teaspoon' && ing.quantity != null) tbsp = ing.quantity / 3;
   else if (ing.milliliters != null && ing.milliliters > 0) tbsp = ing.milliliters / 15;
   else if (ing.grams != null && ing.grams > 0) tbsp = ing.grams / OLIVE_OIL_G_PER_TBSP;

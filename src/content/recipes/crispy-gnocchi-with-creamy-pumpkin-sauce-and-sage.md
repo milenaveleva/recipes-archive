@@ -27,10 +27,10 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 84006177
     matchConfidence: medium
     cooking: fried
@@ -88,10 +88,10 @@ ingredients:
     cooking: raw
   - raw: 2.5 tbsp extra virgin olive oil
     quantity: 2.5
-    unit: AU tbsp
+    unit: tbsp
     item: extra virgin olive oil
-    grams: 45.6
-    milliliters: 50
+    grams: 33.8
+    milliliters: 36.967
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
@@ -105,11 +105,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 681
-    energyKj: 2850
+    energyKcal: 607
+    energyKj: 2540
     protein_g: 23.3
-    fat_g: 41.1
-    satFat_g: 6.1
+    fat_g: 32.8
+    satFat_g: 4.9
     carbs_g: 57.9
     fiber_g: 6.5
     sugar_g: 8.6
@@ -123,8 +123,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -136,21 +136,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36
-    nr: 42.6
-    lim: 6.6
+    nrf: 40
+    nr: 46.4
+    lim: 6.4
     penalties:
-      satFat: 4.5
+      satFat: 4.1
       freeSugar: 0
-      sodium: 2.1
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 31
+        pct: 35
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 25
       - name: "extra-firm tofu"
-        pct: 17
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -159,24 +159,24 @@ nutrition:
     vitA: 56
     manganese: 54
     calcium: 44
-    vitE: 43
     niacin: 37
+    vitE: 34
     selenium: 26
     riboflavin: 22
     magnesium: 22
     phosphorus: 22
     folate: 21
     iron: 21
-    vitK: 19
     potassium: 19
     zinc: 19
     vitC: 16
+    vitK: 15
     pantothenicAcid: 15
     vitB6: 12
   processing:
-    minimallyProcessedPct: 50.3
+    minimallyProcessedPct: 44.2
     ultraProcessedPct: 0
-    band: minimally-processed
+    band: moderately-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:

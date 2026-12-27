@@ -52,10 +52,10 @@ ingredients:
     cooking: raw
   - raw: 3 tbsp red wine vinegar
     quantity: 3
-    unit: AU tbsp
+    unit: tbsp
     item: red wine vinegar
-    grams: 60.5
-    milliliters: 60
+    grams: 44.7
+    milliliters: 44.3604
     fdcId: 82011220
     matchConfidence: high
     cooking: raw
@@ -112,8 +112,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.8
-    nr: 63.3
+    nrf: 54.6
+    nr: 63.1
     lim: 8.5
     penalties:
       satFat: 8.1

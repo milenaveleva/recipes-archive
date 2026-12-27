@@ -75,10 +75,10 @@ ingredients:
     cooking: baked
   - raw: ½ tbsp ground cinnamon
     quantity: 0.5
-    unit: AU tbsp
+    unit: tbsp
     item: ground cinnamon
-    grams: 5.3
-    milliliters: 10
+    grams: 3.9
+    milliliters: 7.3934
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
@@ -101,10 +101,10 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
@@ -127,12 +127,12 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 155
-    energyKj: 650
+    energyKcal: 151
+    energyKj: 632
     protein_g: 3.9
-    fat_g: 10.4
-    satFat_g: 1.4
-    carbs_g: 13.1
+    fat_g: 9.9
+    satFat_g: 1.3
+    carbs_g: 13
     fiber_g: 3.1
     sugar_g: 3.1
     sodium_mg: 3
@@ -143,10 +143,10 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 7
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -157,17 +157,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.8
-    nr: 38.5
+    nrf: 31.2
+    nr: 39
     lim: 7.7
     penalties:
-      satFat: 4.4
-      freeSugar: 3.2
+      satFat: 4.3
+      freeSugar: 3.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 26
       - name: "rolled oats"
         pct: 14
       - name: "almonds"
@@ -175,9 +175,9 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 30
+    manganese: 29
     copper: 18
-    vitE: 16
+    vitE: 15
     magnesium: 13
   processing:
     minimallyProcessedPct: 100
@@ -193,13 +193,13 @@ nutrition:
     estimatedShare: 0.481
     ratios:
       oligos: 0.637
-      fructose: 0.004
+      fructose: 0.003
       polyols: 0.022
       lactose: 0
     perServing:
       fructan_g: 0.111
       gos_g: 0.08
-      excessFructose_g: 0.001
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0.004

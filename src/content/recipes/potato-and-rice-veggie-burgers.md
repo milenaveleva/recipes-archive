@@ -107,10 +107,10 @@ ingredients:
     cooking: fried
   - raw: 1 tbsp low-sodium soy sauce
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: low-sodium soy sauce
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 172473
     matchConfidence: medium
     cooking: fried
@@ -126,14 +126,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 131
-    energyKj: 550
-    protein_g: 5.7
+    energyKj: 549
+    protein_g: 5.6
     fat_g: 4.1
     satFat_g: 1.3
     carbs_g: 19.2
     fiber_g: 2.5
     sugar_g: 2
-    sodium_mg: 202
+    sodium_mg: 180
     availableCarb_g: 16.7
   glycemic:
     gi: 72
@@ -143,8 +143,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -156,13 +156,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.7
-    nr: 61.8
-    lim: 12.1
+    nrf: 50.3
+    nr: 61.7
+    lim: 11.4
     penalties:
       satFat: 4.9
       freeSugar: 0.5
-      sodium: 6.7
+      sodium: 6
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -184,8 +184,8 @@ nutrition:
     vitA: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 69
-    ultraProcessedPct: 15.7
+    minimallyProcessedPct: 69.2
+    ultraProcessedPct: 15.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -198,18 +198,18 @@ nutrition:
     load: 0.567
     estimatedShare: 0.115
     ratios:
-      oligos: 0.441
+      oligos: 0.435
       fructose: 0.517
       polyols: 0.486
       lactose: 0.006
     perServing:
-      fructan_g: 0.084
+      fructan_g: 0.083
       gos_g: 0.02
       excessFructose_g: 0.077
       lactose_g: 0.006
       sorbitol_g: 0.01
       mannitol_g: 0.097
-      total_g: 0.294
+      total_g: 0.293
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -94,10 +94,10 @@ ingredients:
     liquid: kept
   - raw: 4 tbsp fish sauce
     quantity: 4
-    unit: AU tbsp
+    unit: tbsp
     item: fish sauce
-    grams: 97.4
-    milliliters: 80
+    grams: 72
+    milliliters: 59.1472
     fdcId: 174531
     matchConfidence: high
     cooking: boiled
@@ -113,26 +113,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 37
-    energyKj: 155
-    protein_g: 1.8
+    energyKcal: 35
+    energyKj: 148
+    protein_g: 1.6
     fat_g: 0.2
     satFat_g: 0.1
-    carbs_g: 7.3
+    carbs_g: 7.2
     fiber_g: 0.5
-    sugar_g: 5.4
-    sodium_mg: 1743
-    availableCarb_g: 6.8
+    sugar_g: 5.2
+    sodium_mg: 1410
+    availableCarb_g: 6.7
   glycemic:
-    gi: 42
+    gi: 41
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 76
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -143,26 +143,26 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -124.2
-    nr: 98.8
-    lim: 222.9
+    nrf: -96.5
+    nr: 94.9
+    lim: 191.5
     penalties:
       satFat: 0.8
-      freeSugar: 17
-      sodium: 205.1
+      freeSugar: 17.7
+      sodium: 172.9
     coverage: 1
     energySources:
       - name: "tomato paste"
-        pct: 30
+        pct: 31
       - name: "sugar"
-        pct: 25
+        pct: 26
       - name: "low-FODMAP vegetable stock"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 62.3
-    ultraProcessedPct: 22.3
+    minimallyProcessedPct: 64.9
+    ultraProcessedPct: 23.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -175,18 +175,18 @@ nutrition:
     load: 0.088
     estimatedShare: 0
     ratios:
-      oligos: 0.077
+      oligos: 0.068
       fructose: 0.088
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.013
-      gos_g: 0.003
+      fructan_g: 0.011
+      gos_g: 0.002
       excessFructose_g: 0.013
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.029
+      total_g: 0.027
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

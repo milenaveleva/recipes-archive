@@ -35,10 +35,10 @@ ingredients:
     cooking: raw
   - raw: 2 tbsp garlic-infused olive oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 84006177
     matchConfidence: medium
     cooking: raw
@@ -70,11 +70,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 190
-    energyKj: 795
+    energyKcal: 176
+    energyKj: 735
     protein_g: 3.6
-    fat_g: 9.9
-    satFat_g: 1.5
+    fat_g: 8.3
+    satFat_g: 1.3
     carbs_g: 24
     fiber_g: 4.5
     sugar_g: 7.9
@@ -89,7 +89,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -100,26 +100,26 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.4
-    nr: 83.7
-    lim: 4.3
+    nrf: 85.6
+    nr: 89.5
+    lim: 3.9
     penalties:
-      satFat: 4
+      satFat: 3.6
       freeSugar: 0.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "kabocha squash"
-        pct: 48
+        pct: 51
       - name: "garlic-infused olive oil"
-        pct: 29
+        pct: 23
       - name: "tahini"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 46
-    vitE: 37
+    vitE: 36
     vitA: 25
     copper: 13
     potassium: 10

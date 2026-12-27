@@ -64,11 +64,11 @@ ingredients:
     cooking: raw
   - raw: 2 tbsp parsley leaves, fresh, roughly chopped
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: parsley leaves
     note: fresh, roughly chopped
-    grams: 10.1
-    milliliters: 40
+    grams: 7.5
+    milliliters: 29.5736
     fdcId: 170416
     matchConfidence: high
     cooking: raw
@@ -92,15 +92,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 240
-    energyKj: 1002
+    energyKcal: 239
+    energyKj: 1000
     protein_g: 7.9
     fat_g: 9.7
     satFat_g: 3.1
     carbs_g: 32.5
     fiber_g: 4.8
     sugar_g: 8.3
-    sodium_mg: 299
+    sodium_mg: 298
     availableCarb_g: 27.7
   glycemic:
     gi: 55
@@ -122,8 +122,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.6
-    nr: 67.5
+    nrf: 54.2
+    nr: 66.1
     lim: 11.9
     penalties:
       satFat: 6.5
@@ -134,22 +134,22 @@ nutrition:
       - name: "quinoa"
         pct: 37
       - name: "kabocha squash"
-        pct: 21
+        pct: 22
       - name: "feta"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 72
-    vitC: 37
+    vitK: 55
+    vitC: 35
     manganese: 28
     vitE: 25
     copper: 20
     vitB6: 19
-    vitA: 18
     riboflavin: 18
     magnesium: 18
-    folate: 17
+    vitA: 17
+    folate: 16
     phosphorus: 14
     niacin: 13
     zinc: 13
@@ -158,7 +158,7 @@ nutrition:
     thiamin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 83.1
+    minimallyProcessedPct: 83
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -176,7 +176,7 @@ nutrition:
       lactose: 0.005
     perServing:
       fructan_g: 0.271
-      gos_g: 0.097
+      gos_g: 0.096
       excessFructose_g: 0.169
       lactose_g: 0.005
       sorbitol_g: 0.009

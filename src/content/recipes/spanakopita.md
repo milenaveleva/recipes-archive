@@ -27,10 +27,10 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
@@ -125,11 +125,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1430
+    energyKcal: 331
+    energyKj: 1386
     protein_g: 15
-    fat_g: 20.9
-    satFat_g: 7.5
+    fat_g: 19.8
+    satFat_g: 7.3
     carbs_g: 25.6
     fiber_g: 4.6
     sugar_g: 2.3
@@ -155,31 +155,31 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.3
-    nr: 83.9
-    lim: 23.7
+    nrf: 62
+    nr: 86.2
+    lim: 24.2
     penalties:
-      satFat: 10.9
+      satFat: 11
       freeSugar: 0.1
-      sodium: 12.6
+      sodium: 13.1
     coverage: 1
     energySources:
       - name: "feta"
-        pct: 29
+        pct: 30
       - name: "filo pastry"
-        pct: 28
+        pct: 29
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 517
+    vitK: 516
     vitA: 73
     manganese: 67
     folate: 52
     riboflavin: 48
     vitC: 35
-    vitE: 32
+    vitE: 31
     magnesium: 29
     iron: 28
     copper: 28
@@ -195,8 +195,8 @@ nutrition:
     pantothenicAcid: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 42.9
-    ultraProcessedPct: 27.7
+    minimallyProcessedPct: 41.1
+    ultraProcessedPct: 28.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

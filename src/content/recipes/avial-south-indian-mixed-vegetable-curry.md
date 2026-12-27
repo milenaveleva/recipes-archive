@@ -150,20 +150,20 @@ ingredients:
     liquid: kept
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1948
+    energyKcal: 423
+    energyKj: 1772
     protein_g: 5.9
-    fat_g: 37.8
-    satFat_g: 19.4
+    fat_g: 33.1
+    satFat_g: 18.7
     carbs_g: 30.7
     fiber_g: 10.5
     sugar_g: 7.8
@@ -183,37 +183,37 @@ nutrition:
     version: "2023"
     coverage: 0.86
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 5
     band: moderate
-    nrf: 25.7
-    nr: 47
-    lim: 21.3
+    nrf: 27.8
+    nr: 50.4
+    lim: 22.6
     penalties:
-      satFat: 20.8
+      satFat: 22.1
       freeSugar: 0
-      sodium: 0.4
+      sodium: 0.5
     coverage: 0.97
     energySources:
       - name: "fresh coconut"
-        pct: 42
+        pct: 46
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 28
       - name: "yam"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 80
     manganese: 54
     copper: 43
-    vitE: 24
     potassium: 20
-    vitK: 19
+    vitE: 18
+    vitK: 17
     iron: 17
     magnesium: 17
     vitB6: 15

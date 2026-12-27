@@ -63,10 +63,10 @@ ingredients:
     cooking: raw
   - raw: 1 tbsp balsamic vinegar
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: balsamic vinegar
-    grams: 21.6
-    milliliters: 20
+    grams: 16
+    milliliters: 14.7868
     fdcId: 94975471
     matchConfidence: high
     cooking: raw
@@ -79,16 +79,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 386
-    energyKj: 1617
+    energyKcal: 385
+    energyKj: 1612
     protein_g: 4.9
     fat_g: 29.4
     satFat_g: 4.1
-    carbs_g: 28.9
+    carbs_g: 28.7
     fiber_g: 6.8
-    sugar_g: 4.9
-    sodium_mg: 1044
-    availableCarb_g: 22.2
+    sugar_g: 4.6
+    sodium_mg: 1043
+    availableCarb_g: 21.9
   glycemic:
     gi: 54
     gl: 12
@@ -111,12 +111,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 19.6
-    nr: 36.6
-    lim: 17
+    nr: 36.7
+    lim: 17.1
     penalties:
       satFat: 5.3
       freeSugar: 0
-      sodium: 11.7
+      sodium: 11.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -134,7 +134,7 @@ nutrition:
     copper: 13
     magnesium: 11
   processing:
-    minimallyProcessedPct: 54
+    minimallyProcessedPct: 53.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -143,21 +143,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.846
+    load: 1.756
     estimatedShare: 0
     ratios:
       oligos: 0.584
-      fructose: 1.846
+      fructose: 1.756
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.087
       gos_g: 0.073
-      excessFructose_g: 0.277
+      excessFructose_g: 0.263
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.437
+      total_g: 0.424
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

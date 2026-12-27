@@ -38,10 +38,10 @@ ingredients:
     liquid: kept
   - raw: 1 tbsp sugar
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: sugar
-    grams: 16.9
-    milliliters: 20
+    grams: 12.5
+    milliliters: 14.7868
     fdcId: 169655
     matchConfidence: high
     cooking: boiled
@@ -67,19 +67,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 234
-    energyKj: 979
+    energyKcal: 230
+    energyKj: 961
     protein_g: 4.1
     fat_g: 3.5
     satFat_g: 0.6
-    carbs_g: 47.2
+    carbs_g: 46.1
     fiber_g: 1.6
-    sugar_g: 16.1
+    sugar_g: 15
     sodium_mg: 90
-    availableCarb_g: 45.6
+    availableCarb_g: 44.5
   glycemic:
     gi: 68
-    gl: 31
+    gl: 30
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -97,12 +97,12 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.3
-    nr: 19.8
-    lim: 6.5
+    nrf: 14.5
+    nr: 20.2
+    lim: 5.6
     penalties:
       satFat: 1.2
-      freeSugar: 3.6
+      freeSugar: 2.7
       sodium: 1.7
     coverage: 1
     energySources:
@@ -110,8 +110,8 @@ nutrition:
         pct: 49
       - name: "brown rice"
         pct: 38
-      - name: "sugar"
-        pct: 7
+      - name: "blueberries"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -123,7 +123,7 @@ nutrition:
     pantothenicAcid: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 51.5
+    minimallyProcessedPct: 50.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

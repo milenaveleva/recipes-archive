@@ -59,20 +59,20 @@ ingredients:
     cooking: fried
   - raw: 2 tbsp olive oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 84006177
     matchConfidence: high
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 269
-    energyKj: 1125
+    energyKcal: 247
+    energyKj: 1035
     protein_g: 7.2
-    fat_g: 11.8
-    satFat_g: 2.3
+    fat_g: 9.5
+    satFat_g: 1.9
     carbs_g: 35.4
     fiber_g: 4.1
     sugar_g: 1.8
@@ -99,21 +99,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.5
-    nr: 44.5
-    lim: 5
+    nrf: 42.8
+    nr: 47.5
+    lim: 4.7
     penalties:
-      satFat: 4.3
+      satFat: 3.9
       freeSugar: 0
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "floury potatoes"
-        pct: 49
+        pct: 53
       - name: "olive oil"
-        pct: 31
+        pct: 25
       - name: "eggs"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -122,9 +122,9 @@ nutrition:
     copper: 25
     manganese: 22
     niacin: 21
-    vitK: 17
     pantothenicAcid: 17
     potassium: 17
+    vitK: 16
     choline: 15
     selenium: 15
     riboflavin: 13
@@ -132,7 +132,6 @@ nutrition:
     thiamin: 12
     magnesium: 12
     iron: 11
-    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

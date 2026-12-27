@@ -18,19 +18,19 @@ lists:
 ingredients:
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 84006177
     matchConfidence: medium
     cooking: fried
@@ -143,11 +143,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 477
-    energyKj: 1995
+    energyKcal: 445
+    energyKj: 1861
     protein_g: 11.8
-    fat_g: 18.2
-    satFat_g: 3.3
+    fat_g: 14.7
+    satFat_g: 2.8
     carbs_g: 69.4
     fiber_g: 5.8
     sugar_g: 6.2
@@ -174,21 +174,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.9
-    nr: 40.1
+    nrf: 33.9
+    nr: 42.1
     lim: 8.2
     penalties:
-      satFat: 3.5
+      satFat: 3.1
       freeSugar: 0.2
-      sodium: 4.5
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 59
+        pct: 63
       - name: "extra virgin olive oil"
-        pct: 17
+        pct: 13
       - name: "garlic-infused olive oil"
-        pct: 9
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -196,22 +196,22 @@ nutrition:
     niacin: 53
     copper: 49
     vitC: 46
-    vitK: 39
+    vitK: 38
     selenium: 32
     magnesium: 30
     thiamin: 28
     pantothenicAcid: 27
     phosphorus: 26
-    vitE: 24
     iron: 21
+    vitE: 20
     zinc: 19
     vitB6: 17
     riboflavin: 16
     folate: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 98.2
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 98.1
+    ultraProcessedPct: 1.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

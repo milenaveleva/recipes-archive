@@ -70,10 +70,10 @@ ingredients:
     cooking: baked
   - raw: 1½ tbsp extra virgin olive oil
     quantity: 1.5
-    unit: AU tbsp
+    unit: tbsp
     item: extra virgin olive oil
-    grams: 27.4
-    milliliters: 30
+    grams: 20.3
+    milliliters: 22.1802
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
@@ -98,11 +98,11 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 339
-    energyKj: 1420
+    energyKcal: 329
+    energyKj: 1376
     protein_g: 4.2
-    fat_g: 7.3
-    satFat_g: 1.8
+    fat_g: 6.1
+    satFat_g: 1.7
     carbs_g: 66.2
     fiber_g: 4.7
     sugar_g: 39.7
@@ -128,19 +128,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.1
-    nr: 20.7
-    lim: 25.8
+    nrf: -5.5
+    nr: 20.8
+    lim: 26.4
     penalties:
-      satFat: 2.7
-      freeSugar: 22.9
+      satFat: 2.5
+      freeSugar: 23.6
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "caster sugar"
-        pct: 31
+        pct: 32
       - name: "brown rice flour"
-        pct: 27
+        pct: 28
       - name: "brown sugar"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -153,9 +153,8 @@ nutrition:
     phosphorus: 12
     vitB6: 11
     zinc: 11
-    vitE: 10
   processing:
-    minimallyProcessedPct: 97.2
+    minimallyProcessedPct: 97.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

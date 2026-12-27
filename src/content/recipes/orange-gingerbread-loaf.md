@@ -100,10 +100,10 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp orange zest
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: orange zest
-    grams: 8.1
-    milliliters: 20
+    grams: 6
+    milliliters: 14.7868
     fdcId: 169103
     matchConfidence: high
     cooking: baked
@@ -119,7 +119,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 286
-    energyKj: 1196
+    energyKj: 1195
     protein_g: 9.2
     fat_g: 15.4
     satFat_g: 1.8
@@ -149,9 +149,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.5
-    nr: 48.2
-    lim: 14.6
+    nrf: 33.4
+    nr: 48.1
+    lim: 14.7
     penalties:
       satFat: 3.1
       freeSugar: 8.8
@@ -186,11 +186,11 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.638
-    estimatedShare: 0.933
+    load: 0.637
+    estimatedShare: 0.934
     ratios:
-      oligos: 0.638
-      fructose: 0.174
+      oligos: 0.637
+      fructose: 0.173
       polyols: 0.469
       lactose: 0
     perServing:
@@ -200,7 +200,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0.094
-      total_g: 0.311
+      total_g: 0.31
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

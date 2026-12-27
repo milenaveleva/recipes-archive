@@ -90,10 +90,10 @@ ingredients:
   - raw: 1 tbsp sesame seeds
     group: Toppings
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: sesame seeds
-    grams: 12.7
-    milliliters: 20
+    grams: 9.4
+    milliliters: 14.7868
     fdcId: 169412
     matchConfidence: high
     cooking: raw
@@ -129,13 +129,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 496
-    energyKj: 2073
-    protein_g: 24
-    fat_g: 14.2
-    satFat_g: 3.3
-    carbs_g: 70.2
-    fiber_g: 4.2
+    energyKcal: 490
+    energyKj: 2051
+    protein_g: 23.8
+    fat_g: 13.7
+    satFat_g: 3.2
+    carbs_g: 70.1
+    fiber_g: 4.1
     sugar_g: 7
     sodium_mg: 597
     availableCarb_g: 65.9
@@ -164,8 +164,8 @@ nutrition:
     lim: 10.3
     penalties:
       satFat: 3.3
-      freeSugar: 1.7
-      sodium: 5.2
+      freeSugar: 1.8
+      sodium: 5.3
     coverage: 0.99
     energySources:
       - name: "brown rice"
@@ -175,19 +175,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 149
-    niacin: 51
-    magnesium: 40
-    copper: 33
+    manganese: 148
+    niacin: 50
+    magnesium: 39
+    copper: 32
     vitB6: 30
     thiamin: 27
     vitE: 25
     pantothenicAcid: 23
-    phosphorus: 22
+    phosphorus: 21
     vitC: 20
     zinc: 20
-    iron: 16
     vitK: 15
+    iron: 15
     potassium: 15
     riboflavin: 11
   processing:
@@ -200,21 +200,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.513
-    estimatedShare: 0.165
+    load: 0.467
+    estimatedShare: 0
     ratios:
-      oligos: 0.513
+      oligos: 0.465
       fructose: 0.321
       polyols: 0.146
       lactose: 0
     perServing:
-      fructan_g: 0.064
-      gos_g: 0.088
+      fructan_g: 0.058
+      gos_g: 0.08
       excessFructose_g: 0.048
       lactose_g: 0
       sorbitol_g: 0.029
       mannitol_g: 0.003
-      total_g: 0.232
+      total_g: 0.218
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

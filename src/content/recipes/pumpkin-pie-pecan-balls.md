@@ -44,19 +44,19 @@ ingredients:
     cooking: raw
   - raw: 2 tbsp pure maple syrup
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: pure maple syrup
-    grams: 54.1
-    milliliters: 40
+    grams: 40
+    milliliters: 29.5736
     fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp pumpkin pie spice
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: pumpkin pie spice
-    grams: 7.6
-    milliliters: 20
+    grams: 5.6
+    milliliters: 14.7868
     fdcId: 171332
     matchConfidence: high
     cooking: raw
@@ -79,27 +79,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 181
-    energyKj: 757
+    energyKcal: 177
+    energyKj: 741
     protein_g: 2.8
     fat_g: 14.8
     satFat_g: 4.9
-    carbs_g: 10.7
-    fiber_g: 3.2
-    sugar_g: 5.1
-    sodium_mg: 4
-    availableCarb_g: 7.6
+    carbs_g: 9.8
+    fiber_g: 3.1
+    sugar_g: 4.4
+    sodium_mg: 3
+    availableCarb_g: 6.7
   glycemic:
-    gi: 49
-    gl: 4
+    gi: 50
+    gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
-    grade: D
-    points: 14
-    category: general
+    grade: C
+    points: 5
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
@@ -109,25 +109,25 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.6
-    nr: 32.1
-    lim: 16.6
+    nrf: 16.3
+    nr: 32.4
+    lim: 16.1
     penalties:
-      satFat: 13.5
-      freeSugar: 3
+      satFat: 13.7
+      freeSugar: 2.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "pecans"
-        pct: 50
+        pct: 51
       - name: "desiccated coconut"
         pct: 25
-      - name: "pumpkin seeds"
+      - name: "kabocha squash"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 48
+    manganese: 45
     copper: 27
     magnesium: 10
   processing:

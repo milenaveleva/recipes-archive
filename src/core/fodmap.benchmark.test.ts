@@ -28,7 +28,6 @@ describe('low-FODMAP sources read mostly low', () => {
     const b = bands(/monashfodmap\.com/);
     expect(b.n).toBeGreaterThan(100);
     expect(b.low / b.n).toBeGreaterThanOrEqual(0.43);
-    // Monash spoons are Australian 20 ml tablespoons, a third more than a US spoon.
     expect(b.high / b.n).toBeLessThanOrEqual(0.31);
   });
   it('FODMAP Everyday recipes', { timeout: 60_000 }, () => {

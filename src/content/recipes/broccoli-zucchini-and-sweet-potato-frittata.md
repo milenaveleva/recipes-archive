@@ -27,10 +27,10 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
     cooking: fried
@@ -79,11 +79,11 @@ ingredients:
     cooking: fried
   - raw: 2 tbsp oat milk, unsweetened
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: oat milk
     note: unsweetened
-    grams: 41.2
-    milliliters: 40
+    grams: 30.5
+    milliliters: 29.5736
     fdcId: 9000103
     matchConfidence: high
     cooking: fried
@@ -132,16 +132,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1217
+    energyKcal: 269
+    energyKj: 1123
     protein_g: 15.6
-    fat_g: 19
-    satFat_g: 5.4
-    carbs_g: 17.2
+    fat_g: 16.6
+    satFat_g: 5.1
+    carbs_g: 16.9
     fiber_g: 5.7
-    sugar_g: 5.8
-    sodium_mg: 372
-    availableCarb_g: 11.5
+    sugar_g: 5.7
+    sodium_mg: 371
+    availableCarb_g: 11.3
   glycemic:
     gi: 61
     gl: 7
@@ -163,21 +163,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 87.8
-    nr: 102.6
-    lim: 14.8
+    nrf: 94.7
+    nr: 110.1
+    lim: 15.4
     penalties:
-      satFat: 9.3
+      satFat: 9.4
       freeSugar: 0
-      sodium: 5.6
+      sodium: 6
     coverage: 1
     energySources:
       - name: "eggs"
-        pct: 30
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 22
       - name: "Danish feta"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -185,9 +185,9 @@ nutrition:
     selenium: 39
     riboflavin: 37
     vitA: 36
-    vitK: 34
-    vitE: 32
+    vitK: 33
     choline: 31
+    vitE: 29
     pantothenicAcid: 26
     vitB12: 25
     niacin: 21
@@ -202,7 +202,7 @@ nutrition:
     folate: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 85.8
+    minimallyProcessedPct: 85.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -214,18 +214,18 @@ nutrition:
     load: 6.142
     estimatedShare: 0.355
     ratios:
-      oligos: 2.145
+      oligos: 2.139
       fructose: 4.346
       polyols: 1.796
       lactose: 0.004
     perServing:
-      fructan_g: 0.281
-      gos_g: 0.151
+      fructan_g: 0.28
+      gos_g: 0.15
       excessFructose_g: 0.652
       lactose_g: 0.004
       sorbitol_g: 0.359
       mannitol_g: 0
-      total_g: 1.446
+      total_g: 1.445
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

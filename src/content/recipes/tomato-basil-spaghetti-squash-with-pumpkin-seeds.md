@@ -26,10 +26,10 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp garlic-infused olive oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 84006177
     matchConfidence: medium
     cooking: baked
@@ -78,11 +78,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 953
+    energyKcal: 206
+    energyKj: 863
     protein_g: 6.7
-    fat_g: 15.9
-    satFat_g: 3.3
+    fat_g: 13.5
+    satFat_g: 2.9
     carbs_g: 16.5
     fiber_g: 4.1
     sugar_g: 7.2
@@ -109,21 +109,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37
-    nr: 48.7
-    lim: 11.7
+    nrf: 40.5
+    nr: 52.5
+    lim: 12
     penalties:
-      satFat: 7.2
+      satFat: 7.1
       freeSugar: 0
-      sodium: 4.4
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 36
+        pct: 29
       - name: "pumpkin seeds"
-        pct: 23
+        pct: 25
       - name: "spaghetti squash"
-        pct: 22
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -131,18 +131,18 @@ nutrition:
     manganese: 32
     niacin: 23
     magnesium: 21
-    vitE: 18
+    vitE: 15
     pantothenicAcid: 15
     vitB6: 15
-    vitK: 13
     phosphorus: 13
     iron: 12
     zinc: 12
+    vitK: 11
     thiamin: 11
     vitC: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 81.1
+    minimallyProcessedPct: 79.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

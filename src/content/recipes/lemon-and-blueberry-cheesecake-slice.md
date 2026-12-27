@@ -29,10 +29,10 @@ ingredients:
   - raw: 2 tbsp extra virgin olive oil
     group: Base
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
@@ -122,11 +122,11 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 201
-    energyKj: 841
+    energyKcal: 194
+    energyKj: 812
     protein_g: 3.9
-    fat_g: 10.7
-    satFat_g: 4.2
+    fat_g: 9.9
+    satFat_g: 4.1
     carbs_g: 22.5
     fiber_g: 1
     sugar_g: 12.3
@@ -152,26 +152,26 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.1
-    nr: 19.4
-    lim: 23.5
+    nrf: -4.6
+    nr: 19.5
+    lim: 24.1
     penalties:
-      satFat: 10.4
-      freeSugar: 9.3
-      sodium: 3.8
+      satFat: 10.5
+      freeSugar: 9.7
+      sodium: 4
     coverage: 1
     energySources:
       - name: "plain sweet biscuits"
-        pct: 39
+        pct: 40
       - name: "lactose-free reduced-fat cream cheese"
-        pct: 21
-      - name: "extra virgin olive oil"
-        pct: 13
+        pct: 22
+      - name: "caster sugar"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 39.9
-    ultraProcessedPct: 60.1
+    minimallyProcessedPct: 37.8
+    ultraProcessedPct: 62.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

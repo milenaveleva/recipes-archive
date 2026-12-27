@@ -26,10 +26,10 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: extra virgin olive oil
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
@@ -51,11 +51,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 75
-    energyKj: 312
+    energyKcal: 64
+    energyKj: 268
     protein_g: 2.9
-    fat_g: 6.2
-    satFat_g: 1.5
+    fat_g: 5
+    satFat_g: 1.3
     carbs_g: 3.2
     fiber_g: 2.9
     sugar_g: 0.7
@@ -70,45 +70,44 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.8
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 9
     band: high
-    nrf: 121.5
-    nr: 137.9
-    lim: 16.5
+    nrf: 140.2
+    nr: 158.1
+    lim: 17.9
     penalties:
-      satFat: 9.8
+      satFat: 10.2
       freeSugar: 0
-      sodium: 6.6
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 54
+        pct: 47
       - name: "kale"
-        pct: 25
+        pct: 29
       - name: "pecorino"
-        pct: 20
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 206
+    vitK: 205
     vitC: 34
     manganese: 26
     vitA: 17
     riboflavin: 16
     calcium: 12
-    vitE: 11
   processing:
-    minimallyProcessedPct: 79.8
+    minimallyProcessedPct: 76.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

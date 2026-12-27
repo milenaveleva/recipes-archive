@@ -36,10 +36,10 @@ ingredients:
     liquid: kept
   - raw: 2 tbsp garlic-infused olive oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 84006177
     matchConfidence: medium
     cooking: fried
@@ -80,11 +80,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 233
-    energyKj: 973
+    energyKcal: 218
+    energyKj: 914
     protein_g: 4.8
-    fat_g: 7.7
-    satFat_g: 1.3
+    fat_g: 6.1
+    satFat_g: 1
     carbs_g: 37
     fiber_g: 1.9
     sugar_g: 1.2
@@ -110,23 +110,23 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.3
-    nr: 29.1
+    nrf: 21.6
+    nr: 30.4
     lim: 8.8
     penalties:
-      satFat: 2.7
+      satFat: 2.3
       freeSugar: 0.3
-      sodium: 5.8
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 72
+        pct: 77
       - name: "garlic-infused olive oil"
-        pct: 24
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 47
+    vitK: 46
     manganese: 36
     niacin: 27
     copper: 23
@@ -137,8 +137,8 @@ nutrition:
     phosphorus: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 97.7
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 97.5
+    ultraProcessedPct: 2.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

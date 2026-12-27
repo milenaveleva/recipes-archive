@@ -95,10 +95,10 @@ ingredients:
     cooking: fried
   - raw: 2 tbsp canola oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: canola oil
-    grams: 37.9
-    milliliters: 40
+    grams: 28
+    milliliters: 29.5736
     fdcId: 84006159
     matchConfidence: high
     cooking: fried
@@ -122,11 +122,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1169
+    energyKcal: 257
+    energyKj: 1076
     protein_g: 24.3
-    fat_g: 12.4
-    satFat_g: 1.3
+    fat_g: 9.9
+    satFat_g: 1.1
     carbs_g: 18.8
     fiber_g: 2.5
     sugar_g: 2.3
@@ -146,28 +146,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
     score: 7
     band: moderate
-    nrf: 61.8
-    nr: 81.2
-    lim: 19.4
+    nrf: 66.6
+    nr: 87.3
+    lim: 20.7
     penalties:
-      satFat: 2.3
+      satFat: 2.1
       freeSugar: 0.6
-      sodium: 16.5
+      sodium: 17.9
     coverage: 1
     energySources:
       - name: "crab meat"
-        pct: 34
+        pct: 37
       - name: "canola oil"
-        pct: 31
+        pct: 25
       - name: "whole-wheat panko breadcrumbs"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -179,9 +179,9 @@ nutrition:
     niacin: 44
     riboflavin: 35
     manganese: 35
-    vitE: 28
-    vitK: 24
+    vitE: 26
     vitB6: 24
+    vitK: 23
     iron: 23
     phosphorus: 22
     pantothenicAcid: 19
@@ -191,8 +191,8 @@ nutrition:
     thiamin: 13
     calcium: 12
   processing:
-    minimallyProcessedPct: 48.8
-    ultraProcessedPct: 15.1
+    minimallyProcessedPct: 44.4
+    ultraProcessedPct: 16.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

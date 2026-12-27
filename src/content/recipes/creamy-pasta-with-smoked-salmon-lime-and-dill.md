@@ -27,10 +27,10 @@ ingredients:
     liquid: drained
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 84006177
     matchConfidence: medium
     cooking: fried
@@ -125,11 +125,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 479
-    energyKj: 2002
+    energyKcal: 468
+    energyKj: 1957
     protein_g: 27.5
-    fat_g: 12.2
-    satFat_g: 2.7
+    fat_g: 11
+    satFat_g: 2.5
     carbs_g: 69.5
     fiber_g: 9.4
     sugar_g: 6.2
@@ -155,25 +155,25 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.1
-    nr: 51.1
-    lim: 16
+    nrf: 35.9
+    nr: 52.1
+    lim: 16.2
     penalties:
-      satFat: 2.8
+      satFat: 2.7
       freeSugar: 0.4
-      sodium: 12.8
+      sodium: 13.1
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 58
+        pct: 59
       - name: "smoked salmon pieces"
-        pct: 15
+        pct: 16
       - name: "garlic-infused olive oil"
-        pct: 9
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 205
+    vitK: 204
     manganese: 129
     selenium: 116
     niacin: 71
@@ -187,14 +187,14 @@ nutrition:
     iron: 26
     phosphorus: 26
     pantothenicAcid: 23
-    vitE: 21
+    vitE: 20
     vitB6: 19
     potassium: 17
     vitC: 16
     calcium: 11
   processing:
-    minimallyProcessedPct: 74.1
-    ultraProcessedPct: 0.6
+    minimallyProcessedPct: 73.5
+    ultraProcessedPct: 0.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

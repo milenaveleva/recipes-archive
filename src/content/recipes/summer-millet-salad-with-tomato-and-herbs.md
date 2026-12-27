@@ -109,10 +109,10 @@ ingredients:
     cooking: raw
   - raw: 3 tbsp olive oil
     quantity: 3
-    unit: AU tbsp
+    unit: tbsp
     item: olive oil
-    grams: 54.8
-    milliliters: 60
+    grams: 40.5
+    milliliters: 44.3604
     fdcId: 84006177
     matchConfidence: high
     cooking: raw
@@ -143,11 +143,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 192
-    energyKj: 803
+    energyKcal: 176
+    energyKj: 736
     protein_g: 4
-    fat_g: 9
-    satFat_g: 1.5
+    fat_g: 7.2
+    satFat_g: 1.2
     carbs_g: 25
     fiber_g: 2.3
     sugar_g: 4.4
@@ -162,7 +162,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -172,21 +172,21 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 7
-    band: moderate
-    nrf: 70.4
-    nr: 78.6
-    lim: 8.2
+    score: 8
+    band: high
+    nrf: 76.5
+    nr: 84.6
+    lim: 8.1
     penalties:
-      satFat: 3.8
+      satFat: 3.4
       freeSugar: 0.3
-      sodium: 4.1
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "hulled millet"
-        pct: 45
+        pct: 49
       - name: "olive oil"
-        pct: 32
+        pct: 26
       - name: "tomatoes"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -194,15 +194,15 @@ nutrition:
   micronutrients:
     vitC: 76
     vitK: 48
-    vitE: 15
+    vitE: 13
     vitA: 12
     vitB6: 11
     niacin: 10
     iron: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 98.4
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 98.2
+    ultraProcessedPct: 1.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

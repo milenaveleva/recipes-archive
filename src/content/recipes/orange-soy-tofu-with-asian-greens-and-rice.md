@@ -36,10 +36,10 @@ ingredients:
     cooking: fried
   - raw: 1 tbsp low-sodium soy sauce
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: low-sodium soy sauce
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 172473
     matchConfidence: medium
     cooking: fried
@@ -116,26 +116,26 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 577
-    energyKj: 2413
-    protein_g: 25.6
+    energyKcal: 575
+    energyKj: 2407
+    protein_g: 25.4
     fat_g: 20.7
     satFat_g: 3.1
-    carbs_g: 75.2
-    fiber_g: 6.5
+    carbs_g: 75.1
+    fiber_g: 6.4
     sugar_g: 11
-    sodium_mg: 360
-    availableCarb_g: 68.8
+    sodium_mg: 273
+    availableCarb_g: 68.6
   glycemic:
     gi: 66
-    gl: 46
+    gl: 45
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -147,13 +147,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
-    nr: 52.7
-    lim: 8.2
+    nrf: 45
+    nr: 52.6
+    lim: 7.6
     penalties:
       satFat: 2.7
       freeSugar: 2.8
-      sodium: 2.7
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -165,15 +165,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 195
+    manganese: 194
     copper: 77
     calcium: 59
-    niacin: 54
+    niacin: 53
     magnesium: 49
     vitB6: 48
     thiamin: 47
     vitC: 44
-    phosphorus: 37
+    phosphorus: 36
     zinc: 34
     selenium: 34
     iron: 27
@@ -184,7 +184,7 @@ nutrition:
     potassium: 16
     vitE: 15
   processing:
-    minimallyProcessedPct: 72.3
+    minimallyProcessedPct: 72.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -193,21 +193,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.295
-    estimatedShare: 0.521
+    load: 1.272
+    estimatedShare: 0.531
     ratios:
-      oligos: 1.295
+      oligos: 1.272
       fructose: 1.119
       polyols: 0.143
       lactose: 0
     perServing:
-      fructan_g: 0.117
+      fructan_g: 0.11
       gos_g: 0.258
       excessFructose_g: 0.168
       lactose_g: 0
       sorbitol_g: 0.029
       mannitol_g: 0
-      total_g: 0.571
+      total_g: 0.564
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

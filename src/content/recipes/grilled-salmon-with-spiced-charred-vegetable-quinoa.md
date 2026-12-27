@@ -26,10 +26,10 @@ ingredients:
     cooking: grilled
   - raw: 1 tbsp olive oil
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: olive oil
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 84006177
     matchConfidence: high
     cooking: grilled
@@ -90,10 +90,10 @@ ingredients:
     cooking: baked
   - raw: 2 tbsp olive oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 84006177
     matchConfidence: high
     cooking: raw
@@ -178,11 +178,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 894
-    energyKj: 3742
+    energyKcal: 830
+    energyKj: 3473
     protein_g: 42.9
-    fat_g: 50.1
-    satFat_g: 8.6
+    fat_g: 42.9
+    satFat_g: 7.5
     carbs_g: 74
     fiber_g: 11.9
     sugar_g: 11.5
@@ -202,28 +202,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 7
     band: moderate
-    nrf: 49.9
-    nr: 57.3
-    lim: 7.4
+    nrf: 53.5
+    nr: 60.8
+    lim: 7.3
     penalties:
-      satFat: 4.8
+      satFat: 4.5
       freeSugar: 0.4
-      sodium: 2.2
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "white quinoa"
-        pct: 32
+        pct: 35
       - name: "salmon fillets"
-        pct: 29
+        pct: 31
       - name: "olive oil"
-        pct: 28
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -232,13 +232,13 @@ nutrition:
     vitC: 144
     niacin: 142
     vitB6: 87
-    vitE: 80
     copper: 77
+    vitE: 72
     pantothenicAcid: 69
     selenium: 69
     vitD: 66
-    vitK: 64
     phosphorus: 62
+    vitK: 61
     folate: 60
     magnesium: 58
     riboflavin: 57

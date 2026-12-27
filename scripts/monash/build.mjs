@@ -11,9 +11,8 @@
  * author. A recipe that still breaks a house rule afterwards is refused, never written.
  *
  * Prep and cook minutes come from the rewrite when it sets them, else from the source page.
- * The source's tablespoons are 20 ml Australian tablespoons: they are stored as the `AU tbsp`
- * unit and weighed at 20 ml (source.mjs `SPOON`); a line that carries the source's own weight
- * as `grams` keeps it. The source's kcal per serve is stored rescaled to the rewrite's serving count. Images are
+ * A tablespoon is 15 ml, as for every source; a line that carries the source's own weight as
+ * `grams` keeps it. The source's kcal per serve is stored rescaled to the rewrite's serving count. Images are
  * never copied: the recipe links the source photo through `imageUrl`.
  *
  *   --check (default)  print each ingredient's status (ok / NOMATCH / NOGRAMS / EXCL), our
@@ -32,7 +31,7 @@ import path from 'node:path';
 import {
   ROOT, log, readJson, chooseSlug, compileRecipe, runImportBuild, addDuplicateWarnings,
 } from '../lib/recipe-import.mjs';
-import { LIST, SOURCE, ID_RE, SPOON, sourceIdOf } from './source.mjs';
+import { LIST, SOURCE, ID_RE, sourceIdOf } from './source.mjs';
 
 const DATA = path.join(ROOT, 'scripts/data-raw/monash');
 const rawPathOf = (id) => path.join(DATA, 'raw', `${id}.json`);
@@ -60,7 +59,7 @@ function buildOne(id, engine, foodById, existing, claimed, today) {
     sourceUrl: raw.link,
     sourceKcalPerServing: sourceKcal(raw, en.servings),
   };
-  const r = compileRecipe(en, form, engine, foodById, { createdAt: pick.createdAt ?? today, replaces: !!pick.replaces, today, spoon: SPOON });
+  const r = compileRecipe(en, form, engine, foodById, { createdAt: pick.createdAt ?? today, replaces: !!pick.replaces, today });
   if (r.draft.imageUrl) r.draft.imageAlt = r.draft.title;
   addDuplicateWarnings(r, engine, existing, pick, `monash-${id}`);
   return { ...r, id, pick, hasImage: false };

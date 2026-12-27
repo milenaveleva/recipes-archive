@@ -47,28 +47,28 @@ ingredients:
     cooking: microwaved
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: extra virgin olive oil
-    grams: 36.5
-    milliliters: 40
+    grams: 27
+    milliliters: 29.5736
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp garlic-infused olive oil
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: garlic-infused olive oil
-    grams: 18.3
-    milliliters: 20
+    grams: 13.5
+    milliliters: 14.7868
     fdcId: 84006177
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp water
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: water
-    grams: 20
-    milliliters: 20
+    grams: 14.8
+    milliliters: 14.7868
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
@@ -111,11 +111,11 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 98
-    energyKj: 411
+    energyKcal: 88
+    energyKj: 367
     protein_g: 2.1
-    fat_g: 5.1
-    satFat_g: 0.7
+    fat_g: 3.9
+    satFat_g: 0.6
     carbs_g: 12.2
     fiber_g: 2.2
     sugar_g: 4.1
@@ -140,28 +140,28 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 8
+    score: 9
     band: high
-    nrf: 101.5
-    nr: 105.5
-    lim: 4
+    nrf: 112.9
+    nr: 116.4
+    lim: 3.5
     penalties:
-      satFat: 3.7
+      satFat: 3.2
       freeSugar: 0.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "kabocha squash"
-        pct: 28
-      - name: "extra virgin olive oil"
-        pct: 28
+        pct: 31
       - name: "chickpeas"
-        pct: 21
+        pct: 24
+      - name: "extra virgin olive oil"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 49
-    vitE: 18
+    vitE: 16
     manganese: 13
     vitA: 12
   processing:

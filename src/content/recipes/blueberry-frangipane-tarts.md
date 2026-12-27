@@ -59,10 +59,10 @@ ingredients:
     cooking: baked
   - raw: 1 tbsp cornstarch
     quantity: 1
-    unit: AU tbsp
+    unit: tbsp
     item: cornstarch
-    grams: 10.8
-    milliliters: 20
+    grams: 8
+    milliliters: 14.7868
     fdcId: 169698
     matchConfidence: high
     cooking: baked
@@ -86,23 +86,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 251
-    energyKj: 1052
+    energyKcal: 250
+    energyKj: 1045
     protein_g: 3.9
     fat_g: 16.1
     satFat_g: 2
-    carbs_g: 23.3
+    carbs_g: 22.9
     fiber_g: 1.8
     sugar_g: 18.9
     sodium_mg: 14
-    availableCarb_g: 21.5
+    availableCarb_g: 21.1
   glycemic:
-    gi: 65
-    gl: 14
+    gi: 64
+    gl: 13
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 90
   nutriScore:
     grade: D
     points: 13
@@ -116,19 +116,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.3
-    nr: 28.2
-    lim: 16.9
+    nrf: 11.4
+    nr: 28.4
+    lim: 17
     penalties:
       satFat: 4
-      freeSugar: 12.6
+      freeSugar: 12.7
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 32
       - name: "almond flour"
-        pct: 29
+        pct: 30
       - name: "caster sugar"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)

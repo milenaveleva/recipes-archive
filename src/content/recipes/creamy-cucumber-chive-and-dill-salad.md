@@ -52,10 +52,10 @@ ingredients:
     cooking: raw
   - raw: 2 tbsp white vinegar
     quantity: 2
-    unit: AU tbsp
+    unit: tbsp
     item: white vinegar
-    grams: 40.3
-    milliliters: 40
+    grams: 29.8
+    milliliters: 29.5736
     fdcId: 172237
     matchConfidence: medium
     cooking: raw
@@ -91,7 +91,7 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.4
+    nrf: 67.3
     nr: 81.2
     lim: 13.8
     penalties:
