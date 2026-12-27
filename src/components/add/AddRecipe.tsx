@@ -559,7 +559,7 @@ export default function AddRecipe() {
           </Field>
           <p className="-mt-2 text-xs text-ink-faint">
             Automatic grades a Drink as a beverage, and a dish more than half nuts or seeds (a nut butter, tahini) or
-            at least 80% oil (an infused oil) as a fat; everything else is a general food. The sweetener, water,
+            more than half oils, butter or cream (an infused oil, whipped cream; not a vinaigrette or mayonnaise) as a fat; everything else is a general food. The sweetener, water,
             cheese and red-meat rules follow from the ingredients. (Alcoholic drinks over 1.2% are outside
             Nutri-Score.)
           </p>

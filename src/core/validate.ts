@@ -890,7 +890,7 @@ function checkNutriBasis(
       { course: recipe.course, title: recipe.title },
     );
     if (ns?.category === 'fat-oil-nut-seed') {
-      push('warn', { code: 'NUTRI_CATEGORY', message: `a ${course} scored in the fats, oils, nuts and seeds category (more than half nuts or seeds): set \`nutriCategory\` if it is a composite dish` });
+      push('warn', { code: 'NUTRI_CATEGORY', message: `a ${course} scored in the fats, oils, nuts and seeds category (more than half nuts, seeds, oils, butter or cream): set \`nutriCategory\` if it is a composite dish` });
     }
   }
 }

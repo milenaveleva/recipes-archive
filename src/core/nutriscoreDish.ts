@@ -24,9 +24,13 @@
  *
  * Category (FAQ V11 pp. 16–21): a Drink is a beverage; a dish more than half nuts, peanuts,
  * oil seeds and their products (coconut included, added oil not counted) is in the fats, oils,
- * nuts and seeds category; a dish at least 80 % fats and oils (the fat content that defines
- * butter and margarine, Regulation 1308/2013 Annex VII Part VII), with no egg or aquafaba
- * emulsifier, is a fat; everything else is a general food. `nutriCategory` overrides.
+ * nuts and seeds category; the FAQ defines the fats by product type ("fats and oils …
+ * including cream, margarines, butters and oils") and leaves "mayonnaise and other cold
+ * emulsified sauces" out, so a dish more than half oils, butter, margarine or cream (dairy or
+ * plant) by mass is a fat unless it holds an egg or aquafaba emulsifier or is a cold emulsified
+ * sauce (a vinaigrette, dressing or mayonnaise: named so in its title, or an uncooked dish with
+ * a vinegar, citrus-juice or mustard line) or a frozen dessert (ice cream, which the FAQ grades
+ * as a general food); everything else is a general food. `nutriCategory` overrides.
  *
  * Flags. A beverage made only of plain water is water (the only beverage graded A); a
  * beverage with a non-nutritive sweetener takes the sweetener penalty (polyols excluded); a
@@ -136,6 +140,24 @@ export function bakingYieldFor(course: string | null | undefined, title: string 
   if (PIZZA.test(t)) return BAKING_YIELD.pizza;
   if (WAFFLE.test(t)) return BAKING_YIELD.waffle;
   return normalizeCourse(course) === 'dessert' ? BAKING_YIELD.cake : BAKING_YIELD.bread;
+}
+
+/** A title that names a cold emulsified sauce (FAQ V11: not in the fats category). */
+const COLD_EMULSION_TITLE = /\b(vinaigrettes?|dressings?|mayo|mayonnaise|aioli|aïoli|allioli|remoulade|rémoulade)\b/i;
+/** A frozen dessert made mostly of cream is an ice cream, a general food, not a cream. */
+const FROZEN_DESSERT = /\b(ice[- ]cream|gelato|semifreddo|sorbet|frozen yog(?:h)?urt|nice cream|popsicles?|ice lollies|ice pops?)\b/i;
+/** An acid or emulsifying line that makes an uncooked oil mixture a vinaigrette. */
+const EMULSION_ACID = /\b(vinegar|lemon juice|lime juice|juice of|juiced|mustard)\b/i;
+
+/**
+ * A cold emulsified sauce (vinaigrette, dressing, mayonnaise), which the FAQ keeps out of the
+ * fats category: its title names one, or no line is cooked and one is vinegar, citrus juice or
+ * mustard.
+ */
+export function isColdEmulsifiedSauce(lines: NutriLine[], title?: string | null): boolean {
+  if (title && COLD_EMULSION_TITLE.test(title)) return true;
+  const eaten = lines.filter((l) => !l.excludeFromNutrition && (l.grams ?? 0) > 0);
+  return eaten.every((l) => l.cooking == null || l.cooking === 'raw') && eaten.some((l) => l.raw != null && EMULSION_ACID.test(l.raw));
 }
 
 /** EU Annex XIV energy (kJ) per 100 g of a composition, or null without energy data. */
@@ -262,7 +284,7 @@ export function dishNutriScore(lines: NutriLine[], options: NutriDishOptions = {
   if (options.nutriCategory) category = options.nutriCategory;
   else if (course === 'drink') category = 'beverage';
   else if (nut / mass > 0.5) category = 'fat-oil-nut-seed';
-  else if (oil / mass >= 0.8 && !emulsifier) category = 'fat-oil-nut-seed';
+  else if (oil / mass > 0.5 && !emulsifier && !isColdEmulsifiedSauce(lines, options.title) && !FROZEN_DESSERT.test(options.title ?? '')) category = 'fat-oil-nut-seed';
   else category = 'general';
 
   const fvlNumerator = fvlGrams + (category === 'fat-oil-nut-seed' ? oilFvlGrams : 0);

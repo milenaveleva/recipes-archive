@@ -301,7 +301,8 @@ const recipes = defineCollection({
       /**
        * Nutri-Score 2023 category override. Absent: derived from the course and the
        * ingredients (src/core/nutriscoreDish.ts) — a Drink is a beverage; a dish more than half
-       * nuts or seeds, or at least 80 % fats and oils without an egg emulsifier, is a fat;
+       * nuts or seeds, or more than half oils, butter, margarine or cream without an egg or
+       * aquafaba emulsifier and not a cold emulsified sauce (vinaigrette, mayonnaise), is a fat;
        * everything else is a general food.
        */
       nutriCategory: z.enum(['general', 'beverage', 'fat-oil-nut-seed']).optional(),
