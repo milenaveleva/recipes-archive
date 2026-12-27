@@ -69,7 +69,7 @@ nutrition:
   inflammation:
     score: 1.1
     band: pro-inflammatory
-    method: fii v9
+    method: fii v10
   balance:
     score: 1
     band: poor

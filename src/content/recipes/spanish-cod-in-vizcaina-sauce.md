@@ -146,8 +146,14 @@ nutrition:
   inflammation:
     score: -1.4
     band: anti-inflammatory
-    method: fii v9
+    method: fii v10
     aromaticAdjustment: -0.022
+  dietaryAge:
+    rating: 3
+    band: low
+    cmlPer100kcal: 0.097
+    coverage: 0.85
+    method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 8
     band: high
@@ -230,6 +236,7 @@ nutrition:
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - "Dietary AGEs (estimate): Zhang 2024 CML database; Linkens 2022 low- and high-AGE diet arms"
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

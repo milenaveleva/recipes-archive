@@ -77,11 +77,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
-    band: mildly-pro-inflammatory
-    method: fii v9
-    ageAdjustment: 0.172
-    upfAdjustment: 0.208
+    score: 0.3
+    band: neutral
+    method: fii v10
+  dietaryAge:
+    rating: 9
+    band: high
+    cmlPer100kcal: 0.718
+    coverage: 0.83
+    method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 3
     band: low
@@ -150,8 +154,7 @@ nutrition:
     - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
-    - "Dietary AGE penalty (estimate): Zhang 2024 CML database; Linkens 2022 low- and high-AGE diet arms"
-    - "Ultra-processing penalty (estimate): NOVA 4 energy share, Millar 2025 quartile anchors"
+    - "Dietary AGEs (estimate): Zhang 2024 CML database; Linkens 2022 low- and high-AGE diet arms"
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

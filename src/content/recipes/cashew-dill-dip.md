@@ -95,7 +95,7 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v9
+    method: fii v10
     aromaticAdjustment: -0.007
   balance:
     score: 5
