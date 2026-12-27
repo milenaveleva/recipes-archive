@@ -101,6 +101,8 @@ describe('recipe nutrition blocks reproduce from the engine', () => {
         expect(scores.inflammation?.score).toBe(stored.inflammation.score);
         expect(scores.inflammation?.band).toBe(stored.inflammation.band);
         expect(scores.inflammation?.aromaticAdjustment, 'inflammation.aromaticAdjustment').toBe(stored.inflammation.aromaticAdjustment);
+        expect(scores.inflammation?.ageAdjustment, 'inflammation.ageAdjustment').toBe(stored.inflammation.ageAdjustment);
+        expect(scores.inflammation?.upfAdjustment, 'inflammation.upfAdjustment').toBe(stored.inflammation.upfAdjustment);
       }
       // balance (NRF9.3)
       if (stored.balance) {

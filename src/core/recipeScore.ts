@@ -24,6 +24,7 @@ import type { NutrientVector, ResolvedIngredient } from './types';
 import { PREPS, type Prep } from './fii';
 import { computeFodmap, fodmapKey, type FodmapLine, type FodmapResult, type FodmapTable } from './fodmap';
 import { juiceIngredient, juicedGrams } from './juice';
+import { withDietaryAge } from './dietaryAge';
 import type { NutriFood, NutriFoodTable } from './nutriscoreDish';
 
 const isPrep = (v: unknown): v is Prep => typeof v === 'string' && (PREPS as readonly string[]).includes(v);
@@ -262,7 +263,8 @@ export function toScored(
     fdcId: ing.fdcId ?? null,
     prep: ing.prep ?? null,
     cooking: ing.cooking ?? null,
-    nutrients: cooked.nutrients,
+    // The measured CML of the food in its cooking state (dietaryAge.ts), set on the cooked vector.
+    nutrients: ing.excludeFromNutrition ? cooked.nutrients : withDietaryAge(cooked.nutrients, ing.fdcId, ing.cooking, ing.prep),
     gi: g.gi,
     giMeasured: g.measured,
     giNonGlycemicShare: nonGlycemicShare(s, food),
@@ -380,6 +382,10 @@ export const NATIONAL_TABLE_CREDITS: Record<string, string> = {
 export const INFLAMMATION_CREDIT = 'Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer';
 /** Credit line for the aromatic adjustment, emitted only when it applies. */
 export const AROMATIC_CREDIT = 'Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)';
+/** Credit line for the dietary-AGE penalty, emitted only when it applies. */
+export const DIETARY_AGE_CREDIT = 'Dietary AGE penalty (estimate): Zhang 2024 CML database; Linkens 2022 low- and high-AGE diet arms';
+/** Credit line for the ultra-processing penalty, emitted only when it applies. */
+export const UPF_INFLAMMATION_CREDIT = 'Ultra-processing penalty (estimate): NOVA 4 energy share, Millar 2025 quartile anchors';
 
 /** Credit line for the cooking retention + yield tables (cooking.ts). */
 export const FODMAP_CREDIT = 'FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)';
@@ -417,6 +423,8 @@ export function dataSourcesFor(
   if (scores.nutriScore) sources.push('Nutri-Score 2023');
   if (scores.inflammation) sources.push(INFLAMMATION_CREDIT);
   if (scores.inflammation?.aromaticAdjustment) sources.push(AROMATIC_CREDIT);
+  if (scores.inflammation?.ageAdjustment) sources.push(DIETARY_AGE_CREDIT);
+  if (scores.inflammation?.upfAdjustment) sources.push(UPF_INFLAMMATION_CREDIT);
   if (scores.balance) sources.push('Nutrient-Rich Foods Index (NRF9.3)');
   if (scores.processing) sources.push('NOVA food classification (energy-weighted)');
   if (scores.fodmap) sources.push(FODMAP_CREDIT);

@@ -7,7 +7,8 @@
  * (gi.ts); Nutri-Score is the 2023 algorithm in its general, beverage or fats/oils/nuts/seeds
  * variant, on the dish's per-100 g composition as eaten (nutriscoreDish.ts, nutriscore.ts);
  * inflammation scores the dish's pooled cooked composition per 100 kcal (fii.ts +
- * inflammation.ts) plus a bounded aromatic adjustment (aromatics.ts). All figures are estimates.
+ * inflammation.ts) plus a bounded aromatic adjustment (aromatics.ts) and the capped dietary-AGE and
+ * ultra-processing penalties (fii.ts). All figures are estimates.
  *
  * Nutri-Score's basis is the whole dish as eaten, retained water included (nutriscoreDish.ts).
  * NRF9.3 reads ratios per 100 kcal over the nutrition-contributing mass (`basisGrams`, the
@@ -322,11 +323,12 @@ export function computeScores(
       .map((ing) => ({ fdcId: ing.fdcId, grams: ing.rawGrams ?? ing.grams })),
     servings,
   );
-  const inflammation = computeInflammation(inflammationItems, aromatic);
-  if (inflammation) result.inflammation = inflammation;
-
+  // The processing dial's NOVA 4 energy share also drives the inflammation estimate's
+  // ultra-processing penalty (fii.ts upfAdjustment).
   const processing = computeProcessing(processingItems);
   if (processing) result.processing = processing;
+  const inflammation = computeInflammation(inflammationItems, aromatic, { ultraProcessedPct: processing?.ultraProcessedPct ?? null });
+  if (inflammation) result.inflammation = inflammation;
 
   const micronutrients = micronutrientHighlights(micros, servings);
   if (Object.keys(micronutrients).length) result.micronutrients = micronutrients;

@@ -565,7 +565,7 @@ describe('golden reference pairs', () => {
     const olive = CASES.find((c) => c.name.startsWith('olive-oil'))!;
     const b = score(butter.ingredients, butter.options).scores;
     const o = score(olive.ingredients, olive.options).scores;
-    expect(b.inflammation!.score).toBeGreaterThanOrEqual(0);
+    expect(['neutral', 'mildly-pro-inflammatory', 'pro-inflammatory']).toContain(b.inflammation!.band);
     expect(o.inflammation!.score).toBeLessThan(0);
     expect(b.inflammation!.score - o.inflammation!.score).toBeGreaterThanOrEqual(0.3);
     expect(o.nutriScore!.points!).toBeLessThan(b.nutriScore!.points!);

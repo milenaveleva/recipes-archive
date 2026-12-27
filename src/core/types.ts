@@ -72,6 +72,13 @@ export interface NutrientVector {
    * score's carotenoid parameter (fii.ts).
    */
   betaCarotene_ug?: number;
+  /**
+   * Protein-bound Nε-(carboxymethyl)lysine (mg/100 g of the food as eaten), a dietary advanced
+   * glycation end-product, measured for the food in its cooking state (Zhang 2024; set after
+   * cooking by src/core/dietaryAge.ts from src/data/dietary-age.json) — not a food-database column.
+   * Read by the dietary-AGE adjustment of the inflammation score (fii.ts).
+   */
+  cml_mg?: number;
   /** Alpha-linolenic acid (18:3 n-3, USDA #851, else #619), the plant omega-3 the inflammation score credits at low weight. */
   ala_g?: number;
   /* Micronutrients to encourage, read by the NRF9.3 nutrient-balance score
