@@ -119,7 +119,7 @@ ingredients:
     item: vegetable broth
     grams: 320
     milliliters: 320
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp dried thyme
@@ -192,18 +192,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 506
-    energyKj: 2119
-    protein_g: 21.8
-    fat_g: 21.5
-    satFat_g: 3.4
-    carbs_g: 63.8
-    fiber_g: 14.8
-    sugar_g: 16.6
-    sodium_mg: 290
-    availableCarb_g: 49.1
+    energyKcal: 505
+    energyKj: 2114
+    protein_g: 21.7
+    fat_g: 21.6
+    satFat_g: 3.6
+    carbs_g: 63.4
+    fiber_g: 14.9
+    sugar_g: 16.3
+    sodium_mg: 397
+    availableCarb_g: 48.5
   glycemic:
-    gi: 34
+    gi: 35
     gl: 15
     giBand: low
     glBand: medium
@@ -223,14 +223,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.5
-    nr: 53.5
-    lim: 6
+    nrf: 46.2
+    nr: 53.3
+    lim: 7.1
     penalties:
-      satFat: 3.4
+      satFat: 3.5
       freeSugar: 0.1
-      sodium: 2.5
-    coverage: 1
+      sodium: 3.4
+    coverage: 0.99
     energySources:
       - name: "raw cashews"
         pct: 40
@@ -242,52 +242,49 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 146
-    copper: 138
+    copper: 137
     vitK: 83
     folate: 49
     magnesium: 49
     vitB6: 41
-    iron: 41
-    thiamin: 39
+    iron: 40
+    thiamin: 38
     niacin: 38
-    zinc: 38
+    zinc: 37
     phosphorus: 32
-    vitC: 28
+    vitC: 27
     selenium: 27
-    pantothenicAcid: 26
-    riboflavin: 24
-    potassium: 23
+    pantothenicAcid: 25
+    riboflavin: 23
+    potassium: 22
     choline: 16
     vitE: 14
     calcium: 11
-    vitA: 10
   processing:
-    minimallyProcessedPct: 98.3
-    ultraProcessedPct: 0.8
+    minimallyProcessedPct: 98.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.203
-    estimatedShare: 0.23
+    load: 24.904
+    estimatedShare: 0.222
     ratios:
-      oligos: 25.203
+      oligos: 24.904
       fructose: 0.293
       polyols: 1.316
       lactose: 0
     perServing:
-      fructan_g: 4.079
-      gos_g: 1.911
+      fructan_g: 4.021
+      gos_g: 1.909
       excessFructose_g: 0.044
       lactose_g: 0
       sorbitol_g: 0.263
       mannitol_g: 0.173
-      total_g: 6.47
+      total_g: 6.41
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -34,7 +34,7 @@ ingredients:
     item: vegetable stock
     grams: 900
     milliliters: 900
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 3 tbsp sunflower oil
@@ -180,26 +180,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 508
-    energyKj: 2126
-    protein_g: 11.8
-    fat_g: 14.2
-    satFat_g: 1.8
-    carbs_g: 88.8
-    fiber_g: 10.2
-    sugar_g: 15.6
-    sodium_mg: 879
-    availableCarb_g: 77.9
+    energyKcal: 505
+    energyKj: 2113
+    protein_g: 11.7
+    fat_g: 14.5
+    satFat_g: 2.2
+    carbs_g: 87.6
+    fiber_g: 10.6
+    sugar_g: 14.8
+    sodium_mg: 1182
+    availableCarb_g: 76.2
   glycemic:
-    gi: 60
+    gi: 61
     gl: 46
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -211,17 +211,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66
-    nr: 75.6
-    lim: 9.6
+    nrf: 62.4
+    nr: 75.1
+    lim: 12.6
     penalties:
-      satFat: 1.8
+      satFat: 2.2
       freeSugar: 0.3
-      sodium: 7.5
-    coverage: 1
+      sodium: 10.2
+    coverage: 0.98
     energySources:
       - name: "long-grain brown rice"
-        pct: 56
+        pct: 57
       - name: "sunflower oil"
         pct: 18
       - name: "canned chopped peeled tomatoes"
@@ -229,51 +229,49 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 141
-    manganese: 124
-    niacin: 66
-    copper: 66
-    vitB6: 58
+    vitC: 140
+    manganese: 123
+    niacin: 64
+    copper: 64
+    vitB6: 57
     vitE: 54
-    thiamin: 49
-    vitA: 38
+    thiamin: 45
     magnesium: 36
-    pantothenicAcid: 33
-    vitK: 28
+    vitA: 35
+    pantothenicAcid: 30
     phosphorus: 28
     selenium: 28
-    riboflavin: 27
-    potassium: 26
-    zinc: 24
+    vitK: 27
+    potassium: 25
+    riboflavin: 24
+    zinc: 23
     iron: 22
     folate: 18
   processing:
-    minimallyProcessedPct: 90.9
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 91.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.784
-    estimatedShare: 0.199
+    load: 9.942
+    estimatedShare: 0.132
     ratios:
-      oligos: 10.784
+      oligos: 9.942
       fructose: 4.745
       polyols: 0.203
       lactose: 0
     perServing:
-      fructan_g: 2.015
-      gos_g: 0.158
+      fructan_g: 1.854
+      gos_g: 0.152
       excessFructose_g: 0.712
       lactose_g: 0
       sorbitol_g: 0.041
       mannitol_g: 0
-      total_g: 2.926
+      total_g: 2.758
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

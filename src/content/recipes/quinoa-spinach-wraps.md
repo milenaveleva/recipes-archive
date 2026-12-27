@@ -30,9 +30,9 @@ ingredients:
     quantity: 360
     unit: ml
     item: vegetable broth
-    grams: 336.3
+    grams: 360
     milliliters: 360
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
   - raw: 2 tbsp chia seeds
@@ -73,22 +73,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 59
-    energyKj: 246
+    energyKj: 245
     protein_g: 2.4
     fat_g: 1.5
     satFat_g: 0.2
-    carbs_g: 9.8
-    fiber_g: 1.7
-    sugar_g: 0.6
-    sodium_mg: 85
-    availableCarb_g: 8.1
+    carbs_g: 9.7
+    fiber_g: 1.8
+    sugar_g: 0.5
+    sodium_mg: 131
+    availableCarb_g: 7.9
   glycemic:
-    gi: 52
+    gi: 53
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 99
   nutriScore:
     grade: B
     points: 1
@@ -103,14 +103,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.8
-    nr: 55.6
-    lim: 7.9
+    nrf: 43.1
+    nr: 54.9
+    lim: 11.8
     penalties:
-      satFat: 1.4
+      satFat: 1.8
       freeSugar: 0.2
-      sodium: 6.3
-    coverage: 1
+      sodium: 9.7
+    coverage: 0.98
     energySources:
       - name: "quinoa"
         pct: 80
@@ -122,32 +122,30 @@ nutrition:
     manganese: 17
     copper: 13
   processing:
-    minimallyProcessedPct: 97.5
-    ultraProcessedPct: 2.5
+    minimallyProcessedPct: 98
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.759
-    estimatedShare: 0.439
+    load: 0.662
+    estimatedShare: 0.372
     ratios:
-      oligos: 0.759
+      oligos: 0.662
       fructose: 0.021
       polyols: 0.066
       lactose: 0
     perServing:
-      fructan_g: 0.122
-      gos_g: 0.061
+      fructan_g: 0.103
+      gos_g: 0.06
       excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0.013
-      total_g: 0.204
+      total_g: 0.185
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

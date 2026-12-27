@@ -42,9 +42,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: vegetable broth
-    grams: 27.6
+    grams: 29.6
     milliliters: 29.5736
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
   - raw: 1 small yellow onion, finely diced
@@ -209,9 +209,9 @@ nutrition:
     satFat_g: 1.2
     carbs_g: 53.2
     fiber_g: 9.8
-    sugar_g: 6.9
-    sodium_mg: 42
-    availableCarb_g: 43.5
+    sugar_g: 6.8
+    sodium_mg: 57
+    availableCarb_g: 43.4
   glycemic:
     gi: 21
     gl: 8
@@ -233,13 +233,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.8
+    nrf: 58.5
     nr: 61.3
-    lim: 2.5
+    lim: 2.7
     penalties:
       satFat: 1.8
       freeSugar: 0.2
-      sodium: 0.5
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "red lentils"
@@ -251,7 +251,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 80
+    copper: 79
     manganese: 78
     vitC: 52
     iron: 33
@@ -267,32 +267,31 @@ nutrition:
     vitE: 10
   processing:
     minimallyProcessedPct: 95.6
-    ultraProcessedPct: 4.4
+    ultraProcessedPct: 4.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "cashew yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.828
-    estimatedShare: 0.266
+    load: 15.797
+    estimatedShare: 0.265
     ratios:
-      oligos: 15.828
+      oligos: 15.797
       fructose: 0.891
       polyols: 0.044
       lactose: 0.002
     perServing:
-      fructan_g: 2.766
+      fructan_g: 2.76
       gos_g: 0.71
       excessFructose_g: 0.134
       lactose_g: 0.002
       sorbitol_g: 0.009
       mannitol_g: 0
-      total_g: 3.621
+      total_g: 3.615
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

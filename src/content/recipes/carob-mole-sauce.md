@@ -119,9 +119,9 @@ ingredients:
     quantity: 240
     unit: ml
     item: vegetable broth
-    grams: 224.2
+    grams: 240
     milliliters: 240
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
@@ -137,23 +137,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 209
-    energyKj: 876
+    energyKcal: 208
+    energyKj: 871
     protein_g: 6.9
-    fat_g: 10.2
-    satFat_g: 1.9
-    carbs_g: 26
-    fiber_g: 7.3
-    sugar_g: 12.2
-    sodium_mg: 447
-    availableCarb_g: 18.8
+    fat_g: 10.4
+    satFat_g: 2.1
+    carbs_g: 25.5
+    fiber_g: 7.5
+    sugar_g: 11.9
+    sodium_mg: 632
+    availableCarb_g: 18
   glycemic:
-    gi: 29
+    gi: 30
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 58
   nutriScore:
     grade: B
     points: 2
@@ -161,69 +161,67 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.026
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 48.6
-    nr: 63.2
-    lim: 14.5
+    nrf: 43.4
+    nr: 62.4
+    lim: 19
     penalties:
-      satFat: 4.6
+      satFat: 5.1
       freeSugar: 0.7
-      sodium: 9.3
-    coverage: 1
+      sodium: 13.2
+    coverage: 0.98
     energySources:
       - name: "peanut butter"
         pct: 48
       - name: "onion"
         pct: 15
-      - name: "carob powder"
-        pct: 9
+      - name: "almond milk"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 38
-    copper: 30
-    niacin: 27
+    copper: 28
+    niacin: 26
     vitE: 23
     vitB6: 18
-    iron: 16
+    iron: 15
     magnesium: 15
-    riboflavin: 13
     vitC: 12
-    potassium: 12
+    riboflavin: 12
+    potassium: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 87.7
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 88.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.204
-    estimatedShare: 0.127
+    load: 17.817
+    estimatedShare: 0.108
     ratios:
-      oligos: 18.204
+      oligos: 17.817
       fructose: 0.619
       polyols: 0.027
       lactose: 0
     perServing:
-      fructan_g: 3.461
-      gos_g: 0.284
+      fructan_g: 3.387
+      gos_g: 0.281
       excessFructose_g: 0.093
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0
-      total_g: 3.843
+      total_g: 3.766
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

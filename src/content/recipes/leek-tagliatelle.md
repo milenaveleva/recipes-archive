@@ -55,9 +55,9 @@ ingredients:
     quantity: 100
     unit: ml
     item: vegetable broth with a squeeze of lemon
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
   - raw: 60 g Parmesan
@@ -89,22 +89,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 504
-    energyKj: 2111
+    energyKj: 2110
     protein_g: 17.8
     fat_g: 19.7
     satFat_g: 4.5
-    carbs_g: 68.4
-    fiber_g: 8.9
-    sugar_g: 5.2
-    sodium_mg: 264
-    availableCarb_g: 59.5
+    carbs_g: 68.3
+    fiber_g: 9
+    sugar_g: 5.1
+    sodium_mg: 303
+    availableCarb_g: 59.3
   glycemic:
     gi: 49
     gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: B
     points: 2
@@ -119,13 +119,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.5
-    nr: 37.3
-    lim: 6.7
+    nrf: 30.1
+    nr: 37.2
+    lim: 7.1
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 2.3
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -151,37 +151,35 @@ nutrition:
     thiamin: 22
     folate: 19
     calcium: 19
-    pantothenicAcid: 17
     riboflavin: 16
-    vitC: 12
-    vitA: 11
+    pantothenicAcid: 16
+    vitC: 11
+    vitA: 10
   processing:
-    minimallyProcessedPct: 88.4
-    ultraProcessedPct: 0.2
+    minimallyProcessedPct: 88.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth with a squeeze of lemon"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.853
-    estimatedShare: 0.035
+    load: 24.773
+    estimatedShare: 0.032
     ratios:
-      oligos: 24.853
+      oligos: 24.773
       fructose: 2.36
       polyols: 0
       lactose: 0.017
     perServing:
-      fructan_g: 4.86
+      fructan_g: 4.844
       gos_g: 0.166
       excessFructose_g: 0.354
       lactose_g: 0.017
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.397
+      total_g: 5.381
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

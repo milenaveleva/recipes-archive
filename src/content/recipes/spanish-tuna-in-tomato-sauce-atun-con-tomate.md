@@ -65,7 +65,7 @@ ingredients:
     item: vegetable broth
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp lemon juice
@@ -140,17 +140,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 409
-    energyKj: 1712
-    protein_g: 36.7
+    energyKj: 1711
+    protein_g: 36.6
     fat_g: 21.3
     satFat_g: 3.9
-    carbs_g: 20.3
+    carbs_g: 20.1
     fiber_g: 4.5
-    sugar_g: 10.5
-    sodium_mg: 324
-    availableCarb_g: 15.2
+    sugar_g: 10.4
+    sodium_mg: 358
+    availableCarb_g: 15
   glycemic:
-    gi: 33
+    gi: 34
     gl: 4
     giBand: low
     glBand: low
@@ -170,13 +170,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 93
+    nrf: 92.5
     nr: 101.2
-    lim: 8.3
+    lim: 8.7
     penalties:
       satFat: 4.8
       freeSugar: 0.1
-      sodium: 3.4
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "bluefin tuna"
@@ -190,52 +190,50 @@ nutrition:
   micronutrients:
     vitB12: 530
     niacin: 132
-    vitA: 107
-    vitC: 103
+    vitA: 106
+    vitC: 102
     selenium: 102
     vitK: 67
     vitB6: 63
-    copper: 44
+    copper: 43
     vitE: 41
-    riboflavin: 41
-    thiamin: 39
+    riboflavin: 40
     vitD: 38
+    thiamin: 38
     pantothenicAcid: 37
     phosphorus: 37
     magnesium: 27
     choline: 22
-    iron: 21
-    potassium: 21
+    iron: 20
+    potassium: 20
     manganese: 20
     zinc: 14
     folate: 13
   processing:
     minimallyProcessedPct: 91.3
-    ultraProcessedPct: 0.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.654
-    estimatedShare: 0.013
+    load: 15.56
+    estimatedShare: 0.007
     ratios:
-      oligos: 15.654
+      oligos: 15.56
       fructose: 3.099
       polyols: 0.118
       lactose: 0
     perServing:
-      fructan_g: 2.973
-      gos_g: 0.158
+      fructan_g: 2.955
+      gos_g: 0.157
       excessFructose_g: 0.465
       lactose_g: 0
       sorbitol_g: 0.024
       mannitol_g: 0
-      total_g: 3.619
+      total_g: 3.601
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

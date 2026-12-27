@@ -60,9 +60,9 @@ ingredients:
     quantity: 60
     unit: ml
     item: vegetable stock
-    grams: 56
+    grams: 60
     milliliters: 60
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
   - raw: 2 tsp lemon juice
@@ -132,11 +132,11 @@ nutrition:
     protein_g: 18.8
     fat_g: 21.8
     satFat_g: 4.8
-    carbs_g: 63.6
-    fiber_g: 11.3
+    carbs_g: 63.5
+    fiber_g: 11.4
     sugar_g: 2.8
-    sodium_mg: 224
-    availableCarb_g: 52.3
+    sodium_mg: 247
+    availableCarb_g: 52.2
   glycemic:
     gi: 48
     gl: 24
@@ -158,13 +158,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.3
+    nrf: 33
     nr: 40
-    lim: 6.7
+    lim: 7
     penalties:
       satFat: 4.8
       freeSugar: 0
-      sodium: 1.9
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -178,7 +178,7 @@ nutrition:
   micronutrients:
     selenium: 124
     manganese: 122
-    copper: 83
+    copper: 82
     vitK: 78
     niacin: 72
     pantothenicAcid: 34
@@ -198,31 +198,29 @@ nutrition:
     vitC: 10
   processing:
     minimallyProcessedPct: 88.5
-    ultraProcessedPct: 0.1
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.689
-    estimatedShare: 0.273
+    load: 2.64
+    estimatedShare: 0.261
     ratios:
-      oligos: 2.689
+      oligos: 2.64
       fructose: 0.369
       polyols: 0.877
       lactose: 0.017
     perServing:
-      fructan_g: 0.557
+      fructan_g: 0.548
       gos_g: 0.036
       excessFructose_g: 0.055
       lactose_g: 0.017
       sorbitol_g: 0.034
       mannitol_g: 0.175
-      total_g: 0.875
+      total_g: 0.865
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

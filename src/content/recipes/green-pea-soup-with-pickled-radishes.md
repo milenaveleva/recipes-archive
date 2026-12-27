@@ -58,7 +58,7 @@ ingredients:
     item: vegetable stock
     grams: 700
     milliliters: 700
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -138,26 +138,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 205
-    energyKj: 857
+    energyKcal: 202
+    energyKj: 847
     protein_g: 7.5
-    fat_g: 7.4
-    satFat_g: 0.8
-    carbs_g: 31
-    fiber_g: 8
-    sugar_g: 10.5
-    sodium_mg: 545
-    availableCarb_g: 22.9
+    fat_g: 7.7
+    satFat_g: 1.1
+    carbs_g: 30.1
+    fiber_g: 8.4
+    sugar_g: 9.9
+    sodium_mg: 781
+    availableCarb_g: 21.6
   glycemic:
-    gi: 49
+    gi: 51
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 86
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -169,14 +169,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.1
-    nr: 80.4
-    lim: 15.3
+    nrf: 58.2
+    nr: 79.4
+    lim: 21.2
     penalties:
-      satFat: 2.1
+      satFat: 2.8
       freeSugar: 1.6
-      sodium: 11.6
-    coverage: 1
+      sodium: 16.8
+    coverage: 0.97
     energySources:
       - name: "frozen green peas"
         pct: 35
@@ -187,48 +187,46 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 57
-    copper: 32
-    thiamin: 27
-    niacin: 26
-    manganese: 26
-    vitK: 23
-    vitB6: 23
+    vitC: 56
+    copper: 30
+    manganese: 25
+    thiamin: 24
+    niacin: 24
+    vitK: 22
+    vitB6: 22
     folate: 19
     vitE: 15
-    riboflavin: 15
-    zinc: 15
-    potassium: 14
+    zinc: 14
+    riboflavin: 13
     magnesium: 13
-    phosphorus: 13
+    potassium: 13
     iron: 12
+    phosphorus: 12
   processing:
-    minimallyProcessedPct: 95.5
-    ultraProcessedPct: 4.5
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.926
-    estimatedShare: 0.153
+    load: 10.272
+    estimatedShare: 0.099
     ratios:
-      oligos: 10.926
+      oligos: 10.272
       fructose: 2.375
       polyols: 0.148
       lactose: 0
     perServing:
-      fructan_g: 2.053
-      gos_g: 0.132
+      fructan_g: 1.928
+      gos_g: 0.127
       excessFructose_g: 0.356
       lactose_g: 0
       sorbitol_g: 0.03
       mannitol_g: 0
-      total_g: 2.571
+      total_g: 2.44
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

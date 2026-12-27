@@ -80,7 +80,7 @@ ingredients:
     unit: g
     item: broth or water
     grams: 180
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 3 g thyme
@@ -119,23 +119,23 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 981
-    energyKj: 4106
+    energyKcal: 980
+    energyKj: 4101
     protein_g: 56.5
-    fat_g: 51.6
-    satFat_g: 9.1
-    carbs_g: 76.5
-    fiber_g: 7.7
-    sugar_g: 7.3
-    sodium_mg: 487
-    availableCarb_g: 68.8
+    fat_g: 51.8
+    satFat_g: 9.2
+    carbs_g: 76
+    fiber_g: 7.9
+    sugar_g: 6.9
+    sodium_mg: 608
+    availableCarb_g: 68.1
   glycemic:
-    gi: 64
+    gi: 65
     gl: 43
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: A
     points: 0
@@ -150,13 +150,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.5
-    nr: 41.3
-    lim: 6.9
+    nrf: 33.7
+    nr: 41.1
+    lim: 7.5
     penalties:
-      satFat: 4.6
+      satFat: 4.7
       freeSugar: 0.1
-      sodium: 2.2
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "salmon fillets"
@@ -169,54 +169,53 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 222
-    niacin: 221
+    niacin: 220
     manganese: 126
     selenium: 124
-    vitB6: 108
+    vitB6: 107
     vitD: 97
     vitE: 95
-    thiamin: 85
-    pantothenicAcid: 76
+    thiamin: 83
+    pantothenicAcid: 75
     phosphorus: 73
-    copper: 68
+    copper: 67
     magnesium: 48
-    riboflavin: 43
     vitC: 42
+    riboflavin: 41
     choline: 39
     zinc: 35
     folate: 30
-    potassium: 29
+    potassium: 28
     vitK: 27
-    vitA: 23
+    vitA: 22
     iron: 21
   processing:
-    minimallyProcessedPct: 83.5
-    ultraProcessedPct: 16.1
+    minimallyProcessedPct: 83.6
+    ultraProcessedPct: 15.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
-      - "broth or water"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.324
-    estimatedShare: 0.112
+    load: 6.987
+    estimatedShare: 0.074
     ratios:
-      oligos: 7.324
+      oligos: 6.987
       fructose: 1.484
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.016
-      gos_g: 0.654
+      fructan_g: 0.951
+      gos_g: 0.652
       excessFructose_g: 0.223
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.893
+      total_g: 1.826
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

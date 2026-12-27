@@ -57,9 +57,9 @@ ingredients:
     quantity: 1.5
     unit: l
     item: vegetable stock
-    grams: 1401.2
+    grams: 1500
     milliliters: 1500
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -123,26 +123,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1810
+    energyKcal: 429
+    energyKj: 1794
     protein_g: 10.8
-    fat_g: 21.9
-    satFat_g: 3.5
-    carbs_g: 54.1
-    fiber_g: 7.6
-    sugar_g: 10.7
-    sodium_mg: 1316
-    availableCarb_g: 41
+    fat_g: 22.4
+    satFat_g: 4.1
+    carbs_g: 52.4
+    fiber_g: 8.4
+    sugar_g: 9.6
+    sodium_mg: 1893
+    availableCarb_g: 38.5
   glycemic:
-    gi: 46
+    gi: 49
     gl: 21
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 49
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -152,16 +152,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 35.5
-    nr: 53.8
-    lim: 18.3
+    nrf: 27.4
+    nr: 52.5
+    lim: 25.1
     penalties:
-      satFat: 4
+      satFat: 4.8
       freeSugar: 1.1
-      sodium: 13.2
-    coverage: 1
+      sodium: 19.2
+    coverage: 0.97
     energySources:
       - name: "celeriac"
         pct: 22
@@ -172,33 +172,31 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 98
-    vitB6: 52
-    copper: 49
-    vitC: 44
+    vitK: 96
+    vitB6: 50
+    copper: 45
+    vitC: 42
     vitE: 40
-    phosphorus: 36
-    manganese: 35
-    pantothenicAcid: 33
-    niacin: 32
-    potassium: 32
-    thiamin: 25
-    riboflavin: 23
-    magnesium: 23
-    iron: 20
-    choline: 18
-    zinc: 16
+    phosphorus: 35
+    manganese: 33
+    niacin: 30
+    potassium: 30
+    pantothenicAcid: 29
+    magnesium: 22
+    thiamin: 19
+    iron: 19
+    riboflavin: 18
+    choline: 17
+    zinc: 15
     folate: 14
     selenium: 13
-    vitA: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 73.5
-    ultraProcessedPct: 26.5
+    minimallyProcessedPct: 74.2
+    ultraProcessedPct: 22.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
@@ -208,18 +206,18 @@ nutrition:
     load: 27.5
     estimatedShare: 0.052
     ratios:
-      oligos: 8.856
+      oligos: 7.648
       fructose: 4.027
       polyols: 27.5
       lactose: 0.006
     perServing:
-      fructan_g: 1.427
-      gos_g: 0.462
+      fructan_g: 1.194
+      gos_g: 0.453
       excessFructose_g: 0.604
       lactose_g: 0.006
       sorbitol_g: 0.302
       mannitol_g: 5.5
-      total_g: 8.301
+      total_g: 8.06
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

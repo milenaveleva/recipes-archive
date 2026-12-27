@@ -48,9 +48,9 @@ ingredients:
     quantity: 800
     unit: ml
     item: vegetable broth
-    grams: 747.3
+    grams: 800
     milliliters: 800
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 150 g plant-based sour cream
@@ -134,23 +134,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1566
-    protein_g: 13.6
-    fat_g: 15.6
-    satFat_g: 2.1
-    carbs_g: 51.3
-    fiber_g: 10.5
-    sugar_g: 11.9
-    sodium_mg: 843
-    availableCarb_g: 38.4
+    energyKcal: 372
+    energyKj: 1558
+    protein_g: 13.5
+    fat_g: 15.9
+    satFat_g: 2.5
+    carbs_g: 50.3
+    fiber_g: 10.9
+    sugar_g: 11.3
+    sodium_mg: 1151
+    availableCarb_g: 37.1
   glycemic:
-    gi: 55
+    gi: 57
     gl: 21
-    giBand: low
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 59
   nutriScore:
     grade: B
     points: 1
@@ -165,14 +165,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.5
-    nr: 68.3
-    lim: 13.8
+    nrf: 49.6
+    nr: 67.6
+    lim: 18
     penalties:
-      satFat: 2.8
+      satFat: 3.3
       freeSugar: 1.2
-      sodium: 9.8
-    coverage: 1
+      sodium: 13.4
+    coverage: 0.98
     energySources:
       - name: "stale whole-wheat bread"
         pct: 32
@@ -183,32 +183,31 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 112
-    manganese: 82
-    vitA: 50
+    vitK: 111
+    manganese: 81
+    vitA: 48
     vitE: 46
-    niacin: 44
-    copper: 40
-    thiamin: 37
+    niacin: 42
+    copper: 38
+    thiamin: 34
     selenium: 29
-    vitC: 28
+    vitC: 27
     magnesium: 23
-    riboflavin: 21
-    vitB6: 20
     iron: 20
     phosphorus: 20
+    vitB6: 19
     folate: 19
-    zinc: 19
-    pantothenicAcid: 14
-    potassium: 13
+    riboflavin: 18
+    zinc: 18
+    pantothenicAcid: 12
+    potassium: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 61.1
-    ultraProcessedPct: 38.9
+    minimallyProcessedPct: 61.4
+    ultraProcessedPct: 36.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based sour cream"
       - "stale whole-wheat bread"
     method: NOVA (energy-weighted)
@@ -219,18 +218,18 @@ nutrition:
     load: 11.903
     estimatedShare: 0
     ratios:
-      oligos: 11.689
+      oligos: 11.045
       fructose: 4.84
       polyols: 11.903
       lactose: 0.073
     perServing:
-      fructan_g: 2.179
-      gos_g: 0.3
+      fructan_g: 2.055
+      gos_g: 0.295
       excessFructose_g: 0.726
       lactose_g: 0.073
       sorbitol_g: 0.257
       mannitol_g: 2.381
-      total_g: 5.914
+      total_g: 5.785
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -111,9 +111,9 @@ ingredients:
     quantity: 480
     unit: ml
     item: vegetable broth
-    grams: 448.4
+    grams: 480
     milliliters: 480
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -139,26 +139,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 727
-    protein_g: 5.1
-    fat_g: 7.7
-    satFat_g: 5.1
-    carbs_g: 22.5
-    fiber_g: 2.8
-    sugar_g: 9.3
-    sodium_mg: 341
-    availableCarb_g: 19.8
+    energyKcal: 173
+    energyKj: 722
+    protein_g: 5
+    fat_g: 7.8
+    satFat_g: 5.3
+    carbs_g: 22
+    fiber_g: 3
+    sugar_g: 8.9
+    sodium_mg: 526
+    availableCarb_g: 19
   glycemic:
-    gi: 51
+    gi: 53
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 82
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -170,14 +170,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 109.5
-    nr: 133
-    lim: 23.5
+    nrf: 103.6
+    nr: 132.5
+    lim: 29
     penalties:
-      satFat: 14.7
+      satFat: 15.4
       freeSugar: 0.3
-      sodium: 8.5
-    coverage: 1
+      sodium: 13.2
+    coverage: 0.97
     energySources:
       - name: "pumpkin"
         pct: 39
@@ -188,50 +188,49 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 105
-    copper: 50
+    vitA: 103
+    copper: 49
     manganese: 35
-    vitC: 23
-    riboflavin: 22
+    vitC: 22
+    riboflavin: 21
     iron: 21
-    potassium: 21
+    potassium: 20
     vitE: 19
     niacin: 17
     magnesium: 17
-    pantothenicAcid: 16
-    phosphorus: 16
-    vitB6: 15
-    thiamin: 14
+    pantothenicAcid: 15
+    phosphorus: 15
+    vitB6: 14
+    thiamin: 12
     zinc: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 67
-    ultraProcessedPct: 33
+    minimallyProcessedPct: 67.5
+    ultraProcessedPct: 29.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.214
-    estimatedShare: 0.207
+    load: 11.828
+    estimatedShare: 0.181
     ratios:
-      oligos: 12.214
+      oligos: 11.828
       fructose: 3.218
       polyols: 8.953
       lactose: 0
     perServing:
-      fructan_g: 2.305
-      gos_g: 0.174
+      fructan_g: 2.231
+      gos_g: 0.172
       excessFructose_g: 0.483
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 1.791
-      total_g: 4.756
+      total_g: 4.679
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

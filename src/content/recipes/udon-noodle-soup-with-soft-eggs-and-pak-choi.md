@@ -23,7 +23,7 @@ ingredients:
     item: vegetable stock
     grams: 500
     milliliters: 500
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -130,23 +130,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 580
-    energyKj: 2426
-    protein_g: 25.4
-    fat_g: 8.8
-    satFat_g: 2.2
-    carbs_g: 94.8
-    fiber_g: 10.1
-    sugar_g: 22.1
-    sodium_mg: 2896
-    availableCarb_g: 84.7
+    energyKcal: 576
+    energyKj: 2411
+    protein_g: 25.3
+    fat_g: 9.2
+    satFat_g: 2.6
+    carbs_g: 93.5
+    fiber_g: 10.6
+    sugar_g: 21.2
+    sodium_mg: 3232
+    availableCarb_g: 82.9
   glycemic:
-    gi: 64
+    gi: 65
     gl: 53
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 61
   nutriScore:
     grade: C
     points: 4
@@ -160,17 +160,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.2
-    nr: 44.5
-    lim: 29.3
+    nrf: 11.4
+    nr: 43.8
+    lim: 32.4
     penalties:
-      satFat: 1.9
+      satFat: 2.3
       freeSugar: 5.7
-      sodium: 21.7
-    coverage: 1
+      sodium: 24.4
+    coverage: 0.98
     energySources:
       - name: "whole-wheat udon noodles"
-        pct: 47
+        pct: 48
       - name: "mirin"
         pct: 25
       - name: "eggs"
@@ -179,52 +179,50 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 143
-    manganese: 143
-    niacin: 63
-    copper: 61
-    riboflavin: 53
-    vitB6: 46
-    vitA: 42
-    magnesium: 39
+    manganese: 142
+    niacin: 61
+    copper: 58
+    riboflavin: 49
+    vitB6: 45
     phosphorus: 39
-    zinc: 37
-    thiamin: 36
+    vitA: 38
+    magnesium: 38
     folate: 36
-    pantothenicAcid: 33
+    zinc: 36
+    thiamin: 32
     vitB12: 32
-    iron: 28
-    vitC: 27
+    pantothenicAcid: 30
+    iron: 27
+    vitC: 26
     choline: 25
-    vitK: 15
-    potassium: 15
+    vitK: 14
+    potassium: 14
     calcium: 11
   processing:
-    minimallyProcessedPct: 65.1
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 65.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.485
-    estimatedShare: 0.537
+    load: 3.55
+    estimatedShare: 0.434
     ratios:
-      oligos: 4.485
+      oligos: 3.55
       fructose: 0.387
       polyols: 0.46
       lactose: 0
     perServing:
-      fructan_g: 0.916
-      gos_g: 0.108
+      fructan_g: 0.736
+      gos_g: 0.101
       excessFructose_g: 0.058
       lactose_g: 0
       sorbitol_g: 0.092
       mannitol_g: 0
-      total_g: 1.174
+      total_g: 0.987
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

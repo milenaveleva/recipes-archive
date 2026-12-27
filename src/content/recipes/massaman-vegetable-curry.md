@@ -72,7 +72,7 @@ ingredients:
     item: vegetable broth
     grams: 240
     milliliters: 240
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
@@ -332,25 +332,25 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 598
-    energyKj: 2504
+    energyKj: 2500
     protein_g: 14.2
-    fat_g: 17.5
-    satFat_g: 8.5
-    carbs_g: 101.2
-    fiber_g: 9.4
-    sugar_g: 19.2
-    sodium_mg: 456
-    availableCarb_g: 90.8
+    fat_g: 17.6
+    satFat_g: 8.6
+    carbs_g: 100.8
+    fiber_g: 9.5
+    sugar_g: 19
+    sodium_mg: 536
+    availableCarb_g: 90.3
   glycemic:
     gi: 58
     gl: 50
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 82
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 0.99
@@ -362,13 +362,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.7
-    nr: 52.5
-    lim: 12.8
+    nrf: 38.8
+    nr: 52.3
+    lim: 13.5
     penalties:
-      satFat: 7.1
+      satFat: 7.2
       freeSugar: 2.4
-      sodium: 3.3
+      sodium: 3.9
     coverage: 0.98
     energySources:
       - name: "brown rice"
@@ -382,52 +382,51 @@ nutrition:
   micronutrients:
     manganese: 176
     vitC: 92
-    copper: 74
+    copper: 73
     niacin: 67
     vitB6: 58
-    thiamin: 45
-    magnesium: 45
-    pantothenicAcid: 37
+    thiamin: 44
+    magnesium: 44
+    pantothenicAcid: 36
     iron: 35
     phosphorus: 35
-    zinc: 31
     selenium: 31
-    vitA: 29
-    vitK: 26
-    potassium: 25
+    zinc: 30
+    vitA: 28
+    vitK: 25
     folate: 24
-    riboflavin: 21
+    potassium: 24
+    riboflavin: 20
     vitE: 17
     choline: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 84.5
-    ultraProcessedPct: 13.2
+    minimallyProcessedPct: 84.7
+    ultraProcessedPct: 12.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.097
-    estimatedShare: 0.046
+    load: 28.873
+    estimatedShare: 0.039
     ratios:
-      oligos: 29.097
+      oligos: 28.873
       fructose: 3.935
       polyols: 7.043
       lactose: 0
     perServing:
-      fructan_g: 5.677
-      gos_g: 0.219
+      fructan_g: 5.634
+      gos_g: 0.217
       excessFructose_g: 0.59
       lactose_g: 0
       sorbitol_g: 0.019
       mannitol_g: 1.409
-      total_g: 7.913
+      total_g: 7.868
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

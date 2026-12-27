@@ -81,9 +81,9 @@ ingredients:
     quantity: 960
     unit: ml
     item: low-sodium vegetable stock
-    grams: 973.9
+    grams: 960
     milliliters: 960
-    fdcId: 9000130
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -149,26 +149,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 550
-    energyKj: 2300
-    protein_g: 9.1
-    fat_g: 36.5
-    satFat_g: 9.2
-    carbs_g: 51
-    fiber_g: 9.3
-    sugar_g: 19.5
-    sodium_mg: 664
-    availableCarb_g: 41.2
+    energyKcal: 551
+    energyKj: 2306
+    protein_g: 9.6
+    fat_g: 37
+    satFat_g: 9.7
+    carbs_g: 50
+    fiber_g: 9.8
+    sugar_g: 18
+    sodium_mg: 1565
+    availableCarb_g: 39.7
   glycemic:
-    gi: 47
+    gi: 49
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 88
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -180,21 +180,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.1
-    nr: 74.4
-    lim: 14.3
+    nrf: 53.2
+    nr: 74.5
+    lim: 21.3
     penalties:
-      satFat: 8.4
-      freeSugar: 0.7
-      sodium: 5.2
-    coverage: 1
+      satFat: 8.8
+      freeSugar: 0.2
+      sodium: 12.3
+    coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
         pct: 22
       - name: "toasted sesame oil"
         pct: 22
       - name: "butternut squash"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -204,12 +204,12 @@ nutrition:
     vitC: 52
     vitE: 47
     copper: 44
-    magnesium: 39
-    niacin: 38
+    niacin: 39
+    magnesium: 38
     vitB6: 31
     pantothenicAcid: 28
     folate: 28
-    potassium: 28
+    potassium: 27
     iron: 22
     phosphorus: 22
     vitK: 17
@@ -217,12 +217,11 @@ nutrition:
     zinc: 16
     calcium: 11
   processing:
-    minimallyProcessedPct: 87.7
-    ultraProcessedPct: 10.8
-    band: moderately-processed
+    minimallyProcessedPct: 87.5
+    ultraProcessedPct: 9.3
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "low-sodium vegetable stock"
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
@@ -232,18 +231,18 @@ nutrition:
     load: 34.098
     estimatedShare: 0.007
     ratios:
-      oligos: 11.746
+      oligos: 10.024
       fructose: 32.498
       polyols: 16.351
       lactose: 0
     perServing:
-      fructan_g: 2.182
-      gos_g: 0.237
+      fructan_g: 1.887
+      gos_g: 0.188
       excessFructose_g: 4.875
       lactose_g: 0
       sorbitol_g: 0.32
       mannitol_g: 3.27
-      total_g: 10.885
+      total_g: 10.54
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

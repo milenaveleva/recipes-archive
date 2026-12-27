@@ -62,9 +62,9 @@ ingredients:
     unit: ml
     item: vegetable broth
     note: with a squeeze of lemon juice
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -73,9 +73,9 @@ ingredients:
     quantity: 1000
     unit: ml
     item: vegetable broth
-    grams: 934.1
+    grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -142,26 +142,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 406
-    energyKj: 1699
-    protein_g: 13
-    fat_g: 13.2
-    satFat_g: 1.8
-    carbs_g: 63.3
-    fiber_g: 8.7
-    sugar_g: 5.5
-    sodium_mg: 1030
-    availableCarb_g: 54.3
+    energyKcal: 403
+    energyKj: 1687
+    protein_g: 12.9
+    fat_g: 13.6
+    satFat_g: 2.3
+    carbs_g: 62
+    fiber_g: 9.3
+    sugar_g: 4.6
+    sodium_mg: 1453
+    availableCarb_g: 52.5
   glycemic:
-    gi: 67
+    gi: 69
     gl: 35
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 86
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -171,71 +171,69 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 32.8
-    nr: 46.3
-    lim: 13.6
+    nrf: 26.4
+    nr: 45.2
+    lim: 18.8
     penalties:
-      satFat: 2.3
+      satFat: 2.9
       freeSugar: 0.3
-      sodium: 11
-    coverage: 1
+      sodium: 15.7
+    coverage: 0.97
     energySources:
       - name: "whole-wheat baguette"
         pct: 36
       - name: "extra virgin olive oil"
         pct: 26
       - name: "potatoes"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 95
-    niacin: 75
-    copper: 66
-    thiamin: 51
-    riboflavin: 51
+    vitK: 93
+    niacin: 73
+    copper: 63
+    thiamin: 47
+    riboflavin: 47
     selenium: 44
-    pantothenicAcid: 40
-    vitB6: 38
     folate: 38
-    vitC: 31
-    phosphorus: 27
-    potassium: 26
-    iron: 22
+    vitB6: 37
+    pantothenicAcid: 36
+    vitC: 29
+    phosphorus: 26
+    potassium: 25
+    iron: 21
     magnesium: 21
-    zinc: 21
-    manganese: 20
+    zinc: 20
     vitE: 19
+    manganese: 18
     choline: 15
   processing:
-    minimallyProcessedPct: 61.1
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 61.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.31
-    estimatedShare: 0.121
+    load: 15.425
+    estimatedShare: 0.072
     ratios:
-      oligos: 16.31
+      oligos: 15.425
       fructose: 0.49
       polyols: 1.25
       lactose: 0
     perServing:
-      fructan_g: 3.163
-      gos_g: 0.191
+      fructan_g: 2.992
+      gos_g: 0.185
       excessFructose_g: 0.074
       lactose_g: 0
       sorbitol_g: 0.052
       mannitol_g: 0.25
-      total_g: 3.729
+      total_g: 3.552
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

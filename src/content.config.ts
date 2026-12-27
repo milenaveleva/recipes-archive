@@ -130,6 +130,12 @@ const ingredient = z.object({
    * water-soluble fructans stay in the dish, so the FODMAP estimate counts it.
    */
   infused: z.literal(true).optional(),
+  /**
+   * The line stands for what the recipe itself makes (a strained stock, scored as the broth it
+   * is), in place of the lines strained out of it, which are `excludeFromNutrition`. It is scored
+   * and shown like any line but never bought: the kifli basket skips it.
+   */
+  yieldLine: z.literal(true).optional(),
 });
 
 const perServing = z

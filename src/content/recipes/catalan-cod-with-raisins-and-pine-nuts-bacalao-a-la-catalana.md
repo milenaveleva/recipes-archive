@@ -83,7 +83,7 @@ ingredients:
     item: vegetable broth
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp lemon juice
@@ -141,22 +141,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 385
-    energyKj: 1611
+    energyKj: 1610
     protein_g: 29.7
-    fat_g: 19.7
+    fat_g: 19.8
     satFat_g: 2.5
-    carbs_g: 24.3
-    fiber_g: 4
-    sugar_g: 13.9
-    sodium_mg: 364
-    availableCarb_g: 19.9
+    carbs_g: 24.1
+    fiber_g: 4.1
+    sugar_g: 13.8
+    sodium_mg: 397
+    availableCarb_g: 19.8
   glycemic:
-    gi: 45
+    gi: 46
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -1
@@ -171,13 +171,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.5
-    nr: 63.9
-    lim: 7.4
+    nrf: 56
+    nr: 63.8
+    lim: 7.9
     penalties:
       satFat: 3.3
       freeSugar: 0.1
-      sodium: 4.1
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -192,7 +192,7 @@ nutrition:
     vitC: 58
     vitK: 51
     manganese: 49
-    niacin: 45
+    niacin: 44
     copper: 40
     vitE: 38
     potassium: 24
@@ -205,32 +205,30 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 90.7
-    ultraProcessedPct: 0.3
+    minimallyProcessedPct: 90.8
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.378
-    estimatedShare: 0.061
+    load: 7.285
+    estimatedShare: 0.049
     ratios:
-      oligos: 7.378
+      oligos: 7.285
       fructose: 6.028
       polyols: 0.053
       lactose: 0
     perServing:
-      fructan_g: 1.418
+      fructan_g: 1.4
       gos_g: 0.09
       excessFructose_g: 0.904
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0
-      total_g: 2.423
+      total_g: 2.405
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

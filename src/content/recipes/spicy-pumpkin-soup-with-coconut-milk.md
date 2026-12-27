@@ -57,7 +57,7 @@ ingredients:
     item: vegetable stock
     grams: 600
     milliliters: 600
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -71,23 +71,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 239
-    energyKj: 1001
-    protein_g: 3.7
-    fat_g: 16.3
-    satFat_g: 8.9
-    carbs_g: 20.3
-    fiber_g: 1.7
-    sugar_g: 8.6
-    sodium_mg: 863
-    availableCarb_g: 18.6
+    energyKcal: 237
+    energyKj: 992
+    protein_g: 3.6
+    fat_g: 16.5
+    satFat_g: 9.1
+    carbs_g: 19.6
+    fiber_g: 2
+    sugar_g: 8.1
+    sodium_mg: 1065
+    availableCarb_g: 17.5
   glycemic:
-    gi: 47
+    gi: 50
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 71
   nutriScore:
     grade: B
     points: 2
@@ -99,68 +99,65 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 48.8
-    nr: 83.3
-    lim: 34.6
+    nrf: 43.5
+    nr: 82.6
+    lim: 39.1
     penalties:
-      satFat: 18.5
+      satFat: 19.2
       freeSugar: 0.3
-      sodium: 15.7
-    coverage: 1
+      sodium: 19.5
+    coverage: 0.98
     energySources:
       - name: "reduced-fat coconut milk"
         pct: 36
       - name: "olive oil"
-        pct: 25
+        pct: 26
       - name: "pumpkin, trimmed weight"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 90
-    copper: 41
-    manganese: 27
+    vitA: 88
+    copper: 39
+    manganese: 26
     vitE: 23
     vitC: 20
     iron: 19
-    riboflavin: 18
     potassium: 17
-    niacin: 14
-    pantothenicAcid: 14
-    magnesium: 12
-    thiamin: 11
+    riboflavin: 16
+    niacin: 13
+    pantothenicAcid: 12
+    magnesium: 11
     phosphorus: 11
-    vitB6: 10
   processing:
-    minimallyProcessedPct: 54.1
-    ultraProcessedPct: 39.1
+    minimallyProcessedPct: 54.6
+    ultraProcessedPct: 36.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "reduced-fat coconut milk"
-      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.074
-    estimatedShare: 0.472
+    load: 8.513
+    estimatedShare: 0.437
     ratios:
-      oligos: 9.074
+      oligos: 8.513
       fructose: 2.583
       polyols: 7.709
       lactose: 0
     perServing:
-      fructan_g: 1.727
-      gos_g: 0.115
+      fructan_g: 1.619
+      gos_g: 0.111
       excessFructose_g: 0.387
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 1.542
-      total_g: 3.772
+      total_g: 3.66
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

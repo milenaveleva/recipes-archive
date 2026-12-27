@@ -28,8 +28,8 @@ ingredients:
   - raw: 1 vegetable bouillon cube
     quantity: 1
     item: vegetable bouillon cube
-    grams: 10
-    fdcId: 171583
+    grams: 11
+    fdcId: 9000187
     matchConfidence: high
     cooking: boiled
   - raw: 240 ml water
@@ -132,16 +132,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 212
-    energyKj: 885
-    protein_g: 20.8
-    fat_g: 12.3
-    satFat_g: 1.8
-    carbs_g: 6.1
-    fiber_g: 3.4
-    sugar_g: 1.7
-    sodium_mg: 63
-    availableCarb_g: 2.6
+    energyKcal: 216
+    energyKj: 906
+    protein_g: 21.1
+    fat_g: 12.6
+    satFat_g: 2.1
+    carbs_g: 6.6
+    fiber_g: 3.7
+    sugar_g: 1.9
+    sodium_mg: 606
+    availableCarb_g: 2.8
   glycemic:
     gi: 34
     gl: 1
@@ -150,38 +150,38 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: -2
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
     score: 7
     band: moderate
-    nrf: 71
-    nr: 76.6
-    lim: 5.7
+    nrf: 58.3
+    nr: 75.5
+    lim: 17.2
     penalties:
-      satFat: 4.3
-      freeSugar: 0.1
-      sodium: 1.3
-    coverage: 1
+      satFat: 4.8
+      freeSugar: 0.3
+      sodium: 12.2
+    coverage: 0.98
     energySources:
       - name: "extra-firm tofu"
-        pct: 83
+        pct: 81
       - name: "olive oil"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 61
     calcium: 60
-    copper: 51
+    copper: 50
     selenium: 37
     thiamin: 35
     niacin: 27
@@ -192,32 +192,30 @@ nutrition:
     folate: 12
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 15.8
-    ultraProcessedPct: 0.1
+    minimallyProcessedPct: 15.5
+    ultraProcessedPct: 0
     band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable bouillon cube"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.573
-    estimatedShare: 0.248
+    load: 4.084
+    estimatedShare: 0.334
     ratios:
-      oligos: 3.573
+      oligos: 4.084
       fructose: 0.092
       polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 0.585
-      gos_g: 0.211
+      fructan_g: 0.681
+      gos_g: 0.217
       excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.81
+      total_g: 0.912
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

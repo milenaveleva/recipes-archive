@@ -60,9 +60,9 @@ ingredients:
     quantity: 1000
     unit: ml
     item: vegetable broth
-    grams: 934.1
+    grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -147,26 +147,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 290
-    energyKj: 1215
+    energyKcal: 288
+    energyKj: 1204
     protein_g: 7.2
-    fat_g: 9.9
-    satFat_g: 1.5
-    carbs_g: 46.8
-    fiber_g: 6.7
-    sugar_g: 9.7
-    sodium_mg: 982
-    availableCarb_g: 39.2
+    fat_g: 10.2
+    satFat_g: 1.9
+    carbs_g: 45.7
+    fiber_g: 7.3
+    sugar_g: 9
+    sodium_mg: 1367
+    availableCarb_g: 37.6
   glycemic:
-    gi: 47
+    gi: 49
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 85
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -178,14 +178,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.4
-    nr: 79.8
-    lim: 18.4
+    nrf: 53.6
+    nr: 78.7
+    lim: 25.1
     penalties:
-      satFat: 2.6
+      satFat: 3.4
       freeSugar: 1.1
-      sodium: 14.7
-    coverage: 1
+      sodium: 20.7
+    coverage: 0.97
     energySources:
       - name: "long-grain brown rice"
         pct: 31
@@ -196,52 +196,51 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 97
-    manganese: 55
-    vitA: 49
-    copper: 44
+    vitK: 96
+    manganese: 54
+    vitA: 46
+    copper: 42
     vitE: 37
-    niacin: 36
-    vitB6: 34
-    potassium: 32
-    vitC: 30
-    thiamin: 29
+    niacin: 34
+    vitB6: 33
+    potassium: 31
+    vitC: 29
+    thiamin: 25
     magnesium: 23
-    pantothenicAcid: 21
+    pantothenicAcid: 18
     phosphorus: 18
-    riboflavin: 17
-    iron: 15
-    zinc: 13
+    riboflavin: 14
+    iron: 14
+    zinc: 12
     folate: 11
     selenium: 11
   processing:
-    minimallyProcessedPct: 72.9
-    ultraProcessedPct: 7.9
+    minimallyProcessedPct: 73.5
+    ultraProcessedPct: 3.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.718
-    estimatedShare: 0.21
+    load: 7.913
+    estimatedShare: 0.131
     ratios:
-      oligos: 8.718
+      oligos: 7.913
       fructose: 1.2
       polyols: 6.199
       lactose: 0.045
     perServing:
-      fructan_g: 1.606
-      gos_g: 0.163
+      fructan_g: 1.451
+      gos_g: 0.157
       excessFructose_g: 0.18
       lactose_g: 0.045
       sorbitol_g: 0.098
       mannitol_g: 1.24
-      total_g: 3.332
+      total_g: 3.171
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

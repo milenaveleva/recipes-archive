@@ -67,9 +67,9 @@ ingredients:
     quantity: 850
     unit: ml
     item: vegetable broth
-    grams: 794
+    grams: 850
     milliliters: 850
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -124,26 +124,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 309
-    energyKj: 1293
-    protein_g: 12.5
-    fat_g: 19.4
-    satFat_g: 6.2
-    carbs_g: 23
-    fiber_g: 3.7
-    sugar_g: 6.5
-    sodium_mg: 636
-    availableCarb_g: 19
+    energyKcal: 307
+    energyKj: 1287
+    protein_g: 12.4
+    fat_g: 19.6
+    satFat_g: 6.4
+    carbs_g: 22.4
+    fiber_g: 4
+    sugar_g: 6.1
+    sodium_mg: 855
+    availableCarb_g: 18
   glycemic:
-    gi: 54
+    gi: 57
     gl: 10
-    giBand: low
+    giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 70
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -155,14 +155,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.5
-    nr: 72.6
-    lim: 19.2
+    nrf: 49.3
+    nr: 72
+    lim: 22.7
     penalties:
-      satFat: 10
+      satFat: 10.5
       freeSugar: 0.2
-      sodium: 9
-    coverage: 1
+      sodium: 12.1
+    coverage: 0.98
     energySources:
       - name: "cheddar cheese"
         pct: 33
@@ -174,31 +174,30 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 143
-    vitC: 75
+    vitC: 74
     manganese: 38
     vitE: 30
-    vitA: 25
-    copper: 23
-    riboflavin: 21
-    niacin: 21
+    vitA: 23
     folate: 21
     phosphorus: 21
     selenium: 21
-    calcium: 20
-    zinc: 18
-    vitB6: 16
-    thiamin: 15
-    pantothenicAcid: 15
+    copper: 21
+    niacin: 20
+    riboflavin: 19
+    calcium: 19
+    zinc: 17
+    vitB6: 15
     magnesium: 15
-    potassium: 12
+    pantothenicAcid: 14
+    thiamin: 12
+    potassium: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 32
-    ultraProcessedPct: 55.7
+    minimallyProcessedPct: 32.2
+    ultraProcessedPct: 53.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "cheddar cheese"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
@@ -206,21 +205,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.266
-    estimatedShare: 0.218
+    load: 6.81
+    estimatedShare: 0.17
     ratios:
-      oligos: 7.266
+      oligos: 6.81
       fructose: 1.131
       polyols: 1.537
       lactose: 0.205
     perServing:
-      fructan_g: 1.145
-      gos_g: 0.445
+      fructan_g: 1.057
+      gos_g: 0.442
       excessFructose_g: 0.17
       lactose_g: 0.205
       sorbitol_g: 0.308
       mannitol_g: 0
-      total_g: 2.273
+      total_g: 2.182
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

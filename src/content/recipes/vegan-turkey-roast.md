@@ -32,9 +32,9 @@ ingredients:
     quantity: 240
     unit: ml
     item: vegetable broth
-    grams: 224.2
+    grams: 240
     milliliters: 240
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: steamed
   - raw: 2 tbsp nutritional yeast
@@ -168,25 +168,25 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 269
-    energyKj: 1126
+    energyKj: 1124
     protein_g: 27.4
     fat_g: 6
-    satFat_g: 0.9
-    carbs_g: 27.9
-    fiber_g: 3
-    sugar_g: 9.7
-    sodium_mg: 424
-    availableCarb_g: 24.9
+    satFat_g: 1
+    carbs_g: 27.7
+    fiber_g: 3.1
+    sugar_g: 9.5
+    sodium_mg: 498
+    availableCarb_g: 24.6
   glycemic:
-    gi: 47
+    gi: 48
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 58
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -198,14 +198,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.7
-    nr: 39.8
-    lim: 14.1
+    nrf: 24
+    nr: 39.5
+    lim: 15.5
     penalties:
-      satFat: 1.6
+      satFat: 1.8
       freeSugar: 5.6
-      sodium: 6.9
-    coverage: 1
+      sodium: 8.1
+    coverage: 0.99
     energySources:
       - name: "vital wheat gluten"
         pct: 42
@@ -216,21 +216,20 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 36
+    manganese: 35
     niacin: 32
     selenium: 24
-    thiamin: 21
+    thiamin: 20
     copper: 17
     iron: 15
     folate: 14
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 47.8
-    ultraProcessedPct: 43.4
+    minimallyProcessedPct: 47.9
+    ultraProcessedPct: 42.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "vital wheat gluten"
       - "sriracha"
     method: NOVA (energy-weighted)
@@ -238,21 +237,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.262
-    estimatedShare: 0.11
+    load: 3.108
+    estimatedShare: 0.078
     ratios:
-      oligos: 3.262
+      oligos: 3.108
       fructose: 2.457
       polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 0.661
-      gos_g: 0.219
+      fructan_g: 0.631
+      gos_g: 0.218
       excessFructose_g: 0.369
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 1.25
+      total_g: 1.219
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

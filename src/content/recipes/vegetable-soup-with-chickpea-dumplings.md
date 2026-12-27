@@ -55,7 +55,7 @@ ingredients:
     item: vegetable broth
     grams: 1900
     milliliters: 1900
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
@@ -172,100 +172,98 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1253
-    protein_g: 15.4
-    fat_g: 4.3
-    satFat_g: 0.7
-    carbs_g: 55.2
-    fiber_g: 10.3
-    sugar_g: 17.7
-    sodium_mg: 2986
-    availableCarb_g: 44.4
+    energyKcal: 286
+    energyKj: 1198
+    protein_g: 15.1
+    fat_g: 5.6
+    satFat_g: 2.3
+    carbs_g: 50.3
+    fiber_g: 12.3
+    sugar_g: 14.4
+    sodium_mg: 4264
+    availableCarb_g: 37.5
   glycemic:
-    gi: 42
+    gi: 49
     gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 78
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 46.5
-    nr: 92.4
-    lim: 45.9
+    nrf: 18.9
+    nr: 89
+    lim: 70.2
     penalties:
-      satFat: 1.2
+      satFat: 4
       freeSugar: 1.4
-      sodium: 43.3
-    coverage: 1
+      sodium: 64.8
+    coverage: 0.87
     energySources:
       - name: "chickpea flour"
-        pct: 55
+        pct: 58
       - name: "vegetable broth"
-        pct: 17
+        pct: 13
       - name: "onion"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 189
-    vitA: 75
-    copper: 72
+    vitK: 183
     folate: 64
-    manganese: 57
-    thiamin: 44
-    niacin: 35
-    vitB6: 35
-    vitC: 30
-    magnesium: 29
-    riboflavin: 27
-    iron: 27
-    pantothenicAcid: 26
-    phosphorus: 25
-    potassium: 25
-    zinc: 20
-    calcium: 14
+    vitA: 62
+    copper: 62
+    manganese: 53
+    vitB6: 30
+    thiamin: 28
+    niacin: 28
+    vitC: 26
+    magnesium: 26
+    iron: 24
+    phosphorus: 23
+    potassium: 21
+    zinc: 18
+    pantothenicAcid: 15
+    riboflavin: 13
+    calcium: 12
     selenium: 10
   processing:
-    minimallyProcessedPct: 83.2
-    ultraProcessedPct: 16.8
-    band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    minimallyProcessedPct: 87.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.638
-    estimatedShare: 0.236
+    load: 27.085
+    estimatedShare: 0.14
     ratios:
-      oligos: 30.638
+      oligos: 27.085
       fructose: 0.288
       polyols: 5.87
       lactose: 0
     perServing:
-      fructan_g: 5.425
-      gos_g: 0.944
+      fructan_g: 4.742
+      gos_g: 0.916
       excessFructose_g: 0.043
       lactose_g: 0
       sorbitol_g: 0.072
       mannitol_g: 1.174
-      total_g: 7.658
+      total_g: 6.947
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

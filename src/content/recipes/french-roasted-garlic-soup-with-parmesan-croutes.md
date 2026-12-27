@@ -60,7 +60,7 @@ ingredients:
     item: vegetable broth
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -80,9 +80,9 @@ ingredients:
     quantity: 800
     unit: ml
     item: vegetable broth
-    grams: 747.3
+    grams: 800
     milliliters: 800
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -140,26 +140,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1787
+    energyKcal: 425
+    energyKj: 1777
     protein_g: 14.2
-    fat_g: 21.3
-    satFat_g: 4.2
-    carbs_g: 47.1
-    fiber_g: 5
-    sugar_g: 3.6
-    sodium_mg: 1022
-    availableCarb_g: 42.1
+    fat_g: 21.6
+    satFat_g: 4.6
+    carbs_g: 46.1
+    fiber_g: 5.4
+    sugar_g: 2.9
+    sodium_mg: 1364
+    availableCarb_g: 40.6
   glycemic:
-    gi: 66
+    gi: 69
     gl: 22
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -169,69 +169,66 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 5
-    band: moderate
-    nrf: 17.3
-    nr: 32.9
-    lim: 15.6
+    score: 4
+    band: low
+    nrf: 12.3
+    nr: 32
+    lim: 19.7
     penalties:
-      satFat: 4.9
+      satFat: 5.4
       freeSugar: 0.3
-      sodium: 10.4
-    coverage: 1
+      sodium: 14
+    coverage: 0.98
     energySources:
       - name: "whole-wheat baguette"
         pct: 34
       - name: "extra virgin olive oil"
         pct: 25
       - name: "plant-based whipping cream"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 51
-    vitB6: 39
-    thiamin: 38
-    copper: 36
-    manganese: 35
-    niacin: 34
+    vitB6: 38
+    thiamin: 35
+    manganese: 34
     vitE: 33
+    copper: 33
+    niacin: 32
     folate: 24
-    phosphorus: 23
-    riboflavin: 22
+    phosphorus: 22
+    riboflavin: 19
     zinc: 16
     calcium: 15
     magnesium: 14
-    vitK: 10
-    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 39.2
-    ultraProcessedPct: 16.1
+    minimallyProcessedPct: 39.4
+    ultraProcessedPct: 13.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.256
-    estimatedShare: 0.036
+    load: 45.518
+    estimatedShare: 0.02
     ratios:
-      oligos: 46.256
+      oligos: 45.518
       fructose: 0.864
       polyols: 0
       lactose: 0.014
     perServing:
-      fructan_g: 8.913
-      gos_g: 0.501
+      fructan_g: 8.771
+      gos_g: 0.495
       excessFructose_g: 0.13
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 9.557
+      total_g: 9.41
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

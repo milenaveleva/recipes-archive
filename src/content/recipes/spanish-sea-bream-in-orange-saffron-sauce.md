@@ -66,7 +66,7 @@ ingredients:
     item: vegetable broth
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp lemon juice
@@ -121,26 +121,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 580
-    energyKj: 2426
+    energyKcal: 579
+    energyKj: 2424
     protein_g: 40.6
     fat_g: 40.4
-    satFat_g: 6.3
-    carbs_g: 14.3
-    fiber_g: 1.5
-    sugar_g: 8.6
-    sodium_mg: 266
-    availableCarb_g: 12.8
+    satFat_g: 6.4
+    carbs_g: 14.1
+    fiber_g: 1.6
+    sugar_g: 8.4
+    sodium_mg: 334
+    availableCarb_g: 12.4
   glycemic:
-    gi: 44
+    gi: 46
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 75
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -152,17 +152,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36
-    nr: 45.5
-    lim: 9.5
+    nrf: 35.3
+    nr: 45.4
+    lim: 10.1
     penalties:
       satFat: 5.5
       freeSugar: 2.1
-      sodium: 2
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "sea bream fillets"
-        pct: 47
+        pct: 48
       - name: "extra virgin olive oil"
         pct: 41
       - name: "oranges, zest and juice"
@@ -173,48 +173,45 @@ nutrition:
     vitB12: 198
     niacin: 138
     vitK: 116
-    vitC: 62
+    vitC: 61
     vitB6: 56
     vitE: 47
     phosphorus: 43
     potassium: 28
     vitD: 25
-    magnesium: 21
-    thiamin: 20
-    pantothenicAcid: 15
+    magnesium: 20
+    thiamin: 19
     selenium: 15
-    riboflavin: 14
+    pantothenicAcid: 14
+    riboflavin: 13
     folate: 12
-    iron: 11
+    iron: 10
     zinc: 10
-    copper: 10
   processing:
-    minimallyProcessedPct: 99.5
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 99.7
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.556
-    estimatedShare: 0.023
+    load: 17.369
+    estimatedShare: 0.012
     ratios:
-      oligos: 17.556
+      oligos: 17.369
       fructose: 2.963
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.436
-      gos_g: 0.075
+      fructan_g: 3.4
+      gos_g: 0.073
       excessFructose_g: 0.444
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.956
+      total_g: 3.918
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

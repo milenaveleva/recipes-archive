@@ -106,9 +106,9 @@ ingredients:
     quantity: 1
     unit: cup
     item: vegetable broth
-    grams: 221
+    grams: 236.6
     milliliters: 236.588
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -147,26 +147,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 110
-    energyKj: 459
+    energyKcal: 109
+    energyKj: 458
     protein_g: 1.8
-    fat_g: 0.1
-    satFat_g: 0
-    carbs_g: 26.2
+    fat_g: 0.2
+    satFat_g: 0.1
+    carbs_g: 26.1
     fiber_g: 1.9
-    sugar_g: 1.2
-    sodium_mg: 87
-    availableCarb_g: 24.3
+    sugar_g: 1.1
+    sodium_mg: 133
+    availableCarb_g: 24.2
   glycemic:
-    gi: 87
+    gi: 88
     gl: 21
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 46
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -178,14 +178,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.6
-    nr: 38.3
-    lim: 3.7
+    nrf: 32
+    nr: 37.9
+    lim: 5.8
     penalties:
-      satFat: 0.2
+      satFat: 0.4
       freeSugar: 0.1
-      sodium: 3.5
-    coverage: 1
+      sodium: 5.3
+    coverage: 0.99
     energySources:
       - name: "potato starch"
         pct: 46
@@ -200,32 +200,30 @@ nutrition:
     vitB6: 13
     copper: 12
   processing:
-    minimallyProcessedPct: 98.7
-    ultraProcessedPct: 1.3
+    minimallyProcessedPct: 98.9
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.711
-    estimatedShare: 0.135
+    load: 1.616
+    estimatedShare: 0.084
     ratios:
-      oligos: 1.711
+      oligos: 1.616
       fructose: 0.098
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.326
-      gos_g: 0.016
+      fructan_g: 0.308
+      gos_g: 0.015
       excessFructose_g: 0.015
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.357
+      total_g: 0.338
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:

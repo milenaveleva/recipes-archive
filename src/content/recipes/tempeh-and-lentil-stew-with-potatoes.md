@@ -84,9 +84,9 @@ ingredients:
     quantity: 720
     unit: ml
     item: vegetable broth
-    grams: 672.6
+    grams: 720
     milliliters: 720
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -165,23 +165,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 553
-    energyKj: 2312
-    protein_g: 29.1
-    fat_g: 17.4
-    satFat_g: 2.6
-    carbs_g: 78.6
-    fiber_g: 17.2
-    sugar_g: 13
-    sodium_mg: 1290
-    availableCarb_g: 61.1
+    energyKcal: 550
+    energyKj: 2302
+    protein_g: 29
+    fat_g: 17.8
+    satFat_g: 3
+    carbs_g: 77.5
+    fiber_g: 17.7
+    sugar_g: 12.3
+    sodium_mg: 1659
+    availableCarb_g: 59.5
   glycemic:
-    gi: 42
+    gi: 43
     gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: 0
@@ -196,17 +196,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55
-    nr: 68
-    lim: 13
+    nrf: 51
+    nr: 67.4
+    lim: 16.4
     penalties:
-      satFat: 2.4
+      satFat: 2.7
       freeSugar: 0.5
-      sodium: 10.1
-    coverage: 1
+      sodium: 13.1
+    coverage: 0.98
     energySources:
       - name: "tempeh"
-        pct: 27
+        pct: 28
       - name: "Yukon Gold potatoes"
         pct: 22
       - name: "green lentils"
@@ -214,52 +214,51 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 110
-    manganese: 97
-    niacin: 68
-    vitC: 65
-    vitA: 41
-    potassium: 41
-    vitB6: 40
-    phosphorus: 38
-    magnesium: 36
-    iron: 35
-    riboflavin: 34
-    thiamin: 33
-    vitK: 32
+    copper: 108
+    manganese: 96
+    niacin: 66
+    vitC: 64
+    potassium: 40
+    vitB6: 39
+    vitA: 38
+    phosphorus: 37
+    magnesium: 35
+    iron: 34
+    vitK: 31
+    riboflavin: 31
+    thiamin: 30
     folate: 28
-    zinc: 28
+    zinc: 27
     vitE: 24
-    pantothenicAcid: 22
-    calcium: 16
+    pantothenicAcid: 20
+    calcium: 15
   processing:
-    minimallyProcessedPct: 91.5
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 91.9
+    ultraProcessedPct: 1.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.336
-    estimatedShare: 0.281
+    load: 15.564
+    estimatedShare: 0.247
     ratios:
-      oligos: 16.336
+      oligos: 15.564
       fructose: 1.943
       polyols: 3.442
       lactose: 0
     perServing:
-      fructan_g: 2.966
-      gos_g: 0.528
+      fructan_g: 2.817
+      gos_g: 0.522
       excessFructose_g: 0.292
       lactose_g: 0
       sorbitol_g: 0.044
       mannitol_g: 0.688
-      total_g: 4.517
+      total_g: 4.363
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

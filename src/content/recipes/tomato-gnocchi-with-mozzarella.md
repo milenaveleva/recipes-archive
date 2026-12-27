@@ -88,7 +88,7 @@ ingredients:
     item: vegetable stock
     grams: 150
     milliliters: 150
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 250 g fresh mozzarella
@@ -112,26 +112,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 525
-    energyKj: 2195
+    energyKcal: 524
+    energyKj: 2193
     protein_g: 19.3
-    fat_g: 26.5
-    satFat_g: 10.4
-    carbs_g: 54.7
-    fiber_g: 4.9
-    sugar_g: 8.8
-    sodium_mg: 755
-    availableCarb_g: 49.8
+    fat_g: 26.6
+    satFat_g: 10.5
+    carbs_g: 54.5
+    fiber_g: 5
+    sugar_g: 8.7
+    sodium_mg: 806
+    availableCarb_g: 49.5
   glycemic:
     gi: 64
     gl: 30
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -143,13 +143,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.2
-    nr: 31.4
-    lim: 16.2
+    nrf: 14.5
+    nr: 31.3
+    lim: 16.7
     penalties:
-      satFat: 9.9
+      satFat: 10
       freeSugar: 0
-      sodium: 6.3
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -163,45 +163,43 @@ nutrition:
   micronutrients:
     vitB12: 44
     vitE: 26
-    niacin: 26
-    riboflavin: 24
+    niacin: 25
+    riboflavin: 23
     vitA: 21
     calcium: 21
-    vitK: 19
+    vitK: 18
     zinc: 18
     phosphorus: 17
-    copper: 17
+    copper: 16
     vitB6: 15
-    vitC: 13
+    vitC: 12
     manganese: 12
     magnesium: 11
   processing:
     minimallyProcessedPct: 25.2
-    ultraProcessedPct: 0.4
+    ultraProcessedPct: 0
     band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.082
-    estimatedShare: 0.252
+    load: 15.942
+    estimatedShare: 0.245
     ratios:
-      oligos: 16.082
+      oligos: 15.942
       fructose: 1.177
       polyols: 0
       lactose: 0.221
     perServing:
-      fructan_g: 3.096
-      gos_g: 0.12
+      fructan_g: 3.069
+      gos_g: 0.119
       excessFructose_g: 0.177
       lactose_g: 0.221
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.614
+      total_g: 3.586
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

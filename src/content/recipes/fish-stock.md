@@ -104,9 +104,9 @@ ingredients:
     quantity: 150
     unit: ml
     item: vegetable broth
-    grams: 140.1
+    grams: 150
     milliliters: 150
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -143,22 +143,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 58
-    energyKj: 244
+    energyKj: 243
     protein_g: 4.8
-    fat_g: 3.5
-    satFat_g: 0.5
-    carbs_g: 2
-    fiber_g: 0.3
+    fat_g: 3.6
+    satFat_g: 0.6
+    carbs_g: 1.9
+    fiber_g: 0.4
     sugar_g: 0.7
-    sodium_mg: 87
-    availableCarb_g: 1.6
+    sodium_mg: 126
+    availableCarb_g: 1.5
   glycemic:
-    gi: 37
+    gi: 45
     gl: 0
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 32
+    measuredGiPct: 39
   nutriScore:
     grade: A
     points: 0
@@ -172,50 +172,48 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.1
-    nr: 48.4
-    lim: 11.4
+    nrf: 33.1
+    nr: 47.7
+    lim: 14.7
     penalties:
-      satFat: 4.4
+      satFat: 4.8
       freeSugar: 0.5
-      sodium: 6.5
-    coverage: 1
+      sodium: 9.4
+    coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
-        pct: 51
+        pct: 52
       - name: "white fish heads and trimmings"
-        pct: 32
+        pct: 33
       - name: "leek"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 97.9
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 98.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.965
-    estimatedShare: 0.096
+    load: 1.884
+    estimatedShare: 0.058
     ratios:
-      oligos: 1.965
+      oligos: 1.884
       fructose: 0.185
       polyols: 0.303
       lactose: 0
     perServing:
-      fructan_g: 0.378
+      fructan_g: 0.362
       gos_g: 0.015
       excessFructose_g: 0.028
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0.061
-      total_g: 0.483
+      total_g: 0.467
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

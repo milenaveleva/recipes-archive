@@ -103,9 +103,9 @@ ingredients:
     quantity: 600
     unit: ml
     item: low-sodium vegetable broth
-    grams: 608.7
+    grams: 600
     milliliters: 600
-    fdcId: 9000130
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
   - raw: black pepper to taste
@@ -227,25 +227,25 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 604
-    energyKj: 2526
-    protein_g: 38.3
-    fat_g: 8.5
-    satFat_g: 1
-    carbs_g: 103.1
-    fiber_g: 19.1
-    sugar_g: 20.4
-    sodium_mg: 503
-    availableCarb_g: 84
+    energyKj: 2529
+    protein_g: 38.6
+    fat_g: 8.7
+    satFat_g: 1.2
+    carbs_g: 102.6
+    fiber_g: 19.4
+    sugar_g: 19.6
+    sodium_mg: 953
+    availableCarb_g: 83.2
   glycemic:
-    gi: 22
+    gi: 23
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -257,14 +257,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.7
+    nrf: 52.6
     nr: 62.4
-    lim: 6.7
+    lim: 9.9
     penalties:
-      satFat: 0.8
-      freeSugar: 2.3
-      sodium: 3.6
-    coverage: 1
+      satFat: 1
+      freeSugar: 2
+      sodium: 6.9
+    coverage: 0.99
     energySources:
       - name: "green lentil penne"
         pct: 43
@@ -294,32 +294,30 @@ nutrition:
     choline: 21
     calcium: 11
   processing:
-    minimallyProcessedPct: 88.8
-    ultraProcessedPct: 0.7
+    minimallyProcessedPct: 88.7
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "low-sodium vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.982
-    estimatedShare: 0.661
+    load: 12.121
+    estimatedShare: 0.642
     ratios:
-      oligos: 12.982
+      oligos: 12.121
       fructose: 7.188
       polyols: 0
       lactose: 0.008
     perServing:
-      fructan_g: 1.936
-      gos_g: 1.324
+      fructan_g: 1.789
+      gos_g: 1.299
       excessFructose_g: 1.078
       lactose_g: 0.008
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.347
+      total_g: 4.175
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

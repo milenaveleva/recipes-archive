@@ -52,7 +52,7 @@ ingredients:
     item: vegetable broth
     grams: 200
     milliliters: 200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 2 tbsp lemon juice
@@ -128,23 +128,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2394
+    energyKcal: 571
+    energyKj: 2391
     protein_g: 37.4
-    fat_g: 33.1
-    satFat_g: 19.3
-    carbs_g: 33.5
-    fiber_g: 4.8
-    sugar_g: 3.6
-    sodium_mg: 939
-    availableCarb_g: 28.6
+    fat_g: 33.2
+    satFat_g: 19.4
+    carbs_g: 33.2
+    fiber_g: 4.9
+    sugar_g: 3.4
+    sodium_mg: 1006
+    availableCarb_g: 28.2
   glycemic:
-    gi: 72
+    gi: 73
     gl: 20
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: D
     points: 12
@@ -158,37 +158,37 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.5
-    nr: 53.2
-    lim: 24.8
+    nrf: 27.7
+    nr: 53.1
+    lim: 25.4
     penalties:
-      satFat: 16.9
+      satFat: 17
       freeSugar: 0.7
-      sodium: 7.1
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "Gruyère"
         pct: 36
       - name: "Emmental"
-        pct: 33
+        pct: 34
       - name: "fresh whole-wheat bread"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 88
-    niacin: 58
+    niacin: 57
     manganese: 54
     selenium: 38
     vitC: 37
     phosphorus: 36
-    vitA: 30
+    vitA: 29
     zinc: 28
-    vitK: 27
+    vitK: 26
     thiamin: 23
-    copper: 23
-    riboflavin: 22
     magnesium: 22
+    copper: 22
+    riboflavin: 21
     vitB6: 20
     vitB12: 18
     pantothenicAcid: 17
@@ -198,11 +198,10 @@ nutrition:
     potassium: 11
   processing:
     minimallyProcessedPct: 9.1
-    ultraProcessedPct: 21.4
+    ultraProcessedPct: 21
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "fresh whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
@@ -212,18 +211,18 @@ nutrition:
     load: 4.635
     estimatedShare: 0.128
     ratios:
-      oligos: 1.353
+      oligos: 1.166
       fructose: 4.173
       polyols: 0.461
       lactose: 0.057
     perServing:
-      fructan_g: 0.21
-      gos_g: 0.135
+      fructan_g: 0.174
+      gos_g: 0.134
       excessFructose_g: 0.626
       lactose_g: 0.057
       sorbitol_g: 0.092
       mannitol_g: 0
-      total_g: 1.121
+      total_g: 1.084
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

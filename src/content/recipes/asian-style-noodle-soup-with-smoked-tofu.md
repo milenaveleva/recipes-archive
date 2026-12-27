@@ -65,9 +65,9 @@ ingredients:
     quantity: 500
     unit: ml
     item: vegetable broth
-    grams: 467.1
+    grams: 500
     milliliters: 500
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -104,26 +104,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 507
-    energyKj: 2121
+    energyKcal: 504
+    energyKj: 2110
     protein_g: 20.1
-    fat_g: 23.3
-    satFat_g: 3.4
-    carbs_g: 56.1
-    fiber_g: 4
-    sugar_g: 3.9
-    sodium_mg: 982
-    availableCarb_g: 52.1
+    fat_g: 23.7
+    satFat_g: 3.8
+    carbs_g: 55
+    fiber_g: 4.6
+    sugar_g: 3.2
+    sodium_mg: 1367
+    availableCarb_g: 50.4
   glycemic:
-    gi: 50
+    gi: 51
     gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 90
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -134,63 +134,60 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.1
-    nr: 39.1
-    lim: 11.9
+    nrf: 22.5
+    nr: 38.2
+    lim: 15.8
     penalties:
-      satFat: 3.3
+      satFat: 3.8
       freeSugar: 0.2
-      sodium: 8.4
-    coverage: 1
+      sodium: 11.8
+    coverage: 0.98
     energySources:
       - name: "brown rice noodles"
         pct: 34
       - name: "smoked tofu"
-        pct: 26
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 60
-    manganese: 49
-    magnesium: 48
-    vitA: 32
-    niacin: 30
-    pantothenicAcid: 29
-    vitK: 27
+    copper: 57
+    manganese: 48
+    magnesium: 47
+    vitA: 29
+    niacin: 28
+    vitK: 26
+    pantothenicAcid: 26
     vitE: 22
-    iron: 17
-    phosphorus: 17
+    iron: 16
+    phosphorus: 16
     zinc: 16
-    riboflavin: 10
   processing:
-    minimallyProcessedPct: 71.2
-    ultraProcessedPct: 2.4
+    minimallyProcessedPct: 71.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.909
-    estimatedShare: 0.766
+    load: 2.103
+    estimatedShare: 0.689
     ratios:
-      oligos: 2.909
+      oligos: 2.103
       fructose: 0
       polyols: 1.999
       lactose: 0
     perServing:
-      fructan_g: 0.462
-      gos_g: 0.185
+      fructan_g: 0.307
+      gos_g: 0.179
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.049
       mannitol_g: 0.4
-      total_g: 1.097
+      total_g: 0.936
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

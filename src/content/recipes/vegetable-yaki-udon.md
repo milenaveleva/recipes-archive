@@ -101,23 +101,23 @@ ingredients:
     quantity: 50
     unit: ml
     item: vegetable broth
-    grams: 46.7
+    grams: 50
     milliliters: 50
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
 nutrition:
   perServing:
     energyKcal: 762
-    energyKj: 3190
+    energyKj: 3188
     protein_g: 16.7
-    fat_g: 48.5
+    fat_g: 48.6
     satFat_g: 7.6
-    carbs_g: 70.4
-    fiber_g: 9.5
-    sugar_g: 11.3
-    sodium_mg: 657
-    availableCarb_g: 58.6
+    carbs_g: 70.2
+    fiber_g: 9.6
+    sugar_g: 11.2
+    sodium_mg: 696
+    availableCarb_g: 58.5
   glycemic:
     gi: 49
     gl: 29
@@ -127,7 +127,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -139,13 +139,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.9
+    nrf: 10.6
     nr: 21.1
-    lim: 10.3
+    lim: 10.5
     penalties:
       satFat: 5
       freeSugar: 1.5
-      sodium: 3.7
+      sodium: 4
     coverage: 1
     energySources:
       - name: "vegetable oil"
@@ -160,8 +160,8 @@ nutrition:
     copper: 98
     vitK: 97
     niacin: 78
-    riboflavin: 59
-    pantothenicAcid: 56
+    riboflavin: 58
+    pantothenicAcid: 55
     phosphorus: 32
     zinc: 31
     thiamin: 28
@@ -173,11 +173,9 @@ nutrition:
     potassium: 17
   processing:
     minimallyProcessedPct: 98.6
-    ultraProcessedPct: 0.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -186,18 +184,18 @@ nutrition:
     load: 9.892
     estimatedShare: 0
     ratios:
-      oligos: 6.856
+      oligos: 6.776
       fructose: 2.931
       polyols: 9.892
       lactose: 0
     perServing:
-      fructan_g: 1.372
+      fructan_g: 1.357
       gos_g: 0.07
       excessFructose_g: 0.44
       lactose_g: 0
       sorbitol_g: 0.126
       mannitol_g: 1.979
-      total_g: 3.987
+      total_g: 3.971
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

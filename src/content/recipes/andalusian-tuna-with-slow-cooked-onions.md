@@ -46,9 +46,9 @@ ingredients:
     quantity: 150
     unit: ml
     item: vegetable stock
-    grams: 140.1
+    grams: 150
     milliliters: 150
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
   - raw: 1½ tbsp lemon juice
@@ -123,17 +123,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 360
-    energyKj: 1508
+    energyKj: 1507
     protein_g: 34.5
     fat_g: 20.9
-    satFat_g: 3.8
-    carbs_g: 9.6
+    satFat_g: 3.9
+    carbs_g: 9.4
     fiber_g: 1.8
-    sugar_g: 3.9
-    sodium_mg: 168
-    availableCarb_g: 7.8
+    sugar_g: 3.8
+    sodium_mg: 225
+    availableCarb_g: 7.6
   glycemic:
-    gi: 37
+    gi: 39
     gl: 1
     giBand: low
     glBand: low
@@ -141,7 +141,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -153,13 +153,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63
-    nr: 70.4
-    lim: 7.4
+    nrf: 62
+    nr: 70.3
+    lim: 8.2
     penalties:
-      satFat: 5.3
+      satFat: 5.4
       freeSugar: 0.1
-      sodium: 2
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "fresh bluefin tuna"
@@ -176,47 +176,45 @@ nutrition:
     selenium: 101
     vitA: 94
     vitB6: 45
-    vitK: 43
+    vitK: 42
     vitD: 38
     phosphorus: 33
-    thiamin: 30
     riboflavin: 30
+    thiamin: 29
     pantothenicAcid: 28
     vitE: 26
     magnesium: 21
     copper: 21
     choline: 19
-    vitC: 12
-    potassium: 12
+    vitC: 11
     iron: 11
+    potassium: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 99.5
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 99.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.954
-    estimatedShare: 0.016
+    load: 16.833
+    estimatedShare: 0.009
     ratios:
-      oligos: 16.954
+      oligos: 16.833
       fructose: 0.082
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.217
-      gos_g: 0.173
+      fructan_g: 3.194
+      gos_g: 0.172
       excessFructose_g: 0.012
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.403
+      total_g: 3.379
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -22,7 +22,7 @@ ingredients:
     item: vegetable stock
     grams: 1200
     milliliters: 1200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -117,92 +117,89 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 81
-    energyKj: 339
-    protein_g: 9.3
-    fat_g: 0.8
-    satFat_g: 0.2
-    carbs_g: 10.5
-    fiber_g: 2.6
-    sugar_g: 4.1
-    sodium_mg: 1914
-    availableCarb_g: 7.8
+    energyKcal: 77
+    energyKj: 322
+    protein_g: 9.2
+    fat_g: 1.2
+    satFat_g: 0.7
+    carbs_g: 8.9
+    fiber_g: 3.2
+    sugar_g: 3
+    sodium_mg: 2317
+    availableCarb_g: 5.7
   glycemic:
-    gi: 24
+    gi: 31
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 36
+    measuredGiPct: 48
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: -3.7
-    nr: 102.4
-    lim: 106.1
+    nrf: -39
+    nr: 98.9
+    lim: 137.9
     penalties:
-      satFat: 1.3
+      satFat: 4.6
       freeSugar: 2.2
-      sodium: 102.7
-    coverage: 1
+      sodium: 131.1
+    coverage: 0.85
     energySources:
       - name: "tiger prawns"
-        pct: 32
+        pct: 33
       - name: "enoki mushrooms"
-        pct: 22
+        pct: 23
       - name: "vegetable stock"
-        pct: 20
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 38
+    niacin: 36
     selenium: 24
-    copper: 22
     vitB12: 21
-    pantothenicAcid: 19
-    thiamin: 16
-    riboflavin: 15
-    vitC: 13
-    phosphorus: 12
-    magnesium: 11
-    vitB6: 10
+    copper: 19
+    pantothenicAcid: 15
+    vitC: 12
+    thiamin: 11
+    riboflavin: 11
+    phosphorus: 11
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 66.8
-    ultraProcessedPct: 19.6
-    band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    minimallyProcessedPct: 70.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 2.777
-    estimatedShare: 0.85
+    load: 1.655
+    estimatedShare: 0.758
     ratios:
-      oligos: 2.777
+      oligos: 1.655
       fructose: 0.505
       polyols: 0.25
       lactose: 0
     perServing:
-      fructan_g: 0.485
-      gos_g: 0.107
+      fructan_g: 0.269
+      gos_g: 0.098
       excessFructose_g: 0.076
       lactose_g: 0
       sorbitol_g: 0.022
       mannitol_g: 0.05
-      total_g: 0.739
+      total_g: 0.515
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

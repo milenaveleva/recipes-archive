@@ -94,7 +94,7 @@ ingredients:
     item: vegetable stock
     grams: 900
     milliliters: 900
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -127,26 +127,26 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 909
-    protein_g: 6.4
-    fat_g: 8.4
-    satFat_g: 1.3
-    carbs_g: 31.3
-    fiber_g: 4.4
-    sugar_g: 10.6
-    sodium_mg: 860
-    availableCarb_g: 26.9
+    energyKcal: 214
+    energyKj: 896
+    protein_g: 6.3
+    fat_g: 8.7
+    satFat_g: 1.7
+    carbs_g: 30.2
+    fiber_g: 4.9
+    sugar_g: 9.8
+    sodium_mg: 1163
+    availableCarb_g: 25.3
   glycemic:
-    gi: 59
+    gi: 63
     gl: 13
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 74
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -156,65 +156,61 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 5
-    band: moderate
-    nrf: 17.9
-    nr: 42.4
-    lim: 24.6
+    score: 4
+    band: low
+    nrf: 8.7
+    nr: 40.6
+    lim: 32
     penalties:
-      satFat: 3.1
-      freeSugar: 4.3
-      sodium: 17.2
-    coverage: 1
+      satFat: 4
+      freeSugar: 4.4
+      sodium: 23.6
+    coverage: 0.96
     energySources:
       - name: "slices whole-wheat sourdough bread"
         pct: 39
       - name: "extra virgin olive oil"
         pct: 28
       - name: "onions"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 44
-    vitK: 23
-    thiamin: 20
-    niacin: 19
+    manganese: 43
+    vitK: 22
     selenium: 18
-    copper: 18
+    niacin: 17
+    thiamin: 16
+    copper: 15
     vitE: 14
-    vitB6: 14
-    riboflavin: 11
-    iron: 11
-    pantothenicAcid: 10
+    vitB6: 13
+    iron: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 54.9
-    ultraProcessedPct: 5.5
+    minimallyProcessedPct: 55.7
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.022
-    estimatedShare: 0.092
+    load: 21.18
+    estimatedShare: 0.056
     ratios:
-      oligos: 22.022
+      oligos: 21.18
       fructose: 1.259
       polyols: 0
       lactose: 0.003
     perServing:
-      fructan_g: 4.133
-      gos_g: 0.31
+      fructan_g: 3.971
+      gos_g: 0.304
       excessFructose_g: 0.189
       lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.636
+      total_g: 4.468
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

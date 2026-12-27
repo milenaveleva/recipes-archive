@@ -57,9 +57,9 @@ ingredients:
     quantity: 500
     unit: ml
     item: vegetable stock
-    grams: 467.1
+    grams: 500
     milliliters: 500
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 50 g walnuts
@@ -113,26 +113,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 658
-    energyKj: 2752
+    energyKcal: 656
+    energyKj: 2746
     protein_g: 19.9
-    fat_g: 30.9
-    satFat_g: 7.7
-    carbs_g: 81.9
-    fiber_g: 11.3
-    sugar_g: 18.3
-    sodium_mg: 572
-    availableCarb_g: 67.8
+    fat_g: 31
+    satFat_g: 8
+    carbs_g: 81.3
+    fiber_g: 11.6
+    sugar_g: 17.9
+    sodium_mg: 764
+    availableCarb_g: 67
   glycemic:
     gi: 47
     gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 98
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -143,14 +143,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.9
-    nr: 31
-    lim: 11.1
+    nrf: 18.1
+    nr: 30.6
+    lim: 12.5
     penalties:
-      satFat: 5.9
+      satFat: 6.1
       freeSugar: 1.4
-      sodium: 3.8
-    coverage: 1
+      sodium: 5.1
+    coverage: 0.99
     energySources:
       - name: "whole-wheat orzo"
         pct: 43
@@ -161,31 +161,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 129
+    manganese: 128
     selenium: 114
-    copper: 78
-    niacin: 68
+    copper: 77
+    niacin: 67
     magnesium: 34
     phosphorus: 34
     zinc: 33
-    thiamin: 30
     vitK: 29
-    vitB6: 29
-    riboflavin: 26
-    pantothenicAcid: 23
+    thiamin: 28
+    vitB6: 28
+    riboflavin: 24
+    pantothenicAcid: 22
     folate: 21
     iron: 21
     vitE: 18
     calcium: 15
-    vitA: 14
+    vitA: 13
     potassium: 13
   processing:
-    minimallyProcessedPct: 84.5
-    ultraProcessedPct: 0.9
+    minimallyProcessedPct: 84.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -194,18 +192,18 @@ nutrition:
     load: 35.655
     estimatedShare: 0
     ratios:
-      oligos: 2.337
+      oligos: 1.934
       fructose: 25.586
       polyols: 10.069
       lactose: 0
     perServing:
-      fructan_g: 0.501
-      gos_g: 0.098
+      fructan_g: 0.424
+      gos_g: 0.095
       excessFructose_g: 3.838
       lactose_g: 0
       sorbitol_g: 2.014
       mannitol_g: 0
-      total_g: 6.451
+      total_g: 6.371
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

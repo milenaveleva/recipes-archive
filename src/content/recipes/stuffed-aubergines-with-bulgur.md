@@ -132,7 +132,7 @@ ingredients:
     item: hot vegetable broth
     grams: 200
     milliliters: 200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: finely grated zest of ½ lemon
@@ -172,23 +172,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 438
-    energyKj: 1831
+    energyKcal: 437
+    energyKj: 1828
     protein_g: 11.4
-    fat_g: 23.4
-    satFat_g: 4.3
-    carbs_g: 53.8
-    fiber_g: 16.7
-    sugar_g: 19.4
-    sodium_mg: 264
-    availableCarb_g: 36.7
+    fat_g: 23.5
+    satFat_g: 4.4
+    carbs_g: 53.6
+    fiber_g: 16.8
+    sugar_g: 19.2
+    sodium_mg: 331
+    availableCarb_g: 36.4
   glycemic:
-    gi: 43
+    gi: 44
     gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 62
   nutriScore:
     grade: A
     points: -5
@@ -203,13 +203,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.2
-    nr: 53.9
-    lim: 7.7
+    nrf: 45.2
+    nr: 53.7
+    lim: 8.5
     penalties:
-      satFat: 5
+      satFat: 5.1
       freeSugar: 0.1
-      sodium: 2.6
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -222,51 +222,50 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 74
-    copper: 59
-    niacin: 43
+    copper: 58
+    niacin: 42
     vitK: 40
     vitE: 33
-    potassium: 30
     vitC: 29
     vitB6: 29
+    potassium: 29
     pantothenicAcid: 26
     folate: 26
     magnesium: 25
-    thiamin: 24
+    thiamin: 23
     phosphorus: 21
-    riboflavin: 18
     zinc: 18
+    riboflavin: 17
     iron: 15
-    calcium: 13
+    calcium: 12
     selenium: 10
   processing:
-    minimallyProcessedPct: 91.1
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 91.3
+    ultraProcessedPct: 2.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "hot vegetable broth"
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.06
-    estimatedShare: 0.037
+    load: 9.873
+    estimatedShare: 0.02
     ratios:
-      oligos: 10.06
+      oligos: 9.873
       fructose: 1.004
       polyols: 0.002
       lactose: 0.007
     perServing:
-      fructan_g: 1.956
-      gos_g: 0.182
+      fructan_g: 1.92
+      gos_g: 0.181
       excessFructose_g: 0.151
       lactose_g: 0.007
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.296
+      total_g: 2.259
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

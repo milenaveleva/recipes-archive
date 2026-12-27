@@ -99,9 +99,9 @@ ingredients:
     quantity: 100
     unit: ml
     item: vegetable broth
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -121,9 +121,9 @@ ingredients:
     quantity: 1
     unit: l
     item: vegetable broth
-    grams: 934.1
+    grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -139,26 +139,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2276
+    energyKcal: 541
+    energyKj: 2264
     protein_g: 16.5
-    fat_g: 18.4
-    satFat_g: 6.2
-    carbs_g: 80.2
-    fiber_g: 4.1
-    sugar_g: 7.8
-    sodium_mg: 1021
-    availableCarb_g: 76
+    fat_g: 18.8
+    satFat_g: 6.7
+    carbs_g: 78.9
+    fiber_g: 4.7
+    sugar_g: 7
+    sodium_mg: 1444
+    availableCarb_g: 74.2
   glycemic:
-    gi: 65
+    gi: 66
     gl: 48
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -170,14 +170,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.9
-    nr: 50
-    lim: 14.1
+    nrf: 31.2
+    nr: 49.2
+    lim: 18
     penalties:
-      satFat: 5.7
+      satFat: 6.2
       freeSugar: 0.2
-      sodium: 8.2
-    coverage: 1
+      sodium: 11.6
+    coverage: 0.98
     energySources:
       - name: "brown arborio rice"
         pct: 52
@@ -188,54 +188,53 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 146
-    vitA: 80
-    copper: 54
-    niacin: 47
-    pantothenicAcid: 40
-    vitB6: 37
-    magnesium: 37
+    manganese: 144
+    vitA: 76
+    copper: 51
+    niacin: 45
+    pantothenicAcid: 37
+    vitB6: 36
+    magnesium: 36
     phosphorus: 35
-    thiamin: 34
-    riboflavin: 31
     vitE: 30
+    thiamin: 30
+    riboflavin: 27
     zinc: 26
     calcium: 23
     vitB12: 20
-    potassium: 20
-    vitC: 17
-    iron: 17
+    potassium: 19
+    vitC: 16
+    iron: 16
     selenium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 74.1
-    ultraProcessedPct: 16.4
+    minimallyProcessedPct: 74.5
+    ultraProcessedPct: 14
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "ricotta"
       - "plant-based cooking cream"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.485
-    estimatedShare: 0.248
+    load: 10.6
+    estimatedShare: 0.186
     ratios:
-      oligos: 11.485
+      oligos: 10.6
       fructose: 2.078
       polyols: 5.969
       lactose: 1.614
     perServing:
-      fructan_g: 2.105
-      gos_g: 0.237
+      fructan_g: 1.935
+      gos_g: 0.23
       excessFructose_g: 0.312
       lactose_g: 1.614
       sorbitol_g: 0
       mannitol_g: 1.194
-      total_g: 5.462
+      total_g: 5.284
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

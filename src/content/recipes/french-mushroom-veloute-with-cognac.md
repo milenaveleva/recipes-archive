@@ -48,7 +48,7 @@ ingredients:
     item: vegetable broth
     grams: 40
     milliliters: 40
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -59,7 +59,7 @@ ingredients:
     item: vegetable broth
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -79,9 +79,9 @@ ingredients:
     quantity: 750
     unit: ml
     item: vegetable stock
-    grams: 700.6
+    grams: 750
     milliliters: 750
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -139,26 +139,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 400
-    energyKj: 1672
+    energyKcal: 397
+    energyKj: 1662
     protein_g: 10.8
-    fat_g: 21.7
-    satFat_g: 2.8
-    carbs_g: 42.4
-    fiber_g: 4
-    sugar_g: 5.4
-    sodium_mg: 878
-    availableCarb_g: 38.4
+    fat_g: 22
+    satFat_g: 3.2
+    carbs_g: 41.4
+    fiber_g: 4.5
+    sugar_g: 4.7
+    sodium_mg: 1214
+    availableCarb_g: 36.9
   glycemic:
-    gi: 64
+    gi: 66
     gl: 23
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 79
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -168,16 +168,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.014
   balance:
-    score: 5
-    band: moderate
-    nrf: 18.8
-    nr: 32.1
-    lim: 13.3
+    score: 4
+    band: low
+    nrf: 13.5
+    nr: 31.1
+    lim: 17.6
     penalties:
-      satFat: 3.5
+      satFat: 4
       freeSugar: 0.3
-      sodium: 9.6
-    coverage: 1
+      sodium: 13.3
+    coverage: 0.98
     energySources:
       - name: "whole-wheat baguette"
         pct: 36
@@ -189,49 +189,47 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 95
-    copper: 94
-    riboflavin: 61
-    niacin: 55
-    thiamin: 41
-    pantothenicAcid: 39
+    copper: 91
+    riboflavin: 57
+    niacin: 54
+    thiamin: 38
+    pantothenicAcid: 36
     vitE: 34
     folate: 29
-    phosphorus: 24
+    phosphorus: 23
     zinc: 22
-    vitB6: 20
-    potassium: 18
-    manganese: 16
+    vitB6: 19
+    potassium: 17
+    manganese: 15
     magnesium: 14
-    vitK: 11
+    vitK: 10
   processing:
-    minimallyProcessedPct: 41.9
-    ultraProcessedPct: 22
-    band: highly-processed
+    minimallyProcessedPct: 42.2
+    ultraProcessedPct: 19.3
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
-      - "vegetable stock"
       - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.988
-    estimatedShare: 0.128
+    load: 11.254
+    estimatedShare: 0.076
     ratios:
-      oligos: 11.988
+      oligos: 11.254
       fructose: 0.348
       polyols: 11.207
       lactose: 0
     perServing:
-      fructan_g: 2.149
-      gos_g: 0.435
+      fructan_g: 2.008
+      gos_g: 0.429
       excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0.115
       mannitol_g: 2.242
-      total_g: 4.992
+      total_g: 4.846
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

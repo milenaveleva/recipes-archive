@@ -88,7 +88,7 @@ ingredients:
     item: vegetable stock
     grams: 600
     milliliters: 600
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -126,26 +126,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 288
-    energyKj: 1204
+    energyKcal: 286
+    energyKj: 1195
     protein_g: 9.8
-    fat_g: 15.7
-    satFat_g: 2
-    carbs_g: 29.8
-    fiber_g: 5.9
-    sugar_g: 6.5
-    sodium_mg: 462
-    availableCarb_g: 23.9
+    fat_g: 15.9
+    satFat_g: 2.3
+    carbs_g: 29.1
+    fiber_g: 6.2
+    sugar_g: 5.9
+    sodium_mg: 663
+    availableCarb_g: 22.8
   glycemic:
-    gi: 34
+    gi: 35
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 90
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -157,14 +157,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.7
-    nr: 36.4
-    lim: 10.7
+    nrf: 21.2
+    nr: 35.5
+    lim: 14.3
     penalties:
-      satFat: 3.5
+      satFat: 4
       freeSugar: 0.2
-      sodium: 7
-    coverage: 1
+      sodium: 10.1
+    coverage: 0.98
     energySources:
       - name: "chickpeas"
         pct: 49
@@ -175,46 +175,42 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 81
+    manganese: 80
     folate: 27
-    copper: 27
+    copper: 26
     vitE: 23
-    niacin: 15
-    thiamin: 14
-    vitB6: 14
+    niacin: 14
+    vitB6: 13
+    thiamin: 12
     iron: 12
-    pantothenicAcid: 11
     zinc: 11
-    vitK: 10
-    phosphorus: 10
   processing:
-    minimallyProcessedPct: 83.9
-    ultraProcessedPct: 16.1
+    minimallyProcessedPct: 84.5
+    ultraProcessedPct: 13.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.102
-    estimatedShare: 0.093
+    load: 10.541
+    estimatedShare: 0.051
     ratios:
-      oligos: 11.102
+      oligos: 10.541
       fructose: 0.187
       polyols: 0.011
       lactose: 0
     perServing:
-      fructan_g: 1.937
-      gos_g: 0.649
+      fructan_g: 1.83
+      gos_g: 0.644
       excessFructose_g: 0.028
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 2.616
+      total_g: 2.504
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -38,9 +38,9 @@ ingredients:
     quantity: 800
     unit: ml
     item: vegetable broth
-    grams: 747.3
+    grams: 800
     milliliters: 800
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -136,23 +136,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 530
-    energyKj: 2216
+    energyKcal: 528
+    energyKj: 2207
     protein_g: 14
-    fat_g: 27.8
-    satFat_g: 7.4
-    carbs_g: 58.9
-    fiber_g: 6.1
-    sugar_g: 16.6
-    sodium_mg: 935
-    availableCarb_g: 52.8
+    fat_g: 28.1
+    satFat_g: 7.8
+    carbs_g: 58
+    fiber_g: 6.6
+    sugar_g: 16
+    sodium_mg: 1243
+    availableCarb_g: 51.4
   glycemic:
-    gi: 62
+    gi: 63
     gl: 28
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 77
   nutriScore:
     grade: C
     points: 3
@@ -167,14 +167,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.1
-    nr: 28.6
-    lim: 16.5
+    nrf: 8.5
+    nr: 27.9
+    lim: 19.4
     penalties:
-      satFat: 7
+      satFat: 7.4
       freeSugar: 1.8
-      sodium: 7.7
-    coverage: 1
+      sodium: 10.2
+    coverage: 0.99
     energySources:
       - name: "whole-wheat baguette"
         pct: 27
@@ -186,49 +186,48 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 44
-    thiamin: 39
-    niacin: 33
+    thiamin: 35
     vitE: 31
-    vitB6: 31
-    copper: 31
+    niacin: 31
+    vitB6: 30
     folate: 30
-    riboflavin: 24
+    copper: 29
+    riboflavin: 21
     phosphorus: 20
-    manganese: 18
+    manganese: 17
     magnesium: 16
-    vitA: 15
     vitC: 13
-    zinc: 13
-    vitK: 12
+    vitA: 12
+    zinc: 12
     potassium: 11
+    vitK: 10
   processing:
-    minimallyProcessedPct: 43.9
-    ultraProcessedPct: 12.7
+    minimallyProcessedPct: 44.1
+    ultraProcessedPct: 10.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 39.007
-    estimatedShare: 0.037
+    load: 38.363
+    estimatedShare: 0.021
     ratios:
-      oligos: 39.007
+      oligos: 38.363
       fructose: 2.376
       polyols: 0
       lactose: 0.462
     perServing:
-      fructan_g: 7.237
-      gos_g: 0.727
+      fructan_g: 7.113
+      gos_g: 0.722
       excessFructose_g: 0.356
       lactose_g: 0.462
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 8.783
+      total_g: 8.654
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

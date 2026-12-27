@@ -23,7 +23,6 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     excludeFromNutrition: true
-    infused: true
     cooking: boiled
   - raw: 200 g celeriac
     quantity: 200
@@ -33,7 +32,6 @@ ingredients:
     fdcId: 170400
     matchConfidence: high
     excludeFromNutrition: true
-    infused: true
     cooking: boiled
   - raw: 200 g parsley root
     quantity: 200
@@ -43,7 +41,6 @@ ingredients:
     fdcId: 91000296
     matchConfidence: high
     excludeFromNutrition: true
-    infused: true
     cooking: boiled
     proxyOk: true
   - raw: 400 g leeks
@@ -54,7 +51,6 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     excludeFromNutrition: true
-    infused: true
     cooking: boiled
   - raw: 400 g onions
     quantity: 400
@@ -64,7 +60,6 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     excludeFromNutrition: true
-    infused: true
     cooking: boiled
   - raw: 100 g white mushrooms
     quantity: 100
@@ -74,7 +69,6 @@ ingredients:
     fdcId: 169251
     matchConfidence: medium
     excludeFromNutrition: true
-    infused: true
     cooking: boiled
   - raw: 200 g tomatoes
     quantity: 200
@@ -84,7 +78,6 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     excludeFromNutrition: true
-    infused: true
     cooking: boiled
   - raw: 20 g parsley, fresh
     quantity: 20
@@ -95,7 +88,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     excludeFromNutrition: true
-    infused: true
     cooking: boiled
   - raw: 10 tbsp sunflower oil (most is skimmed off)
     quantity: 10
@@ -106,6 +98,7 @@ ingredients:
     milliliters: 147.868
     fdcId: 171017
     matchConfidence: high
+    excludeFromNutrition: true
     cooking: fried
   - raw: 6 sprigs thyme, fresh
     quantity: 6
@@ -116,7 +109,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     excludeFromNutrition: true
-    infused: true
     cooking: boiled
   - raw: 3 allspice berries
     quantity: 3
@@ -125,7 +117,6 @@ ingredients:
     fdcId: 171315
     matchConfidence: high
     excludeFromNutrition: true
-    infused: true
     cooking: boiled
   - raw: 1 bay leaf
     quantity: 1
@@ -134,7 +125,6 @@ ingredients:
     fdcId: 170917
     matchConfidence: medium
     excludeFromNutrition: true
-    infused: true
     cooking: boiled
   - raw: 8 black peppercorns
     group: Pantry staples
@@ -144,80 +134,91 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     excludeFromNutrition: true
-    infused: true
     cooking: boiled
+  - raw: 750 ml strained vegetable stock (what this recipe makes, 250 ml per serving; scored as the house vegetable broth)
+    group: What it makes
+    quantity: 750
+    unit: ml
+    item: strained vegetable stock
+    note: what this recipe makes, 250 ml per serving; scored as the house vegetable broth
+    grams: 750
+    milliliters: 750
+    fdcId: 9000188
+    matchConfidence: medium
+    proxyOk: true
+    yieldLine: true
 nutrition:
   perServing:
-    energyKcal: 45
-    energyKj: 188
-    protein_g: 0
-    fat_g: 5
+    energyKcal: 10
+    energyKj: 41
+    protein_g: 0.5
+    fat_g: 0.5
     satFat_g: 0.5
-    carbs_g: 0
-    fiber_g: 0
-    sugar_g: 0
-    sodium_mg: 0
-    availableCarb_g: 0
+    carbs_g: 1
+    fiber_g: 0.5
+    sugar_g: 0.5
+    sodium_mg: 1076
+    availableCarb_g: 0.5
+  glycemic:
+    gi: 0
+    gl: 0
+    giBand: low
+    glBand: low
+    gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
+    measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 4
-    category: fat-oil-nut-seed
+    points: 5
+    category: general
     version: "2023"
     coverage: 1
-  inflammation:
-    score: -0.1
-    band: neutral
-    method: fii v7
   balance:
-    score: 5
-    band: moderate
-    nrf: 17.2
-    nr: 22.8
-    lim: 5.6
+    score: 1
+    band: poor
+    nrf: -486.2
+    nr: 29.4
+    lim: 515.6
     penalties:
-      satFat: 5.6
-      freeSugar: 0
-      sodium: 0
-    coverage: 1
+      satFat: 25.1
+      freeSugar: 10.6
+      sodium: 479.9
+    coverage: 0
     energySources:
-      - name: "sunflower oil"
+      - name: "strained vegetable stock"
         pct: 100
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
-  micronutrients:
-    vitE: 10
   processing:
-    minimallyProcessedPct: 100
+    minimallyProcessedPct: 0
     ultraProcessedPct: 0
-    band: minimally-processed
+    band: moderately-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 62.575
-    estimatedShare: 0
+    load: 1.039
+    estimatedShare: 1
     ratios:
-      oligos: 62.575
-      fructose: 5.445
-      polyols: 17.136
+      oligos: 1.039
+      fructose: 0
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 12
-      gos_g: 0.515
-      excessFructose_g: 0.817
+      fructan_g: 0.196
+      gos_g: 0.012
+      excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.266
-      mannitol_g: 3.427
-      total_g: 17.025
+      sorbitol_g: 0
+      mannitol_g: 0
+      total_g: 0.208
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - "GI: Atkinson 2021 and Atkinson 2008 international tables (ISO 26642 method); Livesey 2003 polyol GIs"
     - Nutri-Score 2023
-    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

@@ -59,9 +59,9 @@ ingredients:
     quantity: 400
     unit: ml
     item: vegetable broth
-    grams: 373.6
+    grams: 400
     milliliters: 400
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 organic lemon (zest and about 30 ml juice)
@@ -123,23 +123,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 995
-    energyKj: 4164
+    energyKcal: 993
+    energyKj: 4155
     protein_g: 52.5
-    fat_g: 59.4
-    satFat_g: 12.5
-    carbs_g: 66.9
-    fiber_g: 8.8
-    sugar_g: 5.4
-    sodium_mg: 1048
-    availableCarb_g: 58.1
+    fat_g: 59.7
+    satFat_g: 12.9
+    carbs_g: 66
+    fiber_g: 9.2
+    sugar_g: 4.7
+    sodium_mg: 1356
+    availableCarb_g: 56.8
   glycemic:
-    gi: 46
+    gi: 47
     gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 94
   nutriScore:
     grade: C
     points: 3
@@ -154,14 +154,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.1
-    nr: 45.2
-    lim: 11
+    nrf: 32.3
+    nr: 44.8
+    lim: 12.6
     penalties:
-      satFat: 6.3
+      satFat: 6.5
       freeSugar: 0.2
-      sodium: 4.6
-    coverage: 1
+      sodium: 5.9
+    coverage: 0.99
     energySources:
       - name: "salmon fillet"
         pct: 30
@@ -172,56 +172,55 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 218
+    vitK: 217
     selenium: 189
-    niacin: 180
+    niacin: 179
     vitB12: 163
-    manganese: 137
+    manganese: 136
     vitE: 88
-    vitB6: 76
-    copper: 75
+    vitB6: 75
+    copper: 73
     phosphorus: 69
     vitD: 66
-    pantothenicAcid: 58
-    thiamin: 53
-    magnesium: 51
-    vitA: 50
-    riboflavin: 49
+    pantothenicAcid: 56
+    thiamin: 50
+    magnesium: 50
+    vitA: 47
+    riboflavin: 46
     folate: 42
-    zinc: 39
-    iron: 34
-    vitC: 32
-    potassium: 30
-    calcium: 29
+    zinc: 38
+    iron: 33
+    vitC: 31
+    potassium: 29
+    calcium: 28
     choline: 24
   processing:
-    minimallyProcessedPct: 79.2
-    ultraProcessedPct: 12.6
+    minimallyProcessedPct: 79.4
+    ultraProcessedPct: 11.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.912
-    estimatedShare: 0.375
+    load: 6.268
+    estimatedShare: 0.322
     ratios:
-      oligos: 6.912
+      oligos: 6.268
       fructose: 0.611
       polyols: 0
       lactose: 0.18
     perServing:
-      fructan_g: 1.155
-      gos_g: 0.48
+      fructan_g: 1.031
+      gos_g: 0.475
       excessFructose_g: 0.092
       lactose_g: 0.18
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.907
+      total_g: 1.778
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

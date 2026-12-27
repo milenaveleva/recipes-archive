@@ -70,9 +70,9 @@ ingredients:
     quantity: 500
     unit: ml
     item: vegetable broth
-    grams: 467.1
+    grams: 500
     milliliters: 500
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 300 ml plant-based cooking cream
@@ -122,26 +122,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 640
-    energyKj: 2677
-    protein_g: 25.2
-    fat_g: 29.9
-    satFat_g: 9.3
-    carbs_g: 72.6
-    fiber_g: 10
-    sugar_g: 7.4
-    sodium_mg: 648
-    availableCarb_g: 62.3
+    energyKcal: 638
+    energyKj: 2671
+    protein_g: 25.1
+    fat_g: 30.1
+    satFat_g: 9.5
+    carbs_g: 72
+    fiber_g: 10.3
+    sugar_g: 7
+    sodium_mg: 840
+    availableCarb_g: 61.5
   glycemic:
-    gi: 47
+    gi: 48
     gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 90
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -153,14 +153,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.3
-    nr: 49.1
-    lim: 11.8
+    nrf: 35.4
+    nr: 48.8
+    lim: 13.3
     penalties:
-      satFat: 7.3
+      satFat: 7.5
       freeSugar: 0.1
-      sodium: 4.4
-    coverage: 1
+      sodium: 5.7
+    coverage: 0.99
     energySources:
       - name: "whole-wheat pasta"
         pct: 45
@@ -173,30 +173,29 @@ nutrition:
   micronutrients:
     selenium: 136
     manganese: 125
-    niacin: 70
+    niacin: 69
     vitK: 66
-    copper: 65
-    vitC: 63
+    copper: 64
+    vitC: 62
     phosphorus: 45
-    zinc: 41
+    zinc: 40
     vitE: 39
-    magnesium: 36
-    riboflavin: 33
-    thiamin: 31
+    magnesium: 35
+    riboflavin: 32
+    thiamin: 29
     calcium: 27
-    pantothenicAcid: 26
-    vitB6: 26
+    pantothenicAcid: 25
+    vitB6: 25
     folate: 24
-    vitA: 23
     iron: 23
+    vitA: 21
     potassium: 17
   processing:
-    minimallyProcessedPct: 55.5
-    ultraProcessedPct: 42.7
+    minimallyProcessedPct: 55.7
+    ultraProcessedPct: 41.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based cooking cream"
       - "cheddar cheese"
     method: NOVA (energy-weighted)
@@ -204,21 +203,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.389
-    estimatedShare: 0.211
+    load: 11.987
+    estimatedShare: 0.187
     ratios:
-      oligos: 12.389
+      oligos: 11.987
       fructose: 1.338
       polyols: 1.384
       lactose: 0.203
     perServing:
-      fructan_g: 2.078
-      gos_g: 0.659
+      fructan_g: 2
+      gos_g: 0.656
       excessFructose_g: 0.201
       lactose_g: 0.203
       sorbitol_g: 0.277
       mannitol_g: 0
-      total_g: 3.417
+      total_g: 3.336
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

@@ -38,9 +38,9 @@ ingredients:
     quantity: 500
     unit: ml
     item: vegetable broth
-    grams: 467.1
+    grams: 500
     milliliters: 500
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 60 g walnuts
@@ -122,26 +122,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 609
-    energyKj: 2548
+    energyKcal: 608
+    energyKj: 2542
     protein_g: 16.4
-    fat_g: 30.2
-    satFat_g: 5.6
-    carbs_g: 74.2
-    fiber_g: 12.7
-    sugar_g: 6.3
-    sodium_mg: 582
-    availableCarb_g: 61.5
+    fat_g: 30.4
+    satFat_g: 5.8
+    carbs_g: 73.6
+    fiber_g: 13
+    sugar_g: 6
+    sodium_mg: 774
+    availableCarb_g: 60.6
   glycemic:
     gi: 31
     gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -153,14 +153,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.1
-    nr: 34.9
-    lim: 8.8
+    nrf: 24.2
+    nr: 34.5
+    lim: 10.4
     penalties:
-      satFat: 4.6
+      satFat: 4.7
       freeSugar: 0.1
-      sodium: 4.2
-    coverage: 1
+      sodium: 5.5
+    coverage: 0.99
     energySources:
       - name: "pearl barley"
         pct: 41
@@ -172,51 +172,47 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 81
-    copper: 75
+    copper: 73
     vitK: 56
     niacin: 54
     selenium: 33
-    vitB6: 32
+    vitB6: 31
     magnesium: 27
     phosphorus: 26
     vitE: 25
     iron: 23
     calcium: 20
-    thiamin: 19
-    zinc: 19
+    zinc: 18
+    thiamin: 17
     folate: 17
-    vitA: 13
-    vitC: 12
+    vitA: 12
     potassium: 12
-    riboflavin: 11
-    pantothenicAcid: 11
+    vitC: 11
   processing:
-    minimallyProcessedPct: 90.5
-    ultraProcessedPct: 1
+    minimallyProcessedPct: 90.7
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 30.35
-    estimatedShare: 0.047
+    load: 29.948
+    estimatedShare: 0.035
     ratios:
-      oligos: 30.35
+      oligos: 29.948
       fructose: 2.366
       polyols: 0
       lactose: 0.113
     perServing:
-      fructan_g: 6.492
-      gos_g: 0.235
+      fructan_g: 6.414
+      gos_g: 0.232
       excessFructose_g: 0.355
       lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 7.194
+      total_g: 7.114
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

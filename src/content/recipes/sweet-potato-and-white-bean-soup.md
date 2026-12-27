@@ -21,9 +21,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: vegetable broth
-    grams: 13.8
+    grams: 14.8
     milliliters: 14.7868
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
   - raw: 1 large onion, chopped
@@ -124,9 +124,9 @@ ingredients:
     quantity: 1440
     unit: ml
     item: low-sodium vegetable broth
-    grams: 1460.8
+    grams: 1440
     milliliters: 1440
-    fdcId: 9000130
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -166,26 +166,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2442
-    protein_g: 17.9
-    fat_g: 18.7
-    satFat_g: 8.6
-    carbs_g: 93.5
-    fiber_g: 15.3
-    sugar_g: 20.7
-    sodium_mg: 335
-    availableCarb_g: 78.2
+    energyKcal: 586
+    energyKj: 2450
+    protein_g: 18.6
+    fat_g: 19.5
+    satFat_g: 9.3
+    carbs_g: 92
+    fiber_g: 16
+    sugar_g: 18.4
+    sodium_mg: 1693
+    availableCarb_g: 75.9
   glycemic:
-    gi: 39
+    gi: 40
     gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 92
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -197,17 +197,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.7
-    nr: 77.6
-    lim: 10.9
+    nrf: 57
+    nr: 77.7
+    lim: 20.8
     penalties:
-      satFat: 7.4
-      freeSugar: 1
-      sodium: 2.5
-    coverage: 1
+      satFat: 7.9
+      freeSugar: 0.3
+      sodium: 12.6
+    coverage: 0.98
     energySources:
       - name: "sweet potatoes"
-        pct: 38
+        pct: 37
       - name: "cannellini beans"
         pct: 20
       - name: "almond butter"
@@ -222,10 +222,10 @@ nutrition:
     vitC: 60
     pantothenicAcid: 46
     vitB6: 46
-    magnesium: 42
+    magnesium: 41
     niacin: 37
-    potassium: 37
     vitE: 36
+    potassium: 36
     iron: 35
     folate: 33
     phosphorus: 31
@@ -236,34 +236,32 @@ nutrition:
     selenium: 15
     choline: 14
   processing:
-    minimallyProcessedPct: 83.2
-    ultraProcessedPct: 16.8
+    minimallyProcessedPct: 83
+    ultraProcessedPct: 14.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
-      - "low-sodium vegetable broth"
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.509
-    estimatedShare: 0.255
+    load: 15.913
+    estimatedShare: 0.143
     ratios:
-      oligos: 18.509
+      oligos: 15.913
       fructose: 0.298
       polyols: 1.867
       lactose: 0
     perServing:
-      fructan_g: 3.462
-      gos_g: 0.517
+      fructan_g: 3.017
+      gos_g: 0.443
       excessFructose_g: 0.045
       lactose_g: 0
       sorbitol_g: 0.042
       mannitol_g: 0.373
-      total_g: 4.439
+      total_g: 3.92
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

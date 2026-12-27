@@ -75,7 +75,7 @@ ingredients:
     item: vegetable broth
     grams: 235
     milliliters: 235
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tsp ground sweet paprika
@@ -159,26 +159,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 774
-    energyKj: 3239
+    energyKcal: 773
+    energyKj: 3235
     protein_g: 37.8
-    fat_g: 34.3
-    satFat_g: 9.2
-    carbs_g: 85.9
-    fiber_g: 14.7
-    sugar_g: 18.2
-    sodium_mg: 982
-    availableCarb_g: 71.2
+    fat_g: 34.4
+    satFat_g: 9.3
+    carbs_g: 85.6
+    fiber_g: 14.8
+    sugar_g: 18
+    sodium_mg: 1061
+    availableCarb_g: 70.8
   glycemic:
-    gi: 48
+    gi: 49
     gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -190,13 +190,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.9
-    nr: 46.4
-    lim: 11.5
+    nrf: 34.2
+    nr: 46.3
+    lim: 12
     penalties:
-      satFat: 5.9
+      satFat: 6
       freeSugar: 0
-      sodium: 5.5
+      sodium: 6
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -209,54 +209,53 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 153
-    copper: 78
+    copper: 77
     folate: 69
     niacin: 67
-    thiamin: 50
     phosphorus: 50
-    vitC: 49
+    thiamin: 49
     selenium: 49
+    vitC: 48
     calcium: 45
-    riboflavin: 42
+    riboflavin: 41
     zinc: 37
     vitB6: 36
     magnesium: 32
     vitE: 31
     iron: 28
     potassium: 27
-    vitK: 23
-    pantothenicAcid: 23
-    vitA: 18
+    vitK: 22
+    pantothenicAcid: 22
+    vitA: 17
     choline: 16
     vitB12: 11
   processing:
-    minimallyProcessedPct: 46.3
-    ultraProcessedPct: 6.3
+    minimallyProcessedPct: 46.4
+    ultraProcessedPct: 6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.984
-    estimatedShare: 0.026
+    load: 14.764
+    estimatedShare: 0.014
     ratios:
-      oligos: 14.984
+      oligos: 14.764
       fructose: 5.076
       polyols: 0.016
       lactose: 0.045
     perServing:
-      fructan_g: 2.673
-      gos_g: 0.854
+      fructan_g: 2.63
+      gos_g: 0.852
       excessFructose_g: 0.761
       lactose_g: 0.045
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 4.336
+      total_g: 4.292
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -126,9 +126,9 @@ ingredients:
     quantity: 720
     unit: ml
     item: low-sodium vegetable broth
-    grams: 730.4
+    grams: 720
     milliliters: 720
-    fdcId: 9000130
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -205,26 +205,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 536
-    energyKj: 2243
-    protein_g: 31.4
-    fat_g: 15
-    satFat_g: 1.7
-    carbs_g: 83.5
-    fiber_g: 29.4
-    sugar_g: 13.3
-    sodium_mg: 209
-    availableCarb_g: 54.2
+    energyKcal: 537
+    energyKj: 2248
+    protein_g: 31.9
+    fat_g: 15.5
+    satFat_g: 2.2
+    carbs_g: 82.5
+    fiber_g: 29.9
+    sugar_g: 11.8
+    sodium_mg: 1111
+    availableCarb_g: 52.6
   glycemic:
     gi: 22
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -236,14 +236,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73.9
-    nr: 78.3
-    lim: 4.5
+    nrf: 66.8
+    nr: 78.5
+    lim: 11.6
     penalties:
-      satFat: 1.6
-      freeSugar: 1.2
-      sodium: 1.7
-    coverage: 1
+      satFat: 2
+      freeSugar: 0.6
+      sodium: 9
+    coverage: 0.98
     energySources:
       - name: "black lentils"
         pct: 54
@@ -259,7 +259,7 @@ nutrition:
     manganese: 104
     riboflavin: 100
     vitK: 99
-    niacin: 53
+    niacin: 54
     vitE: 50
     iron: 49
     vitC: 41
@@ -274,12 +274,11 @@ nutrition:
     folate: 29
     calcium: 13
   processing:
-    minimallyProcessedPct: 69.6
-    ultraProcessedPct: 30.4
+    minimallyProcessedPct: 69.5
+    ultraProcessedPct: 28.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "low-sodium vegetable broth"
       - "tomato sauce"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
@@ -287,21 +286,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.135
-    estimatedShare: 0.392
+    load: 16.413
+    estimatedShare: 0.336
     ratios:
-      oligos: 18.135
+      oligos: 16.413
       fructose: 0.16
       polyols: 0.11
       lactose: 0
     perServing:
-      fructan_g: 2.922
-      gos_g: 1.138
+      fructan_g: 2.627
+      gos_g: 1.089
       excessFructose_g: 0.024
       lactose_g: 0
       sorbitol_g: 0.022
       mannitol_g: 0
-      total_g: 4.107
+      total_g: 3.762
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

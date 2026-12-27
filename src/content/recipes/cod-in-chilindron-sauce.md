@@ -73,7 +73,7 @@ ingredients:
     item: vegetable broth
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp lemon juice
@@ -128,23 +128,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1057
+    energyKcal: 252
+    energyKj: 1055
     protein_g: 23.1
-    fat_g: 11.2
+    fat_g: 11.3
     satFat_g: 1.7
-    carbs_g: 17
-    fiber_g: 4
+    carbs_g: 16.8
+    fiber_g: 4.1
     sugar_g: 9.1
-    sodium_mg: 352
-    availableCarb_g: 12.3
+    sodium_mg: 385
+    availableCarb_g: 12.2
   glycemic:
     gi: 33
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 50
   nutriScore:
     grade: A
     points: -2
@@ -159,13 +159,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 104.5
-    nr: 114
-    lim: 9.5
+    nrf: 103.8
+    nr: 113.9
+    lim: 10.2
     penalties:
-      satFat: 3.3
+      satFat: 3.4
       freeSugar: 0.1
-      sodium: 6.1
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -177,7 +177,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 121
+    vitC: 120
     vitK: 48
     niacin: 37
     vitE: 34
@@ -186,39 +186,37 @@ nutrition:
     potassium: 22
     magnesium: 17
     manganese: 17
-    vitA: 15
+    vitA: 14
     iron: 14
-    thiamin: 13
-    riboflavin: 13
+    thiamin: 12
+    riboflavin: 12
     pantothenicAcid: 11
     folate: 11
   processing:
-    minimallyProcessedPct: 85.9
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 86
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.605
-    estimatedShare: 0.026
+    load: 7.511
+    estimatedShare: 0.014
     ratios:
-      oligos: 7.605
+      oligos: 7.511
       fructose: 3.099
       polyols: 0.158
       lactose: 0
     perServing:
-      fructan_g: 1.455
-      gos_g: 0.066
+      fructan_g: 1.437
+      gos_g: 0.065
       excessFructose_g: 0.465
       lactose_g: 0
       sorbitol_g: 0.032
       mannitol_g: 0
-      total_g: 2.018
+      total_g: 1.999
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

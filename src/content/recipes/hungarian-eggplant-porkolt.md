@@ -82,9 +82,9 @@ ingredients:
     quantity: 250
     unit: ml
     item: vegetable stock
-    grams: 233.5
+    grams: 250
     milliliters: 250
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tsp fine salt
@@ -138,18 +138,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 211
-    energyKj: 882
+    energyKcal: 210
+    energyKj: 880
     protein_g: 5.5
-    fat_g: 12.1
-    satFat_g: 1.3
-    carbs_g: 25
-    fiber_g: 10
-    sugar_g: 12.3
-    sodium_mg: 771
-    availableCarb_g: 14.9
+    fat_g: 12.2
+    satFat_g: 1.4
+    carbs_g: 24.8
+    fiber_g: 10.1
+    sugar_g: 12.1
+    sodium_mg: 867
+    availableCarb_g: 14.5
   glycemic:
-    gi: 31
+    gi: 32
     gl: 4
     giBand: low
     glBand: low
@@ -169,14 +169,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.3
-    nr: 100.4
-    lim: 19.2
+    nrf: 78.6
+    nr: 100.1
+    lim: 21.5
     penalties:
-      satFat: 3.1
+      satFat: 3.4
       freeSugar: 0.1
-      sodium: 15.9
-    coverage: 1
+      sodium: 17.9
+    coverage: 0.99
     energySources:
       - name: "sunflower oil"
         pct: 44
@@ -189,47 +189,46 @@ nutrition:
   micronutrients:
     vitC: 66
     vitK: 49
-    manganese: 36
     vitE: 35
-    copper: 33
+    manganese: 35
+    copper: 32
     vitB6: 21
-    niacin: 19
-    potassium: 19
-    vitA: 15
+    niacin: 18
+    potassium: 18
+    vitA: 14
     folate: 14
     magnesium: 14
-    riboflavin: 13
     pantothenicAcid: 13
-    thiamin: 12
+    riboflavin: 12
+    thiamin: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 91.1
-    ultraProcessedPct: 8.9
+    minimallyProcessedPct: 91.4
+    ultraProcessedPct: 7.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.131
-    estimatedShare: 0.039
+    load: 11.929
+    estimatedShare: 0.023
     ratios:
-      oligos: 12.131
+      oligos: 11.929
       fructose: 1.435
       polyols: 0.121
       lactose: 0.068
     perServing:
-      fructan_g: 2.249
-      gos_g: 0.208
+      fructan_g: 2.21
+      gos_g: 0.207
       excessFructose_g: 0.215
       lactose_g: 0.068
       sorbitol_g: 0.024
       mannitol_g: 0
-      total_g: 2.764
+      total_g: 2.723
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

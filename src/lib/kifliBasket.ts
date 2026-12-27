@@ -7,6 +7,8 @@
  * and disqualifying `not` words, all accent-folded). The favourites themselves are fetched live
  * and never stored. Amounts are metric: a line's stored grams (or millilitres, read as grams)
  * times servings ÷ the recipe's servings, divided by the product's pack weight and rounded up.
+ * A food bought as whole units (`units`: stock cubes) is rounded up to whole units first, and a
+ * food made from them (a broth) needs one unit per `madeGrams` of the line.
  */
 
 export interface KifliTerms {
@@ -15,6 +17,11 @@ export interface KifliTerms {
   not?: string[];
   /** Never bought (water, ice). */
   skip?: boolean;
+  /**
+   * Bought as whole units of `unitGrams` (a stock cube). With `madeGrams`, the line's food is made
+   * from the units (a broth from cubes): one unit per `madeGrams` of the line.
+   */
+  units?: { unitGrams: number; madeGrams?: number };
 }
 
 export interface KifliFavourite {
@@ -29,6 +36,8 @@ export interface BasketLine {
   fdcId?: number | null;
   grams?: number | null;
   milliliters?: number | null;
+  /** Never bought: the line stands for what the recipe itself makes (`yieldLine`). */
+  skip?: boolean;
 }
 
 export interface PlannedItem {
@@ -39,6 +48,8 @@ export interface PlannedItem {
   /** Packs to add; filled in by `withPacks` once pack sizes are known. */
   quantity: number;
   packGrams: number | null;
+  /** Weight of one unit when the product is bought as whole units (stock cubes). */
+  unitGrams?: number;
   lines: string[];
 }
 
@@ -117,6 +128,21 @@ export function needGrams(line: BasketLine, factor: number): number | null {
 }
 
 /**
+ * A line's amount of the product it is bought as: its metric amount (`needGrams`), or for a food
+ * made from units (a broth from stock cubes) the units' weight, one unit per `madeGrams`.
+ */
+export function productGrams(line: BasketLine, factor: number, terms?: KifliTerms): number | null {
+  const g = needGrams(line, factor);
+  const u = terms?.units;
+  return g != null && u?.madeGrams ? (g / u.madeGrams) * u.unitGrams : g;
+}
+
+/** Whole units covering `grams` of a product bought as units of `unitGrams`, at least one. */
+export function wholeUnits(grams: number, unitGrams: number): number {
+  return Math.max(1, Math.ceil(grams / unitGrams - 1e-9));
+}
+
+/**
  * Pack weight in grams from kifli's `textualAmount` ("500 g", "kb. 120 g", "1 kg", "330 ml",
  * "1,5 l"; millilitres read as grams). Null for counts ("6 db") or anything else.
  */
@@ -128,6 +154,12 @@ export function packGrams(textualAmount: string | null | undefined): number | nu
   const per = { kg: 1000, g: 1, l: 1000, ml: 1, dl: 100, cl: 10 }[m[2].toLowerCase() as 'kg'];
   const g = n * per;
   return g > 0 ? g : null;
+}
+
+/** Units in a pack from kifli's `textualAmount` ("6 db", "6db"), or null. */
+export function packCount(textualAmount: string | null | undefined): number | null {
+  const m = /(\d+)\s*db\b/i.exec(textualAmount ?? '');
+  return m && Number(m[1]) > 0 ? Number(m[1]) : null;
 }
 
 /** Packs covering `need` grams: rounded up, at least one; one when either amount is unknown. */
@@ -151,7 +183,7 @@ export function planBasket(
   const byProduct = new Map<number, PlannedItem>();
   lines.forEach((line, i) => {
     const t = line.fdcId != null ? terms[String(line.fdcId)] : undefined;
-    if (off[i] || t?.skip) {
+    if (off[i] || t?.skip || line.skip) {
       plan.skipped.push(line.name);
       return;
     }
@@ -164,26 +196,33 @@ export function planBasket(
       plan.soldOut.push({ line: line.name, productName: f.productName });
       return;
     }
-    const need = needGrams(line, factor);
+    const need = productGrams(line, factor, t);
     const item = byProduct.get(f.productId);
     if (item) {
       item.lines.push(line.name);
       item.needGrams = item.needGrams == null ? need : need == null ? item.needGrams : item.needGrams + need;
     } else {
-      const fresh: PlannedItem = { productId: f.productId, productName: f.productName, needGrams: need, quantity: 1, packGrams: null, lines: [line.name] };
+      const fresh: PlannedItem = { productId: f.productId, productName: f.productName, needGrams: need, quantity: 1, packGrams: null, ...(t?.units ? { unitGrams: t.units.unitGrams } : {}), lines: [line.name] };
       byProduct.set(f.productId, fresh);
       plan.items.push(fresh);
     }
   });
+  // A product bought as whole units: the merged lines' need rounded up to whole units.
+  for (const it of plan.items) if (it.unitGrams && it.needGrams != null) it.needGrams = wholeUnits(it.needGrams, it.unitGrams) * it.unitGrams;
   return plan;
 }
 
-/** Fill in pack sizes and pack counts from product details (productId → textualAmount). */
+/**
+ * Fill in pack sizes and pack counts from product details (productId → textualAmount). A pack
+ * given as a count ("6 db") of a product bought as units weighs that many units.
+ */
 export function withPacks(plan: BasketPlan, amounts: Record<string, string | null | undefined>): BasketPlan {
   return {
     ...plan,
     items: plan.items.map((it) => {
-      const pack = packGrams(amounts[String(it.productId)]);
+      const text = amounts[String(it.productId)];
+      const count = it.unitGrams ? packCount(text) : null;
+      const pack = packGrams(text) ?? (count != null ? count * it.unitGrams! : null);
       return { ...it, packGrams: pack, quantity: packsFor(it.needGrams, pack) };
     }),
   };
@@ -207,19 +246,21 @@ export function claudeBasketPrompt(
   const rows: string[] = [];
   lines.forEach((line, i) => {
     const t = line.fdcId != null ? terms[String(line.fdcId)] : undefined;
-    if (off[i] || t?.skip) return;
-    const need = needGrams(line, factor);
+    if (off[i] || t?.skip || line.skip) return;
+    const need = productGrams(line, factor, t);
+    const u = t?.units;
+    const asUnits = u && need != null ? ` (${wholeUnits(need, u.unitGrams)} whole ${u.unitGrams} g stock cubes${u.madeGrams ? `, one per ${u.madeGrams} g of broth` : ''})` : '';
     const words = t?.any.length
       ? ` — product words: ${t.any.join(' / ')}${t.also?.length ? ` + ${t.also.join(' / ')}` : ''}${t.not?.length ? ` (not: ${t.not.map((w) => w.trim()).join(', ')})` : ''}`
       : '';
-    rows.push(`- ${line.name}: ${need != null ? fmtGrams(need) : 'some'}${words}`);
+    rows.push(`- ${line.name}: ${need != null ? fmtGrams(need) : 'some'}${asUnits}${words}`);
   });
   return [
     `Using the kifli connector, put the ingredients for "${title}" (${servings} ${servings === 1 ? 'serving' : 'servings'}) into my kifli basket.`,
     '',
     'Rules:',
     '1. Call get_all_user_favorites and pick each ingredient ONLY from my favourites, matching the Hungarian product words (ignore accents; skip products whose name has a "not" word, and snacks or products where the ingredient is only a flavour or packed in it). Never substitute a non-favourite.',
-    '2. Read pack sizes with get_product_details (textualAmount; ml counts as g). Packs = amount ÷ pack size, rounded up, at least 1. Merge lines that land on the same product.',
+    '2. Read pack sizes with get_product_details (textualAmount; ml counts as g). Packs = amount ÷ pack size, rounded up, at least 1. Merge lines that land on the same product. Stock cubes: round the merged amount up to whole cubes first; a pack given as a count ("6 db") holds that many cubes.',
     '3. Show me the plan (packs × product — for which lines) and clearly WARN about ingredients with no favourite and favourites that are sold out.',
     '4. Add to the cart with add_items_to_cart only after I confirm. Never check out or change delivery or payment.',
     '',

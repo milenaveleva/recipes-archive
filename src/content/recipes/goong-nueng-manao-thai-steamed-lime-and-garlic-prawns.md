@@ -65,9 +65,9 @@ ingredients:
     quantity: 100
     unit: ml
     item: vegetable stock
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: raw
   - raw: 45 ml fish sauce
@@ -111,23 +111,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 436
-    energyKj: 1822
+    energyKcal: 435
+    energyKj: 1820
     protein_g: 33.9
-    fat_g: 3
-    satFat_g: 0.6
-    carbs_g: 70
-    fiber_g: 3.6
-    sugar_g: 7.9
-    sodium_mg: 2502
-    availableCarb_g: 66.5
+    fat_g: 3.1
+    satFat_g: 0.7
+    carbs_g: 69.8
+    fiber_g: 3.7
+    sugar_g: 7.8
+    sodium_mg: 2579
+    availableCarb_g: 66.1
   glycemic:
     gi: 68
     gl: 43
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: C
     points: 5
@@ -142,13 +142,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.8
-    nr: 56.8
-    lim: 28.1
+    nrf: 27.7
+    nr: 56.6
+    lim: 29
     penalties:
-      satFat: 0.7
+      satFat: 0.8
       freeSugar: 2.4
-      sodium: 25
+      sodium: 25.8
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -159,48 +159,46 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 143
-    copper: 97
-    niacin: 64
+    copper: 96
+    niacin: 63
     magnesium: 55
     vitB6: 40
     phosphorus: 40
     vitC: 39
     zinc: 38
     vitK: 29
-    thiamin: 26
+    thiamin: 25
     pantothenicAcid: 22
     vitE: 20
     potassium: 18
     iron: 16
-    calcium: 13
+    calcium: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 97.2
-    ultraProcessedPct: 0.6
+    minimallyProcessedPct: 97.4
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.038
-    estimatedShare: 0.069
+    load: 5.877
+    estimatedShare: 0.044
     ratios:
-      oligos: 6.038
+      oligos: 5.877
       fructose: 2.379
       polyols: 0.04
       lactose: 0
     perServing:
-      fructan_g: 1.147
-      gos_g: 0.078
+      fructan_g: 1.116
+      gos_g: 0.076
       excessFructose_g: 0.357
       lactose_g: 0
       sorbitol_g: 0.008
       mannitol_g: 0
-      total_g: 1.589
+      total_g: 1.557
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

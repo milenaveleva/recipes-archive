@@ -94,9 +94,9 @@ ingredients:
     quantity: 1200
     unit: ml
     item: vegetable broth
-    grams: 1120.9
+    grams: 1200
     milliliters: 1200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -112,26 +112,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 263
-    energyKj: 1100
+    energyKcal: 260
+    energyKj: 1087
     protein_g: 13.4
-    fat_g: 7.8
-    satFat_g: 1.3
-    carbs_g: 36
-    fiber_g: 2.5
-    sugar_g: 4
-    sodium_mg: 1412
-    availableCarb_g: 33.5
+    fat_g: 8.2
+    satFat_g: 1.8
+    carbs_g: 34.7
+    fiber_g: 3.1
+    sugar_g: 3
+    sodium_mg: 1874
+    availableCarb_g: 31.6
   glycemic:
-    gi: 49
+    gi: 51
     gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -141,70 +141,69 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.033
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 15.8
-    nr: 42.6
-    lim: 26.8
+    nrf: 4.9
+    nr: 40.7
+    lim: 35.8
     penalties:
-      satFat: 2.5
+      satFat: 3.5
       freeSugar: 1
-      sodium: 23.3
-    coverage: 1
+      sodium: 31.4
+    coverage: 0.95
     energySources:
       - name: "wonton wrappers"
-        pct: 53
+        pct: 54
       - name: "tofu"
-        pct: 21
+        pct: 22
       - name: "sesame oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 43
     selenium: 42
-    vitK: 36
-    niacin: 36
-    thiamin: 31
-    copper: 30
+    manganese: 42
+    vitK: 35
+    niacin: 34
+    thiamin: 27
+    copper: 27
     folate: 26
-    riboflavin: 25
-    iron: 20
-    calcium: 19
-    pantothenicAcid: 16
-    vitB6: 13
-    magnesium: 12
-    phosphorus: 12
-    zinc: 12
-    vitC: 11
+    riboflavin: 21
+    iron: 19
+    calcium: 18
+    pantothenicAcid: 13
+    vitB6: 12
+    magnesium: 11
+    phosphorus: 11
+    zinc: 11
+    vitC: 10
   processing:
-    minimallyProcessedPct: 17.8
-    ultraProcessedPct: 59
+    minimallyProcessedPct: 18
+    ultraProcessedPct: 54
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "wonton wrappers"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.234
-    estimatedShare: 0.322
+    load: 6.268
+    estimatedShare: 0.227
     ratios:
-      oligos: 7.234
+      oligos: 6.268
       fructose: 0.119
       polyols: 0.074
       lactose: 0
     perServing:
-      fructan_g: 1.343
-      gos_g: 0.225
+      fructan_g: 1.157
+      gos_g: 0.217
       excessFructose_g: 0.018
       lactose_g: 0
       sorbitol_g: 0.015
       mannitol_g: 0
-      total_g: 1.6
+      total_g: 1.407
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

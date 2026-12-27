@@ -30,7 +30,7 @@ ingredients:
     item: hot vegetable broth
     grams: 530
     milliliters: 530
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -126,23 +126,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1787
-    protein_g: 8.5
-    fat_g: 1
-    satFat_g: 0.2
-    carbs_g: 101.2
-    fiber_g: 10.4
-    sugar_g: 23.2
-    sodium_mg: 945
-    availableCarb_g: 90.8
+    energyKcal: 423
+    energyKj: 1771
+    protein_g: 8.4
+    fat_g: 1.3
+    satFat_g: 0.7
+    carbs_g: 99.8
+    fiber_g: 11
+    sugar_g: 22.3
+    sodium_mg: 1302
+    availableCarb_g: 88.9
   glycemic:
-    gi: 44
+    gi: 45
     gl: 38
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 96
   nutriScore:
     grade: B
     points: 1
@@ -150,73 +150,71 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.024
   balance:
     score: 8
     band: high
-    nrf: 86.2
-    nr: 96.6
-    lim: 10.4
+    nrf: 81.3
+    nr: 96
+    lim: 14.7
     penalties:
-      satFat: 0.3
+      satFat: 0.8
       freeSugar: 0.5
-      sodium: 9.6
-    coverage: 1
+      sodium: 13.4
+    coverage: 0.98
     energySources:
       - name: "sweet potatoes"
-        pct: 86
+        pct: 87
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 168
-    vitC: 92
-    copper: 86
-    pantothenicAcid: 67
-    vitB6: 64
-    manganese: 59
-    vitK: 39
-    potassium: 34
-    thiamin: 33
-    niacin: 29
-    riboflavin: 28
-    magnesium: 21
-    phosphorus: 20
+    vitA: 165
+    vitC: 91
+    copper: 83
+    pantothenicAcid: 64
+    vitB6: 62
+    manganese: 58
+    vitK: 37
+    potassium: 33
+    thiamin: 29
+    niacin: 27
+    riboflavin: 24
+    magnesium: 20
+    phosphorus: 19
     folate: 16
     iron: 16
     zinc: 16
     vitE: 14
     choline: 12
-    calcium: 12
+    calcium: 11
   processing:
-    minimallyProcessedPct: 96.7
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 97.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "hot vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.02
-    estimatedShare: 0.123
+    load: 16.028
+    estimatedShare: 0.069
     ratios:
-      oligos: 17.02
+      oligos: 16.028
       fructose: 0.971
       polyols: 0.038
       lactose: 0
     perServing:
-      fructan_g: 3.263
-      gos_g: 0.141
+      fructan_g: 3.073
+      gos_g: 0.133
       excessFructose_g: 0.146
       lactose_g: 0
       sorbitol_g: 0.008
       mannitol_g: 0
-      total_g: 3.557
+      total_g: 3.359
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

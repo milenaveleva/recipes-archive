@@ -76,9 +76,9 @@ ingredients:
     quantity: 600
     unit: ml
     item: vegetable stock
-    grams: 560.5
+    grams: 600
     milliliters: 600
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -164,26 +164,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 530
-    energyKj: 2217
-    protein_g: 24.3
-    fat_g: 9.4
-    satFat_g: 1.7
-    carbs_g: 93.4
-    fiber_g: 12.7
-    sugar_g: 8.7
-    sodium_mg: 658
-    availableCarb_g: 80.8
+    energyKcal: 528
+    energyKj: 2210
+    protein_g: 24.2
+    fat_g: 9.6
+    satFat_g: 2
+    carbs_g: 92.7
+    fiber_g: 13
+    sugar_g: 8.2
+    sodium_mg: 889
+    availableCarb_g: 79.8
   glycemic:
-    gi: 44
+    gi: 45
     gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -193,16 +193,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 50.3
-    nr: 57.5
-    lim: 7.2
+    nrf: 47.7
+    nr: 57.1
+    lim: 9.4
     penalties:
-      satFat: 1.6
+      satFat: 1.9
       freeSugar: 0.2
-      sodium: 5.4
-    coverage: 1
+      sodium: 7.3
+    coverage: 0.99
     energySources:
       - name: "red lentils"
         pct: 41
@@ -214,51 +214,49 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 224
-    manganese: 125
-    copper: 120
-    niacin: 63
-    iron: 52
-    thiamin: 44
+    manganese: 124
+    copper: 118
+    niacin: 62
+    iron: 51
+    thiamin: 42
     folate: 42
     magnesium: 39
-    zinc: 35
-    vitB6: 34
-    phosphorus: 33
-    vitA: 30
-    vitC: 28
+    zinc: 34
+    vitB6: 33
+    phosphorus: 32
+    vitA: 28
+    vitC: 27
     vitE: 25
-    pantothenicAcid: 25
-    potassium: 25
-    riboflavin: 20
+    potassium: 24
+    pantothenicAcid: 23
     selenium: 19
+    riboflavin: 18
     calcium: 12
   processing:
-    minimallyProcessedPct: 92.1
-    ultraProcessedPct: 1.4
+    minimallyProcessedPct: 92.4
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.634
-    estimatedShare: 0.481
+    load: 12.151
+    estimatedShare: 0.464
     ratios:
-      oligos: 12.634
+      oligos: 12.151
       fructose: 2.272
       polyols: 0
       lactose: 0.443
     perServing:
-      fructan_g: 2.079
-      gos_g: 0.839
+      fructan_g: 1.986
+      gos_g: 0.835
       excessFructose_g: 0.341
       lactose_g: 0.443
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.702
+      total_g: 3.606
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

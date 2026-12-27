@@ -72,9 +72,9 @@ ingredients:
     quantity: 800
     unit: ml
     item: vegetable broth
-    grams: 747.3
+    grams: 800
     milliliters: 800
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 150 g plant-based sour cream
@@ -138,26 +138,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 380
-    energyKj: 1589
-    protein_g: 21
-    fat_g: 9.6
-    satFat_g: 1.4
-    carbs_g: 58.1
-    fiber_g: 11.5
-    sugar_g: 6.6
-    sodium_mg: 602
-    availableCarb_g: 46.6
+    energyKcal: 378
+    energyKj: 1580
+    protein_g: 20.9
+    fat_g: 9.9
+    satFat_g: 1.8
+    carbs_g: 57.2
+    fiber_g: 11.9
+    sugar_g: 6
+    sodium_mg: 910
+    availableCarb_g: 45.3
   glycemic:
-    gi: 17
+    gi: 18
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -169,14 +169,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.2
-    nr: 65.2
-    lim: 9
+    nrf: 51.4
+    nr: 64.4
+    lim: 13
     penalties:
-      satFat: 1.9
+      satFat: 2.3
       freeSugar: 0.2
-      sodium: 6.9
-    coverage: 1
+      sodium: 10.5
+    coverage: 0.98
     energySources:
       - name: "red lentils"
         pct: 66
@@ -185,50 +185,48 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 84
-    vitK: 70
-    manganese: 69
-    vitA: 43
-    vitC: 40
-    niacin: 32
-    iron: 31
-    thiamin: 27
+    copper: 82
+    vitK: 69
+    manganese: 68
+    vitA: 40
+    vitC: 39
+    niacin: 31
+    iron: 30
     zinc: 25
+    thiamin: 24
     folate: 24
-    vitB6: 22
+    vitB6: 21
     phosphorus: 20
-    potassium: 16
     vitE: 15
+    potassium: 15
     magnesium: 14
-    riboflavin: 12
   processing:
-    minimallyProcessedPct: 93.3
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 93.8
+    ultraProcessedPct: 4.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.392
-    estimatedShare: 0.465
+    load: 11.748
+    estimatedShare: 0.439
     ratios:
-      oligos: 12.392
+      oligos: 11.748
       fructose: 0.576
       polyols: 2.074
       lactose: 0.068
     perServing:
-      fructan_g: 2.027
-      gos_g: 0.825
+      fructan_g: 1.903
+      gos_g: 0.82
       excessFructose_g: 0.086
       lactose_g: 0.068
       sorbitol_g: 0.053
       mannitol_g: 0.415
-      total_g: 3.473
+      total_g: 3.344
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

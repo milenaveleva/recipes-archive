@@ -92,7 +92,7 @@ ingredients:
     item: vegetable broth
     grams: 180
     milliliters: 180
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 2 tbsp lemon juice
@@ -134,16 +134,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 500
-    energyKj: 2092
+    energyKcal: 499
+    energyKj: 2090
     protein_g: 27.9
     fat_g: 14.8
-    satFat_g: 2.5
-    carbs_g: 68.9
-    fiber_g: 9.8
-    sugar_g: 10.7
-    sodium_mg: 512
-    availableCarb_g: 59
+    satFat_g: 2.6
+    carbs_g: 68.6
+    fiber_g: 9.9
+    sugar_g: 10.5
+    sodium_mg: 573
+    availableCarb_g: 58.7
   glycemic:
     gi: 51
     gl: 29
@@ -165,13 +165,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
-    nr: 51.5
-    lim: 8.4
+    nrf: 42.3
+    nr: 51.3
+    lim: 9
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 1.4
-      sodium: 4.5
+      sodium: 5
     coverage: 1
     energySources:
       - name: "whole-wheat capellini"
@@ -183,31 +183,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 115
     selenium: 114
+    manganese: 114
     niacin: 66
     copper: 63
     vitK: 54
     vitE: 38
     magnesium: 37
     iron: 33
-    thiamin: 26
+    thiamin: 25
     zinc: 25
-    vitB6: 22
     phosphorus: 22
+    vitB6: 21
     vitC: 20
-    pantothenicAcid: 20
-    riboflavin: 16
+    pantothenicAcid: 19
     potassium: 16
+    riboflavin: 15
     folate: 15
     calcium: 15
   processing:
-    minimallyProcessedPct: 92.5
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 92.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
@@ -216,18 +214,18 @@ nutrition:
     load: 2.865
     estimatedShare: 0.006
     ratios:
-      oligos: 1.211
+      oligos: 1.043
       fructose: 2.852
       polyols: 0.013
       lactose: 0
     perServing:
-      fructan_g: 0.261
-      gos_g: 0.037
+      fructan_g: 0.228
+      gos_g: 0.036
       excessFructose_g: 0.428
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 0.728
+      total_g: 0.695
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

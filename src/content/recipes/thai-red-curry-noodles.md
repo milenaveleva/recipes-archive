@@ -41,9 +41,9 @@ ingredients:
     quantity: 60
     unit: ml
     item: vegetable broth
-    grams: 56
+    grams: 60
     milliliters: 60
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -132,10 +132,10 @@ nutrition:
     fat_g: 15.5
     satFat_g: 7.4
     carbs_g: 70.5
-    fiber_g: 4.2
+    fiber_g: 4.3
     sugar_g: 6
-    sodium_mg: 341
-    availableCarb_g: 66.3
+    sodium_mg: 359
+    availableCarb_g: 66.2
   glycemic:
     gi: 49
     gl: 32
@@ -157,13 +157,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.4
-    nr: 23.3
-    lim: 12.8
+    nrf: 10.2
+    nr: 23.2
+    lim: 13
     penalties:
       satFat: 8
       freeSugar: 1.6
-      sodium: 3.2
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "pad thai brown rice noodles"
@@ -180,36 +180,35 @@ nutrition:
     manganese: 23
     copper: 19
     vitK: 17
-    iron: 17
+    iron: 16
     vitE: 11
   processing:
     minimallyProcessedPct: 82.4
-    ultraProcessedPct: 15.1
+    ultraProcessedPct: 14.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "reduced-fat coconut milk"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.666
-    estimatedShare: 0.407
+    load: 4.628
+    estimatedShare: 0.403
     ratios:
-      oligos: 4.666
+      oligos: 4.628
       fructose: 1.564
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.899
+      fructan_g: 0.892
       gos_g: 0.104
       excessFructose_g: 0.235
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.238
+      total_g: 1.23
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

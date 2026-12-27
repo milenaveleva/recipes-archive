@@ -65,9 +65,9 @@ ingredients:
     quantity: 250
     unit: ml
     item: vegetable stock
-    grams: 233.5
+    grams: 250
     milliliters: 250
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 3 tbsp extra virgin olive oil
@@ -122,16 +122,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 395
-    energyKj: 1651
+    energyKcal: 394
+    energyKj: 1648
     protein_g: 7.9
     fat_g: 28.6
-    satFat_g: 3.5
-    carbs_g: 31.6
-    fiber_g: 5.8
-    sugar_g: 7.7
-    sodium_mg: 443
-    availableCarb_g: 20.3
+    satFat_g: 3.6
+    carbs_g: 31.3
+    fiber_g: 5.9
+    sugar_g: 7.5
+    sodium_mg: 540
+    availableCarb_g: 19.9
   glycemic:
     gi: 28
     gl: 7
@@ -153,14 +153,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.9
-    nr: 49.4
-    lim: 9.4
+    nrf: 38.5
+    nr: 49.1
+    lim: 10.6
     penalties:
-      satFat: 4.5
+      satFat: 4.6
       freeSugar: 0.1
-      sodium: 4.9
-    coverage: 1
+      sodium: 6
+    coverage: 0.99
     energySources:
       - name: "celeriac roots"
         pct: 24
@@ -171,32 +171,31 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 149
-    copper: 71
+    vitK: 148
+    copper: 70
     vitE: 56
-    riboflavin: 40
     selenium: 40
+    riboflavin: 39
     pantothenicAcid: 39
-    niacin: 36
+    niacin: 35
     vitB6: 34
     phosphorus: 34
     manganese: 31
     potassium: 26
-    vitC: 25
-    thiamin: 18
+    vitC: 24
     zinc: 18
+    thiamin: 17
     magnesium: 17
     iron: 16
     folate: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 79.8
-    ultraProcessedPct: 20.2
-    band: highly-processed
+    minimallyProcessedPct: 79.9
+    ultraProcessedPct: 19.5
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
-      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -205,18 +204,18 @@ nutrition:
     load: 34.225
     estimatedShare: 0.051
     ratios:
-      oligos: 8.995
+      oligos: 8.793
       fructose: 3.374
       polyols: 34.225
       lactose: 0
     perServing:
-      fructan_g: 1.509
-      gos_g: 0.384
+      fructan_g: 1.47
+      gos_g: 0.383
       excessFructose_g: 0.506
       lactose_g: 0
       sorbitol_g: 0.371
       mannitol_g: 6.845
-      total_g: 9.615
+      total_g: 9.575
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

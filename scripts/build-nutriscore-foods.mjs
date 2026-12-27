@@ -164,7 +164,8 @@ export function classify(f) {
   // A blend holding an authorised sweetener is one; polyols alone (erythritol) are not.
   if (NNS.test(d)) return { class: 'nns', group: 'non-nutritive sweetener', rule: 'nns' };
   // Dashi, stocks and broths are water extracts (FAQ V11 p. 46: excluded), whatever they extract.
-  if (/\b(dashi|stocks?|broths?|bouillon|consomme|court[- ]bouillon)\b/i.test(d) && !/\b(cubes?|granules|powder|concentrate|paste|dehydrated)\b/i.test(d)) {
+  // A broth "prepared from" a cube is the made-up broth, not the cube.
+  if (/\b(dashi|stocks?|broths?|bouillon|consomme|court[- ]bouillon)\b/i.test(d) && !/\b(cubes?|granules|powder|concentrate|paste|dehydrated)\b/i.test(d.replace(/\bprepared from\b.*$/i, ''))) {
     return { group: 'water extract (stock, broth, dashi; excluded)', rule: 'out:water-extract' };
   }
 

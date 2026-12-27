@@ -77,9 +77,9 @@ ingredients:
     quantity: 20
     unit: ml
     item: vegetable broth
-    grams: 18.7
+    grams: 20
     milliliters: 20
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 40 g plain yogurt
@@ -203,11 +203,11 @@ nutrition:
     protein_g: 54.3
     fat_g: 84.5
     satFat_g: 51.1
-    carbs_g: 63.8
+    carbs_g: 63.7
     fiber_g: 7.7
     sugar_g: 28.2
-    sodium_mg: 2715
-    availableCarb_g: 56.1
+    sodium_mg: 2731
+    availableCarb_g: 56
   glycemic:
     gi: 58
     gl: 32
@@ -231,7 +231,7 @@ nutrition:
     band: low
     nrf: 7.6
     nr: 40.7
-    lim: 33
+    lim: 33.1
     penalties:
       satFat: 21
       freeSugar: 2.4
@@ -273,7 +273,6 @@ nutrition:
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "cream cheese"
       - "whole-wheat burger buns"
       - "dill pickles"
@@ -282,21 +281,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.858
-    estimatedShare: 0.002
+    load: 32.826
+    estimatedShare: 0.001
     ratios:
-      oligos: 32.858
+      oligos: 32.826
       fructose: 5.389
       polyols: 0.006
       lactose: 5.264
     perServing:
-      fructan_g: 6.188
+      fructan_g: 6.181
       gos_g: 0.471
       excessFructose_g: 0.808
       lactose_g: 5.264
       sorbitol_g: 0
       mannitol_g: 0.001
-      total_g: 12.733
+      total_g: 12.726
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

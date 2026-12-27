@@ -98,9 +98,9 @@ ingredients:
     quantity: 700
     unit: ml
     item: vegetable broth
-    grams: 653.9
+    grams: 700
     milliliters: 700
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 3 tbsp extra virgin olive oil
@@ -134,26 +134,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 555
-    energyKj: 2320
-    protein_g: 24.4
-    fat_g: 16.4
-    satFat_g: 4.1
-    carbs_g: 84.5
-    fiber_g: 14
-    sugar_g: 6.7
-    sodium_mg: 722
-    availableCarb_g: 70.4
+    energyKcal: 553
+    energyKj: 2313
+    protein_g: 24.3
+    fat_g: 16.6
+    satFat_g: 4.4
+    carbs_g: 83.7
+    fiber_g: 14.4
+    sugar_g: 6.1
+    sodium_mg: 991
+    availableCarb_g: 69.3
   glycemic:
-    gi: 44
+    gi: 45
     gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 98
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -165,14 +165,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.7
-    nr: 43.2
-    lim: 9.6
+    nrf: 30.7
+    nr: 42.7
+    lim: 12
     penalties:
-      satFat: 3.7
+      satFat: 4
       freeSugar: 0.2
-      sodium: 5.7
-    coverage: 1
+      sodium: 7.8
+    coverage: 0.99
     energySources:
       - name: "whole-wheat short pasta"
         pct: 50
@@ -185,49 +185,47 @@ nutrition:
   micronutrients:
     manganese: 136
     selenium: 128
-    copper: 75
-    niacin: 59
+    copper: 73
+    niacin: 57
     zinc: 37
-    phosphorus: 36
     magnesium: 35
-    thiamin: 32
+    phosphorus: 35
+    thiamin: 29
     folate: 29
-    iron: 25
-    vitB6: 23
-    riboflavin: 22
+    iron: 24
+    vitB6: 22
     vitE: 21
-    pantothenicAcid: 21
-    calcium: 20
-    vitA: 19
+    riboflavin: 19
+    pantothenicAcid: 19
+    calcium: 19
+    vitA: 17
     potassium: 15
-    vitK: 14
+    vitK: 13
   processing:
-    minimallyProcessedPct: 89.2
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 89.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.229
-    estimatedShare: 0.175
+    load: 9.666
+    estimatedShare: 0.132
     ratios:
-      oligos: 10.229
+      oligos: 9.666
       fructose: 0.4
       polyols: 1.278
       lactose: 0.113
     perServing:
-      fructan_g: 1.926
-      gos_g: 0.349
+      fructan_g: 1.818
+      gos_g: 0.345
       excessFructose_g: 0.06
       lactose_g: 0.113
       sorbitol_g: 0.016
       mannitol_g: 0.256
-      total_g: 2.72
+      total_g: 2.607
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

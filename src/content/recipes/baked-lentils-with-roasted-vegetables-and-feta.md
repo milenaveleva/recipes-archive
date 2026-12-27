@@ -75,9 +75,9 @@ ingredients:
     quantity: 200
     unit: ml
     item: vegetable stock
-    grams: 186.8
+    grams: 200
     milliliters: 200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
   - raw: 100 g feta
@@ -135,22 +135,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 378
-    energyKj: 1582
+    energyKj: 1580
     protein_g: 22.7
-    fat_g: 6.9
-    satFat_g: 3.9
-    carbs_g: 62.2
-    fiber_g: 11.4
-    sugar_g: 10
-    sodium_mg: 827
-    availableCarb_g: 50.2
+    fat_g: 7
+    satFat_g: 4
+    carbs_g: 62
+    fiber_g: 11.5
+    sugar_g: 9.8
+    sodium_mg: 904
+    availableCarb_g: 49.8
   glycemic:
     gi: 22
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: -4
@@ -165,14 +165,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.1
-    nr: 76.2
-    lim: 15.2
+    nrf: 59.9
+    nr: 76
+    lim: 16.2
     penalties:
-      satFat: 5.2
+      satFat: 5.3
       freeSugar: 0.5
-      sodium: 9.5
-    coverage: 1
+      sodium: 10.4
+    coverage: 0.99
     energySources:
       - name: "brown lentils"
         pct: 54
@@ -186,14 +186,14 @@ nutrition:
     copper: 63
     vitK: 58
     manganese: 58
-    niacin: 45
-    thiamin: 44
+    niacin: 44
+    thiamin: 43
     folate: 43
     vitA: 41
-    vitB6: 38
     vitC: 37
-    potassium: 34
-    riboflavin: 32
+    vitB6: 37
+    potassium: 33
+    riboflavin: 31
     iron: 31
     pantothenicAcid: 29
     phosphorus: 28
@@ -205,31 +205,29 @@ nutrition:
     vitB12: 10
   processing:
     minimallyProcessedPct: 69.9
-    ultraProcessedPct: 0.7
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.692
-    estimatedShare: 0.481
+    load: 10.531
+    estimatedShare: 0.475
     ratios:
-      oligos: 10.692
+      oligos: 10.531
       fructose: 2.119
       polyols: 4.565
       lactose: 0.008
     perServing:
-      fructan_g: 1.72
-      gos_g: 0.797
+      fructan_g: 1.689
+      gos_g: 0.796
       excessFructose_g: 0.318
       lactose_g: 0.008
       sorbitol_g: 0.068
       mannitol_g: 0.913
-      total_g: 3.823
+      total_g: 3.791
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

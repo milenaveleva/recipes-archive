@@ -114,9 +114,9 @@ ingredients:
     unit: l
     item: vegetable broth
     note: about 600 ml absorbed
-    grams: 600
+    grams: 2000
     milliliters: 2000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 100 g sun-dried tomatoes
@@ -168,16 +168,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 891
-    energyKj: 3730
-    protein_g: 26.6
-    fat_g: 50.4
-    satFat_g: 10
-    carbs_g: 90.4
-    fiber_g: 14
-    sugar_g: 17.3
-    sodium_mg: 800
-    availableCarb_g: 74.8
+    energyKcal: 903
+    energyKj: 3778
+    protein_g: 27.3
+    fat_g: 51.4
+    satFat_g: 11
+    carbs_g: 91.1
+    fiber_g: 15.1
+    sugar_g: 17.5
+    sodium_mg: 2508
+    availableCarb_g: 74.4
   glycemic:
     gi: 41
     gl: 30
@@ -186,30 +186,30 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
-    nr: 55.4
-    lim: 9.7
+    nrf: 36.3
+    nr: 54.7
+    lim: 18.4
     penalties:
-      satFat: 5.6
-      freeSugar: 0.1
-      sodium: 3.9
-    coverage: 1
+      satFat: 6.1
+      freeSugar: 0.3
+      sodium: 12.1
+    coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
-        pct: 42
+        pct: 41
       - name: "bulgur"
         pct: 31
       - name: "parmesan"
@@ -219,32 +219,30 @@ nutrition:
   micronutrients:
     vitC: 171
     vitK: 145
-    manganese: 92
-    copper: 84
+    manganese: 91
+    copper: 82
     niacin: 78
     vitE: 64
-    phosphorus: 47
-    pantothenicAcid: 40
-    magnesium: 39
-    potassium: 39
+    phosphorus: 46
     zinc: 39
-    thiamin: 34
-    vitB6: 33
+    pantothenicAcid: 38
+    magnesium: 38
+    potassium: 38
+    thiamin: 32
+    vitB6: 32
     calcium: 32
-    iron: 32
-    riboflavin: 31
     folate: 31
+    iron: 31
+    riboflavin: 29
     selenium: 23
     choline: 19
-    vitA: 13
     vitB12: 13
+    vitA: 11
   processing:
-    minimallyProcessedPct: 88.4
-    ultraProcessedPct: 0.9
+    minimallyProcessedPct: 87.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -253,18 +251,18 @@ nutrition:
     load: 15.437
     estimatedShare: 0.084
     ratios:
-      oligos: 12.716
+      oligos: 13.609
       fructose: 14.449
       polyols: 14.085
       lactose: 0.133
     perServing:
-      fructan_g: 2.478
-      gos_g: 0.444
+      fructan_g: 2.645
+      gos_g: 0.455
       excessFructose_g: 2.167
       lactose_g: 0.133
       sorbitol_g: 0.198
       mannitol_g: 2.817
-      total_g: 8.236
+      total_g: 8.414
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

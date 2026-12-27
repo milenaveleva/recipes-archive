@@ -118,9 +118,9 @@ ingredients:
     unit: ml
     item: vegetable broth
     note: plus more as needed
-    grams: 672.6
+    grams: 720
     milliliters: 720
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
@@ -162,26 +162,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 406
-    energyKj: 1700
+    energyKcal: 404
+    energyKj: 1692
     protein_g: 10.4
-    fat_g: 5
-    satFat_g: 0.9
-    carbs_g: 83.3
-    fiber_g: 6.5
-    sugar_g: 7.9
-    sodium_mg: 562
-    availableCarb_g: 76.4
+    fat_g: 5.3
+    satFat_g: 1.2
+    carbs_g: 82.5
+    fiber_g: 6.9
+    sugar_g: 7.4
+    sodium_mg: 840
+    availableCarb_g: 75.2
   glycemic:
     gi: 64
     gl: 47
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -193,65 +193,62 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.6
-    nr: 51.9
-    lim: 7.4
+    nrf: 40.5
+    nr: 51.2
+    lim: 10.8
     penalties:
-      satFat: 1.1
+      satFat: 1.5
       freeSugar: 0.3
-      sodium: 6
-    coverage: 1
+      sodium: 9
+    coverage: 0.98
     energySources:
       - name: "short-grain brown rice"
-        pct: 71
+        pct: 72
       - name: "chickpeas"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 69
-    magnesium: 35
-    manganese: 32
-    vitK: 31
-    phosphorus: 26
-    copper: 22
-    niacin: 21
-    vitB6: 21
-    iron: 19
-    thiamin: 15
+    vitC: 68
+    magnesium: 34
+    manganese: 31
+    vitK: 30
+    phosphorus: 25
+    vitB6: 20
+    copper: 20
+    niacin: 19
+    iron: 18
     vitE: 14
     folate: 14
-    vitA: 13
-    riboflavin: 13
-    potassium: 13
-    pantothenicAcid: 10
+    thiamin: 12
+    potassium: 12
+    vitA: 10
+    riboflavin: 10
   processing:
-    minimallyProcessedPct: 95.3
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 95.7
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.695
-    estimatedShare: 0.097
+    load: 13.115
+    estimatedShare: 0.059
     ratios:
-      oligos: 13.695
+      oligos: 13.115
       fructose: 1.91
       polyols: 0.089
       lactose: 0
     perServing:
-      fructan_g: 2.561
-      gos_g: 0.264
+      fructan_g: 2.45
+      gos_g: 0.26
       excessFructose_g: 0.287
       lactose_g: 0
       sorbitol_g: 0.018
       mannitol_g: 0
-      total_g: 3.13
+      total_g: 3.014
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

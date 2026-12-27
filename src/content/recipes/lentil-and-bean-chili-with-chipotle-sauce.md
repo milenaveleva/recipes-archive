@@ -95,9 +95,9 @@ ingredients:
     quantity: 540
     unit: ml
     item: vegetable broth
-    grams: 504.4
+    grams: 540
     milliliters: 540
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 42 g kale, chopped
@@ -179,23 +179,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 405
-    energyKj: 1696
+    energyKcal: 404
+    energyKj: 1690
     protein_g: 30.7
-    fat_g: 3.2
-    satFat_g: 0.4
-    carbs_g: 71.9
-    fiber_g: 16.7
-    sugar_g: 9.2
-    sodium_mg: 825
-    availableCarb_g: 55.2
+    fat_g: 3.4
+    satFat_g: 0.6
+    carbs_g: 71.3
+    fiber_g: 17
+    sugar_g: 8.8
+    sodium_mg: 1032
+    availableCarb_g: 54.3
   glycemic:
     gi: 28
     gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -2
@@ -210,14 +210,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.7
-    nr: 70.2
-    lim: 9.5
+    nrf: 57.6
+    nr: 69.7
+    lim: 12.1
     penalties:
-      satFat: 0.5
+      satFat: 0.8
       freeSugar: 0.2
-      sodium: 8.8
-    coverage: 1
+      sodium: 11.1
+    coverage: 0.99
     energySources:
       - name: "green lentils"
         pct: 40
@@ -228,53 +228,52 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 67
-    manganese: 67
-    thiamin: 62
+    copper: 66
+    manganese: 66
+    thiamin: 60
     folate: 54
-    niacin: 48
     iron: 48
+    niacin: 47
     vitK: 45
-    vitC: 31
-    phosphorus: 29
+    vitC: 30
+    phosphorus: 28
     zinc: 28
-    vitB6: 27
-    pantothenicAcid: 25
+    vitB6: 26
+    pantothenicAcid: 24
     potassium: 24
     magnesium: 23
-    riboflavin: 20
+    riboflavin: 18
     vitE: 14
     choline: 14
-    vitA: 11
     calcium: 11
+    vitA: 10
   processing:
-    minimallyProcessedPct: 81.4
-    ultraProcessedPct: 8.3
+    minimallyProcessedPct: 81.7
+    ultraProcessedPct: 6.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "pea protein powder"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.185
-    estimatedShare: 0.355
+    load: 12.751
+    estimatedShare: 0.337
     ratios:
-      oligos: 13.185
+      oligos: 12.751
       fructose: 1.286
       polyols: 0.095
       lactose: 0
     perServing:
-      fructan_g: 2.198
-      gos_g: 0.96
+      fructan_g: 2.114
+      gos_g: 0.957
       excessFructose_g: 0.193
       lactose_g: 0
       sorbitol_g: 0.019
       mannitol_g: 0
-      total_g: 3.37
+      total_g: 3.283
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

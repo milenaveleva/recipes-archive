@@ -29,7 +29,7 @@ ingredients:
     item: vegetable broth
     grams: 120
     milliliters: 120
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
   - raw: 70 g mushrooms, diced (optional)
@@ -135,23 +135,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 328
-    energyKj: 1372
+    energyKcal: 327
+    energyKj: 1370
     protein_g: 22.7
-    fat_g: 1.7
+    fat_g: 1.8
     satFat_g: 0.3
-    carbs_g: 62
-    fiber_g: 13.2
-    sugar_g: 6.9
-    sodium_mg: 150
-    availableCarb_g: 48.4
+    carbs_g: 61.8
+    fiber_g: 13.3
+    sugar_g: 6.7
+    sodium_mg: 204
+    availableCarb_g: 48.2
   glycemic:
     gi: 17
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -7
@@ -166,13 +166,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76
-    nr: 78.8
-    lim: 2.8
+    nrf: 75.1
+    nr: 78.6
+    lim: 3.6
     penalties:
-      satFat: 0.4
+      satFat: 0.5
       freeSugar: 0.4
-      sodium: 2
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -187,47 +187,45 @@ nutrition:
     vitK: 121
     folate: 91
     vitA: 68
-    manganese: 68
+    manganese: 67
     copper: 65
-    thiamin: 48
+    thiamin: 47
     niacin: 41
     iron: 36
     vitB6: 32
     pantothenicAcid: 31
-    riboflavin: 27
+    riboflavin: 26
     zinc: 26
-    phosphorus: 23
+    phosphorus: 22
     potassium: 20
     choline: 18
     magnesium: 15
     vitC: 13
   processing:
-    minimallyProcessedPct: 99.4
-    ultraProcessedPct: 0.6
+    minimallyProcessedPct: 99.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.045
-    estimatedShare: 0.31
+    load: 16.895
+    estimatedShare: 0.304
     ratios:
-      oligos: 17.045
+      oligos: 16.895
       fructose: 5.53
       polyols: 1.539
       lactose: 0
     perServing:
-      fructan_g: 2.871
-      gos_g: 0.902
+      fructan_g: 2.842
+      gos_g: 0.901
       excessFructose_g: 0.829
       lactose_g: 0
       sorbitol_g: 0.023
       mannitol_g: 0.308
-      total_g: 4.933
+      total_g: 4.903
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

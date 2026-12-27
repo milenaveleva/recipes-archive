@@ -101,7 +101,7 @@ ingredients:
     item: vegetable stock
     grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -147,97 +147,94 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 146
-    energyKj: 611
+    energyKcal: 143
+    energyKj: 600
     protein_g: 4.6
-    fat_g: 3.6
-    satFat_g: 0.6
-    carbs_g: 26.4
-    fiber_g: 5
-    sugar_g: 7.2
-    sodium_mg: 648
-    availableCarb_g: 21.2
+    fat_g: 3.9
+    satFat_g: 1
+    carbs_g: 25.3
+    fiber_g: 5.4
+    sugar_g: 6.5
+    sodium_mg: 917
+    availableCarb_g: 19.7
   glycemic:
-    gi: 46
+    gi: 48
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 90
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 8
-    band: high
-    nrf: 78
-    nr: 100.3
-    lim: 22.3
+    score: 7
+    band: moderate
+    nrf: 67
+    nr: 99
+    lim: 32
     penalties:
-      satFat: 2.1
+      satFat: 3.3
       freeSugar: 0.8
-      sodium: 19.3
-    coverage: 1
+      sodium: 27.8
+    coverage: 0.95
     energySources:
       - name: "whole-wheat pasta shells"
-        pct: 24
+        pct: 25
       - name: "waxy potatoes"
-        pct: 20
+        pct: 21
       - name: "olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 40
-    manganese: 30
-    vitK: 27
-    vitC: 26
-    copper: 26
-    niacin: 21
-    vitB6: 21
-    potassium: 16
+    vitA: 37
+    manganese: 29
+    vitK: 26
+    vitC: 25
+    copper: 23
+    vitB6: 20
+    niacin: 19
     selenium: 16
-    thiamin: 14
-    riboflavin: 13
-    pantothenicAcid: 12
+    potassium: 15
     magnesium: 12
+    thiamin: 11
     iron: 11
+    riboflavin: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 92.7
-    ultraProcessedPct: 7.3
+    minimallyProcessedPct: 94.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.571
-    estimatedShare: 0.378
+    load: 3.823
+    estimatedShare: 0.258
     ratios:
-      oligos: 4.571
+      oligos: 3.823
       fructose: 1.285
       polyols: 3.074
       lactose: 0
     perServing:
-      fructan_g: 0.883
-      gos_g: 0.045
+      fructan_g: 0.739
+      gos_g: 0.039
       excessFructose_g: 0.193
       lactose_g: 0
       sorbitol_g: 0.043
       mannitol_g: 0.615
-      total_g: 1.779
+      total_g: 1.629
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

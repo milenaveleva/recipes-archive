@@ -80,9 +80,9 @@ ingredients:
     quantity: 120
     unit: ml
     item: vegetable broth
-    grams: 112.1
+    grams: 120
     milliliters: 120
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
@@ -229,15 +229,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 452
-    energyKj: 1893
+    energyKj: 1891
     protein_g: 13.1
-    fat_g: 4.3
+    fat_g: 4.4
     satFat_g: 0.3
-    carbs_g: 95.9
+    carbs_g: 95.8
     fiber_g: 10.9
-    sugar_g: 19
-    sodium_mg: 471
-    availableCarb_g: 84.5
+    sugar_g: 18.9
+    sodium_mg: 517
+    availableCarb_g: 84.3
   glycemic:
     gi: 46
     gl: 38
@@ -259,13 +259,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 70.4
-    nr: 76.3
-    lim: 6
+    nrf: 69.8
+    nr: 76.2
+    lim: 6.5
     penalties:
-      satFat: 0.3
+      satFat: 0.4
       freeSugar: 1.1
-      sodium: 4.5
+      sodium: 5
     coverage: 1
     energySources:
       - name: "brown rice rotini"
@@ -277,19 +277,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 121
+    vitK: 120
     vitC: 90
-    copper: 67
+    copper: 66
     niacin: 42
     magnesium: 39
     vitE: 38
     iron: 38
     vitB6: 37
-    manganese: 34
-    vitA: 33
+    manganese: 33
+    vitA: 32
     potassium: 29
-    thiamin: 22
-    riboflavin: 22
+    thiamin: 21
+    riboflavin: 21
     pantothenicAcid: 18
     folate: 16
     calcium: 13
@@ -297,31 +297,29 @@ nutrition:
     zinc: 12
   processing:
     minimallyProcessedPct: 86
-    ultraProcessedPct: 0.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.889
-    estimatedShare: 0.01
+    load: 23.792
+    estimatedShare: 0.006
     ratios:
-      oligos: 23.889
+      oligos: 23.792
       fructose: 5.518
       polyols: 2.045
       lactose: 0
     perServing:
-      fructan_g: 4.509
-      gos_g: 0.286
+      fructan_g: 4.49
+      gos_g: 0.285
       excessFructose_g: 0.828
       lactose_g: 0
       sorbitol_g: 0.045
       mannitol_g: 0.409
-      total_g: 6.077
+      total_g: 6.057
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

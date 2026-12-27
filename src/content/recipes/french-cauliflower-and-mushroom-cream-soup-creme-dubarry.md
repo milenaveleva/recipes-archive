@@ -56,9 +56,9 @@ ingredients:
     quantity: 800
     unit: ml
     item: vegetable broth
-    grams: 747.3
+    grams: 800
     milliliters: 800
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -127,78 +127,77 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 206
-    energyKj: 861
-    protein_g: 6.1
-    fat_g: 14.9
-    satFat_g: 2
-    carbs_g: 14.1
-    fiber_g: 3.4
-    sugar_g: 6.2
-    sodium_mg: 576
-    availableCarb_g: 9.3
+    energyKcal: 204
+    energyKj: 852
+    protein_g: 6
+    fat_g: 15.2
+    satFat_g: 2.3
+    carbs_g: 13.2
+    fiber_g: 3.8
+    sugar_g: 5.6
+    sodium_mg: 884
+    availableCarb_g: 8
   glycemic:
-    gi: 17
+    gi: 19
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.02
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 50.6
-    nr: 68
-    lim: 17.4
+    nrf: 41.6
+    nr: 66.7
+    lim: 25
     penalties:
-      satFat: 4.9
+      satFat: 5.8
       freeSugar: 0.4
-      sodium: 12.2
-    coverage: 1
+      sodium: 18.9
+    coverage: 0.96
     energySources:
       - name: "extra virgin olive oil"
         pct: 39
       - name: "plant-based cooking cream"
         pct: 28
       - name: "cauliflower"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 56
+    copper: 54
     vitC: 48
-    pantothenicAcid: 37
     selenium: 37
-    riboflavin: 35
-    niacin: 27
-    vitK: 25
+    pantothenicAcid: 34
+    riboflavin: 32
+    niacin: 26
     vitE: 24
+    vitK: 24
     manganese: 22
-    vitB6: 20
+    vitB6: 19
     folate: 18
-    potassium: 17
-    thiamin: 14
+    potassium: 16
     phosphorus: 14
-    zinc: 13
+    zinc: 12
+    thiamin: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 67.2
-    ultraProcessedPct: 32.8
+    minimallyProcessedPct: 67.9
+    ultraProcessedPct: 28.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
@@ -208,18 +207,18 @@ nutrition:
     load: 20.81
     estimatedShare: 0.016
     ratios:
-      oligos: 11.124
+      oligos: 10.48
       fructose: 0.913
       polyols: 20.81
       lactose: 0
     perServing:
-      fructan_g: 2.033
-      gos_g: 0.263
+      fructan_g: 1.909
+      gos_g: 0.258
       excessFructose_g: 0.137
       lactose_g: 0
       sorbitol_g: 0.069
       mannitol_g: 4.162
-      total_g: 6.663
+      total_g: 6.535
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

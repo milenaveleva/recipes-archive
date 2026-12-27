@@ -74,7 +74,7 @@ ingredients:
     item: vegetable stock
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 100 g plain fat-free yogurt
@@ -118,16 +118,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 399
-    energyKj: 1668
+    energyKcal: 398
+    energyKj: 1666
     protein_g: 22.2
     fat_g: 7.2
     satFat_g: 1.6
-    carbs_g: 66.2
-    fiber_g: 9.7
-    sugar_g: 8
-    sodium_mg: 962
-    availableCarb_g: 56.5
+    carbs_g: 66
+    fiber_g: 9.8
+    sugar_g: 7.9
+    sodium_mg: 1007
+    availableCarb_g: 56.2
   glycemic:
     gi: 47
     gl: 26
@@ -148,13 +148,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 56.7
-    lim: 12.7
+    nrf: 43.3
+    nr: 56.5
+    lim: 13.3
     penalties:
       satFat: 2
       freeSugar: 0.2
-      sodium: 10.5
+      sodium: 11
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -167,10 +167,10 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 113
-    manganese: 110
-    vitK: 77
-    niacin: 56
-    copper: 48
+    manganese: 109
+    vitK: 76
+    niacin: 55
+    copper: 47
     vitA: 44
     magnesium: 27
     zinc: 24
@@ -178,19 +178,17 @@ nutrition:
     thiamin: 22
     phosphorus: 21
     iron: 18
-    pantothenicAcid: 17
+    pantothenicAcid: 16
     vitB6: 16
     folate: 15
     vitE: 14
-    riboflavin: 14
-    potassium: 13
+    riboflavin: 13
+    potassium: 12
   processing:
-    minimallyProcessedPct: 81.6
-    ultraProcessedPct: 0.4
+    minimallyProcessedPct: 81.7
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
@@ -199,18 +197,18 @@ nutrition:
     load: 2.42
     estimatedShare: 1
     ratios:
-      oligos: 1.437
+      oligos: 1.312
       fructose: 0.987
       polyols: 2.42
       lactose: 0
     perServing:
-      fructan_g: 0.309
-      gos_g: 0.034
+      fructan_g: 0.285
+      gos_g: 0.033
       excessFructose_g: 0.148
       lactose_g: 0
       sorbitol_g: 0.05
       mannitol_g: 0.484
-      total_g: 1.025
+      total_g: 1
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

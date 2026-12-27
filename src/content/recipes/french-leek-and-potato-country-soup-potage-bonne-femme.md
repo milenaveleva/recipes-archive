@@ -50,9 +50,9 @@ ingredients:
     quantity: 1000
     unit: ml
     item: vegetable stock
-    grams: 934.1
+    grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -119,26 +119,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 269
-    energyKj: 1123
+    energyKcal: 266
+    energyKj: 1112
     protein_g: 5.5
-    fat_g: 11.1
-    satFat_g: 1.5
-    carbs_g: 39.4
-    fiber_g: 5.5
-    sugar_g: 8.8
-    sodium_mg: 761
-    availableCarb_g: 34
+    fat_g: 11.4
+    satFat_g: 1.9
+    carbs_g: 38.3
+    fiber_g: 6
+    sugar_g: 8
+    sodium_mg: 1146
+    availableCarb_g: 32.3
   glycemic:
-    gi: 54
+    gi: 56
     gl: 15
-    giBand: low
+    giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 70
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -149,68 +149,66 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.1
-    nr: 79.6
-    lim: 15.5
+    nrf: 55.7
+    nr: 78.5
+    lim: 22.8
     penalties:
-      satFat: 2.8
+      satFat: 3.6
       freeSugar: 0.4
-      sodium: 12.3
-    coverage: 1
+      sodium: 18.7
+    coverage: 0.96
     energySources:
       - name: "potatoes"
         pct: 28
       - name: "leeks"
         pct: 23
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 121
-    vitA: 57
-    vitC: 38
-    vitB6: 36
-    copper: 35
-    manganese: 34
+    vitK: 119
+    vitA: 54
+    vitC: 37
+    vitB6: 35
+    manganese: 33
+    copper: 32
     vitE: 25
     folate: 21
-    iron: 20
-    niacin: 19
-    potassium: 19
-    thiamin: 17
-    magnesium: 16
-    pantothenicAcid: 14
-    riboflavin: 11
-    phosphorus: 11
+    iron: 19
+    niacin: 18
+    potassium: 18
+    magnesium: 15
+    thiamin: 13
+    pantothenicAcid: 11
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 81.1
-    ultraProcessedPct: 18.9
+    minimallyProcessedPct: 81.9
+    ultraProcessedPct: 14.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.492
-    estimatedShare: 0.058
+    load: 30.687
+    estimatedShare: 0.034
     ratios:
-      oligos: 31.492
+      oligos: 30.687
       fructose: 2.667
       polyols: 2.593
       lactose: 0
     perServing:
-      fructan_g: 6.02
-      gos_g: 0.325
+      fructan_g: 5.865
+      gos_g: 0.319
       excessFructose_g: 0.4
       lactose_g: 0
       sorbitol_g: 0.054
       mannitol_g: 0.519
-      total_g: 7.318
+      total_g: 7.157
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

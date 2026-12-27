@@ -59,9 +59,9 @@ ingredients:
     quantity: 100
     unit: ml
     item: vegetable broth with a squeeze of lemon
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
   - raw: 30 g pine nuts
@@ -132,15 +132,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 519
-    energyKj: 2173
+    energyKj: 2172
     protein_g: 16.6
-    fat_g: 16.8
-    satFat_g: 2.1
-    carbs_g: 81.6
-    fiber_g: 12.3
-    sugar_g: 12.1
-    sodium_mg: 189
-    availableCarb_g: 69.2
+    fat_g: 16.9
+    satFat_g: 2.2
+    carbs_g: 81.4
+    fiber_g: 12.4
+    sugar_g: 12
+    sodium_mg: 228
+    availableCarb_g: 69.1
   glycemic:
     gi: 52
     gl: 34
@@ -162,13 +162,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.2
-    nr: 37.3
-    lim: 4.1
+    nrf: 32.8
+    nr: 37.2
+    lim: 4.4
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0.4
-      sodium: 1.6
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -184,47 +184,46 @@ nutrition:
     selenium: 124
     copper: 69
     vitK: 63
-    niacin: 58
+    niacin: 57
     magnesium: 33
     zinc: 32
     phosphorus: 30
     thiamin: 29
     vitE: 23
-    pantothenicAcid: 22
-    vitB6: 22
+    pantothenicAcid: 21
+    vitB6: 21
     iron: 20
     folate: 19
     riboflavin: 18
-    vitC: 17
+    vitC: 16
     potassium: 14
   processing:
-    minimallyProcessedPct: 90.9
-    ultraProcessedPct: 9.1
+    minimallyProcessedPct: 91
+    ultraProcessedPct: 8.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth with a squeeze of lemon"
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.907
-    estimatedShare: 0.147
+    load: 8.826
+    estimatedShare: 0.14
     ratios:
-      oligos: 8.907
+      oligos: 8.826
       fructose: 2.559
       polyols: 0.254
       lactose: 0
     perServing:
-      fructan_g: 1.692
-      gos_g: 0.193
+      fructan_g: 1.676
+      gos_g: 0.192
       excessFructose_g: 0.384
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.051
-      total_g: 2.319
+      total_g: 2.303
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

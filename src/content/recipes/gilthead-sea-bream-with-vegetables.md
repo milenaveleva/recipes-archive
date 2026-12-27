@@ -80,9 +80,9 @@ ingredients:
     quantity: 200
     unit: ml
     item: vegetable broth
-    grams: 186.8
+    grams: 200
     milliliters: 200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 4 slices whole-wheat bread
@@ -105,23 +105,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 397
-    energyKj: 1659
+    energyKcal: 396
+    energyKj: 1657
     protein_g: 22.2
-    fat_g: 15.7
-    satFat_g: 2.6
-    carbs_g: 45.2
-    fiber_g: 7.2
-    sugar_g: 9.1
-    sodium_mg: 375
-    availableCarb_g: 38
+    fat_g: 15.8
+    satFat_g: 2.7
+    carbs_g: 45
+    fiber_g: 7.3
+    sugar_g: 8.9
+    sodium_mg: 452
+    availableCarb_g: 37.6
   glycemic:
     gi: 62
     gl: 22
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -1
@@ -135,13 +135,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.4
-    nr: 69.5
-    lim: 8.1
+    nrf: 60.2
+    nr: 69.4
+    lim: 9.1
     penalties:
-      satFat: 3.2
+      satFat: 3.3
       freeSugar: 0.8
-      sodium: 4.1
+      sodium: 5
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
@@ -154,52 +154,51 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 95
-    vitK: 91
+    vitK: 90
     vitC: 88
     niacin: 79
     manganese: 54
     vitB6: 51
     copper: 38
-    thiamin: 32
+    thiamin: 31
     phosphorus: 31
     vitE: 30
     selenium: 27
     potassium: 26
-    magnesium: 24
-    riboflavin: 21
-    pantothenicAcid: 21
+    magnesium: 23
+    riboflavin: 20
+    pantothenicAcid: 20
     iron: 20
     folate: 18
     zinc: 17
     calcium: 10
   processing:
-    minimallyProcessedPct: 75.2
-    ultraProcessedPct: 24.8
+    minimallyProcessedPct: 75.3
+    ultraProcessedPct: 24.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.635
-    estimatedShare: 0.258
+    load: 14.474
+    estimatedShare: 0.25
     ratios:
-      oligos: 14.635
+      oligos: 14.474
       fructose: 5.295
       polyols: 0.174
       lactose: 0.004
     perServing:
-      fructan_g: 2.791
-      gos_g: 0.196
+      fructan_g: 2.76
+      gos_g: 0.194
       excessFructose_g: 0.794
       lactose_g: 0.004
       sorbitol_g: 0.013
       mannitol_g: 0.035
-      total_g: 3.833
+      total_g: 3.8
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

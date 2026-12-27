@@ -103,9 +103,9 @@ ingredients:
     quantity: 960
     unit: ml
     item: vegetable broth
-    grams: 896.7
+    grams: 960
     milliliters: 960
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 55 g pecans, roughly chopped
@@ -177,23 +177,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 583
-    energyKj: 2440
+    energyKcal: 582
+    energyKj: 2433
     protein_g: 14.7
-    fat_g: 19.6
-    satFat_g: 2.4
-    carbs_g: 92.2
-    fiber_g: 10.3
-    sugar_g: 14.6
-    sodium_mg: 524
-    availableCarb_g: 81.9
+    fat_g: 19.8
+    satFat_g: 2.6
+    carbs_g: 91.4
+    fiber_g: 10.6
+    sugar_g: 14.1
+    sodium_mg: 770
+    availableCarb_g: 80.8
   glycemic:
-    gi: 66
+    gi: 67
     gl: 53
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 98
   nutriScore:
     grade: B
     points: 2
@@ -201,21 +201,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.018
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 50.6
-    lim: 6.5
+    nrf: 41.5
+    nr: 50.1
+    lim: 8.6
     penalties:
-      satFat: 2
+      satFat: 2.3
       freeSugar: 0.6
-      sodium: 3.9
-    coverage: 1
+      sodium: 5.8
+    coverage: 0.99
     energySources:
       - name: "quinoa"
         pct: 46
@@ -227,50 +227,48 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 116
-    copper: 95
-    vitA: 66
-    vitB6: 53
-    magnesium: 47
-    pantothenicAcid: 38
+    copper: 93
+    vitA: 64
+    vitB6: 52
+    magnesium: 46
     phosphorus: 37
-    thiamin: 36
+    pantothenicAcid: 36
+    thiamin: 34
     zinc: 32
     vitC: 31
-    niacin: 31
     folate: 31
-    riboflavin: 29
+    niacin: 30
     vitE: 28
-    potassium: 25
+    riboflavin: 27
     iron: 24
+    potassium: 24
     selenium: 16
     choline: 15
   processing:
-    minimallyProcessedPct: 98.4
-    ultraProcessedPct: 1.4
+    minimallyProcessedPct: 98.7
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.023
-    estimatedShare: 0.188
+    load: 9.508
+    estimatedShare: 0.147
     ratios:
-      oligos: 10.023
+      oligos: 9.508
       fructose: 1.181
       polyols: 0.375
       lactose: 0
     perServing:
-      fructan_g: 1.864
-      gos_g: 0.274
+      fructan_g: 1.765
+      gos_g: 0.27
       excessFructose_g: 0.177
       lactose_g: 0
       sorbitol_g: 0.029
       mannitol_g: 0.075
-      total_g: 2.419
+      total_g: 2.316
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

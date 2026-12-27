@@ -56,9 +56,9 @@ ingredients:
     quantity: 200
     unit: ml
     item: vegetable stock
-    grams: 186.8
+    grams: 200
     milliliters: 200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
   - raw: 4½ tbsp extra virgin olive oil
@@ -103,23 +103,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 442
-    energyKj: 1849
+    energyKcal: 441
+    energyKj: 1847
     protein_g: 12.1
-    fat_g: 23.8
-    satFat_g: 7.7
-    carbs_g: 47.7
-    fiber_g: 6
-    sugar_g: 3.1
-    sodium_mg: 849
-    availableCarb_g: 41.7
+    fat_g: 23.9
+    satFat_g: 7.8
+    carbs_g: 47.5
+    fiber_g: 6.1
+    sugar_g: 2.9
+    sodium_mg: 926
+    availableCarb_g: 41.4
   glycemic:
-    gi: 80
+    gi: 81
     gl: 32
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: C
     points: 5
@@ -134,13 +134,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.3
-    nr: 48.7
-    lim: 17.4
+    nrf: 30.2
+    nr: 48.5
+    lim: 18.2
     penalties:
-      satFat: 8.7
+      satFat: 8.8
       freeSugar: 0.3
-      sodium: 8.3
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -153,51 +153,49 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 101
-    vitC: 63
+    vitC: 62
     vitB6: 55
     copper: 36
-    riboflavin: 32
     niacin: 32
+    riboflavin: 31
     vitB12: 26
     potassium: 25
     vitE: 24
     manganese: 24
-    pantothenicAcid: 23
-    phosphorus: 23
-    thiamin: 21
+    pantothenicAcid: 22
+    phosphorus: 22
+    thiamin: 20
     zinc: 18
-    calcium: 16
     iron: 16
     magnesium: 16
     folate: 15
+    calcium: 15
     selenium: 13
   processing:
-    minimallyProcessedPct: 76.5
-    ultraProcessedPct: 0.6
+    minimallyProcessedPct: 76.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.097
-    estimatedShare: 0.12
+    load: 2.936
+    estimatedShare: 0.071
     ratios:
-      oligos: 3.097
+      oligos: 2.936
       fructose: 0.205
       polyols: 0
       lactose: 0.011
     perServing:
-      fructan_g: 0.605
-      gos_g: 0.014
+      fructan_g: 0.574
+      gos_g: 0.013
       excessFructose_g: 0.031
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.661
+      total_g: 0.629
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

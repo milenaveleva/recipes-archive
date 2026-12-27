@@ -68,9 +68,9 @@ ingredients:
     quantity: 150
     unit: ml
     item: vegetable broth
-    grams: 140.1
+    grams: 150
     milliliters: 150
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1½ tbsp red wine vinegar
@@ -192,15 +192,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 681
-    energyKj: 2848
+    energyKj: 2847
     protein_g: 27
-    fat_g: 26.9
+    fat_g: 27
     satFat_g: 8.4
-    carbs_g: 91
+    carbs_g: 90.9
     fiber_g: 16.6
-    sugar_g: 18.1
-    sodium_mg: 719
-    availableCarb_g: 74.2
+    sugar_g: 18
+    sodium_mg: 758
+    availableCarb_g: 74
   glycemic:
     gi: 50
     gl: 36
@@ -222,13 +222,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.2
+    nrf: 34.8
     nr: 45.9
-    lim: 10.8
+    lim: 11
     penalties:
       satFat: 6.2
       freeSugar: 0
-      sodium: 4.6
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "whole-wheat lasagne sheets"
@@ -242,7 +242,7 @@ nutrition:
   micronutrients:
     manganese: 155
     selenium: 129
-    copper: 94
+    copper: 93
     niacin: 75
     phosphorus: 44
     vitE: 42
@@ -251,42 +251,40 @@ nutrition:
     zinc: 41
     thiamin: 36
     vitB6: 36
-    riboflavin: 34
+    riboflavin: 33
     pantothenicAcid: 33
     calcium: 31
     iron: 30
     folate: 23
     potassium: 22
-    vitC: 20
+    vitC: 19
     vitA: 14
     vitB12: 13
   processing:
     minimallyProcessedPct: 69.9
-    ultraProcessedPct: 0.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.225
-    estimatedShare: 0.197
+    load: 7.144
+    estimatedShare: 0.189
     ratios:
-      oligos: 7.225
+      oligos: 7.144
       fructose: 3.109
       polyols: 0
       lactose: 0.224
     perServing:
-      fructan_g: 1.456
+      fructan_g: 1.441
       gos_g: 0.151
       excessFructose_g: 0.466
       lactose_g: 0.224
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.297
+      total_g: 2.281
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

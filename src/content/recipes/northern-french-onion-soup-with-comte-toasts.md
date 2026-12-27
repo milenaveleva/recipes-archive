@@ -58,9 +58,9 @@ ingredients:
     quantity: 330
     unit: ml
     item: vegetable broth
-    grams: 308.3
+    grams: 330
     milliliters: 330
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -69,9 +69,9 @@ ingredients:
     quantity: 1
     unit: l
     item: vegetable broth
-    grams: 934.1
+    grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -125,23 +125,23 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 515
-    energyKj: 2153
-    protein_g: 19.3
-    fat_g: 23.2
-    satFat_g: 9.7
-    carbs_g: 60.9
-    fiber_g: 7.7
-    sugar_g: 12.4
-    sodium_mg: 1316
-    availableCarb_g: 53.2
+    energyKcal: 511
+    energyKj: 2138
+    protein_g: 19.2
+    fat_g: 23.7
+    satFat_g: 10.2
+    carbs_g: 59.4
+    fiber_g: 8.4
+    sugar_g: 11.4
+    sodium_mg: 1828
+    availableCarb_g: 51
   glycemic:
-    gi: 61
+    gi: 64
     gl: 27
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 72
   nutriScore:
     grade: C
     points: 3
@@ -154,16 +154,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 5
-    band: moderate
-    nrf: 16.8
-    nr: 37.6
-    lim: 20.8
+    score: 4
+    band: low
+    nrf: 10.7
+    nr: 36.5
+    lim: 25.8
     penalties:
-      satFat: 9.4
+      satFat: 10
       freeSugar: 0.3
-      sodium: 11.1
-    coverage: 1
+      sodium: 15.5
+    coverage: 0.97
     energySources:
       - name: "Comté cheese"
         pct: 30
@@ -174,53 +174,50 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 57
+    copper: 54
     selenium: 45
-    thiamin: 43
-    niacin: 41
+    niacin: 39
+    thiamin: 38
     phosphorus: 36
-    riboflavin: 34
     calcium: 34
     folate: 30
-    manganese: 29
-    vitB6: 26
-    zinc: 26
+    riboflavin: 29
+    manganese: 27
+    vitB6: 25
+    zinc: 25
     vitB12: 22
-    magnesium: 20
-    vitC: 17
-    vitA: 16
-    vitK: 16
+    magnesium: 19
+    vitC: 16
     vitE: 15
-    iron: 13
-    potassium: 13
-    pantothenicAcid: 10
+    vitK: 14
+    potassium: 12
+    vitA: 11
+    iron: 11
   processing:
-    minimallyProcessedPct: 38.9
-    ultraProcessedPct: 3.2
+    minimallyProcessedPct: 39.2
+    ultraProcessedPct: 0
     band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.266
-    estimatedShare: 0.051
+    load: 46.196
+    estimatedShare: 0.03
     ratios:
-      oligos: 47.266
+      oligos: 46.196
       fructose: 0.02
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 8.92
-      gos_g: 0.644
+      fructan_g: 8.714
+      gos_g: 0.636
       excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 9.567
+      total_g: 9.353
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

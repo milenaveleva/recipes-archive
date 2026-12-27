@@ -42,8 +42,8 @@ ingredients:
   - raw: 1 vegetable bouillon cube
     quantity: 1
     item: vegetable bouillon cube
-    grams: 10
-    fdcId: 171583
+    grams: 11
+    fdcId: 9000187
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -195,26 +195,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 480
-    energyKj: 2007
-    protein_g: 28.6
-    fat_g: 10.4
-    satFat_g: 1.5
-    carbs_g: 76.6
-    fiber_g: 17.1
-    sugar_g: 9.5
-    sodium_mg: 283
-    availableCarb_g: 59.5
+    energyKcal: 489
+    energyKj: 2048
+    protein_g: 29.1
+    fat_g: 10.9
+    satFat_g: 2
+    carbs_g: 77.6
+    fiber_g: 17.7
+    sugar_g: 10
+    sodium_mg: 1368
+    availableCarb_g: 60
   glycemic:
     gi: 45
     gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -226,17 +226,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.7
-    nr: 63.9
-    lim: 4.2
+    nrf: 48.7
+    nr: 63.2
+    lim: 14.4
     penalties:
-      satFat: 1.6
-      freeSugar: 0
-      sodium: 2.6
-    coverage: 1
+      satFat: 2.1
+      freeSugar: 0.2
+      sodium: 12.2
+    coverage: 0.98
     energySources:
       - name: "whole-wheat ramen noodles"
-        pct: 57
+        pct: 56
       - name: "silken tofu"
         pct: 15
       - name: "edamame"
@@ -247,7 +247,7 @@ nutrition:
     manganese: 162
     selenium: 127
     copper: 112
-    niacin: 93
+    niacin: 94
     thiamin: 76
     folate: 65
     magnesium: 60
@@ -264,32 +264,30 @@ nutrition:
     calcium: 12
     vitE: 11
   processing:
-    minimallyProcessedPct: 82.8
-    ultraProcessedPct: 0.1
+    minimallyProcessedPct: 81.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable bouillon cube"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.546
-    estimatedShare: 0.067
+    load: 11.568
+    estimatedShare: 0.141
     ratios:
-      oligos: 10.546
+      oligos: 11.568
       fructose: 1.194
       polyols: 0.712
       lactose: 0
     perServing:
-      fructan_g: 1.718
-      gos_g: 0.655
+      fructan_g: 1.911
+      gos_g: 0.666
       excessFructose_g: 0.179
       lactose_g: 0
       sorbitol_g: 0.056
       mannitol_g: 0.142
-      total_g: 2.75
+      total_g: 2.954
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

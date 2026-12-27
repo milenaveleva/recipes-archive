@@ -29,8 +29,8 @@ ingredients:
   - raw: 1 vegetable bouillon cube
     quantity: 1
     item: vegetable bouillon cube
-    grams: 10
-    fdcId: 171583
+    grams: 11
+    fdcId: 9000187
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp white miso
@@ -147,26 +147,26 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1266
-    protein_g: 24.3
-    fat_g: 5.9
-    satFat_g: 0.7
-    carbs_g: 41.6
-    fiber_g: 7.2
-    sugar_g: 15.8
-    sodium_mg: 1038
-    availableCarb_g: 34.4
+    energyKcal: 308
+    energyKj: 1287
+    protein_g: 24.6
+    fat_g: 6.2
+    satFat_g: 1
+    carbs_g: 42.1
+    fiber_g: 7.5
+    sugar_g: 16
+    sodium_mg: 1580
+    availableCarb_g: 34.7
   glycemic:
     gi: 52
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
-    grade: C
-    points: 3
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -176,23 +176,23 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.028
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 53.9
-    nr: 78.6
-    lim: 24.7
+    nrf: 45.3
+    nr: 77.8
+    lim: 32.6
     penalties:
-      satFat: 1.2
+      satFat: 1.6
       freeSugar: 8.6
-      sodium: 14.9
-    coverage: 1
+      sodium: 22.3
+    coverage: 0.98
     energySources:
       - name: "soy curls"
-        pct: 35
+        pct: 34
       - name: "whole-wheat noodles"
         pct: 25
       - name: "honey"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -203,13 +203,12 @@ nutrition:
     magnesium: 16
     potassium: 10
   processing:
-    minimallyProcessedPct: 34.1
-    ultraProcessedPct: 35.9
+    minimallyProcessedPct: 33.5
+    ultraProcessedPct: 35.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "soy curls"
-      - "vegetable bouillon cube"
       - "chili garlic sauce"
       - "sriracha"
     method: NOVA (energy-weighted)
@@ -220,18 +219,18 @@ nutrition:
     load: 7.236
     estimatedShare: 0.237
     ratios:
-      oligos: 6.71
+      oligos: 7.221
       fructose: 5.868
       polyols: 1.368
       lactose: 0
     perServing:
-      fructan_g: 1.116
-      gos_g: 0.558
+      fructan_g: 1.213
+      gos_g: 0.564
       excessFructose_g: 0.88
       lactose_g: 0
       sorbitol_g: 0.274
       mannitol_g: 0
-      total_g: 2.828
+      total_g: 2.93
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -31,9 +31,9 @@ ingredients:
     quantity: 200
     unit: ml
     item: vegetable broth
-    grams: 186.8
+    grams: 200
     milliliters: 200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 150 g tomato passata
@@ -104,26 +104,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1330
+    energyKcal: 317
+    energyKj: 1326
     protein_g: 19
-    fat_g: 6.9
-    satFat_g: 2.1
-    carbs_g: 50.8
-    fiber_g: 11.6
-    sugar_g: 12.8
-    sodium_mg: 568
-    availableCarb_g: 39.2
+    fat_g: 7
+    satFat_g: 2.3
+    carbs_g: 50.3
+    fiber_g: 11.8
+    sugar_g: 12.5
+    sodium_mg: 722
+    availableCarb_g: 38.5
   glycemic:
-    gi: 30
+    gi: 31
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 94
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -135,17 +135,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.1
-    nr: 89.7
-    lim: 11.6
+    nrf: 75.3
+    nr: 89.3
+    lim: 14
     penalties:
-      satFat: 3.3
+      satFat: 3.6
       freeSugar: 0.5
-      sodium: 7.8
-    coverage: 1
+      sodium: 9.9
+    coverage: 0.99
     energySources:
       - name: "white beans"
-        pct: 37
+        pct: 38
       - name: "sun-dried tomatoes"
         pct: 18
       - name: "Parmesan"
@@ -153,54 +153,53 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 166
-    copper: 92
+    vitK: 165
+    copper: 91
     manganese: 83
     potassium: 43
     niacin: 40
     magnesium: 36
-    vitB6: 34
     folate: 34
-    iron: 32
-    thiamin: 30
+    vitB6: 33
+    iron: 31
+    thiamin: 28
     phosphorus: 27
-    vitA: 25
     vitC: 25
     vitE: 24
     zinc: 24
-    riboflavin: 23
+    vitA: 23
+    riboflavin: 22
     calcium: 21
     selenium: 21
-    pantothenicAcid: 20
+    pantothenicAcid: 19
     choline: 13
   processing:
-    minimallyProcessedPct: 66.3
-    ultraProcessedPct: 11.2
-    band: moderately-processed
+    minimallyProcessedPct: 66.5
+    ultraProcessedPct: 9.7
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.256
-    estimatedShare: 0.039
+    load: 19.934
+    estimatedShare: 0.024
     ratios:
-      oligos: 20.256
+      oligos: 19.934
       fructose: 10.268
       polyols: 0
       lactose: 0.011
     perServing:
-      fructan_g: 3.796
-      gos_g: 0.501
+      fructan_g: 3.734
+      gos_g: 0.499
       excessFructose_g: 1.54
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.849
+      total_g: 5.784
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

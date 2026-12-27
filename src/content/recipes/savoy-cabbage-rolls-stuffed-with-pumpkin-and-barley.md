@@ -68,9 +68,9 @@ ingredients:
     quantity: 500
     unit: ml
     item: vegetable broth
-    grams: 467.1
+    grams: 500
     milliliters: 500
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
   - raw: 3 tbsp sunflower oil
@@ -130,26 +130,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1484
-    protein_g: 11.1
-    fat_g: 12.2
-    satFat_g: 1.4
-    carbs_g: 55.7
-    fiber_g: 11.2
-    sugar_g: 7.7
-    sodium_mg: 391
-    availableCarb_g: 44.5
+    energyKcal: 353
+    energyKj: 1479
+    protein_g: 11
+    fat_g: 12.4
+    satFat_g: 1.6
+    carbs_g: 55.2
+    fiber_g: 11.4
+    sugar_g: 7.4
+    sodium_mg: 584
+    availableCarb_g: 43.6
   glycemic:
-    gi: 33
+    gi: 34
     gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -161,14 +161,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.8
-    nr: 74.8
-    lim: 6.9
+    nrf: 64.7
+    nr: 74.3
+    lim: 9.6
     penalties:
-      satFat: 2
+      satFat: 2.3
       freeSugar: 0.1
-      sodium: 4.8
-    coverage: 1
+      sodium: 7.2
+    coverage: 0.99
     energySources:
       - name: "pearl barley"
         pct: 44
@@ -179,52 +179,51 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 151
-    copper: 77
-    vitA: 51
+    vitK: 150
+    copper: 76
+    vitA: 50
     niacin: 50
     manganese: 50
-    vitC: 43
     selenium: 43
+    vitC: 42
     vitE: 39
-    riboflavin: 32
-    pantothenicAcid: 26
-    vitB6: 26
+    riboflavin: 30
+    pantothenicAcid: 25
+    vitB6: 25
     folate: 23
-    potassium: 23
-    thiamin: 21
+    potassium: 22
     magnesium: 21
     phosphorus: 21
+    thiamin: 19
     iron: 19
     zinc: 18
   processing:
-    minimallyProcessedPct: 93.8
-    ultraProcessedPct: 6.2
+    minimallyProcessedPct: 94.2
+    ultraProcessedPct: 4.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.109
-    estimatedShare: 0.106
+    load: 12.707
+    estimatedShare: 0.082
     ratios:
-      oligos: 13.109
+      oligos: 12.707
       fructose: 1.513
       polyols: 7.965
       lactose: 0.068
     perServing:
-      fructan_g: 2.839
-      gos_g: 0.209
+      fructan_g: 2.761
+      gos_g: 0.206
       excessFructose_g: 0.227
       lactose_g: 0.068
       sorbitol_g: 0.117
       mannitol_g: 1.593
-      total_g: 5.052
+      total_g: 4.971
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

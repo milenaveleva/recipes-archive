@@ -35,7 +35,7 @@ ingredients:
     item: vegetable stock
     grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -45,7 +45,7 @@ ingredients:
     item: vegetable stock
     grams: 150
     milliliters: 150
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -113,26 +113,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1231
-    protein_g: 8.5
-    fat_g: 13.7
-    satFat_g: 3.5
-    carbs_g: 36.1
-    fiber_g: 4
-    sugar_g: 11
-    sodium_mg: 1019
-    availableCarb_g: 32.1
+    energyKcal: 290
+    energyKj: 1214
+    protein_g: 8.4
+    fat_g: 14.1
+    satFat_g: 4
+    carbs_g: 34.6
+    fiber_g: 4.6
+    sugar_g: 10
+    sodium_mg: 1405
+    availableCarb_g: 30
   glycemic:
-    gi: 58
+    gi: 62
     gl: 15
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 71
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -141,16 +141,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 12.7
-    nr: 36.2
-    lim: 23.5
+    nrf: 4
+    nr: 34.4
+    lim: 30.4
     penalties:
-      satFat: 6
+      satFat: 6.9
       freeSugar: 2.5
-      sodium: 15.1
-    coverage: 1
+      sodium: 21.1
+    coverage: 0.96
     energySources:
       - name: "slices whole-wheat baguette"
         pct: 24
@@ -161,45 +161,41 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    thiamin: 24
-    niacin: 20
+    thiamin: 19
     selenium: 19
     vitE: 18
-    copper: 17
-    vitB6: 15
+    niacin: 18
     folate: 15
-    calcium: 15
-    riboflavin: 14
-    vitC: 13
-    manganese: 13
-    magnesium: 10
+    calcium: 14
+    copper: 14
+    vitB6: 13
+    vitC: 12
+    manganese: 12
   processing:
-    minimallyProcessedPct: 55.3
-    ultraProcessedPct: 5.2
+    minimallyProcessedPct: 56
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.233
-    estimatedShare: 0.08
+    load: 27.158
+    estimatedShare: 0.044
     ratios:
-      oligos: 28.233
+      oligos: 27.158
       fructose: 1.262
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 5.324
-      gos_g: 0.376
+      fructan_g: 5.118
+      gos_g: 0.367
       excessFructose_g: 0.189
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.889
+      total_g: 5.674
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -31,9 +31,9 @@ ingredients:
     quantity: 700
     unit: ml
     item: vegetable broth
-    grams: 653.9
+    grams: 700
     milliliters: 700
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -94,23 +94,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 741
+    energyKcal: 175
+    energyKj: 733
     protein_g: 7.6
-    fat_g: 9
-    satFat_g: 1.6
-    carbs_g: 19
-    fiber_g: 4.7
-    sugar_g: 4.9
-    sodium_mg: 608
-    availableCarb_g: 13.8
+    fat_g: 9.2
+    satFat_g: 1.9
+    carbs_g: 18.2
+    fiber_g: 5
+    sugar_g: 4.3
+    sodium_mg: 877
+    availableCarb_g: 12.7
   glycemic:
-    gi: 49
+    gi: 52
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 41
+    measuredGiPct: 44
   nutriScore:
     grade: B
     points: 1
@@ -125,14 +125,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 94.8
-    nr: 115.3
-    lim: 20.5
+    nrf: 86.1
+    nr: 114.4
+    lim: 28.3
     penalties:
-      satFat: 4.6
+      satFat: 5.5
       freeSugar: 1
-      sodium: 14.9
-    coverage: 1
+      sodium: 21.8
+    coverage: 0.96
     energySources:
       - name: "extra virgin olive oil"
         pct: 34
@@ -143,50 +143,49 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 112
-    vitC: 108
-    manganese: 29
-    riboflavin: 20
-    pantothenicAcid: 20
+    vitK: 111
+    vitC: 107
+    manganese: 28
     folate: 20
     selenium: 20
-    vitB6: 19
-    niacin: 18
+    pantothenicAcid: 19
+    riboflavin: 18
+    vitB6: 18
     vitE: 17
-    thiamin: 15
-    copper: 15
+    niacin: 17
+    thiamin: 13
+    copper: 13
     phosphorus: 12
     choline: 11
     potassium: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 76.1
-    ultraProcessedPct: 23.9
-    band: highly-processed
+    minimallyProcessedPct: 76.9
+    ultraProcessedPct: 19.2
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "slices whole-wheat sandwich bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.936
-    estimatedShare: 0.246
+    load: 8.372
+    estimatedShare: 0.196
     ratios:
-      oligos: 8.936
+      oligos: 8.372
       fructose: 2.674
       polyols: 2.306
       lactose: 0.264
     perServing:
-      fructan_g: 1.522
-      gos_g: 0.286
+      fructan_g: 1.414
+      gos_g: 0.281
       excessFructose_g: 0.401
       lactose_g: 0.264
       sorbitol_g: 0.461
       mannitol_g: 0
-      total_g: 2.934
+      total_g: 2.822
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

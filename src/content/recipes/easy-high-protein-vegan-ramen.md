@@ -29,8 +29,8 @@ ingredients:
   - raw: 1 low-sodium vegetable bouillon cube
     quantity: 1
     item: low-sodium vegetable bouillon cube
-    grams: 500
-    fdcId: 9000130
+    grams: 11
+    fdcId: 9000187
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -191,45 +191,45 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1403
-    protein_g: 22.8
-    fat_g: 9.1
-    satFat_g: 1.3
-    carbs_g: 47.1
-    fiber_g: 13.2
-    sugar_g: 10.4
-    sodium_mg: 438
-    availableCarb_g: 33.9
+    energyKcal: 337
+    energyKj: 1410
+    protein_g: 23.3
+    fat_g: 9.7
+    satFat_g: 1.8
+    carbs_g: 46.1
+    fiber_g: 13.7
+    sugar_g: 8.8
+    sodium_mg: 1403
+    availableCarb_g: 32.3
   glycemic:
-    gi: 38
+    gi: 40
     gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 74
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.024
   balance:
     score: 7
     band: moderate
-    nrf: 68.8
-    nr: 77.7
-    lim: 8.9
+    nrf: 56.7
+    nr: 77.8
+    lim: 21.1
     penalties:
-      satFat: 2
-      freeSugar: 1.2
-      sodium: 5.7
-    coverage: 1
+      satFat: 2.7
+      freeSugar: 0.3
+      sodium: 18.1
+    coverage: 0.97
     energySources:
       - name: "whole-wheat ramen noodles"
         pct: 36
@@ -243,12 +243,12 @@ nutrition:
     manganese: 105
     copper: 90
     thiamin: 75
-    niacin: 72
+    niacin: 73
     selenium: 64
     folate: 62
     pantothenicAcid: 52
     vitB6: 51
-    magnesium: 49
+    magnesium: 48
     vitK: 47
     riboflavin: 43
     zinc: 40
@@ -259,32 +259,30 @@ nutrition:
     vitA: 21
     calcium: 11
   processing:
-    minimallyProcessedPct: 73.3
-    ultraProcessedPct: 2.5
+    minimallyProcessedPct: 72.9
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "low-sodium vegetable bouillon cube"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.983
-    estimatedShare: 0.223
+    load: 11.252
+    estimatedShare: 0.115
     ratios:
-      oligos: 12.983
+      oligos: 11.252
       fructose: 2.154
       polyols: 0.712
       lactose: 0
     perServing:
-      fructan_g: 2.128
-      gos_g: 0.7
+      fructan_g: 1.832
+      gos_g: 0.65
       excessFructose_g: 0.323
       lactose_g: 0
       sorbitol_g: 0.056
       mannitol_g: 0.142
-      total_g: 3.349
+      total_g: 3.003
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

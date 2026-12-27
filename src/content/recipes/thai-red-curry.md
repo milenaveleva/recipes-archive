@@ -56,7 +56,7 @@ ingredients:
     item: vegetable broth
     grams: 120
     milliliters: 120
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
@@ -150,18 +150,18 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 195
-    energyKj: 814
-    protein_g: 5
+    energyKcal: 194
+    energyKj: 812
+    protein_g: 4.9
     fat_g: 12.1
-    satFat_g: 7.4
-    carbs_g: 19.1
+    satFat_g: 7.5
+    carbs_g: 19
     fiber_g: 4.1
-    sugar_g: 10.1
-    sodium_mg: 597
-    availableCarb_g: 13.6
+    sugar_g: 10
+    sodium_mg: 637
+    availableCarb_g: 13.3
   glycemic:
-    gi: 25
+    gi: 26
     gl: 3
     giBand: low
     glBand: low
@@ -181,14 +181,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.1
-    nr: 79.5
-    lim: 35.4
+    nrf: 42.8
+    nr: 79.4
+    lim: 36.5
     penalties:
-      satFat: 19.1
+      satFat: 19.2
       freeSugar: 3
-      sodium: 13.3
-    coverage: 1
+      sodium: 14.3
+    coverage: 0.99
     energySources:
       - name: "reduced-fat coconut milk"
         pct: 39
@@ -203,24 +203,22 @@ nutrition:
     manganese: 31
     vitB6: 24
     vitK: 23
-    copper: 23
+    copper: 22
     folate: 21
     pantothenicAcid: 18
     potassium: 16
     iron: 15
     magnesium: 14
     niacin: 13
-    riboflavin: 12
+    riboflavin: 11
     choline: 11
     phosphorus: 11
-    thiamin: 10
   processing:
-    minimallyProcessedPct: 49.2
-    ultraProcessedPct: 39.9
+    minimallyProcessedPct: 49.3
+    ultraProcessedPct: 39.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
@@ -230,18 +228,18 @@ nutrition:
     load: 15.141
     estimatedShare: 0
     ratios:
-      oligos: 14.013
+      oligos: 13.901
       fructose: 3.58
       polyols: 15.141
       lactose: 0
     perServing:
-      fructan_g: 2.746
-      gos_g: 0.084
+      fructan_g: 2.725
+      gos_g: 0.083
       excessFructose_g: 0.537
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 3.028
-      total_g: 6.395
+      total_g: 6.373
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

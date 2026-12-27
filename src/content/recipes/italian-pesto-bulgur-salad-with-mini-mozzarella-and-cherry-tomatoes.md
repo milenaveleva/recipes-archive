@@ -31,9 +31,9 @@ ingredients:
     quantity: 500
     unit: ml
     item: vegetable stock
-    grams: 467.1
+    grams: 500
     milliliters: 500
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 100 g basil pesto
@@ -123,26 +123,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 651
-    energyKj: 2722
+    energyKcal: 649
+    energyKj: 2717
     protein_g: 22.2
-    fat_g: 33.6
-    satFat_g: 9.6
-    carbs_g: 69
-    fiber_g: 8.3
-    sugar_g: 5.7
-    sodium_mg: 807
-    availableCarb_g: 60.6
+    fat_g: 33.8
+    satFat_g: 9.9
+    carbs_g: 68.4
+    fiber_g: 8.6
+    sugar_g: 5.3
+    sodium_mg: 999
+    availableCarb_g: 59.8
   glycemic:
     gi: 45
     gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -154,14 +154,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29
-    nr: 41.9
-    lim: 12.9
+    nrf: 27.2
+    nr: 41.6
+    lim: 14.4
     penalties:
-      satFat: 7.4
+      satFat: 7.6
       freeSugar: 0.1
-      sodium: 5.4
-    coverage: 1
+      sodium: 6.7
+    coverage: 0.99
     energySources:
       - name: "bulgur"
         pct: 42
@@ -173,51 +173,49 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 96
-    copper: 58
+    copper: 57
     niacin: 56
-    vitK: 53
+    vitK: 52
     vitE: 49
-    zinc: 43
+    zinc: 42
     vitC: 40
     vitB12: 35
     phosphorus: 35
     magnesium: 29
-    vitA: 27
-    riboflavin: 23
+    vitA: 25
+    riboflavin: 22
     calcium: 21
-    thiamin: 20
-    iron: 18
+    thiamin: 18
+    iron: 17
     folate: 16
-    pantothenicAcid: 14
     potassium: 14
+    pantothenicAcid: 13
     selenium: 12
   processing:
-    minimallyProcessedPct: 63.7
-    ultraProcessedPct: 1
+    minimallyProcessedPct: 63.9
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.543
-    estimatedShare: 0.228
+    load: 5.141
+    estimatedShare: 0.184
     ratios:
-      oligos: 5.543
+      oligos: 5.141
       fructose: 1.445
       polyols: 0
       lactose: 0.477
     perServing:
-      fructan_g: 1.187
-      gos_g: 0.318
+      fructan_g: 1.11
+      gos_g: 0.315
       excessFructose_g: 0.217
       lactose_g: 0.477
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.199
+      total_g: 2.119
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

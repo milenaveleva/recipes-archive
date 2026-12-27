@@ -105,9 +105,9 @@ ingredients:
     quantity: 360
     unit: ml
     item: low-sodium vegetable broth
-    grams: 365.2
+    grams: 360
     milliliters: 360
-    fdcId: 9000130
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
   - raw: 240 g quinoa, dry
@@ -140,26 +140,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 575
-    energyKj: 2407
-    protein_g: 19.3
-    fat_g: 16.2
-    satFat_g: 2.2
-    carbs_g: 94.4
-    fiber_g: 12.6
-    sugar_g: 22.4
-    sodium_mg: 202
-    availableCarb_g: 81.8
+    energyKcal: 576
+    energyKj: 2410
+    protein_g: 19.5
+    fat_g: 16.5
+    satFat_g: 2.5
+    carbs_g: 93.9
+    fiber_g: 12.8
+    sugar_g: 21.7
+    sodium_mg: 653
+    availableCarb_g: 81.1
   glycemic:
     gi: 48
     gl: 38
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -171,14 +171,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.1
+    nrf: 41.8
     nr: 49.1
-    lim: 4
+    lim: 7.3
     penalties:
-      satFat: 2
-      freeSugar: 0.5
-      sodium: 1.5
-    coverage: 1
+      satFat: 2.2
+      freeSugar: 0.3
+      sodium: 4.9
+    coverage: 0.99
     energySources:
       - name: "quinoa"
         pct: 46
@@ -192,48 +192,46 @@ nutrition:
     vitK: 146
     manganese: 137
     copper: 88
-    magnesium: 51
     folate: 50
+    magnesium: 50
     vitB6: 41
     phosphorus: 39
     niacin: 38
     thiamin: 35
     vitE: 34
     iron: 33
-    potassium: 33
     zinc: 33
+    potassium: 32
     vitC: 31
     riboflavin: 28
     pantothenicAcid: 20
     choline: 18
     selenium: 14
   processing:
-    minimallyProcessedPct: 92.8
-    ultraProcessedPct: 0.7
+    minimallyProcessedPct: 92.7
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "low-sodium vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.878
-    estimatedShare: 0.114
+    load: 15.017
+    estimatedShare: 0.068
     ratios:
-      oligos: 15.878
+      oligos: 15.017
       fructose: 5.399
       polyols: 0.375
       lactose: 0
     perServing:
-      fructan_g: 2.854
-      gos_g: 0.585
+      fructan_g: 2.707
+      gos_g: 0.56
       excessFructose_g: 0.81
       lactose_g: 0
       sorbitol_g: 0.032
       mannitol_g: 0.075
-      total_g: 4.355
+      total_g: 4.183
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

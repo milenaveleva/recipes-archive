@@ -91,9 +91,9 @@ ingredients:
     quantity: 300
     unit: ml
     item: vegetable broth
-    grams: 280.2
+    grams: 300
     milliliters: 300
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -229,16 +229,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 676
-    energyKj: 2827
+    energyKcal: 675
+    energyKj: 2823
     protein_g: 18.6
-    fat_g: 33.3
-    satFat_g: 10.3
-    carbs_g: 78.9
-    fiber_g: 6.7
-    sugar_g: 7.5
-    sodium_mg: 669
-    availableCarb_g: 71.9
+    fat_g: 33.4
+    satFat_g: 10.5
+    carbs_g: 78.5
+    fiber_g: 6.9
+    sugar_g: 7.2
+    sodium_mg: 785
+    availableCarb_g: 71.4
   glycemic:
     gi: 66
     gl: 46
@@ -260,13 +260,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.2
-    nr: 43.3
-    lim: 12.1
+    nrf: 30.2
+    nr: 43.1
+    lim: 13
     penalties:
-      satFat: 7.6
+      satFat: 7.7
       freeSugar: 0.2
-      sodium: 4.3
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -280,50 +280,49 @@ nutrition:
   micronutrients:
     manganese: 155
     vitC: 77
-    copper: 69
+    copper: 68
     niacin: 60
-    vitK: 57
-    thiamin: 44
-    vitB6: 43
+    vitK: 56
+    thiamin: 43
     selenium: 43
+    vitB6: 42
     magnesium: 41
     phosphorus: 35
     vitE: 33
-    calcium: 31
+    calcium: 30
     zinc: 29
-    pantothenicAcid: 26
-    iron: 26
-    riboflavin: 20
+    pantothenicAcid: 25
+    iron: 25
     folate: 19
+    riboflavin: 18
     potassium: 16
   processing:
-    minimallyProcessedPct: 74.3
-    ultraProcessedPct: 13.2
+    minimallyProcessedPct: 74.4
+    ultraProcessedPct: 12.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "reduced-fat coconut milk"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.644
-    estimatedShare: 0.132
+    load: 9.402
+    estimatedShare: 0.11
     ratios:
-      oligos: 9.644
+      oligos: 9.402
       fructose: 0.878
       polyols: 0.187
       lactose: 0
     perServing:
-      fructan_g: 1.788
-      gos_g: 0.233
+      fructan_g: 1.742
+      gos_g: 0.231
       excessFructose_g: 0.132
       lactose_g: 0
       sorbitol_g: 0.037
       mannitol_g: 0
-      total_g: 2.19
+      total_g: 2.142
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

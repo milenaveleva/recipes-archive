@@ -42,9 +42,9 @@ ingredients:
     quantity: 1
     unit: l
     item: vegetable broth
-    grams: 934.1
+    grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -100,26 +100,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 426
-    energyKj: 1782
-    protein_g: 15.5
-    fat_g: 17.5
-    satFat_g: 2.7
-    carbs_g: 56.2
-    fiber_g: 9.1
-    sugar_g: 12.1
-    sodium_mg: 1158
-    availableCarb_g: 47.1
+    energyKcal: 423
+    energyKj: 1771
+    protein_g: 15.4
+    fat_g: 17.8
+    satFat_g: 3.2
+    carbs_g: 55.1
+    fiber_g: 9.6
+    sugar_g: 11.3
+    sodium_mg: 1543
+    availableCarb_g: 45.4
   glycemic:
-    gi: 66
+    gi: 68
     gl: 29
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 96
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -131,17 +131,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.1
-    nr: 54.1
-    lim: 17
+    nrf: 31.7
+    nr: 53.2
+    lim: 21.6
     penalties:
-      satFat: 3.2
+      satFat: 3.7
       freeSugar: 2
-      sodium: 11.8
-    coverage: 1
+      sodium: 15.8
+    coverage: 0.98
     energySources:
       - name: "stale whole-wheat bread"
-        pct: 56
+        pct: 57
       - name: "extra virgin olive oil"
         pct: 28
       - name: "ripe tomatoes"
@@ -149,53 +149,52 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 113
-    vitK: 54
-    niacin: 53
+    manganese: 112
+    vitK: 52
+    niacin: 52
     selenium: 48
-    copper: 47
-    thiamin: 44
+    copper: 44
     vitE: 40
-    vitC: 33
-    vitB6: 28
-    magnesium: 26
-    phosphorus: 23
-    riboflavin: 21
-    zinc: 21
-    pantothenicAcid: 20
+    thiamin: 40
+    vitC: 32
+    vitB6: 27
+    magnesium: 25
+    phosphorus: 22
+    zinc: 20
     iron: 19
     folate: 18
-    potassium: 18
-    calcium: 16
-    vitA: 14
+    riboflavin: 17
+    pantothenicAcid: 17
+    potassium: 17
+    calcium: 15
+    vitA: 11
   processing:
-    minimallyProcessedPct: 40.7
-    ultraProcessedPct: 59.3
+    minimallyProcessedPct: 41
+    ultraProcessedPct: 56.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "stale whole-wheat bread"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.737
-    estimatedShare: 0.161
+    load: 9.932
+    estimatedShare: 0.097
     ratios:
-      oligos: 10.737
+      oligos: 9.932
       fructose: 9.24
       polyols: 0
       lactose: 0.01
     perServing:
-      fructan_g: 2.027
-      gos_g: 0.269
+      fructan_g: 1.872
+      gos_g: 0.263
       excessFructose_g: 1.386
       lactose_g: 0.01
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.693
+      total_g: 3.532
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

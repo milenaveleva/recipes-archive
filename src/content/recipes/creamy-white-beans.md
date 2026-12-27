@@ -33,9 +33,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: vegetable broth
-    grams: 13.8
+    grams: 14.8
     milliliters: 14.7868
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
   - raw: 1 medium yellow onion, finely diced
@@ -93,9 +93,9 @@ ingredients:
     quantity: 240
     unit: ml
     item: vegetable broth
-    grams: 224.2
+    grams: 240
     milliliters: 240
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 200 g firm tofu
@@ -136,23 +136,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 431
-    energyKj: 1804
+    energyKcal: 430
+    energyKj: 1800
     protein_g: 31.4
-    fat_g: 8.5
-    satFat_g: 1.2
-    carbs_g: 65.1
-    fiber_g: 15.5
-    sugar_g: 6.2
-    sodium_mg: 392
-    availableCarb_g: 49.6
+    fat_g: 8.6
+    satFat_g: 1.4
+    carbs_g: 64.7
+    fiber_g: 15.7
+    sugar_g: 5.9
+    sodium_mg: 523
+    availableCarb_g: 49
   glycemic:
-    gi: 40
+    gi: 41
     gl: 19
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -2
@@ -167,14 +167,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.7
-    nr: 67.2
-    lim: 5.5
+    nrf: 59.9
+    nr: 66.9
+    lim: 7
     penalties:
-      satFat: 1.4
+      satFat: 1.6
       freeSugar: 0.1
-      sodium: 4
-    coverage: 1
+      sodium: 5.3
+    coverage: 0.99
     energySources:
       - name: "white beans"
         pct: 42
@@ -186,50 +186,48 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 118
-    copper: 97
-    thiamin: 71
+    copper: 96
+    thiamin: 69
     folate: 49
     calcium: 46
-    niacin: 45
-    magnesium: 44
+    niacin: 44
+    magnesium: 43
     selenium: 41
     zinc: 40
     phosphorus: 39
     vitK: 38
     iron: 35
-    potassium: 26
-    vitB6: 25
-    riboflavin: 24
-    pantothenicAcid: 16
+    potassium: 25
+    vitB6: 24
+    riboflavin: 23
+    pantothenicAcid: 15
     choline: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 72.5
-    ultraProcessedPct: 1
+    minimallyProcessedPct: 72.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.994
-    estimatedShare: 0.07
+    load: 16.72
+    estimatedShare: 0.057
     ratios:
-      oligos: 16.994
+      oligos: 16.72
       fructose: 0.088
       polyols: 0.133
       lactose: 0
     perServing:
-      fructan_g: 2.983
-      gos_g: 0.975
+      fructan_g: 2.93
+      gos_g: 0.972
       excessFructose_g: 0.013
       lactose_g: 0
       sorbitol_g: 0.02
       mannitol_g: 0.027
-      total_g: 4.017
+      total_g: 3.962
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

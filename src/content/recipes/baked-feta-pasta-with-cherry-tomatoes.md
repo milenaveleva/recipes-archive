@@ -56,7 +56,7 @@ ingredients:
     item: vegetable broth
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp lemon juice
@@ -90,22 +90,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 508
-    energyKj: 2126
+    energyKj: 2125
     protein_g: 18.6
-    fat_g: 20.9
+    fat_g: 21
     satFat_g: 7.3
-    carbs_g: 65.9
+    carbs_g: 65.8
     fiber_g: 9.2
     sugar_g: 8.1
-    sodium_mg: 773
-    availableCarb_g: 56.7
+    sodium_mg: 806
+    availableCarb_g: 56.5
   glycemic:
     gi: 47
     gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 100
   nutriScore:
     grade: C
     points: 3
@@ -119,13 +119,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.7
+    nrf: 30.3
     nr: 44.5
-    lim: 13.8
+    lim: 14.1
     penalties:
-      satFat: 7.1
+      satFat: 7.2
       freeSugar: 0.1
-      sodium: 6.6
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -145,12 +145,12 @@ nutrition:
     riboflavin: 37
     zinc: 34
     phosphorus: 32
-    thiamin: 27
     vitE: 26
+    thiamin: 26
     magnesium: 26
     pantothenicAcid: 23
     vitB6: 22
-    vitK: 20
+    vitK: 19
     folate: 18
     vitA: 17
     iron: 17
@@ -158,12 +158,10 @@ nutrition:
     calcium: 15
     potassium: 11
   processing:
-    minimallyProcessedPct: 80
-    ultraProcessedPct: 0.3
+    minimallyProcessedPct: 80.1
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
@@ -172,18 +170,18 @@ nutrition:
     load: 2.848
     estimatedShare: 0
     ratios:
-      oligos: 0.817
+      oligos: 0.724
       fructose: 2.848
       polyols: 0
       lactose: 0.011
     perServing:
-      fructan_g: 0.19
-      gos_g: 0.029
+      fructan_g: 0.172
+      gos_g: 0.028
       excessFructose_g: 0.427
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.658
+      total_g: 0.639
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

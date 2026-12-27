@@ -30,9 +30,9 @@ ingredients:
     quantity: 450
     unit: ml
     item: vegetable broth
-    grams: 420.4
+    grams: 450
     milliliters: 450
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -105,26 +105,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1957
+    energyKcal: 465
+    energyKj: 1947
     protein_g: 24.5
-    fat_g: 18.4
-    satFat_g: 3.9
-    carbs_g: 53.7
-    fiber_g: 5.4
-    sugar_g: 3.4
-    sodium_mg: 1254
-    availableCarb_g: 48.3
+    fat_g: 18.7
+    satFat_g: 4.3
+    carbs_g: 52.7
+    fiber_g: 5.9
+    sugar_g: 2.7
+    sodium_mg: 1601
+    availableCarb_g: 46.8
   glycemic:
-    gi: 54
+    gi: 55
     gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 87
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -136,14 +136,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.5
-    nr: 44.6
-    lim: 16
+    nrf: 24
+    nr: 43.8
+    lim: 19.7
     penalties:
-      satFat: 4.2
+      satFat: 4.6
       freeSugar: 0.2
-      sodium: 11.7
-    coverage: 1
+      sodium: 15
+    coverage: 0.98
     energySources:
       - name: "soba noodles"
         pct: 44
@@ -155,52 +155,50 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 59
-    niacin: 56
-    riboflavin: 55
-    pantothenicAcid: 51
-    manganese: 49
+    niacin: 55
+    riboflavin: 52
+    pantothenicAcid: 48
     choline: 48
-    vitB6: 37
-    copper: 36
-    thiamin: 35
-    vitA: 34
-    phosphorus: 34
+    manganese: 48
+    vitB6: 36
+    phosphorus: 33
+    copper: 33
+    thiamin: 32
     vitB12: 32
+    vitA: 31
     folate: 28
-    zinc: 27
-    vitC: 26
-    iron: 23
-    magnesium: 21
+    zinc: 26
+    vitC: 25
+    iron: 22
+    magnesium: 20
     vitE: 15
-    potassium: 13
+    potassium: 12
     vitD: 10
   processing:
-    minimallyProcessedPct: 53.1
-    ultraProcessedPct: 2.4
+    minimallyProcessedPct: 53.4
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.248
-    estimatedShare: 0.401
+    load: 4.524
+    estimatedShare: 0.31
     ratios:
-      oligos: 5.248
+      oligos: 4.524
       fructose: 0.209
       polyols: 0.552
       lactose: 0
     perServing:
-      fructan_g: 1.057
-      gos_g: 0.036
+      fructan_g: 0.918
+      gos_g: 0.031
       excessFructose_g: 0.031
       lactose_g: 0
       sorbitol_g: 0.068
       mannitol_g: 0.11
-      total_g: 1.303
+      total_g: 1.158
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

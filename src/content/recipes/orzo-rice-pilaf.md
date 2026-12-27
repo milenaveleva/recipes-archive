@@ -49,33 +49,33 @@ ingredients:
     quantity: 540
     unit: ml
     item: vegetable broth
-    grams: 504.4
+    grams: 540
     milliliters: 540
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 183
-    energyKj: 768
+    energyKcal: 182
+    energyKj: 764
     protein_g: 4.5
-    fat_g: 3.7
-    satFat_g: 0.6
-    carbs_g: 34.2
-    fiber_g: 2.4
-    sugar_g: 1
-    sodium_mg: 251
-    availableCarb_g: 31.8
+    fat_g: 3.8
+    satFat_g: 0.8
+    carbs_g: 33.8
+    fiber_g: 2.6
+    sugar_g: 0.8
+    sodium_mg: 389
+    availableCarb_g: 31.2
   glycemic:
-    gi: 63
+    gi: 64
     gl: 20
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 99
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -86,14 +86,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.4
-    nr: 23.2
-    lim: 7.8
+    nrf: 10.7
+    nr: 22.3
+    lim: 11.6
     penalties:
-      satFat: 1.7
+      satFat: 2.1
       freeSugar: 0.2
-      sodium: 5.9
-    coverage: 1
+      sodium: 9.3
+    coverage: 0.98
     energySources:
       - name: "brown jasmine rice"
         pct: 60
@@ -106,40 +106,38 @@ nutrition:
   micronutrients:
     manganese: 57
     selenium: 30
-    niacin: 23
-    copper: 18
-    thiamin: 16
+    niacin: 22
+    copper: 17
+    thiamin: 14
     magnesium: 12
-    vitB6: 11
     phosphorus: 11
+    vitB6: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 97.6
-    ultraProcessedPct: 2.4
+    minimallyProcessedPct: 98.1
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.827
-    estimatedShare: 0.866
+    load: 0.538
+    estimatedShare: 0.804
     ratios:
-      oligos: 0.827
+      oligos: 0.538
       fructose: 0.057
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.151
-      gos_g: 0.031
+      fructan_g: 0.095
+      gos_g: 0.028
       excessFructose_g: 0.008
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.19
+      total_g: 0.132
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -32,9 +32,9 @@ ingredients:
     quantity: 500
     unit: ml
     item: vegetable broth or water
-    grams: 467.1
+    grams: 500
     milliliters: 500
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -113,23 +113,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 270
-    energyKj: 1132
+    energyKcal: 269
+    energyKj: 1126
     protein_g: 3.9
-    fat_g: 12.4
-    satFat_g: 8.2
-    carbs_g: 38
-    fiber_g: 4.5
-    sugar_g: 9.7
-    sodium_mg: 405
-    availableCarb_g: 33.4
+    fat_g: 12.6
+    satFat_g: 8.4
+    carbs_g: 37.4
+    fiber_g: 4.8
+    sugar_g: 9.3
+    sodium_mg: 597
+    availableCarb_g: 32.6
   glycemic:
-    gi: 42
+    gi: 43
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 91
   nutriScore:
     grade: B
     points: 2
@@ -144,14 +144,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.7
-    nr: 61.5
-    lim: 21.8
+    nrf: 35.4
+    nr: 60.8
+    lim: 25.5
     penalties:
-      satFat: 15.1
+      satFat: 15.6
       freeSugar: 0.2
-      sodium: 6.5
-    coverage: 1
+      sodium: 9.6
+    coverage: 0.98
     energySources:
       - name: "sweet potatoes"
         pct: 48
@@ -162,47 +162,45 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 62
+    vitA: 60
     manganese: 42
-    copper: 40
-    vitC: 29
-    pantothenicAcid: 25
-    vitB6: 23
+    copper: 38
+    vitC: 28
+    pantothenicAcid: 24
+    vitB6: 22
     potassium: 14
-    thiamin: 13
     iron: 13
-    niacin: 12
     magnesium: 12
-    riboflavin: 10
+    thiamin: 11
+    niacin: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 66.5
-    ultraProcessedPct: 33.5
+    minimallyProcessedPct: 66.8
+    ultraProcessedPct: 31.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth or water"
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.079
-    estimatedShare: 0.156
+    load: 7.676
+    estimatedShare: 0.113
     ratios:
-      oligos: 8.079
+      oligos: 7.676
       fructose: 0.177
       polyols: 0.01
       lactose: 0
     perServing:
-      fructan_g: 1.557
-      gos_g: 0.086
+      fructan_g: 1.48
+      gos_g: 0.083
       excessFructose_g: 0.027
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 1.672
+      total_g: 1.591
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

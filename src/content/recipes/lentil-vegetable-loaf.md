@@ -31,7 +31,7 @@ ingredients:
     note: for cooking, drained
     grams: 960
     milliliters: 960
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled

@@ -21,9 +21,9 @@ ingredients:
     quantity: 960
     unit: ml
     item: vegetable broth
-    grams: 896.7
+    grams: 960
     milliliters: 960
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 320 g quinoa, dry
@@ -185,26 +185,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 677
-    energyKj: 2833
+    energyKcal: 675
+    energyKj: 2822
     protein_g: 27.8
-    fat_g: 21.8
-    satFat_g: 3.7
-    carbs_g: 103
-    fiber_g: 21.1
-    sugar_g: 12.3
-    sodium_mg: 796
-    availableCarb_g: 81.7
+    fat_g: 22.1
+    satFat_g: 4.2
+    carbs_g: 101.9
+    fiber_g: 21.6
+    sugar_g: 11.5
+    sodium_mg: 1166
+    availableCarb_g: 80.1
   glycemic:
     gi: 38
     gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 93
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -216,14 +216,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.7
-    nr: 54.7
-    lim: 8
+    nrf: 43.5
+    nr: 54.2
+    lim: 10.7
     penalties:
-      satFat: 2.8
+      satFat: 3.1
       freeSugar: 0.1
-      sodium: 5.1
-    coverage: 1
+      sodium: 7.5
+    coverage: 0.99
     energySources:
       - name: "quinoa"
         pct: 39
@@ -234,54 +234,53 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 119
-    copper: 115
+    manganese: 118
+    copper: 113
     folate: 79
-    niacin: 61
-    pantothenicAcid: 58
-    vitB6: 58
-    thiamin: 56
-    magnesium: 55
+    niacin: 59
+    vitB6: 57
+    pantothenicAcid: 56
+    magnesium: 54
+    thiamin: 53
     phosphorus: 48
-    zinc: 47
-    riboflavin: 44
-    iron: 43
-    potassium: 37
-    vitK: 36
+    zinc: 46
+    iron: 42
+    riboflavin: 40
+    potassium: 36
     vitE: 35
-    vitC: 32
-    vitA: 28
+    vitK: 35
+    vitC: 31
+    vitA: 25
     choline: 22
     selenium: 14
     calcium: 10
   processing:
-    minimallyProcessedPct: 95.8
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 96.1
+    ultraProcessedPct: 0.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "vegan sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.407
-    estimatedShare: 0.387
+    load: 14.634
+    estimatedShare: 0.359
     ratios:
-      oligos: 15.407
+      oligos: 14.634
       fructose: 1.233
       polyols: 2.882
       lactose: 0.027
     perServing:
-      fructan_g: 2.552
-      gos_g: 0.944
+      fructan_g: 2.403
+      gos_g: 0.939
       excessFructose_g: 0.185
       lactose_g: 0.027
       sorbitol_g: 0.187
       mannitol_g: 0.576
-      total_g: 4.472
+      total_g: 4.317
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

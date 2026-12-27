@@ -85,9 +85,9 @@ ingredients:
     quantity: 150
     unit: ml
     item: vegetable broth
-    grams: 140.1
+    grams: 150
     milliliters: 150
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 3 tbsp extra virgin olive oil
@@ -123,22 +123,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 291
-    energyKj: 1218
+    energyKj: 1216
     protein_g: 24.8
-    fat_g: 11
-    satFat_g: 1.6
-    carbs_g: 25.1
-    fiber_g: 3.2
-    sugar_g: 17.1
-    sodium_mg: 223
-    availableCarb_g: 21.2
+    fat_g: 11.1
+    satFat_g: 1.7
+    carbs_g: 25
+    fiber_g: 3.3
+    sugar_g: 17
+    sodium_mg: 280
+    availableCarb_g: 21
   glycemic:
-    gi: 45
+    gi: 46
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: -1
@@ -153,14 +153,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.6
-    nr: 48.1
-    lim: 10.5
+    nrf: 36.4
+    nr: 47.9
+    lim: 11.5
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 4.4
-      sodium: 3.3
-    coverage: 1
+      sodium: 4.2
+    coverage: 0.99
     energySources:
       - name: "hake fillets"
         pct: 34
@@ -179,12 +179,10 @@ nutrition:
     magnesium: 13
     manganese: 11
   processing:
-    minimallyProcessedPct: 99.4
-    ultraProcessedPct: 0.6
+    minimallyProcessedPct: 99.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -193,18 +191,18 @@ nutrition:
     load: 37.416
     estimatedShare: 0
     ratios:
-      oligos: 7.048
+      oligos: 6.927
       fructose: 34.492
       polyols: 2.924
       lactose: 0
     perServing:
-      fructan_g: 1.348
-      gos_g: 0.071
+      fructan_g: 1.325
+      gos_g: 0.07
       excessFructose_g: 5.174
       lactose_g: 0
       sorbitol_g: 0.585
       mannitol_g: 0
-      total_g: 7.178
+      total_g: 7.153
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -31,16 +31,16 @@ ingredients:
     quantity: 600
     unit: ml
     item: vegetable broth
-    grams: 560.5
+    grams: 600
     milliliters: 600
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 low-sodium vegetable bouillon cube
     quantity: 1
     item: low-sodium vegetable bouillon cube
-    grams: 10
-    fdcId: 82011041
+    grams: 11
+    fdcId: 9000187
     matchConfidence: medium
     cooking: baked
   - raw: 2 tbsp low-sodium soy sauce
@@ -217,26 +217,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 662
-    energyKj: 2771
+    energyKcal: 659
+    energyKj: 2759
     protein_g: 40.1
-    fat_g: 21.1
-    satFat_g: 2.9
-    carbs_g: 87.4
-    fiber_g: 18.4
-    sugar_g: 12.6
-    sodium_mg: 1111
-    availableCarb_g: 68.6
+    fat_g: 21.2
+    satFat_g: 3.1
+    carbs_g: 86.7
+    fiber_g: 18.9
+    sugar_g: 12.1
+    sodium_mg: 1354
+    availableCarb_g: 67.5
   glycemic:
-    gi: 45
+    gi: 46
     gl: 31
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 90
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -248,73 +248,70 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.9
-    nr: 67.4
-    lim: 10.5
+    nrf: 54.9
+    nr: 67.3
+    lim: 12.4
     penalties:
-      satFat: 2.2
-      freeSugar: 1
-      sodium: 7.3
-    coverage: 1
+      satFat: 2.4
+      freeSugar: 1.1
+      sodium: 8.9
+    coverage: 0.99
     energySources:
       - name: "quinoa"
         pct: 43
       - name: "tempeh"
-        pct: 27
+        pct: 28
       - name: "frozen shelled edamame"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 162
-    copper: 142
-    vitC: 88
+    manganese: 161
+    copper: 140
+    vitC: 87
     folate: 82
-    niacin: 76
-    riboflavin: 71
+    niacin: 75
     magnesium: 71
+    riboflavin: 69
     phosphorus: 61
-    vitB6: 56
-    thiamin: 55
-    iron: 45
+    vitB6: 55
+    thiamin: 53
     zinc: 45
-    vitK: 43
+    iron: 44
+    vitK: 42
     vitE: 36
-    potassium: 33
-    pantothenicAcid: 30
+    potassium: 32
+    pantothenicAcid: 29
     choline: 19
     calcium: 16
     selenium: 13
-    vitA: 11
   processing:
-    minimallyProcessedPct: 94.5
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 94.9
+    ultraProcessedPct: 2.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
-      - "low-sodium vegetable bouillon cube"
       - "plain cashew yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.775
-    estimatedShare: 0.158
+    load: 10.635
+    estimatedShare: 0.148
     ratios:
-      oligos: 10.775
+      oligos: 10.635
       fructose: 3.511
       polyols: 0.375
       lactose: 0
     perServing:
-      fructan_g: 1.806
+      fructan_g: 1.778
       gos_g: 0.596
       excessFructose_g: 0.527
       lactose_g: 0
       sorbitol_g: 0.06
       mannitol_g: 0.075
-      total_g: 3.064
+      total_g: 3.035
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

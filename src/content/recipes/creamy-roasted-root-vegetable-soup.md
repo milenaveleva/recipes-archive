@@ -97,9 +97,9 @@ ingredients:
     quantity: 800
     unit: ml
     item: vegetable broth
-    grams: 747.3
+    grams: 800
     milliliters: 800
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -135,26 +135,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 209
-    energyKj: 875
+    energyKcal: 207
+    energyKj: 867
     protein_g: 4.2
-    fat_g: 12.9
-    satFat_g: 1.5
-    carbs_g: 21.7
-    fiber_g: 3.9
-    sugar_g: 8
-    sodium_mg: 656
-    availableCarb_g: 16.2
+    fat_g: 13.2
+    satFat_g: 1.8
+    carbs_g: 20.7
+    fiber_g: 4.3
+    sugar_g: 7.4
+    sodium_mg: 964
+    availableCarb_g: 14.9
   glycemic:
-    gi: 34
+    gi: 36
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 61
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -166,63 +166,61 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69.6
-    nr: 87.4
-    lim: 17.7
+    nrf: 61
+    nr: 86.2
+    lim: 25.2
     penalties:
-      satFat: 3.6
+      satFat: 4.5
       freeSugar: 0.5
-      sodium: 13.6
-    coverage: 1
+      sodium: 20.2
+    coverage: 0.96
     energySources:
       - name: "sunflower oil"
         pct: 29
       - name: "plant-based cooking cream"
-        pct: 18
+        pct: 19
       - name: "parsley root"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 49
+    vitA: 46
     vitE: 40
-    vitC: 29
-    vitK: 28
-    potassium: 16
-    copper: 16
-    vitB6: 14
-    manganese: 14
-    niacin: 12
+    vitC: 28
+    vitK: 27
+    potassium: 15
+    vitB6: 13
+    copper: 13
+    manganese: 13
     magnesium: 11
-    thiamin: 10
+    niacin: 10
   processing:
-    minimallyProcessedPct: 76.9
-    ultraProcessedPct: 23.1
-    band: highly-processed
+    minimallyProcessedPct: 77.7
+    ultraProcessedPct: 18.5
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.876
-    estimatedShare: 0.164
+    load: 8.232
+    estimatedShare: 0.1
     ratios:
-      oligos: 8.876
+      oligos: 8.232
       fructose: 1.074
       polyols: 8.092
       lactose: 0
     perServing:
-      fructan_g: 1.601
-      gos_g: 0.221
+      fructan_g: 1.477
+      gos_g: 0.216
       excessFructose_g: 0.161
       lactose_g: 0
       sorbitol_g: 0.114
       mannitol_g: 1.619
-      total_g: 3.716
+      total_g: 3.587
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

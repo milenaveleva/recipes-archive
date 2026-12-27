@@ -59,9 +59,9 @@ ingredients:
     quantity: 720
     unit: ml
     item: low-sodium vegetable broth
-    grams: 730.4
+    grams: 720
     milliliters: 720
-    fdcId: 9000130
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -174,26 +174,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1387
-    protein_g: 21.9
-    fat_g: 4.4
-    satFat_g: 0.8
-    carbs_g: 58.8
-    fiber_g: 14.6
-    sugar_g: 13.1
-    sodium_mg: 222
-    availableCarb_g: 43.4
+    energyKcal: 332
+    energyKj: 1391
+    protein_g: 22.2
+    fat_g: 4.7
+    satFat_g: 1.1
+    carbs_g: 58
+    fiber_g: 15
+    sugar_g: 12
+    sodium_mg: 899
+    availableCarb_g: 42.2
   glycemic:
-    gi: 31
+    gi: 32
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 70
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -205,14 +205,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 111.5
+    nrf: 102.8
     nr: 116.8
-    lim: 5.3
+    lim: 14
     penalties:
-      satFat: 1.1
-      freeSugar: 1.2
-      sodium: 2.9
-    coverage: 1
+      satFat: 1.7
+      freeSugar: 0.5
+      sodium: 11.8
+    coverage: 0.98
     energySources:
       - name: "cannellini beans"
         pct: 54
@@ -244,32 +244,30 @@ nutrition:
     calcium: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 79.9
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 79.7
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "low-sodium vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.841
-    estimatedShare: 0.099
+    load: 16.549
+    estimatedShare: 0.039
     ratios:
-      oligos: 17.841
+      oligos: 16.549
       fructose: 2.275
       polyols: 0.163
       lactose: 0
     perServing:
-      fructan_g: 3.065
-      gos_g: 1.067
+      fructan_g: 2.844
+      gos_g: 1.03
       excessFructose_g: 0.341
       lactose_g: 0
       sorbitol_g: 0.033
       mannitol_g: 0
-      total_g: 4.506
+      total_g: 4.248
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -40,7 +40,7 @@ ingredients:
     item: vegetable stock
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 100 ml oat milk, unsweetened
@@ -164,23 +164,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 607
-    energyKj: 2538
+    energyKcal: 606
+    energyKj: 2535
     protein_g: 11.1
-    fat_g: 42.2
-    satFat_g: 5.9
-    carbs_g: 51.9
-    fiber_g: 10.9
-    sugar_g: 32.1
-    sodium_mg: 200
-    availableCarb_g: 38.9
+    fat_g: 42.3
+    satFat_g: 6
+    carbs_g: 51.6
+    fiber_g: 11
+    sugar_g: 31.9
+    sodium_mg: 267
+    availableCarb_g: 38.5
   glycemic:
     gi: 46
     gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 76
   nutriScore:
     grade: B
     points: 2
@@ -195,13 +195,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40
-    nr: 52.1
-    lim: 12.1
+    nrf: 39.3
+    nr: 52
+    lim: 12.6
     penalties:
       satFat: 4.9
       freeSugar: 5.8
-      sodium: 1.4
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -220,24 +220,22 @@ nutrition:
     copper: 40
     vitB6: 35
     folate: 34
-    thiamin: 32
+    thiamin: 31
     niacin: 31
     pantothenicAcid: 25
-    riboflavin: 23
+    riboflavin: 22
     potassium: 21
     iron: 20
     magnesium: 20
     phosphorus: 19
     zinc: 19
     choline: 18
-    vitA: 10
   processing:
-    minimallyProcessedPct: 89.5
-    ultraProcessedPct: 6.8
+    minimallyProcessedPct: 89.6
+    ultraProcessedPct: 6.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
@@ -247,18 +245,18 @@ nutrition:
     load: 21.382
     estimatedShare: 0.029
     ratios:
-      oligos: 19.775
+      oligos: 19.588
       fructose: 10.644
       polyols: 21.382
       lactose: 0
     perServing:
-      fructan_g: 3.723
-      gos_g: 0.291
+      fructan_g: 3.687
+      gos_g: 0.29
       excessFructose_g: 1.597
       lactose_g: 0
       sorbitol_g: 0.077
       mannitol_g: 4.276
-      total_g: 9.964
+      total_g: 9.926
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

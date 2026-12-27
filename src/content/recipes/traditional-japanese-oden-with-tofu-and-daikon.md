@@ -60,9 +60,9 @@ ingredients:
     quantity: 1
     unit: l
     item: vegetable broth
-    grams: 934.1
+    grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -119,26 +119,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 306
-    energyKj: 1279
+    energyKcal: 303
+    energyKj: 1268
     protein_g: 26.8
-    fat_g: 14
-    satFat_g: 2.9
-    carbs_g: 19.2
-    fiber_g: 5.4
-    sugar_g: 12
-    sodium_mg: 1332
-    availableCarb_g: 13.9
+    fat_g: 14.4
+    satFat_g: 3.3
+    carbs_g: 18.1
+    fiber_g: 5.9
+    sugar_g: 11.2
+    sodium_mg: 1717
+    availableCarb_g: 12.2
   glycemic:
-    gi: 55
+    gi: 61
     gl: 7
-    giBand: low
+    giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 23
+    measuredGiPct: 26
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -149,17 +149,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.6
-    nr: 73.2
-    lim: 27.6
+    nrf: 38.1
+    nr: 72.1
+    lim: 34
     penalties:
-      satFat: 4.8
+      satFat: 5.5
       freeSugar: 3.9
-      sodium: 18.9
-    coverage: 1
+      sodium: 24.6
+    coverage: 0.97
     energySources:
       - name: "firm tofu"
-        pct: 50
+        pct: 51
       - name: "eggs"
         pct: 23
       - name: "mirin"
@@ -168,52 +168,49 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 66
-    manganese: 64
-    calcium: 58
-    copper: 57
-    niacin: 42
-    riboflavin: 37
-    pantothenicAcid: 29
+    manganese: 63
+    calcium: 57
+    copper: 54
+    niacin: 41
+    riboflavin: 34
     phosphorus: 29
-    zinc: 26
-    iron: 24
-    choline: 23
+    pantothenicAcid: 27
+    zinc: 25
+    iron: 23
+    choline: 22
     magnesium: 22
-    thiamin: 21
-    vitB6: 19
+    vitB6: 18
+    thiamin: 17
     vitB12: 16
-    potassium: 16
     folate: 15
-    vitC: 14
-    vitK: 14
-    vitA: 12
+    potassium: 15
+    vitC: 13
+    vitK: 13
   processing:
-    minimallyProcessedPct: 35.2
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 35.5
+    ultraProcessedPct: 0
     band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.916
-    estimatedShare: 0.627
+    load: 3.111
+    estimatedShare: 0.542
     ratios:
-      oligos: 3.916
+      oligos: 3.111
       fructose: 1.357
       polyols: 0.421
       lactose: 0
     perServing:
-      fructan_g: 0.659
-      gos_g: 0.21
+      fructan_g: 0.504
+      gos_g: 0.204
       excessFructose_g: 0.203
       lactose_g: 0
       sorbitol_g: 0.084
       mannitol_g: 0.047
-      total_g: 1.204
+      total_g: 1.043
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

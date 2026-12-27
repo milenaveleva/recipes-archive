@@ -51,7 +51,7 @@ ingredients:
     item: vegetable broth
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp lemon juice
@@ -116,16 +116,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 535
-    energyKj: 2237
+    energyKcal: 534
+    energyKj: 2236
     protein_g: 20.7
     fat_g: 23.5
     satFat_g: 4.9
-    carbs_g: 65.3
-    fiber_g: 10.1
-    sugar_g: 4.2
-    sodium_mg: 320
-    availableCarb_g: 55
+    carbs_g: 65.2
+    fiber_g: 10.2
+    sugar_g: 4.1
+    sodium_mg: 354
+    availableCarb_g: 54.8
   glycemic:
     gi: 48
     gl: 26
@@ -147,17 +147,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.6
-    nr: 39.8
-    lim: 7.2
+    nrf: 32.2
+    nr: 39.7
+    lim: 7.5
     penalties:
-      satFat: 4.5
+      satFat: 4.6
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat pappardelle"
-        pct: 51
+        pct: 52
       - name: "extra virgin olive oil"
         pct: 20
       - name: "plant-based cooking cream"
@@ -171,11 +171,11 @@ nutrition:
     niacin: 79
     copper: 75
     riboflavin: 40
-    pantothenicAcid: 40
+    pantothenicAcid: 39
     phosphorus: 38
     zinc: 35
     vitE: 30
-    thiamin: 30
+    thiamin: 29
     magnesium: 29
     iron: 24
     vitB6: 21
@@ -183,35 +183,33 @@ nutrition:
     calcium: 15
     potassium: 14
     vitC: 13
-    vitA: 10
   processing:
     minimallyProcessedPct: 79.4
-    ultraProcessedPct: 11
+    ultraProcessedPct: 10.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.158
-    estimatedShare: 0.188
+    load: 4.064
+    estimatedShare: 0.171
     ratios:
-      oligos: 4.158
+      oligos: 4.064
       fructose: 0.388
       polyols: 1
       lactose: 0.113
     perServing:
-      fructan_g: 0.718
+      fructan_g: 0.7
       gos_g: 0.24
       excessFructose_g: 0.058
       lactose_g: 0.113
       sorbitol_g: 0.041
       mannitol_g: 0.2
-      total_g: 1.37
+      total_g: 1.351
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -201,6 +201,8 @@ describe('NOVA text markers', () => {
     expect(promoteNova(1, '1 can (400 g) chopped tomatoes', 'Tomatoes, red, ripe, raw, year round average')).toBe(3);
     // The reviewed curry-paste record decides a curry-paste line.
     expect(promoteNova(3, '2 tbsp Thai red curry paste', 'Thai red curry paste')).toBe(3);
+    // A stock-cube or broth line matched to the label-reviewed house cube or broth keeps its group.
+    expect(promoteNova(3, '2 vegetable stock cubes', 'Stock cube, vegetable, yeast-free, organic (Alnatura)')).toBe(3);
     // A plant-based yogurt line matched to a reviewed soy yogurt keeps the record's group.
     expect(promoteNova(4, '200 g plant-based yogurt', 'Plain fermented soy dessert (yogourt), unsweetened')).toBe(4);
     expect(promoteNova(1, '200 g plant-based yogurt', 'Yogurt, plain, whole milk')).toBe(4);
@@ -227,11 +229,19 @@ describe('text markers agree with the reviewed food classifications (one source 
     n: { sodium_mg?: number };
   }[];
   const reviewed = foods.filter((f) => overrides[String(f.fdcId)]?.nova != null);
+  /**
+   * Products the owner buys whose own label was reviewed below the marker's default for their kind:
+   * the house stock cube (sea salt, palm oil, rice flour, dried vegetables, herbs and spices; no yeast
+   * extract, flavouring or other cosmetic additive, so NOVA 3 by Monteiro 2019's ingredient test) and
+   * the broth made from it. A line matched to them takes their reviewed group, as the marker defers.
+   */
+  const LABEL_REVIEWED = new Set([9000187, 9000188]);
   const containerMarker = NOVA_MARKERS.find((m) => m.byAdditions)!;
 
   it('reading a reviewed food\'s own name never puts it above its reviewed group', () => {
     const conflicts: string[] = [];
     for (const f of reviewed) {
+      if (LABEL_REVIEWED.has(f.fdcId)) continue;
       const g = novaFromText(f.description);
       const group = overrides[String(f.fdcId)].nova;
       if (g == null || g <= group) continue;
@@ -249,6 +259,7 @@ describe('text markers agree with the reviewed food classifications (one source 
       if (m.byAdditions) continue;
       for (const f of reviewed) {
         const group = overrides[String(f.fdcId)].nova;
+        if (LABEL_REVIEWED.has(f.fdcId)) continue;
         if (m.food.test(f.description) && group < m.group) conflicts.push(`${m.re.source.slice(0, 40)} → ${f.description} (${group})`);
       }
     }

@@ -80,9 +80,9 @@ ingredients:
     quantity: 400
     unit: ml
     item: vegetable broth
-    grams: 373.6
+    grams: 400
     milliliters: 400
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tsp dried oregano
@@ -117,23 +117,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 414
-    energyKj: 1734
+    energyKcal: 413
+    energyKj: 1730
     protein_g: 13.1
-    fat_g: 12.7
-    satFat_g: 1.8
-    carbs_g: 67
-    fiber_g: 9.6
-    sugar_g: 8
-    sodium_mg: 382
-    availableCarb_g: 57
+    fat_g: 12.8
+    satFat_g: 2
+    carbs_g: 66.5
+    fiber_g: 9.8
+    sugar_g: 7.7
+    sodium_mg: 536
+    availableCarb_g: 56.3
   glycemic:
-    gi: 47
+    gi: 48
     gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 1
@@ -148,17 +148,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.9
-    nr: 54.2
-    lim: 6.3
+    nrf: 45.7
+    nr: 53.9
+    lim: 8.2
     penalties:
-      satFat: 2.2
+      satFat: 2.4
       freeSugar: 0.1
-      sodium: 4
-    coverage: 1
+      sodium: 5.6
+    coverage: 0.99
     energySources:
       - name: "whole-wheat penne"
-        pct: 66
+        pct: 67
       - name: "extra virgin olive oil"
         pct: 22
       - name: "canned chopped tomatoes"
@@ -169,47 +169,44 @@ nutrition:
     manganese: 115
     selenium: 114
     vitC: 71
-    copper: 57
-    niacin: 50
-    vitB6: 27
-    thiamin: 26
+    copper: 56
+    niacin: 49
+    vitB6: 26
     magnesium: 26
+    thiamin: 25
     zinc: 25
     vitE: 24
     phosphorus: 22
-    vitK: 21
-    riboflavin: 20
-    pantothenicAcid: 20
-    iron: 19
+    vitK: 20
+    pantothenicAcid: 19
+    riboflavin: 18
+    iron: 18
     folate: 17
-    vitA: 11
   processing:
-    minimallyProcessedPct: 94.2
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 94.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.903
-    estimatedShare: 0.2
+    load: 6.581
+    estimatedShare: 0.163
     ratios:
-      oligos: 6.903
+      oligos: 6.581
       fructose: 2.204
       polyols: 0.089
       lactose: 0
     perServing:
-      fructan_g: 1.348
-      gos_g: 0.088
+      fructan_g: 1.286
+      gos_g: 0.086
       excessFructose_g: 0.331
       lactose_g: 0
       sorbitol_g: 0.018
       mannitol_g: 0
-      total_g: 1.785
+      total_g: 1.72
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

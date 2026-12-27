@@ -75,9 +75,9 @@ ingredients:
     quantity: 240
     unit: ml
     item: vegetable broth
-    grams: 224.2
+    grams: 240
     milliliters: 240
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -144,26 +144,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1356
+    energyKcal: 323
+    energyKj: 1353
     protein_g: 8
-    fat_g: 10.4
-    satFat_g: 1.2
-    carbs_g: 52.1
-    fiber_g: 5
-    sugar_g: 30.8
-    sodium_mg: 509
-    availableCarb_g: 47.1
+    fat_g: 10.5
+    satFat_g: 1.3
+    carbs_g: 51.8
+    fiber_g: 5.1
+    sugar_g: 30.6
+    sodium_mg: 601
+    availableCarb_g: 46.7
   glycemic:
     gi: 54
     gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -175,14 +175,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.9
-    nr: 53.8
-    lim: 8.8
+    nrf: 43.2
+    nr: 53.5
+    lim: 10.3
     penalties:
-      satFat: 1.8
+      satFat: 2
       freeSugar: 0.2
-      sodium: 6.8
-    coverage: 1
+      sodium: 8.1
+    coverage: 0.99
     energySources:
       - name: "canned pumpkin purée"
         pct: 34
@@ -193,26 +193,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 70
+    vitA: 69
     manganese: 56
-    copper: 30
+    copper: 29
     vitE: 21
     folate: 21
-    niacin: 15
-    pantothenicAcid: 15
+    niacin: 14
+    pantothenicAcid: 14
     magnesium: 13
-    riboflavin: 12
+    riboflavin: 11
     iron: 11
     phosphorus: 11
     potassium: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 51.9
-    ultraProcessedPct: 0.9
+    minimallyProcessedPct: 52
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -221,18 +219,18 @@ nutrition:
     load: 9.563
     estimatedShare: 1
     ratios:
-      oligos: 7.427
+      oligos: 7.233
       fructose: 0.179
       polyols: 9.563
       lactose: 0
     perServing:
-      fructan_g: 1.393
-      gos_g: 0.246
+      fructan_g: 1.356
+      gos_g: 0.245
       excessFructose_g: 0.027
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 1.913
-      total_g: 3.579
+      total_g: 3.541
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

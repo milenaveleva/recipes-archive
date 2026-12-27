@@ -45,9 +45,9 @@ ingredients:
     quantity: 600
     unit: ml
     item: vegetable broth
-    grams: 560.5
+    grams: 600
     milliliters: 600
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 3 cloves garlic
@@ -148,23 +148,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1114
-    protein_g: 7.3
-    fat_g: 9.1
-    satFat_g: 1.2
-    carbs_g: 41.8
-    fiber_g: 5.9
-    sugar_g: 8.2
-    sodium_mg: 468
-    availableCarb_g: 35.9
+    energyKcal: 265
+    energyKj: 1108
+    protein_g: 7.2
+    fat_g: 9.3
+    satFat_g: 1.5
+    carbs_g: 41.2
+    fiber_g: 6.2
+    sugar_g: 7.7
+    sodium_mg: 699
+    availableCarb_g: 34.9
   glycemic:
-    gi: 54
+    gi: 55
     gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 54
   nutriScore:
     grade: B
     points: 1
@@ -172,24 +172,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
     score: 7
     band: moderate
-    nrf: 58.6
-    nr: 68.7
-    lim: 10.1
+    nrf: 53.5
+    nr: 67.9
+    lim: 14.5
     penalties:
-      satFat: 2.3
+      satFat: 2.8
       freeSugar: 0.2
-      sodium: 7.6
-    coverage: 1
+      sodium: 11.5
+    coverage: 0.98
     energySources:
       - name: "leeks"
-        pct: 31
+        pct: 32
       - name: "waxy potatoes"
         pct: 19
       - name: "extra virgin olive oil"
@@ -197,49 +197,47 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 119
-    manganese: 55
-    copper: 41
-    vitC: 39
+    vitK: 118
+    manganese: 54
+    copper: 39
+    vitC: 38
     vitB6: 37
-    iron: 26
+    iron: 25
     folate: 24
     vitE: 23
-    niacin: 19
     magnesium: 19
-    vitA: 16
-    thiamin: 16
+    niacin: 18
     potassium: 15
+    vitA: 14
+    thiamin: 14
     phosphorus: 12
-    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 89.3
-    ultraProcessedPct: 10.7
-    band: moderately-processed
+    minimallyProcessedPct: 89.9
+    ultraProcessedPct: 7.9
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based sour cream"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 51.334
-    estimatedShare: 0.021
+    load: 50.851
+    estimatedShare: 0.012
     ratios:
-      oligos: 51.334
+      oligos: 50.851
       fructose: 4.047
       polyols: 0
       lactose: 0.09
     perServing:
-      fructan_g: 9.873
-      gos_g: 0.464
+      fructan_g: 9.78
+      gos_g: 0.46
       excessFructose_g: 0.607
       lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 11.034
+      total_g: 10.938
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -32,9 +32,9 @@ ingredients:
     quantity: 600
     unit: ml
     item: vegetable broth
-    grams: 560.5
+    grams: 600
     milliliters: 600
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 3 tbsp flaxseed meal
@@ -209,26 +209,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1686
-    protein_g: 18.3
-    fat_g: 8.2
-    satFat_g: 1.2
-    carbs_g: 69.5
-    fiber_g: 10.9
-    sugar_g: 12.5
-    sodium_mg: 505
-    availableCarb_g: 58.4
+    energyKcal: 401
+    energyKj: 1679
+    protein_g: 18.2
+    fat_g: 8.4
+    satFat_g: 1.5
+    carbs_g: 68.8
+    fiber_g: 11.2
+    sugar_g: 12
+    sodium_mg: 736
+    availableCarb_g: 57.4
   glycemic:
     gi: 36
     gl: 20
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -240,14 +240,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.5
-    nr: 46.3
-    lim: 9.7
+    nrf: 33.1
+    nr: 45.7
+    lim: 12.6
     penalties:
-      satFat: 1.5
+      satFat: 1.8
       freeSugar: 2.8
-      sodium: 5.4
-    coverage: 1
+      sodium: 8
+    coverage: 0.99
     energySources:
       - name: "green lentils"
         pct: 41
@@ -258,52 +258,51 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 85
-    copper: 60
-    thiamin: 38
-    vitB6: 35
+    manganese: 84
+    copper: 59
+    thiamin: 36
+    vitB6: 34
     folate: 34
-    niacin: 33
-    iron: 32
+    niacin: 32
+    iron: 31
     selenium: 28
     zinc: 25
-    pantothenicAcid: 24
-    magnesium: 24
+    pantothenicAcid: 23
+    magnesium: 23
     phosphorus: 23
-    potassium: 16
-    vitA: 15
-    riboflavin: 14
+    potassium: 15
+    vitA: 14
+    riboflavin: 12
     vitK: 11
     choline: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 97
-    ultraProcessedPct: 3
+    minimallyProcessedPct: 97.4
+    ultraProcessedPct: 1.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "vegan Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.119
-    estimatedShare: 0.277
+    load: 11.636
+    estimatedShare: 0.25
     ratios:
-      oligos: 12.119
+      oligos: 11.636
       fructose: 3.786
       polyols: 1.591
       lactose: 0
     perServing:
-      fructan_g: 2.185
-      gos_g: 0.474
+      fructan_g: 2.092
+      gos_g: 0.47
       excessFructose_g: 0.568
       lactose_g: 0
       sorbitol_g: 0.017
       mannitol_g: 0.318
-      total_g: 3.561
+      total_g: 3.464
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

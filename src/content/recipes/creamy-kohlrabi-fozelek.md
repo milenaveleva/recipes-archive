@@ -55,9 +55,9 @@ ingredients:
     quantity: 500
     unit: ml
     item: vegetable broth
-    grams: 467.1
+    grams: 500
     milliliters: 500
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 2 tbsp extra virgin olive oil
@@ -110,26 +110,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 188
-    energyKj: 788
+    energyKcal: 187
+    energyKj: 783
     protein_g: 7.3
-    fat_g: 8
-    satFat_g: 1.1
-    carbs_g: 25.3
-    fiber_g: 6.9
-    sugar_g: 9.7
-    sodium_mg: 433
-    availableCarb_g: 18.2
+    fat_g: 8.2
+    satFat_g: 1.4
+    carbs_g: 24.8
+    fiber_g: 7.1
+    sugar_g: 9.4
+    sodium_mg: 626
+    availableCarb_g: 17.4
   glycemic:
-    gi: 41
+    gi: 42
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 38
+    measuredGiPct: 40
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -141,66 +141,64 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 122.6
-    nr: 135.9
-    lim: 13.3
+    nrf: 117
+    nr: 135.4
+    lim: 18.4
     penalties:
-      satFat: 3
+      satFat: 3.6
       freeSugar: 0.3
-      sodium: 10
-    coverage: 1
+      sodium: 14.5
+    coverage: 0.97
     energySources:
       - name: "extra virgin olive oil"
         pct: 32
       - name: "kohlrabi"
-        pct: 28
+        pct: 29
       - name: "whole-wheat flour"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 108
-    vitK: 80
-    vitA: 46
-    copper: 41
-    manganese: 31
+    vitC: 107
+    vitK: 79
+    vitA: 44
+    copper: 40
+    manganese: 30
     vitB6: 25
-    potassium: 20
-    niacin: 19
-    thiamin: 15
+    potassium: 19
+    niacin: 18
     magnesium: 15
+    thiamin: 13
     vitE: 12
     folate: 12
     phosphorus: 12
-    iron: 10
   processing:
-    minimallyProcessedPct: 88.4
-    ultraProcessedPct: 11.6
-    band: moderately-processed
+    minimallyProcessedPct: 89
+    ultraProcessedPct: 8.4
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.253
-    estimatedShare: 0.108
+    load: 7.85
+    estimatedShare: 0.064
     ratios:
-      oligos: 8.253
+      oligos: 7.85
       fructose: 0.02
       polyols: 2.593
       lactose: 0.068
     perServing:
-      fructan_g: 1.507
-      gos_g: 0.203
+      fructan_g: 1.43
+      gos_g: 0.2
       excessFructose_g: 0.003
       lactose_g: 0.068
       sorbitol_g: 0.354
       mannitol_g: 0.519
-      total_g: 2.653
+      total_g: 2.573
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

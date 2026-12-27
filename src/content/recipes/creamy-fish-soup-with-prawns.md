@@ -87,9 +87,9 @@ ingredients:
     quantity: 100
     unit: ml
     item: vegetable broth
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -107,9 +107,9 @@ ingredients:
     quantity: 900
     unit: ml
     item: vegetable broth
-    grams: 840.7
+    grams: 900
     milliliters: 900
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -178,45 +178,45 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1036
+    energyKcal: 245
+    energyKj: 1025
     protein_g: 20.7
-    fat_g: 13.4
-    satFat_g: 1.9
-    carbs_g: 12
-    fiber_g: 1.9
-    sugar_g: 6.6
-    sodium_mg: 840
-    availableCarb_g: 10.1
+    fat_g: 13.7
+    satFat_g: 2.3
+    carbs_g: 10.9
+    fiber_g: 2.4
+    sugar_g: 5.8
+    sodium_mg: 1225
+    availableCarb_g: 8.4
   glycemic:
-    gi: 34
+    gi: 42
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 55
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 49.5
-    nr: 69.8
-    lim: 20.3
+    nrf: 40.2
+    nr: 68.4
+    lim: 28.2
     penalties:
-      satFat: 3.8
+      satFat: 4.7
       freeSugar: 1.8
-      sodium: 14.8
-    coverage: 1
+      sodium: 21.8
+    coverage: 0.96
     energySources:
       - name: "plant-based cooking cream"
         pct: 31
@@ -228,44 +228,40 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 36
-    vitA: 34
-    niacin: 26
-    copper: 14
-    vitK: 13
-    magnesium: 13
-    potassium: 13
-    manganese: 12
-    vitC: 10
-    vitB6: 10
-    iron: 10
+    vitA: 31
+    niacin: 24
+    vitK: 12
+    magnesium: 12
+    potassium: 12
+    copper: 11
+    manganese: 11
   processing:
-    minimallyProcessedPct: 64
-    ultraProcessedPct: 36
+    minimallyProcessedPct: 64.7
+    ultraProcessedPct: 31.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.624
-    estimatedShare: 0.183
+    load: 8.819
+    estimatedShare: 0.112
     ratios:
-      oligos: 9.624
+      oligos: 8.819
       fructose: 0.261
       polyols: 2.056
       lactose: 0
     perServing:
-      fructan_g: 1.671
-      gos_g: 0.349
+      fructan_g: 1.516
+      gos_g: 0.342
       excessFructose_g: 0.039
       lactose_g: 0
       sorbitol_g: 0.035
       mannitol_g: 0.411
-      total_g: 2.504
+      total_g: 2.343
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

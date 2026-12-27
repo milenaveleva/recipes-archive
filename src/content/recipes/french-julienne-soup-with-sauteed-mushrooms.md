@@ -69,9 +69,9 @@ ingredients:
     unit: ml
     item: vegetable broth
     note: with a squeeze of lemon juice
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -80,9 +80,9 @@ ingredients:
     quantity: 1
     unit: l
     item: vegetable broth
-    grams: 934.1
+    grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -141,48 +141,48 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 158
-    energyKj: 662
+    energyKcal: 155
+    energyKj: 650
     protein_g: 4.3
-    fat_g: 9
-    satFat_g: 1.3
-    carbs_g: 16.5
-    fiber_g: 2.8
-    sugar_g: 6.4
-    sodium_mg: 815
-    availableCarb_g: 13.5
+    fat_g: 9.4
+    satFat_g: 1.8
+    carbs_g: 15.3
+    fiber_g: 3.4
+    sugar_g: 5.5
+    sodium_mg: 1238
+    availableCarb_g: 11.7
   glycemic:
-    gi: 29
+    gi: 33
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 19
+    measuredGiPct: 22
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.015
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 55.5
-    nr: 82.7
-    lim: 27.2
+    nrf: 39.4
+    nr: 80.5
+    lim: 41.1
     penalties:
-      satFat: 4.2
+      satFat: 5.7
       freeSugar: 0.7
-      sodium: 22.4
-    coverage: 1
+      sodium: 34.7
+    coverage: 0.93
     energySources:
       - name: "extra virgin olive oil"
-        pct: 48
+        pct: 49
       - name: "cremini mushrooms"
         pct: 17
       - name: "leek"
@@ -190,50 +190,48 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 131
-    copper: 68
+    vitK: 130
+    copper: 65
     selenium: 49
-    riboflavin: 44
-    vitA: 36
-    pantothenicAcid: 34
-    niacin: 31
-    manganese: 20
-    vitC: 18
+    riboflavin: 40
+    vitA: 32
+    pantothenicAcid: 31
+    niacin: 30
+    manganese: 19
+    vitC: 17
     vitE: 17
-    vitB6: 17
-    thiamin: 16
-    potassium: 16
+    vitB6: 16
     folate: 15
-    phosphorus: 13
-    zinc: 13
-    iron: 11
+    potassium: 15
+    thiamin: 12
+    phosphorus: 12
+    zinc: 12
+    iron: 10
   processing:
-    minimallyProcessedPct: 91.4
-    ultraProcessedPct: 8.6
+    minimallyProcessedPct: 93.1
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.907
-    estimatedShare: 0.136
+    load: 14.021
+    estimatedShare: 0.082
     ratios:
-      oligos: 14.907
+      oligos: 14.021
       fructose: 1.027
       polyols: 11.522
       lactose: 0
     perServing:
-      fructan_g: 2.887
-      gos_g: 0.094
+      fructan_g: 2.717
+      gos_g: 0.087
       excessFructose_g: 0.154
       lactose_g: 0
       sorbitol_g: 0.124
       mannitol_g: 2.304
-      total_g: 5.564
+      total_g: 5.387
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

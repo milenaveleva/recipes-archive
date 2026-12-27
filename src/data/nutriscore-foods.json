@@ -1404,6 +1404,8 @@
   "9000184": {"class":"egg","group":"egg","rule":"egg"},
   "9000185": {"group":"maize product (excluded)","rule":"out:maize"},
   "9000186": {"fvl":2,"group":"9.40 citrus fruit, dried","rule":"fvl:dried"},
+  "9000187": {"group":"not fruit, vegetable or legume","rule":"none"},
+  "9000188": {"group":"water extract (stock, broth, dashi; excluded)","rule":"out:water-extract"},
   "81001002": {"group":"cereal (excluded)","rule":"out:cereal"},
   "81001003": {"group":"cereal (excluded)","rule":"out:cereal"},
   "81001005": {"group":"cereal (excluded)","rule":"out:cereal"},

@@ -155,9 +155,9 @@ ingredients:
     quantity: 360
     unit: ml
     item: vegetable broth
-    grams: 336.3
+    grams: 360
     milliliters: 360
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 30 g parsley, fresh, chopped
@@ -201,18 +201,18 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 623
-    energyKj: 2606
+    energyKcal: 622
+    energyKj: 2602
     protein_g: 19
-    fat_g: 21.9
-    satFat_g: 3.8
-    carbs_g: 95.5
-    fiber_g: 16
-    sugar_g: 10.6
-    sodium_mg: 291
-    availableCarb_g: 79.5
+    fat_g: 22
+    satFat_g: 4
+    carbs_g: 95.1
+    fiber_g: 16.2
+    sugar_g: 10.3
+    sodium_mg: 429
+    availableCarb_g: 78.9
   glycemic:
-    gi: 56
+    gi: 57
     gl: 43
     giBand: medium
     glBand: high
@@ -220,7 +220,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -230,15 +230,15 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.027
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 49.5
-    nr: 54.8
-    lim: 5.3
+    nrf: 48.2
+    nr: 54.6
+    lim: 6.4
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0.2
-      sodium: 2
+      sodium: 3
     coverage: 0.99
     energySources:
       - name: "couscous"
@@ -253,49 +253,48 @@ nutrition:
     vitK: 127
     vitC: 115
     manganese: 89
-    copper: 67
-    pantothenicAcid: 57
-    niacin: 56
+    copper: 66
+    pantothenicAcid: 56
+    niacin: 55
     folate: 45
     vitB6: 39
     vitE: 27
-    thiamin: 27
-    magnesium: 26
-    potassium: 26
-    iron: 25
-    riboflavin: 24
+    thiamin: 25
+    magnesium: 25
+    potassium: 25
+    iron: 24
+    riboflavin: 23
     phosphorus: 23
-    vitA: 21
     zinc: 21
+    vitA: 20
     selenium: 10
   processing:
-    minimallyProcessedPct: 97.9
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 98
+    ultraProcessedPct: 1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.323
-    estimatedShare: 0.034
+    load: 17.033
+    estimatedShare: 0.02
     ratios:
-      oligos: 17.323
+      oligos: 17.033
       fructose: 1.015
       polyols: 0.791
       lactose: 0.027
     perServing:
-      fructan_g: 3.363
-      gos_g: 0.607
+      fructan_g: 3.307
+      gos_g: 0.605
       excessFructose_g: 0.152
       lactose_g: 0.027
       sorbitol_g: 0.038
       mannitol_g: 0.158
-      total_g: 4.345
+      total_g: 4.287
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -85,9 +85,9 @@ ingredients:
     quantity: 100
     unit: ml
     item: vegetable broth
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -107,9 +107,9 @@ ingredients:
     quantity: 500
     unit: ml
     item: vegetable broth
-    grams: 467.1
+    grams: 500
     milliliters: 500
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -156,23 +156,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 445
-    energyKj: 1860
+    energyKcal: 443
+    energyKj: 1853
     protein_g: 35
-    fat_g: 16.8
-    satFat_g: 3.2
-    carbs_g: 41.8
-    fiber_g: 6.5
-    sugar_g: 9.4
-    sodium_mg: 561
-    availableCarb_g: 34.7
+    fat_g: 17
+    satFat_g: 3.4
+    carbs_g: 41.1
+    fiber_g: 6.8
+    sugar_g: 9
+    sodium_mg: 792
+    availableCarb_g: 33.7
   glycemic:
-    gi: 60
+    gi: 62
     gl: 20
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: -1
@@ -187,14 +187,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 93.5
-    nr: 102.8
-    lim: 9.2
+    nrf: 90.6
+    nr: 102.4
+    lim: 11.8
     penalties:
-      satFat: 3.6
+      satFat: 3.9
       freeSugar: 0.2
-      sodium: 5.5
-    coverage: 1
+      sodium: 7.8
+    coverage: 0.99
     energySources:
       - name: "fresh bluefin tuna"
         pct: 39
@@ -207,52 +207,50 @@ nutrition:
   micronutrients:
     vitB12: 467
     vitC: 150
-    niacin: 121
-    vitA: 98
+    niacin: 120
+    vitA: 96
     selenium: 86
-    vitB6: 80
-    vitK: 67
-    copper: 49
-    thiamin: 43
-    pantothenicAcid: 41
-    riboflavin: 40
+    vitB6: 79
+    vitK: 66
+    copper: 48
+    thiamin: 40
+    pantothenicAcid: 39
+    riboflavin: 38
     vitE: 33
     vitD: 32
     phosphorus: 32
-    potassium: 29
+    potassium: 28
     magnesium: 27
     manganese: 25
     choline: 21
-    iron: 21
+    iron: 20
     folate: 17
     zinc: 14
   processing:
-    minimallyProcessedPct: 94.5
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 94.8
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.51
-    estimatedShare: 0.116
+    load: 9.027
+    estimatedShare: 0.069
     ratios:
-      oligos: 9.51
+      oligos: 9.027
       fructose: 2.056
       polyols: 0.168
       lactose: 0
     perServing:
-      fructan_g: 1.811
-      gos_g: 0.091
+      fructan_g: 1.718
+      gos_g: 0.088
       excessFructose_g: 0.308
       lactose_g: 0
       sorbitol_g: 0.034
       mannitol_g: 0
-      total_g: 2.244
+      total_g: 2.147
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

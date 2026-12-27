@@ -45,9 +45,9 @@ ingredients:
     quantity: 300
     unit: ml
     item: vegetable broth
-    grams: 280.2
+    grams: 300
     milliliters: 300
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 100 g cherry tomatoes
@@ -118,26 +118,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 650
-    energyKj: 2721
-    protein_g: 42.9
-    fat_g: 47.9
-    satFat_g: 8.4
-    carbs_g: 13
-    fiber_g: 2.3
-    sugar_g: 6.5
-    sodium_mg: 565
-    availableCarb_g: 10.7
+    energyKcal: 649
+    energyKj: 2714
+    protein_g: 42.8
+    fat_g: 48.1
+    satFat_g: 8.7
+    carbs_g: 12.3
+    fiber_g: 2.6
+    sugar_g: 6
+    sodium_mg: 796
+    availableCarb_g: 9.7
   glycemic:
-    gi: 24
+    gi: 27
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 59
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -149,14 +149,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.1
-    nr: 45.6
-    lim: 10.4
+    nrf: 33
+    nr: 45.2
+    lim: 12.2
     penalties:
-      satFat: 6.5
+      satFat: 6.7
       freeSugar: 0.2
-      sodium: 3.8
-    coverage: 1
+      sodium: 5.3
+    coverage: 0.99
     energySources:
       - name: "salmon fillet"
         pct: 61
@@ -168,54 +168,53 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 202
-    niacin: 158
+    niacin: 157
     selenium: 90
     vitD: 88
-    vitK: 82
-    vitB6: 81
+    vitK: 81
+    vitB6: 80
     vitE: 77
-    pantothenicAcid: 56
+    pantothenicAcid: 55
     phosphorus: 45
-    thiamin: 38
+    thiamin: 36
     vitC: 32
-    riboflavin: 32
-    copper: 32
+    riboflavin: 30
     choline: 30
-    vitA: 29
-    potassium: 26
+    copper: 30
+    vitA: 27
+    potassium: 25
     manganese: 23
     folate: 22
     magnesium: 22
     zinc: 12
     iron: 11
   processing:
-    minimallyProcessedPct: 87.1
-    ultraProcessedPct: 12.9
+    minimallyProcessedPct: 87.3
+    ultraProcessedPct: 11.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.44
-    estimatedShare: 0.084
+    load: 12.957
+    estimatedShare: 0.051
     ratios:
-      oligos: 13.44
+      oligos: 12.957
       fructose: 1.174
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.416
-      gos_g: 0.367
+      fructan_g: 2.323
+      gos_g: 0.363
       excessFructose_g: 0.176
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.958
+      total_g: 2.862
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { claudeBasketPrompt, fold, matchFavourite, needGrams, packGrams, packsFor, planBasket, withPacks, type KifliFavourite, type KifliTerms } from './kifliBasket';
+import { claudeBasketPrompt, fold, matchFavourite, needGrams, packCount, packGrams, packsFor, planBasket, productGrams, withPacks, type KifliFavourite, type KifliTerms } from './kifliBasket';
 
 const fav = (productId: number, productName: string, inStock = true): KifliFavourite => ({ productId, productName, inStock });
 
@@ -83,6 +83,58 @@ describe('kifli basket', () => {
     expect(plan.soldOut).toEqual([{ line: 'basil', productName: 'Bazsalikom vágott' }]);
     expect(plan.missing).toEqual(['sour cream', 'unknown food']);
     expect(plan.skipped).toEqual(['water', 'switched off']);
+  });
+});
+
+describe('stock cubes', () => {
+  const CUBES = fav(20, 'Alnatura BIO Élesztőmentes zöldségleves-kocka 6db');
+  const STOCK: Record<string, KifliTerms> = {
+    // The cube itself (9000187) and the broth made from it (9000188), as in kifli-terms.json.
+    cube: { any: ['zoldsegleves kocka'], units: { unitGrams: 11 } },
+    broth: { any: ['zoldsegleves kocka'], units: { unitGrams: 11, madeGrams: 500 } },
+  };
+  const ids = (t: Record<string, KifliTerms>) => ({ '1': t.cube, '2': t.broth });
+
+  it('matches the Alnatura stock-cube product', () => {
+    expect(matchFavourite(STOCK.broth, [fav(21, 'Alnatura BIO Paradicsomlé'), CUBES])?.productId).toBe(20);
+  });
+
+  it('turns broth into whole cubes at one per 500 g, then whole packs of 6', () => {
+    expect(productGrams({ name: 'broth', grams: 750 }, 1, STOCK.broth)).toBeCloseTo(16.5);
+    expect(packCount('6 db')).toBe(6);
+    expect(packCount('66 g')).toBeNull();
+    // 750 g of broth → 1.5 cubes → 2 cubes → one pack of 6.
+    let plan = withPacks(planBasket([{ name: 'vegetable broth', fdcId: 2, grams: 750 }], 1, [CUBES], ids(STOCK)), { '20': '6 db' });
+    expect(plan.items.map((i) => [i.needGrams, i.packGrams, i.quantity])).toEqual([[22, 66, 1]]);
+    // 1.75 l broth + 2 cubes, × 2 servings: 7 + 4 = 11 cubes → 2 packs of 6 (66 g by weight too).
+    const lines = [
+      { name: 'vegetable broth', fdcId: 2, milliliters: 1750 },
+      { name: 'vegetable stock cubes', fdcId: 1, grams: 22 },
+    ];
+    plan = withPacks(planBasket(lines, 2, [CUBES], ids(STOCK)), { '20': '66 g' });
+    expect(plan.items.map((i) => [i.needGrams, i.quantity, i.lines.length])).toEqual([[121, 2, 2]]);
+    // 3.1 l → 6.2 cubes → 7 cubes → 2 packs, read from a count label too.
+    plan = withPacks(planBasket([{ name: 'broth', fdcId: 2, grams: 3100 }], 1, [CUBES], ids(STOCK)), { '20': '6db' });
+    expect(plan.items[0].quantity).toBe(2);
+  });
+
+  it('never buys a line that stands for the recipe\'s own yield', () => {
+    const plan = planBasket([{ name: 'strained stock', fdcId: 2, grams: 750, skip: true }], 1, [CUBES], ids(STOCK));
+    expect(plan.items).toEqual([]);
+    expect(plan.skipped).toEqual(['strained stock']);
+    expect(claudeBasketPrompt('Stock', 3, [{ name: 'strained stock', fdcId: 2, grams: 750, skip: true }], 1, ids(STOCK))).not.toContain('strained stock');
+  });
+
+  it('asks Claude for whole cubes', () => {
+    const p = claudeBasketPrompt('Soup', 4, [{ name: 'vegetable broth', fdcId: 2, grams: 1000 }], 1, ids(STOCK));
+    expect(p).toContain('- vegetable broth: 22 g (2 whole 11 g stock cubes, one per 500 g of broth)');
+  });
+
+  it('the dictionary buys the house cube for both records', async () => {
+    const terms = (await import('../data/kifli-terms.json')).default as unknown as Record<string, KifliTerms>;
+    expect(terms['9000187'].units).toEqual({ unitGrams: 11 });
+    expect(terms['9000188'].units).toEqual({ unitGrams: 11, madeGrams: 500 });
+    expect(matchFavourite(terms['9000188'], [CUBES])?.productId).toBe(20);
   });
 });
 

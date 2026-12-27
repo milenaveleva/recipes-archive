@@ -42,7 +42,7 @@ ingredients:
     item: vegetable stock
     grams: 300
     milliliters: 300
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: raw
   - raw: 30 ml lime juice
@@ -100,23 +100,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 254
-    energyKj: 1063
-    protein_g: 6.8
-    fat_g: 20.8
-    satFat_g: 4.3
-    carbs_g: 12.6
-    fiber_g: 5.4
-    sugar_g: 4.3
-    sodium_mg: 245
-    availableCarb_g: 7.3
+    energyKcal: 253
+    energyKj: 1058
+    protein_g: 6.7
+    fat_g: 20.9
+    satFat_g: 4.5
+    carbs_g: 12.2
+    fiber_g: 5.5
+    sugar_g: 4.1
+    sodium_mg: 346
+    availableCarb_g: 6.7
   glycemic:
-    gi: 24
+    gi: 26
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 31
+    measuredGiPct: 33
   nutriScore:
     grade: B
     points: 2
@@ -131,17 +131,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.4
-    nr: 42.4
-    lim: 13
+    nrf: 26.9
+    nr: 41.9
+    lim: 15
     penalties:
-      satFat: 8.5
+      satFat: 8.8
       freeSugar: 0.2
-      sodium: 4.2
-    coverage: 1
+      sodium: 6
+    coverage: 0.98
     energySources:
       - name: "ripe avocados"
-        pct: 48
+        pct: 49
       - name: "extra virgin olive oil"
         pct: 24
       - name: "Greek yogurt"
@@ -149,28 +149,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    pantothenicAcid: 30
+    pantothenicAcid: 29
     vitK: 27
-    copper: 23
-    riboflavin: 22
+    copper: 22
+    riboflavin: 21
     vitE: 20
     folate: 19
     niacin: 17
-    vitB6: 17
-    vitC: 16
+    vitB6: 16
     vitB12: 16
+    vitC: 15
     potassium: 13
-    phosphorus: 11
     manganese: 11
-    magnesium: 10
+    phosphorus: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 98.4
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 98.8
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
@@ -179,18 +176,18 @@ nutrition:
     load: 2
     estimatedShare: 1
     ratios:
-      oligos: 1.28
+      oligos: 1
       fructose: 0.565
       polyols: 0.027
       lactose: 2
     perServing:
-      fructan_g: 0.248
-      gos_g: 0.008
+      fructan_g: 0.194
+      gos_g: 0.006
       excessFructose_g: 0.085
       lactose_g: 2
       sorbitol_g: 0
       mannitol_g: 0.005
-      total_g: 2.346
+      total_g: 2.29
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -123,7 +123,7 @@ ingredients:
     item: vegetable broth
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp lemon juice
@@ -148,18 +148,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 899
-    energyKj: 3760
+    energyKcal: 898
+    energyKj: 3757
     protein_g: 51
-    fat_g: 48.7
-    satFat_g: 6.8
-    carbs_g: 69.5
-    fiber_g: 11.1
-    sugar_g: 20.4
-    sodium_mg: 366
-    availableCarb_g: 58.4
+    fat_g: 48.8
+    satFat_g: 6.9
+    carbs_g: 69.2
+    fiber_g: 11.2
+    sugar_g: 20.2
+    sodium_mg: 433
+    availableCarb_g: 58.1
   glycemic:
-    gi: 64
+    gi: 65
     gl: 35
     giBand: medium
     glBand: high
@@ -179,13 +179,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.8
-    nr: 66.4
-    lim: 5.6
+    nrf: 60.4
+    nr: 66.3
+    lim: 6
     penalties:
       satFat: 3.8
       freeSugar: 0.1
-      sodium: 1.8
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole gilthead sea bream"
@@ -199,53 +199,51 @@ nutrition:
   micronutrients:
     vitK: 565
     vitB12: 224
-    niacin: 172
-    manganese: 132
+    niacin: 171
+    manganese: 131
     vitC: 126
     vitB6: 105
     vitE: 82
-    copper: 80
-    potassium: 66
+    copper: 79
     phosphorus: 65
+    potassium: 65
     folate: 62
     magnesium: 62
-    vitA: 61
-    thiamin: 44
+    vitA: 60
+    thiamin: 43
     iron: 42
-    riboflavin: 38
+    riboflavin: 37
     zinc: 32
-    pantothenicAcid: 31
+    pantothenicAcid: 30
     vitD: 25
     selenium: 19
     calcium: 17
     choline: 11
   processing:
-    minimallyProcessedPct: 99.7
-    ultraProcessedPct: 0.3
+    minimallyProcessedPct: 99.8
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.088
-    estimatedShare: 0.079
+    load: 15.901
+    estimatedShare: 0.068
     ratios:
-      oligos: 16.088
+      oligos: 15.901
       fructose: 6.563
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.095
-      gos_g: 0.159
+      fructan_g: 3.06
+      gos_g: 0.158
       excessFructose_g: 0.984
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.239
+      total_g: 4.202
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

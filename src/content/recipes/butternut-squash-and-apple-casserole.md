@@ -127,9 +127,9 @@ ingredients:
     quantity: 120
     unit: ml
     item: vegetable broth
-    grams: 112.1
+    grams: 120
     milliliters: 120
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
   - raw: 110 g cauliflower florets
@@ -175,22 +175,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 102
-    energyKj: 428
+    energyKj: 427
     protein_g: 2
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 24.7
+    carbs_g: 24.6
     fiber_g: 3.8
     sugar_g: 11.6
-    sodium_mg: 69
-    availableCarb_g: 20.6
+    sodium_mg: 99
+    availableCarb_g: 20.4
   glycemic:
     gi: 54
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -4
@@ -205,14 +205,14 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 133.8
-    nr: 149
-    lim: 15.1
+    nrf: 132.2
+    nr: 148.9
+    lim: 16.6
     penalties:
-      satFat: 0.4
+      satFat: 0.6
       freeSugar: 11.8
-      sodium: 2.9
-    coverage: 1
+      sodium: 4.2
+    coverage: 0.99
     energySources:
       - name: "butternut squash"
         pct: 44
@@ -226,9 +226,9 @@ nutrition:
     vitA: 54
     vitC: 34
     manganese: 19
-    vitK: 18
-    copper: 14
+    vitK: 17
     vitB6: 13
+    copper: 13
     vitE: 11
     niacin: 11
     pantothenicAcid: 11
@@ -236,12 +236,10 @@ nutrition:
     magnesium: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 99
-    ultraProcessedPct: 1
+    minimallyProcessedPct: 99.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -250,18 +248,18 @@ nutrition:
     load: 8.629
     estimatedShare: 0.666
     ratios:
-      oligos: 5.08
+      oligos: 5.016
       fructose: 7.832
       polyols: 8.629
       lactose: 0
     perServing:
-      fructan_g: 0.962
-      gos_g: 0.054
+      fructan_g: 0.95
+      gos_g: 0.053
       excessFructose_g: 1.175
       lactose_g: 0
       sorbitol_g: 0.091
       mannitol_g: 1.726
-      total_g: 4.007
+      total_g: 3.994
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

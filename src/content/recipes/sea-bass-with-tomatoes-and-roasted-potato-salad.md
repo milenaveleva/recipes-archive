@@ -80,9 +80,9 @@ ingredients:
     unit: ml
     item: vegetable broth
     note: with a squeeze of lemon juice
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp lemon juice
@@ -128,22 +128,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 490
-    energyKj: 2052
-    protein_g: 31.1
+    energyKj: 2050
+    protein_g: 31
     fat_g: 26.9
     satFat_g: 4.4
-    carbs_g: 33.6
-    fiber_g: 5
-    sugar_g: 5.6
-    sodium_mg: 257
-    availableCarb_g: 28.6
+    carbs_g: 33.4
+    fiber_g: 5.1
+    sugar_g: 5.4
+    sodium_mg: 334
+    availableCarb_g: 28.3
   glycemic:
-    gi: 65
+    gi: 66
     gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: -1
@@ -158,13 +158,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.1
-    nr: 51.9
-    lim: 6.8
+    nrf: 44.2
+    nr: 51.8
+    lim: 7.6
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 0.1
-      sodium: 2.3
+      sodium: 3
     coverage: 1
     energySources:
       - name: "sea bass fillets"
@@ -180,50 +180,48 @@ nutrition:
     vitK: 100
     vitB6: 66
     niacin: 59
-    vitC: 53
+    vitC: 52
     vitD: 38
     vitE: 34
     phosphorus: 33
-    copper: 32
+    copper: 31
     pantothenicAcid: 29
     magnesium: 27
     potassium: 27
-    thiamin: 25
+    thiamin: 24
     manganese: 23
     choline: 21
-    riboflavin: 19
+    riboflavin: 18
     vitB12: 17
-    iron: 15
     vitA: 14
+    iron: 14
     folate: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 99.5
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 99.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.187
-    estimatedShare: 0.023
+    load: 16.026
+    estimatedShare: 0.013
     ratios:
-      oligos: 16.187
+      oligos: 16.026
       fructose: 1.21
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.131
-      gos_g: 0.106
+      fructan_g: 3.1
+      gos_g: 0.105
       excessFructose_g: 0.181
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.419
+      total_g: 3.387
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

@@ -63,9 +63,9 @@ ingredients:
     unit: ml
     item: vegetable broth
     note: with a squeeze of lemon juice
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -74,9 +74,9 @@ ingredients:
     quantity: 1200
     unit: ml
     item: vegetable broth
-    grams: 1120.9
+    grams: 1200
     milliliters: 1200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -134,26 +134,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 296
-    energyKj: 1238
-    protein_g: 8.6
-    fat_g: 13.2
-    satFat_g: 2
-    carbs_g: 39.3
-    fiber_g: 6.1
-    sugar_g: 6.6
-    sodium_mg: 913
-    availableCarb_g: 31.7
+    energyKcal: 293
+    energyKj: 1224
+    protein_g: 8.5
+    fat_g: 13.7
+    satFat_g: 2.6
+    carbs_g: 37.8
+    fiber_g: 6.8
+    sugar_g: 5.6
+    sodium_mg: 1414
+    availableCarb_g: 29.6
   glycemic:
-    gi: 37
+    gi: 40
     gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 83
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -165,17 +165,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.9
-    nr: 45.2
-    lim: 17.3
+    nrf: 17.6
+    nr: 43.4
+    lim: 25.9
     penalties:
-      satFat: 3.4
-      freeSugar: 0.4
-      sodium: 13.4
-    coverage: 1
+      satFat: 4.4
+      freeSugar: 0.5
+      sodium: 21
+    coverage: 0.96
     energySources:
       - name: "buckwheat groats"
-        pct: 44
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 36
       - name: "brown button mushrooms"
@@ -183,50 +183,48 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 77
-    copper: 70
-    niacin: 45
-    riboflavin: 43
-    pantothenicAcid: 42
-    manganese: 39
-    magnesium: 25
+    vitK: 75
+    copper: 67
+    niacin: 43
+    riboflavin: 38
+    pantothenicAcid: 38
+    manganese: 38
+    magnesium: 24
     selenium: 24
-    vitB6: 21
-    thiamin: 20
+    vitB6: 20
     vitE: 19
-    phosphorus: 19
-    zinc: 16
-    vitC: 14
-    potassium: 14
-    iron: 13
+    phosphorus: 18
+    thiamin: 15
+    zinc: 15
+    potassium: 13
+    vitC: 12
+    iron: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 94.6
-    ultraProcessedPct: 5.4
+    minimallyProcessedPct: 95.7
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.313
-    estimatedShare: 0.177
+    load: 14.267
+    estimatedShare: 0.117
     ratios:
-      oligos: 15.313
+      oligos: 14.267
       fructose: 0.48
       polyols: 6.781
       lactose: 0
     perServing:
-      fructan_g: 3.007
-      gos_g: 0.079
+      fructan_g: 2.805
+      gos_g: 0.071
       excessFructose_g: 0.072
       lactose_g: 0
       sorbitol_g: 0.098
       mannitol_g: 1.356
-      total_g: 4.612
+      total_g: 4.402
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

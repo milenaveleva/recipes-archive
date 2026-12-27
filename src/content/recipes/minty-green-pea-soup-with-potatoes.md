@@ -60,9 +60,9 @@ ingredients:
     quantity: 700
     unit: ml
     item: vegetable broth
-    grams: 653.9
+    grams: 700
     milliliters: 700
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -112,26 +112,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1110
+    energyKcal: 264
+    energyKj: 1103
     protein_g: 7.9
-    fat_g: 11.1
-    satFat_g: 1.4
-    carbs_g: 37.5
-    fiber_g: 8.1
-    sugar_g: 9.2
-    sodium_mg: 506
-    availableCarb_g: 29.5
+    fat_g: 11.3
+    satFat_g: 1.7
+    carbs_g: 36.7
+    fiber_g: 8.4
+    sugar_g: 8.7
+    sodium_mg: 775
+    availableCarb_g: 28.3
   glycemic:
-    gi: 58
+    gi: 60
     gl: 16
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 93
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -140,16 +140,16 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 54.4
-    nr: 65.7
-    lim: 11.3
+    nrf: 48.4
+    nr: 64.8
+    lim: 16.4
     penalties:
-      satFat: 2.7
+      satFat: 3.3
       freeSugar: 0.3
-      sodium: 8.3
-    coverage: 0.99
+      sodium: 12.8
+    coverage: 0.97
     energySources:
       - name: "floury potatoes"
         pct: 28
@@ -161,48 +161,45 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 54
-    copper: 35
-    vitB6: 29
-    manganese: 29
-    thiamin: 28
-    niacin: 27
-    vitK: 24
+    copper: 34
+    vitB6: 28
+    manganese: 28
+    niacin: 26
+    thiamin: 25
+    vitK: 23
     folate: 18
     vitE: 17
-    iron: 16
-    potassium: 16
-    riboflavin: 15
-    magnesium: 15
+    iron: 15
+    potassium: 15
+    magnesium: 14
     phosphorus: 14
     zinc: 14
-    pantothenicAcid: 10
+    riboflavin: 12
   processing:
-    minimallyProcessedPct: 92.6
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 93.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.007
-    estimatedShare: 0.139
+    load: 10.444
+    estimatedShare: 0.093
     ratios:
-      oligos: 11.007
+      oligos: 10.444
       fructose: 1.575
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.065
-      gos_g: 0.142
+      fructan_g: 1.957
+      gos_g: 0.138
       excessFructose_g: 0.236
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.443
+      total_g: 2.331
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

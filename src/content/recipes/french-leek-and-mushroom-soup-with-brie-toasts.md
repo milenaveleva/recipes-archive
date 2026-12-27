@@ -58,7 +58,7 @@ ingredients:
     item: vegetable broth
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -78,9 +78,9 @@ ingredients:
     quantity: 800
     unit: ml
     item: vegetable broth
-    grams: 747.3
+    grams: 800
     milliliters: 800
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -149,26 +149,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 569
-    energyKj: 2379
+    energyKcal: 566
+    energyKj: 2369
     protein_g: 17.3
-    fat_g: 32.6
-    satFat_g: 9.8
-    carbs_g: 54.1
-    fiber_g: 5.1
-    sugar_g: 7.3
-    sodium_mg: 1100
-    availableCarb_g: 49
+    fat_g: 32.9
+    satFat_g: 10.2
+    carbs_g: 53
+    fiber_g: 5.5
+    sugar_g: 6.6
+    sodium_mg: 1441
+    availableCarb_g: 47.5
   glycemic:
-    gi: 60
+    gi: 62
     gl: 26
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 74
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -178,16 +178,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.019
   balance:
-    score: 5
-    band: moderate
-    nrf: 19
-    nr: 36.2
-    lim: 17.3
+    score: 4
+    band: low
+    nrf: 15.2
+    nr: 35.5
+    lim: 20.3
     penalties:
-      satFat: 8.7
+      satFat: 9
       freeSugar: 0.2
-      sodium: 8.4
-    coverage: 1
+      sodium: 11.1
+    coverage: 0.98
     energySources:
       - name: "whole-wheat baguette"
         pct: 25
@@ -199,53 +199,52 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 95
-    copper: 90
-    riboflavin: 69
-    niacin: 59
-    vitK: 47
-    thiamin: 44
+    copper: 88
+    riboflavin: 65
+    niacin: 58
+    vitK: 46
     folate: 42
+    thiamin: 41
     vitE: 39
-    pantothenicAcid: 37
-    manganese: 32
-    vitB6: 31
+    pantothenicAcid: 35
+    manganese: 31
+    vitB6: 30
     phosphorus: 28
-    zinc: 28
-    calcium: 24
-    vitA: 20
+    zinc: 27
+    calcium: 23
     magnesium: 20
     iron: 19
     vitB12: 18
-    potassium: 18
-    vitC: 13
+    vitA: 17
+    potassium: 17
+    vitC: 12
   processing:
-    minimallyProcessedPct: 39
-    ultraProcessedPct: 12.1
+    minimallyProcessedPct: 39.2
+    ultraProcessedPct: 10.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.03
-    estimatedShare: 0.053
+    load: 30.293
+    estimatedShare: 0.03
     ratios:
-      oligos: 31.03
+      oligos: 30.293
       fructose: 2.458
       polyols: 8.966
       lactose: 0
     perServing:
-      fructan_g: 5.876
-      gos_g: 0.493
+      fructan_g: 5.734
+      gos_g: 0.487
       excessFructose_g: 0.369
       lactose_g: 0
       sorbitol_g: 0.092
       mannitol_g: 1.793
-      total_g: 8.623
+      total_g: 8.475
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

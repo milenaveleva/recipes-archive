@@ -70,9 +70,9 @@ ingredients:
     quantity: 100
     unit: ml
     item: vegetable broth
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -92,9 +92,9 @@ ingredients:
     quantity: 1
     unit: l
     item: vegetable stock
-    grams: 934.1
+    grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -152,26 +152,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 115
-    energyKj: 483
+    energyKcal: 113
+    energyKj: 471
     protein_g: 1.8
-    fat_g: 9.8
-    satFat_g: 1.4
-    carbs_g: 5.7
-    fiber_g: 1.2
-    sugar_g: 3
-    sodium_mg: 766
-    availableCarb_g: 4.5
+    fat_g: 10.2
+    satFat_g: 1.9
+    carbs_g: 4.4
+    fiber_g: 1.8
+    sugar_g: 2.1
+    sodium_mg: 1190
+    availableCarb_g: 2.7
   glycemic:
-    gi: 16
+    gi: 28
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 6
+    measuredGiPct: 10
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -180,61 +180,58 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 3.1
-    nr: 39.2
-    lim: 36.1
+    score: 1
+    band: poor
+    nrf: -20.3
+    nr: 35.1
+    lim: 55.5
     penalties:
-      satFat: 6.1
-      freeSugar: 1.1
-      sodium: 28.9
-    coverage: 1
+      satFat: 8.3
+      freeSugar: 1.2
+      sodium: 46
+    coverage: 0.9
     energySources:
       - name: "extra virgin olive oil"
-        pct: 74
+        pct: 76
       - name: "vegetable stock"
-        pct: 11
+        pct: 9
       - name: "cremini mushrooms"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 41
-    copper: 21
-    riboflavin: 17
-    pantothenicAcid: 17
-    niacin: 14
+    vitK: 39
+    copper: 18
     selenium: 14
+    riboflavin: 13
+    niacin: 13
+    pantothenicAcid: 13
     vitE: 11
   processing:
-    minimallyProcessedPct: 88.2
-    ultraProcessedPct: 11.8
-    band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
-      - "vegetable stock"
+    minimallyProcessedPct: 90.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.851
-    estimatedShare: 0.527
+    load: 2.965
+    estimatedShare: 0.386
     ratios:
-      oligos: 3.851
+      oligos: 2.965
       fructose: 0.103
       polyols: 2.538
       lactose: 0
     perServing:
-      fructan_g: 0.743
-      gos_g: 0.027
+      fructan_g: 0.573
+      gos_g: 0.021
       excessFructose_g: 0.015
       lactose_g: 0
       sorbitol_g: 0.032
       mannitol_g: 0.508
-      total_g: 1.325
+      total_g: 1.148
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

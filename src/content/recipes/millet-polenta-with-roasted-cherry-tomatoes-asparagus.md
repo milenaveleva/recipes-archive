@@ -107,35 +107,35 @@ ingredients:
     quantity: 800
     unit: ml
     item: vegetable broth
-    grams: 747.3
+    grams: 800
     milliliters: 800
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 402
-    energyKj: 1683
+    energyKcal: 398
+    energyKj: 1665
     protein_g: 15.4
-    fat_g: 3.5
-    satFat_g: 0.7
-    carbs_g: 81.6
-    fiber_g: 8.7
-    sugar_g: 15.3
-    sodium_mg: 1122
-    availableCarb_g: 72.8
+    fat_g: 4.1
+    satFat_g: 1.4
+    carbs_g: 79.8
+    fiber_g: 9.5
+    sugar_g: 14.1
+    sodium_mg: 1738
+    availableCarb_g: 70.2
   glycemic:
-    gi: 69
+    gi: 71
     gl: 48
-    giBand: medium
+    giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 94
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -147,17 +147,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.8
-    nr: 59.8
-    lim: 15
+    nrf: 35.6
+    nr: 58.3
+    lim: 22.7
     penalties:
-      satFat: 0.9
-      freeSugar: 1.9
-      sodium: 12.1
-    coverage: 1
+      satFat: 1.8
+      freeSugar: 2
+      sodium: 19
+    coverage: 0.96
     energySources:
       - name: "millet"
-        pct: 70
+        pct: 71
       - name: "cherry tomatoes"
         pct: 10
       - name: "asparagus"
@@ -165,51 +165,49 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 110
-    manganese: 82
-    niacin: 59
-    vitK: 53
-    vitC: 49
-    thiamin: 44
-    vitB6: 32
+    copper: 106
+    manganese: 81
+    niacin: 57
+    vitK: 51
+    vitC: 47
+    thiamin: 38
     folate: 32
-    iron: 32
-    zinc: 31
-    magnesium: 30
-    pantothenicAcid: 28
-    phosphorus: 26
+    vitB6: 30
+    iron: 30
+    zinc: 30
+    magnesium: 29
+    phosphorus: 25
     selenium: 25
-    riboflavin: 24
-    potassium: 23
-    vitA: 21
+    pantothenicAcid: 23
+    potassium: 21
+    riboflavin: 19
     vitE: 18
+    vitA: 16
   processing:
-    minimallyProcessedPct: 95.1
-    ultraProcessedPct: 4.9
+    minimallyProcessedPct: 96.1
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.506
-    estimatedShare: 0.62
+    load: 23.218
+    estimatedShare: 0.6
     ratios:
-      oligos: 24.506
+      oligos: 23.218
       fructose: 5.825
       polyols: 0.523
       lactose: 0
     perServing:
-      fructan_g: 4.93
-      gos_g: 0.128
+      fructan_g: 4.682
+      gos_g: 0.118
       excessFructose_g: 0.874
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0.105
-      total_g: 6.038
+      total_g: 5.781
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -36,9 +36,9 @@ ingredients:
     quantity: 600
     unit: ml
     item: vegetable broth
-    grams: 560.5
+    grams: 600
     milliliters: 600
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 200 g plant-based sour cream
@@ -127,26 +127,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 282
-    energyKj: 1180
-    protein_g: 9.1
-    fat_g: 15.5
-    satFat_g: 2.1
-    carbs_g: 30.1
-    fiber_g: 7
-    sugar_g: 8.9
-    sodium_mg: 562
-    availableCarb_g: 22.9
+    energyKcal: 281
+    energyKj: 1174
+    protein_g: 9
+    fat_g: 15.7
+    satFat_g: 2.4
+    carbs_g: 29.5
+    fiber_g: 7.3
+    sugar_g: 8.4
+    sodium_mg: 793
+    availableCarb_g: 21.9
   glycemic:
-    gi: 50
+    gi: 52
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 59
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -156,16 +156,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
-    score: 8
-    band: high
-    nrf: 76.1
-    nr: 89.1
-    lim: 13
+    score: 7
+    band: moderate
+    nrf: 71.3
+    nr: 88.5
+    lim: 17.1
     penalties:
-      satFat: 3.7
+      satFat: 4.2
       freeSugar: 0.6
-      sodium: 8.7
-    coverage: 1
+      sodium: 12.3
+    coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
         pct: 32
@@ -176,30 +176,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 117
+    vitK: 116
     vitC: 89
     manganese: 48
-    copper: 41
-    vitA: 39
+    copper: 39
+    vitA: 37
     vitE: 25
-    niacin: 24
-    vitB6: 23
-    thiamin: 19
-    potassium: 18
-    magnesium: 17
+    niacin: 23
+    vitB6: 22
+    thiamin: 17
+    potassium: 17
+    magnesium: 16
     folate: 14
     phosphorus: 14
     selenium: 14
     iron: 12
-    pantothenicAcid: 11
-    riboflavin: 10
   processing:
-    minimallyProcessedPct: 76.9
-    ultraProcessedPct: 23.1
+    minimallyProcessedPct: 77.3
+    ultraProcessedPct: 20.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based sour cream"
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
@@ -207,21 +204,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.677
-    estimatedShare: 0.121
+    load: 8.194
+    estimatedShare: 0.072
     ratios:
-      oligos: 8.677
+      oligos: 8.194
       fructose: 0.02
       polyols: 2.074
       lactose: 0.09
     perServing:
-      fructan_g: 1.574
-      gos_g: 0.261
+      fructan_g: 1.481
+      gos_g: 0.257
       excessFructose_g: 0.003
       lactose_g: 0.09
       sorbitol_g: 0.268
       mannitol_g: 0.415
-      total_g: 2.61
+      total_g: 2.514
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

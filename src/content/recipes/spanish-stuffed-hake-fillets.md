@@ -57,7 +57,7 @@ ingredients:
     item: vegetable broth
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp lemon juice
@@ -112,22 +112,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 339
-    energyKj: 1418
+    energyKj: 1417
     protein_g: 43.9
     fat_g: 11.8
     satFat_g: 1.8
-    carbs_g: 15.4
-    fiber_g: 2.2
-    sugar_g: 2.9
-    sodium_mg: 364
-    availableCarb_g: 13.1
+    carbs_g: 15.3
+    fiber_g: 2.3
+    sugar_g: 2.8
+    sodium_mg: 398
+    availableCarb_g: 13
   glycemic:
-    gi: 58
+    gi: 59
     gl: 5
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: -4
@@ -142,13 +142,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57
-    nr: 64.8
-    lim: 7.8
+    nrf: 56.4
+    nr: 64.7
+    lim: 8.3
     penalties:
       satFat: 2.7
       freeSugar: 0.4
-      sodium: 4.7
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "hake fillets"
@@ -171,36 +171,35 @@ nutrition:
     calcium: 14
     vitC: 13
     phosphorus: 13
-    vitB6: 11
+    vitB6: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 88.8
-    ultraProcessedPct: 11.2
+    minimallyProcessedPct: 88.9
+    ultraProcessedPct: 10.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.732
-    estimatedShare: 0.012
+    load: 16.638
+    estimatedShare: 0.006
     ratios:
-      oligos: 16.732
+      oligos: 16.638
       fructose: 1.392
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.246
+      fructan_g: 3.228
       gos_g: 0.123
       excessFructose_g: 0.209
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.578
+      total_g: 3.559
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

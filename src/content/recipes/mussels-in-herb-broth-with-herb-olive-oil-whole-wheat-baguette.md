@@ -89,9 +89,9 @@ ingredients:
     unit: ml
     item: vegetable broth
     note: with a squeeze of lemon
-    grams: 280.2
+    grams: 300
     milliliters: 300
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -115,23 +115,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 736
-    energyKj: 3079
+    energyKcal: 735
+    energyKj: 3076
     protein_g: 27.2
-    fat_g: 53.4
-    satFat_g: 7.9
-    carbs_g: 37.9
-    fiber_g: 2.7
-    sugar_g: 1.5
-    sodium_mg: 1112
-    availableCarb_g: 35.2
+    fat_g: 53.5
+    satFat_g: 8
+    carbs_g: 37.6
+    fiber_g: 2.9
+    sugar_g: 1.3
+    sodium_mg: 1228
+    availableCarb_g: 34.7
   glycemic:
-    gi: 80
+    gi: 81
     gl: 26
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: C
     points: 4
@@ -146,13 +146,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.6
-    nr: 39.6
-    lim: 12.1
+    nrf: 26.6
+    nr: 39.5
+    lim: 12.8
     penalties:
-      satFat: 5.4
+      satFat: 5.5
       freeSugar: 0.1
-      sodium: 6.6
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -169,48 +169,46 @@ nutrition:
     selenium: 213
     vitE: 77
     niacin: 64
-    vitK: 61
-    thiamin: 56
+    vitK: 60
+    thiamin: 55
     iron: 53
-    riboflavin: 50
+    riboflavin: 49
     zinc: 43
     folate: 38
     phosphorus: 37
-    copper: 36
+    copper: 35
     choline: 31
     vitC: 28
     magnesium: 28
-    pantothenicAcid: 20
+    pantothenicAcid: 19
     potassium: 19
-    vitB6: 16
-    vitA: 14
+    vitB6: 15
+    vitA: 13
   processing:
-    minimallyProcessedPct: 83.8
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 83.9
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.137
-    estimatedShare: 0.172
+    load: 6.896
+    estimatedShare: 0.144
     ratios:
-      oligos: 7.137
+      oligos: 6.896
       fructose: 0.137
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.34
-      gos_g: 0.143
+      fructan_g: 1.294
+      gos_g: 0.141
       excessFructose_g: 0.021
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.503
+      total_g: 1.455
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

@@ -83,9 +83,9 @@ ingredients:
     quantity: 700
     unit: ml
     item: vegetable stock
-    grams: 653.9
+    grams: 700
     milliliters: 700
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -151,23 +151,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 395
-    energyKj: 1651
+    energyKcal: 393
+    energyKj: 1643
     protein_g: 23.3
-    fat_g: 8.9
-    satFat_g: 1.3
-    carbs_g: 61
-    fiber_g: 11.3
-    sugar_g: 6.4
-    sodium_mg: 511
-    availableCarb_g: 49.7
+    fat_g: 9.1
+    satFat_g: 1.6
+    carbs_g: 60.2
+    fiber_g: 11.7
+    sugar_g: 5.9
+    sodium_mg: 780
+    availableCarb_g: 48.5
   glycemic:
-    gi: 21
+    gi: 22
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -1
@@ -180,71 +180,69 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 49
-    nr: 56.4
-    lim: 7.4
+    nrf: 44.9
+    nr: 55.7
+    lim: 10.8
     penalties:
-      satFat: 1.6
+      satFat: 2
       freeSugar: 0.2
-      sodium: 5.6
-    coverage: 1
+      sodium: 8.6
+    coverage: 0.98
     energySources:
       - name: "brown lentils"
-        pct: 62
+        pct: 63
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 90
-    manganese: 70
-    vitK: 64
-    niacin: 51
+    copper: 88
+    manganese: 69
+    vitK: 63
+    niacin: 50
     folate: 49
-    thiamin: 44
-    pantothenicAcid: 40
+    thiamin: 42
     vitC: 39
-    riboflavin: 37
+    pantothenicAcid: 38
+    riboflavin: 34
     selenium: 33
     iron: 30
     zinc: 30
     vitB6: 27
-    phosphorus: 26
-    potassium: 20
+    phosphorus: 25
+    potassium: 19
     choline: 17
     vitE: 15
     magnesium: 14
-    vitA: 11
   processing:
-    minimallyProcessedPct: 93.8
-    ultraProcessedPct: 6.2
+    minimallyProcessedPct: 94.3
+    ultraProcessedPct: 4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.256
-    estimatedShare: 0.484
+    load: 10.692
+    estimatedShare: 0.461
     ratios:
-      oligos: 11.256
+      oligos: 10.692
       fructose: 2.073
       polyols: 5.604
       lactose: 0.068
     perServing:
-      fructan_g: 1.818
-      gos_g: 0.829
+      fructan_g: 1.709
+      gos_g: 0.825
       excessFructose_g: 0.311
       lactose_g: 0.068
       sorbitol_g: 0.069
       mannitol_g: 1.121
-      total_g: 4.215
+      total_g: 4.102
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

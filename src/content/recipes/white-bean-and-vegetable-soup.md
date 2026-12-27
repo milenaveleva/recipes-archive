@@ -21,9 +21,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: vegetable broth
-    grams: 27.6
+    grams: 29.6
     milliliters: 29.5736
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
   - raw: 6 cloves garlic, minced
@@ -151,8 +151,8 @@ nutrition:
     carbs_g: 53.6
     fiber_g: 13.5
     sugar_g: 6.4
-    sodium_mg: 203
-    availableCarb_g: 39.9
+    sodium_mg: 212
+    availableCarb_g: 39.8
   glycemic:
     gi: 34
     gl: 12
@@ -174,13 +174,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.2
+    nrf: 85
     nr: 89.6
-    lim: 4.4
+    lim: 4.6
     penalties:
       satFat: 0.8
       freeSugar: 0.5
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "white beans"
@@ -209,33 +209,32 @@ nutrition:
     choline: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 96.1
-    ultraProcessedPct: 1.3
+    minimallyProcessedPct: 96.2
+    ultraProcessedPct: 1.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.352
-    estimatedShare: 0.023
+    load: 11.333
+    estimatedShare: 0.022
     ratios:
-      oligos: 11.352
+      oligos: 11.333
       fructose: 1.08
       polyols: 1.265
       lactose: 0
     perServing:
-      fructan_g: 2.043
+      fructan_g: 2.039
       gos_g: 0.616
       excessFructose_g: 0.162
       lactose_g: 0
       sorbitol_g: 0.038
       mannitol_g: 0.253
-      total_g: 3.112
+      total_g: 3.108
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

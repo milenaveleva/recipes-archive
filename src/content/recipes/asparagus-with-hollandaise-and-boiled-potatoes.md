@@ -69,9 +69,9 @@ ingredients:
     unit: tbsp
     item: vegetable broth
     note: with a squeeze of lemon juice
-    grams: 55.2
+    grams: 59.1
     milliliters: 59.1472
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp lemon juice
@@ -108,12 +108,12 @@ nutrition:
     energyKj: 2326
     protein_g: 14.4
     fat_g: 41.1
-    satFat_g: 6.6
+    satFat_g: 6.7
     carbs_g: 38.3
-    fiber_g: 12.2
+    fiber_g: 12.3
     sugar_g: 9.6
-    sodium_mg: 64
-    availableCarb_g: 25.7
+    sodium_mg: 87
+    availableCarb_g: 25.6
   glycemic:
     gi: 51
     gl: 13
@@ -134,13 +134,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.7
-    nr: 66.2
-    lim: 6.5
+    nrf: 59.4
+    nr: 66.1
+    lim: 6.7
     penalties:
       satFat: 6
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -159,46 +159,44 @@ nutrition:
     riboflavin: 59
     thiamin: 58
     folate: 53
-    niacin: 51
+    niacin: 50
     vitC: 47
     vitB6: 47
     manganese: 39
     choline: 33
     selenium: 33
-    pantothenicAcid: 31
+    pantothenicAcid: 30
     potassium: 30
     zinc: 29
     phosphorus: 28
-    vitA: 25
+    vitA: 24
     magnesium: 23
     calcium: 11
   processing:
     minimallyProcessedPct: 99.9
-    ultraProcessedPct: 0.1
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.553
+    load: 46.506
     estimatedShare: 1
     ratios:
-      oligos: 46.553
+      oligos: 46.506
       fructose: 11.695
       polyols: 2.323
       lactose: 0.009
     perServing:
-      fructan_g: 9.31
+      fructan_g: 9.3
       gos_g: 0.001
       excessFructose_g: 1.754
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0.464
-      total_g: 11.538
+      total_g: 11.529
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

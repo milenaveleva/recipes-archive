@@ -84,9 +84,9 @@ ingredients:
     quantity: 450
     unit: ml
     item: vegetable broth
-    grams: 420.4
+    grams: 450
     milliliters: 450
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -132,45 +132,45 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 340
-    energyKj: 1421
+    energyKcal: 338
+    energyKj: 1415
     protein_g: 15.2
-    fat_g: 20.5
-    satFat_g: 3
-    carbs_g: 27.6
-    fiber_g: 7.4
-    sugar_g: 14.9
-    sodium_mg: 662
-    availableCarb_g: 19.1
+    fat_g: 20.8
+    satFat_g: 3.3
+    carbs_g: 26.9
+    fiber_g: 7.7
+    sugar_g: 14.4
+    sodium_mg: 893
+    availableCarb_g: 18.1
   glycemic:
-    gi: 29
+    gi: 30
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 40
+    measuredGiPct: 42
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
     score: 8
     band: high
-    nrf: 108.4
-    nr: 121.6
-    lim: 13.1
+    nrf: 104.7
+    nr: 121.2
+    lim: 16.5
     penalties:
-      satFat: 4.5
+      satFat: 4.9
       freeSugar: 0.2
-      sodium: 8.5
-    coverage: 1
+      sodium: 11.5
+    coverage: 0.98
     energySources:
       - name: "cottage cheese"
         pct: 19
@@ -183,52 +183,51 @@ nutrition:
   micronutrients:
     vitC: 167
     manganese: 67
-    vitA: 62
-    copper: 57
+    vitA: 60
+    copper: 56
     vitE: 49
-    riboflavin: 37
-    vitB6: 36
-    niacin: 33
-    vitK: 26
-    pantothenicAcid: 25
-    thiamin: 24
+    riboflavin: 35
+    vitB6: 35
+    niacin: 32
+    vitK: 25
     folate: 24
     magnesium: 24
     phosphorus: 24
-    potassium: 22
-    zinc: 17
-    calcium: 16
+    pantothenicAcid: 23
+    thiamin: 22
+    potassium: 21
     iron: 16
+    zinc: 16
+    calcium: 15
     selenium: 14
     vitB12: 12
   processing:
-    minimallyProcessedPct: 78.8
-    ultraProcessedPct: 21.2
-    band: highly-processed
+    minimallyProcessedPct: 79.2
+    ultraProcessedPct: 19.1
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "cottage cheese"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.183
-    estimatedShare: 0.193
+    load: 9.7
+    estimatedShare: 0.154
     ratios:
-      oligos: 10.183
+      oligos: 9.7
       fructose: 3.832
       polyols: 2.074
       lactose: 1.78
     perServing:
-      fructan_g: 1.963
-      gos_g: 0.139
+      fructan_g: 1.87
+      gos_g: 0.135
       excessFructose_g: 0.575
       lactose_g: 1.78
       sorbitol_g: 0.08
       mannitol_g: 0.415
-      total_g: 4.952
+      total_g: 4.855
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

@@ -69,9 +69,9 @@ ingredients:
     quantity: 450
     unit: ml
     item: vegetable broth
-    grams: 420.4
+    grams: 450
     milliliters: 450
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -115,23 +115,23 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 436
-    energyKj: 1824
+    energyKcal: 434
+    energyKj: 1815
     protein_g: 19.7
-    fat_g: 17.4
-    satFat_g: 2.9
-    carbs_g: 56.3
-    fiber_g: 12.1
-    sugar_g: 6.8
-    sodium_mg: 1799
-    availableCarb_g: 44.2
+    fat_g: 17.7
+    satFat_g: 3.3
+    carbs_g: 55.3
+    fiber_g: 12.5
+    sugar_g: 6.1
+    sodium_mg: 2146
+    availableCarb_g: 42.7
   glycemic:
-    gi: 44
+    gi: 45
     gl: 19
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 2
@@ -144,75 +144,74 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 50.2
-    nr: 71.8
-    lim: 21.6
+    nrf: 45.5
+    nr: 71.1
+    lim: 25.7
     penalties:
-      satFat: 3.3
+      satFat: 3.8
       freeSugar: 0.4
-      sodium: 17.9
-    coverage: 1
+      sodium: 21.5
+    coverage: 0.98
     energySources:
       - name: "whole-wheat udon noodles"
         pct: 45
       - name: "eggs"
         pct: 16
       - name: "rapeseed oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 325
-    vitA: 63
-    riboflavin: 58
-    iron: 52
+    vitK: 324
+    vitA: 60
+    riboflavin: 54
+    iron: 51
     folate: 45
-    niacin: 40
-    vitB6: 39
-    magnesium: 38
+    niacin: 39
+    vitB6: 38
+    magnesium: 37
     selenium: 35
-    manganese: 31
-    copper: 30
+    manganese: 30
     choline: 29
+    copper: 28
     vitE: 25
-    potassium: 20
-    vitC: 18
-    pantothenicAcid: 18
+    potassium: 19
     phosphorus: 18
+    vitC: 17
     zinc: 17
     vitB12: 16
-    thiamin: 15
+    pantothenicAcid: 15
     calcium: 15
+    thiamin: 12
   processing:
-    minimallyProcessedPct: 46
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 46.3
+    ultraProcessedPct: 0.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "gochujang"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.309
-    estimatedShare: 0.22
+    load: 10.585
+    estimatedShare: 0.168
     ratios:
-      oligos: 11.309
+      oligos: 10.585
       fructose: 0.423
       polyols: 1.555
       lactose: 0
     perServing:
-      fructan_g: 2.165
-      gos_g: 0.164
+      fructan_g: 2.026
+      gos_g: 0.159
       excessFructose_g: 0.064
       lactose_g: 0
       sorbitol_g: 0.102
       mannitol_g: 0.311
-      total_g: 2.806
+      total_g: 2.661
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -21,9 +21,9 @@ ingredients:
     quantity: 960
     unit: ml
     item: low-sodium vegetable broth
-    grams: 973.8
+    grams: 960
     milliliters: 960
-    fdcId: 9000130
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -125,26 +125,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 214
-    energyKj: 895
-    protein_g: 15.9
-    fat_g: 10
-    satFat_g: 1.4
-    carbs_g: 19
-    fiber_g: 7.9
-    sugar_g: 7.4
-    sodium_mg: 628
-    availableCarb_g: 11.1
+    energyKcal: 216
+    energyKj: 902
+    protein_g: 16.6
+    fat_g: 10.7
+    satFat_g: 2.1
+    carbs_g: 17.6
+    fiber_g: 8.6
+    sugar_g: 5.4
+    sodium_mg: 1830
+    availableCarb_g: 9
   glycemic:
-    gi: 56
+    gi: 70
     gl: 6
-    giBand: medium
+    giBand: high
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -153,19 +153,19 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 65.2
-    nr: 83.8
-    lim: 18.6
+    nrf: 41.9
+    nr: 84.2
+    lim: 42.3
     penalties:
-      satFat: 3.3
-      freeSugar: 2.5
-      sodium: 12.8
-    coverage: 1
+      satFat: 4.8
+      freeSugar: 0.6
+      sodium: 36.9
+    coverage: 0.94
     energySources:
       - name: "firm tofu"
-        pct: 48
+        pct: 47
       - name: "white miso"
         pct: 16
       - name: "sesame seeds"
@@ -176,12 +176,12 @@ nutrition:
     copper: 47
     manganese: 43
     calcium: 42
-    niacin: 33
+    niacin: 34
     vitK: 30
     selenium: 29
     iron: 21
-    magnesium: 20
     vitC: 19
+    magnesium: 19
     phosphorus: 19
     zinc: 18
     riboflavin: 17
@@ -192,32 +192,30 @@ nutrition:
     potassium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 24
-    ultraProcessedPct: 5
+    minimallyProcessedPct: 23.8
+    ultraProcessedPct: 0
     band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "low-sodium vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 6.931
-    estimatedShare: 0.593
+    load: 4.635
+    estimatedShare: 0.405
     ratios:
-      oligos: 6.931
+      oligos: 4.635
       fructose: 0.131
       polyols: 0.303
       lactose: 0
     perServing:
-      fructan_g: 1.193
-      gos_g: 0.258
+      fructan_g: 0.8
+      gos_g: 0.192
       excessFructose_g: 0.02
       lactose_g: 0
       sorbitol_g: 0.034
       mannitol_g: 0.061
-      total_g: 1.565
+      total_g: 1.106
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

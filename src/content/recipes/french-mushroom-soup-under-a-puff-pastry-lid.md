@@ -67,9 +67,9 @@ ingredients:
     quantity: 100
     unit: ml
     item: vegetable broth
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -89,9 +89,9 @@ ingredients:
     quantity: 600
     unit: ml
     item: vegetable stock
-    grams: 560.5
+    grams: 600
     milliliters: 600
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -149,23 +149,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1585
+    energyKcal: 377
+    energyKj: 1577
     protein_g: 8
-    fat_g: 26.9
-    satFat_g: 5.3
-    carbs_g: 27.5
-    fiber_g: 2.9
-    sugar_g: 5.2
-    sodium_mg: 595
-    availableCarb_g: 24.6
+    fat_g: 27.2
+    satFat_g: 5.6
+    carbs_g: 26.7
+    fiber_g: 3.3
+    sugar_g: 4.7
+    sodium_mg: 864
+    availableCarb_g: 23.4
   glycemic:
-    gi: 44
+    gi: 46
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 68
   nutriScore:
     grade: C
     points: 4
@@ -178,16 +178,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 11
-    nr: 25
-    lim: 14
+    nrf: 6.6
+    nr: 24.1
+    lim: 17.6
     penalties:
-      satFat: 6.9
+      satFat: 7.4
       freeSugar: 0.2
-      sodium: 6.8
-    coverage: 1
+      sodium: 10
+    coverage: 0.98
     energySources:
       - name: "sheet whole-wheat puff pastry"
         pct: 50
@@ -199,52 +199,50 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitD: 71
-    copper: 69
+    copper: 67
     selenium: 57
-    niacin: 53
-    riboflavin: 48
-    pantothenicAcid: 28
-    thiamin: 27
+    niacin: 52
+    riboflavin: 46
+    pantothenicAcid: 26
     vitE: 24
-    manganese: 21
+    thiamin: 24
+    manganese: 20
     folate: 19
     phosphorus: 16
-    zinc: 16
-    vitK: 15
-    vitB6: 13
-    potassium: 13
+    zinc: 15
+    vitK: 14
+    vitB6: 12
     iron: 12
+    potassium: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 32.6
-    ultraProcessedPct: 67.4
+    minimallyProcessedPct: 32.8
+    ultraProcessedPct: 65.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "sheet whole-wheat puff pastry"
-      - "vegetable broth"
-      - "vegetable stock"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.047
-    estimatedShare: 0.12
+    load: 9.484
+    estimatedShare: 0.071
     ratios:
-      oligos: 10.047
+      oligos: 9.484
       fructose: 0.298
       polyols: 7.196
       lactose: 0.165
     perServing:
-      fructan_g: 1.817
-      gos_g: 0.34
+      fructan_g: 1.708
+      gos_g: 0.336
       excessFructose_g: 0.045
       lactose_g: 0.165
       sorbitol_g: 0.087
       mannitol_g: 1.439
-      total_g: 3.893
+      total_g: 3.781
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -81,7 +81,7 @@ ingredients:
     item: vegetable broth
     grams: 960
     milliliters: 960
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -106,26 +106,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 370
-    energyKj: 1548
-    protein_g: 8.9
-    fat_g: 5
-    satFat_g: 1
-    carbs_g: 73.9
-    fiber_g: 3.3
-    sugar_g: 4.9
-    sodium_mg: 715
-    availableCarb_g: 70.6
+    energyKcal: 367
+    energyKj: 1534
+    protein_g: 8.8
+    fat_g: 5.4
+    satFat_g: 1.4
+    carbs_g: 72.7
+    fiber_g: 3.8
+    sugar_g: 4
+    sodium_mg: 1038
+    availableCarb_g: 68.9
   glycemic:
-    gi: 67
+    gi: 68
     gl: 46
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -135,19 +135,19 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 31.7
-    nr: 41.8
-    lim: 10.1
+    nrf: 26.1
+    nr: 40.6
+    lim: 14.6
     penalties:
-      satFat: 1.4
+      satFat: 1.9
       freeSugar: 0.3
-      sodium: 8.4
-    coverage: 1
+      sodium: 12.3
+    coverage: 0.97
     energySources:
       - name: "short-grain brown rice"
-        pct: 78
+        pct: 79
       - name: "pumpkin seeds"
         pct: 8
       - name: "pumpkin"
@@ -155,43 +155,40 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    magnesium: 38
-    vitA: 36
-    phosphorus: 28
-    copper: 23
-    manganese: 19
-    niacin: 15
-    iron: 15
-    potassium: 13
-    vitC: 11
-    riboflavin: 11
+    magnesium: 37
+    vitA: 33
+    phosphorus: 27
+    copper: 20
+    manganese: 18
+    niacin: 14
+    iron: 14
+    potassium: 12
+    vitC: 10
   processing:
-    minimallyProcessedPct: 96.6
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 97.4
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.497
-    estimatedShare: 0.258
+    load: 8.6
+    estimatedShare: 0.182
     ratios:
-      oligos: 9.497
+      oligos: 8.6
       fructose: 1.032
       polyols: 2.885
       lactose: 0
     perServing:
-      fructan_g: 1.758
-      gos_g: 0.186
+      fructan_g: 1.586
+      gos_g: 0.179
       excessFructose_g: 0.155
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.577
-      total_g: 2.676
+      total_g: 2.496
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

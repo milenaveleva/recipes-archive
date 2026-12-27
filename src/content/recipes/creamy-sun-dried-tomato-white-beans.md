@@ -29,9 +29,9 @@ ingredients:
     quantity: 660
     unit: ml
     item: low-sodium vegetable broth
-    grams: 669.5
+    grams: 660
     milliliters: 660
-    fdcId: 9000130
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp olive oil
@@ -127,26 +127,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 961
-    protein_g: 10.3
-    fat_g: 5.6
-    satFat_g: 0.9
-    carbs_g: 38.7
-    fiber_g: 8.3
-    sugar_g: 12.2
-    sodium_mg: 136
-    availableCarb_g: 30.3
+    energyKcal: 231
+    energyKj: 964
+    protein_g: 10.6
+    fat_g: 5.9
+    satFat_g: 1.2
+    carbs_g: 38
+    fiber_g: 8.7
+    sugar_g: 11.1
+    sodium_mg: 756
+    availableCarb_g: 29.3
   glycemic:
-    gi: 35
+    gi: 36
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -156,16 +156,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.019
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 51.6
-    nr: 61.3
-    lim: 9.8
+    nrf: 40.4
+    nr: 61.6
+    lim: 21.2
     penalties:
-      satFat: 1.9
-      freeSugar: 5.3
-      sodium: 2.6
-    coverage: 1
+      satFat: 2.6
+      freeSugar: 4.4
+      sodium: 14.3
+    coverage: 0.97
     energySources:
       - name: "cannellini beans"
         pct: 52
@@ -190,32 +190,30 @@ nutrition:
     selenium: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 85.2
-    ultraProcessedPct: 2.4
+    minimallyProcessedPct: 84.9
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "low-sodium vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.087
-    estimatedShare: 0.142
+    load: 10.903
+    estimatedShare: 0.057
     ratios:
-      oligos: 12.087
+      oligos: 10.903
       fructose: 3.46
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.21
-      gos_g: 0.418
+      fructan_g: 2.007
+      gos_g: 0.384
       excessFructose_g: 0.519
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.146
+      total_g: 2.91
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

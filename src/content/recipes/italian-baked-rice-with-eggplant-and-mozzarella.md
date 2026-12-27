@@ -95,9 +95,9 @@ ingredients:
     quantity: 700
     unit: ml
     item: vegetable broth
-    grams: 653.9
+    grams: 700
     milliliters: 700
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
   - raw: 1 tsp dried oregano
@@ -129,26 +129,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 723
-    energyKj: 3025
+    energyKcal: 721
+    energyKj: 3017
     protein_g: 27
-    fat_g: 32.4
-    satFat_g: 13.2
-    carbs_g: 86.7
-    fiber_g: 11.6
-    sugar_g: 16.8
-    sodium_mg: 1904
-    availableCarb_g: 74.9
+    fat_g: 32.6
+    satFat_g: 13.5
+    carbs_g: 85.9
+    fiber_g: 12
+    sugar_g: 16.3
+    sodium_mg: 2174
+    availableCarb_g: 73.7
   glycemic:
-    gi: 60
+    gi: 61
     gl: 44
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -160,14 +160,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.4
-    nr: 47.1
-    lim: 20.7
+    nrf: 24.1
+    nr: 46.7
+    lim: 22.6
     penalties:
-      satFat: 9.1
+      satFat: 9.4
       freeSugar: 0.1
-      sodium: 11.5
-    coverage: 1
+      sodium: 13.1
+    coverage: 0.99
     energySources:
       - name: "brown arborio rice"
         pct: 37
@@ -178,53 +178,51 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 169
-    copper: 84
-    niacin: 73
-    vitB6: 54
+    manganese: 168
+    copper: 82
+    niacin: 72
+    vitB6: 53
     vitE: 48
-    magnesium: 48
+    magnesium: 47
     phosphorus: 46
-    thiamin: 44
-    pantothenicAcid: 43
     zinc: 42
-    vitK: 41
-    riboflavin: 40
-    calcium: 40
-    vitA: 28
+    thiamin: 41
+    pantothenicAcid: 41
+    vitK: 40
+    calcium: 39
+    riboflavin: 38
     vitB12: 28
-    vitC: 27
-    iron: 27
     potassium: 27
+    vitA: 26
+    vitC: 26
+    iron: 26
     folate: 21
     selenium: 16
   processing:
-    minimallyProcessedPct: 60.4
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 60.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.239
-    estimatedShare: 0.155
+    load: 7.676
+    estimatedShare: 0.094
     ratios:
-      oligos: 8.239
+      oligos: 7.676
       fructose: 4.163
       polyols: 0
       lactose: 0.334
     perServing:
-      fructan_g: 1.541
-      gos_g: 0.124
+      fructan_g: 1.432
+      gos_g: 0.119
       excessFructose_g: 0.625
       lactose_g: 0.334
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.623
+      total_g: 2.51
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

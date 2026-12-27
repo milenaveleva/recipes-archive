@@ -21,9 +21,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: vegetable broth
-    grams: 13.8
+    grams: 14.8
     milliliters: 14.7868
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp cumin seeds
@@ -175,9 +175,9 @@ nutrition:
     satFat_g: 0.6
     carbs_g: 54.5
     fiber_g: 12.1
-    sugar_g: 14.2
-    sodium_mg: 60
-    availableCarb_g: 42.5
+    sugar_g: 14.1
+    sodium_mg: 67
+    availableCarb_g: 42.4
   glycemic:
     gi: 36
     gl: 14
@@ -199,13 +199,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 70
+    nrf: 69.9
     nr: 72.2
-    lim: 2.2
+    lim: 2.3
     penalties:
       satFat: 1
       freeSugar: 0.4
-      sodium: 0.9
+      sodium: 1
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -236,33 +236,32 @@ nutrition:
     vitA: 13
     choline: 12
   processing:
-    minimallyProcessedPct: 88.5
-    ultraProcessedPct: 11.5
+    minimallyProcessedPct: 88.6
+    ultraProcessedPct: 11.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based yogurt"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.829
-    estimatedShare: 0.004
+    load: 14.813
+    estimatedShare: 0.003
     ratios:
-      oligos: 14.829
+      oligos: 14.813
       fructose: 0.584
       polyols: 0.193
       lactose: 0
     perServing:
-      fructan_g: 2.726
+      fructan_g: 2.723
       gos_g: 0.543
       excessFructose_g: 0.088
       lactose_g: 0
       sorbitol_g: 0.039
       mannitol_g: 0.004
-      total_g: 3.4
+      total_g: 3.397
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

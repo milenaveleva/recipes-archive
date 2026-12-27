@@ -21,9 +21,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: vegetable broth
-    grams: 27.6
+    grams: 29.6
     milliliters: 29.5736
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
   - raw: 1 medium white onion, chopped
@@ -74,9 +74,9 @@ ingredients:
     quantity: 1200
     unit: ml
     item: vegetable broth
-    grams: 1120.9
+    grams: 1200
     milliliters: 1200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -168,26 +168,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 392
-    energyKj: 1639
-    protein_g: 25.8
-    fat_g: 13.5
-    satFat_g: 1.5
-    carbs_g: 48.8
-    fiber_g: 14.3
-    sugar_g: 6.6
-    sodium_mg: 859
-    availableCarb_g: 34.5
+    energyKcal: 389
+    energyKj: 1628
+    protein_g: 25.7
+    fat_g: 13.9
+    satFat_g: 1.9
+    carbs_g: 47.7
+    fiber_g: 14.8
+    sugar_g: 5.8
+    sodium_mg: 1238
+    availableCarb_g: 32.9
   glycemic:
-    gi: 33
+    gi: 34
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 78
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -199,71 +199,69 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.2
-    nr: 79.1
-    lim: 11.8
+    nrf: 61.6
+    nr: 78.3
+    lim: 16.7
     penalties:
-      satFat: 1.9
+      satFat: 2.5
       freeSugar: 0.4
-      sodium: 9.5
-    coverage: 1
+      sodium: 13.8
+    coverage: 0.98
     energySources:
       - name: "white beans"
         pct: 41
       - name: "hemp hearts"
-        pct: 32
+        pct: 33
       - name: "frozen shelled edamame"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 231
-    manganese: 151
-    copper: 104
+    vitK: 230
+    manganese: 150
+    copper: 101
     folate: 64
     magnesium: 64
-    niacin: 48
-    phosphorus: 48
-    thiamin: 46
-    zinc: 43
+    phosphorus: 47
+    niacin: 46
+    thiamin: 42
+    zinc: 42
     iron: 36
-    vitC: 30
-    potassium: 28
-    riboflavin: 26
-    vitB6: 26
-    calcium: 20
-    vitA: 18
+    vitC: 29
+    potassium: 27
+    vitB6: 25
+    riboflavin: 22
+    calcium: 19
     selenium: 16
-    pantothenicAcid: 14
+    vitA: 15
     vitE: 12
     choline: 12
+    pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 93.3
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 93.9
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.226
-    estimatedShare: 0.142
+    load: 15.434
+    estimatedShare: 0.104
     ratios:
-      oligos: 16.226
+      oligos: 15.434
       fructose: 1.212
       polyols: 0.136
       lactose: 0.015
     perServing:
-      fructan_g: 2.841
-      gos_g: 0.853
+      fructan_g: 2.688
+      gos_g: 0.848
       excessFructose_g: 0.182
       lactose_g: 0.015
       sorbitol_g: 0.027
       mannitol_g: 0
-      total_g: 3.918
+      total_g: 3.76
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

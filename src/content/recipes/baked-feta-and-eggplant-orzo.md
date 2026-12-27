@@ -65,9 +65,9 @@ ingredients:
     quantity: 600
     unit: ml
     item: vegetable broth
-    grams: 560.5
+    grams: 600
     milliliters: 600
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
   - raw: 3 tbsp extra virgin olive oil
@@ -121,23 +121,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 549
-    energyKj: 2295
+    energyKcal: 547
+    energyKj: 2289
     protein_g: 21.1
-    fat_g: 23.9
-    satFat_g: 9.1
-    carbs_g: 67.7
-    fiber_g: 10.8
-    sugar_g: 8.6
-    sodium_mg: 1343
-    availableCarb_g: 56.8
+    fat_g: 24.1
+    satFat_g: 9.4
+    carbs_g: 67
+    fiber_g: 11.1
+    sugar_g: 8.2
+    sodium_mg: 1574
+    availableCarb_g: 55.8
   glycemic:
-    gi: 47
+    gi: 48
     gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: C
     points: 4
@@ -152,14 +152,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.1
-    nr: 40.2
-    lim: 19.1
+    nrf: 18.5
+    nr: 39.8
+    lim: 21.2
     penalties:
-      satFat: 8.3
-      freeSugar: 0.1
-      sodium: 10.6
-    coverage: 1
+      satFat: 8.6
+      freeSugar: 0.2
+      sodium: 12.5
+    coverage: 0.99
     energySources:
       - name: "whole-wheat orzo"
         pct: 50
@@ -172,51 +172,49 @@ nutrition:
   micronutrients:
     selenium: 128
     manganese: 119
-    niacin: 57
-    copper: 56
-    riboflavin: 48
-    zinc: 38
+    niacin: 56
+    copper: 54
+    riboflavin: 46
+    zinc: 37
     phosphorus: 36
-    pantothenicAcid: 28
-    thiamin: 27
     vitB6: 27
     magnesium: 27
-    vitC: 26
+    pantothenicAcid: 26
+    vitC: 25
+    thiamin: 25
     vitE: 24
-    vitK: 20
+    vitK: 19
     vitB12: 19
     calcium: 19
-    iron: 18
     folate: 17
-    vitA: 15
+    iron: 17
+    vitA: 13
     potassium: 11
   processing:
-    minimallyProcessedPct: 74.3
-    ultraProcessedPct: 1.4
+    minimallyProcessedPct: 74.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.271
-    estimatedShare: 0.519
+    load: 3.788
+    estimatedShare: 0.465
     ratios:
-      oligos: 4.271
+      oligos: 3.788
       fructose: 1.631
       polyols: 0
       lactose: 0.015
     perServing:
-      fructan_g: 0.893
-      gos_g: 0.073
+      fructan_g: 0.8
+      gos_g: 0.069
       excessFructose_g: 0.245
       lactose_g: 0.015
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.225
+      total_g: 1.129
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

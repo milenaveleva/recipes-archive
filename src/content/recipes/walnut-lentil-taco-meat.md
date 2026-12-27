@@ -21,9 +21,9 @@ ingredients:
     quantity: 2
     unit: tsp
     item: vegetable broth
-    grams: 9.2
+    grams: 9.9
     milliliters: 9.85784
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
   - raw: ½ medium yellow onion, finely diced
@@ -122,9 +122,9 @@ ingredients:
     quantity: 60
     unit: ml
     item: vegetable broth
-    grams: 56
+    grams: 60
     milliliters: 60
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 4 g cilantro, fresh, chopped
@@ -155,15 +155,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 215
-    energyKj: 901
+    energyKj: 900
     protein_g: 8
     fat_g: 13.5
     satFat_g: 1.3
     carbs_g: 17.4
-    fiber_g: 4.1
-    sugar_g: 3.2
-    sodium_mg: 167
-    availableCarb_g: 13.3
+    fiber_g: 4.2
+    sugar_g: 3.1
+    sodium_mg: 185
+    availableCarb_g: 13.2
   glycemic:
     gi: 22
     gl: 3
@@ -173,7 +173,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -183,15 +183,15 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.009
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.2
-    nr: 36.9
-    lim: 6.7
+    nrf: 29.7
+    nr: 36.8
+    lim: 7.1
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 0.4
-      sodium: 3.4
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "walnuts"
@@ -215,31 +215,29 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 98.8
-    ultraProcessedPct: 0.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.894
-    estimatedShare: 0.311
+    load: 3.857
+    estimatedShare: 0.305
     ratios:
-      oligos: 3.894
+      oligos: 3.857
       fructose: 0.467
       polyols: 0.006
       lactose: 0
     perServing:
-      fructan_g: 0.714
+      fructan_g: 0.707
       gos_g: 0.151
       excessFructose_g: 0.07
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.936
+      total_g: 0.928
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
