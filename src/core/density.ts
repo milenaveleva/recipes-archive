@@ -30,12 +30,14 @@ export function densityFor(fdcId: number | null | undefined, text = ''): FoodDen
   const e = TABLE[String(fdcId)];
   if (!e || typeof e !== 'object') return null;
   const t = text.toLowerCase();
-  // A step done after measuring ("2 cups icing sugar, sifted") does not change the cup: a
-  // post-measure word counts only before the line's first comma ("2 cups sifted icing sugar").
-  const head = t.split(',')[0];
+  // A step done after measuring ("2 cups icing sugar, sifted", "icing sugar (sifted)", an appended
+  // note "icing sugar sifted") does not change the cup: a post-measure word counts only as an
+  // adjective before the food ("2 cups sifted icing sugar"), outside brackets and before the
+  // line's first comma, followed by a word that is not a connective.
+  const head = t.replace(/\([^)]*\)/g, ' ').split(',')[0];
   for (const [word, f] of Object.entries(e.forms ?? {})) {
-    const where = POST_MEASURE.has(word) ? head : t;
-    if (new RegExp(`\\b${word}\\b`).test(where)) return { gPerMl: f.gPerMl, confidence: e.confidence, source: f.source };
+    const re = POST_MEASURE.has(word) ? new RegExp(`\\b${word}\\s+(?!(?:and|or|then|before|after|again|twice|once|well|through|into|onto|over|to|if)\\b)[a-z]`) : new RegExp(`\\b${word}\\b`);
+    if (re.test(POST_MEASURE.has(word) ? head : t)) return { gPerMl: f.gPerMl, confidence: e.confidence, source: f.source };
   }
   return { gPerMl: e.gPerMl, confidence: e.confidence, source: e.source };
 }
