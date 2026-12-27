@@ -2,10 +2,10 @@
  * Build-time bridge: turn recipe collection entries into the flat `SearchDoc`s
  * the index toolbar searches and facets over. Kept apart from search.ts (which
  * is client-safe) because this imports the Astro-typed `Recipe` and the
- * markdown body. Run only in `.astro` frontmatter, never in the client bundle.
+ * entries. Run at build time only, never in the client bundle.
  */
 import type { Recipe } from './recipe';
-import { recipeSlug, extractSteps } from './recipe';
+import { recipeSlug } from './recipe';
 import { glLevelOf, type SearchDoc } from './search';
 
 export function buildSearchDoc(entry: Recipe): SearchDoc {
@@ -17,7 +17,6 @@ export function buildSearchDoc(entry: Recipe): SearchDoc {
     description: data.description ?? '',
     // Food names drive useful matches; fall back to the raw line ("to taste" etc.).
     ingredients: data.ingredients.map((i) => i.item || i.raw).filter(Boolean),
-    steps: extractSteps(entry.body),
     lists: data.lists,
     course: data.course ?? null,
     difficulty: data.difficulty ?? null,

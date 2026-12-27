@@ -54,7 +54,7 @@ export default defineConfig({
   site: SITE,
   base: BASE,
   trailingSlash: 'ignore',
-  integrations: [sitemap(), react()],
+  integrations: [sitemap({ filter: (page) => !page.includes('/cards/') }), react()],
   vite: {
     plugins: [tailwindcss(), kifliTokenRelay],
   },

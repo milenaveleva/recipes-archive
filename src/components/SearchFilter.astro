@@ -1,41 +1,37 @@
 ---
 /**
- * Index search + facet toolbar. Filters the pre-rendered RecipeCard grid in
- * place (no card markup is duplicated here): the bundled script toggles each
- * card's visibility by its `data-recipe-slug`. Progressive enhancement — the
- * toolbar is hidden until the script wires it up, so without JS every card
- * simply shows and nothing looks broken.
+ * Home page search + facet toolbar, and the grid it fills. The page ships no recipe cards: the
+ * bundled script opens on three random recipes out of one card bundle (`/cards/<n>/`), and only a
+ * search or a filter loads the index (`/search-index.json`) and the bundles of the matches shown, a
+ * page at a time (build-time RecipeCards, so no card markup is duplicated here).
+ * The toolbar is hidden until the script wires it up.
  *
  * Facet chips are data-driven from `facets`; only groups that actually occur in
  * the collection render. The groups sit as one row of tabs; a tab opens its panel
  * of value chips beneath (one open at a time), sliding open by height.
  */
-import type { SearchDoc, FacetGroup } from '../lib/search';
+import type { FacetGroup } from '../lib/search';
 import { facetIconName } from '../lib/icons';
 import FacetChips from './FacetChips.astro';
 import Icon from './Icon.astro';
 
 interface Props {
-  docs: SearchDoc[];
+  /** How many recipes the archive holds. */
+  total: number;
   facets: FacetGroup[];
 }
-const { docs, facets } = Astro.props;
+const { total, facets } = Astro.props;
 // The compact bar mirrors every facet group as an icon button; groups without a
 // glyph are skipped (their chips still appear in the full card).
 const railGroups = facets
   .map((g) => ({ group: g, icon: facetIconName(g.key) }))
   .filter((r): r is { group: FacetGroup; icon: NonNullable<typeof r.icon> } => r.icon != null);
 
-// Escape <, > and & to \uXXXX so the JSON stays inert inside the <script>
-// element (same convention as JsonLd.astro); read back via textContent + JSON.parse.
-const docsJson = JSON.stringify(docs)
-  .replace(/</g, '\\u003c')
-  .replace(/>/g, '\\u003e')
-  .replace(/&/g, '\\u0026');
 ---
 
 <section
   data-search-root
+  data-total={total}
   style="display:none"
   class="mx-auto max-w-6xl px-5 sm:px-8 pb-8"
   aria-label="Search and filter recipes"
@@ -56,7 +52,7 @@ const docsJson = JSON.stringify(docs)
         <input
           data-search-input
           type="search"
-          placeholder="Search by name, ingredient, method…"
+          placeholder="Search by name or ingredient…"
           autocomplete="off"
           aria-label="Search recipes"
           class="w-full rounded-lg border border-line-strong bg-paper py-2 pl-9 pr-3 font-ui text-ink outline-none transition-colors focus:border-spice"
@@ -187,50 +183,108 @@ const docsJson = JSON.stringify(docs)
     </div>
   </div>
 
-  <script is:inline type="application/json" data-search-docs set:html={docsJson}></script>
 </section>
 
 <script>
   import Fuse from 'fuse.js';
   import { visibleSlugs, facetCounts, FUSE_OPTIONS, MIN_QUERY } from '../lib/search';
   import type { SearchDoc, Selected } from '../lib/search';
+  import { prunePending } from '../core/pending';
+  import { withBase } from '../lib/url';
+  import { BUNDLES, bundleOf, sample } from '../lib/cardBundles';
 
   // One visibility mechanism throughout: inline display, which beats Tailwind
-  // display utilities (an author class outranks the UA `[hidden]` rule), so it
-  // works on the cards (`.block`) and stays robust if these elements gain one.
+  // display utilities (an author class outranks the UA `[hidden]` rule).
   const show = (el: HTMLElement | null | undefined, visible: boolean) => {
     if (el) el.style.display = visible ? '' : 'none';
   };
 
   const root = document.querySelector<HTMLElement>('[data-search-root]');
-  const docsEl = root?.querySelector<HTMLScriptElement>('[data-search-docs]');
-  if (root && docsEl) {
-    const docs = JSON.parse(docsEl.textContent || '[]') as SearchDoc[];
-    const fuse = new Fuse(docs, FUSE_OPTIONS);
+  const grid = document.querySelector<HTMLElement>('[data-recipe-grid]');
+  if (root && grid) {
+    const total = Number(root.dataset.total) || 0;
 
     const input = root.querySelector<HTMLInputElement>('[data-search-input]');
     const clearBtn = root.querySelector<HTMLButtonElement>('[data-search-clear]');
     // The count sits at the foot of the page (index.astro), outside this section.
     const countEl = document.querySelector<HTMLElement>('[data-search-count]');
     const emptyEl = root.querySelector<HTMLElement>('[data-search-empty]');
+    const errorEl = document.querySelector<HTMLElement>('[data-search-error]');
     const divider = document.querySelector<HTMLElement>('[data-collection-divider]');
     const chips = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-facet-value]'));
     // The compact bar's filter icons: each scrolls back to its group and carries a
     // badge of that group's active selections.
     const railBtns = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-rail-group]'));
 
-    // The cards are rendered by Astro (RecipeCard) and tagged with their slug.
-    // Rebuilt from the live DOM (not snapshotted) so the optimistic overlay's
-    // injected/removed cards are accounted for after `recipes:grid-changed`.
-    const cards = new Map<string, HTMLElement>();
-    function indexCards() {
-      cards.clear();
-      for (const el of document.querySelectorAll<HTMLElement>('[data-recipe-slug]')) {
-        const slug = el.dataset.recipeSlug;
-        if (slug) cards.set(slug, el);
-      }
+    // Recipes deleted moments ago: a build that still lists them must not show them.
+    const deleted = new Set(prunePending(Date.now()).filter((m) => m.kind === 'delete').map((m) => m.slug));
+
+    // The build this page belongs to, so its data never comes from a copy cached under an older build.
+    const build = document.querySelector<HTMLMetaElement>('meta[name="x-build-time"]')?.content ?? '';
+    async function get(path: string): Promise<Response> {
+      const url = `${withBase(path)}?v=${build}`;
+      const attempt = async () => {
+        const res = await fetch(url);
+        if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
+        return res;
+      };
+      // One quiet retry covers a dropped request on a flaky connection.
+      return attempt().catch(() => new Promise((done) => setTimeout(done, 600)).then(attempt));
     }
-    indexCards();
+
+    // --- loading ------------------------------------------------------------------------
+    // The index is fetched once, on the first search or filter; a failed fetch can be retried.
+    let docs: SearchDoc[] | null = null;
+    let fuse: Fuse<SearchDoc> | null = null;
+    let loading: Promise<void> | null = null;
+    function loadIndex(): Promise<void> {
+      loading ??= get('/search-index.json')
+        .then((res) => res.json() as Promise<SearchDoc[]>)
+        .then((all) => {
+          docs = all.filter((d) => !deleted.has(d.slug));
+          fuse = new Fuse(docs, FUSE_OPTIONS);
+        })
+        .catch((err) => {
+          loading = null;
+          throw err;
+        });
+      return loading;
+    }
+
+    const bundles = new Map<number, Promise<Map<string, HTMLElement>>>();
+    /** The cards of one bundle by slug, fetched once. */
+    function bundle(n: number): Promise<Map<string, HTMLElement>> {
+      let b = bundles.get(n);
+      if (!b) {
+        b = get(`/cards/${n}/`).then(async (res) => {
+          const tpl = document.createElement('template');
+          tpl.innerHTML = await res.text();
+          const els = [...tpl.content.querySelectorAll<HTMLElement>('[data-recipe-slug]')];
+          return new Map(els.map((el) => [el.dataset.recipeSlug ?? '', el] as const));
+        });
+        bundles.set(n, b);
+        b.catch(() => bundles.delete(n));
+      }
+      return b;
+    }
+    /** A recipe's card, or null when the live build no longer has it. */
+    const cardFor = async (slug: string) => (await bundle(bundleOf(slug))).get(slug) ?? null;
+
+    /** Put these cards in the grid, after any "Publishing…" placeholder the overlay added. */
+    function fill(els: HTMLElement[]) {
+      const shown = new Set(els.map((el) => el.dataset.recipeSlug));
+      const kept = [...grid!.querySelectorAll<HTMLElement>(':scope > [data-pending]')].filter((el) => !shown.has(el.dataset.recipeSlug));
+      els.forEach((el, i) => {
+        if (el.isConnected || !el.classList.contains('reveal')) return;
+        el.style.animationDelay = `${(i % PAGE) * 55}ms`;
+        // The load animation plays once; moving a card later must not replay it.
+        el.addEventListener('animationend', () => el.classList.remove('reveal'), { once: true });
+      });
+      const next = [...kept, ...els];
+      for (const old of [...grid!.children]) if (!next.includes(old as HTMLElement)) old.remove();
+      next.forEach((el, i) => { if (grid!.children[i] !== el) grid!.insertBefore(el, grid!.children[i] ?? null); });
+      document.dispatchEvent(new CustomEvent('recipes:cards-shown'));
+    }
 
     const selected: Selected = {};
     const noun = (n: number) => (n === 1 ? 'recipe' : 'recipes');
@@ -245,93 +299,116 @@ const docsJson = JSON.stringify(docs)
       countTimer = setTimeout(() => { countEl.textContent = text; }, 200);
     }
 
-    // What the grid shows. With no search or filter: three random recipes, a fresh
-    // set each visit (the last set is remembered so it isn't repeated). With one:
-    // the matches in grid order, a page at a time, the next page loading as the
-    // marker below the grid nears the viewport.
+    // What the grid shows. With no search or filter: three random recipes, others on each visit.
+    // With one: the matches (best search match first, else newest first), a page at a time, the
+    // next page loading as the marker below the grid nears the viewport.
     const RANDOM_COUNT = 3;
     const PAGE = 12;
-    const LAST_KEY = 'recipes:last-random';
-    let randomPick: string[] = [];
-    function pickRandom() {
-      let stored: unknown = [];
-      try { stored = JSON.parse(localStorage.getItem(LAST_KEY) || '[]'); } catch { /* private mode or bad value */ }
-      // Only last picks that still exist count; a recipe since removed doesn't.
-      const last = Array.isArray(stored) ? stored.filter((s): s is string => typeof s === 'string' && cards.has(s)) : [];
-      const all = [...cards.keys()].filter((s) => cards.get(s)?.dataset.pending == null);
-      const pool = all.length - last.length >= RANDOM_COUNT ? all.filter((s) => !last.includes(s)) : all;
-      for (let i = pool.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [pool[i], pool[j]] = [pool[j], pool[i]];
+    let randomCards: HTMLElement[] = [];
+    async function loadRandom() {
+      const want = Math.min(RANDOM_COUNT, total);
+      const start = Math.floor(Math.random() * BUNDLES);
+      const pool: HTMLElement[] = [];
+      // One bundle holds about a dozen cards; a small archive may need several.
+      for (let i = 0; i < BUNDLES && pool.length < want; i++) {
+        const found = await bundle((start + i) % BUNDLES);
+        pool.push(...[...found].filter(([slug]) => !deleted.has(slug)).map(([, el]) => el));
       }
-      randomPick = pool.slice(0, RANDOM_COUNT);
-      try { localStorage.setItem(LAST_KEY, JSON.stringify(randomPick)); } catch { /* private mode */ }
+      randomCards = sample(pool, RANDOM_COUNT);
     }
 
     let limit = PAGE;
     let matches: string[] = [];
     let filtering = false;
+    // Every change of query or filters supersedes the loads still running for the one before.
+    let turn = 0;
 
-    function recompute() {
+    /** Dim the cards on show while what replaces them loads. */
+    function busy(on: boolean) {
+      grid!.toggleAttribute('data-busy', on);
+      grid!.setAttribute('aria-busy', String(on));
+    }
+
+    async function recompute() {
+      const mine = ++turn;
       const q = input?.value.trim() ?? '';
-      const ranked = q.length >= MIN_QUERY ? fuse.search(q).map((r) => r.item.slug) : null;
-      const textSlugs = ranked ? new Set(ranked) : null;
-      filtering = textSlugs !== null || facetCount() > 0;
-      // A refreshed grid (a recipe removed by the overlay) may leave fewer than three picks.
-      const real = [...cards.values()].filter((el) => el.dataset.pending == null).length;
-      if (!filtering && randomPick.filter((s) => cards.has(s)).length < Math.min(RANDOM_COUNT, real)) pickRandom();
-      const visible = new Set(visibleSlugs(docs, textSlugs, selected));
-      updateChipCounts(textSlugs);
-      // A search lists the best matches first; filters alone keep the grid order.
-      matches = (ranked ?? [...cards.keys()]).filter((slug) => cards.has(slug) && visible.has(slug));
-      limit = PAGE;
-      render();
+      filtering = q.length >= MIN_QUERY || facetCount() > 0;
       // Clear appears only when something is actually filtering (a one-letter query doesn't).
       show(clearBtn, filtering);
       show(compactClear, filtering);
       updateRail();
+      busy(true);
+      try {
+        if (filtering && !docs) {
+          announce('Loading recipes…');
+          await loadIndex();
+          if (mine !== turn) return;
+        }
+        const ranked = docs && fuse && q.length >= MIN_QUERY ? fuse.search(q).map((r) => r.item.slug) : null;
+        const textSlugs = ranked ? new Set(ranked) : null;
+        if (docs) {
+          updateChipCounts(docs, textSlugs);
+          const visible = visibleSlugs(docs, textSlugs, selected);
+          const keep = new Set(visible);
+          matches = ranked ? ranked.filter((slug) => keep.has(slug)) : visible;
+        }
+        limit = PAGE;
+        await render(mine);
+      } catch (err) {
+        if (mine === turn) failed(err);
+      }
     }
 
-    function render() {
-      const showSet = new Set(filtering ? matches.slice(0, limit) : randomPick.filter((s) => cards.has(s)));
-      const order = filtering ? [] : [...showSet];
-      const rank = new Map(matches.map((slug, i) => [slug, i]));
-      let shown = 0;
-      for (const [slug, el] of cards) {
-        // Optimistic placeholder cards (mid-publish) aren't in the search index;
-        // they stay visible regardless of the query and filters, and aren't counted.
-        const vis = el.dataset.pending != null || showSet.has(slug);
-        // The random picks fade in by their place among the three, not their grid index.
-        if (!filtering && showSet.has(slug)) el.style.animationDelay = `${order.indexOf(slug) * 55}ms`;
-        // Shown in match order (best search match first) without moving the DOM.
-        el.style.order = filtering && showSet.has(slug) ? String(rank.get(slug) ?? 0) : '';
-        // Drop the one-shot load animation the first time a card is hidden, so
-        // re-showing it doesn't replay reveal-up.
-        if (!vis) el.classList.remove('reveal');
-        el.toggleAttribute('data-shown', vis);
-        // Inline display keeps the grid right without the index's .js-search CSS.
-        el.style.display = vis ? '' : 'none';
-        if (showSet.has(slug)) shown += 1;
+    async function render(mine: number) {
+      if (!filtering && !randomCards.length && total) {
+        await loadRandom();
+        if (mine !== turn) return;
       }
-      const total = cards.size;
+      let missing = false;
+      let els = randomCards;
+      if (filtering) {
+        const loaded = await Promise.allSettled(matches.slice(0, limit).map(cardFor));
+        els = loaded.flatMap((c) => (c.status === 'fulfilled' && c.value ? [c.value] : []));
+        missing = loaded.some((c) => c.status === 'rejected');
+      }
+      if (mine !== turn) return;
+      fill(els);
+      busy(false);
+      show(errorEl, missing);
       announce(
         filtering
-          ? `Showing ${shown} of ${matches.length} matching ${noun(matches.length)}`
-          : `${shown} of ${total} ${noun(total)}, picked at random. Search or filter to see more.`,
+          ? `Showing ${els.length} of ${matches.length} matching ${noun(matches.length)}`
+          : `${els.length} of ${total} ${noun(total)}, picked at random. Search or filter to see more.`,
       );
-      show(emptyEl, shown === 0);
-      show(divider, shown > 0); // hide the "The Collection" rule when nothing shows
+      show(emptyEl, filtering && matches.length === 0);
+      show(divider, els.length > 0); // hide the "The Collection" rule when nothing shows
       requestAnimationFrame(maybeLoadMore);
+    }
+
+    function failed(err: unknown) {
+      console.error(err);
+      // Clear the grid: cards left over from before would read as matches of the new filter.
+      fill([]);
+      busy(false);
+      show(emptyEl, false);
+      show(divider, false);
+      show(errorEl, true);
+      announce('');
     }
 
     // Load the next page while the marker below the grid is within reach.
     const marker = document.querySelector<HTMLElement>('[data-load-more]');
     const REACH = 600;
-    function maybeLoadMore() {
-      if (!filtering || !marker || limit >= matches.length) return;
+    let pagingTurn = 0; // the turn whose next page is loading
+    async function maybeLoadMore() {
+      if (pagingTurn === turn || !filtering || !marker || limit >= matches.length) return;
+      if (errorEl?.style.display === '') return; // the reader retries first
       if (marker.getBoundingClientRect().top - window.innerHeight > REACH) return;
+      const mine = turn;
+      pagingTurn = mine;
       limit += PAGE;
-      render();
+      await render(mine);
+      if (pagingTurn === mine) pagingTurn = 0;
     }
     if (marker && 'IntersectionObserver' in window) {
       new IntersectionObserver((entries) => {
@@ -343,8 +420,8 @@ const docsJson = JSON.stringify(docs)
 
     // Each chip counts the recipes it would leave given the query and the other
     // groups' picks; a chip that would leave none dims but stays clickable.
-    function updateChipCounts(textSlugs: ReadonlySet<string> | null) {
-      const counts = facetCounts(docs, textSlugs, selected);
+    function updateChipCounts(all: SearchDoc[], textSlugs: ReadonlySet<string> | null) {
+      const counts = facetCounts(all, textSlugs, selected);
       for (const chip of chips) {
         const n = counts.get(chip.dataset.facetGroup ?? '')?.get(chip.dataset.facetValue ?? '') ?? 0;
         const countEl = chip.querySelector<HTMLElement>('[data-facet-count]');
@@ -453,10 +530,17 @@ const docsJson = JSON.stringify(docs)
       });
     }
 
+    // Typing searches once it pauses, so each letter doesn't fetch its own matches.
+    let typing: ReturnType<typeof setTimeout> | undefined;
+    function typed() {
+      clearTimeout(typing);
+      typing = setTimeout(recompute, 200);
+    }
+
     // The two search boxes are one query.
     compactInput?.addEventListener('input', () => {
       if (input) input.value = compactInput.value;
-      recompute();
+      typed();
     });
     input?.addEventListener('input', () => {
       if (compactInput) compactInput.value = input.value;
@@ -465,7 +549,7 @@ const docsJson = JSON.stringify(docs)
       if (e.key === 'Escape') compactInput.blur();
     });
 
-    input?.addEventListener('input', recompute);
+    input?.addEventListener('input', typed);
 
     for (const chip of chips) {
       chip.addEventListener('click', () => {
@@ -501,17 +585,14 @@ const docsJson = JSON.stringify(docs)
       input?.focus();
     });
 
-    // The optimistic overlay mutates the grid after this script runs; re-index
-    // and recompute so counts/filters track the injected/removed cards.
-    document.addEventListener('recipes:grid-changed', () => {
-      indexCards();
-      recompute();
+    document.querySelector('[data-search-retry]')?.addEventListener('click', () => {
+      show(errorEl, false);
+      // With the results known, only the missing cards are fetched and the pages loaded so far stay.
+      if (filtering && docs && matches.length) render(turn);
+      else recompute();
     });
 
     show(root, true);
-    pickRandom();
     recompute();
-    // Tells the index's safety timer the script ran, so the grid stays under its control.
-    document.documentElement.setAttribute('data-search-ready', '');
   }
 </script>

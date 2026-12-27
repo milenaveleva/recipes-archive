@@ -311,11 +311,20 @@ h1, h2, h3, h4 {
   transition: transform 0.22s ease, opacity 0.18s ease, visibility 0s;
 }
 
-/* Index grid with JS on: a card shows only once the search script marks it
-   (three random picks, or the current page of matches). Optimistic placeholder
-   cards stay visible. Without JS every card shows. */
-.js-search [data-recipe-grid] [data-recipe-slug]:not([data-shown]):not([data-pending]) {
-  display: none;
+/* The home page's cards while the next ones load. */
+[data-recipe-grid] {
+  transition: opacity 0.15s ease;
+}
+[data-recipe-grid][data-busy] {
+  opacity: 0.45;
+}
+
+/* Shown only if the search script hasn't replaced it after a few seconds. */
+.late-note {
+  animation: late-note 0.4s ease 5s both;
+}
+@keyframes late-note {
+  from { opacity: 0; }
 }
 
 /* A filter group's panel slides open by animating its single grid row from 0fr to

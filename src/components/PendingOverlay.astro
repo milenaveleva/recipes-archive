@@ -6,11 +6,11 @@
  * pending new recipe is injected as a "Publishing…" card, an edited one gets a
  * "Saving…" ribbon, and a deleted one is removed.
  *
- * Reconciliation is by DOM presence (clock-independent): a create is done once
- * the rebuilt card exists, a delete once it is gone. An edit (card present in
- * both builds) falls back to the page's build time. Anything a failed build
- * never lands ages out (see src/core/pending.ts). After mutating the grid it
- * dispatches `recipes:grid-changed` so SearchFilter re-syncs its card map.
+ * A create is done once the live build has the recipe's page; a delete or edit once
+ * this page was built after the commit and the live build agrees. Anything a failed build never lands ages out (see
+ * src/core/pending.ts). The grid holds only the cards on show, so edited ones are
+ * patched each time SearchFilter shows cards (`recipes:cards-shown`), which also
+ * keeps the placeholders and leaves the deleted recipes out.
  */
 ---
 
@@ -26,48 +26,43 @@
       Number(document.querySelector<HTMLMetaElement>('meta[name="x-build-time"]')?.content) || 0;
     const pending = prunePending(Date.now());
 
-    const escapeSel = (s: string) =>
-      typeof CSS !== 'undefined' && CSS.escape ? CSS.escape(s) : s.replace(/["\\]/g, '\\$&');
-    const cardFor = (slug: string) =>
-      grid.querySelector<HTMLElement>(`[data-recipe-slug="${escapeSel(slug)}"]`);
-
-    let changed = false;
-    for (const m of pending) {
-      const card = cardFor(m.slug);
-      if (m.kind === 'delete') {
-        // Present ⇒ this build still lists it: remove. Absent ⇒ rebuild landed.
-        if (card) {
-          card.remove();
-          changed = true;
-        } else {
-          dropPending(m.slug);
-        }
-      } else if (m.kind === 'create') {
-        // Present ⇒ the rebuilt card exists: done. Absent ⇒ inject a placeholder.
-        if (card) {
-          dropPending(m.slug);
-        } else {
-          grid.prepend(buildPendingCard(m));
-          changed = true;
-        }
-      } else {
-        // edit: the card exists in both builds, so presence can't tell them
-        // apart — use build time. Fresh ⇒ the rebuild reflects the edit.
-        if (card && isBuildFresh(m, buildTime)) {
-          dropPending(m.slug);
-        } else if (card) {
-          patchCard(card, m.recipe); // show the edited title/meta right away
-          addRibbon(card, 'Saving…');
-          changed = true;
-        } else {
-          grid.prepend(buildPendingCard(m));
-          changed = true;
-        }
+    /** Whether the live build has this recipe; null when it can't be told (offline). */
+    async function isBuilt(slug: string): Promise<boolean | null> {
+      try {
+        const res = await fetch(withBase(`/recipes/${encodeURIComponent(slug)}/`), { method: 'HEAD', cache: 'no-cache' });
+        return res.ok ? true : res.status === 404 ? false : null;
+      } catch {
+        return null;
       }
     }
 
-    // Let SearchFilter rebuild its card map + counts against the mutated grid.
-    if (changed) document.dispatchEvent(new CustomEvent('recipes:grid-changed'));
+    const edits = new Map<string, PendingMutation>();
+    function patchShown() {
+      for (const card of grid!.querySelectorAll<HTMLElement>('[data-recipe-slug]:not([data-pending])')) {
+        const m = edits.get(card.dataset.recipeSlug ?? '');
+        if (!m) continue;
+        patchCard(card, m.recipe); // show the edited title/meta right away
+        addRibbon(card, 'Saving…');
+      }
+    }
+    document.addEventListener('recipes:cards-shown', patchShown);
+
+    for (const m of pending) {
+      isBuilt(m.slug).then((built) => {
+        const fresh = isBuildFresh(m, buildTime);
+        if (m.kind === 'delete') {
+          if (built === false && fresh) dropPending(m.slug);
+        } else if (built && (fresh || m.kind === 'create')) {
+          dropPending(m.slug);
+        } else if (m.kind === 'edit' && built !== false) {
+          edits.set(m.slug, m);
+          patchShown();
+        } else {
+          // Not built yet, or offline: the stored copy stands in for it.
+          grid.prepend(buildPendingCard(m));
+        }
+      });
+    }
 
     function addRibbon(card: HTMLElement, label: string) {
       const frame = card.querySelector<HTMLElement>('.relative') ?? card;

@@ -8,7 +8,6 @@ function doc(slug: string, over: Partial<SearchDoc> = {}): SearchDoc {
     title: slug,
     description: '',
     ingredients: [],
-    steps: [],
     lists: [],
     course: null,
     difficulty: null,
@@ -169,7 +168,7 @@ describe('Fuse integration (the client search seam)', () => {
   const docs = [
     doc('lentil-dahl', { title: 'Red Lentil & Spinach Dahl', ingredients: ['red lentils', 'spinach'] }),
     doc('oats', { title: 'Berry Chia Overnight Oats', ingredients: ['rolled oats', 'chia seeds', 'blueberries'] }),
-    doc('chicken', { title: 'Sheet-Pan Lemon Chicken', steps: ['Roast the chicken thighs until golden.'] }),
+    doc('chicken', { title: 'Sheet-Pan Lemon Chicken' }),
     doc('brulee', { title: 'Dairy-Free Crème Brûlée', ingredients: ['oat milk'] }),
     doc('porkolt', { title: 'Mushroom Porkolt', ingredients: ['mushrooms'] }),
   ];
@@ -183,10 +182,6 @@ describe('Fuse integration (the client search seam)', () => {
 
   it('matches on ingredient text', () => {
     expect([...textSlugs('chia')]).toContain('oats');
-  });
-
-  it('matches on method/step text', () => {
-    expect([...textSlugs('roast')]).toContain('chicken');
   });
 
   it('ignores accents in both directions', () => {

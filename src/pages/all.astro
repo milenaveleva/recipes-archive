@@ -1,0 +1,19 @@
+---
+/** Every recipe as a plain A–Z list of links: reachable without the home page's search script. */
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import { recipeSlug, visibleRecipes } from '../lib/recipe';
+import { withBase } from '../lib/url';
+
+const recipes = visibleRecipes(await getCollection('recipes')).sort((a, b) => a.data.title.localeCompare(b.data.title, 'en'));
+---
+
+<BaseLayout title="All recipes">
+  <PageHeader eyebrow="The Collection" title="All recipes" subtitle={`${recipes.length} recipes, A to Z`} />
+  <section class="mx-auto max-w-6xl px-5 sm:px-8 pb-8">
+    <ul class="columns-1 gap-8 font-body text-ink-soft sm:columns-2 lg:columns-3">
+      {recipes.map((r) => <li><a href={withBase(`/recipes/${recipeSlug(r)}`)}>{r.data.title}</a></li>)}
+    </ul>
+  </section>
+</BaseLayout>

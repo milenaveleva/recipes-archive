@@ -3,7 +3,7 @@
  *
  * Pure, framework-agnostic functions over a flat `SearchDoc[]` so they run both
  * at build time (deriving the facet chips) and in the browser (filtering the
- * pre-rendered card grid in place). No Astro/DOM dependencies — the only import
+ * home page's index). No Astro/DOM dependencies — the only import
  * is pure helpers from recipe.ts (`slugifyTerm`, `inflammationLabel`, the GL rating), so
  * facet slugs collapse case/punctuation exactly the way the term pages do.
  *
@@ -20,7 +20,6 @@ export interface SearchDoc {
   title: string;
   description: string;
   ingredients: string[];
-  steps: string[];
   // Facet fields.
   lists: string[];
   course: string | null;
@@ -57,14 +56,13 @@ export interface FacetGroup {
   values: FacetValue[];
 }
 
-/** Fuse.js key weights — title matters most, method text least. */
+/** Fuse.js key weights — title matters most; the method text is not searched. */
 export const FUSE_KEYS = [
   { name: 'title', weight: 3 },
   { name: 'description', weight: 1.6 },
   { name: 'ingredients', weight: 1.2 },
   { name: 'course', weight: 0.8 },
   { name: 'lists', weight: 0.6 },
-  { name: 'steps', weight: 0.5 },
 ] as const;
 
 /** Shorter queries don't filter — one stray letter shouldn't empty the grid. */
@@ -74,7 +72,7 @@ export const MIN_QUERY = 2;
 export const FUSE_OPTIONS = {
   keys: FUSE_KEYS as unknown as { name: string; weight: number }[],
   // 0.2 keeps typos ("salmn", "brocoli") while a real word matches only recipes that
-  // contain it; looser thresholds match stray fragments in the long method text.
+  // contain it; looser thresholds match stray fragments of longer texts.
   threshold: 0.2,
   ignoreLocation: true,
   // Accents never matter: "creme brulee" finds "Crème Brûlée", "porkolt" finds "Pörkölt".

@@ -7,9 +7,9 @@
  * a pending mutation here; the index and recipe pages read it to inject, badge,
  * or hide cards until the rebuilt page catches up.
  *
- * Reconciliation is primarily by DOM presence, which is clock-independent: on the
- * index a `create` is done once the rebuilt card exists, a `delete` once the card
- * is gone. Only an `edit` (the card exists in both the old and new build) can't be
+ * Reconciliation is primarily by presence in the live build, which is clock-independent:
+ * a `create` is done once the recipe's page exists, a `delete` once it is gone.
+ * Only an `edit` (the card exists in both the old and new build) can't be
  * told apart that way, so it falls back to build time — every page embeds the
  * wall-clock moment it was built (a <meta>), and `isBuildFresh` reports whether
  * that page was generated at/after the commit. An absolute max-age (`prunePending`)
@@ -106,7 +106,7 @@ export function dropPending(slug: string): void {
 
 /**
  * True once a page built at `buildTimeMs` was generated at/after the commit, so
- * it already reflects an edit. Used only for `edit` reconciliation, where DOM
+ * it already reflects an edit. Used only for `edit` reconciliation, where
  * presence can't distinguish the old card from the rebuilt one.
  */
 export function isBuildFresh(m: PendingMutation, buildTimeMs: number): boolean {
@@ -116,7 +116,7 @@ export function isBuildFresh(m: PendingMutation, buildTimeMs: number): boolean {
 /**
  * Drop mutations older than the max age (so a failed build can't strand them),
  * persist only when something changed, and return the survivors newest-first.
- * Whether a given rebuild actually landed is decided by the caller via DOM
+ * Whether a given rebuild actually landed is decided by the caller via
  * presence (create/delete) or `isBuildFresh` (edit).
  */
 export function prunePending(nowMs: number): PendingMutation[] {

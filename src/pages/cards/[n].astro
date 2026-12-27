@@ -1,0 +1,23 @@
+---
+/**
+ * One bundle of recipe cards as an HTML fragment (`/cards/<n>/`): the home page ships no cards
+ * and fetches the bundles of the ones it shows (SearchFilter.astro), so RecipeCard stays the only
+ * card markup.
+ */
+import { getCollection } from 'astro:content';
+import RecipeCard from '../../components/RecipeCard.astro';
+import { recipeSlug, visibleRecipes, type Recipe } from '../../lib/recipe';
+import { BUNDLES, bundleOf } from '../../lib/cardBundles';
+
+export const partial = true;
+
+export async function getStaticPaths() {
+  const bundles: Recipe[][] = Array.from({ length: BUNDLES }, () => []);
+  for (const recipe of visibleRecipes(await getCollection('recipes'))) bundles[bundleOf(recipeSlug(recipe))].push(recipe);
+  return bundles.map((recipes, n) => ({ params: { n: String(n) }, props: { recipes } }));
+}
+
+const { recipes } = Astro.props;
+---
+
+{recipes.map((recipe) => <RecipeCard recipe={recipe} />)}
