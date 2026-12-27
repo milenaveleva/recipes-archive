@@ -42,7 +42,7 @@ export const SPECIES = [
   ['rice-noodle', 'rice', /\b(glass|cellophane|bean thread|mung bean|starch) noodles?\b|\bnoodles?,? (glass|cellophane|bean thread)\b|\b(harusame|dangmyeon|fensi)\b/],
   // Pasta made without wheat, before the pulses and grains it is made from
   ['pasta-pulse', 'pulse', /\b(lentil|chickpea|pea|bean|edamame|soy) (pasta|spaghetti|penne|fusilli|noodles?|macaroni)\b/],
-  ['pasta-gf', 'maize', /\b(gluten[- ]free|corn|maize|quinoa|brown rice|rice) (pasta|spaghetti|penne|fusilli|macaroni|lasagn\w*)\b|\bpasta,? (gluten[- ]free|corn|rice|quinoa)\b/],
+  ['pasta-gf', 'maize', /^(?=.*\bgluten[- ]free\b).*\b(pasta|spaghetti|penne|fusilli|macaroni|lasagn\w*|noodles?)\b|\b(corn|maize|quinoa|brown rice|rice) (pasta|spaghetti|penne|fusilli|macaroni|lasagn\w*)\b|\bpasta,? (corn|rice|quinoa)\b/],
   // Onion family (fructans)
   ['garlic-chive', 'allium', /\b(garlic chives?|chinese chives?|nira)\b/],
   // The green parts of spring onion and leek hold no detectable fructan (Muir 2007), unlike their

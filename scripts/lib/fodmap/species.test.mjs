@@ -68,6 +68,7 @@ describe('FODMAP species resolution', () => {
   it('reads a head-first name as the food it names', () => {
     expect(id('Pasta, quinoa, boiled')).toBe('pasta-gf');
     expect(id('Quinoa')).toBe('quinoa');
+    for (const name of ['Pasta, dry, gluten-free, raw', 'Macaroni, gluten-free', 'Pasta macaroni spaghetti dried gluten free']) expect(id(name), name).toBe('pasta-gf');
     expect(id('Beans, lima, boiled')).toBe('lima-bean');
     expect(id('Bean, broad, dried')).toBe('broad-bean');
     expect(id('Artichoke, Jerusalem')).toBe('jerusalem-artichoke');

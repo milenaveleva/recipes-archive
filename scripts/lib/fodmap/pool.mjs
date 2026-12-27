@@ -2,7 +2,7 @@
  * The pools of measured FODMAP values the build borrows from (scripts/build-fodmap.mjs steps 2
  * and 3), and the rules that decide which source has a vote. An entry is one measured value:
  * { dm: g per g dry matter, share: the sample's dry share, ref: "<source>[:<code>]", cooked,
- * superseded }.
+ * superseded, fraction }.
  */
 
 export const median = (xs) => {
@@ -54,8 +54,14 @@ export const borrowQuality = (refs) => (refs.length < 2 ? 'single-source' : 'bor
 
 /**
  * Whether a partial table value (inulin only, or raffinose alone) is a floor under the borrowed
- * one. Not for the fructans of a pulse whose species has a total-fructan assay: the inulin
- * columns print 1.7–3.6 g per 100 g dry pulse where those assays find none to a few tenths, so
- * the direct measurement stands.
+ * one. Not for the fructans of a pulse whose own seed has a total-fructan assay (`direct`): the
+ * inulin columns print 1.7–2.8 g per 100 g dry chickpea and lentil where those assays find none
+ * to a few tenths, so the direct measurement stands.
  */
-export const floorHolds = (field, family, fromSpecies) => !(field === 'fructan_g' && family === 'pulse' && fromSpecies);
+export const floorHolds = (field, family, direct) => !(field === 'fructan_g' && family === 'pulse' && direct);
+
+/** A protein isolate, concentrate or protein-rich fraction, or a sprouted seed: not an assay of the plain seed. */
+export const FRACTION = /\b(isolate|concentrate|protein[- ]rich|sprouted)\b/i;
+
+/** Whether a voting value of the pool was measured on the plain food, not on a fraction of it. */
+export const hasDirect = (entries) => (entries ?? []).some((e) => !e.superseded && !e.fraction);

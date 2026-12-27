@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { describe, it, expect } from 'vitest';
-import { pooled, supersededBy, borrowQuality, floorHolds } from './pool.mjs';
+import { pooled, supersededBy, borrowQuality, floorHolds, hasDirect, FRACTION } from './pool.mjs';
 import { speciesOf } from './species.mjs';
 
 const at = (rel) => fileURLToPath(new URL(rel, import.meta.url));
@@ -44,6 +44,10 @@ describe('votes of a FODMAP pool', () => {
     expect(floorHolds('fructan_g', 'pulse', false)).toBe(true);
     expect(floorHolds('fructan_g', 'wheat', true)).toBe(true);
     expect(floorHolds('gos_g', 'pulse', true)).toBe(true);
+    expect(hasDirect([entry('a', 0, { fraction: true })])).toBe(false);
+    expect(hasDirect([entry('a', 0, { fraction: true }), entry('a', 0)])).toBe(true);
+    for (const name of ['Protein isolate, lupin', 'Lupin, sprouted, flour']) expect(FRACTION.test(name), name).toBe(true);
+    expect(FRACTION.test('Flour, chickpea')).toBe(false);
   });
 });
 
@@ -86,7 +90,7 @@ describe('src/data/fodmap.json follows the vote rules', () => {
   it('keeps the ripe-banana policy off plantain and dried banana', () => {
     expect(fructan(173944)).toBeGreaterThan(0.5);
     expect(fructan(169130)).toBeLessThan(0.25);
-    expect(fructan(81007108)).toBeLessThan(fructan(173944));
+    expect(fructan(81007108)).toBeLessThan(0.5);
   });
   it('classes mature French and flageolet beans as pulses', () => {
     expect(table[173738].c).toBe('pulse');

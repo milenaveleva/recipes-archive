@@ -52,7 +52,7 @@ import { fileURLToPath } from 'node:url';
 import { speciesOf, FAMILY_FALLBACK, SPECIES } from './lib/fodmap/species.mjs';
 import { compositeOf, INGREDIENTS } from './lib/fodmap/composites.mjs';
 import { freezeCategoryDefaults, categoryDefault, categoryKey, serializeCategoryDefaults } from './lib/fodmap/category.mjs';
-import { median, supersededBy, pooled, borrowQuality, floorHolds } from './lib/fodmap/pool.mjs';
+import { median, supersededBy, pooled, borrowQuality, floorHolds, hasDirect, FRACTION } from './lib/fodmap/pool.mjs';
 import { SOURCES } from './lib/tables/contract.mjs';
 
 const HERE = fileURLToPath(new URL('.', import.meta.url));
@@ -211,7 +211,7 @@ for (const l of lenders) {
   const w = litWater(l);
   const cooked = COOKED_STATES.has(l.state);
   for (const [field, v] of Object.entries(l.v)) {
-    const e = { dm: v / (100 - w), share: (100 - w) / 100, ref: l.ref, cooked, superseded: superseded(l, field) };
+    const e = { dm: v / (100 - w), share: (100 - w) / 100, ref: l.ref, cooked, superseded: superseded(l, field), fraction: FRACTION.test(l.name) };
     if (l.sp) { push(pools.species, l.sp.id, field, e); push(pools.family, l.sp.family, field, e); }
   }
   if (l.sp && l.v.fructose_g != null && l.v.glucose_g != null) {
@@ -442,7 +442,7 @@ for (const f of targets) {
         fam = FAMILY_FALLBACK[fam];
       }
     }
-    if (hit) { rec.v[field] = r4(hit.v); rec.q[field] = borrowQuality(hit.refs); rec.s[field] = hit.s; tally[field][hit.t]++; if (floorHolds(field, f.sp.family, hit.t === 'species')) applyFloor(rec, field); continue; }
+    if (hit) { rec.v[field] = r4(hit.v); rec.q[field] = borrowQuality(hit.refs); rec.s[field] = hit.s; tally[field][hit.t]++; if (floorHolds(field, f.sp.family, hit.t === 'species' && hasDirect(pools.species.get(f.sp.id)?.[field]))) applyFloor(rec, field); continue; }
     rec.v[field] = null; // category default, second pass
   }
   out[f.fdcId] = rec;
