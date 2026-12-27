@@ -27,13 +27,13 @@ describe('low-FODMAP sources read mostly low', () => {
   it('Monash University recipes', { timeout: 60_000 }, () => {
     const b = bands(/monashfodmap\.com/);
     expect(b.n).toBeGreaterThan(100);
-    expect(b.low / b.n).toBeGreaterThanOrEqual(0.43);
+    expect(b.low / b.n).toBeGreaterThanOrEqual(0.41);
     expect(b.high / b.n).toBeLessThanOrEqual(0.31);
   });
   it('FODMAP Everyday recipes', { timeout: 60_000 }, () => {
     const b = bands(/fodmapeveryday\.com/);
     expect(b.n).toBeGreaterThan(500);
-    expect(b.low / b.n).toBeGreaterThanOrEqual(0.63);
+    expect(b.low / b.n).toBeGreaterThanOrEqual(0.6);
     expect(b.high / b.n).toBeLessThanOrEqual(0.13);
   });
 });

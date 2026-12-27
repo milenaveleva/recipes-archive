@@ -1,4 +1,6 @@
 {
   "description": "cookingforpeanuts.com recipe ids the import must never (re)build: recipes removed by the owner (value = \"removed: <reason>\").",
-  "ids": {}
+  "ids": {
+    "no-bake-protein-bites": "removed: deleted by the owner, Nutri-Score D or E (No-Bake Date and Seed Protein Cookies)"
+  }
 }
