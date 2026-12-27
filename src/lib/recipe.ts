@@ -1,5 +1,6 @@
 import type { CollectionEntry } from 'astro:content';
 import { canonicalUnit, classifyUnit } from '../core/units';
+import { BALANCE_LOW_DATA_COVERAGE } from '../core/balance';
 import { inflammationBandOf } from '../core/inflammation';
 import { MINIMAL_GOOD, UPF_HIGH_PCT, UPF_MINIMAL_MAX_PCT } from '../core/processing';
 
@@ -576,7 +577,7 @@ type NutritionLike =
       } | null;
       nutriScore?: { grade?: string | null; coverage?: number | null; category?: string | null; withheld?: boolean | null } | null;
       inflammation?: { score?: number | null; band?: string | null } | null;
-      balance?: { score?: number | null; band?: string | null; coverage?: number | null } | null;
+      balance?: { score?: number | null; band?: string | null; coverage?: number | null; underReported?: string[] | null } | null;
       dietaryAge?: { rating?: number | null; band?: string | null; cmlPer100kcal?: number | null; coverage?: number | null } | null;
       fodmap?: {
         rating?: number | null;
@@ -605,9 +606,26 @@ function inflammationCaptionBand(band: string): string {
 
 /** Nutri-Score data coverage below which the dial carries a "low data" note. */
 export const NUTRI_LOW_DATA_COVERAGE = 0.9;
-/** Nutrient-density coverage (share of the dish's energy reporting every scored nutrient)
- *  below which the dial carries the same "low data" note. */
-export const BALANCE_LOW_DATA_COVERAGE = 0.9;
+/** The nutrients the density score reads, in caption prose. */
+const BALANCE_NUTRIENTS: Record<string, string> = {
+  protein: 'protein', fiber: 'fibre', vitA: 'vitamin A', vitC: 'vitamin C', vitE: 'vitamin E', calcium: 'calcium', iron: 'iron',
+  potassium: 'potassium', magnesium: 'magnesium', satFat: 'saturated fat', freeSugar: 'free sugars', sodium: 'sodium',
+};
+const BALANCE_LIMITS = new Set(['satFat', 'freeSugar', 'sodium']);
+const listed = (xs: string[]): string => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
+
+/** The nutrient-density dial's low-data note: which nutrients are missing, and what that does to the score. */
+export function balanceLowDataNote(coverage: number, underReported: string[] = []): string {
+  const names = (limits: boolean) => underReported.filter((f) => BALANCE_LIMITS.has(f) === limits).map((f) => BALANCE_NUTRIENTS[f] ?? f);
+  const encouraged = names(false);
+  const limited = names(true);
+  if (!encouraged.length && !limited.length) {
+    return ` Low data: one scored nutrient is reported for only ${Math.round(coverage * 100)}% of the dish’s calories.`;
+  }
+  return ` Low data: the food tables give no ${listed([...encouraged, ...limited]).replace(/ and ([^,]*)$/, ' or $1')} for a good part of this dish’s calories.` +
+    (encouraged.length ? ` Missing ${listed(encouraged)} counts as zero, so the real score is likely better.` : '') +
+    (limited.length ? ` Missing ${listed(limited)} is estimated from the other ingredients.` : '');
+}
 
 /** GI display value: an estimate, so rounded to the nearest 5 (no false precision). */
 export function giEstimateLabel(gi: number): string {
@@ -700,9 +718,9 @@ export function buildScoreDials(nutrition: NutritionLike): ScoreDial[] {
       key: 'balance',
       label: 'Nutrient Density',
       blurb:
-        'Nutrient density (NRF9.3 per 100 kcal of the finished dish): nine nutrients to encourage — protein, fibre, vitamins A, C and E, calcium, iron, potassium, magnesium — as shares of their FDA Daily Values, minus three to limit (saturated fat, free sugars standing in for added sugar, sodium) as shares of their limits. The bands are fixed by those reference values, not by other recipes: a dish that gives exactly its calorie share of every Daily Value while sitting exactly at every limit reads 5 here; 1–3 means at least twice that share, 7–10 under about 0.7 of it. Energy-dense foods such as nuts and oils dilute it per calorie. The index is validated for foods and diets, not for dishes; the dish is scored as one food. Shown as 1 (best) to 10 — lower is better. An estimate.' +
+        'Nutrient density (NRF9.3 per 100 kcal of the finished dish): nine nutrients to encourage — protein, fibre, vitamins A, C and E, calcium, iron, potassium, magnesium — as shares of their FDA Daily Values, minus three to limit (saturated fat, free sugars standing in for added sugar, sodium) as shares of their limits. The bands are fixed by those reference values, not by other recipes: a dish that gives exactly its calorie share of every Daily Value while sitting exactly at every limit reads 5 here; for a dish at those limits, 1–3 means at least twice that share and 7–10 under about 0.7 of it. Energy-dense foods such as nuts and oils dilute it per calorie. The index is validated for foods and diets, not for dishes; the dish is scored as one food. Shown as 1 (best) to 10 — lower is better. An estimate.' +
         (balanceLowData
-          ? ` Low data: only ${Math.round(bal!.coverage! * 100)}% of the dish’s calories report every scored nutrient. A missing nutrient to encourage counts as zero and a missing one to limit is estimated from the other ingredients, so the score is less certain and more likely too low than too high.`
+          ? balanceLowDataNote(bal!.coverage!, bal!.underReported ?? [])
           : ''),
       ...dial(ba, bal?.band ? `${bal.band[0].toUpperCase()}${bal.band.slice(1)} nutrient density${balanceLowData ? ' · low data' : ''}` : undefined),
     },

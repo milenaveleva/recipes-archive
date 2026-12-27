@@ -99,6 +99,7 @@ export interface DraftNutrition {
     lim?: number;
     penalties?: { satFat: number; freeSugar: number; sodium: number };
     coverage?: number;
+    underReported?: string[];
     energySources?: { name: string; pct: number }[];
     version?: string;
     anchors?: string;

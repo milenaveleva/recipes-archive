@@ -1,4 +1,5 @@
 import { describe, it, expect } from 'vitest';
+import { BALANCE_LOW_DATA_COVERAGE } from '../core/balance';
 import {
   fodmapLoadLabel,
   oliveOilSpoons,
@@ -20,7 +21,6 @@ import {
   UPF_ALARM_PCT,
   giEstimateLabel,
   NUTRI_LOW_DATA_COVERAGE,
-  BALANCE_LOW_DATA_COVERAGE,
 } from './recipe';
 import { balanceBandOf } from '../core/balance';
 import { glBandOf } from '../core/gi';
@@ -353,9 +353,11 @@ describe('buildScoreDials', () => {
   });
 
   it('flags a low-data nutrient density (energy coverage < 0.9) in caption and tooltip', () => {
-    const [, , , low] = buildScoreDials({ balance: { score: 6, band: 'moderate', coverage: 0.6 } });
+    const [, , , low] = buildScoreDials({ balance: { score: 6, band: 'moderate', coverage: 0.6, underReported: ['vitE', 'sodium'] } });
     expect(low.caption).toBe('Moderate nutrient density · low data');
-    expect(low.blurb).toContain('Low data: only 60%');
+    expect(low.blurb).toContain('no vitamin E or sodium for a good part');
+    expect(low.blurb).toContain('Missing vitamin E counts as zero, so the real score is likely better.');
+    expect(low.blurb).toContain('Missing sodium is estimated from the other ingredients.');
     const [, , , ok] = buildScoreDials({ balance: { score: 6, band: 'moderate', coverage: 0.95 } });
     expect(ok.caption).toBe('Moderate nutrient density');
     expect(ok.blurb).not.toContain('Low data');

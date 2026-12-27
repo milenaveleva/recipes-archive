@@ -227,6 +227,8 @@ const nutrition = z.object({
       penalties: z.object({ satFat: z.number(), freeSugar: z.number(), sodium: z.number() }).optional(),
       /** Least share of the dish's energy that reports a scored nutrient, across all twelve (src/core/score.ts). */
       coverage: z.number().optional(),
+      /** The nutrients reported for under 0.9 of the dish's energy, named in the low-data note. */
+      underReported: z.array(z.enum(['protein', 'fiber', 'vitA', 'vitC', 'vitE', 'calcium', 'iron', 'potassium', 'magnesium', 'satFat', 'freeSugar', 'sodium'])).optional(),
       /** The ingredients supplying the most energy (whole % of the dish's energy). */
       energySources: z.array(z.object({ name: z.string(), pct: z.number() })).optional(),
       version: z.string().default('NRF9.3'),

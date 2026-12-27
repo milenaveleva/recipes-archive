@@ -937,6 +937,7 @@ export function buildDraft(
                 lim: scores.balance.lim,
                 penalties: scores.balance.penalties,
                 coverage: scores.balance.coverage,
+                ...(scores.balance.underReported ? { underReported: scores.balance.underReported } : {}),
                 ...(scores.balance.energySources.length ? { energySources: scores.balance.energySources } : {}),
                 version: scores.balance.version,
                 anchors: scores.balance.anchors,

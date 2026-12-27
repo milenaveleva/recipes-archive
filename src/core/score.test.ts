@@ -218,6 +218,8 @@ describe('computeScores — nutrient-balance missing data never raises the score
 
   it('stores the least energy share that reports a scored nutrient as coverage', () => {
     expect(r.coverage).toBeCloseTo(400 / 480, 2); // the watery food's 80 kcal report neither vitamin C nor sodium
+    expect(r.underReported).toEqual(['vitC', 'sodium']);
+    expect(computeScores([{ grams: 100, nutrients: DENSE }], 1).balance!.underReported).toBeUndefined();
   });
 
   it('clamps saturated fat to total fat on the imputation path', () => {

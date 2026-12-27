@@ -115,6 +115,7 @@ describe('recipe nutrition blocks reproduce from the engine', () => {
       if (stored.balance) {
         expect(scores.balance?.score).toBe(stored.balance.score);
         expect(scores.balance?.nrf).toBe(stored.balance.nrf);
+        expect(scores.balance?.underReported, 'balance.underReported').toEqual(stored.balance.underReported);
       }
       // processing (NOVA)
       if (stored.processing) {

@@ -143,6 +143,10 @@ function serializeNutrition(macro, scores, computedAt, sources, storedFodmap = n
     L.push('    penalties:');
     for (const [k, v] of Object.entries(scores.balance.penalties)) kv(6, k, v);
     kv(4, 'coverage', scores.balance.coverage);
+    if (scores.balance.underReported) {
+      L.push('    underReported:');
+      for (const f of scores.balance.underReported) L.push(`      - ${f}`);
+    }
     if (scores.balance.energySources.length) {
       L.push('    energySources:');
       for (const e of scores.balance.energySources) L.push(`      - name: ${JSON.stringify(e.name)}`, `        pct: ${e.pct}`);

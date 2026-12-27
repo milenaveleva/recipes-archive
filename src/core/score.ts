@@ -26,7 +26,7 @@ import { computeInflammation, type Inflammation } from './inflammation';
 import { freeSugarFraction, type FiiItem, type Prep } from './fii';
 import { aromaticAdjustment } from './aromatics';
 import { computeDietaryAge, type DietaryAgeResult } from './ageDial';
-import { computeBalance, type BalanceResult } from './balance';
+import { BALANCE_LOW_DATA_COVERAGE, computeBalance, type BalanceResult } from './balance';
 import { computeProcessing, promoteNova, type ProcessingItem, type ProcessingResult, type NovaGroup } from './processing';
 import type { NutrientVector } from './types';
 import type { FodmapResult } from './fodmap';
@@ -87,6 +87,8 @@ const BALANCE_FIELDS = [
   'satFat', 'freeSugar', 'sodium',
 ] as const satisfies readonly Field[];
 
+export type BalanceField = (typeof BALANCE_FIELDS)[number];
+
 /** One ingredient's share of the dish's energy (a balance-score explanation). */
 export interface EnergySource {
   name: string;
@@ -98,6 +100,8 @@ export interface EnergySource {
 export type BalanceDetail = BalanceResult & {
   /** Least share of the dish's energy that reports a nutrient, across the twelve it reads. */
   coverage: number;
+  /** The nutrients under BALANCE_LOW_DATA_COVERAGE of the dish's energy reports, when any. */
+  underReported?: BalanceField[];
   /** The ingredients supplying the most energy, largest first (at most three, each ≥ 5 %). */
   energySources: EnergySource[];
 };
@@ -314,7 +318,8 @@ export function computeScores(
         .sort((a, b) => b.pct - a.pct)
         .slice(0, 3);
       const coverage = Math.min(...BALANCE_FIELDS.map(kcalCoverageOf));
-      result.balance = { ...balance, coverage: round(coverage, 2), energySources };
+      const underReported = BALANCE_FIELDS.filter((f) => round(kcalCoverageOf(f), 2) < BALANCE_LOW_DATA_COVERAGE);
+      result.balance = { ...balance, coverage: round(coverage, 2), ...(underReported.length ? { underReported } : {}), energySources };
     }
   }
 

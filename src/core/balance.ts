@@ -12,7 +12,7 @@
  * NRF9.3 per 100 kcal explained the most variance (R² 0.32) ahead of NRF11.3 and NRF15.3
  * and of the uncapped and per-100-g forms, though the authors note that no large differences
  * existed between the variants, and their limit term used total sugar (90 g), not added or
- * free sugars. Fulgoni 2009 found per 100 kcal and per serving equivalent. For the limit
+ * free sugars (added sugar explained less there than total sugar, R² 0.24). Fulgoni 2009 found per 100 kcal and per serving equivalent. For the limit
  * subscore alone, Drewnowski, Maillot & Darmon 2009 found 100 g a better basis than 100 kcal;
  * the index keeps one basis, 100 kcal, as published. Every validation scores foods and then
  * whole diets against a diet-quality index: none validates a score for a dish, so the dish is
@@ -22,7 +22,7 @@
  * Values of the nine nutrients, and as maximum recommended values the Daily Reference Values
  * for saturated fat (20 g) and sodium (2,300 mg) and the added-sugars Daily Reference Value
  * (50 g, also the WHO 10 %-of-energy free-sugar limit at 2,000 kcal) applied to free sugars.
- * This is the set the current NRF9.3 papers use (Drewnowski & Fulgoni 2020). The USDA data
+ * This is the set Drewnowski & Fulgoni 2020 print; some later papers use Codex values. The USDA data
  * is already in µg RAE / mg α-tocopherol, the Daily Values' units.
  *
  * The sugar to limit. NRF9.3 limits added sugar; the food tables report none, so the limit
@@ -34,9 +34,9 @@
  * NRF6.3, Nutri-Score and the Health Star Rating and found little to no effect on validity
  * against diet quality, not enough to support the swap as an improvement.
  *
- * The limit subtotal is not capped. Drewnowski 2017 describes capped %MRVs, while the
- * published NRF formula caps only the nutrients to encourage (Drewnowski & Fulgoni 2020);
- * an uncapped LIM keeps the penalty graded for a very salty or sugary dish, and the 1–10
+ * The limit subtotal is not capped, which is our choice: the sources disagree (Drewnowski 2017
+ * caps the %MRVs too, and Drewnowski & Fulgoni 2020 truncate the "percent DVs for nutrients"
+ * without saying whether the limits count). An uncapped LIM keeps the penalty graded for a very salty or sugary dish, and the 1–10
  * score has its own floor at 1, so only the stored raw NRF can go far below zero.
  *
  * Other vitamins and minerals (folate, B12, zinc, vitamin D, …) are reported per serving
@@ -56,15 +56,19 @@
  */
 import { round } from './num';
 
+/** Share of the dish's energy reporting a nutrient under which the dial names it in a low-data note. */
+export const BALANCE_LOW_DATA_COVERAGE = 0.9;
+
 export type BalanceBand = 'poor' | 'low' | 'moderate' | 'high' | 'excellent';
 
 /**
  * Per-100g aggregate nutrient concentrations of the finished dish plus its
  * energy density (kcal/100g), the basis the NRF9.3 per-100-kcal figure is
- * derived from. The caller (score.ts) applies one rule to missing data: it may never raise
- * the score. A nutrient to encourage that a food does not report counts 0 for that food; a
+ * derived from. The caller (score.ts) applies one rule to missing data: it never raises
+ * the score above what counting it as zero would give. A nutrient to encourage that a food does not report counts 0 for that food; a
  * nutrient to limit it does not report takes the dish's own per-kcal density of it from the
- * foods that do; the energy share reporting all twelve is kept as the score's coverage.
+ * foods that do, which can still read below a food rich in a limit it does not report; the lowest
+ * energy share reporting any one of the twelve is kept as the score's coverage.
  */
 export interface BalanceInput {
   energyKcalPer100g: number;
