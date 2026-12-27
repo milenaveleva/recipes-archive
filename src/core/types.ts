@@ -36,6 +36,12 @@ export interface NutrientVector {
   sugar_g?: number;
   /** Sugar alcohols / polyols; subtracted from available carbohydrate when present. */
   polyol_g?: number;
+  /**
+   * Organic acids (citric, malic, acetic, lactic …), the table's organic-acid total
+   * (src/data/organic-acids.json: Ciqual, Fineli, MEXT). Never part of `carbs_g`; counted in
+   * energy at 3 kcal / 13 kJ per g (Regulation (EU) 1169/2011 Annex XIV).
+   */
+  organicAcids_g?: number;
   sodium_mg?: number;
   /*
    * Polyphenol subclasses (mg aglycone/100g), merged by fdcId from src/data/polyphenols.json

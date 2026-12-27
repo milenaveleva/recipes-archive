@@ -46,7 +46,7 @@
  * count in the fats category only (FAQ V11 p. 30). The share is rounded to 1 dp (CALC 2024).
  *
  * Energy is computed with the EU Annex XIV factors (Regulation 1169/2011: 17 kJ/g available
- * carbohydrate and protein, 37 fat, 8 fibre, 29 alcohol, 10 polyols) from each line's macros,
+ * carbohydrate and protein, 37 fat, 8 fibre, 29 alcohol, 13 organic acids, 10 polyols) from each line's macros,
  * else its stored kJ, else its kcal × 4.184.
  *
  * Missing values. A food that omits sugar, saturated fat, total fat or sodium takes the mean
@@ -164,7 +164,7 @@ export function isColdEmulsifiedSauce(lines: NutriLine[], title?: string | null)
 export function euEnergyKj(n: NutrientVector): number | null {
   const avail = availableCarbOf(n);
   if (n.protein_g != null && n.fat_g != null && avail != null) {
-    return 17 * avail + 17 * n.protein_g + 37 * n.fat_g + 8 * (n.fiber_g ?? 0) + 29 * (n.alcohol_g ?? 0) + 10 * (n.polyol_g ?? 0);
+    return 17 * avail + 17 * n.protein_g + 37 * n.fat_g + 8 * (n.fiber_g ?? 0) + 29 * (n.alcohol_g ?? 0) + 13 * (n.organicAcids_g ?? 0) + 10 * (n.polyol_g ?? 0);
   }
   if (n.energyKj != null && Number.isFinite(n.energyKj)) return n.energyKj;
   const kcal = energyKcalOf(n);

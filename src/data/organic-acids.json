@@ -1,0 +1,3739 @@
+{
+ "167747": {
+  "organicAcids_g": 5.423,
+  "source": "MEXT 2023 07156 (有機酸)"
+ },
+ "167750": {
+  "organicAcids_g": 0.06225,
+  "source": "Ciqual 2025 13063 (const 65000)"
+ },
+ "167755": {
+  "organicAcids_g": 2.129,
+  "source": "median of Fineli R20 448 (OA); Ciqual 2025 13015 (const 65000)"
+ },
+ "167758": {
+  "organicAcids_g": 1.42,
+  "source": "Fineli R20 338 (OA)"
+ },
+ "167765": {
+  "organicAcids_g": 0.2443,
+  "source": "Fineli R20 11055 (OA)"
+ },
+ "168153": {
+  "organicAcids_g": 2.213,
+  "source": "MEXT 2023 07054 (有機酸)"
+ },
+ "168384": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 15029 (const 65000)"
+ },
+ "168407": {
+  "organicAcids_g": 0.065,
+  "source": "Fineli R20 364 (OA)"
+ },
+ "168409": {
+  "organicAcids_g": 0.2437,
+  "source": "median of Fineli R20 346 (OA); MEXT 2023 06065 (有機酸); Ciqual 2025 20210 (const 65000); Ciqual 2025 20019 (const 65000)"
+ },
+ "168421": {
+  "organicAcids_g": 0.05182,
+  "source": "Fineli R20 326 (OA)"
+ },
+ "168424": {
+  "organicAcids_g": 0.2177,
+  "source": "median of Fineli R20 329 (OA); Ciqual 2025 20065 (const 65000)"
+ },
+ "168427": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 20521 (const 65000)"
+ },
+ "168436": {
+  "organicAcids_g": 1.892,
+  "source": "MEXT 2023 08013 (有機酸)"
+ },
+ "168448": {
+  "organicAcids_g": 0.105,
+  "source": "median of Fineli R20 350 (OA); Ciqual 2025 20166 (const 65000)"
+ },
+ "168454": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 303 (OA)"
+ },
+ "168462": {
+  "organicAcids_g": 0.2365,
+  "source": "median of Fineli R20 33456 (OA); Ciqual 2025 20059 (const 65000)"
+ },
+ "168482": {
+  "organicAcids_g": 0,
+  "source": "median of Ciqual 2025 4101 (const 65000); Fineli R20 30223 (OA); MEXT 2023 02006 (有機酸)"
+ },
+ "168567": {
+  "organicAcids_g": 3.399,
+  "source": "MEXT 2023 06370 (有機酸)"
+ },
+ "168833": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 31017 (const 65000)"
+ },
+ "168872": {
+  "organicAcids_g": 0,
+  "source": "median of Fineli R20 170 (OA); Ciqual 2025 9640 (const 65000)"
+ },
+ "168892": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9660 (const 65000)"
+ },
+ "169097": {
+  "organicAcids_g": 0.6979,
+  "source": "Fineli R20 11045 (OA)"
+ },
+ "169098": {
+  "organicAcids_g": 1.001,
+  "source": "median of Ciqual 2025 2013 (const 65000); Ciqual 2025 2070 (const 65000)"
+ },
+ "169105": {
+  "organicAcids_g": 1.186,
+  "source": "Fineli R20 11046 (OA)"
+ },
+ "169108": {
+  "organicAcids_g": 3.076,
+  "source": "Ciqual 2025 13016 (const 65000)"
+ },
+ "169118": {
+  "organicAcids_g": 0.3111,
+  "source": "median of Ciqual 2025 13037 (const 65000); Fineli R20 11062 (OA); Fineli R20 28917 (OA)"
+ },
+ "169124": {
+  "organicAcids_g": 0.7531,
+  "source": "median of MEXT 2023 07097 (有機酸); Ciqual 2025 13002 (const 65000); Fineli R20 11056 (OA)"
+ },
+ "169134": {
+  "organicAcids_g": 0.9428,
+  "source": "Ciqual 2025 13018 (const 65000)"
+ },
+ "169145": {
+  "organicAcids_g": 0.4307,
+  "source": "Ciqual 2025 20091 (const 65000)"
+ },
+ "169205": {
+  "organicAcids_g": 0.2693,
+  "source": "Ciqual 2025 20052 (const 65000)"
+ },
+ "169210": {
+  "organicAcids_g": 0.2639,
+  "source": "median of MEXT 2023 06149 (有機酸); Ciqual 2025 20198 (const 65000)"
+ },
+ "169228": {
+  "organicAcids_g": 0.3001,
+  "source": "median of Fineli R20 362 (OA); Ciqual 2025 20053 (const 65000)"
+ },
+ "169230": {
+  "organicAcids_g": 0.2558,
+  "source": "median of MEXT 2023 06223 (有機酸); Ciqual 2025 11000 (const 65000); Fineli R20 393 (OA)"
+ },
+ "169236": {
+  "organicAcids_g": 0.1278,
+  "source": "median of Fineli R20 310 (OA); Ciqual 2025 20196 (const 65000)"
+ },
+ "169246": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 337 (OA)"
+ },
+ "169248": {
+  "organicAcids_g": 0.1134,
+  "source": "Fineli R20 331 (OA)"
+ },
+ "169251": {
+  "organicAcids_g": 0.1659,
+  "source": "median of Ciqual 2025 20056 (const 65000); Fineli R20 345 (OA)"
+ },
+ "169276": {
+  "organicAcids_g": 0.005256,
+  "source": "median of Fineli R20 308 (OA); Ciqual 2025 20045 (const 65000)"
+ },
+ "169385": {
+  "organicAcids_g": 0.074,
+  "source": "Ciqual 2025 20028 (const 65000)"
+ },
+ "169410": {
+  "organicAcids_g": 0.1001,
+  "source": "median of Ciqual 2025 15203 (const 65000); Fineli R20 11087 (OA)"
+ },
+ "169412": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 15010 (const 65000)"
+ },
+ "169414": {
+  "organicAcids_g": 0.2081,
+  "source": "median of Ciqual 2025 15034 (const 65000); Ciqual 2025 15052 (const 65000)"
+ },
+ "169640": {
+  "organicAcids_g": 0,
+  "source": "median of Ciqual 2025 31008 (const 65000); Fineli R20 4 (OA); MEXT 2023 03022 (有機酸)"
+ },
+ "169661": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 31034 (const 65000)"
+ },
+ "169698": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9510 (const 65000)"
+ },
+ "169717": {
+  "organicAcids_g": 0,
+  "source": "median of Ciqual 2025 4000 (const 65000); Fineli R20 30104 (OA)"
+ },
+ "169726": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9108 (const 65000)"
+ },
+ "169738": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9870 (const 65000)"
+ },
+ "169745": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9001 (const 65000)"
+ },
+ "169917": {
+  "organicAcids_g": 0.9566,
+  "source": "MEXT 2023 07040 (有機酸)"
+ },
+ "169925": {
+  "organicAcids_g": 0.2312,
+  "source": "Ciqual 2025 2034 (const 65000)"
+ },
+ "169926": {
+  "organicAcids_g": 0.2026,
+  "source": "Ciqual 2025 13035 (const 65000)"
+ },
+ "169947": {
+  "organicAcids_g": 0.5969,
+  "source": "Ciqual 2025 2073 (const 65000)"
+ },
+ "169975": {
+  "organicAcids_g": 0.1408,
+  "source": "median of Fineli R20 320 (OA); Ciqual 2025 20116 (const 65000); MEXT 2023 06061 (有機酸)"
+ },
+ "169977": {
+  "organicAcids_g": 0.1292,
+  "source": "median of Fineli R20 321 (OA); Ciqual 2025 20014 (const 65000)"
+ },
+ "169979": {
+  "organicAcids_g": 0.05219,
+  "source": "Fineli R20 359 (OA)"
+ },
+ "169983": {
+  "organicAcids_g": 0.3049,
+  "source": "MEXT 2023 06216 (有機酸)"
+ },
+ "169986": {
+  "organicAcids_g": 0.2559,
+  "source": "median of Fineli R20 322 (OA); Ciqual 2025 20016 (const 65000); MEXT 2023 06054 (有機酸)"
+ },
+ "169988": {
+  "organicAcids_g": 0,
+  "source": "median of Fineli R20 339 (OA); MEXT 2023 06119 (有機酸); Ciqual 2025 20023 (const 65000)"
+ },
+ "169997": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11094 (const 65000)"
+ },
+ "170000": {
+  "organicAcids_g": 0.22,
+  "source": "median of Ciqual 2025 20034 (const 65000); Fineli R20 335 (OA); MEXT 2023 06153 (有機酸)"
+ },
+ "170016": {
+  "organicAcids_g": 0.2275,
+  "source": "median of MEXT 2023 06025 (有機酸); Fineli R20 34229 (OA)"
+ },
+ "170026": {
+  "organicAcids_g": 0.566,
+  "source": "median of MEXT 2023 02017 (有機酸); MEXT 2023 02063 (有機酸); Fineli R20 205 (OA); Ciqual 2025 4008 (const 65000)"
+ },
+ "170071": {
+  "organicAcids_g": 0,
+  "source": "median of Ciqual 2025 53502 (const 65000); Ciqual 2025 53672 (const 65000)"
+ },
+ "170148": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 15063 (const 65000)"
+ },
+ "170162": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 11086 (OA)"
+ },
+ "170170": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 15007 (const 65000)"
+ },
+ "170174": {
+  "organicAcids_g": 0.02971,
+  "source": "median of Ciqual 2025 18011 (const 65000); Fineli R20 34688 (OA)"
+ },
+ "170182": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 15026 (const 65000)"
+ },
+ "170187": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 15005 (const 65000)"
+ },
+ "170379": {
+  "organicAcids_g": 0.7523,
+  "source": "median of Fineli R20 324 (OA); Ciqual 2025 20057 (const 65000)"
+ },
+ "170383": {
+  "organicAcids_g": 0.609,
+  "source": "median of Fineli R20 327 (OA); Ciqual 2025 20058 (const 65000)"
+ },
+ "170393": {
+  "organicAcids_g": 0.3194,
+  "source": "median of MEXT 2023 06214 (有機酸); Fineli R20 300 (OA); Ciqual 2025 20009 (const 65000)"
+ },
+ "170400": {
+  "organicAcids_g": 0.06,
+  "source": "Ciqual 2025 20055 (const 65000)"
+ },
+ "170416": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11014 (const 65000)"
+ },
+ "170419": {
+  "organicAcids_g": 0.2227,
+  "source": "median of Fineli R20 370 (OA); MEXT 2023 06023 (有機酸)"
+ },
+ "170427": {
+  "organicAcids_g": 0.1852,
+  "source": "MEXT 2023 06245 (有機酸)"
+ },
+ "170457": {
+  "organicAcids_g": 0.3653,
+  "source": "MEXT 2023 06182 (有機酸)"
+ },
+ "170465": {
+  "organicAcids_g": 0,
+  "source": "median of MEXT 2023 06036 (有機酸); MEXT 2023 06038 (有機酸); Fineli R20 304 (OA)"
+ },
+ "170499": {
+  "organicAcids_g": 0.2282,
+  "source": "Ciqual 2025 20097 (const 65000)"
+ },
+ "170501": {
+  "organicAcids_g": 0.37,
+  "source": "Fineli R20 398 (OA)"
+ },
+ "170556": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 15064 (const 65000)"
+ },
+ "170567": {
+  "organicAcids_g": 0,
+  "source": "median of Ciqual 2025 15000 (const 65000); Ciqual 2025 15041 (const 65000)"
+ },
+ "170591": {
+  "organicAcids_g": 0,
+  "source": "median of Ciqual 2025 15025 (const 65000); Fineli R20 30968 (OA)"
+ },
+ "170886": {
+  "organicAcids_g": 1.106,
+  "source": "MEXT 2023 13053 (有機酸)"
+ },
+ "170918": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11064 (const 65000)"
+ },
+ "170923": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11042 (const 65000)"
+ },
+ "170924": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11005 (const 65000)"
+ },
+ "170928": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11034 (const 65000)"
+ },
+ "170930": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11024 (const 65000)"
+ },
+ "170934": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11039 (const 65000)"
+ },
+ "170937": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11050 (const 65000)"
+ },
+ "170938": {
+  "organicAcids_g": 0.005,
+  "source": "median of Ciqual 2025 11038 (const 65000); Fineli R20 11194 (OA)"
+ },
+ "171014": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 17110 (const 65000)"
+ },
+ "171015": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 11014 (OA)"
+ },
+ "171028": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 17350 (const 65000)"
+ },
+ "171030": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 17220 (const 65000)"
+ },
+ "171031": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 17030 (const 65000)"
+ },
+ "171032": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 17020 (const 65000)"
+ },
+ "171287": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 22000 (const 65000)"
+ },
+ "171317": {
+  "organicAcids_g": 0,
+  "source": "median of Ciqual 2025 11032 (const 65000); Fineli R20 33433 (OA)"
+ },
+ "171318": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 10999 (const 65000)"
+ },
+ "171322": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11063 (const 65000)"
+ },
+ "171323": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11066 (const 65000)"
+ },
+ "171328": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11035 (const 65000)"
+ },
+ "171330": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11061 (const 65000)"
+ },
+ "171333": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11036 (const 65000)"
+ },
+ "171410": {
+  "organicAcids_g": 0,
+  "source": "median of Ciqual 2025 17040 (const 65000); Fineli R20 537 (OA)"
+ },
+ "171412": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 34140 (OA)"
+ },
+ "171422": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 11701 (OA)"
+ },
+ "171423": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 17325 (const 65000)"
+ },
+ "171688": {
+  "organicAcids_g": 0.4363,
+  "source": "median of MEXT 2023 07176 (有機酸); Ciqual 2025 13039 (const 65000); MEXT 2023 07148 (有機酸); Fineli R20 11060 (OA); Fineli R20 11061 (OA); Fineli R20 28916 (OA); Fineli R20 28941 (OA)"
+ },
+ "171711": {
+  "organicAcids_g": 1.369,
+  "source": "Ciqual 2025 13028 (const 65000)"
+ },
+ "171715": {
+  "organicAcids_g": 0.1002,
+  "source": "Ciqual 2025 13054 (const 65000)"
+ },
+ "171719": {
+  "organicAcids_g": 0.211,
+  "source": "Ciqual 2025 13008 (const 65000)"
+ },
+ "171722": {
+  "organicAcids_g": 1.554,
+  "source": "Fineli R20 441 (OA)"
+ },
+ "171917": {
+  "organicAcids_g": 0.01167,
+  "source": "Ciqual 2025 18155 (const 65000)"
+ },
+ "172023": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9555 (const 65000)"
+ },
+ "172183": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 22001 (const 65000)"
+ },
+ "172184": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 22002 (const 65000)"
+ },
+ "172189": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 22060 (const 65000)"
+ },
+ "172190": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 22070 (const 65000)"
+ },
+ "172191": {
+  "organicAcids_g": 0,
+  "source": "median of Ciqual 2025 22050 (const 65000); Fineli R20 855 (OA)"
+ },
+ "172192": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 22080 (const 65000)"
+ },
+ "172232": {
+  "organicAcids_g": 0,
+  "source": "median of Fineli R20 11134 (OA); Ciqual 2025 11033 (const 65000)"
+ },
+ "172233": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11093 (const 65000)"
+ },
+ "172428": {
+  "organicAcids_g": 1.004,
+  "source": "Fineli R20 371 (OA)"
+ },
+ "172430": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 15001 (const 65000)"
+ },
+ "173030": {
+  "organicAcids_g": 1.424,
+  "source": "median of Fineli R20 446 (OA); Ciqual 2025 13020 (const 65000)"
+ },
+ "173039": {
+  "organicAcids_g": 1.344,
+  "source": "median of Ciqual 2025 2025 (const 65000); Ciqual 2025 2027 (const 65000)"
+ },
+ "173042": {
+  "organicAcids_g": 0.7041,
+  "source": "median of Fineli R20 11503 (OA); Ciqual 2025 2016 (const 65000); Ciqual 2025 2019 (const 65000)"
+ },
+ "173044": {
+  "organicAcids_g": 0.7012,
+  "source": "Ciqual 2025 13083 (const 65000)"
+ },
+ "173227": {
+  "organicAcids_g": 0,
+  "source": "median of Ciqual 2025 18154 (const 65000); Ciqual 2025 18020 (const 65000)"
+ },
+ "173414": {
+  "organicAcids_g": 1.271,
+  "source": "MEXT 2023 13037 (有機酸)"
+ },
+ "173418": {
+  "organicAcids_g": 0.4037,
+  "source": "MEXT 2023 13035 (有機酸)"
+ },
+ "173470": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11070 (const 65000)"
+ },
+ "173473": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11068 (const 65000)"
+ },
+ "173573": {
+  "organicAcids_g": 0,
+  "source": "median of Fineli R20 33091 (OA); Ciqual 2025 17100 (const 65000)"
+ },
+ "173744": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 20525 (const 65000)"
+ },
+ "173806": {
+  "organicAcids_g": 0.1906,
+  "source": "Ciqual 2025 15053 (const 65000)"
+ },
+ "173933": {
+  "organicAcids_g": 0.6083,
+  "source": "Ciqual 2025 2074 (const 65000)"
+ },
+ "173941": {
+  "organicAcids_g": 1.542,
+  "source": "Fineli R20 409 (OA)"
+ },
+ "173944": {
+  "organicAcids_g": 0.4346,
+  "source": "median of MEXT 2023 07107 (有機酸); Fineli R20 11049 (OA); Ciqual 2025 13005 (const 65000)"
+ },
+ "173946": {
+  "organicAcids_g": 0.1279,
+  "source": "Ciqual 2025 13029 (const 65000)"
+ },
+ "174256": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 20530 (const 65000)"
+ },
+ "174284": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 20535 (const 65000)"
+ },
+ "174665": {
+  "organicAcids_g": 0.8298,
+  "source": "Ciqual 2025 13013 (const 65000)"
+ },
+ "174683": {
+  "organicAcids_g": 0.726,
+  "source": "median of Fineli R20 28932 (OA); MEXT 2023 07116 (有機酸); MEXT 2023 07178 (有機酸); Fineli R20 423 (OA)"
+ },
+ "174985": {
+  "organicAcids_g": 0.9755,
+  "source": "Ciqual 2025 7351 (const 65000)"
+ },
+ "175176": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 33211 (OA)"
+ },
+ "9000102": {
+  "organicAcids_g": 0.1609,
+  "source": "median of MEXT 2023 04052 (有機酸); Fineli R20 31247 (OA); Ciqual 2025 18900 (const 65000)"
+ },
+ "9000103": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 18899 (const 65000)"
+ },
+ "9000121": {
+  "organicAcids_g": 1.42,
+  "source": "Ciqual 2025 11008 (const 65000)"
+ },
+ "81001115": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9900 (const 65000)"
+ },
+ "81001167": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9340 (const 65000)"
+ },
+ "81002001": {
+  "organicAcids_g": 0.5,
+  "source": "MEXT 2023 02001 (有機酸)"
+ },
+ "81002009": {
+  "organicAcids_g": 0.7,
+  "source": "MEXT 2023 02009 (有機酸)"
+ },
+ "81002010": {
+  "organicAcids_g": 0.6,
+  "source": "MEXT 2023 02010 (有機酸)"
+ },
+ "81002012": {
+  "organicAcids_g": 0.4,
+  "source": "MEXT 2023 02012 (有機酸)"
+ },
+ "81002013": {
+  "organicAcids_g": 0.5,
+  "source": "MEXT 2023 02013 (有機酸)"
+ },
+ "81002022": {
+  "organicAcids_g": 0.7,
+  "source": "MEXT 2023 02022 (有機酸)"
+ },
+ "81002026": {
+  "organicAcids_g": 0.4,
+  "source": "MEXT 2023 02026 (有機酸)"
+ },
+ "81002027": {
+  "organicAcids_g": 0.5,
+  "source": "MEXT 2023 02027 (有機酸)"
+ },
+ "81002045": {
+  "organicAcids_g": 0.4,
+  "source": "MEXT 2023 02045 (有機酸)"
+ },
+ "81002050": {
+  "organicAcids_g": 0.8,
+  "source": "MEXT 2023 02050 (有機酸)"
+ },
+ "81002052": {
+  "organicAcids_g": 0.6,
+  "source": "MEXT 2023 02052 (有機酸)"
+ },
+ "81002068": {
+  "organicAcids_g": 0.4,
+  "source": "MEXT 2023 02068 (有機酸)"
+ },
+ "81002070": {
+  "organicAcids_g": 0,
+  "source": "MEXT 2023 02070 (有機酸)"
+ },
+ "81003033": {
+  "organicAcids_g": 0.3,
+  "source": "MEXT 2023 03033 (有機酸)"
+ },
+ "81004019": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 20518 (const 65000)"
+ },
+ "81004023": {
+  "organicAcids_g": 1.7,
+  "source": "MEXT 2023 04023 (有機酸)"
+ },
+ "81004032": {
+  "organicAcids_g": 0.2,
+  "source": "MEXT 2023 04032 (有機酸)"
+ },
+ "81004033": {
+  "organicAcids_g": 0.2,
+  "source": "MEXT 2023 04033 (有機酸)"
+ },
+ "81004053": {
+  "organicAcids_g": 0.2,
+  "source": "MEXT 2023 04053 (有機酸)"
+ },
+ "81004063": {
+  "organicAcids_g": 0.2779,
+  "source": "Ciqual 2025 20917 (const 65000)"
+ },
+ "81004078": {
+  "organicAcids_g": 1.8,
+  "source": "MEXT 2023 04078 (有機酸)"
+ },
+ "81004079": {
+  "organicAcids_g": 1.6,
+  "source": "MEXT 2023 04079 (有機酸)"
+ },
+ "81004080": {
+  "organicAcids_g": 1.8,
+  "source": "MEXT 2023 04080 (有機酸)"
+ },
+ "81004082": {
+  "organicAcids_g": 1.8,
+  "source": "MEXT 2023 04082 (有機酸)"
+ },
+ "81004096": {
+  "organicAcids_g": 1.9,
+  "source": "MEXT 2023 04096 (有機酸)"
+ },
+ "81004097": {
+  "organicAcids_g": 0.2,
+  "source": "MEXT 2023 04097 (有機酸)"
+ },
+ "81004098": {
+  "organicAcids_g": 0.2,
+  "source": "MEXT 2023 04098 (有機酸)"
+ },
+ "81004099": {
+  "organicAcids_g": 0.2,
+  "source": "MEXT 2023 04099 (有機酸)"
+ },
+ "81004100": {
+  "organicAcids_g": 0.2,
+  "source": "MEXT 2023 04100 (有機酸)"
+ },
+ "81004104": {
+  "organicAcids_g": 1.6,
+  "source": "MEXT 2023 04104 (有機酸)"
+ },
+ "81004111": {
+  "organicAcids_g": 0.1,
+  "source": "MEXT 2023 04111 (有機酸)"
+ },
+ "81004113": {
+  "organicAcids_g": 0.3,
+  "source": "MEXT 2023 04113 (有機酸)"
+ },
+ "81004115": {
+  "organicAcids_g": 1.2,
+  "source": "MEXT 2023 04115 (有機酸)"
+ },
+ "81005034": {
+  "organicAcids_g": 0.3,
+  "source": "MEXT 2023 05034 (有機酸)"
+ },
+ "81005035": {
+  "organicAcids_g": 0.4,
+  "source": "MEXT 2023 05035 (有機酸)"
+ },
+ "81005047": {
+  "organicAcids_g": 0.4,
+  "source": "MEXT 2023 05047 (有機酸)"
+ },
+ "81006007": {
+  "organicAcids_g": 0.2,
+  "source": "MEXT 2023 06007 (有機酸)"
+ },
+ "81006010": {
+  "organicAcids_g": 0.3,
+  "source": "MEXT 2023 06010 (有機酸)"
+ },
+ "81006026": {
+  "organicAcids_g": 0.2,
+  "source": "MEXT 2023 06026 (有機酸)"
+ },
+ "81006032": {
+  "organicAcids_g": 0.1,
+  "source": "MEXT 2023 06032 (有機酸)"
+ },
+ "81006048": {
+  "organicAcids_g": 0.4,
+  "source": "MEXT 2023 06048 (有機酸)"
+ },
+ "81006050": {
+  "organicAcids_g": 0.4,
+  "source": "MEXT 2023 06050 (有機酸)"
+ },
+ "81006063": {
+  "organicAcids_g": 0.1,
+  "source": "MEXT 2023 06063 (有機酸)"
+ },
+ "81006093": {
+  "organicAcids_g": 0.3,
+  "source": "MEXT 2023 06093 (有機酸)"
+ },
+ "81006103": {
+  "organicAcids_g": 0.1,
+  "source": "MEXT 2023 06103 (有機酸)"
+ },
+ "81006104": {
+  "organicAcids_g": 1.2,
+  "source": "MEXT 2023 06104 (有機酸)"
+ },
+ "81006105": {
+  "organicAcids_g": 1,
+  "source": "MEXT 2023 06105 (有機酸)"
+ },
+ "81006108": {
+  "organicAcids_g": 0.2,
+  "source": "MEXT 2023 06108 (有機酸)"
+ },
+ "81006141": {
+  "organicAcids_g": 0.2,
+  "source": "MEXT 2023 06141 (有機酸)"
+ },
+ "81006142": {
+  "organicAcids_g": 0.3,
+  "source": "MEXT 2023 06142 (有機酸)"
+ },
+ "81006148": {
+  "organicAcids_g": 0.5,
+  "source": "MEXT 2023 06148 (有機酸)"
+ },
+ "81006160": {
+  "organicAcids_g": 0.1,
+  "source": "MEXT 2023 06160 (有機酸)"
+ },
+ "81006177": {
+  "organicAcids_g": 0.2,
+  "source": "MEXT 2023 06177 (有機酸)"
+ },
+ "81006178": {
+  "organicAcids_g": 0.1,
+  "source": "MEXT 2023 06178 (有機酸)"
+ },
+ "81006183": {
+  "organicAcids_g": 0.6,
+  "source": "MEXT 2023 06183 (有機酸)"
+ },
+ "81006184": {
+  "organicAcids_g": 0.4307,
+  "source": "Ciqual 2025 20169 (const 65000)"
+ },
+ "81006191": {
+  "organicAcids_g": 0.4,
+  "source": "MEXT 2023 06191 (有機酸)"
+ },
+ "81006193": {
+  "organicAcids_g": 0.4,
+  "source": "MEXT 2023 06193 (有機酸)"
+ },
+ "81006205": {
+  "organicAcids_g": 0,
+  "source": "MEXT 2023 06205 (有機酸)"
+ },
+ "81006236": {
+  "organicAcids_g": 0.3,
+  "source": "MEXT 2023 06236 (有機酸)"
+ },
+ "81006263": {
+  "organicAcids_g": 0.3,
+  "source": "MEXT 2023 06263 (有機酸)"
+ },
+ "81006269": {
+  "organicAcids_g": 0.5,
+  "source": "MEXT 2023 06269 (有機酸)"
+ },
+ "81006270": {
+  "organicAcids_g": 0.7318,
+  "source": "Ciqual 2025 11016 (const 65000)"
+ },
+ "81006286": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 11074 (OA)"
+ },
+ "81006289": {
+  "organicAcids_g": 0,
+  "source": "MEXT 2023 06289 (有機酸)"
+ },
+ "81006291": {
+  "organicAcids_g": 0,
+  "source": "MEXT 2023 06291 (有機酸)"
+ },
+ "81006306": {
+  "organicAcids_g": 0.6,
+  "source": "MEXT 2023 06306 (有機酸)"
+ },
+ "81006310": {
+  "organicAcids_g": 2.345,
+  "source": "Ciqual 2025 13047 (const 65000)"
+ },
+ "81006371": {
+  "organicAcids_g": 0.5,
+  "source": "MEXT 2023 06371 (有機酸)"
+ },
+ "81006376": {
+  "organicAcids_g": 0,
+  "source": "MEXT 2023 06376 (有機酸)"
+ },
+ "81006403": {
+  "organicAcids_g": 0.1,
+  "source": "MEXT 2023 06403 (有機酸)"
+ },
+ "81006404": {
+  "organicAcids_g": 0.1,
+  "source": "MEXT 2023 06404 (有機酸)"
+ },
+ "81006407": {
+  "organicAcids_g": 0.2,
+  "source": "MEXT 2023 06407 (有機酸)"
+ },
+ "81006408": {
+  "organicAcids_g": 0.2,
+  "source": "MEXT 2023 06408 (有機酸)"
+ },
+ "81007015": {
+  "organicAcids_g": 0.1,
+  "source": "MEXT 2023 07015 (有機酸)"
+ },
+ "81007042": {
+  "organicAcids_g": 1.1,
+  "source": "MEXT 2023 07042 (有機酸)"
+ },
+ "81007062": {
+  "organicAcids_g": 1.1,
+  "source": "MEXT 2023 07062 (有機酸)"
+ },
+ "81007064": {
+  "organicAcids_g": 1.274,
+  "source": "Ciqual 2025 2015 (const 65000)"
+ },
+ "81007108": {
+  "organicAcids_g": 2.5,
+  "source": "MEXT 2023 07108 (有機酸)"
+ },
+ "81007117": {
+  "organicAcids_g": 1.179,
+  "source": "MEXT 2023 07117 (有機酸)"
+ },
+ "81007131": {
+  "organicAcids_g": 0.907,
+  "source": "Ciqual 2025 13010 (const 65000)"
+ },
+ "81007136": {
+  "organicAcids_g": 0.4,
+  "source": "MEXT 2023 07136 (有機酸)"
+ },
+ "81007155": {
+  "organicAcids_g": 3.2,
+  "source": "MEXT 2023 07155 (有機酸)"
+ },
+ "81007164": {
+  "organicAcids_g": 1.1,
+  "source": "MEXT 2023 07164 (有機酸)"
+ },
+ "81007181": {
+  "organicAcids_g": 0.3,
+  "source": "MEXT 2023 07181 (有機酸)"
+ },
+ "81007182": {
+  "organicAcids_g": 3.5,
+  "source": "MEXT 2023 07182 (有機酸)"
+ },
+ "81007184": {
+  "organicAcids_g": 0.4,
+  "source": "MEXT 2023 07184 (有機酸)"
+ },
+ "81007186": {
+  "organicAcids_g": 2.8,
+  "source": "MEXT 2023 07186 (有機酸)"
+ },
+ "81007187": {
+  "organicAcids_g": 0.6,
+  "source": "MEXT 2023 07187 (有機酸)"
+ },
+ "81008016": {
+  "organicAcids_g": 0.3,
+  "source": "MEXT 2023 08016 (有機酸)"
+ },
+ "81008039": {
+  "organicAcids_g": 0.2,
+  "source": "MEXT 2023 08039 (有機酸)"
+ },
+ "81008042": {
+  "organicAcids_g": 0.2,
+  "source": "MEXT 2023 08042 (有機酸)"
+ },
+ "81009017": {
+  "organicAcids_g": 0.1,
+  "source": "MEXT 2023 09017 (有機酸)"
+ },
+ "81009023": {
+  "organicAcids_g": 1,
+  "source": "MEXT 2023 09023 (有機酸)"
+ },
+ "81009045": {
+  "organicAcids_g": 0,
+  "source": "MEXT 2023 09045 (有機酸)"
+ },
+ "81009056": {
+  "organicAcids_g": 0,
+  "source": "MEXT 2023 09056 (有機酸)"
+ },
+ "81010386": {
+  "organicAcids_g": 0.1,
+  "source": "MEXT 2023 10386 (有機酸)"
+ },
+ "81012017": {
+  "organicAcids_g": 0,
+  "source": "MEXT 2023 12017 (有機酸)"
+ },
+ "81013014": {
+  "organicAcids_g": 0.1,
+  "source": "MEXT 2023 13014 (有機酸)"
+ },
+ "81013025": {
+  "organicAcids_g": 0.9512,
+  "source": "MEXT 2023 13025 (有機酸)"
+ },
+ "81013054": {
+  "organicAcids_g": 1.1,
+  "source": "MEXT 2023 13054 (有機酸)"
+ },
+ "81016006": {
+  "organicAcids_g": 0.1,
+  "source": "MEXT 2023 16006 (有機酸)"
+ },
+ "81016007": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 5000 (const 65000)"
+ },
+ "81016012": {
+  "organicAcids_g": 0.6,
+  "source": "MEXT 2023 16012 (有機酸)"
+ },
+ "81016016": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 1005 (const 65000)"
+ },
+ "81016020": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 1004 (const 65000)"
+ },
+ "81016029": {
+  "organicAcids_g": 0.4,
+  "source": "MEXT 2023 16029 (有機酸)"
+ },
+ "81017001": {
+  "organicAcids_g": 1.5,
+  "source": "MEXT 2023 17001 (有機酸)"
+ },
+ "81017002": {
+  "organicAcids_g": 1.3,
+  "source": "MEXT 2023 17002 (有機酸)"
+ },
+ "81017003": {
+  "organicAcids_g": 1.3,
+  "source": "MEXT 2023 17003 (有機酸)"
+ },
+ "81017007": {
+  "organicAcids_g": 0.9,
+  "source": "MEXT 2023 17007 (有機酸)"
+ },
+ "81017008": {
+  "organicAcids_g": 0.5,
+  "source": "MEXT 2023 17008 (有機酸)"
+ },
+ "81017010": {
+  "organicAcids_g": 1.1,
+  "source": "MEXT 2023 17010 (有機酸)"
+ },
+ "81017011": {
+  "organicAcids_g": 1,
+  "source": "MEXT 2023 17011 (有機酸)"
+ },
+ "81017016": {
+  "organicAcids_g": 4.4,
+  "source": "MEXT 2023 17016 (有機酸)"
+ },
+ "81017017": {
+  "organicAcids_g": 4.8,
+  "source": "MEXT 2023 17017 (有機酸)"
+ },
+ "81017018": {
+  "organicAcids_g": 4.7,
+  "source": "MEXT 2023 17018 (有機酸)"
+ },
+ "81017037": {
+  "organicAcids_g": 0.2261,
+  "source": "Fineli R20 30728 (OA)"
+ },
+ "81017042": {
+  "organicAcids_g": 0.5,
+  "source": "MEXT 2023 17042 (有機酸)"
+ },
+ "81017043": {
+  "organicAcids_g": 0.5,
+  "source": "MEXT 2023 17043 (有機酸)"
+ },
+ "81017051": {
+  "organicAcids_g": 0.4,
+  "source": "MEXT 2023 17051 (有機酸)"
+ },
+ "81017054": {
+  "organicAcids_g": 0.1,
+  "source": "MEXT 2023 17054 (有機酸)"
+ },
+ "81017069": {
+  "organicAcids_g": 0.2,
+  "source": "MEXT 2023 17069 (有機酸)"
+ },
+ "81017085": {
+  "organicAcids_g": 0.8,
+  "source": "MEXT 2023 17085 (有機酸)"
+ },
+ "81017086": {
+  "organicAcids_g": 0.7,
+  "source": "MEXT 2023 17086 (有機酸)"
+ },
+ "81017087": {
+  "organicAcids_g": 0.4,
+  "source": "MEXT 2023 17087 (有機酸)"
+ },
+ "81017088": {
+  "organicAcids_g": 0.1,
+  "source": "MEXT 2023 17088 (有機酸)"
+ },
+ "81017090": {
+  "organicAcids_g": 4,
+  "source": "MEXT 2023 17090 (有機酸)"
+ },
+ "81017094": {
+  "organicAcids_g": 3.1,
+  "source": "MEXT 2023 17094 (有機酸)"
+ },
+ "81017096": {
+  "organicAcids_g": 1.6,
+  "source": "MEXT 2023 17096 (有機酸)"
+ },
+ "81017097": {
+  "organicAcids_g": 1.9,
+  "source": "MEXT 2023 17097 (有機酸)"
+ },
+ "81017098": {
+  "organicAcids_g": 1.1,
+  "source": "MEXT 2023 17098 (有機酸)"
+ },
+ "81017099": {
+  "organicAcids_g": 3,
+  "source": "MEXT 2023 17099 (有機酸)"
+ },
+ "81017100": {
+  "organicAcids_g": 2.8,
+  "source": "MEXT 2023 17100 (有機酸)"
+ },
+ "81017104": {
+  "organicAcids_g": 2,
+  "source": "MEXT 2023 17104 (有機酸)"
+ },
+ "81017108": {
+  "organicAcids_g": 1.1,
+  "source": "MEXT 2023 17108 (有機酸)"
+ },
+ "81017111": {
+  "organicAcids_g": 1.4,
+  "source": "MEXT 2023 17111 (有機酸)"
+ },
+ "81017112": {
+  "organicAcids_g": 0.3,
+  "source": "MEXT 2023 17112 (有機酸)"
+ },
+ "81017113": {
+  "organicAcids_g": 0.5,
+  "source": "MEXT 2023 17113 (有機酸)"
+ },
+ "81017114": {
+  "organicAcids_g": 0.1,
+  "source": "MEXT 2023 17114 (有機酸)"
+ },
+ "81017118": {
+  "organicAcids_g": 0.7,
+  "source": "MEXT 2023 17118 (有機酸)"
+ },
+ "81017119": {
+  "organicAcids_g": 0.2,
+  "source": "MEXT 2023 17119 (有機酸)"
+ },
+ "81017120": {
+  "organicAcids_g": 0.1,
+  "source": "MEXT 2023 17120 (有機酸)"
+ },
+ "81017121": {
+  "organicAcids_g": 1,
+  "source": "MEXT 2023 17121 (有機酸)"
+ },
+ "81017122": {
+  "organicAcids_g": 0,
+  "source": "MEXT 2023 17122 (有機酸)"
+ },
+ "81017123": {
+  "organicAcids_g": 1.1,
+  "source": "MEXT 2023 17123 (有機酸)"
+ },
+ "81017133": {
+  "organicAcids_g": 0.9,
+  "source": "MEXT 2023 17133 (有機酸)"
+ },
+ "81017134": {
+  "organicAcids_g": 0.4,
+  "source": "MEXT 2023 17134 (有機酸)"
+ },
+ "81017135": {
+  "organicAcids_g": 0.4,
+  "source": "MEXT 2023 17135 (有機酸)"
+ },
+ "81017136": {
+  "organicAcids_g": 1.1,
+  "source": "MEXT 2023 17136 (有機酸)"
+ },
+ "81017137": {
+  "organicAcids_g": 1.8,
+  "source": "MEXT 2023 17137 (有機酸)"
+ },
+ "81017139": {
+  "organicAcids_g": 0.8,
+  "source": "MEXT 2023 17139 (有機酸)"
+ },
+ "81017144": {
+  "organicAcids_g": 2,
+  "source": "MEXT 2023 17144 (有機酸)"
+ },
+ "81017145": {
+  "organicAcids_g": 0.4,
+  "source": "MEXT 2023 17145 (有機酸)"
+ },
+ "81017146": {
+  "organicAcids_g": 16.7,
+  "source": "MEXT 2023 17146 (有機酸)"
+ },
+ "82001014": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 1014 (const 65000)"
+ },
+ "82001023": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 1023 (const 65000)"
+ },
+ "82001028": {
+  "organicAcids_g": 0.43,
+  "source": "Ciqual 2025 1028 (const 65000)"
+ },
+ "82001029": {
+  "organicAcids_g": 0.24,
+  "source": "Ciqual 2025 1029 (const 65000)"
+ },
+ "82002000": {
+  "organicAcids_g": 0.6,
+  "source": "Ciqual 2025 2000 (const 65000)"
+ },
+ "82002012": {
+  "organicAcids_g": 1,
+  "source": "Ciqual 2025 2012 (const 65000)"
+ },
+ "82002014": {
+  "organicAcids_g": 0.6,
+  "source": "Ciqual 2025 2014 (const 65000)"
+ },
+ "82002035": {
+  "organicAcids_g": 0.55,
+  "source": "Ciqual 2025 2035 (const 65000)"
+ },
+ "82005001": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 5001 (const 65000)"
+ },
+ "82005007": {
+  "organicAcids_g": 0.29,
+  "source": "Ciqual 2025 5007 (const 65000)"
+ },
+ "82005009": {
+  "organicAcids_g": 0.042,
+  "source": "Ciqual 2025 5009 (const 65000)"
+ },
+ "82005021": {
+  "organicAcids_g": 0.63,
+  "source": "Ciqual 2025 5021 (const 65000)"
+ },
+ "82005022": {
+  "organicAcids_g": 0.48,
+  "source": "Ciqual 2025 5022 (const 65000)"
+ },
+ "82005210": {
+  "organicAcids_g": 0.049,
+  "source": "Ciqual 2025 5210 (const 65000)"
+ },
+ "82005217": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 5217 (const 65000)"
+ },
+ "82005219": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 5219 (const 65000)"
+ },
+ "82007001": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 7001 (const 65000)"
+ },
+ "82007262": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 7262 (const 65000)"
+ },
+ "82007263": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 7263 (const 65000)"
+ },
+ "82007340": {
+  "organicAcids_g": 0.035,
+  "source": "Ciqual 2025 7340 (const 65000)"
+ },
+ "82007525": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 7525 (const 65000)"
+ },
+ "82007615": {
+  "organicAcids_g": 0.13,
+  "source": "Ciqual 2025 7615 (const 65000)"
+ },
+ "82009080": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9080 (const 65000)"
+ },
+ "82009121": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9121 (const 65000)"
+ },
+ "82009231": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9231 (const 65000)"
+ },
+ "82009232": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9232 (const 65000)"
+ },
+ "82009410": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9410 (const 65000)"
+ },
+ "82009415": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9415 (const 65000)"
+ },
+ "82009435": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9435 (const 65000)"
+ },
+ "82009436": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9436 (const 65000)"
+ },
+ "82009437": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9437 (const 65000)"
+ },
+ "82009440": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9440 (const 65000)"
+ },
+ "82009445": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9445 (const 65000)"
+ },
+ "82009533": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9533 (const 65000)"
+ },
+ "82009570": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9570 (const 65000)"
+ },
+ "82009612": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9612 (const 65000)"
+ },
+ "82009614": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9614 (const 65000)"
+ },
+ "82009863": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9863 (const 65000)"
+ },
+ "82009874": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9874 (const 65000)"
+ },
+ "82009902": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9902 (const 65000)"
+ },
+ "82011001": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11001 (const 65000)"
+ },
+ "82011004": {
+  "organicAcids_g": 2.12,
+  "source": "Ciqual 2025 11004 (const 65000)"
+ },
+ "82011007": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11007 (const 65000)"
+ },
+ "82011009": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11009 (const 65000)"
+ },
+ "82011013": {
+  "organicAcids_g": 1.82,
+  "source": "Ciqual 2025 11013 (const 65000)"
+ },
+ "82011015": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11015 (const 65000)"
+ },
+ "82011017": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11017 (const 65000)"
+ },
+ "82011041": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11041 (const 65000)"
+ },
+ "82011044": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11044 (const 65000)"
+ },
+ "82011058": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11058 (const 65000)"
+ },
+ "82011060": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11060 (const 65000)"
+ },
+ "82011069": {
+  "organicAcids_g": 0.34,
+  "source": "Ciqual 2025 11069 (const 65000)"
+ },
+ "82011073": {
+  "organicAcids_g": 1.5,
+  "source": "Ciqual 2025 11073 (const 65000)"
+ },
+ "82011077": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11077 (const 65000)"
+ },
+ "82011079": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11079 (const 65000)"
+ },
+ "82011082": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11082 (const 65000)"
+ },
+ "82011083": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11083 (const 65000)"
+ },
+ "82011132": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11132 (const 65000)"
+ },
+ "82011159": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11159 (const 65000)"
+ },
+ "82011169": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11169 (const 65000)"
+ },
+ "82011171": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11171 (const 65000)"
+ },
+ "82011172": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11172 (const 65000)"
+ },
+ "82011174": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11174 (const 65000)"
+ },
+ "82011179": {
+  "organicAcids_g": 1.39,
+  "source": "Ciqual 2025 11179 (const 65000)"
+ },
+ "82011194": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11194 (const 65000)"
+ },
+ "82011196": {
+  "organicAcids_g": 1.5,
+  "source": "Ciqual 2025 11196 (const 65000)"
+ },
+ "82011205": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11205 (const 65000)"
+ },
+ "82011214": {
+  "organicAcids_g": 0.13,
+  "source": "Ciqual 2025 11214 (const 65000)"
+ },
+ "82011215": {
+  "organicAcids_g": 0.76,
+  "source": "Ciqual 2025 11215 (const 65000)"
+ },
+ "82011220": {
+  "organicAcids_g": 6.6,
+  "source": "Ciqual 2025 11220 (const 65000)"
+ },
+ "82011247": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11247 (const 65000)"
+ },
+ "82011303": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11303 (const 65000)"
+ },
+ "82011304": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11304 (const 65000)"
+ },
+ "82012123": {
+  "organicAcids_g": 1.6,
+  "source": "Ciqual 2025 12123 (const 65000)"
+ },
+ "82013000": {
+  "organicAcids_g": 0.47,
+  "source": "Ciqual 2025 13000 (const 65000)"
+ },
+ "82013001": {
+  "organicAcids_g": 1.98,
+  "source": "Ciqual 2025 13001 (const 65000)"
+ },
+ "82013004": {
+  "organicAcids_g": 1.02,
+  "source": "Ciqual 2025 13004 (const 65000)"
+ },
+ "82013009": {
+  "organicAcids_g": 6.01,
+  "source": "Ciqual 2025 13009 (const 65000)"
+ },
+ "82013011": {
+  "organicAcids_g": 1.26,
+  "source": "Ciqual 2025 13011 (const 65000)"
+ },
+ "82013023": {
+  "organicAcids_g": 2.06,
+  "source": "Ciqual 2025 13023 (const 65000)"
+ },
+ "82013024": {
+  "organicAcids_g": 0.72,
+  "source": "Ciqual 2025 13024 (const 65000)"
+ },
+ "82013025": {
+  "organicAcids_g": 3.13,
+  "source": "Ciqual 2025 13025 (const 65000)"
+ },
+ "82013026": {
+  "organicAcids_g": 0.23,
+  "source": "Ciqual 2025 13026 (const 65000)"
+ },
+ "82013027": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 13027 (const 65000)"
+ },
+ "82013033": {
+  "organicAcids_g": 0.2887,
+  "source": "Ciqual 2025 13033 (const 65000)"
+ },
+ "82013034": {
+  "organicAcids_g": 1.05,
+  "source": "Ciqual 2025 13034 (const 65000)"
+ },
+ "82013036": {
+  "organicAcids_g": 0.016,
+  "source": "Ciqual 2025 13036 (const 65000)"
+ },
+ "82013040": {
+  "organicAcids_g": 1.48,
+  "source": "Ciqual 2025 13040 (const 65000)"
+ },
+ "82013041": {
+  "organicAcids_g": 0.0058,
+  "source": "Ciqual 2025 13041 (const 65000)"
+ },
+ "82013042": {
+  "organicAcids_g": 0.9,
+  "source": "Ciqual 2025 13042 (const 65000)"
+ },
+ "82013044": {
+  "organicAcids_g": 0.076,
+  "source": "Ciqual 2025 13044 (const 65000)"
+ },
+ "82013067": {
+  "organicAcids_g": 4.55,
+  "source": "Ciqual 2025 13067 (const 65000)"
+ },
+ "82013086": {
+  "organicAcids_g": 0.051,
+  "source": "Ciqual 2025 13086 (const 65000)"
+ },
+ "82013101": {
+  "organicAcids_g": 0.11,
+  "source": "Ciqual 2025 13101 (const 65000)"
+ },
+ "82013121": {
+  "organicAcids_g": 0.037,
+  "source": "Ciqual 2025 13121 (const 65000)"
+ },
+ "82013131": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 13131 (const 65000)"
+ },
+ "82013148": {
+  "organicAcids_g": 0.16,
+  "source": "Ciqual 2025 13148 (const 65000)"
+ },
+ "82013149": {
+  "organicAcids_g": 0.17,
+  "source": "Ciqual 2025 13149 (const 65000)"
+ },
+ "82013188": {
+  "organicAcids_g": 0.33,
+  "source": "Ciqual 2025 13188 (const 65000)"
+ },
+ "82013189": {
+  "organicAcids_g": 0.6,
+  "source": "Ciqual 2025 13189 (const 65000)"
+ },
+ "82013190": {
+  "organicAcids_g": 0.078,
+  "source": "Ciqual 2025 13190 (const 65000)"
+ },
+ "82013191": {
+  "organicAcids_g": 0.093,
+  "source": "Ciqual 2025 13191 (const 65000)"
+ },
+ "82013192": {
+  "organicAcids_g": 0.031,
+  "source": "Ciqual 2025 13192 (const 65000)"
+ },
+ "82013193": {
+  "organicAcids_g": 0.36,
+  "source": "Ciqual 2025 13193 (const 65000)"
+ },
+ "82013195": {
+  "organicAcids_g": 0.18,
+  "source": "Ciqual 2025 13195 (const 65000)"
+ },
+ "82013200": {
+  "organicAcids_g": 0.17,
+  "source": "Ciqual 2025 13200 (const 65000)"
+ },
+ "82013201": {
+  "organicAcids_g": 0.54,
+  "source": "Ciqual 2025 13201 (const 65000)"
+ },
+ "82013202": {
+  "organicAcids_g": 0.17,
+  "source": "Ciqual 2025 13202 (const 65000)"
+ },
+ "82013621": {
+  "organicAcids_g": 0.015,
+  "source": "Ciqual 2025 13621 (const 65000)"
+ },
+ "82013623": {
+  "organicAcids_g": 1.43,
+  "source": "Ciqual 2025 13623 (const 65000)"
+ },
+ "82013717": {
+  "organicAcids_g": 0.51,
+  "source": "Ciqual 2025 13717 (const 65000)"
+ },
+ "82013998": {
+  "organicAcids_g": 1.12,
+  "source": "Ciqual 2025 13998 (const 65000)"
+ },
+ "82015015": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 15015 (const 65000)"
+ },
+ "82015021": {
+  "organicAcids_g": 0.56,
+  "source": "Ciqual 2025 15021 (const 65000)"
+ },
+ "82015039": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 15039 (const 65000)"
+ },
+ "82015044": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 15044 (const 65000)"
+ },
+ "82015054": {
+  "organicAcids_g": 0.5,
+  "source": "Ciqual 2025 15054 (const 65000)"
+ },
+ "82016050": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 16050 (const 65000)"
+ },
+ "82016060": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 16060 (const 65000)"
+ },
+ "82016128": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 16128 (const 65000)"
+ },
+ "82016400": {
+  "organicAcids_g": 0.095,
+  "source": "Ciqual 2025 16400 (const 65000)"
+ },
+ "82016401": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 16401 (const 65000)"
+ },
+ "82016410": {
+  "organicAcids_g": 0.039,
+  "source": "Ciqual 2025 16410 (const 65000)"
+ },
+ "82016415": {
+  "organicAcids_g": 0.1,
+  "source": "Ciqual 2025 16415 (const 65000)"
+ },
+ "82017701": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 17701 (const 65000)"
+ },
+ "82017900": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 17900 (const 65000)"
+ },
+ "82018004": {
+  "organicAcids_g": 0.078,
+  "source": "Ciqual 2025 18004 (const 65000)"
+ },
+ "82018025": {
+  "organicAcids_g": 0.27,
+  "source": "Ciqual 2025 18025 (const 65000)"
+ },
+ "82018066": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 18066 (const 65000)"
+ },
+ "82018071": {
+  "organicAcids_g": 0.033,
+  "source": "Ciqual 2025 18071 (const 65000)"
+ },
+ "82018100": {
+  "organicAcids_g": 2.4,
+  "source": "Ciqual 2025 18100 (const 65000)"
+ },
+ "82018906": {
+  "organicAcids_g": 0.036,
+  "source": "Ciqual 2025 18906 (const 65000)"
+ },
+ "82019410": {
+  "organicAcids_g": 0.5,
+  "source": "Ciqual 2025 19410 (const 65000)"
+ },
+ "82019415": {
+  "organicAcids_g": 0.037,
+  "source": "Ciqual 2025 19415 (const 65000)"
+ },
+ "82019417": {
+  "organicAcids_g": 0.11,
+  "source": "Ciqual 2025 19417 (const 65000)"
+ },
+ "82019430": {
+  "organicAcids_g": 0.0086,
+  "source": "Ciqual 2025 19430 (const 65000)"
+ },
+ "82019431": {
+  "organicAcids_g": 0.62,
+  "source": "Ciqual 2025 19431 (const 65000)"
+ },
+ "82019433": {
+  "organicAcids_g": 0.21,
+  "source": "Ciqual 2025 19433 (const 65000)"
+ },
+ "82019546": {
+  "organicAcids_g": 0.97,
+  "source": "Ciqual 2025 19546 (const 65000)"
+ },
+ "82019554": {
+  "organicAcids_g": 1.17,
+  "source": "Ciqual 2025 19554 (const 65000)"
+ },
+ "82019556": {
+  "organicAcids_g": 0.98,
+  "source": "Ciqual 2025 19556 (const 65000)"
+ },
+ "82019591": {
+  "organicAcids_g": 0.37,
+  "source": "Ciqual 2025 19591 (const 65000)"
+ },
+ "82019593": {
+  "organicAcids_g": 0.99,
+  "source": "Ciqual 2025 19593 (const 65000)"
+ },
+ "82019594": {
+  "organicAcids_g": 1.06,
+  "source": "Ciqual 2025 19594 (const 65000)"
+ },
+ "82019598": {
+  "organicAcids_g": 0.84,
+  "source": "Ciqual 2025 19598 (const 65000)"
+ },
+ "82019684": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 19684 (const 65000)"
+ },
+ "82019693": {
+  "organicAcids_g": 0.45,
+  "source": "Ciqual 2025 19693 (const 65000)"
+ },
+ "82020004": {
+  "organicAcids_g": 0.13,
+  "source": "Ciqual 2025 20004 (const 65000)"
+ },
+ "82020029": {
+  "organicAcids_g": 0.24,
+  "source": "Ciqual 2025 20029 (const 65000)"
+ },
+ "82020048": {
+  "organicAcids_g": 0.46,
+  "source": "Ciqual 2025 20048 (const 65000)"
+ },
+ "82020062": {
+  "organicAcids_g": 0.15,
+  "source": "Ciqual 2025 20062 (const 65000)"
+ },
+ "82020089": {
+  "organicAcids_g": 0.0042,
+  "source": "Ciqual 2025 20089 (const 65000)"
+ },
+ "82020123": {
+  "organicAcids_g": 0.05,
+  "source": "Ciqual 2025 20123 (const 65000)"
+ },
+ "82020155": {
+  "organicAcids_g": 0.44,
+  "source": "Ciqual 2025 20155 (const 65000)"
+ },
+ "82020156": {
+  "organicAcids_g": 0.43,
+  "source": "Ciqual 2025 20156 (const 65000)"
+ },
+ "82020170": {
+  "organicAcids_g": 1,
+  "source": "Ciqual 2025 20170 (const 65000)"
+ },
+ "82020261": {
+  "organicAcids_g": 0.053,
+  "source": "Ciqual 2025 20261 (const 65000)"
+ },
+ "82020288": {
+  "organicAcids_g": 0.05,
+  "source": "Ciqual 2025 20288 (const 65000)"
+ },
+ "82020295": {
+  "organicAcids_g": 0.069,
+  "source": "Ciqual 2025 20295 (const 65000)"
+ },
+ "82020345": {
+  "organicAcids_g": 0.48,
+  "source": "Ciqual 2025 20345 (const 65000)"
+ },
+ "82020508": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 20508 (const 65000)"
+ },
+ "82020532": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 20532 (const 65000)"
+ },
+ "82020537": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 20537 (const 65000)"
+ },
+ "82020539": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 20539 (const 65000)"
+ },
+ "82020541": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 20541 (const 65000)"
+ },
+ "82020584": {
+  "organicAcids_g": 0.6,
+  "source": "Ciqual 2025 20584 (const 65000)"
+ },
+ "82020586": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 20586 (const 65000)"
+ },
+ "82020591": {
+  "organicAcids_g": 0.89,
+  "source": "Ciqual 2025 20591 (const 65000)"
+ },
+ "82020906": {
+  "organicAcids_g": 0.28,
+  "source": "Ciqual 2025 20906 (const 65000)"
+ },
+ "82020919": {
+  "organicAcids_g": 0.36,
+  "source": "Ciqual 2025 20919 (const 65000)"
+ },
+ "82020924": {
+  "organicAcids_g": 0.45,
+  "source": "Ciqual 2025 20924 (const 65000)"
+ },
+ "82020927": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 20927 (const 65000)"
+ },
+ "82023420": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 23420 (const 65000)"
+ },
+ "82023424": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 23424 (const 65000)"
+ },
+ "82023425": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 23425 (const 65000)"
+ },
+ "82024009": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 24009 (const 65000)"
+ },
+ "82024018": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 24018 (const 65000)"
+ },
+ "82025598": {
+  "organicAcids_g": 0.1836,
+  "source": "Ciqual 2025 25598 (const 65000)"
+ },
+ "82025930": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 25930 (const 65000)"
+ },
+ "82025947": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 25947 (const 65000)"
+ },
+ "82025948": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 25948 (const 65000)"
+ },
+ "82026055": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 26055 (const 65000)"
+ },
+ "82026065": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 26065 (const 65000)"
+ },
+ "82026068": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 26068 (const 65000)"
+ },
+ "82026088": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 26088 (const 65000)"
+ },
+ "82026101": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 26101 (const 65000)"
+ },
+ "82026264": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 26264 (const 65000)"
+ },
+ "82026265": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 26265 (const 65000)"
+ },
+ "82027029": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 27029 (const 65000)"
+ },
+ "82030181": {
+  "organicAcids_g": 0.66,
+  "source": "Ciqual 2025 30181 (const 65000)"
+ },
+ "82031044": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 31044 (const 65000)"
+ },
+ "82032012": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 32012 (const 65000)"
+ },
+ "82032014": {
+  "organicAcids_g": 0.02,
+  "source": "Ciqual 2025 32014 (const 65000)"
+ },
+ "82032028": {
+  "organicAcids_g": 0.85,
+  "source": "Ciqual 2025 32028 (const 65000)"
+ },
+ "82032029": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 32029 (const 65000)"
+ },
+ "82032040": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 32040 (const 65000)"
+ },
+ "82032043": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 32043 (const 65000)"
+ },
+ "82032107": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 32107 (const 65000)"
+ },
+ "82032130": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 32130 (const 65000)"
+ },
+ "82039220": {
+  "organicAcids_g": 0.43,
+  "source": "Ciqual 2025 39220 (const 65000)"
+ },
+ "82051500": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 51500 (const 65000)"
+ },
+ "82051510": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 51510 (const 65000)"
+ },
+ "83110904": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9690 (const 65000)"
+ },
+ "83120555": {
+  "organicAcids_g": 0.87,
+  "source": "Ciqual 2025 19860 (const 65000)"
+ },
+ "83130510": {
+  "organicAcids_g": 0.6901,
+  "source": "Ciqual 2025 20069 (const 65000)"
+ },
+ "83130837": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11029 (const 65000)"
+ },
+ "83140285": {
+  "organicAcids_g": 1.976,
+  "source": "MEXT 2023 07106 (有機酸)"
+ },
+ "83140371": {
+  "organicAcids_g": 1.505,
+  "source": "median of Fineli R20 11050 (OA); Fineli R20 28939 (OA); Ciqual 2025 13021 (const 65000)"
+ },
+ "83140816": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 15006 (const 65000)"
+ },
+ "83170034": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 17170 (const 65000)"
+ },
+ "83170043": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 17400 (const 65000)"
+ },
+ "83170044": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 17420 (const 65000)"
+ },
+ "83170722": {
+  "organicAcids_g": 0.3696,
+  "source": "Ciqual 2025 11051 (const 65000)"
+ },
+ "84000089": {
+  "organicAcids_g": 2.394,
+  "source": "median of Fineli R20 401 (OA); Ciqual 2025 13111 (const 65000)"
+ },
+ "84000448": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 20524 (const 65000)"
+ },
+ "84000458": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 391 (OA)"
+ },
+ "84001971": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 576 (OA)"
+ },
+ "84002239": {
+  "organicAcids_g": 0.2417,
+  "source": "median of Ciqual 2025 20085 (const 65000); Fineli R20 387 (OA)"
+ },
+ "84002247": {
+  "organicAcids_g": 0.1584,
+  "source": "median of Fineli R20 386 (OA); Ciqual 2025 20087 (const 65000)"
+ },
+ "84002408": {
+  "organicAcids_g": 0.3137,
+  "source": "MEXT 2023 13034 (有機酸)"
+ },
+ "84002884": {
+  "organicAcids_g": 0.02246,
+  "source": "Ciqual 2025 20026 (const 65000)"
+ },
+ "84002980": {
+  "organicAcids_g": 0.7018,
+  "source": "MEXT 2023 16048 (有機酸)"
+ },
+ "84004004": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9480 (const 65000)"
+ },
+ "84004244": {
+  "organicAcids_g": 3.129,
+  "source": "Ciqual 2025 13183 (const 65000)"
+ },
+ "84005181": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 20585 (const 65000)"
+ },
+ "84005250": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 20534 (const 65000)"
+ },
+ "84005700": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11027 (const 65000)"
+ },
+ "84006099": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 15027 (const 65000)"
+ },
+ "84006136": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9310 (const 65000)"
+ },
+ "84006143": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 32140 (const 65000)"
+ },
+ "84006159": {
+  "organicAcids_g": 0,
+  "source": "median of Fineli R20 535 (OA); Ciqual 2025 17130 (const 65000)"
+ },
+ "84006170": {
+  "organicAcids_g": 0,
+  "source": "median of Ciqual 2025 17190 (const 65000); Fineli R20 543 (OA)"
+ },
+ "84006177": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 536 (OA)"
+ },
+ "84006185": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 17390 (const 65000)"
+ },
+ "84006188": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 542 (OA)"
+ },
+ "84006189": {
+  "organicAcids_g": 0,
+  "source": "median of Ciqual 2025 17440 (const 65000); Fineli R20 540 (OA)"
+ },
+ "84006328": {
+  "organicAcids_g": 0.4032,
+  "source": "median of Fineli R20 309 (OA); Ciqual 2025 20181 (const 65000)"
+ },
+ "84006543": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 20515 (const 65000)"
+ },
+ "84006708": {
+  "organicAcids_g": 0.4771,
+  "source": "Ciqual 2025 13716 (const 65000)"
+ },
+ "84007308": {
+  "organicAcids_g": 0.2966,
+  "source": "median of Fineli R20 204 (OA); Ciqual 2025 4023 (const 65000)"
+ },
+ "84007648": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 28910 (OA)"
+ },
+ "84008209": {
+  "organicAcids_g": 0.4017,
+  "source": "median of MEXT 2023 05046 (有機酸); Ciqual 2025 15047 (const 65000)"
+ },
+ "84008212": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 31211 (OA)"
+ },
+ "84008215": {
+  "organicAcids_g": 0,
+  "source": "median of Ciqual 2025 15011 (const 65000); Fineli R20 11212 (OA)"
+ },
+ "84008267": {
+  "organicAcids_g": 0.05551,
+  "source": "Fineli R20 360 (OA)"
+ },
+ "84008952": {
+  "organicAcids_g": 0.7799,
+  "source": "median of MEXT 2023 07012 (有機酸); Fineli R20 447 (OA); Ciqual 2025 13014 (const 65000)"
+ },
+ "84009193": {
+  "organicAcids_g": 0.4315,
+  "source": "median of Fineli R20 352 (OA); Ciqual 2025 20276 (const 65000)"
+ },
+ "84009571": {
+  "organicAcids_g": 0.6239,
+  "source": "median of Fineli R20 924 (OA); Ciqual 2025 5214 (const 65000); MEXT 2023 16011 (有機酸)"
+ },
+ "84009581": {
+  "organicAcids_g": 0.6263,
+  "source": "MEXT 2023 16010 (有機酸)"
+ },
+ "84009812": {
+  "organicAcids_g": 0.002683,
+  "source": "Ciqual 2025 18907 (const 65000)"
+ },
+ "84010259": {
+  "organicAcids_g": 0.4074,
+  "source": "median of Ciqual 2025 20168 (const 65000); Fineli R20 388 (OA)"
+ },
+ "84010943": {
+  "organicAcids_g": 0.3824,
+  "source": "MEXT 2023 02048 (有機酸)"
+ },
+ "86000011": {
+  "organicAcids_g": 2.671,
+  "source": "Ciqual 2025 13007 (const 65000)"
+ },
+ "86000021": {
+  "organicAcids_g": 5.033,
+  "source": "Fineli R20 11048 (OA)"
+ },
+ "86000040": {
+  "organicAcids_g": 5.733,
+  "source": "Ciqual 2025 13019 (const 65000)"
+ },
+ "86000056": {
+  "organicAcids_g": 0.1806,
+  "source": "Fineli R20 389 (OA)"
+ },
+ "86000305": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9810 (const 65000)"
+ },
+ "86000581": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 26174 (const 65000)"
+ },
+ "86000587": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 26129 (const 65000)"
+ },
+ "86000654": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 10010 (const 65000)"
+ },
+ "86000711": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 26009 (const 65000)"
+ },
+ "86001007": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 79 (OA)"
+ },
+ "86001142": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 15032 (const 65000)"
+ },
+ "86001160": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11002 (const 65000)"
+ },
+ "86001174": {
+  "organicAcids_g": 0.09956,
+  "source": "Fineli R20 631 (OA)"
+ },
+ "86001198": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9540 (const 65000)"
+ },
+ "86001396": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 17630 (const 65000)"
+ },
+ "86001653": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 26064 (const 65000)"
+ },
+ "86001692": {
+  "organicAcids_g": 0.03061,
+  "source": "Ciqual 2025 18107 (const 65000)"
+ },
+ "86001730": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9321 (const 65000)"
+ },
+ "86001860": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 922 (OA)"
+ },
+ "86001964": {
+  "organicAcids_g": 0.789,
+  "source": "Ciqual 2025 11054 (const 65000)"
+ },
+ "87003702": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 7255 (const 65000)"
+ },
+ "88152656": {
+  "organicAcids_g": 0.2427,
+  "source": "Fineli R20 11047 (OA)"
+ },
+ "88242779": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 15024 (const 65000)"
+ },
+ "88349696": {
+  "organicAcids_g": 0.05824,
+  "source": "Fineli R20 355 (OA)"
+ },
+ "88352787": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 20901 (const 65000)"
+ },
+ "88387130": {
+  "organicAcids_g": 0.1596,
+  "source": "MEXT 2023 06354 (有機酸)"
+ },
+ "88470911": {
+  "organicAcids_g": 0.1769,
+  "source": "Ciqual 2025 20061 (const 65000)"
+ },
+ "88477978": {
+  "organicAcids_g": 1.054,
+  "source": "median of MEXT 2023 06267 (有機酸); MEXT 2023 06355 (有機酸); MEXT 2023 06356 (有機酸)"
+ },
+ "88493463": {
+  "organicAcids_g": 0.02282,
+  "source": "Ciqual 2025 13066 (const 65000)"
+ },
+ "88544408": {
+  "organicAcids_g": 0.1129,
+  "source": "median of Fineli R20 330 (OA); Ciqual 2025 20031 (const 65000)"
+ },
+ "88747894": {
+  "organicAcids_g": 1.638,
+  "source": "MEXT 2023 04077 (有機酸)"
+ },
+ "88829365": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 20529 (const 65000)"
+ },
+ "88911743": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11074 (const 65000)"
+ },
+ "88935404": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9109 (const 65000)"
+ },
+ "88953037": {
+  "organicAcids_g": 0.4737,
+  "source": "MEXT 2023 06402 (有機酸)"
+ },
+ "88969732": {
+  "organicAcids_g": 1.204,
+  "source": "MEXT 2023 04001 (有機酸)"
+ },
+ "89000001": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 1 (OA)"
+ },
+ "89000029": {
+  "organicAcids_g": 0.001,
+  "source": "Fineli R20 29 (OA)"
+ },
+ "89000068": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 68 (OA)"
+ },
+ "89000073": {
+  "organicAcids_g": 2.454,
+  "source": "Fineli R20 73 (OA)"
+ },
+ "89000075": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 75 (OA)"
+ },
+ "89000103": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 103 (OA)"
+ },
+ "89000117": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 117 (OA)"
+ },
+ "89000120": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 120 (OA)"
+ },
+ "89000121": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 121 (OA)"
+ },
+ "89000125": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 125 (OA)"
+ },
+ "89000126": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 126 (OA)"
+ },
+ "89000150": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9550 (const 65000)"
+ },
+ "89000158": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 158 (OA)"
+ },
+ "89000167": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 167 (OA)"
+ },
+ "89000172": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 172 (OA)"
+ },
+ "89000173": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 173 (OA)"
+ },
+ "89000175": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 175 (OA)"
+ },
+ "89000183": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 183 (OA)"
+ },
+ "89000185": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 185 (OA)"
+ },
+ "89000202": {
+  "organicAcids_g": 2.95,
+  "source": "Fineli R20 202 (OA)"
+ },
+ "89000206": {
+  "organicAcids_g": 2.714,
+  "source": "Fineli R20 206 (OA)"
+ },
+ "89000302": {
+  "organicAcids_g": 2.5,
+  "source": "Fineli R20 302 (OA)"
+ },
+ "89000305": {
+  "organicAcids_g": 0.2,
+  "source": "Fineli R20 305 (OA)"
+ },
+ "89000311": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 311 (OA)"
+ },
+ "89000312": {
+  "organicAcids_g": 0.251,
+  "source": "Fineli R20 312 (OA)"
+ },
+ "89000313": {
+  "organicAcids_g": 0.09,
+  "source": "Fineli R20 313 (OA)"
+ },
+ "89000340": {
+  "organicAcids_g": 0.251,
+  "source": "Fineli R20 340 (OA)"
+ },
+ "89000342": {
+  "organicAcids_g": 0.06,
+  "source": "Fineli R20 342 (OA)"
+ },
+ "89000344": {
+  "organicAcids_g": 0.399,
+  "source": "Fineli R20 344 (OA)"
+ },
+ "89000347": {
+  "organicAcids_g": 0.216,
+  "source": "Fineli R20 347 (OA)"
+ },
+ "89000356": {
+  "organicAcids_g": 0.289,
+  "source": "Fineli R20 356 (OA)"
+ },
+ "89000358": {
+  "organicAcids_g": 0.335,
+  "source": "Fineli R20 358 (OA)"
+ },
+ "89000363": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 363 (OA)"
+ },
+ "89000372": {
+  "organicAcids_g": 0.3498,
+  "source": "Fineli R20 372 (OA)"
+ },
+ "89000384": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 384 (OA)"
+ },
+ "89000385": {
+  "organicAcids_g": 0.2,
+  "source": "Fineli R20 385 (OA)"
+ },
+ "89000390": {
+  "organicAcids_g": 0.37,
+  "source": "Fineli R20 390 (OA)"
+ },
+ "89000412": {
+  "organicAcids_g": 3.404,
+  "source": "Fineli R20 412 (OA)"
+ },
+ "89000433": {
+  "organicAcids_g": 0.418,
+  "source": "Fineli R20 433 (OA)"
+ },
+ "89000434": {
+  "organicAcids_g": 0.64,
+  "source": "Fineli R20 434 (OA)"
+ },
+ "89000435": {
+  "organicAcids_g": 0.28,
+  "source": "Fineli R20 435 (OA)"
+ },
+ "89000436": {
+  "organicAcids_g": 0.562,
+  "source": "Fineli R20 436 (OA)"
+ },
+ "89000437": {
+  "organicAcids_g": 2.2,
+  "source": "Fineli R20 437 (OA)"
+ },
+ "89000438": {
+  "organicAcids_g": 0.6,
+  "source": "Fineli R20 438 (OA)"
+ },
+ "89000440": {
+  "organicAcids_g": 2.23,
+  "source": "Fineli R20 440 (OA)"
+ },
+ "89000442": {
+  "organicAcids_g": 1.406,
+  "source": "Fineli R20 442 (OA)"
+ },
+ "89000444": {
+  "organicAcids_g": 2.67,
+  "source": "Fineli R20 444 (OA)"
+ },
+ "89000445": {
+  "organicAcids_g": 2.331,
+  "source": "Fineli R20 445 (OA)"
+ },
+ "89000453": {
+  "organicAcids_g": 1.25,
+  "source": "Fineli R20 453 (OA)"
+ },
+ "89000454": {
+  "organicAcids_g": 2.001,
+  "source": "Fineli R20 454 (OA)"
+ },
+ "89000455": {
+  "organicAcids_g": 1.95,
+  "source": "Fineli R20 455 (OA)"
+ },
+ "89000457": {
+  "organicAcids_g": 3.148,
+  "source": "Fineli R20 457 (OA)"
+ },
+ "89000463": {
+  "organicAcids_g": 0.25,
+  "source": "Fineli R20 463 (OA)"
+ },
+ "89000469": {
+  "organicAcids_g": 0.622,
+  "source": "Fineli R20 469 (OA)"
+ },
+ "89000471": {
+  "organicAcids_g": 0.6,
+  "source": "Fineli R20 471 (OA)"
+ },
+ "89000472": {
+  "organicAcids_g": 0.42,
+  "source": "Fineli R20 472 (OA)"
+ },
+ "89000474": {
+  "organicAcids_g": 1.701,
+  "source": "Fineli R20 474 (OA)"
+ },
+ "89000531": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 531 (OA)"
+ },
+ "89000541": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 541 (OA)"
+ },
+ "89000552": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 552 (OA)"
+ },
+ "89000562": {
+  "organicAcids_g": 0.122,
+  "source": "Fineli R20 562 (OA)"
+ },
+ "89000578": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 578 (OA)"
+ },
+ "89000598": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 598 (OA)"
+ },
+ "89000617": {
+  "organicAcids_g": 1.7,
+  "source": "Fineli R20 617 (OA)"
+ },
+ "89000620": {
+  "organicAcids_g": 1.3,
+  "source": "Fineli R20 620 (OA)"
+ },
+ "89000628": {
+  "organicAcids_g": 3,
+  "source": "Fineli R20 628 (OA)"
+ },
+ "89000629": {
+  "organicAcids_g": 2.65,
+  "source": "Fineli R20 629 (OA)"
+ },
+ "89000630": {
+  "organicAcids_g": 0.3,
+  "source": "Fineli R20 630 (OA)"
+ },
+ "89000632": {
+  "organicAcids_g": 3.612,
+  "source": "Fineli R20 632 (OA)"
+ },
+ "89000633": {
+  "organicAcids_g": 0.2,
+  "source": "Fineli R20 633 (OA)"
+ },
+ "89000637": {
+  "organicAcids_g": 0.2,
+  "source": "Fineli R20 637 (OA)"
+ },
+ "89000680": {
+  "organicAcids_g": 0.2,
+  "source": "Fineli R20 680 (OA)"
+ },
+ "89000687": {
+  "organicAcids_g": 0.55,
+  "source": "Fineli R20 687 (OA)"
+ },
+ "89000699": {
+  "organicAcids_g": 0.064,
+  "source": "Fineli R20 699 (OA)"
+ },
+ "89000805": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 805 (OA)"
+ },
+ "89000851": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 851 (OA)"
+ },
+ "89000852": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 852 (OA)"
+ },
+ "89000858": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 858 (OA)"
+ },
+ "89000902": {
+  "organicAcids_g": 0.04,
+  "source": "Fineli R20 902 (OA)"
+ },
+ "89000903": {
+  "organicAcids_g": 0.04,
+  "source": "Fineli R20 903 (OA)"
+ },
+ "89000904": {
+  "organicAcids_g": 0.7,
+  "source": "Fineli R20 904 (OA)"
+ },
+ "89000911": {
+  "organicAcids_g": 0.53,
+  "source": "Fineli R20 911 (OA)"
+ },
+ "89000913": {
+  "organicAcids_g": 0.04,
+  "source": "Fineli R20 913 (OA)"
+ },
+ "89000915": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 915 (OA)"
+ },
+ "89000921": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 921 (OA)"
+ },
+ "89000929": {
+  "organicAcids_g": 6,
+  "source": "Fineli R20 929 (OA)"
+ },
+ "89000934": {
+  "organicAcids_g": 7,
+  "source": "Fineli R20 934 (OA)"
+ },
+ "89000936": {
+  "organicAcids_g": 0.357,
+  "source": "Fineli R20 936 (OA)"
+ },
+ "89000939": {
+  "organicAcids_g": 0.53,
+  "source": "Fineli R20 939 (OA)"
+ },
+ "89000940": {
+  "organicAcids_g": 0.04,
+  "source": "Fineli R20 940 (OA)"
+ },
+ "89000950": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 950 (OA)"
+ },
+ "89001101": {
+  "organicAcids_g": 0.189,
+  "source": "Fineli R20 1101 (OA)"
+ },
+ "89001247": {
+  "organicAcids_g": 0.169,
+  "source": "Fineli R20 1247 (OA)"
+ },
+ "89003204": {
+  "organicAcids_g": 0.229,
+  "source": "Fineli R20 3204 (OA)"
+ },
+ "89003237": {
+  "organicAcids_g": 0.196,
+  "source": "Fineli R20 3237 (OA)"
+ },
+ "89004421": {
+  "organicAcids_g": 2.231,
+  "source": "Fineli R20 4421 (OA)"
+ },
+ "89005001": {
+  "organicAcids_g": 0.453,
+  "source": "Fineli R20 5001 (OA)"
+ },
+ "89005008": {
+  "organicAcids_g": 1.224,
+  "source": "Fineli R20 5008 (OA)"
+ },
+ "89006007": {
+  "organicAcids_g": 0.194,
+  "source": "Fineli R20 6007 (OA)"
+ },
+ "89006008": {
+  "organicAcids_g": 0.194,
+  "source": "Fineli R20 6008 (OA)"
+ },
+ "89007628": {
+  "organicAcids_g": 0.11,
+  "source": "Fineli R20 7628 (OA)"
+ },
+ "89011005": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 11005 (OA)"
+ },
+ "89011051": {
+  "organicAcids_g": 0.57,
+  "source": "Fineli R20 11051 (OA)"
+ },
+ "89011063": {
+  "organicAcids_g": 3.143,
+  "source": "Fineli R20 11063 (OA)"
+ },
+ "89011064": {
+  "organicAcids_g": 0.118,
+  "source": "Fineli R20 11064 (OA)"
+ },
+ "89011065": {
+  "organicAcids_g": 0.003,
+  "source": "Fineli R20 11065 (OA)"
+ },
+ "89011071": {
+  "organicAcids_g": 0.5,
+  "source": "Fineli R20 11071 (OA)"
+ },
+ "89011072": {
+  "organicAcids_g": 0.216,
+  "source": "Fineli R20 11072 (OA)"
+ },
+ "89011090": {
+  "organicAcids_g": 0.084,
+  "source": "Fineli R20 11090 (OA)"
+ },
+ "89011136": {
+  "organicAcids_g": 0.07,
+  "source": "Fineli R20 11136 (OA)"
+ },
+ "89011152": {
+  "organicAcids_g": 0.8,
+  "source": "Fineli R20 11152 (OA)"
+ },
+ "89011154": {
+  "organicAcids_g": 4.1,
+  "source": "Fineli R20 11154 (OA)"
+ },
+ "89011158": {
+  "organicAcids_g": 0.272,
+  "source": "Fineli R20 11158 (OA)"
+ },
+ "89011159": {
+  "organicAcids_g": 1.8,
+  "source": "Fineli R20 11159 (OA)"
+ },
+ "89011164": {
+  "organicAcids_g": 0.144,
+  "source": "Fineli R20 11164 (OA)"
+ },
+ "89011196": {
+  "organicAcids_g": 0.098,
+  "source": "Fineli R20 11196 (OA)"
+ },
+ "89011505": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 11505 (OA)"
+ },
+ "89011507": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 11507 (OA)"
+ },
+ "89011522": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 11522 (OA)"
+ },
+ "89011557": {
+  "organicAcids_g": 4.4,
+  "source": "Fineli R20 11557 (OA)"
+ },
+ "89011680": {
+  "organicAcids_g": 0.59,
+  "source": "Fineli R20 11680 (OA)"
+ },
+ "89011690": {
+  "organicAcids_g": 0.2,
+  "source": "Fineli R20 11690 (OA)"
+ },
+ "89011736": {
+  "organicAcids_g": 0.2,
+  "source": "Fineli R20 11736 (OA)"
+ },
+ "89028909": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 28909 (OA)"
+ },
+ "89028913": {
+  "organicAcids_g": 0.59,
+  "source": "Fineli R20 28913 (OA)"
+ },
+ "89028918": {
+  "organicAcids_g": 1.012,
+  "source": "Fineli R20 28918 (OA)"
+ },
+ "89028919": {
+  "organicAcids_g": 2.609,
+  "source": "Fineli R20 28919 (OA)"
+ },
+ "89028920": {
+  "organicAcids_g": 0.555,
+  "source": "Fineli R20 28920 (OA)"
+ },
+ "89028921": {
+  "organicAcids_g": 0.414,
+  "source": "Fineli R20 28921 (OA)"
+ },
+ "89028922": {
+  "organicAcids_g": 0.496,
+  "source": "Fineli R20 28922 (OA)"
+ },
+ "89028923": {
+  "organicAcids_g": 0.318,
+  "source": "Fineli R20 28923 (OA)"
+ },
+ "89028924": {
+  "organicAcids_g": 0.461,
+  "source": "Fineli R20 28924 (OA)"
+ },
+ "89028925": {
+  "organicAcids_g": 3.055,
+  "source": "Fineli R20 28925 (OA)"
+ },
+ "89028926": {
+  "organicAcids_g": 0.182,
+  "source": "Fineli R20 28926 (OA)"
+ },
+ "89028931": {
+  "organicAcids_g": 0.22,
+  "source": "Fineli R20 28931 (OA)"
+ },
+ "89028934": {
+  "organicAcids_g": 0.295,
+  "source": "Fineli R20 28934 (OA)"
+ },
+ "89028935": {
+  "organicAcids_g": 0.8,
+  "source": "Fineli R20 28935 (OA)"
+ },
+ "89028937": {
+  "organicAcids_g": 2.227,
+  "source": "Fineli R20 28937 (OA)"
+ },
+ "89028942": {
+  "organicAcids_g": 0.365,
+  "source": "Fineli R20 28942 (OA)"
+ },
+ "89028962": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 28962 (OA)"
+ },
+ "89028991": {
+  "organicAcids_g": 0.104,
+  "source": "Fineli R20 28991 (OA)"
+ },
+ "89029008": {
+  "organicAcids_g": 0.102,
+  "source": "Fineli R20 29008 (OA)"
+ },
+ "89029010": {
+  "organicAcids_g": 0.036,
+  "source": "Fineli R20 29010 (OA)"
+ },
+ "89029026": {
+  "organicAcids_g": 0.003,
+  "source": "Fineli R20 29026 (OA)"
+ },
+ "89029065": {
+  "organicAcids_g": 2.894,
+  "source": "Fineli R20 29065 (OA)"
+ },
+ "89029066": {
+  "organicAcids_g": 0.108,
+  "source": "Fineli R20 29066 (OA)"
+ },
+ "89029128": {
+  "organicAcids_g": 0.2,
+  "source": "Fineli R20 29128 (OA)"
+ },
+ "89029135": {
+  "organicAcids_g": 0.53,
+  "source": "Fineli R20 29135 (OA)"
+ },
+ "89029160": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 29160 (OA)"
+ },
+ "89029217": {
+  "organicAcids_g": 0.12,
+  "source": "Fineli R20 29217 (OA)"
+ },
+ "89029496": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 29496 (OA)"
+ },
+ "89029499": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 29499 (OA)"
+ },
+ "89030190": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 30190 (OA)"
+ },
+ "89030207": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 30207 (OA)"
+ },
+ "89030210": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 30210 (OA)"
+ },
+ "89030212": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 30212 (OA)"
+ },
+ "89030221": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 30221 (OA)"
+ },
+ "89030259": {
+  "organicAcids_g": 0.552,
+  "source": "Fineli R20 30259 (OA)"
+ },
+ "89030315": {
+  "organicAcids_g": 0.001,
+  "source": "Fineli R20 30315 (OA)"
+ },
+ "89030380": {
+  "organicAcids_g": 0.044,
+  "source": "Fineli R20 30380 (OA)"
+ },
+ "89030394": {
+  "organicAcids_g": 0.959,
+  "source": "Fineli R20 30394 (OA)"
+ },
+ "89030395": {
+  "organicAcids_g": 1.795,
+  "source": "Fineli R20 30395 (OA)"
+ },
+ "89030430": {
+  "organicAcids_g": 0.53,
+  "source": "Fineli R20 30430 (OA)"
+ },
+ "89030432": {
+  "organicAcids_g": 0.53,
+  "source": "Fineli R20 30432 (OA)"
+ },
+ "89030449": {
+  "organicAcids_g": 0.2,
+  "source": "Fineli R20 30449 (OA)"
+ },
+ "89030454": {
+  "organicAcids_g": 0.8,
+  "source": "Fineli R20 30454 (OA)"
+ },
+ "89030455": {
+  "organicAcids_g": 0.188,
+  "source": "Fineli R20 30455 (OA)"
+ },
+ "89030574": {
+  "organicAcids_g": 1.335,
+  "source": "Fineli R20 30574 (OA)"
+ },
+ "89030575": {
+  "organicAcids_g": 0.267,
+  "source": "Fineli R20 30575 (OA)"
+ },
+ "89030636": {
+  "organicAcids_g": 0.53,
+  "source": "Fineli R20 30636 (OA)"
+ },
+ "89030641": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 30641 (OA)"
+ },
+ "89030646": {
+  "organicAcids_g": 0.326,
+  "source": "Fineli R20 30646 (OA)"
+ },
+ "89030799": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 30799 (OA)"
+ },
+ "89030925": {
+  "organicAcids_g": 0.192,
+  "source": "Fineli R20 30925 (OA)"
+ },
+ "89030926": {
+  "organicAcids_g": 0.342,
+  "source": "Fineli R20 30926 (OA)"
+ },
+ "89031139": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 31139 (OA)"
+ },
+ "89031174": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 31174 (OA)"
+ },
+ "89031226": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 31226 (OA)"
+ },
+ "89031230": {
+  "organicAcids_g": 0.317,
+  "source": "Fineli R20 31230 (OA)"
+ },
+ "89031246": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 31246 (OA)"
+ },
+ "89031248": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 31248 (OA)"
+ },
+ "89031254": {
+  "organicAcids_g": 2.58,
+  "source": "Fineli R20 31254 (OA)"
+ },
+ "89031255": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 31255 (OA)"
+ },
+ "89031256": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 31256 (OA)"
+ },
+ "89031482": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 31482 (OA)"
+ },
+ "89031508": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 31508 (OA)"
+ },
+ "89031532": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 31532 (OA)"
+ },
+ "89031539": {
+  "organicAcids_g": 1.601,
+  "source": "Fineli R20 31539 (OA)"
+ },
+ "89031544": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 31544 (OA)"
+ },
+ "89031545": {
+  "organicAcids_g": 0.509,
+  "source": "Fineli R20 31545 (OA)"
+ },
+ "89031675": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 31675 (OA)"
+ },
+ "89031677": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 31677 (OA)"
+ },
+ "89031679": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 31679 (OA)"
+ },
+ "89031692": {
+  "organicAcids_g": 0.032,
+  "source": "Fineli R20 31692 (OA)"
+ },
+ "89031894": {
+  "organicAcids_g": 0.198,
+  "source": "Fineli R20 31894 (OA)"
+ },
+ "89032007": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 32007 (OA)"
+ },
+ "89032088": {
+  "organicAcids_g": 0.2,
+  "source": "Fineli R20 32088 (OA)"
+ },
+ "89032158": {
+  "organicAcids_g": 0.216,
+  "source": "Fineli R20 32158 (OA)"
+ },
+ "89032162": {
+  "organicAcids_g": 0.225,
+  "source": "Fineli R20 32162 (OA)"
+ },
+ "89032165": {
+  "organicAcids_g": 0.203,
+  "source": "Fineli R20 32165 (OA)"
+ },
+ "89032166": {
+  "organicAcids_g": 0.443,
+  "source": "Fineli R20 32166 (OA)"
+ },
+ "89032171": {
+  "organicAcids_g": 0.29,
+  "source": "Fineli R20 32171 (OA)"
+ },
+ "89032175": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 32175 (OA)"
+ },
+ "89032182": {
+  "organicAcids_g": 9.373,
+  "source": "Fineli R20 32182 (OA)"
+ },
+ "89032193": {
+  "organicAcids_g": 0.243,
+  "source": "Fineli R20 32193 (OA)"
+ },
+ "89032201": {
+  "organicAcids_g": 0.173,
+  "source": "Fineli R20 32201 (OA)"
+ },
+ "89032403": {
+  "organicAcids_g": 0.756,
+  "source": "Fineli R20 32403 (OA)"
+ },
+ "89032404": {
+  "organicAcids_g": 0.18,
+  "source": "Fineli R20 32404 (OA)"
+ },
+ "89032540": {
+  "organicAcids_g": 0.15,
+  "source": "Fineli R20 32540 (OA)"
+ },
+ "89032710": {
+  "organicAcids_g": 0.091,
+  "source": "Fineli R20 32710 (OA)"
+ },
+ "89032716": {
+  "organicAcids_g": 0.098,
+  "source": "Fineli R20 32716 (OA)"
+ },
+ "89032721": {
+  "organicAcids_g": 0.062,
+  "source": "Fineli R20 32721 (OA)"
+ },
+ "89032731": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 32731 (OA)"
+ },
+ "89033020": {
+  "organicAcids_g": 0.5131,
+  "source": "Fineli R20 33020 (OA)"
+ },
+ "89033021": {
+  "organicAcids_g": 0.006,
+  "source": "Fineli R20 33021 (OA)"
+ },
+ "89033022": {
+  "organicAcids_g": 1.12,
+  "source": "Fineli R20 33022 (OA)"
+ },
+ "89033024": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 33024 (OA)"
+ },
+ "89033047": {
+  "organicAcids_g": 0.098,
+  "source": "Fineli R20 33047 (OA)"
+ },
+ "89033048": {
+  "organicAcids_g": 0.066,
+  "source": "Fineli R20 33048 (OA)"
+ },
+ "89033049": {
+  "organicAcids_g": 0.036,
+  "source": "Fineli R20 33049 (OA)"
+ },
+ "89033067": {
+  "organicAcids_g": 0.5,
+  "source": "Fineli R20 33067 (OA)"
+ },
+ "89033112": {
+  "organicAcids_g": 0.147,
+  "source": "Fineli R20 33112 (OA)"
+ },
+ "89033128": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 33128 (OA)"
+ },
+ "89033129": {
+  "organicAcids_g": 0.194,
+  "source": "Fineli R20 33129 (OA)"
+ },
+ "89033162": {
+  "organicAcids_g": 0.2,
+  "source": "Fineli R20 33162 (OA)"
+ },
+ "89033207": {
+  "organicAcids_g": 0.405,
+  "source": "Fineli R20 33207 (OA)"
+ },
+ "89033265": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 33265 (OA)"
+ },
+ "89033266": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 33266 (OA)"
+ },
+ "89033268": {
+  "organicAcids_g": 0.332,
+  "source": "Fineli R20 33268 (OA)"
+ },
+ "89033284": {
+  "organicAcids_g": 0.196,
+  "source": "Fineli R20 33284 (OA)"
+ },
+ "89033436": {
+  "organicAcids_g": 7.89,
+  "source": "Fineli R20 33436 (OA)"
+ },
+ "89033442": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 33442 (OA)"
+ },
+ "89033553": {
+  "organicAcids_g": 0.7972,
+  "source": "Fineli R20 33553 (OA)"
+ },
+ "89033565": {
+  "organicAcids_g": 0.295,
+  "source": "Fineli R20 33565 (OA)"
+ },
+ "89033569": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 33569 (OA)"
+ },
+ "89033697": {
+  "organicAcids_g": 0.2,
+  "source": "Fineli R20 33697 (OA)"
+ },
+ "89033698": {
+  "organicAcids_g": 0.195,
+  "source": "Fineli R20 33698 (OA)"
+ },
+ "89033703": {
+  "organicAcids_g": 0.206,
+  "source": "Fineli R20 33703 (OA)"
+ },
+ "89033728": {
+  "organicAcids_g": 0.199,
+  "source": "Fineli R20 33728 (OA)"
+ },
+ "89033757": {
+  "organicAcids_g": 0.64,
+  "source": "Fineli R20 33757 (OA)"
+ },
+ "89034231": {
+  "organicAcids_g": 0.1301,
+  "source": "Fineli R20 34231 (OA)"
+ },
+ "89034234": {
+  "organicAcids_g": 0.21,
+  "source": "Fineli R20 34234 (OA)"
+ },
+ "89034245": {
+  "organicAcids_g": 0.2,
+  "source": "Fineli R20 34245 (OA)"
+ },
+ "89034265": {
+  "organicAcids_g": 1.399,
+  "source": "Fineli R20 34265 (OA)"
+ },
+ "89034380": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 34380 (OA)"
+ },
+ "89034593": {
+  "organicAcids_g": 1.079,
+  "source": "Fineli R20 34593 (OA)"
+ },
+ "89034611": {
+  "organicAcids_g": 0.174,
+  "source": "Fineli R20 34611 (OA)"
+ },
+ "89034635": {
+  "organicAcids_g": 0.171,
+  "source": "Fineli R20 34635 (OA)"
+ },
+ "89034636": {
+  "organicAcids_g": 0.198,
+  "source": "Fineli R20 34636 (OA)"
+ },
+ "89034638": {
+  "organicAcids_g": 0.197,
+  "source": "Fineli R20 34638 (OA)"
+ },
+ "89034656": {
+  "organicAcids_g": 0.2,
+  "source": "Fineli R20 34656 (OA)"
+ },
+ "89034668": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 34668 (OA)"
+ },
+ "89034704": {
+  "organicAcids_g": 0.106,
+  "source": "Fineli R20 34704 (OA)"
+ },
+ "89034713": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 34713 (OA)"
+ },
+ "89034738": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 34738 (OA)"
+ },
+ "89034783": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 34783 (OA)"
+ },
+ "89034845": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 34845 (OA)"
+ },
+ "89034846": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 34846 (OA)"
+ },
+ "89034865": {
+  "organicAcids_g": 0.016,
+  "source": "Fineli R20 34865 (OA)"
+ },
+ "89034872": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 34872 (OA)"
+ },
+ "89034905": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 34905 (OA)"
+ },
+ "89034907": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 34907 (OA)"
+ },
+ "89034953": {
+  "organicAcids_g": 0.224,
+  "source": "Fineli R20 34953 (OA)"
+ },
+ "89034988": {
+  "organicAcids_g": 0.014,
+  "source": "Fineli R20 34988 (OA)"
+ },
+ "89035146": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 35146 (OA)"
+ },
+ "89035195": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 35195 (OA)"
+ },
+ "89035315": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 35315 (OA)"
+ },
+ "89035555": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 35555 (OA)"
+ },
+ "89035580": {
+  "organicAcids_g": 7,
+  "source": "Fineli R20 35580 (OA)"
+ },
+ "89035592": {
+  "organicAcids_g": 1.33,
+  "source": "Fineli R20 35592 (OA)"
+ },
+ "89035595": {
+  "organicAcids_g": 3,
+  "source": "Fineli R20 35595 (OA)"
+ },
+ "89035597": {
+  "organicAcids_g": 2,
+  "source": "Fineli R20 35597 (OA)"
+ },
+ "89035598": {
+  "organicAcids_g": 3,
+  "source": "Fineli R20 35598 (OA)"
+ },
+ "89035599": {
+  "organicAcids_g": 10,
+  "source": "Fineli R20 35599 (OA)"
+ },
+ "89035600": {
+  "organicAcids_g": 1.95,
+  "source": "Fineli R20 35600 (OA)"
+ },
+ "89035601": {
+  "organicAcids_g": 2,
+  "source": "Fineli R20 35601 (OA)"
+ },
+ "91000344": {
+  "organicAcids_g": 0.1288,
+  "source": "Ciqual 2025 20239 (const 65000)"
+ },
+ "91004661": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 11695 (OA)"
+ },
+ "91006154": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 31681 (OA)"
+ },
+ "91007051": {
+  "organicAcids_g": 3.7,
+  "source": "Fineli R20 35593 (OA)"
+ },
+ "92005020": {
+  "organicAcids_g": 0,
+  "source": "median of Ciqual 2025 4090 (const 65000); Fineli R20 162 (OA)"
+ },
+ "92005305": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9119 (const 65000)"
+ },
+ "92006194": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 11026 (const 65000)"
+ },
+ "92006866": {
+  "organicAcids_g": 0.2525,
+  "source": "Ciqual 2025 20912 (const 65000)"
+ },
+ "92008112": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 17270 (const 65000)"
+ },
+ "94026085": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 20511 (const 65000)"
+ },
+ "94035139": {
+  "organicAcids_g": 0,
+  "source": "median of Ciqual 2025 17180 (const 65000); Fineli R20 31495 (OA)"
+ },
+ "94037664": {
+  "organicAcids_g": 0,
+  "source": "Fineli R20 34228 (OA)"
+ },
+ "94116585": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 17210 (const 65000)"
+ },
+ "94119124": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 16200 (const 65000)"
+ },
+ "94135597": {
+  "organicAcids_g": 0.5475,
+  "source": "Fineli R20 926 (OA)"
+ },
+ "94181361": {
+  "organicAcids_g": 0.1408,
+  "source": "Ciqual 2025 20904 (const 65000)"
+ },
+ "94188601": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 31016 (const 65000)"
+ },
+ "94203374": {
+  "organicAcids_g": 2.298,
+  "source": "Fineli R20 34835 (OA)"
+ },
+ "94219234": {
+  "organicAcids_g": 0.3742,
+  "source": "median of Ciqual 2025 5215 (const 65000); Fineli R20 925 (OA)"
+ },
+ "94234924": {
+  "organicAcids_g": 3.463,
+  "source": "Fineli R20 11007 (OA)"
+ },
+ "94276547": {
+  "organicAcids_g": 0.2144,
+  "source": "Ciqual 2025 20007 (const 65000)"
+ },
+ "94302700": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 1002 (const 65000)"
+ },
+ "94343717": {
+  "organicAcids_g": 2.646,
+  "source": "MEXT 2023 07179 (有機酸)"
+ },
+ "94357251": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 26087 (const 65000)"
+ },
+ "94383025": {
+  "organicAcids_g": 0,
+  "source": "median of Ciqual 2025 18041 (const 65000); Fineli R20 29014 (OA)"
+ },
+ "94385687": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 7125 (const 65000)"
+ },
+ "94385854": {
+  "organicAcids_g": 0.9721,
+  "source": "median of Fineli R20 336 (OA); Ciqual 2025 20180 (const 65000)"
+ },
+ "94419884": {
+  "organicAcids_g": 1.523,
+  "source": "Fineli R20 945 (OA)"
+ },
+ "94422100": {
+  "organicAcids_g": 0.4965,
+  "source": "Fineli R20 33060 (OA)"
+ },
+ "94427428": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9621 (const 65000)"
+ },
+ "94446544": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9100 (const 65000)"
+ },
+ "94517422": {
+  "organicAcids_g": 0.9611,
+  "source": "median of Fineli R20 353 (OA); MEXT 2023 17036 (有機酸)"
+ },
+ "94575074": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9643 (const 65000)"
+ },
+ "94594651": {
+  "organicAcids_g": 0.4634,
+  "source": "median of Fineli R20 31 (OA); Ciqual 2025 11104 (const 65000)"
+ },
+ "94644101": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9815 (const 65000)"
+ },
+ "94664128": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 17850 (const 65000)"
+ },
+ "94681737": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 1008 (const 65000)"
+ },
+ "94720223": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9610 (const 65000)"
+ },
+ "94741502": {
+  "organicAcids_g": 5.401,
+  "source": "median of Ciqual 2025 11018 (const 65000); Fineli R20 933 (OA); MEXT 2023 17015 (有機酸)"
+ },
+ "94753794": {
+  "organicAcids_g": 2.56,
+  "source": "Fineli R20 427 (OA)"
+ },
+ "94764549": {
+  "organicAcids_g": 0.2988,
+  "source": "MEXT 2023 05037 (有機酸)"
+ },
+ "94794315": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 16110 (const 65000)"
+ },
+ "94817717": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9345 (const 65000)"
+ },
+ "94820681": {
+  "organicAcids_g": 0,
+  "source": "median of Ciqual 2025 15008 (const 65000); Fineli R20 32464 (OA)"
+ },
+ "94823063": {
+  "organicAcids_g": 0.7289,
+  "source": "Fineli R20 30391 (OA)"
+ },
+ "94828296": {
+  "organicAcids_g": 0,
+  "source": "median of Fineli R20 29155 (OA); Ciqual 2025 16030 (const 65000)"
+ },
+ "94843627": {
+  "organicAcids_g": 0,
+  "source": "median of Fineli R20 11687 (OA); Ciqual 2025 18904 (const 65000)"
+ },
+ "94968454": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 16150 (const 65000)"
+ },
+ "94969080": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 15004 (const 65000)"
+ },
+ "94975471": {
+  "organicAcids_g": 4.447,
+  "source": "median of MEXT 2023 17091 (有機酸); Ciqual 2025 11091 (const 65000)"
+ },
+ "94985535": {
+  "organicAcids_g": 0.1904,
+  "source": "Fineli R20 29685 (OA)"
+ },
+ "95025053": {
+  "organicAcids_g": 0.1256,
+  "source": "Ciqual 2025 20011 (const 65000)"
+ },
+ "95057681": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 10015 (const 65000)"
+ },
+ "95239525": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 9532 (const 65000)"
+ },
+ "95689699": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 26130 (const 65000)"
+ },
+ "95970753": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 26044 (const 65000)"
+ },
+ "96120910": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 26103 (const 65000)"
+ },
+ "96127120": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 10014 (const 65000)"
+ },
+ "96127160": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 10016 (const 65000)"
+ },
+ "96127170": {
+  "organicAcids_g": 0,
+  "source": "Ciqual 2025 10017 (const 65000)"
+ },
+ "_doc": "GENERATED by scripts/build-organic-acids.mjs — do not hand-edit. Organic acids (g per 100 g, the table's organic-acid total) per fdcId of src/data/usda-foods.json, from the food's own source records in Ciqual 2025 (const 65000), Fineli R20 (OA) and MEXT 2023 (有機酸): the leading record's value, else the median of its member records' values, each moved to the food's water content. A food without an entry has unknown organic acids."
+}

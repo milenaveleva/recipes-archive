@@ -52,6 +52,8 @@ describe('energy (EU Annex XIV factors)', () => {
     expect(euEnergyKj({ protein_g: 10, fat_g: 10, carbs_g: 15, fiber_g: 5 })).toBe(750);
   });
   it('falls back to the stored kJ, then to kcal × 4.184', () => {
+    // Organic acids at 13 kJ/g (vinegar: 6 g acetic acid, no other macros → 78 kJ).
+    expect(euEnergyKj({ protein_g: 0, fat_g: 0, carbs_g: 0, organicAcids_g: 6 })).toBe(78);
     expect(euEnergyKj({ energyKj: 123 })).toBe(123);
     expect(euEnergyKj({ energyKcal: 100 })).toBeCloseTo(418.4, 5);
   });

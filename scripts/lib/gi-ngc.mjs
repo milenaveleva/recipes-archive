@@ -9,7 +9,10 @@
  *   CoFID, Fineli, Matvaretabellen, Livsmedelsverket, Swiss, CREA, INSA) never held them,
  *   and JP-MEXT / DK-FRIDA measure fibre by AOAC 2011.25, which includes them (Phillips
  *   2019), so neither is subtracted twice.
- * - Citric acid of lemon and lime, for the same by-difference tables (Penniston 2008).
+ * - Citric acid of lemon and lime, for the same by-difference tables (Penniston 2008), unless
+ *   the food carries its measured organic acids (`organicAcids_g`, src/data/organic-acids.json),
+ *   which the bundle has already taken out of a by-difference carbohydrate
+ *   (scripts/lib/organic-acids.mjs).
  * - The reviewed per-food values of src/data/gi-overrides.json (organic-acid salts and
  *   carbohydrate a table counts by difference that is fibre).
  *
@@ -60,7 +63,7 @@ export function nonGlycemicCarbOf(food, fodmap, override) {
   if (BY_DIFFERENCE.has(carbTableOf(food))) {
     const [fructan = 0, gos = 0] = fodmap?.v ?? [];
     if (fructan + gos > 0) parts.oligosaccharides = fructan + gos;
-    const citric = citricAcidOf(food);
+    const citric = Number.isFinite(n.organicAcids_g) ? 0 : citricAcidOf(food);
     if (citric > 0) parts.organicAcids = citric;
   }
   const want = Object.values(parts).reduce((a, b) => a + b, 0);

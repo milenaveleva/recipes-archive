@@ -185,9 +185,13 @@ describe('non-glycemic carbohydrate (gi-ngc.mjs)', () => {
     const bls = foods.find((f) => f.source === 'DE-BLS' && (fodmap[f.fdcId]?.v?.[0] ?? 0) > 1);
     expect(nonGlycemicCarbOf(bls, fodmap[bls.fdcId]).ngc).toBe(0);
   });
-  it('takes lemon and lime citric acid out (Penniston 2008)', () => {
-    expect(scoring['167747'].ngc).toBeGreaterThan(4);
+  it('takes lemon and lime citric acid out (Penniston 2008), unless the measured organic acids already are', () => {
+    // Lime juice (USDA, by difference, no organic-acid value): the Penniston citric acid.
     expect(scoring['168156'].ngc).toBeGreaterThan(4);
+    // Lemon juice carries its MEXT organic acids, already out of its carbohydrate (scripts/lib/organic-acids.mjs).
+    const lemon = foods.find((f) => f.fdcId === 167747);
+    expect(lemon.n.organicAcids_g).toBeGreaterThan(4);
+    expect(scoring['167747'].ngc ?? 0).toBe(0);
   });
   it('applies the cited overrides', () => {
     for (const id of Object.keys(overrides)) {
