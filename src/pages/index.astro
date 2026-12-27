@@ -7,13 +7,38 @@ import { visibleRecipes } from '../lib/recipe';
 import { buildSearchIndex } from '../lib/search-build';
 import { facetsOf } from '../lib/search';
 import { withBase } from '../lib/url';
+import { BUNDLES } from '../lib/cardBundles';
 
 const recipes = visibleRecipes(await getCollection('recipes'));
 const count = recipes.length;
 const facets = facetsOf(buildSearchIndex(recipes));
+
+// The sites most card photos come from: connecting early saves the first photos the wait.
+const hosts = new Map<string, number>();
+for (const { data } of recipes) {
+  if (data.image || !data.imageUrl) continue;
+  const { origin } = new URL(data.imageUrl);
+  hosts.set(origin, (hosts.get(origin) ?? 0) + 1);
+}
+const photoHosts = [...hosts].sort((a, b) => b[1] - a[1]).slice(0, 4).map(([origin]) => origin);
 ---
 
 <BaseLayout>
+  <Fragment slot="head">
+    {photoHosts.map((origin) => <link rel="preconnect" href={origin} />)}
+    {/* Pick the bundle the three random recipes come from and start loading it before the search
+        script has arrived. The URL must be the one that script asks for. */}
+    <script is:inline define:vars={{ bundles: BUNDLES, base: withBase('/cards/') }}>
+      const n = Math.floor(Math.random() * bundles);
+      document.documentElement.dataset.firstBundle = String(n);
+      const link = document.createElement('link');
+      link.rel = 'preload';
+      link.as = 'fetch';
+      link.crossOrigin = 'anonymous';
+      link.href = `${base}${n}/?v=${document.querySelector('meta[name="x-build-time"]').content}`;
+      document.head.append(link);
+    </script>
+  </Fragment>
   <div class="pt-10 sm:pt-14">
     {count > 0 && <SearchFilter total={count} facets={facets} />}
 

@@ -267,22 +267,69 @@ const railGroups = facets
       }
       return b;
     }
+    /** Start a card's photo now, rather than once the card is laid out on the page. */
+    function warm(el: HTMLElement) {
+      const img = el.querySelector('img');
+      if (!img || img.loading === 'eager') return;
+      if (!el.isConnected) document.adoptNode(el);
+      img.loading = 'eager';
+      img.src = img.src;
+    }
+    const WARM = 6; // about two rows
     /** A recipe's card, or null when the live build no longer has it. */
-    const cardFor = async (slug: string) => (await bundle(bundleOf(slug))).get(slug) ?? null;
+    async function cardFor(slug: string, i: number) {
+      const el = (await bundle(bundleOf(slug))).get(slug) ?? null;
+      if (el && i < WARM) warm(el);
+      return el;
+    }
+
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const LEAVE_MS = 350;
+    let goneAt = 0; // when the cards now fading out are gone
+    /** Fade out the cards on show that the next ones don't include. */
+    function fadeOut(next: string[]) {
+      const keep = new Set(next);
+      for (const el of grid!.querySelectorAll<HTMLElement>(':scope > [data-recipe-slug]:not([data-pending])')) {
+        const leaving = !keep.has(el.dataset.recipeSlug ?? '');
+        if (leaving && !el.classList.contains('leaving') && !reducedMotion.matches) goneAt = performance.now() + LEAVE_MS;
+        // The load animation would hold the card opaque.
+        if (leaving) el.classList.remove('reveal');
+        el.classList.toggle('leaving', leaving);
+      }
+    }
 
     /** Put these cards in the grid, after any "Publishing…" placeholder the overlay added. */
     function fill(els: HTMLElement[]) {
       const shown = new Set(els.map((el) => el.dataset.recipeSlug));
       const kept = [...grid!.querySelectorAll<HTMLElement>(':scope > [data-pending]')].filter((el) => !shown.has(el.dataset.recipeSlug));
+      const before = new Map(els.filter((el) => el.isConnected).map((el) => [el, el.getBoundingClientRect()] as const));
       els.forEach((el, i) => {
-        if (el.isConnected || !el.classList.contains('reveal')) return;
+        el.classList.remove('leaving');
+        if (el.isConnected) return;
+        el.classList.add('reveal');
         el.style.animationDelay = `${(i % PAGE) * 55}ms`;
         // The load animation plays once; moving a card later must not replay it.
         el.addEventListener('animationend', () => el.classList.remove('reveal'), { once: true });
+        const img = el.querySelector('img');
+        if (img && !img.complete) {
+          img.classList.add('photo-loading');
+          const arrived = () => img.classList.remove('photo-loading');
+          img.addEventListener('load', arrived, { once: true });
+          // A failed smaller version loads the original next; only a failed original ends the wait.
+          img.addEventListener('error', () => { if (!img.dataset.fallback || img.src === img.dataset.fallback) arrived(); });
+        }
       });
       const next = [...kept, ...els];
       for (const old of [...grid!.children]) if (!next.includes(old as HTMLElement)) old.remove();
       next.forEach((el, i) => { if (grid!.children[i] !== el) grid!.insertBefore(el, grid!.children[i] ?? null); });
+      // Cards that stay glide to their new place.
+      if (!reducedMotion.matches) {
+        for (const [el, was] of before) {
+          const now = el.getBoundingClientRect();
+          const [dx, dy] = [was.left - now.left, was.top - now.top];
+          if (dx || dy) el.animate([{ transform: `translate(${dx}px, ${dy}px)` }, { transform: 'none' }], { duration: 400, easing: 'ease' });
+        }
+      }
       document.dispatchEvent(new CustomEvent('recipes:cards-shown'));
     }
 
@@ -307,7 +354,8 @@ const railGroups = facets
     let randomCards: HTMLElement[] = [];
     async function loadRandom() {
       const want = Math.min(RANDOM_COUNT, total);
-      const start = Math.floor(Math.random() * BUNDLES);
+      // index.astro has already started loading the bundle it picked.
+      const start = Number(document.documentElement.dataset.firstBundle ?? Math.floor(Math.random() * BUNDLES));
       const pool: HTMLElement[] = [];
       // One bundle holds about a dozen cards; a small archive may need several.
       for (let i = 0; i < BUNDLES && pool.length < want; i++) {
@@ -315,6 +363,7 @@ const railGroups = facets
         pool.push(...[...found].filter(([slug]) => !deleted.has(slug)).map(([, el]) => el));
       }
       randomCards = sample(pool, RANDOM_COUNT);
+      randomCards.forEach(warm);
     }
 
     let limit = PAGE;
@@ -323,9 +372,9 @@ const railGroups = facets
     // Every change of query or filters supersedes the loads still running for the one before.
     let turn = 0;
 
-    /** Dim the cards on show while what replaces them loads. */
-    function busy(on: boolean) {
-      grid!.toggleAttribute('data-busy', on);
+    /** Tell assistive tech the cards are changing; dim them while the matches aren't known yet. */
+    function busy(on: boolean, dim = false) {
+      grid!.toggleAttribute('data-busy', dim);
       grid!.setAttribute('aria-busy', String(on));
     }
 
@@ -337,7 +386,7 @@ const railGroups = facets
       show(clearBtn, filtering);
       show(compactClear, filtering);
       updateRail();
-      busy(true);
+      busy(true, filtering && !docs);
       try {
         if (filtering && !docs) {
           announce('Loading recipes…');
@@ -353,6 +402,8 @@ const railGroups = facets
           matches = ranked ? ranked.filter((slug) => keep.has(slug)) : visible;
         }
         limit = PAGE;
+        busy(true);
+        fadeOut(filtering ? matches.slice(0, limit) : randomCards.map((el) => el.dataset.recipeSlug ?? ''));
         await render(mine);
       } catch (err) {
         if (mine === turn) failed(err);
@@ -371,6 +422,8 @@ const railGroups = facets
         els = loaded.flatMap((c) => (c.status === 'fulfilled' && c.value ? [c.value] : []));
         missing = loaded.some((c) => c.status === 'rejected');
       }
+      const wait = goneAt - performance.now();
+      if (wait > 0) await new Promise((done) => setTimeout(done, wait));
       if (mine !== turn) return;
       fill(els);
       busy(false);
@@ -495,8 +548,7 @@ const railGroups = facets
     function toCard(then: () => void) {
       if (!card) return then();
       const top = card.getBoundingClientRect().top + window.scrollY - navH() - 12;
-      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      window.scrollTo({ top, behavior: reduce ? 'auto' : 'smooth' });
+      window.scrollTo({ top, behavior: reducedMotion.matches ? 'auto' : 'smooth' });
       then();
     }
     // Group tabs: one panel open at a time; closed panels are inert so their
@@ -591,6 +643,11 @@ const railGroups = facets
       if (filtering && docs && matches.length) render(turn);
       else recompute();
     });
+
+    // Reaching for the search or a filter group fetches the index ahead of the first pick.
+    const ahead = () => { loadIndex().catch(() => {}); };
+    root.addEventListener('focusin', ahead, { once: true });
+    root.addEventListener('pointerdown', ahead, { once: true });
 
     show(root, true);
     recompute();

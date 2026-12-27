@@ -311,12 +311,32 @@ h1, h2, h3, h4 {
   transition: transform 0.22s ease, opacity 0.18s ease, visibility 0s;
 }
 
-/* The home page's cards while the next ones load. */
+/* The home page's cards while the search index loads. */
 [data-recipe-grid] {
   transition: opacity 0.15s ease;
 }
 [data-recipe-grid][data-busy] {
   opacity: 0.45;
+}
+/* Cards a new search or filter drops fade out before the next ones fade in (`.reveal`). The time
+   matches LEAVE_MS in SearchFilter.astro. */
+[data-recipe-grid] > .leaving {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+/* A photo fades in over its placeholder once it has arrived. */
+[data-recipe-grid] img {
+  transition: opacity 0.4s ease, scale 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+[data-recipe-grid] img.photo-loading {
+  opacity: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-recipe-grid] > .leaving,
+  [data-recipe-grid] img {
+    transition: none;
+  }
 }
 
 /* Shown only if the search script hasn't replaced it after a few seconds. */
