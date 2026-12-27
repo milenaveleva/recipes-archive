@@ -128,7 +128,7 @@ ingredients:
     item: low-sodium vegetable broth
     grams: 720
     milliliters: 720
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -213,7 +213,7 @@ nutrition:
     carbs_g: 82.4
     fiber_g: 29.9
     sugar_g: 11.8
-    sodium_mg: 1111
+    sodium_mg: 78
     availableCarb_g: 52.6
   glycemic:
     gi: 22
@@ -224,27 +224,27 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.043
-    ageAdjustment: 0.003
-    upfAdjustment: 0.015
+    method: fii v9
+    aromaticAdjustment: -0.042
+    ageAdjustment: 0.005
+    upfAdjustment: 0.028
   balance:
-    score: 7
-    band: moderate
-    nrf: 66.7
+    score: 8
+    band: high
+    nrf: 75
     nr: 78.3
-    lim: 11.6
+    lim: 3.3
     penalties:
       satFat: 2
       freeSugar: 0.6
-      sodium: 9
+      sodium: 0.6
     coverage: 0.98
     energySources:
       - name: "black lentils"
@@ -288,10 +288,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.81
+    load: 14.808
     estimatedShare: 0.073
     ratios:
-      oligos: 14.81
+      oligos: 14.808
       fructose: 0.124
       polyols: 0.554
       lactose: 0
@@ -302,7 +302,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.023
       mannitol_g: 0.111
-      total_g: 3.749
+      total_g: 3.748
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

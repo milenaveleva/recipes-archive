@@ -165,8 +165,9 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v8
+    method: fii v9
     aromaticAdjustment: -0.011
+    ageAdjustment: 0.001
   balance:
     score: 8
     band: high
@@ -216,10 +217,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.987
+    load: 9.986
     estimatedShare: 0.117
     ratios:
-      oligos: 9.987
+      oligos: 9.986
       fructose: 1.854
       polyols: 1.536
       lactose: 0
@@ -254,6 +255,7 @@ nutrition:
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - "Dietary AGE penalty (estimate): Zhang 2024 CML database; Linkens 2022 low- and high-AGE diet arms"
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

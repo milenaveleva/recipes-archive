@@ -191,9 +191,9 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.043
-    upfAdjustment: 0.022
+    method: fii v9
+    aromaticAdjustment: -0.042
+    upfAdjustment: 0.042
   balance:
     score: 6
     band: moderate

@@ -148,11 +148,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
-    method: fii v8
+    method: fii v9
     aromaticAdjustment: -0.017
-    upfAdjustment: 0.106
+    ageAdjustment: 0.001
+    upfAdjustment: 0.203
   balance:
     score: 5
     band: moderate
@@ -243,6 +244,7 @@ nutrition:
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - "Dietary AGE penalty (estimate): Zhang 2024 CML database; Linkens 2022 low- and high-AGE diet arms"
     - "Ultra-processing penalty (estimate): NOVA 4 energy share, Millar 2025 quartile anchors"
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)

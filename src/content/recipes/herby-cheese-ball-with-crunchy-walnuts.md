@@ -94,11 +94,11 @@ nutrition:
     isCheese: true
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
-    method: fii v8
-    ageAdjustment: 0.004
-    upfAdjustment: 0.109
+    method: fii v9
+    ageAdjustment: 0.007
+    upfAdjustment: 0.208
   balance:
     score: 1
     band: poor

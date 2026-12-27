@@ -120,7 +120,7 @@ ingredients:
     item: low-sodium vegetable broth
     grams: 1440
     milliliters: 1440
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -167,7 +167,7 @@ nutrition:
     carbs_g: 67.6
     fiber_g: 13.8
     sugar_g: 11.9
-    sodium_mg: 1345
+    sodium_mg: 311
     availableCarb_g: 53.5
   glycemic:
     gi: 20
@@ -177,26 +177,26 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.022
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v9
+    aromaticAdjustment: -0.021
   balance:
     score: 7
     band: moderate
-    nrf: 58.5
+    nrf: 69.8
     nr: 75.3
-    lim: 16.8
+    lim: 5.5
     penalties:
       satFat: 1.8
       freeSugar: 0.3
-      sodium: 14.6
+      sodium: 3.4
     coverage: 0.98
     energySources:
       - name: "brown lentils"
@@ -236,21 +236,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.451
+    load: 10.449
     estimatedShare: 0.065
     ratios:
-      oligos: 10.451
+      oligos: 10.449
       fructose: 4.526
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.044
-      gos_g: 1.546
+      fructan_g: 1.043
+      gos_g: 1.545
       excessFructose_g: 0.679
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.268
+      total_g: 3.267
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

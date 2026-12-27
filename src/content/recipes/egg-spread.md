@@ -83,12 +83,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0.2
     band: neutral
-    method: fii v8
+    method: fii v9
     aromaticAdjustment: -0.001
-    ageAdjustment: 0.001
-    upfAdjustment: 0.109
+    ageAdjustment: 0.002
+    upfAdjustment: 0.208
   balance:
     score: 3
     band: low

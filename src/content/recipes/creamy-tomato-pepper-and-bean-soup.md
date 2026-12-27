@@ -61,7 +61,7 @@ ingredients:
     item: low-sodium vegetable broth
     grams: 720
     milliliters: 720
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -182,7 +182,7 @@ nutrition:
     carbs_g: 57.5
     fiber_g: 15
     sugar_g: 12
-    sodium_mg: 900
+    sodium_mg: 125
     availableCarb_g: 41.7
   glycemic:
     gi: 32
@@ -193,25 +193,25 @@ nutrition:
     measuredGiPct: 70
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -1.3
     band: anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.027
+    method: fii v9
+    aromaticAdjustment: -0.026
   balance:
-    score: 8
+    score: 9
     band: high
-    nrf: 102.3
+    nrf: 112.4
     nr: 116.2
-    lim: 13.9
+    lim: 3.8
     penalties:
       satFat: 1.7
       freeSugar: 0.5
-      sodium: 11.7
+      sodium: 1.6
     coverage: 0.98
     energySources:
       - name: "cannellini beans"
@@ -253,10 +253,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.909
+    load: 14.907
     estimatedShare: 0.026
     ratios:
-      oligos: 14.909
+      oligos: 14.907
       fructose: 0.943
       polyols: 0
       lactose: 0
@@ -267,7 +267,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.817
+      total_g: 3.816
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

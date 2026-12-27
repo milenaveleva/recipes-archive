@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Build the two records of the house vegetable stock: the stock cube the owner buys (Alnatura
+ * Build the records of the house vegetable stock: the stock cube the owner buys (Alnatura
  * BIO yeast-free vegetable stock cubes, kifli.hu product 58898, EAN 4104420028586: 6 cubes in a
  * 66 g pack, one 11 g cube to 500 ml of boiling water) and the broth made from it.
  *
@@ -14,6 +14,8 @@
  * cube per 100 g is 500 / 100 × the per-100-ml column per 11 g. The label declares no water,
  * vitamins or minerals, and none are invented: the cube carries no water value, and the broth's
  * water is the added water (500 g per 511 g; the cube's own moisture is not declared).
+ *
+ * Each has a twin scored without salt (sodium 0), for lines that ask for a low-sodium or salt-free stock.
  *
  * The broth is cube + water at 11 g per 500 g, per 100 g: every cube value × 11 / 511. Its density
  * is taken as water's (1 g/ml): 11 g of solids in half a litre.
@@ -49,6 +51,9 @@ const sig = (x) => (x === 0 ? 0 : Number(x.toPrecision(4)));
 
 export const CUBE_ID = 9000187;
 export const BROTH_ID = 9000188;
+/** The same cube and broth scored without their salt, for lines that ask for a low-sodium or salt-free stock and for a homemade stock the cube stands in for. */
+export const SALT_FREE_CUBE_ID = 9000190;
+export const SALT_FREE_BROTH_ID = 9000189;
 /** One cube, g, and the broth it makes, g (500 ml of water at 1 g/ml). */
 export const CUBE_G = 11;
 export const WATER_G = 500;
@@ -114,6 +119,13 @@ const custom = [
   },
 ];
 
+/** The salt-free twins: every value of the cube and broth but sodium, which is all the cube's sea salt (the vegetables of one cube carry well under 1 mg); the mass is kept, so one cube still makes 500 ml. */
+const SALT_NOTE = 'scored without salt: the record above with sodium 0, since the sodium is the added sea salt (the dried vegetables of one cube carry well under 1 mg); mass kept so one cube still makes 500 ml';
+custom.push(
+  { ...custom[0], fdcId: SALT_FREE_CUBE_ID, description: 'Stock cube, vegetable, yeast-free, organic (Alnatura), scored without salt', n: { ...custom[0].n, sodium_mg: 0 }, source: `${CUBE_ID} ${SALT_NOTE}; ${custom[0].source}` },
+  { ...custom[1], fdcId: SALT_FREE_BROTH_ID, description: 'Vegetable broth, prepared from Alnatura organic stock cube (1 cube per 500 ml), scored without salt', n: { ...custom[1].n, sodium_mg: 0 }, source: `${BROTH_ID} ${SALT_NOTE}; ${custom[1].source}` },
+);
+
 log('→ writing custom-foods.json…');
 {
   const ids = new Set(custom.map((c) => c.fdcId));
@@ -130,7 +142,8 @@ log('→ writing custom-foods.json…');
 
 log('→ writing usda-foods.json…');
 {
-  const bundled = custom.map((c) => normalizeFood({ ...c }));
+  // The reviewed NOVA group of each record (food-nova-overrides.json) is kept over the name rules.
+  const bundled = custom.map((c) => ({ ...normalizeFood({ ...c }), nova: c.nova }));
   const ids = new Set(custom.map((c) => c.fdcId));
   const lines = readFileSync(path('usda-foods.json'), 'utf8').split('\n').filter((l) => ![...ids].some((id) => l.startsWith(`  {"fdcId":${id},`)));
   const close = lines.lastIndexOf(']');
@@ -166,7 +179,11 @@ log('→ writing fodmap.json…');
   fodmap[`${CUBE_ID}:low-fodmap`] = entry(base);
   fodmap[BROTH_ID] = entry(cube.map((x) => x * dilution));
   fodmap[`${BROTH_ID}:low-fodmap`] = entry(base.map((x) => x * dilution));
+  fodmap[SALT_FREE_CUBE_ID] = fodmap[CUBE_ID];
+  fodmap[`${SALT_FREE_CUBE_ID}:low-fodmap`] = fodmap[`${CUBE_ID}:low-fodmap`];
+  fodmap[SALT_FREE_BROTH_ID] = fodmap[BROTH_ID];
+  fodmap[`${SALT_FREE_BROTH_ID}:low-fodmap`] = fodmap[`${BROTH_ID}:low-fodmap`];
   writeFileSync(path('fodmap.json'), `${JSON.stringify(fodmap)}\n`);
   log(`  cube fructan ${r4(cube[0])} g, GOS ${r4(cube[1])} g per 100 g; broth fructan ${r4(cube[0] * dilution)} g`);
 }
-log(`✓ stock cube ${CUBE_ID} and broth ${BROTH_ID}`);
+log(`✓ stock cube ${CUBE_ID} and broth ${BROTH_ID}, salt-free ${SALT_FREE_CUBE_ID} and ${SALT_FREE_BROTH_ID}`);

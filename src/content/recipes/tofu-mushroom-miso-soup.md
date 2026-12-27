@@ -52,7 +52,7 @@ ingredients:
     note: low-sodium
     grams: 950
     milliliters: 950
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -114,7 +114,7 @@ nutrition:
     carbs_g: 15.3
     fiber_g: 7.5
     sugar_g: 6.1
-    sodium_mg: 2527
+    sodium_mg: 482
     availableCarb_g: 7.8
   glycemic:
     gi: 32
@@ -124,27 +124,27 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.043
-    ageAdjustment: 0.001
+    method: fii v9
+    aromaticAdjustment: -0.042
+    ageAdjustment: 0.002
   balance:
-    score: 5
+    score: 7
     band: moderate
-    nrf: 19.3
+    nrf: 70.9
     nr: 89.8
-    lim: 70.5
+    lim: 18.9
     penalties:
       satFat: 5.6
       freeSugar: 1.1
-      sodium: 63.8
+      sodium: 12.2
     coverage: 0.89
     energySources:
       - name: "extra-firm tofu"
@@ -183,21 +183,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.876
+    load: 9.872
     estimatedShare: 0.207
     ratios:
-      oligos: 9.876
+      oligos: 9.872
       fructose: 0.101
       polyols: 1.447
       lactose: 0
     perServing:
-      fructan_g: 1.827
+      fructan_g: 1.826
       gos_g: 0.193
       excessFructose_g: 0.015
       lactose_g: 0
       sorbitol_g: 0.103
       mannitol_g: 0.289
-      total_g: 2.427
+      total_g: 2.426
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

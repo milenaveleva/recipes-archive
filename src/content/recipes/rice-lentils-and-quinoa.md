@@ -54,7 +54,7 @@ ingredients:
     note: low-sodium
     grams: 720
     milliliters: 720
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
   - raw: 21 g kale, chopped
@@ -134,7 +134,7 @@ nutrition:
     carbs_g: 49.7
     fiber_g: 7.7
     sugar_g: 1.3
-    sodium_mg: 624
+    sodium_mg: 5
     availableCarb_g: 42
   glycemic:
     gi: 57
@@ -144,26 +144,26 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.012
+    method: fii v9
+    aromaticAdjustment: -0.011
   balance:
     score: 6
     band: moderate
-    nrf: 30.2
+    nrf: 41
     nr: 42.7
-    lim: 12.5
+    lim: 1.6
     penalties:
       satFat: 1.3
       freeSugar: 0.2
-      sodium: 10.9
+      sodium: 0.1
     coverage: 0.98
     energySources:
       - name: "brown rice"
@@ -198,10 +198,10 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.583
-    estimatedShare: 0.119
+    load: 2.582
+    estimatedShare: 0.118
     ratios:
-      oligos: 2.583
+      oligos: 2.582
       fructose: 0.076
       polyols: 0.021
       lactose: 0
@@ -212,7 +212,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 0.648
+      total_g: 0.647
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

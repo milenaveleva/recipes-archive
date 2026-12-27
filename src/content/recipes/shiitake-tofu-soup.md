@@ -59,7 +59,7 @@ ingredients:
     item: low-sodium vegetable broth
     grams: 960
     milliliters: 960
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -131,7 +131,7 @@ nutrition:
     carbs_g: 16.1
     fiber_g: 7.9
     sugar_g: 7
-    sodium_mg: 2551
+    sodium_mg: 484
     availableCarb_g: 8.1
   glycemic:
     gi: 39
@@ -141,26 +141,26 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.043
+    method: fii v9
+    aromaticAdjustment: -0.042
   balance:
-    score: 5
+    score: 7
     band: moderate
-    nrf: 18.5
+    nrf: 60.1
     nr: 76.7
-    lim: 58.2
+    lim: 16.7
     penalties:
       satFat: 6
       freeSugar: 0.9
-      sodium: 51.3
+      sodium: 9.7
     coverage: 0.91
     energySources:
       - name: "super-firm tofu"
@@ -197,21 +197,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.336
+    load: 8.331
     estimatedShare: 0.275
     ratios:
-      oligos: 8.336
+      oligos: 8.331
       fructose: 0.06
       polyols: 1.46
       lactose: 0
     perServing:
-      fructan_g: 1.469
-      gos_g: 0.243
+      fructan_g: 1.468
+      gos_g: 0.242
       excessFructose_g: 0.009
       lactose_g: 0
       sorbitol_g: 0.108
       mannitol_g: 0.292
-      total_g: 2.121
+      total_g: 2.12
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

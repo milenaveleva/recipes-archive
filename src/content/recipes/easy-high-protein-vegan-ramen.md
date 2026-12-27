@@ -30,7 +30,7 @@ ingredients:
     quantity: 1
     item: low-sodium vegetable bouillon cube
     grams: 11
-    fdcId: 9000187
+    fdcId: 9000190
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -199,7 +199,7 @@ nutrition:
     carbs_g: 46.1
     fiber_g: 13.7
     sugar_g: 8.8
-    sodium_mg: 1403
+    sodium_mg: 303
     availableCarb_g: 32.3
   glycemic:
     gi: 39
@@ -209,27 +209,27 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 73
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.026
-    ageAdjustment: 0.005
+    method: fii v9
+    aromaticAdjustment: -0.025
+    ageAdjustment: 0.009
   balance:
     score: 7
     band: moderate
-    nrf: 56.4
+    nrf: 70.5
     nr: 77.4
-    lim: 21
+    lim: 6.9
     penalties:
       satFat: 2.7
       freeSugar: 0.3
-      sodium: 18
+      sodium: 3.9
     coverage: 0.97
     energySources:
       - name: "whole-wheat ramen noodles"
@@ -269,21 +269,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.379
-    estimatedShare: 0.078
+    load: 11.396
+    estimatedShare: 0.079
     ratios:
-      oligos: 11.379
+      oligos: 11.396
       fructose: 1.988
       polyols: 1.462
       lactose: 0
     perServing:
-      fructan_g: 1.435
-      gos_g: 1.298
+      fructan_g: 1.438
+      gos_g: 1.299
       excessFructose_g: 0.298
       lactose_g: 0
       sorbitol_g: 0.11
       mannitol_g: 0.292
-      total_g: 3.434
+      total_g: 3.437
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

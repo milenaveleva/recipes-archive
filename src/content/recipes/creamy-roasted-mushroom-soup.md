@@ -84,7 +84,7 @@ ingredients:
     note: low-sodium
     grams: 720
     milliliters: 720
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -129,7 +129,7 @@ nutrition:
     carbs_g: 42.4
     fiber_g: 8.7
     sugar_g: 11.1
-    sodium_mg: 955
+    sodium_mg: 180
     availableCarb_g: 33.7
   glycemic:
     gi: 38
@@ -139,26 +139,26 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 48
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.023
+    method: fii v9
+    aromaticAdjustment: -0.022
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 29.1
+    nrf: 36.5
     nr: 43.3
-    lim: 14.2
+    lim: 6.8
     penalties:
       satFat: 4.8
       freeSugar: 0.2
-      sodium: 9.1
+      sodium: 1.7
     coverage: 0.98
     energySources:
       - name: "cashews"
@@ -198,10 +198,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.655
+    load: 31.653
     estimatedShare: 0.235
     ratios:
-      oligos: 31.655
+      oligos: 31.653
       fructose: 0.912
       polyols: 16.704
       lactose: 0

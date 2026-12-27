@@ -266,11 +266,11 @@ nutrition:
     isCheese: true
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
-    method: fii v8
+    method: fii v9
     aromaticAdjustment: -0.001
-    upfAdjustment: 0.109
+    upfAdjustment: 0.208
   balance:
     score: 4
     band: low

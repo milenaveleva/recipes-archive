@@ -31,7 +31,7 @@ ingredients:
     item: low-sodium vegetable broth
     grams: 660
     milliliters: 660
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp olive oil
@@ -135,7 +135,7 @@ nutrition:
     carbs_g: 38
     fiber_g: 8.7
     sugar_g: 11.1
-    sodium_mg: 756
+    sodium_mg: 46
     availableCarb_g: 29.3
   glycemic:
     gi: 36
@@ -146,25 +146,25 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.021
+    method: fii v9
+    aromaticAdjustment: -0.02
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 40
+    nrf: 53.3
     nr: 61.1
-    lim: 21
+    lim: 7.7
     penalties:
       satFat: 2.5
       freeSugar: 4.4
-      sodium: 14.1
+      sodium: 0.9
     coverage: 0.97
     energySources:
       - name: "cannellini beans"
@@ -199,10 +199,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.144
+    load: 8.142
     estimatedShare: 0.046
     ratios:
-      oligos: 8.144
+      oligos: 8.142
       fructose: 2.871
       polyols: 0
       lactose: 0

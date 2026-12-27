@@ -131,11 +131,11 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v8
+    method: fii v9
     aromaticAdjustment: -0.003
-    upfAdjustment: 0.103
+    upfAdjustment: 0.197
   balance:
     score: 6
     band: moderate

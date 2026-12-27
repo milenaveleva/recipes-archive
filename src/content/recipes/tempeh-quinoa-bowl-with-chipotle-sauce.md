@@ -40,7 +40,7 @@ ingredients:
     quantity: 1
     item: low-sodium vegetable bouillon cube
     grams: 11
-    fdcId: 9000187
+    fdcId: 9000190
     matchConfidence: medium
     cooking: baked
   - raw: 2 tbsp low-sodium soy sauce
@@ -225,7 +225,7 @@ nutrition:
     carbs_g: 86.7
     fiber_g: 18.9
     sugar_g: 12.1
-    sodium_mg: 1354
+    sodium_mg: 914
     availableCarb_g: 67.5
   glycemic:
     gi: 45
@@ -236,25 +236,25 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.015
+    method: fii v9
+    aromaticAdjustment: -0.014
   balance:
     score: 7
     band: moderate
-    nrf: 54.8
+    nrf: 57.7
     nr: 67.2
-    lim: 12.3
+    lim: 9.4
     penalties:
       satFat: 2.4
       freeSugar: 1.1
-      sodium: 8.9
+      sodium: 6
     coverage: 0.99
     energySources:
       - name: "quinoa"
@@ -297,21 +297,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.309
-    estimatedShare: 0.074
+    load: 8.315
+    estimatedShare: 0.075
     ratios:
-      oligos: 8.309
+      oligos: 8.315
       fructose: 2.481
       polyols: 0.036
       lactose: 0
     perServing:
-      fructan_g: 1.138
+      fructan_g: 1.139
       gos_g: 0.801
       excessFructose_g: 0.372
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0
-      total_g: 2.318
+      total_g: 2.32
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

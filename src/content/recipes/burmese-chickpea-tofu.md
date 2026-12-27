@@ -58,7 +58,7 @@ ingredients:
     item: low-sodium vegetable broth
     grams: 480
     milliliters: 480
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
   - raw: 360 ml water
@@ -82,7 +82,7 @@ nutrition:
     carbs_g: 18.6
     fiber_g: 3.6
     sugar_g: 3.5
-    sodium_mg: 364
+    sodium_mg: 20
     availableCarb_g: 15
   glycemic:
     gi: 60
@@ -92,26 +92,26 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.2
     band: neutral
-    method: fii v8
+    method: fii v9
     aromaticAdjustment: -0.015
   balance:
     score: 6
     band: moderate
-    nrf: 34
+    nrf: 46.9
     nr: 49.6
-    lim: 15.6
+    lim: 2.7
     penalties:
       satFat: 1.6
       freeSugar: 0.3
-      sodium: 13.7
+      sodium: 0.8
     coverage: 0.97
     energySources:
       - name: "chickpea flour"
@@ -135,10 +135,10 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.533
+    load: 2.532
     estimatedShare: 0.062
     ratios:
-      oligos: 2.533
+      oligos: 2.532
       fructose: 0.017
       polyols: 0
       lactose: 0

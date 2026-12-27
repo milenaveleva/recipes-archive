@@ -123,7 +123,7 @@ nutrition:
   inflammation:
     score: 0.1
     band: neutral
-    method: fii v8
+    method: fii v9
   balance:
     score: 5
     band: moderate

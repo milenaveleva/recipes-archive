@@ -74,7 +74,7 @@ ingredients:
     note: low sodium
     grams: 960
     milliliters: 960
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -215,7 +215,7 @@ nutrition:
     carbs_g: 113.5
     fiber_g: 20.7
     sugar_g: 13.1
-    sodium_mg: 1006
+    sodium_mg: 317
     availableCarb_g: 92.7
   glycemic:
     gi: 37
@@ -226,26 +226,26 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.024
-    ageAdjustment: 0.005
+    method: fii v9
+    aromaticAdjustment: -0.023
+    ageAdjustment: 0.011
   balance:
     score: 6
     band: moderate
-    nrf: 33.5
+    nrf: 37.5
     nr: 41.8
-    lim: 8.3
+    lim: 4.2
     penalties:
       satFat: 1.8
       freeSugar: 0.5
-      sodium: 5.9
+      sodium: 1.9
     coverage: 0.99
     energySources:
       - name: "whole-wheat pasta"
@@ -284,21 +284,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.27
+    load: 11.269
     estimatedShare: 0.084
     ratios:
-      oligos: 11.27
+      oligos: 11.269
       fructose: 2.129
       polyols: 0.343
       lactose: 0
     perServing:
-      fructan_g: 1.673
+      fructan_g: 1.672
       gos_g: 1.054
       excessFructose_g: 0.319
       lactose_g: 0
       sorbitol_g: 0.069
       mannitol_g: 0.001
-      total_g: 3.116
+      total_g: 3.115
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

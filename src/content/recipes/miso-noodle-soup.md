@@ -23,7 +23,7 @@ ingredients:
     item: low-sodium vegetable broth
     grams: 960
     milliliters: 960
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -133,7 +133,7 @@ nutrition:
     carbs_g: 17.7
     fiber_g: 8.6
     sugar_g: 5.4
-    sodium_mg: 1835
+    sodium_mg: 457
     availableCarb_g: 9.1
   glycemic:
     gi: 72
@@ -143,26 +143,26 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v8
+    method: fii v9
     ageAdjustment: 0.001
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 41.8
+    nrf: 69.5
     nr: 84.1
-    lim: 42.3
+    lim: 14.6
     penalties:
       satFat: 4.8
       freeSugar: 0.6
-      sodium: 36.9
+      sodium: 9.2
     coverage: 0.94
     energySources:
       - name: "firm tofu"
@@ -202,10 +202,10 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.225
+    load: 3.221
     estimatedShare: 0.543
     ratios:
-      oligos: 3.225
+      oligos: 3.221
       fructose: 0
       polyols: 0.622
       lactose: 0

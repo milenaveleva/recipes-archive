@@ -107,7 +107,7 @@ ingredients:
     item: low-sodium vegetable broth
     grams: 360
     milliliters: 360
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
   - raw: 240 g quinoa, dry
@@ -148,7 +148,7 @@ nutrition:
     carbs_g: 93.9
     fiber_g: 12.8
     sugar_g: 21.7
-    sodium_mg: 653
+    sodium_mg: 136
     availableCarb_g: 81
   glycemic:
     gi: 48
@@ -159,26 +159,26 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.031
-    ageAdjustment: 0.004
+    method: fii v9
+    aromaticAdjustment: -0.03
+    ageAdjustment: 0.007
   balance:
     score: 6
     band: moderate
-    nrf: 41.7
+    nrf: 45.5
     nr: 49
-    lim: 7.3
+    lim: 3.4
     penalties:
       satFat: 2.1
       freeSugar: 0.3
-      sodium: 4.9
+      sodium: 1
     coverage: 0.99
     energySources:
       - name: "quinoa"
@@ -218,10 +218,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.361
+    load: 11.36
     estimatedShare: 0.029
     ratios:
-      oligos: 11.361
+      oligos: 11.36
       fructose: 5.199
       polyols: 0.059
       lactose: 0

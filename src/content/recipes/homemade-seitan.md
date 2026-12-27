@@ -113,11 +113,11 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
-    method: fii v8
-    aromaticAdjustment: -0.023
-    upfAdjustment: 0.109
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v9
+    aromaticAdjustment: -0.022
+    upfAdjustment: 0.208
   balance:
     score: 6
     band: moderate

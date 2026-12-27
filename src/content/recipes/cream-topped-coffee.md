@@ -75,8 +75,8 @@ nutrition:
   inflammation:
     score: 0.4
     band: mildly-pro-inflammatory
-    method: fii v8
-    upfAdjustment: 0.083
+    method: fii v9
+    upfAdjustment: 0.16
   balance:
     score: 1
     band: poor

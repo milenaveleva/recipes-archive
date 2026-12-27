@@ -131,9 +131,9 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
-    method: fii v8
+    method: fii v9
   balance:
     score: 5
     band: moderate
@@ -191,7 +191,7 @@ nutrition:
       lactose: 0.019
     perServing:
       fructan_g: 0.677
-      gos_g: 0.04
+      gos_g: 0.039
       excessFructose_g: 0.027
       lactose_g: 0.019
       sorbitol_g: 0.091

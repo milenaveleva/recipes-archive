@@ -712,6 +712,9 @@ export const HOUSE_FOODS = {
   /** The house vegetable broth: the owner's stock cube (stockCube) made up at one per 500 ml. */
   vegetableBroth: 9000188,
   stockCube: 9000187,
+  /** The house broth and cube scored without their salt: a line asking for a low-sodium or salt-free stock, and a homemade stock the house broth stands in for. */
+  saltFreeVegetableBroth: 9000189,
+  saltFreeStockCube: 9000190,
   /** A low-FODMAP (onion- and garlic-free) vegetable broth: the generic ready-to-serve record. */
   lowFodmapVegetableBroth: 171583,
   honey: 169640,
@@ -773,6 +776,9 @@ export const UNFORTIFIED_PLANT_MILK: Readonly<Record<number, number>> = {
   89030207: HOUSE_FOODS.soyMilk, // Soya drink, calcium
   89031246: HOUSE_FOODS.soyMilk, // Soya drink, vitamins
 };
+
+/** A stock, broth or bouillon line that asks for a low-sodium or salt-free kind. */
+export const SALT_FREE_STOCK = /\b(low|reduced|less)[- ]?(sodium|salt)\b|\bno[- ]salt\b|\bsalt[- ]free\b|\bsodium[- ]free\b|\bunsalted\b|\bwithout salt\b/i;
 
 /** A stock, broth or bouillon line that names the low-FODMAP (onion- and garlic-free) kind. */
 export const LOW_FODMAP_STOCK = /\blow[- ]?fodmap\b|\bfodmap[- ]friendly\b|\b(onion|garlic)[- ](and[- ](onion|garlic)[- ])?free\b/i;
@@ -1487,6 +1493,11 @@ export function normalizeIngredient(
   if (cur.fdcId != null && SAME_FOOD_RECORDS[cur.fdcId] != null) {
     const to = SAME_FOOD_RECORDS[cur.fdcId];
     set({ fdcId: ctx.lowFodmap && cubeStock(to) ? HOUSE_FOODS.lowFodmapVegetableBroth : to }, 'one record per food');
+  }
+  // The house broth or cube on a line asking for a low-sodium or salt-free stock → its salt-free twin.
+  if (SALT_FREE_STOCK.test(cur.raw)) {
+    if (cur.fdcId === HOUSE_FOODS.vegetableBroth) set({ fdcId: HOUSE_FOODS.saltFreeVegetableBroth }, 'salt-free house broth');
+    else if (cur.fdcId === HOUSE_FOODS.stockCube) set({ fdcId: HOUSE_FOODS.saltFreeStockCube }, 'salt-free house cube');
   }
   // An extra virgin olive oil keeps the olive phenolics that refining strips: its own record.
   if (cur.fdcId === HOUSE_FOODS.oliveOil && EXTRA_VIRGIN.test(cur.raw)) set({ fdcId: HOUSE_FOODS.extraVirginOliveOil }, 'extra virgin olive oil record');

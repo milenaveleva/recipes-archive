@@ -144,7 +144,7 @@ ingredients:
     item: low-sodium vegetable broth
     grams: 240
     milliliters: 240
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
   - raw: 2 tsp apple cider vinegar
@@ -188,7 +188,7 @@ nutrition:
     carbs_g: 121.2
     fiber_g: 20.6
     sugar_g: 13.2
-    sodium_mg: 436
+    sodium_mg: 178
     availableCarb_g: 100.6
   glycemic:
     gi: 47
@@ -204,21 +204,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.025
-    ageAdjustment: 0.008
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v9
+    aromaticAdjustment: -0.024
+    ageAdjustment: 0.015
   balance:
     score: 8
     band: high
-    nrf: 86.7
+    nrf: 88.7
     nr: 90.7
-    lim: 3.9
+    lim: 2
     penalties:
       satFat: 0.6
       freeSugar: 0.1
-      sodium: 3.3
+      sodium: 1.3
     coverage: 0.99
     energySources:
       - name: "whole-wheat pasta"
@@ -258,16 +258,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.806
+    load: 16.805
     estimatedShare: 0.011
     ratios:
-      oligos: 16.806
+      oligos: 16.805
       fructose: 2.318
       polyols: 4.535
       lactose: 0
     perServing:
       fructan_g: 3.155
-      gos_g: 0.526
+      gos_g: 0.525
       excessFructose_g: 0.348
       lactose_g: 0
       sorbitol_g: 0

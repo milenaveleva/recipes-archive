@@ -113,7 +113,7 @@ ingredients:
     note: low sodium
     grams: 1440
     milliliters: 1440
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -181,7 +181,7 @@ nutrition:
     carbs_g: 56.6
     fiber_g: 15.5
     sugar_g: 15.4
-    sodium_mg: 1775
+    sodium_mg: 225
     availableCarb_g: 40.8
   glycemic:
     gi: 21
@@ -191,26 +191,26 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 72
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.022
+    method: fii v9
+    aromaticAdjustment: -0.021
   balance:
-    score: 7
-    band: moderate
-    nrf: 71.8
+    score: 8
+    band: high
+    nrf: 92.8
     nr: 99
-    lim: 27.1
+    lim: 6.2
     penalties:
       satFat: 2.4
       freeSugar: 0.7
-      sodium: 24
+      sodium: 3
     coverage: 0.96
     energySources:
       - name: "red lentils"
@@ -250,10 +250,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.851
-    estimatedShare: 0.082
+    load: 9.847
+    estimatedShare: 0.081
     ratios:
-      oligos: 9.851
+      oligos: 9.847
       fructose: 0.196
       polyols: 1.5
       lactose: 0
@@ -264,7 +264,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.114
       mannitol_g: 0.3
-      total_g: 2.729
+      total_g: 2.728
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

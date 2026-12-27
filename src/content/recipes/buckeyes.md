@@ -88,9 +88,9 @@ nutrition:
   inflammation:
     score: 0.2
     band: neutral
-    method: fii v8
-    ageAdjustment: 0.016
-    upfAdjustment: 0.013
+    method: fii v9
+    ageAdjustment: 0.03
+    upfAdjustment: 0.024
   balance:
     score: 2
     band: poor

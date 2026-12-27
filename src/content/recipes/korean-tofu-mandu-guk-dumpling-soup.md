@@ -136,11 +136,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
-    method: fii v8
-    aromaticAdjustment: -0.036
-    upfAdjustment: 0.105
+    method: fii v9
+    aromaticAdjustment: -0.035
+    ageAdjustment: 0.001
+    upfAdjustment: 0.201
   balance:
     score: 3
     band: low
@@ -190,21 +191,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.054
+    load: 5.051
     estimatedShare: 0.243
     ratios:
-      oligos: 5.054
+      oligos: 5.051
       fructose: 0.03
       polyols: 0.088
       lactose: 0
     perServing:
       fructan_g: 0.959
-      gos_g: 0.161
+      gos_g: 0.16
       excessFructose_g: 0.005
       lactose_g: 0
       sorbitol_g: 0.018
       mannitol_g: 0
-      total_g: 1.142
+      total_g: 1.141
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
@@ -224,6 +225,7 @@ nutrition:
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - "Dietary AGE penalty (estimate): Zhang 2024 CML database; Linkens 2022 low- and high-AGE diet arms"
     - "Ultra-processing penalty (estimate): NOVA 4 energy share, Millar 2025 quartile anchors"
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)

@@ -382,7 +382,7 @@ describe('dietary-AGE and ultra-processing penalties (outside the parameter tabl
 
   it('leaves the table’s total weight to the table: the penalties are not parameters', () => {
     expect(W).toBe(PARAMS.parameters.reduce((s, p) => s + p.weight, 0));
-    expect(W).toBe(5.75);
+    expect(W).toBe(6);
     expect(PARAMS.parameters.map((p) => p.key)).not.toContain('dietaryAge');
     expect(PARAMS.parameters.map((p) => p.key)).not.toContain('ultraProcessing');
   });
@@ -395,7 +395,7 @@ describe('dietary-AGE and ultra-processing penalties (outside the parameter tabl
     expect(ageAdjustment([food(100)])).toBeNull();
   });
 
-  it('grows with the CML density above the anchor and stops at its cap (largest effect ≈ 0.11)', () => {
+  it('grows with the CML density above the anchor and stops at its cap (largest effect ≈ 0.21)', () => {
     const { center, unit } = ageAnchors();
     const one = ageAdjustment([food(100, center + unit)])!;
     expect(one.z).toBeCloseTo(1, 10);
@@ -403,8 +403,8 @@ describe('dietary-AGE and ultra-processing penalties (outside the parameter tabl
     const capped = ageAdjustment([food(100, center + 10 * unit)])!;
     expect(capped.z).toBe(age.cap);
     expect(capped.delta).toBeCloseTo((age.weight * age.cap) / (W * PARAMS.rawScale), 3);
-    expect(capped.delta).toBeGreaterThan(0.1);
-    expect(capped.delta).toBeLessThan(0.12);
+    expect(capped.delta).toBeGreaterThan(0.2);
+    expect(capped.delta).toBeLessThan(0.22);
   });
 
   it('weights the penalty by the energy share of the ingredients that report CML (unknown, not zero)', () => {
@@ -432,7 +432,7 @@ describe('dietary-AGE and ultra-processing penalties (outside the parameter tabl
     expect(at(100).z).toBe(upf.cap);
     expect(at(40).delta).toBeCloseTo((upf.weight * upf.cap) / 2 / (W * PARAMS.rawScale), 3);
     expect(at(100).delta).toBeCloseTo((upf.weight * upf.cap) / (W * PARAMS.rawScale), 3);
-    expect(at(100).delta).toBeLessThan(0.12);
+    expect(at(100).delta).toBeLessThan(0.22);
     expect(upfAdjustment(null)).toBeNull();
   });
 

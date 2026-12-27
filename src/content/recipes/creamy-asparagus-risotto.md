@@ -148,7 +148,7 @@ nutrition:
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
-    method: fii v8
+    method: fii v9
   balance:
     score: 4
     band: low
@@ -204,7 +204,7 @@ nutrition:
       lactose: 0.158
     perServing:
       fructan_g: 0.956
-      gos_g: 0.04
+      gos_g: 0.039
       excessFructose_g: 0.13
       lactose_g: 0.158
       sorbitol_g: 0

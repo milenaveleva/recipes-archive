@@ -139,9 +139,9 @@ nutrition:
   inflammation:
     score: -1.1
     band: anti-inflammatory
-    method: fii v8
-    ageAdjustment: 0.006
-    upfAdjustment: 0.023
+    method: fii v9
+    ageAdjustment: 0.011
+    upfAdjustment: 0.044
   balance:
     score: 7
     band: moderate

@@ -216,9 +216,9 @@ nutrition:
   inflammation:
     score: 0
     band: neutral
-    method: fii v8
-    aromaticAdjustment: -0.025
-    upfAdjustment: 0.02
+    method: fii v9
+    aromaticAdjustment: -0.024
+    upfAdjustment: 0.039
   balance:
     score: 2
     band: poor
@@ -261,10 +261,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.807
+    load: 15.805
     estimatedShare: 0.19
     ratios:
-      oligos: 15.807
+      oligos: 15.805
       fructose: 0.148
       polyols: 0.079
       lactose: 0

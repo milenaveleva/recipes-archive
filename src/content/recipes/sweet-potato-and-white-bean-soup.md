@@ -126,7 +126,7 @@ ingredients:
     item: low-sodium vegetable broth
     grams: 1440
     milliliters: 1440
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -174,7 +174,7 @@ nutrition:
     carbs_g: 91.8
     fiber_g: 16
     sugar_g: 18.4
-    sodium_mg: 1693
+    sodium_mg: 144
     availableCarb_g: 75.7
   glycemic:
     gi: 40
@@ -184,27 +184,27 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.032
-    ageAdjustment: 0.015
+    method: fii v9
+    aromaticAdjustment: -0.031
+    ageAdjustment: 0.028
   balance:
     score: 7
     band: moderate
-    nrf: 57
+    nrf: 68.5
     nr: 77.8
-    lim: 20.8
+    lim: 9.3
     penalties:
       satFat: 7.9
       freeSugar: 0.3
-      sodium: 12.6
+      sodium: 1.1
     coverage: 0.98
     energySources:
       - name: "sweet potatoes"
@@ -248,16 +248,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.274
+    load: 11.27
     estimatedShare: 0.074
     ratios:
-      oligos: 11.274
+      oligos: 11.27
       fructose: 0.281
       polyols: 3.259
       lactose: 0
     perServing:
-      fructan_g: 1.989
-      gos_g: 0.578
+      fructan_g: 1.988
+      gos_g: 0.577
       excessFructose_g: 0.042
       lactose_g: 0
       sorbitol_g: 0.067

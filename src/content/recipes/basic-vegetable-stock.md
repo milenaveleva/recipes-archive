@@ -135,15 +135,15 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 750 ml strained vegetable stock (what this recipe makes, 250 ml per serving; scored as the house vegetable broth)
+  - raw: 750 ml strained vegetable stock (what this recipe makes, 250 ml per serving; scored as the house vegetable broth without salt)
     group: What it makes
     quantity: 750
     unit: ml
     item: strained vegetable stock
-    note: what this recipe makes, 250 ml per serving; scored as the house vegetable broth
+    note: what this recipe makes, 250 ml per serving; scored as the house vegetable broth without salt
     grams: 750
     milliliters: 750
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: medium
     proxyOk: true
     yieldLine: true
@@ -157,7 +157,7 @@ nutrition:
     carbs_g: 1
     fiber_g: 0.5
     sugar_g: 0.5
-    sodium_mg: 1076
+    sodium_mg: 0
     availableCarb_g: 0.5
   glycemic:
     gi: 0
@@ -167,21 +167,21 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 5
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   balance:
     score: 1
     band: poor
-    nrf: -486.2
+    nrf: -6.2
     nr: 29.4
-    lim: 515.6
+    lim: 35.7
     penalties:
       satFat: 25.1
       freeSugar: 10.6
-      sodium: 479.9
+      sodium: 0
     coverage: 0
     energySources:
       - name: "strained vegetable stock"
@@ -198,10 +198,10 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.643
+    load: 0.64
     estimatedShare: 1
     ratios:
-      oligos: 0.643
+      oligos: 0.64
       fructose: 0
       polyols: 0
       lactose: 0
@@ -212,7 +212,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.129
+      total_g: 0.128
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

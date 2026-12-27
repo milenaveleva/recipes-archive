@@ -167,7 +167,7 @@ nutrition:
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
-    method: fii v8
+    method: fii v9
     aromaticAdjustment: -0.012
   balance:
     score: 5
@@ -220,10 +220,10 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.227
+    load: 5.226
     estimatedShare: 0.032
     ratios:
-      oligos: 5.227
+      oligos: 5.226
       fructose: 0.963
       polyols: 0
       lactose: 0.015

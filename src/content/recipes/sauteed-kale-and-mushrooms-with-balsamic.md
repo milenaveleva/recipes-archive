@@ -24,7 +24,7 @@ ingredients:
     note: low-sodium
     grams: 120
     milliliters: 120
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
   - raw: 150 g lacinato kale, stems removed, roughly chopped
@@ -119,7 +119,7 @@ nutrition:
     carbs_g: 7.3
     fiber_g: 3.5
     sugar_g: 3.4
-    sodium_mg: 198
+    sodium_mg: 26
     availableCarb_g: 2.7
   glycemic:
     gi: 24
@@ -130,25 +130,25 @@ nutrition:
     measuredGiPct: 35
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.9
     band: anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.016
+    method: fii v9
+    aromaticAdjustment: -0.015
   balance:
     score: 10
     band: excellent
-    nrf: 171
+    nrf: 183.4
     nr: 188.2
-    lim: 17.2
+    lim: 4.8
     penalties:
       satFat: 2.7
       freeSugar: 0.3
-      sodium: 14.2
+      sodium: 1.9
     coverage: 0.97
     energySources:
       - name: "hemp seeds"
@@ -188,7 +188,7 @@ nutrition:
     load: 4.99
     estimatedShare: 0
     ratios:
-      oligos: 2.098
+      oligos: 2.097
       fructose: 0.393
       polyols: 4.99
       lactose: 0.002

@@ -72,7 +72,7 @@ ingredients:
     note: low sodium
     grams: 80
     milliliters: 80
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
   - raw: 1 ½ tbsp nutritional yeast
@@ -138,7 +138,7 @@ ingredients:
     note: low sodium
     grams: 180
     milliliters: 180
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
   - raw: 80 ml water
@@ -201,7 +201,7 @@ nutrition:
     carbs_g: 57.7
     fiber_g: 12.2
     sugar_g: 5.1
-    sodium_mg: 820
+    sodium_mg: 261
     availableCarb_g: 45.5
   glycemic:
     gi: 45
@@ -211,26 +211,26 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 40
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.026
+    method: fii v9
+    aromaticAdjustment: -0.025
   balance:
     score: 7
     band: moderate
-    nrf: 51.2
+    nrf: 56.9
     nr: 62
-    lim: 10.8
+    lim: 5.1
     penalties:
       satFat: 2.2
       freeSugar: 0.3
-      sodium: 8.3
+      sodium: 2.6
     coverage: 0.99
     energySources:
       - name: "white beans"
@@ -269,10 +269,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.139
+    load: 19.138
     estimatedShare: 0.111
     ratios:
-      oligos: 19.139
+      oligos: 19.138
       fructose: 1.54
       polyols: 0.052
       lactose: 0.014
@@ -283,7 +283,7 @@ nutrition:
       lactose_g: 0.014
       sorbitol_g: 0.01
       mannitol_g: 0
-      total_g: 4.707
+      total_g: 4.706
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

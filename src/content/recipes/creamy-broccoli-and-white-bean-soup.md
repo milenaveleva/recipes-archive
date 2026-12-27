@@ -113,7 +113,7 @@ ingredients:
     item: low-sodium vegetable broth
     grams: 960
     milliliters: 960
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -178,7 +178,7 @@ nutrition:
     carbs_g: 46.2
     fiber_g: 18.5
     sugar_g: 6.8
-    sodium_mg: 1159
+    sodium_mg: 125
     availableCarb_g: 27.6
   glycemic:
     gi: 31
@@ -189,26 +189,26 @@ nutrition:
     measuredGiPct: 66
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.029
-    ageAdjustment: 0.01
+    method: fii v9
+    aromaticAdjustment: -0.028
+    ageAdjustment: 0.019
   balance:
     score: 9
     band: high
-    nrf: 149.3
+    nrf: 163.5
     nr: 168.3
-    lim: 18.9
+    lim: 4.8
     penalties:
       satFat: 2.7
       freeSugar: 0.4
-      sodium: 15.9
+      sodium: 1.7
     coverage: 0.97
     energySources:
       - name: "white beans"
@@ -247,10 +247,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.823
+    load: 10.821
     estimatedShare: 0.085
     ratios:
-      oligos: 10.823
+      oligos: 10.821
       fructose: 5.781
       polyols: 2.402
       lactose: 0

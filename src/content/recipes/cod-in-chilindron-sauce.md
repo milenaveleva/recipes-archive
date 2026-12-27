@@ -152,10 +152,10 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.023
+    method: fii v9
+    aromaticAdjustment: -0.022
   balance:
     score: 8
     band: high
@@ -211,7 +211,7 @@ nutrition:
       lactose: 0
     perServing:
       fructan_g: 1.031
-      gos_g: 0.055
+      gos_g: 0.054
       excessFructose_g: 0.32
       lactose_g: 0
       sorbitol_g: 0

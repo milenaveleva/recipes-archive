@@ -235,7 +235,7 @@ describe('text markers agree with the reviewed food classifications (one source 
    * extract, flavouring or other cosmetic additive, so NOVA 3 by Monteiro 2019's ingredient test) and
    * the broth made from it. A line matched to them takes their reviewed group, as the marker defers.
    */
-  const LABEL_REVIEWED = new Set([9000187, 9000188]);
+  const LABEL_REVIEWED = new Set([9000187, 9000188, 9000189, 9000190]);
   const containerMarker = NOVA_MARKERS.find((m) => m.byAdditions)!;
 
   it('reading a reviewed food\'s own name never puts it above its reviewed group', () => {

@@ -117,7 +117,7 @@ ingredients:
     note: low sodium
     grams: 960
     milliliters: 960
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -204,7 +204,7 @@ nutrition:
     carbs_g: 78.6
     fiber_g: 19.7
     sugar_g: 18.9
-    sodium_mg: 1868
+    sodium_mg: 490
     availableCarb_g: 58.1
   glycemic:
     gi: 40
@@ -214,26 +214,26 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -1.2
     band: anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.027
+    method: fii v9
+    aromaticAdjustment: -0.026
   balance:
     score: 8
     band: high
-    nrf: 76.9
+    nrf: 91.5
     nr: 98.6
-    lim: 21.7
+    lim: 7.2
     penalties:
       satFat: 1.6
       freeSugar: 0.4
-      sodium: 19.7
+      sodium: 5.2
     coverage: 0.97
     energySources:
       - name: "quinoa"
@@ -275,10 +275,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.667
-    estimatedShare: 0.058
+    load: 13.663
+    estimatedShare: 0.057
     ratios:
-      oligos: 13.667
+      oligos: 13.663
       fructose: 1.358
       polyols: 3.667
       lactose: 0

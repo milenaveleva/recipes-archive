@@ -105,7 +105,7 @@ ingredients:
     item: low-sodium vegetable broth
     grams: 600
     milliliters: 600
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
   - raw: black pepper to taste
@@ -234,7 +234,7 @@ nutrition:
     carbs_g: 101.8
     fiber_g: 19.4
     sugar_g: 19.6
-    sodium_mg: 954
+    sodium_mg: 438
     availableCarb_g: 82.4
   glycemic:
     gi: 23
@@ -245,25 +245,25 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.02
+    method: fii v9
+    aromaticAdjustment: -0.019
   balance:
     score: 7
     band: moderate
-    nrf: 52.4
+    nrf: 56.1
     nr: 62.2
-    lim: 9.8
+    lim: 6.1
     penalties:
       satFat: 1
       freeSugar: 2
-      sodium: 6.8
+      sodium: 3.1
     coverage: 0.99
     energySources:
       - name: "green lentil penne"
@@ -303,10 +303,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.3
+    load: 11.298
     estimatedShare: 0.051
     ratios:
-      oligos: 11.3
+      oligos: 11.298
       fructose: 7.188
       polyols: 0
       lactose: 0.008

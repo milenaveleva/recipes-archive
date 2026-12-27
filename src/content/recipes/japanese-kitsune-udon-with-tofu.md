@@ -144,8 +144,8 @@ nutrition:
   inflammation:
     score: -0.1
     band: neutral
-    method: fii v8
-    ageAdjustment: 0.01
+    method: fii v9
+    ageAdjustment: 0.018
   balance:
     score: 5
     band: moderate
@@ -194,10 +194,10 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.7
+    load: 5.696
     estimatedShare: 0.371
     ratios:
-      oligos: 5.7
+      oligos: 5.696
       fructose: 2.126
       polyols: 0.008
       lactose: 0

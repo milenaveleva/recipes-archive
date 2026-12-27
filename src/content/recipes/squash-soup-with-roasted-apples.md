@@ -83,7 +83,7 @@ ingredients:
     item: low-sodium vegetable stock
     grams: 960
     milliliters: 960
-    fdcId: 9000188
+    fdcId: 9000189
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -157,7 +157,7 @@ nutrition:
     carbs_g: 49.8
     fiber_g: 9.8
     sugar_g: 18
-    sodium_mg: 1565
+    sodium_mg: 532
     availableCarb_g: 39.5
   glycemic:
     gi: 47
@@ -167,26 +167,26 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
-    method: fii v8
-    aromaticAdjustment: -0.022
+    method: fii v9
+    aromaticAdjustment: -0.021
   balance:
     score: 7
     band: moderate
-    nrf: 53.2
+    nrf: 61.4
     nr: 74.5
-    lim: 21.3
+    lim: 13.1
     penalties:
       satFat: 8.8
       freeSugar: 0.2
-      sodium: 12.4
+      sodium: 4.2
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
@@ -231,7 +231,7 @@ nutrition:
     load: 33.948
     estimatedShare: 0.008
     ratios:
-      oligos: 6.888
+      oligos: 6.885
       fructose: 32.498
       polyols: 4.077
       lactose: 0

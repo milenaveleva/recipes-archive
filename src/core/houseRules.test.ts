@@ -1011,3 +1011,16 @@ describe('vegetable stock in a low-FODMAP recipe', () => {
     expect(normalizeIngredient({ raw: '500 ml vegetable broth', fdcId: 82025948, grams: 500 }, { lowFodmap: true }).value.fdcId).toBe(HOUSE_FOODS.lowFodmapVegetableBroth);
   });
 });
+
+describe('low-sodium and salt-free stock', () => {
+  it('takes the salt-free house broth or cube when the line asks for a low-sodium or salt-free stock', () => {
+    expect(normalizeIngredient({ raw: '960 ml low-sodium vegetable broth', fdcId: 171583, grams: 960 }, {}).value.fdcId).toBe(HOUSE_FOODS.saltFreeVegetableBroth);
+    expect(normalizeIngredient({ raw: '720 ml vegetable broth, low sodium', fdcId: 9000188, grams: 720 }, {}).value.fdcId).toBe(HOUSE_FOODS.saltFreeVegetableBroth);
+    expect(normalizeIngredient({ raw: '1 low-sodium vegetable bouillon cube', fdcId: 9000187, grams: 11 }, {}).value.fdcId).toBe(HOUSE_FOODS.saltFreeStockCube);
+  });
+
+  it('keeps the salted house broth for a plain stock line and the low-FODMAP broth in a low-FODMAP recipe', () => {
+    expect(normalizeIngredient({ raw: '960 ml vegetable broth', fdcId: 9000188, grams: 960 }, {}).value.fdcId).toBe(HOUSE_FOODS.vegetableBroth);
+    expect(normalizeIngredient({ raw: '960 ml low-sodium vegetable broth', fdcId: 171583, grams: 960 }, { lowFodmap: true }).value.fdcId).toBe(HOUSE_FOODS.lowFodmapVegetableBroth);
+  });
+});
