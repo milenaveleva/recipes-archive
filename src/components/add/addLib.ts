@@ -20,7 +20,7 @@ import {
   STARCH_FORMS,
   type StarchForm,
   type FoodScoring,
-  cookIngredient,
+  cookIngredient, lineCml,
   dataSourcesFor as dataSourcesForShared,
   fodmapFor,
   NATIONAL_TABLE_CREDITS,
@@ -45,6 +45,8 @@ import type { NutriFoodTable } from '../../core/nutriscoreDish';
 import polyphenolData from '../../data/polyphenols.json';
 import betaCaroteneData from '../../data/beta-carotene.json';
 import fodmapData from '../../data/fodmap.json';
+import ageData from '../../data/dietary-age.json';
+import { bakeKindOf, type AgeTable } from '../../core/dietaryAge';
 import { storedFodmap, type FodmapTable } from '../../core/fodmap';
 
 // In-memory food cache, populated by loadFoods() (browser) or primeFoods() (tests/SSR).
@@ -509,7 +511,8 @@ function rowRaw(r: IngredientRow): string {
 
 /** Map review rows to the scoring engine's shape (adds GI, measured-GI flag, FVL and the
  *  NOVA marker text per match; the inflammation score is computed from nutrients). */
-export function rowsToScored(rows: IngredientRow[]): ScoredIngredient[] {
+export function rowsToScored(rows: IngredientRow[], options: { course?: string | null; title?: string | null } = {}): ScoredIngredient[] {
+  const age = { table: ageData as unknown as AgeTable, bake: bakeKindOf(options.course, options.title) };
   return rows
     .filter((r) => !r.parsed.isGroupHeader)
     .map((r) => {
@@ -517,6 +520,7 @@ export function rowsToScored(rows: IngredientRow[]): ScoredIngredient[] {
       const s = scoringFor(r.selectedFdcId);
       // Same cooked view as the rescorer (recipeScore.toScored), so the authored block reproduces.
       const cooked = cookIngredient(eatenGrams(r), nutrientsFor(food), food, r.cooking, r.excludeFromNutrition, r.prep, rowRaw(r), { liquid: r.liquid, starchForm: r.starchForm });
+      const cml = r.excludeFromNutrition ? undefined : lineCml(age, eatenGrams(r), food, { fdcId: r.selectedFdcId ?? undefined, cooking: r.cooking ?? undefined, prep: r.prep ?? undefined, liquid: r.liquid ?? undefined, starchForm: r.starchForm ?? undefined, raw: rowRaw(r) }, cooked.grams);
       return {
         grams: cooked.grams,
         rawGrams: eatenGrams(r),
@@ -525,6 +529,7 @@ export function rowsToScored(rows: IngredientRow[]): ScoredIngredient[] {
         prep: r.prep,
         cooking: r.cooking,
         nutrients: cooked.nutrients,
+        ...(cml ? { cml } : {}),
         gi: giFor(s, r).gi,
         giMeasured: giFor(s, r).measured,
         giNonGlycemicShare: nonGlycemicShare(s, food),
@@ -549,7 +554,7 @@ export function computeRecipeScores(
   servings: number,
   options: ScoreOptions = {},
 ): ScoreResult {
-  const scores = computeScores(rowsToScored(rows), clampServings(servings), options);
+  const scores = computeScores(rowsToScored(rows, options), clampServings(servings), options);
   const fodmap = fodmapFor(
     rows.map((r) => ({ grams: eatenGrams(r), fdcId: r.selectedFdcId, cooking: r.cooking, excludeFromNutrition: r.excludeFromNutrition, liquid: r.liquid, canned: r.canned, infused: r.infused, prep: r.prep, raw: rowRaw(r), item: r.parsed.item })),
     clampServings(servings),

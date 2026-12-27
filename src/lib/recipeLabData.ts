@@ -1,6 +1,6 @@
 /**
  * Build-time assembly of the recipe page's live-panel inputs (recipeLab.ts `LabData`): the
- * recipe's scoring options and only the food records, GI/FVL entries, polyphenol, β-carotene and FODMAP
+ * recipe's scoring options and only the food records, GI/FVL entries, polyphenol, β-carotene, FODMAP and CML
  * values its own ingredients use, so each page ships a few kilobytes instead of the whole
  * food database. Imported by the Astro page only (never by a client island).
  */
@@ -10,6 +10,8 @@ import nutriFoodsData from '../data/nutriscore-foods.json';
 import polyphenolData from '../data/polyphenols.json';
 import betaCaroteneData from '../data/beta-carotene.json';
 import fodmapData from '../data/fodmap.json';
+import ageData from '../data/dietary-age.json';
+import { sliceAgeTable, type AgeTable } from '../core/dietaryAge';
 import type { FoodRecord } from '../core/match';
 import { bioactiveTable, withNutriFoods, type FoodScoring, type PolyphenolTable } from '../core/recipeScore';
 import type { NutriFoodTable } from '../core/nutriscoreDish';
@@ -21,6 +23,7 @@ const FOODS = new Map<number, FoodRecord>((usdaFoods as unknown as FoodRecord[])
 const SCORING = withNutriFoods(foodScoringData as unknown as Record<string, FoodScoring>, nutriFoodsData as unknown as NutriFoodTable);
 const POLYPHENOLS = bioactiveTable(polyphenolData, betaCaroteneData);
 const FODMAP = fodmapData as unknown as FodmapTable;
+const AGE = ageData as unknown as AgeTable;
 
 interface RecipeLike {
   servings?: number | null;
@@ -61,5 +64,6 @@ export function labDataFor(recipe: RecipeLike): LabData | null {
     scoring,
     polyphenols,
     fodmap,
+    age: sliceAgeTable(AGE, ids),
   };
 }

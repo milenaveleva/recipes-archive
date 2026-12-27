@@ -10,6 +10,8 @@ import foodScoringData from '../data/food-scoring.json';
 import polyphenolData from '../data/polyphenols.json';
 import betaCaroteneData from '../data/beta-carotene.json';
 import fodmapData from '../data/fodmap.json';
+import ageData from '../data/dietary-age.json';
+import type { AgeTable } from './dietaryAge';
 import { storedFodmap, type FodmapTable } from './fodmap';
 
 // Load every recipe's raw markdown at build time (Vite transform — no Node fs), so the
@@ -67,6 +69,7 @@ describe('recipe nutrition blocks reproduce from the engine', () => {
         foodScoring,
         polyphenols,
         fodmapData as unknown as FodmapTable,
+        ageData as unknown as AgeTable,
       );
 
       // FODMAP: every scored recipe carries the block, and it reproduces exactly.

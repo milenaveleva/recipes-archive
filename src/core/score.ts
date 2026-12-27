@@ -25,8 +25,8 @@ import { dishNutriScore, MIN_COVERAGE, negligibleZero, type NutriDishResult, typ
 import { computeInflammation, type Inflammation } from './inflammation';
 import { freeSugarFraction, type FiiItem, type Prep } from './fii';
 import { aromaticAdjustment } from './aromatics';
-import { computeDietaryAge, type DietaryAgeResult } from './ageDial';
-import { bakeKindOf, withDietaryAge } from './dietaryAge';
+import { computeDietaryAge, type AgeItem, type DietaryAgeResult } from './ageDial';
+import type { CmlValue } from './dietaryAge';
 import { BALANCE_LOW_DATA_COVERAGE, computeBalance, type BalanceResult } from './balance';
 import { computeProcessing, promoteNova, type ProcessingItem, type ProcessingResult, type NovaGroup } from './processing';
 import type { NutrientVector } from './types';
@@ -78,6 +78,8 @@ export interface ScoredIngredient {
   raw?: string | null;
   /** Matched food's description: a marker naming the product that food already is defers to its reviewed `nova`. */
   foodDescription?: string | null;
+  /** Protein-bound CML of the line per 100 g of `grams` (dietaryAge.ts); absent = unknown. */
+  cml?: CmlValue;
   /** The ingredient's name ("walnuts"), naming it among the dish's energy sources. */
   item?: string | null;
 }
@@ -166,7 +168,8 @@ export function computeScores(
   options: ScoreOptions = {},
 ): ScoreResult {
   const carbSources: GiCarbSource[] = [];
-  const inflammationItems: (FiiItem & { cooking?: string | null })[] = [];
+  const inflammationItems: FiiItem[] = [];
+  const ageItems: AgeItem[] = [];
   const processingItems: ProcessingItem[] = [];
 
   // Per-nutrient sums, the mass of foods that reported each (so a missing field is
@@ -198,7 +201,8 @@ export function computeScores(
     if (!weighed) continue;
     // Inflammation: the dish's pooled cooked composition, read per 100 kcal (fii.ts) — the
     // per-kcal basis cancels the cooking water, so only retention losses move it.
-    if (ing.nutrients) inflammationItems.push({ grams, nutrients: ing.nutrients, fdcId: ing.fdcId, prep: ing.prep, cooking: ing.cooking });
+    if (ing.nutrients) inflammationItems.push({ grams, nutrients: ing.nutrients, fdcId: ing.fdcId, prep: ing.prep });
+    if (ing.nutrients) ageItems.push({ grams, nutrients: ing.cml ? { ...ing.nutrients, cml_mg: ing.cml.mg } : ing.nutrients, fdcId: ing.fdcId, prep: ing.prep, cmlEstimated: ing.cml?.estimated });
 
     const n = ing.nutrients;
     if (!n) continue;
@@ -333,7 +337,7 @@ export function computeScores(
   );
   const inflammation = computeInflammation(inflammationItems, aromatic);
   if (inflammation) result.inflammation = inflammation;
-  const dietaryAge = computeDietaryAge(withDietaryAge(inflammationItems, bakeKindOf(options.course, options.title)));
+  const dietaryAge = computeDietaryAge(ageItems);
   if (dietaryAge) result.dietaryAge = dietaryAge;
   const processing = computeProcessing(processingItems);
   if (processing) result.processing = processing;

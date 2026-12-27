@@ -135,9 +135,9 @@ nutrition:
     method: fii v11
     aromaticAdjustment: -0.009
   dietaryAge:
-    rating: 6
+    rating: 4
     band: moderate
-    cmlPer100kcal: 0.292
+    cmlPer100kcal: 0.168
     coverage: 0.99
     estimatedShare: 0.99
     method: "protein-bound CML per 100 kcal (Scheijen 2016 scale; Linkens 2022 arms)"

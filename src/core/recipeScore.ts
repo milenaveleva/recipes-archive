@@ -16,6 +16,7 @@
  * arguments rather than importing the datasets, so it runs in the browser, in Node,
  * and under Vitest unchanged.
  */
+import { bakeKindOf, cmlFor, type AgeTable, type BakeKind, type CmlValue } from './dietaryAge';
 import { availableCarbOf, computeMacros, type MacroComputation } from './nutrition';
 import { computeScores, type ScoredIngredient, type ScoreResult, type ScoreOptions } from './score';
 import type { FoodRecord } from './match';
@@ -247,17 +248,44 @@ export interface RecipeScoringOptions extends ScoreOptions {
   servings: number;
 }
 
+/** The AGE table and what the dish's flour is baked into. */
+export interface LineAge {
+  table: AgeTable;
+  bake: BakeKind;
+}
+
+/**
+ * The line's CML per 100 g of its scored mass. The table gives it per 100 g as eaten, water
+ * absorbed. A line whose cooking liquid stays in the dish keeps its dry mass, because the liquid
+ * line carries the water (cooking.ts `absorbedWaterYield`), so its value is scaled up to the mass
+ * the food reaches with that water.
+ */
+export function lineCml(
+  age: LineAge,
+  grams: number | null,
+  food: FoodRecord | undefined,
+  line: Pick<StoredScoringIngredient, 'fdcId' | 'cooking' | 'prep' | 'liquid' | 'starchForm' | 'raw' | 'item'>,
+  scoredGrams: number | null,
+): CmlValue | undefined {
+  const v = cmlFor(age.table, line.fdcId, line.cooking, line.prep, age.bake);
+  if (!v || line.liquid !== 'kept' || !scoredGrams) return v;
+  const soaked = cookIngredient(grams, food?.n ?? null, food, line.cooking, false, line.prep, line.raw || line.item, { starchForm: line.starchForm }).grams;
+  return soaked != null && soaked > scoredGrams ? { ...v, mg: (v.mg * soaked) / scoredGrams } : v;
+}
+
 /** One matched ingredient → the scoring engine's shape, cooked (adds GI + FVL + NOVA + marker text). */
 export function toScored(
   ing: StoredScoringIngredient,
   foodById: Map<number, FoodRecord>,
   foodScoring: Record<string, FoodScoring>,
   polyphenols: PolyphenolTable,
+  age?: LineAge,
 ): ScoredIngredient {
   const food = ing.fdcId != null ? foodById.get(ing.fdcId) : undefined;
   const s = ing.fdcId != null ? foodScoring[String(ing.fdcId)] : undefined;
   const cooked = cookIngredient(ing.grams ?? null, nutrientsFor(food, polyphenols), food, ing.cooking, ing.excludeFromNutrition, ing.prep, ing.raw || ing.item, { liquid: ing.liquid, starchForm: ing.starchForm });
   const g = giFor(s, ing);
+  const cml = age && !ing.excludeFromNutrition ? lineCml(age, ing.grams ?? null, food, ing, cooked.grams) : undefined;
   return {
     grams: cooked.grams,
     rawGrams: ing.grams ?? null,
@@ -266,6 +294,7 @@ export function toScored(
     prep: ing.prep ?? null,
     cooking: ing.cooking ?? null,
     nutrients: cooked.nutrients,
+    ...(cml ? { cml } : {}),
     gi: g.gi,
     giMeasured: g.measured,
     giNonGlycemicShare: nonGlycemicShare(s, food),
@@ -337,15 +366,17 @@ export function scoreRecipe(
   foodScoring: Record<string, FoodScoring>,
   polyphenols: PolyphenolTable,
   fodmapTable?: FodmapTable,
+  ageTable?: AgeTable,
 ): RecipeScore {
   const { servings, ...scoreOptions } = options;
+  const age = ageTable && { table: ageTable, bake: bakeKindOf(options.course, options.title) };
   const macro = computeMacros(
     ingredients.map((ing) => toResolved(ing, foodById)),
     servings,
   );
   const scores: ScoreResult = macro.contributingCount
     ? computeScores(
-        ingredients.map((ing) => toScored(ing, foodById, foodScoring, polyphenols)),
+        ingredients.map((ing) => toScored(ing, foodById, foodScoring, polyphenols, age)),
         servings,
         scoreOptions,
       )

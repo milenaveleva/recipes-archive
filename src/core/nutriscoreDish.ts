@@ -133,14 +133,15 @@ export const BAKING_YIELD = {
   waffle: 0.79, // waffles 0.78–0.79
 } as const;
 
-const BISCUIT = /\b(cookies?|biscuits?|crackers?|biscotti|shortbread|snickerdoodles?|macaroons?|amaretti|gingersnaps?|crispbread|grissini|breadsticks?|rusks?|florentines?|wafers?)\b/i;
+/** A title naming a thin, dry bake (shared with the AGE dial's `bakeKindOf`). */
+export const BISCUIT_TITLE = /\b(cookies?|biscuits?|crackers?|biscotti|shortbread|snickerdoodles?|macaroons?|amaretti|gingersnaps?|crispbread|grissini|breadsticks?|rusks?|florentines?|wafers?)\b/i;
 const PIZZA = /\b(pizzas?|flatbreads?|focaccia|calzones?|panzerotti|pide|lahmacun)\b/i;
 const WAFFLE = /\bwaffles?\b/i;
 
 /** Bognár baking yield for a baked dough in a dish with this course and title. */
 export function bakingYieldFor(course: string | null | undefined, title: string | null | undefined): number {
   const t = title ?? '';
-  if (BISCUIT.test(t)) return BAKING_YIELD.biscuit;
+  if (BISCUIT_TITLE.test(t)) return BAKING_YIELD.biscuit;
   if (PIZZA.test(t)) return BAKING_YIELD.pizza;
   if (WAFFLE.test(t)) return BAKING_YIELD.waffle;
   return normalizeCourse(course) === 'dessert' ? BAKING_YIELD.cake : BAKING_YIELD.bread;

@@ -124,7 +124,7 @@ nutrition:
     band: low
     cmlPer100kcal: 0.089
     coverage: 0.97
-    estimatedShare: 0.19
+    estimatedShare: 1
     method: "protein-bound CML per 100 kcal (Scheijen 2016 scale; Linkens 2022 arms)"
   balance:
     score: 9

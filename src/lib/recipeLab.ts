@@ -18,6 +18,7 @@
  */
 import { scoreRecipe, storedScoringFields, type FoodScoring, type PolyphenolTable, type RecipeScoringOptions, type StoredScoringIngredient } from '../core/recipeScore';
 import { storedFodmap, type FodmapTable } from '../core/fodmap';
+import type { AgeTable } from '../core/dietaryAge';
 import type { FoodRecord } from '../core/match';
 import type { ScoreResult } from '../core/score';
 import type { MacroComputation } from '../core/nutrition';
@@ -48,6 +49,7 @@ export interface LabData {
   scoring: Record<string, FoodScoring>;
   polyphenols: PolyphenolTable;
   fodmap: FodmapTable;
+  age: AgeTable;
 }
 
 /* ---- serving scaling ---- */
@@ -133,6 +135,7 @@ export function createLab(data: LabData): Lab {
         data.scoring,
         data.polyphenols,
         data.fodmap,
+        data.age,
       ),
   };
 }

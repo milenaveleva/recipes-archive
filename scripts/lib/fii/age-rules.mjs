@@ -4,7 +4,8 @@
  * food wins; a food no rule names has no value (unknown, never zero). A rule's `m` maps a cooking
  * method to a key of `values`; `moist` stands for boiled, steamed, blanched and microwaved, `dry`
  * for baked and grilled, `heated` for every method but raw, and `*` for every method. `bake: true`
- * marks a flour, whose baked and fried value depends on what the dish is (`bakes`).
+ * marks a flour, whose baked and fried value depends on what the dish is (`bakes`). `est`
+ * marks a value measured on a sister food (wholemeal for white pasta), so it counts as estimated.
  *
  * Left unrated on purpose, since no usable measurement comes near them: soba, quinoa, bulgur,
  * couscous, barley, farro, spelt grain, millet, corn, teff and other boiled grains, dates, raisins,
@@ -66,9 +67,9 @@ export const RULES = [
   { re: /^peanuts?,/i, test: (f) => !/flour/i.test(f.description), m: /** a "roasted" record is already browned */ (f) => (/roast/i.test(f.description) ? { '*': 'peanuts, roasted' } : { raw: 'raw nut or seed', moist: 'raw nut or seed', fried: 'peanuts, roasted', dry: 'peanuts, roasted' }) },
   { re: /hummus/i, m: { '*': 'hummus' } },
   { re: /chickpea flour|besan|gram flour/i, bake: true },
-  { re: /tofu/i, m: (f) => (/fried/i.test(f.description) ? { '*': 'tofu, browned' } : /smoked/i.test(f.description) ? { '*': 'tofu, smoked' } : { raw: protein(f) < 8 ? 'tofu, soft' : 'tofu, firm', moist: protein(f) < 8 ? 'tofu, soft' : 'tofu, firm', fried: protein(f) < 8 ? 'tofu, soft, browned' : 'tofu, browned', dry: protein(f) < 8 ? 'tofu, soft, browned' : 'tofu, browned' }) },
+  { re: /tofu/i, test: (f) => kcal(f) < 300 && !/yuba|dried/i.test(f.description), m: (f) => (/fried/i.test(f.description) ? { '*': 'tofu, browned' } : /smoked/i.test(f.description) ? { '*': 'tofu, smoked' } : { raw: protein(f) < 8 ? 'tofu, soft' : 'tofu, firm', moist: protein(f) < 8 ? 'tofu, soft' : 'tofu, firm', fried: protein(f) < 8 ? 'tofu, soft, browned' : 'tofu, browned', dry: protein(f) < 8 ? 'tofu, soft, browned' : 'tofu, browned' }) },
   { re: /^tempeh/i, m: { raw: 'tempeh, boiled', moist: 'tempeh, boiled', fried: 'tempeh, browned', dry: 'tempeh, browned' } },
-  { re: /milk, soy|soy milk|soya milk/i, m: { '*': 'soy milk' } },
+  { re: /milk, soy|soy milk|soya milk/i, test: (f) => kcal(f) < 100, m: { '*': 'soy milk' } },
   { re: /soy "cream"|soy dessert|yogurt\), soy|yogurt, soy/i, m: { '*': 'soy cream or yogurt' } },
   { re: /^beans?, kidney/i, cat: [LEG], m: { '*': 'kidney beans, boiled' } },
   { re: /^(beans?|lentils?|chickpeas?|mung|peas?|lima|broad|soybeans?|cowpeas?|pigeon)[,\s(]/i, cat: [LEG], test: (f) => !/flour|noodle|pasta|sprout|roast|crumb|protein/i.test(f.description), m: { '*': 'pulse, boiled' } },
@@ -80,18 +81,18 @@ export const RULES = [
   { re: /(cashew|hazelnut|walnut|pecan|pistachio|nut) butter/i, cat: [NUT], m: { '*': 'nut butter' } },
   { re: /almond/i, cat: [NUT], test: (f) => kcal(f) > 400 && !/paste/i.test(f.description), m: (f) => (/roast/i.test(f.description) ? { '*': 'almonds, roasted' } : { raw: 'almonds, raw', moist: 'almonds, raw', fried: 'almonds, roasted', dry: 'almonds, roasted' }) },
   { re: /pistachio/i, cat: [NUT], m: (f) => (/roasted/i.test(f.description) ? { '*': 'nut, roasted' } : { raw: 'pistachio, raw', moist: 'pistachio, raw', fried: 'nut, roasted', dry: 'nut, roasted' }) },
-  { re: /pecan/i, cat: [NUT], m: { raw: 'raw nut or seed', moist: 'raw nut or seed', fried: 'pecans, roasted', dry: 'pecans, roasted' } },
+  { re: /pecan/i, cat: [NUT], m: (f) => (/roast/i.test(f.description) ? { '*': 'pecans, roasted' } : { raw: 'raw nut or seed', moist: 'raw nut or seed', fried: 'pecans, roasted', dry: 'pecans, roasted' }) },
   { re: /seed|chia|psyllium/i, cat: [NUT], test: (f) => kcal(f) > 350, m: (f) => (/roast|toasted/i.test(f.description) ? { '*': 'seed, roasted' } : { raw: 'raw nut or seed', moist: 'raw nut or seed', fried: 'seed, roasted', dry: 'seed, roasted' }) },
   { re: /walnut|cashew|hazelnut|filbert|macadamia|pine nut|brazil|mixed nuts/i, cat: [NUT], test: (f) => kcal(f) > 400, m: (f) => (/roast/i.test(f.description) ? { '*': 'nut, roasted' } : { raw: 'raw nut or seed', moist: 'raw nut or seed', fried: 'nut, roasted', dry: 'nut, roasted' }) },
 
   // --- grains and bakes -----------------------------------------------------------------------
-  { re: /milk, oat|oat (milk|drink)/i, m: { '*': 'oat milk' } },
+  { re: /milk, oat|\boat (milk|drink)/i, m: { '*': 'oat milk' } },
   { re: /granola/i, m: { '*': 'granola' } },
   { re: /puffed.*rice|rice, puffed|rice.*puffed/i, m: { '*': 'puffed rice' } },
   { re: /rice paper|noodles?, brown rice|ramen noodles, brown rice|pasta, brown rice|rice (noodle|vermicelli)/i, m: { raw: 'rice noodles', moist: 'rice noodles', fried: 'rice noodles' } },
-  { re: /^noodles?, (egg|whole wheat)/i, m: { moist: 'egg noodles' } },
-  { re: /^(pasta|macaroni|spaghetti)/i, cat: [GRAIN], test: (f) => !/rice|corn|lentil|gluten|bean|pea/i.test(f.description), m: { moist: 'pasta, boiled', dry: 'pasta, boiled', fried: 'pasta, boiled' } },
-  { re: /^rice, (?!flour)/i, cat: [GRAIN], test: (f) => kcal(f) > 300, m: { moist: 'rice, boiled', fried: 'rice, boiled', dry: 'rice, boiled' } },
+  { re: /^noodles?, (egg|whole wheat)/i, est: (f) => !/egg/i.test(f.description), m: { moist: 'egg noodles' } },
+  { re: /^(pasta|macaroni|spaghetti)/i, cat: [GRAIN], est: (f) => /whole/i.test(f.description), test: (f) => !/rice|corn|lentil|gluten|bean|pea/i.test(f.description), m: { moist: 'pasta, boiled', dry: 'pasta, boiled', fried: 'pasta, boiled' } },
+  { re: /^rice, (?!flour)/i, cat: [GRAIN], test: (f) => kcal(f) > 300, m: { moist: 'rice, boiled', fried: 'rice, fried', dry: 'rice, boiled' } },
   { re: /^(oats?,|oat groats)/i, cat: [GRAIN], m: { raw: 'oats, dry', moist: 'oats, porridge', fried: 'oats, baked', dry: 'oats, baked' } },
   { re: /flour|semolina|polenta|cornmeal|oat bran/i, cat: [GRAIN], test: (f) => kcal(f) > 250 && !/potato|roasted/i.test(f.description), bake: true },
   { re: /cassava.*flour|pizza dough|pastry, filo|wonton wrappers/i, bake: true },
@@ -99,9 +100,13 @@ export const RULES = [
   { re: /^tortillas?, (?!grain)/i, cat: [BAKED], m: { '*': 'tortilla' } },
   { re: /bread crumbs, whole-wheat|breadcrumbs/i, m: { raw: 'breadcrumbs, dry', moist: 'breadcrumbs, dry', fried: 'breadcrumbs, browned', dry: 'breadcrumbs, browned' } },
   { re: /rolls/i, cat: [BAKED], test: (f) => /whole/i.test(f.description), m: { '*': 'soft roll' } },
+  { re: /baguette/i, cat: [BAKED], m: { '*': 'baguette' } },
+  { re: /^bread, white/i, cat: [BAKED], m: { raw: 'bread, white', moist: 'bread, white', fried: 'bread, white, toasted', dry: 'bread, white, toasted' } },
+  { re: /^bread, multi|spelt bread/i, cat: [BAKED], est: true, m: { raw: 'bread, wholemeal', moist: 'bread, wholemeal', fried: 'bread, toasted', dry: 'bread, toasted' } },
   { re: /^bread, rye/i, m: { '*': 'bread, rye' } },
-  { re: /^bread, (whole|french|brown|multi)|spelt bread/i, cat: [BAKED], m: { raw: 'bread, wholemeal', moist: 'bread, wholemeal', fried: 'bread, toasted', dry: 'bread, toasted' } },
-  { re: /puff pastry|pastry, puff|croissant/i, m: { dry: 'puff pastry', fried: 'puff pastry', raw: 'puff pastry' } },
+  { re: /^bread, (whole|french|brown|wheat, wholemeal)/i, cat: [BAKED], m: { raw: 'bread, wholemeal', moist: 'bread, wholemeal', fried: 'bread, toasted', dry: 'bread, toasted' } },
+  { re: /croissant/i, m: { '*': 'croissant' } },
+  { re: /puff pastry|pastry, puff/i, m: { dry: 'puff pastry', fried: 'puff pastry', raw: 'puff pastry' } },
   { re: /^rusk/i, m: { '*': 'rusk' } },
   { re: /^crackers, whole/i, m: { '*': 'cracker' } },
   { re: /digestive/i, m: { '*': 'digestive' } },
@@ -129,9 +134,11 @@ export const RULES = [
   { re: /^cream|sour cream|crème/i, cat: [DAIRY], m: { '*': 'cream' } },
 
   // --- fish -----------------------------------------------------------------------------------
-  { re: /salmon.*smoked|trout.*smoked/i, cat: [FISH], m: { '*': 'salmon, smoked' } },
+  { re: /trout.*smoked/i, cat: [FISH], est: true, m: { '*': 'salmon, smoked' } },
+  { re: /salmon.*smoked/i, cat: [FISH], m: { '*': 'salmon, smoked' } },
   { re: /salmon.*canned/i, cat: [FISH], m: { '*': 'salmon, canned' } },
-  { re: /(tuna|sardine|mackerel).*canned/i, cat: [FISH], m: { '*': 'tuna, canned' } },
+  { re: /(sardine|mackerel).*canned/i, cat: [FISH], est: true, m: { '*': 'tuna, canned' } },
+  { re: /tuna.*canned/i, cat: [FISH], m: { '*': 'tuna, canned' } },
   { re: /dried|roe|salted|flakes|paste|surimi|anchov/i, cat: [FISH], m: {} },
   { re: /shrimp|prawn/i, cat: [FISH], m: { raw: 'fish, raw', moist: 'prawns, moist', fried: 'prawns, fried', dry: 'shellfish' } },
   { re: /mollusk|scallop|mussel|clam|oyster|squid|octopus|crab|lobster/i, cat: [FISH], m: { raw: 'fish, raw', heated: 'shellfish' } },
@@ -140,6 +147,7 @@ export const RULES = [
   { re: /./, cat: [FISH], m: { raw: 'fish, raw', moist: 'fish, moist', baked: 'fish, baked', grilled: 'fish, grilled', fried: 'fish, fried' } },
 
   // --- chocolate ------------------------------------------------------------------------------
+  { re: /baking chocolate, unsweetened/i, m: { '*': 'chocolate, unsweetened' } },
   { re: /cocoa, dry powder/i, m: { '*': 'cocoa powder' } },
   { re: /white chocolate/i, m: { '*': 'chocolate, white' } },
   { re: /milk chocolate/i, m: { '*': 'chocolate, milk' } },
@@ -147,7 +155,7 @@ export const RULES = [
   { re: /dark chocolate|chocolate, dark/i, test: (f) => !/toffee|coated/i.test(f.description), m: { '*': 'chocolate, dark' } },
 ];
 
-/** The food's rule expanded to `{ method: valueKey }`, `{ bake: true }` for a flour, or null. */
+/** The food's rule expanded to `{ method: valueKey, est? }`, `{ bake: true }` for a flour, or null. */
 export function ageStatesOf(food) {
   const cat = food.category ?? '';
   const rule = RULES.find((r) => (!r.cat || r.cat.includes(cat)) && !r.not?.includes(cat) && r.re.test(food.description) && (!r.test || r.test(food)));
@@ -156,5 +164,7 @@ export function ageStatesOf(food) {
   const m = typeof rule.m === 'function' ? rule.m(food) : rule.m;
   const out = {};
   for (const [k, key] of Object.entries(m)) for (const method of GROUPS[k] ?? [k]) out[method] ??= key;
-  return Object.keys(out).length ? out : null;
+  if (!Object.keys(out).length) return null;
+  const est = typeof rule.est === 'function' ? rule.est(food) : !!rule.est;
+  return est ? { ...out, est: true } : out;
 }

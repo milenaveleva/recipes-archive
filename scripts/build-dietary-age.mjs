@@ -49,7 +49,7 @@ for (const f of foods) {
     if (!v) { errors.push(`${id} ${m}: no value "${s[m]}"`); continue; }
     used.add(s[m]);
     out[id][m] = r4(v.v / 10);
-    if (v.q === 'e') est.push(m);
+    if (v.q === 'e' || s.est) est.push(m);
   }
   // One value for every method is stored once, as `*`.
   const all = Object.values(out[id]);

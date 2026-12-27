@@ -49,6 +49,7 @@ async function rescore({ scoreRecipe, storedScoringFields, dataSourcesFor, bioac
   const foodScoring = withNutriFoods(read('src/data/food-scoring.json'), read('src/data/nutriscore-foods.json'));
   const polyphenols = bioactiveTable(read('src/data/polyphenols.json'), read('src/data/beta-carotene.json'));
   const fodmapTable = read('src/data/fodmap.json');
+  const ageTable = read('src/data/dietary-age.json');
 
   const dir = join(ROOT, 'src/content/recipes');
   let changed = 0;
@@ -70,7 +71,7 @@ async function rescore({ scoreRecipe, storedScoringFields, dataSourcesFor, bioac
         course: data.course,
         title: data.title,
       },
-      foodById, foodScoring, polyphenols, fodmapTable,
+      foodById, foodScoring, polyphenols, fodmapTable, ageTable,
     );
 
     const sources = dataSourcesFor(scores, (data.ingredients ?? []).map(storedScoringFields), foodById);
