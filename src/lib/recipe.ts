@@ -2,7 +2,6 @@ import type { CollectionEntry } from 'astro:content';
 import { canonicalUnit, classifyUnit } from '../core/units';
 import { inflammationBandOf } from '../core/inflammation';
 import { MINIMAL_GOOD, UPF_HIGH_PCT, UPF_MINIMAL_MAX_PCT } from '../core/processing';
-import { AGE_PARAMS } from '../core/ageDial';
 
 export type Recipe = CollectionEntry<'recipes'>;
 export type Tone = 'good' | 'mid' | 'bad' | 'unknown';
@@ -609,9 +608,6 @@ export const NUTRI_LOW_DATA_COVERAGE = 0.9;
 /** Nutrient-density coverage (share of the dish's energy reporting every scored nutrient)
  *  below which the dial carries the same "low data" note. */
 export const BALANCE_LOW_DATA_COVERAGE = 0.9;
-/** Dietary-AGE coverage (share of the dish's energy with a measured CML) below which the dial
- *  carries the "low data" note (src/data/age-dial-parameters.json `lowDataCoverage`). */
-export const AGE_LOW_DATA_COVERAGE = AGE_PARAMS.lowDataCoverage;
 
 /** GI display value: an estimate, so rounded to the nearest 5 (no false precision). */
 export function giEstimateLabel(gi: number): string {
@@ -658,7 +654,6 @@ export function buildScoreDials(nutrition: NutritionLike): ScoreDial[] {
   const measured = gly?.measuredGiPct;
   const lowData = nutri?.coverage != null && nutri.coverage < NUTRI_LOW_DATA_COVERAGE;
   const balanceLowData = bal?.coverage != null && bal.coverage < BALANCE_LOW_DATA_COVERAGE;
-  const ageLowData = age?.coverage != null && age.coverage < AGE_LOW_DATA_COVERAGE;
   const inflamBand = inflam?.band ?? (inflam?.score != null ? inflammationBandOf(inflam.score) : null);
 
   return [
@@ -738,11 +733,11 @@ export function buildScoreDials(nutrition: NutritionLike): ScoreDial[] {
       key: 'age',
       label: 'AGEs',
       blurb:
-        'Dietary advanced glycation end-products (AGEs), the browning by-products of cooking and processing: the dish’s protein-bound CML per 100 kcal, from laboratory measurements of each food in the way it is cooked (Zhang 2024), pooled over the ingredients that were measured. The bands are fixed by a feeding trial’s two diets, never by other recipes: a dish at the low-AGE diet’s level reads 4 and at the high-AGE diet’s level 7 (Linkens 2022), with equal steps between and beyond. That trial and the other trials found no effect of dietary AGEs on inflammation markers, so this shows how much of them a dish carries, not a proven health effect. Only some foods have been measured, so coverage is partial.' +
+        'Dietary advanced glycation end-products (AGEs), the browning by-products of cooking and processing: the dish’s protein-bound CML per 100 kcal, from laboratory measurements of each food in the way it is cooked (Zhang 2024), pooled over the ingredients that were measured. The bands are fixed by a feeding trial’s two diets, never by other recipes: a dish at the low-AGE diet’s level reads 4 and at the high-AGE diet’s level 7 (Linkens 2022), with equal steps between and beyond. That trial and the other trials found no effect of dietary AGEs on inflammation markers, so this shows how much of them a dish carries, not a proven health effect. Only some foods have been measured, so a dish gets a reading only when they supply at least half of its calories.' +
         (age?.cmlPer100kcal != null ? ` This dish: ${age.cmlPer100kcal} mg CML per 100 kcal` + (age.coverage != null ? `, from the ${Math.round(age.coverage * 100)}% of its calories that were measured.` : '.') : '') +
-        (ageLowData ? ' Low data: under half of the dish’s calories come from measured foods, so the reading is less certain.' : '') +
+        (age?.rating == null ? ' This dish has no reading: under half of its calories come from foods that were measured.' : '') +
         ' Shown as 1 (fewest) to 10 — lower is better. An estimate, not a clinical measure.',
-      ...dial(age?.rating ?? null, age?.band ? `${age.band[0].toUpperCase()}${age.band.slice(1)} AGEs${ageLowData ? ' · low data' : ''}` : undefined),
+      ...dial(age?.rating ?? null, age?.band ? `${age.band[0].toUpperCase()}${age.band.slice(1)} AGEs` : undefined),
     },
     {
       key: 'fodmap',

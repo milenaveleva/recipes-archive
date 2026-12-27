@@ -58,6 +58,8 @@ const out = {};
 let pairs = 0;
 for (const [id, entry] of Object.entries(mapping.foods)) {
   if (!foods.has(id)) errors.push(`${id} (${entry.food}): not in src/data/usda-foods.json`);
+  // The label's first word must appear in the record's own name, so an id cannot point at another food.
+  else if (!foods.get(id).description.toLowerCase().includes(entry.food.toLowerCase().split(/[\s,]+/)[0])) errors.push(`${id}: labelled "${entry.food}" but the record is "${foods.get(id).description}"`);
   if (!['same', 'variant'].includes(entry.match)) errors.push(`${id}: match must be same or variant`);
   if (entry.match === 'variant' && !entry.note) errors.push(`${id}: a variant needs a note`);
   const values = {};

@@ -1115,6 +1115,16 @@
       },
       "note": "a ripe-tomato cultivar; the row names none"
     },
+    "170427": {
+      "food": "Peppers, sweet, green, raw",
+      "match": "variant",
+      "rows": {
+        "fried": [
+          "Bell pepper (stir-fried)"
+        ]
+      },
+      "note": "the row does not name the colour"
+    },
     "2258588": {
       "food": "Peppers, bell, green, raw",
       "match": "variant",
@@ -1284,7 +1294,7 @@
         ]
       }
     },
-    "81002005": {
+    "81002045": {
       "food": "Sweet potato, Japanese (satsumaimo), with skin, raw",
       "match": "variant",
       "rows": {
@@ -1371,7 +1381,7 @@
         ]
       }
     },
-    "81008004": {
+    "81008001": {
       "food": "Enoki mushrooms (enokitake), raw",
       "match": "same",
       "rows": {

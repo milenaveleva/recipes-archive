@@ -170,7 +170,7 @@ nutrition:
     rating: 1
     band: low
     cmlPer100kcal: 0.007
-    coverage: 0.67
+    coverage: 0.69
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 7

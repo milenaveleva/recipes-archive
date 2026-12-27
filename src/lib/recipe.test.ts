@@ -531,18 +531,12 @@ describe('dietary-AGE dial', () => {
     expect(d.blurb).toContain('not a clinical measure');
   });
 
-  it('carries a low-data note when under half the energy was measured', () => {
-    const d = ageDial({ rating: 1, band: 'low', cmlPer100kcal: 0, coverage: 0.2 });
-    expect(d.caption).toBe('Low AGEs · low data');
-    expect(d.blurb).toContain('Low data');
-    expect(ageDial({ rating: 1, band: 'low', cmlPer100kcal: 0, coverage: 0.5 }).caption).toBe('Low AGEs');
-  });
-
-  it('shows no value when no ingredient was measured', () => {
+  it('shows no value, and says why, when too little of the dish was measured', () => {
     const d = ageDial(undefined);
     expect(d.present).toBe(false);
     expect(d.value).toBe('—');
     expect(d.caption).toBeUndefined();
+    expect(d.blurb).toContain('under half of its calories');
   });
 
   it('counts as a score for the rail', () => {

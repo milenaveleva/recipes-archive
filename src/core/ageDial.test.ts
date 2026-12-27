@@ -115,7 +115,11 @@ describe('computeDietaryAge (a dish)', () => {
     }
   });
 
-  it('documents its low-data threshold: under half the energy measured', () => {
-    expect(AGE_PARAMS.lowDataCoverage).toBe(0.5);
+  it('gives no value when under half the energy was measured, whatever the measured part reads', () => {
+    expect(AGE_PARAMS.minCoverage).toBe(0.5);
+    // Only the oil (a measured zero) of a mostly unmeasured dish: not a best score.
+    expect(computeDietaryAge([food(100, 0), food(300)])).toBeNull();
+    expect(computeDietaryAge([food(100, 5), food(300)])).toBeNull();
+    expect(computeDietaryAge([food(100, 0), food(100)])).toMatchObject({ rating: 1, coverage: 0.5 });
   });
 });

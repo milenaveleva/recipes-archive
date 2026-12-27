@@ -5,7 +5,8 @@
  * each line's CML on its cooked nutrient vector; fii.ts `pooledField` pools it exactly as the
  * inflammation score pools its parameters). An ingredient without a measured value is unknown,
  * never zero: it neither dilutes nor raises the density, and the energy share that does report
- * is kept as the dial's coverage. With no measured ingredient the dish has no AGE value.
+ * is kept as the dial's coverage. Below `minCoverage` the dish has no AGE value: the unmeasured
+ * foods could carry most of its CML, and missing data must never read as a good score.
  *
  * The 1–10 rating (1 = fewest AGEs) is fixed by the two diet arms of Linkens 2022 alone
  * (src/data/age-dial-parameters.json), never by the archive's recipes or foods: the low-AGE
@@ -32,8 +33,8 @@ export interface AgeDialParameters {
   lowArmRating: number;
   /** The rating a dish at the high-AGE arm's density reads (the first red rating). */
   highArmRating: number;
-  /** Energy share with a measured CML below which the dial carries a low-data note. */
-  lowDataCoverage: number;
+  /** Energy share with a measured CML below which the dish gets no value. */
+  minCoverage: number;
 }
 
 export const AGE_PARAMS = paramsData as unknown as AgeDialParameters;
@@ -91,13 +92,15 @@ export function ageBandOf(rating: number, params: AgeDialParameters = AGE_PARAMS
 
 /**
  * The dish's dietary-AGE dial from its cooked ingredients (the inflammation score's items), or
- * null when no ingredient's food and cooking state has a measured CML.
+ * null when foods with a measured CML supply less than `minCoverage` of its energy.
  */
 export function computeDietaryAge(items: FiiItem[], params: AgeDialParameters = AGE_PARAMS): DietaryAgeResult | null {
   const r = pooledField(items, params.field);
-  if (!r || !(r.coverage > 0) || !Number.isFinite(r.density)) return null;
+  if (!r || !Number.isFinite(r.density)) return null;
+  const coverage = round(r.coverage, 2);
+  if (!(coverage > 0) || coverage < params.minCoverage) return null;
   // Round first and rate the rounded figure, so the stored density and rating always agree.
   const cmlPer100kcal = round(r.density, 3);
   const rating = ageRatingOf(cmlPer100kcal, params === AGE_PARAMS ? AGE_BREAKPOINTS : ageBreakpoints(params));
-  return { rating, band: ageBandOf(rating, params), cmlPer100kcal, coverage: round(r.coverage, 2), method: AGE_METHOD };
+  return { rating, band: ageBandOf(rating, params), cmlPer100kcal, coverage, method: AGE_METHOD };
 }
