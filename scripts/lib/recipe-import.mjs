@@ -221,8 +221,13 @@ export function buildRows(en, addLib, units) {
     if (ing.fdcId != null) Object.assign(row, selectMatch(row, ing.fdcId));
     if (!units) return row;
     const dim = units.classifyUnit(row.parsed.unitId ?? row.parsed.unit);
+    // A volume line on a food weighed by the density table (core/density.ts) keeps that weight
+    // and its confidence for the check report, which shows where the entry's own weight differs.
+    const density = dim === 'volume' ? addLib.tableDensity(row.selectedFdcId, `${row.raw} ${row.parsed.note ?? ''}`) : null;
+    if (density && row.grams != null) row.densityCheck = { grams: row.grams, confidence: density.confidence };
     // A mass line weighs itself; a volume line (a juice, a brine) takes the entry's own weight
-    // over the engine's density estimate, and a count line takes it over the portion guess.
+    // (the source's figure) over the engine's density estimate, and a count line takes it over
+    // the portion guess.
     if (ing.grams != null && (row.grams == null || dim !== 'mass')) row.grams = ing.grams;
     if (ing.forceGrams != null) row.grams = ing.forceGrams;
     if (ing.cooking) {
@@ -410,8 +415,12 @@ export function report(r, foodDesc, sourceLabel) {
     if (row.parsed.isGroupHeader) return;
     const status = row.excludeFromNutrition ? 'EXCL' : row.selectedFdcId == null ? 'NOMATCH' : row.grams == null ? 'NOGRAMS' : 'ok';
     const food = row.selectedFdcId != null ? `${foodDesc(row.selectedFdcId)} [${row.selectedFdcId}]` : '—';
+    const d = row.densityCheck;
+    const dens = !d ? '' : Math.abs(row.grams - d.grams) > 0.15 * d.grams
+      ? `  [density table ${d.grams} g, ${d.confidence} confidence]`
+      : d.confidence === 'low' ? '  [low-confidence density]' : '';
     log(
-      `  ${status.padEnd(7)} ${String(row.grams ?? '-').padStart(6)} g  ${row.cooking.padEnd(9)} ${r.en.ingredients[i].en}  →  ${food}`,
+      `  ${status.padEnd(7)} ${String(row.grams ?? '-').padStart(6)} g  ${row.cooking.padEnd(9)} ${r.en.ingredients[i].en}  →  ${food}${dens}`,
     );
   });
   for (const f of r.fixes) log(`  fixed   ${f}`);

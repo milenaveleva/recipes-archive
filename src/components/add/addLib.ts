@@ -7,6 +7,7 @@
  */
 import { parseIngredientLine, estimateMetric } from '../../core/parse';
 import { canonicalUnit, classifyUnit, volumeToMilliliters } from '../../core/units';
+import { densityFor } from '../../core/density';
 import { searchFoods, type FoodRecord, type FoodMatch, type MatchConfidence } from '../../core/match';
 import { computeMacros, type MacroComputation } from '../../core/nutrition';
 import { computeScores, type ScoredIngredient, type ScoreResult, type ScoreOptions } from '../../core/score';
@@ -147,6 +148,12 @@ export interface IngredientRow {
   group?: string;
 }
 
+/** The density-table density (core/density.ts) a volume line on this food is weighed by, or null. */
+export function tableDensity(fdcId: number | null, text: string): ReturnType<typeof densityFor> {
+  const food = fdcId != null ? FOOD_BY_ID.get(fdcId) : undefined;
+  return food && !food.per100g ? densityFor(fdcId, text) : null;
+}
+
 let rowCounter = 0;
 
 /** Parse a raw line into a review row, pre-selecting a confident match. */
@@ -270,12 +277,13 @@ function parsePortion(p: { label: string; grams: number }): { amount: number; un
 }
 
 /**
- * Best-effort starting weight from the matched food's USDA portions (densities
+ * Best-effort starting weight from the matched food's household measures (densities
  * are never guessed). Mass units already carry grams from `est`. Otherwise: for
  * a recognised volume unit, use the portion whose own unit canonicalises to the
  * same measure (so "1 tsp"/"2 tablespoon"/"0.25 cup" labels all match), scaled
- * to one unit × the quantity — and return null when the food has no matching
- * volume portion, so the author enters the weight rather than seeing a guess.
+ * to one unit × the quantity, else the food's own density, else the density table
+ * (core/density.ts) — and return null when none of them has the food, so the
+ * author enters the weight rather than seeing a guess.
  * Count words ("clove", "1 egg") fall back to the food's first portion.
  */
 export function initialGrams(
@@ -301,9 +309,15 @@ export function initialGrams(
     const mlPer100g = volumeToMilliliters(food.per100g.cup, 'cup');
     if (mlPer100g != null && mlPer100g > 0) return round1((est.milliliters * 100) / mlPer100g);
   }
+  // A food whose record carries no density takes the density table's (its own Fineli measure,
+  // a USDA portion of the same food, or the FAO/INFOODS Density Database; core/density.ts).
+  if (classifyUnit(want) === 'volume' && est.milliliters != null && est.milliliters > 0 && food && !food.per100g) {
+    const d = densityFor(food.fdcId, `${parsed.raw} ${parsed.note ?? ''}`);
+    if (d) return round1(est.milliliters * d.gPerMl);
+  }
   // A count word (clove, slice, "1 egg") has no recognised mass/volume unit: use
   // the food's first count-style portion. A recognised volume unit with neither a
-  // matching portion nor a density gets no guess (null → the author enters the
+  // matching portion nor a density (its own or the density table's) gets no guess (null → the author enters the
   // weight), and a count never inherits a cup/oz portion's weight.
   if (!classifyUnit(want) && food?.portions?.length) {
     for (const p of food.portions) {

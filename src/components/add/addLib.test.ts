@@ -89,7 +89,7 @@ describe('buildRow', () => {
   });
 });
 
-describe('initialGrams (USDA portions, no density guessing)', () => {
+describe('initialGrams (household measures and the density table, no guessing)', () => {
   const parsed = (over: Partial<ParsedLine>): ParsedLine => ({
     raw: '', quantity: 1, quantity2: null, unit: null, unitId: null, item: 'x', isGroupHeader: false, ...over,
   });
@@ -111,6 +111,13 @@ describe('initialGrams (USDA portions, no density guessing)', () => {
     expect(
       initialGrams(volEst, parsed({ quantity: 2, unit: 'tsp', unitId: 'teaspoon' }), food([{ label: '1 tsp', grams: 5 }])),
     ).toBe(10);
+  });
+
+  it('weighs a volume line on a food with no density of its own from the density table', () => {
+    // Light rice miso (MEXT, no household measure) → USDA SR Miso 172442, 1 cup = 275 g.
+    const miso = { fdcId: 81017044, description: 'Miso, rice, light (shiro)' } as unknown as FoodRecord;
+    const tbsp: MetricAmount = { grams: null, milliliters: 14.7868, dimension: 'volume' };
+    expect(initialGrams(tbsp, parsed({ raw: '1 tbsp white miso', unit: 'tbsp', unitId: 'tablespoon' }), miso)).toBeCloseTo((14.7868 * 275) / 236.588, 1);
   });
 
   it('returns null for a volume unit with no matching portion (manual entry, no guess)', () => {

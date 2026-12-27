@@ -1,0 +1,1770 @@
+{
+ "790085": {
+  "gPerMl": 0.5072,
+  "source": "USDA FDC SR Legacy 168893 (Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)): 1 cup = 120 g",
+  "confidence": "high",
+  "note": "whole wheat flour → Wheat flour, whole-grain"
+ },
+ "2003594": {
+  "gPerMl": 1.0694,
+  "source": "USDA FDC SR Legacy 168117 (Cranberry juice, unsweetened): 1 cup = 253 g",
+  "confidence": "high",
+  "note": "cranberry juice → Cranberry juice, unsweetened"
+ },
+ "2258590": {
+  "gPerMl": 0.6298,
+  "source": "USDA FDC SR Legacy 170108 (Peppers, sweet, red, raw): 1 cup, chopped = 149 g",
+  "confidence": "low",
+  "forms": {
+   "sliced": {
+    "gPerMl": 0.3889,
+    "source": "USDA FDC SR Legacy 170108 (Peppers, sweet, red, raw): 1 cup, sliced = 92 g"
+   }
+  },
+  "low": "a cut solid in a cup (Partridge 2018)",
+  "note": "red bell pepper → Peppers, sweet, red, raw (the same food); chopped unless the line says sliced"
+ },
+ "2346396": {
+  "gPerMl": 0.34,
+  "confidence": "low",
+  "source": "FAO/INFOODS Density Database 2.0: Oats, rolled (ASI), density 0.30-0.38",
+  "low": "a FAO range wider than ±10 % of its midpoint",
+  "note": "rolled oats → Oats, rolled (USDA's only oat volume weight, Oats 169705 at 156 g per cup, is not the rolled form)"
+ },
+ "2710826": {
+  "gPerMl": 0.6129,
+  "source": "USDA FDC SR Legacy 169998 (Corn, sweet, yellow, raw): 1 cup = 145 g",
+  "confidence": "low",
+  "low": "whole kernels in a cup (Partridge 2018)",
+  "note": "fresh sweet corn kernels → Corn, sweet, yellow, raw"
+ },
+ "81003004": {
+  "gPerMl": 0.9299,
+  "source": "USDA FDC SR Legacy 168833 (Sugars, brown): 1 cup packed = 220 g",
+  "confidence": "high",
+  "forms": {
+   "unpacked": {
+    "gPerMl": 0.6129,
+    "source": "USDA FDC SR Legacy 168833 (Sugars, brown): 1 cup unpacked = 145 g"
+   },
+   "loose": {
+    "gPerMl": 0.6129,
+    "source": "USDA FDC SR Legacy 168833 (Sugars, brown): 1 cup unpacked = 145 g"
+   }
+  },
+  "note": "soft light brown sugar → Sugars, brown; a cup of brown sugar is measured packed unless the line says otherwise"
+ },
+ "81005003": {
+  "gPerMl": 0.65,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 65 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "81006183": {
+  "gPerMl": 0.6298,
+  "source": "USDA FDC SR Legacy 170457 (Tomatoes, red, ripe, raw, year round average): 1 cup cherry tomatoes = 149 g",
+  "confidence": "low",
+  "low": "whole pieces in a cup (Partridge 2018)",
+  "note": "cherry tomatoes → Tomatoes, red, ripe, raw: its cherry-tomato cup"
+ },
+ "81006270": {
+  "gPerMl": 0.45,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 45 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "81006286": {
+  "gPerMl": 0.4,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 40 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "81007117": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "81016001": {
+  "gPerMl": 0.984,
+  "source": "USDA FDC SR Legacy 167723 (Alcoholic beverage, rice (sake)): 1 fl oz = 29.1 g",
+  "confidence": "high",
+  "note": "sake → Alcoholic beverage, rice (sake)"
+ },
+ "81016035": {
+  "gPerMl": 0.43,
+  "confidence": "high",
+  "source": "FAO/INFOODS Density Database 2.0: Tea, powdered (ASI), density 0.43",
+  "note": "matcha → Tea, powdered (the same powdered green tea leaf)"
+ },
+ "81017016": {
+  "gPerMl": 1.006,
+  "source": "USDA FDC SR Legacy 172237 (Vinegar, distilled): 1 cup = 238 g",
+  "confidence": "high",
+  "note": "rice vinegar → Vinegar, distilled: a 4–5 % acetic-acid vinegar, whose density is that of the dilute acid"
+ },
+ "81017044": {
+  "gPerMl": 1.1624,
+  "source": "USDA FDC SR Legacy 172442 (Miso): 1 cup = 275 g",
+  "confidence": "high",
+  "note": "light rice miso → Miso"
+ },
+ "81017045": {
+  "gPerMl": 1.1624,
+  "source": "USDA FDC SR Legacy 172442 (Miso): 1 cup = 275 g",
+  "confidence": "high",
+  "note": "red rice miso → Miso"
+ },
+ "81017060": {
+  "gPerMl": 1.1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 110 g"
+ },
+ "81017083": {
+  "gPerMl": 0.8115,
+  "source": "USDA FDC SR Legacy 175043 (Leavening agents, yeast, baker's, active dry): 1 tbsp = 12 g",
+  "confidence": "low",
+  "low": "the USDA record's own portions disagree: 1 tsp = 4 g, but a 7.2 g packet is the 2¼ tsp packet",
+  "note": "active dry baker's yeast → Leavening agents, yeast, baker's, active dry"
+ },
+ "82011013": {
+  "gPerMl": 1.0525,
+  "source": "USDA FDC SR Legacy 172234 (Mustard, prepared, yellow): 1 cup = 249 g",
+  "confidence": "high",
+  "note": "mustard → Mustard, prepared (a smooth prepared mustard paste)"
+ },
+ "82011194": {
+  "gPerMl": 1.2173,
+  "source": "USDA FDC SR Legacy 174531 (Sauce, fish, ready-to-serve): 1 tbsp = 18 g",
+  "confidence": "high",
+  "note": "fish sauce → Sauce, fish, ready-to-serve"
+ },
+ "82011214": {
+  "gPerMl": 1.0144,
+  "source": "USDA FDC SR Legacy 171261 (Cream substitute, liquid, with hydrogenated vegetable oil and soy protein): 1 cup = 240 g",
+  "confidence": "high",
+  "note": "soy cooking cream → Cream substitute, liquid, with hydrogenated vegetable oil and soy protein (a liquid soy-based cream)"
+ },
+ "82018071": {
+  "gPerMl": 1.0009,
+  "source": "USDA FDC SR Legacy 171891 (Beverages, coffee, brewed, espresso, restaurant-prepared): 1 fl oz = 29.6 g",
+  "confidence": "high",
+  "note": "ready-to-drink espresso → Beverages, coffee, brewed, espresso"
+ },
+ "82019865": {
+  "gPerMl": 1.0271,
+  "source": "USDA FDC SR Legacy 170904 (Kefir, lowfat, plain, LIFEWAY): 1 cup = 243 g",
+  "confidence": "high",
+  "note": "milk kefir → Kefir, lowfat, plain"
+ },
+ "83130351": {
+  "gPerMl": 0.4227,
+  "source": "USDA FDC SR Legacy 170005 (Onions, spring or scallions (includes tops and bulb), raw): 1 cup, chopped = 100 g",
+  "confidence": "low",
+  "low": "a cut solid in a cup (Partridge 2018); the USDA record weighs bulb and tops",
+  "note": "spring onion bulbs → Onions, spring or scallions, raw"
+ },
+ "83170062": {
+  "gPerMl": 0.5072,
+  "source": "USDA FDC SR Legacy 169656 (Sugars, powdered): 1 cup unsifted = 120 g",
+  "confidence": "high",
+  "forms": {
+   "sifted": {
+    "gPerMl": 0.4227,
+    "source": "USDA FDC SR Legacy 169656 (Sugars, powdered): 1 cup sifted = 100 g"
+   }
+  },
+  "note": "icing sugar → Sugars, powdered; unsifted unless the line says sifted"
+ },
+ "83170364": {
+  "gPerMl": 1.0525,
+  "source": "USDA FDC SR Legacy 172234 (Mustard, prepared, yellow): 1 cup = 249 g",
+  "confidence": "high",
+  "note": "smooth mustard → Mustard, prepared"
+ },
+ "84000089": {
+  "gPerMl": 0.25,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 25 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "84000379": {
+  "gPerMl": 0.85,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 85 g"
+ },
+ "84000458": {
+  "gPerMl": 0.85,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 85 g"
+ },
+ "84002980": {
+  "gPerMl": 0.4,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 40 g"
+ },
+ "84003041": {
+  "gPerMl": 1.0009,
+  "source": "USDA FDC SR Legacy 171891 (Beverages, coffee, brewed, espresso, restaurant-prepared): 1 fl oz = 29.6 g",
+  "confidence": "high",
+  "note": "espresso from ground beans → Beverages, coffee, brewed, espresso"
+ },
+ "84005972": {
+  "gPerMl": 0.4261,
+  "source": "USDA FDC SR Legacy 170929 (Spices, mustard seed, ground): 1 tbsp = 6.3 g",
+  "confidence": "high",
+  "note": "mustard powder → Spices, mustard seed, ground (the same ground seed)"
+ },
+ "84006143": {
+  "gPerMl": 0.4,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 40 g"
+ },
+ "84006189": {
+  "gPerMl": 0.9,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 90 g"
+ },
+ "84007648": {
+  "gPerMl": 0.85,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 85 g"
+ },
+ "84008212": {
+  "gPerMl": 0.7,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 70 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "84009072": {
+  "gPerMl": 0.5782,
+  "source": "USDA FDC SR Legacy 172243 (Seasoning mix, dry, taco, original): 2 tsp = 5.7 g",
+  "confidence": "high",
+  "note": "chilli-based taco seasoning → Seasoning mix, dry, taco, original"
+ },
+ "84009115": {
+  "gPerMl": 1.0017,
+  "source": "USDA FDC SR Legacy 174871 (Beverages, tea, black, brewed, prepared with tap water, decaffeinated): 1 cup (8 fl oz) = 237 g",
+  "confidence": "high",
+  "note": "brewed decaffeinated black tea → Beverages, tea, black, brewed, decaffeinated"
+ },
+ "84009788": {
+  "gPerMl": 0.06,
+  "confidence": "low",
+  "source": "FAO/INFOODS Density Database 2.0: Salad, green, leaves, raw (RC), density 0.06",
+  "low": "loose leaves in a cup (Partridge 2018)",
+  "note": "mixed salad leaves → Salad, green, leaves, raw"
+ },
+ "86000483": {
+  "gPerMl": 1.013,
+  "confidence": "high",
+  "source": "FAO/INFOODS Density Database 2.0: Cream, 13% fat (DK), density 1.013",
+  "note": "13 % cream → Cream, 13% fat (the Danish table's own cream)"
+ },
+ "86001174": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "86001190": {
+  "gPerMl": 0.4734,
+  "source": "USDA FDC SR Legacy 169599 (Gelatins, dry powder, unsweetened): 1 envelope (1 tbsp) = 7 g",
+  "confidence": "low",
+  "low": "a 7 g envelope is 1 tbsp on the USDA record but about 2¼ tsp on the packets",
+  "note": "gelatin powder → Gelatins, dry powder, unsweetened: an envelope is 1 tbsp"
+ },
+ "86001860": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "86001958": {
+  "gPerMl": 1.0651,
+  "source": "USDA FDC SR Legacy 171579 (Sauce, pesto, ready-to-serve, refrigerated): 0.25 cup = 63 g",
+  "confidence": "high",
+  "note": "basil pesto → Sauce, pesto, ready-to-serve, refrigerated"
+ },
+ "87006184": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "FAO/INFOODS Density Database 2.0: Cassava,flour (KEN), density 0.55",
+  "note": "cassava flour → Cassava, flour"
+ },
+ "88897310": {
+  "gPerMl": 1.1,
+  "confidence": "high",
+  "source": "FAO/INFOODS Density Database 2.0: Salad dressing (FNDDS 4.1), density 1.1",
+  "note": "salad dressing → Salad dressing"
+ },
+ "88906818": {
+  "gPerMl": 0.8,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 80 g"
+ },
+ "89000001": {
+  "gPerMl": 0.85,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 85 g"
+ },
+ "89000025": {
+  "gPerMl": 0.6,
+  "confidence": "high",
+  "source": "own household measure: tablespoon (15 ml) = 9 g"
+ },
+ "89000029": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000036": {
+  "gPerMl": 1.25,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 125 g"
+ },
+ "89000068": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89000075": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000100": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89000103": {
+  "gPerMl": 0.3,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 30 g"
+ },
+ "89000110": {
+  "gPerMl": 0.65,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 65 g"
+ },
+ "89000111": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89000113": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000114": {
+  "gPerMl": 0.3,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 30 g"
+ },
+ "89000117": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89000119": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89000121": {
+  "gPerMl": 0.6,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 60 g"
+ },
+ "89000124": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89000125": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89000126": {
+  "gPerMl": 0.5,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 50 g"
+ },
+ "89000152": {
+  "gPerMl": 0.35,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 35 g"
+ },
+ "89000154": {
+  "gPerMl": 0.7,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 70 g"
+ },
+ "89000158": {
+  "gPerMl": 0.85,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 85 g"
+ },
+ "89000160": {
+  "gPerMl": 0.8,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 80 g"
+ },
+ "89000161": {
+  "gPerMl": 0.75,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 75 g"
+ },
+ "89000167": {
+  "gPerMl": 0.86,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 86 g"
+ },
+ "89000173": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89000175": {
+  "gPerMl": 0.7,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 70 g"
+ },
+ "89000185": {
+  "gPerMl": 0.6,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 60 g"
+ },
+ "89000189": {
+  "gPerMl": 0.6,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 60 g"
+ },
+ "89000206": {
+  "gPerMl": 0.75,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 75 g"
+ },
+ "89000209": {
+  "gPerMl": 0.3,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 30 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89000313": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89000334": {
+  "gPerMl": 0.4,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 40 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89000340": {
+  "gPerMl": 0.55,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 55 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89000344": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89000356": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89000358": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000367": {
+  "gPerMl": 0.4,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 40 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89000372": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89000373": {
+  "gPerMl": 0.85,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 85 g"
+ },
+ "89000384": {
+  "gPerMl": 0.4,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 40 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89000385": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89000390": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000399": {
+  "gPerMl": 0.8,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 80 g"
+ },
+ "89000431": {
+  "gPerMl": 0.3,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 30 g"
+ },
+ "89000433": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000434": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000435": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000436": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000437": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000438": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000440": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89000442": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89000444": {
+  "gPerMl": 0.5,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 50 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89000445": {
+  "gPerMl": 0.5,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 50 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89000449": {
+  "gPerMl": 0.5,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 50 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89000453": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000454": {
+  "gPerMl": 0.55,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 55 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89000455": {
+  "gPerMl": 0.55,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 55 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89000457": {
+  "gPerMl": 0.5,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 50 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89000463": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000469": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000471": {
+  "gPerMl": 0.95,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 95 g"
+ },
+ "89000472": {
+  "gPerMl": 1.2,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 120 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89000474": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000531": {
+  "gPerMl": 0.9,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 90 g"
+ },
+ "89000541": {
+  "gPerMl": 0.9,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 90 g"
+ },
+ "89000552": {
+  "gPerMl": 0.95,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 95 g"
+ },
+ "89000562": {
+  "gPerMl": 0.95,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 95 g"
+ },
+ "89000578": {
+  "gPerMl": 0.95,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 95 g"
+ },
+ "89000598": {
+  "gPerMl": 0.9,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 90 g"
+ },
+ "89000617": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000620": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000628": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000629": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000630": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000632": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000633": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000637": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000680": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000687": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000699": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000902": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000903": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000904": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000905": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000906": {
+  "gPerMl": 0.8,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 80 g"
+ },
+ "89000907": {
+  "gPerMl": 0.8,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 80 g"
+ },
+ "89000909": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000911": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000912": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000913": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000915": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000921": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000929": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000934": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000936": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000939": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000940": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000948": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89000950": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89001101": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89001247": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89003204": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89003237": {
+  "gPerMl": 0.7,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 70 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89004421": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89005001": {
+  "gPerMl": 0.95,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 95 g"
+ },
+ "89005008": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89006007": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89006008": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89011005": {
+  "gPerMl": 0.3,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 30 g"
+ },
+ "89011051": {
+  "gPerMl": 0.8,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 80 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89011064": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89011065": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89011090": {
+  "gPerMl": 1.3333,
+  "confidence": "high",
+  "source": "own household measure: tablespoon (15 ml) = 20 g"
+ },
+ "89011136": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89011152": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89011154": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89011158": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89011159": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89011164": {
+  "gPerMl": 0.4,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 40 g"
+ },
+ "89011196": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: tablespoon (15 ml) = 15 g"
+ },
+ "89011505": {
+  "gPerMl": 0.45,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 45 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89011557": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89011690": {
+  "gPerMl": 0.95,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 95 g"
+ },
+ "89011736": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89028909": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89028915": {
+  "gPerMl": 0.7,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 70 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89028918": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89028919": {
+  "gPerMl": 0.65,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 65 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89028920": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89028922": {
+  "gPerMl": 0.8,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 80 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89028937": {
+  "gPerMl": 0.75,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 75 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89028938": {
+  "gPerMl": 0.3,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 30 g"
+ },
+ "89028991": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89029026": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89029065": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89029066": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89029128": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89029135": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89029237": {
+  "gPerMl": 0.17,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 17 g"
+ },
+ "89029496": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89030190": {
+  "gPerMl": 0.4396,
+  "source": "USDA FDC SR Legacy 169741 (Oat flour, partially debranned): 1 cup = 104 g",
+  "confidence": "high",
+  "note": "oat flour → Oat flour, partially debranned (over the record's own Fineli decilitre of 55 g, which weighs a cup of oat flour 40 % heavier than USDA's)"
+ },
+ "89030193": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89030207": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89030210": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89030212": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89030221": {
+  "gPerMl": 0.78,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 78 g"
+ },
+ "89030315": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89030380": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89030394": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89030395": {
+  "gPerMl": 1,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 100 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89030430": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89030432": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89030449": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89030454": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89030455": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89030574": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89030575": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89030636": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89030638": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89030646": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89030799": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89030925": {
+  "gPerMl": 0.95,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 95 g"
+ },
+ "89030926": {
+  "gPerMl": 0.95,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 95 g"
+ },
+ "89031139": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89031174": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89031226": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89031230": {
+  "gPerMl": 0.95,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 95 g"
+ },
+ "89031246": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89031248": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89031255": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89031256": {
+  "gPerMl": 0.95,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 95 g"
+ },
+ "89031482": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89031508": {
+  "gPerMl": 0.95,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 95 g"
+ },
+ "89031532": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89031539": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89031544": {
+  "gPerMl": 0.6,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 60 g"
+ },
+ "89031545": {
+  "gPerMl": 1.2,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 120 g"
+ },
+ "89031675": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89031677": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89031679": {
+  "gPerMl": 0.54,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 54 g"
+ },
+ "89031692": {
+  "gPerMl": 0.5,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 50 g"
+ },
+ "89031894": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89032007": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89032088": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89032158": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89032162": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89032165": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89032166": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89032171": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89032182": {
+  "gPerMl": 0.5,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 50 g"
+ },
+ "89032193": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89032201": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89032540": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89032710": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89032716": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89032721": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89033020": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89033021": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89033022": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89033047": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89033048": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89033049": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89033112": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89033128": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89033129": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89033162": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89033207": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89033284": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89033442": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89033553": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89033565": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89033569": {
+  "gPerMl": 0.65,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 65 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89033697": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89033698": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89033703": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89033728": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89033757": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89034234": {
+  "gPerMl": 0.6763,
+  "source": "USDA FDC SR Legacy 170000 (Onions, raw): 1 cup, chopped = 160 g",
+  "confidence": "low",
+  "forms": {
+   "sliced": {
+    "gPerMl": 0.4861,
+    "source": "USDA FDC SR Legacy 170000 (Onions, raw): 1 cup, sliced = 115 g"
+   }
+  },
+  "low": "a cut solid in a cup (Partridge 2018)",
+  "note": "red onion → Onions, raw; chopped unless the line says sliced (over the record's own Fineli decilitre of 90 g)"
+ },
+ "89034240": {
+  "gPerMl": 0.4,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 40 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89034242": {
+  "gPerMl": 0.7,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 70 g"
+ },
+ "89034245": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 60 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89034246": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89034247": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89034249": {
+  "gPerMl": 0.65,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 65 g"
+ },
+ "89034265": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89034380": {
+  "gPerMl": 0.85,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 85 g"
+ },
+ "89034593": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89034611": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89034635": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89034636": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89034638": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89034656": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89034667": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89034668": {
+  "gPerMl": 0.7,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 70 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89034704": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89034713": {
+  "gPerMl": 0.55,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 55 g"
+ },
+ "89034738": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89034783": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89034845": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89034846": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89034865": {
+  "gPerMl": 0.13,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 13 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89034872": {
+  "gPerMl": 0.65,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 65 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89034905": {
+  "gPerMl": 0.78,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 78 g"
+ },
+ "89034907": {
+  "gPerMl": 0.78,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 78 g"
+ },
+ "89034953": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89034988": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89035146": {
+  "gPerMl": 0.3,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 30 g"
+ },
+ "89035195": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89035220": {
+  "gPerMl": 0.65,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 65 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "89035315": {
+  "gPerMl": 0.78,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 78 g"
+ },
+ "89035555": {
+  "gPerMl": 1.25,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 125 g"
+ },
+ "89035598": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "89035601": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "91001219": {
+  "gPerMl": 0.4734,
+  "source": "USDA FDC SR Legacy 169599 (Gelatins, dry powder, unsweetened): 1 envelope (1 tbsp) = 7 g",
+  "confidence": "low",
+  "low": "a 7 g envelope is 1 tbsp on the USDA record but about 2¼ tsp on the packets",
+  "note": "gelatine powder → Gelatins, dry powder, unsweetened: an envelope is 1 tbsp"
+ },
+ "91004661": {
+  "gPerMl": 0.9,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 90 g"
+ },
+ "91006154": {
+  "gPerMl": 0.6667,
+  "confidence": "high",
+  "source": "own household measure: tablespoon (15 ml) = 10 g"
+ },
+ "92008112": {
+  "gPerMl": 0.913,
+  "source": "USDA FDC SR Legacy 171413 (Oil, olive, salad or cooking): 1 tablespoon = 13.5 g",
+  "confidence": "high",
+  "note": "extra virgin olive oil → Oil, olive, salad or cooking (the same oil; 13.5 g per tablespoon, the house olive-oil weight)"
+ },
+ "92009002": {
+  "gPerMl": 0.8454,
+  "source": "USDA FDC SR Legacy 169655 (Sugars, granulated): 1 cup = 200 g",
+  "confidence": "high",
+  "note": "white caster sugar → Sugars, granulated"
+ },
+ "93000043": {
+  "gPerMl": 0.64,
+  "confidence": "high",
+  "source": "FAO/INFOODS Density Database 2.0: Corn/maize, meal (ASI), density 0.64",
+  "note": "fine cornmeal (fubá) → Corn/maize, meal"
+ },
+ "93000471": {
+  "gPerMl": 1.0017,
+  "source": "USDA FDC SR Legacy 171890 (Beverages, coffee, brewed, prepared with tap water): 1 cup (8 fl oz) = 237 g",
+  "confidence": "high",
+  "note": "brewed coffee → Beverages, coffee, brewed, prepared with tap water"
+ },
+ "93000498": {
+  "gPerMl": 0.7101,
+  "source": "USDA FDC SR Legacy 167976 (Candies, semisweet chocolate): 1 cup chips (6 oz package) = 168 g",
+  "confidence": "low",
+  "low": "pieces in a cup (Partridge 2018)",
+  "note": "semisweet chocolate → Candies, semisweet chocolate, measured as chips"
+ },
+ "94035139": {
+  "gPerMl": 0.9,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 90 g"
+ },
+ "94135597": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "94203374": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "94219234": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "94234924": {
+  "gPerMl": 0.55,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 55 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "94385854": {
+  "gPerMl": 0.6,
+  "confidence": "low",
+  "source": "own household measure: tablespoon (15 ml) = 9 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "94427428": {
+  "gPerMl": 0.2,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 20 g"
+ },
+ "94446544": {
+  "gPerMl": 0.85,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 85 g"
+ },
+ "94664128": {
+  "gPerMl": 0.92,
+  "confidence": "high",
+  "source": "FAO/INFOODS Density Database 2.0: Oil, other than palmoil (DK), density 0.92",
+  "note": "hemp oil → a liquid vegetable oil other than palm oil"
+ },
+ "94741502": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "94753794": {
+  "gPerMl": 0.65,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 65 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "94820681": {
+  "gPerMl": 0.6667,
+  "confidence": "low",
+  "source": "own household measure: tablespoon (15 ml) = 10 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "94823063": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "94843627": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "94969080": {
+  "gPerMl": 0.65,
+  "confidence": "low",
+  "source": "own household measure: decilitre (100 ml) = 65 g",
+  "low": "a solid in pieces in a cup (Partridge 2018)"
+ },
+ "94985535": {
+  "gPerMl": 1,
+  "confidence": "high",
+  "source": "own household measure: decilitre (100 ml) = 100 g"
+ },
+ "96166000": {
+  "gPerMl": 0.4227,
+  "source": "USDA FDC SR Legacy 171247 (Cheese, parmesan, grated): 1 cup = 100 g",
+  "confidence": "low",
+  "low": "a grated solid in a cup (Partridge 2018)",
+  "note": "Parmigiano Reggiano, measured by volume only grated → Cheese, parmesan, grated"
+ },
+ "_doc": "GENERATED by scripts/build-food-density.mjs — do not hand-edit. Volume density (g/ml) per fdcId for foods whose record carries no burnt-in density (`per100g`), read by initialGrams (src/components/add/addLib.ts) after the food's own matching portion and its own `per100g`: the reviewed source of src/data/food-density-sources.json (a USDA FDC portion of the same food, else the FAO/INFOODS Density Database 2.0), else the food's own Fineli household measure (decilitre 100 ml, tablespoon 15 ml, teaspoon 5 ml). `forms` holds the density of a preparation word on the line; `confidence: low` marks a cut, grated or whole-piece solid poured into a cup, or a wide FAO range."
+}
