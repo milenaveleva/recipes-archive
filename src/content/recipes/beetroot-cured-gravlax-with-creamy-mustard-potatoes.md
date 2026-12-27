@@ -50,7 +50,7 @@ ingredients:
     quantity: 50
     unit: ml
     item: plant-based cooking cream
-    grams: 50
+    grams: 50.7
     milliliters: 50
     fdcId: 82011214
     matchConfidence: high
@@ -70,7 +70,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: Dijon mustard
-    grams: 5
+    grams: 5.2
     milliliters: 4.92892
     fdcId: 82011013
     matchConfidence: medium

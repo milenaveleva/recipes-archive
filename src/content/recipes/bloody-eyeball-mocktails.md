@@ -34,7 +34,7 @@ ingredients:
     quantity: 600
     unit: ml
     item: cranberry juice
-    grams: 610
+    grams: 641.6
     milliliters: 600
     fdcId: 2003594
     matchConfidence: medium

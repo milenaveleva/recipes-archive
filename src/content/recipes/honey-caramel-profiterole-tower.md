@@ -101,7 +101,7 @@ ingredients:
     quantity: 250
     unit: ml
     item: plant-based whipping cream
-    grams: 250
+    grams: 253.6
     milliliters: 250
     fdcId: 82011214
     matchConfidence: medium
@@ -140,7 +140,7 @@ ingredients:
     quantity: 100
     unit: ml
     item: plant-based cooking cream
-    grams: 100
+    grams: 101.4
     milliliters: 100
     fdcId: 82011214
     matchConfidence: high

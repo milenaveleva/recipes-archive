@@ -89,7 +89,7 @@ ingredients:
     unit: ml
     item: plant-based cooking cream
     note: for the sauce
-    grams: 50
+    grams: 50.7
     milliliters: 50
     fdcId: 82011214
     matchConfidence: high
@@ -99,7 +99,7 @@ ingredients:
     quantity: 175
     unit: ml
     item: plant-based whipping cream
-    grams: 175
+    grams: 177.5
     milliliters: 175
     fdcId: 82011214
     matchConfidence: medium

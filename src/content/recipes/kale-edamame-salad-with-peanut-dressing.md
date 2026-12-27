@@ -41,7 +41,7 @@ ingredients:
     quantity: 30
     unit: ml
     item: rice vinegar
-    grams: 30
+    grams: 30.2
     milliliters: 30
     fdcId: 81017016
     matchConfidence: high

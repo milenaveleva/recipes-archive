@@ -20,7 +20,7 @@ ingredients:
     quantity: 4.5
     unit: tbsp
     item: unseasoned rice vinegar
-    grams: 68
+    grams: 66.9
     milliliters: 66.5406
     fdcId: 81017016
     matchConfidence: medium
@@ -47,7 +47,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: white miso
-    grams: 26
+    grams: 25.8
     milliliters: 22.1802
     fdcId: 81017044
     matchConfidence: high

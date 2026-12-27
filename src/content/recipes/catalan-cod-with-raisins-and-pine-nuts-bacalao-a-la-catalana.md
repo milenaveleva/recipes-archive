@@ -102,7 +102,7 @@ ingredients:
     unit: tbsp
     item: whole-wheat flour
     note: for dusting
-    grams: 24
+    grams: 22.5
     milliliters: 44.3604
     fdcId: 790085
     matchConfidence: medium

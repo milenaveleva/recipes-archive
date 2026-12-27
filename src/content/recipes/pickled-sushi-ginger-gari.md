@@ -36,7 +36,7 @@ ingredients:
     unit: ml
     item: rice vinegar
     note: unseasoned
-    grams: 240
+    grams: 241.4
     milliliters: 240
     fdcId: 81017016
     matchConfidence: medium

@@ -102,7 +102,7 @@ ingredients:
     unit: ml
     item: plant-based whipping cream
     note: 650 ml for the coffee cream, 300 ml for the quark cream
-    grams: 950
+    grams: 963.7
     milliliters: 950
     fdcId: 82011214
     matchConfidence: medium

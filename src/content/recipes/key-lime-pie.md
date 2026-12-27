@@ -80,7 +80,7 @@ ingredients:
     unit: ml
     item: plant-based whipping cream
     note: chilled
-    grams: 181.1
+    grams: 182.6
     milliliters: 180
     fdcId: 82011214
     matchConfidence: high

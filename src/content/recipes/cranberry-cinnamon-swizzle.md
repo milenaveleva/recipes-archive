@@ -19,7 +19,7 @@ ingredients:
     quantity: 15
     unit: ml
     item: cranberry juice
-    grams: 15
+    grams: 16
     milliliters: 15
     fdcId: 2003594
     matchConfidence: medium

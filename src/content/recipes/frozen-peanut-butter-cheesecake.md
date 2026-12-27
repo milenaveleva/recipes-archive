@@ -21,7 +21,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based cooking cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: high
@@ -129,7 +129,7 @@ ingredients:
     unit: ml
     item: plant-based cooking cream
     note: at room temperature
-    grams: 75
+    grams: 76.1
     milliliters: 75
     fdcId: 82011214
     matchConfidence: high

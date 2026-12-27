@@ -20,7 +20,7 @@ ingredients:
     quantity: 420
     unit: ml
     item: plant-based cooking cream
-    grams: 420
+    grams: 426
     milliliters: 420
     fdcId: 82011214
     matchConfidence: high

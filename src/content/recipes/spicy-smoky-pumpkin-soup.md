@@ -116,7 +116,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: light brown sugar
-    grams: 12.6
+    grams: 13.8
     milliliters: 14.7868
     fdcId: 81003004
     matchConfidence: high
@@ -127,7 +127,7 @@ ingredients:
     quantity: 180
     unit: ml
     item: plant-based cream
-    grams: 180
+    grams: 182.6
     milliliters: 180
     fdcId: 82011214
     matchConfidence: high

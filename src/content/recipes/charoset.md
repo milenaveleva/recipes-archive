@@ -43,7 +43,7 @@ ingredients:
     quantity: 45
     unit: ml
     item: cranberry juice
-    grams: 46
+    grams: 48.1
     milliliters: 45
     fdcId: 2003594
     matchConfidence: medium
@@ -52,7 +52,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: light brown sugar
-    grams: 25.1
+    grams: 27.5
     milliliters: 29.5736
     fdcId: 81003004
     matchConfidence: high

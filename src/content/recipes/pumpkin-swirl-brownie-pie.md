@@ -120,7 +120,7 @@ ingredients:
     unit: ml
     item: plant-based cream
     note: at room temperature
-    grams: 240
+    grams: 243.5
     milliliters: 240
     fdcId: 82011214
     matchConfidence: high

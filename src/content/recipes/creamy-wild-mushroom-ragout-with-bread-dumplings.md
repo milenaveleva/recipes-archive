@@ -68,7 +68,7 @@ ingredients:
     quantity: 300
     unit: ml
     item: plant-based cooking cream
-    grams: 300
+    grams: 304.3
     milliliters: 300
     fdcId: 82011214
     matchConfidence: high
@@ -151,7 +151,7 @@ ingredients:
     quantity: 75
     unit: ml
     item: plant-based cooking cream
-    grams: 75
+    grams: 76.1
     milliliters: 75
     fdcId: 82011214
     matchConfidence: high

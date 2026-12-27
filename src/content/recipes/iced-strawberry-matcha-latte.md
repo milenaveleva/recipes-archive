@@ -37,7 +37,7 @@ ingredients:
     quantity: 1.5
     unit: tsp
     item: matcha powder
-    grams: 3
+    grams: 3.2
     milliliters: 7.39338
     fdcId: 81016035
     matchConfidence: high

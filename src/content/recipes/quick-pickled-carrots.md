@@ -28,7 +28,7 @@ ingredients:
     quantity: 240
     unit: ml
     item: rice vinegar
-    grams: 240
+    grams: 241.4
     milliliters: 240
     fdcId: 81017016
     matchConfidence: high

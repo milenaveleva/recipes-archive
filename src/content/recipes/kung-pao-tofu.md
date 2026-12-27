@@ -82,7 +82,7 @@ ingredients:
     quantity: 20
     unit: ml
     item: rice vinegar
-    grams: 20
+    grams: 20.1
     milliliters: 20
     fdcId: 81017016
     matchConfidence: high

@@ -62,7 +62,7 @@ ingredients:
     unit: tsp
     item: whole-wheat flour
     note: for dusting
-    grams: 3
+    grams: 2.5
     milliliters: 4.92892
     fdcId: 790085
     matchConfidence: medium

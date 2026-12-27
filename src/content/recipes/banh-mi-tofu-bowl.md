@@ -98,7 +98,7 @@ ingredients:
     quantity: 120
     unit: ml
     item: rice vinegar
-    grams: 120
+    grams: 120.7
     milliliters: 120
     fdcId: 81017016
     matchConfidence: high

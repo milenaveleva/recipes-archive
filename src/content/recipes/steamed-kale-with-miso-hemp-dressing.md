@@ -41,7 +41,7 @@ ingredients:
     quantity: 1
     unit: pinch
     item: mustard powder
-    grams: 0.5
+    grams: 0.1
     milliliters: 0.3080575
     fdcId: 84005972
     matchConfidence: medium
@@ -61,7 +61,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: white miso
-    grams: 17
+    grams: 17.2
     milliliters: 14.7868
     fdcId: 81017044
     matchConfidence: high

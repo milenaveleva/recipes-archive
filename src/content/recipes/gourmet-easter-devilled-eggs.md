@@ -45,7 +45,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: English mustard
-    grams: 10
+    grams: 10.4
     milliliters: 9.85784
     fdcId: 83170364
     matchConfidence: medium

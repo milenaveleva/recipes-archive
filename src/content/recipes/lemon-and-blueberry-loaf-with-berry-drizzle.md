@@ -66,7 +66,7 @@ ingredients:
     quantity: 400
     unit: ml
     item: plant-based cooking cream
-    grams: 400
+    grams: 405.8
     milliliters: 400
     fdcId: 82011214
     matchConfidence: high
@@ -119,7 +119,7 @@ ingredients:
     unit: tbsp
     item: whole-wheat flour
     note: for dusting the tin
-    grams: 8
+    grams: 7.5
     milliliters: 14.7868
     fdcId: 790085
     matchConfidence: high

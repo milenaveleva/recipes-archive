@@ -37,7 +37,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: rice vinegar
-    grams: 150
+    grams: 150.9
     milliliters: 150
     fdcId: 81017016
     matchConfidence: high

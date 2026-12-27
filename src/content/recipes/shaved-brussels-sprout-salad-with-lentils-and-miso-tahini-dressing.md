@@ -85,7 +85,7 @@ ingredients:
     quantity: 68
     unit: ml
     item: rice vinegar
-    grams: 68
+    grams: 68.4
     milliliters: 68
     fdcId: 81017016
     matchConfidence: high
@@ -115,7 +115,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: white miso
-    grams: 26
+    grams: 25.8
     milliliters: 22.1802
     fdcId: 81017044
     matchConfidence: high

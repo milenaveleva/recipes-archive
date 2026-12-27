@@ -64,7 +64,7 @@ ingredients:
     unit: ml
     item: espresso
     note: brewed from coffee beans
-    grams: 60
+    grams: 60.1
     milliliters: 60
     fdcId: 82018071
     matchConfidence: high

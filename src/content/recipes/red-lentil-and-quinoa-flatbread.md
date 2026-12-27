@@ -52,7 +52,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: mustard powder
-    grams: 2.5
+    grams: 2.1
     milliliters: 4.92892
     fdcId: 84005972
     matchConfidence: medium

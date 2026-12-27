@@ -20,7 +20,7 @@ ingredients:
     unit: ml
     item: strong brewed coffee
     note: cooled
-    grams: 555
+    grams: 555.9
     milliliters: 555
     fdcId: 93000471
     matchConfidence: high

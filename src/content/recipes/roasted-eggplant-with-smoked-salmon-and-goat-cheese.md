@@ -80,7 +80,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: plant-based cooking cream
-    grams: 14.8
+    grams: 15
     milliliters: 14.7868
     fdcId: 82011214
     matchConfidence: high

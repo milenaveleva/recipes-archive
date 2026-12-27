@@ -68,7 +68,7 @@ ingredients:
     unit: ml
     item: plant-based whipping cream
     note: 100 ml for the topping, 90 ml for the sauce
-    grams: 190
+    grams: 192.7
     milliliters: 190
     fdcId: 82011214
     matchConfidence: medium

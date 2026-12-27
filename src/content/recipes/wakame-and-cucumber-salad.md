@@ -63,7 +63,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: rice vinegar
-    grams: 15
+    grams: 14.9
     milliliters: 14.7868
     fdcId: 81017016
     matchConfidence: high
@@ -82,7 +82,7 @@ ingredients:
     unit: tsp
     item: white miso
     note: dissolved in 2 tsp water
-    grams: 12
+    grams: 11.5
     milliliters: 9.85784
     fdcId: 81017044
     matchConfidence: medium

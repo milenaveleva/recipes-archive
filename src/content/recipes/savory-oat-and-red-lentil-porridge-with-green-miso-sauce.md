@@ -93,7 +93,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: white miso
-    grams: 26
+    grams: 25.8
     milliliters: 22.1802
     fdcId: 81017044
     matchConfidence: high
@@ -112,7 +112,7 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: mustard powder
-    grams: 1.5
+    grams: 1.1
     milliliters: 2.46446
     fdcId: 84005972
     matchConfidence: medium

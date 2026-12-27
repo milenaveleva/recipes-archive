@@ -50,7 +50,7 @@ ingredients:
     quantity: 120
     unit: ml
     item: plant-based cream
-    grams: 120
+    grams: 121.7
     milliliters: 120
     fdcId: 82011214
     matchConfidence: high

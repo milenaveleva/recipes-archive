@@ -29,7 +29,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: cassava flour
-    grams: 8
+    grams: 8.1
     milliliters: 14.7868
     fdcId: 87006184
     matchConfidence: medium

@@ -154,7 +154,7 @@ ingredients:
     quantity: 1.5
     unit: tsp
     item: fine cornmeal
-    grams: 4
+    grams: 4.7
     milliliters: 7.39338
     fdcId: 93000043
     matchConfidence: high

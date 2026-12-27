@@ -36,7 +36,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: sake
-    grams: 15
+    grams: 14.6
     milliliters: 14.7868
     fdcId: 81016001
     matchConfidence: high

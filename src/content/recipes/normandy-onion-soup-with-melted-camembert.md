@@ -48,7 +48,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: whole-wheat flour
-    grams: 8
+    grams: 7.5
     milliliters: 14.7868
     fdcId: 790085
     matchConfidence: medium

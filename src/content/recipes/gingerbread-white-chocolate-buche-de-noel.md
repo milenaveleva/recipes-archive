@@ -158,7 +158,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: plant-based crème fraîche
-    grams: 44
+    grams: 45
     milliliters: 44.3604
     fdcId: 82011214
     matchConfidence: medium
@@ -178,7 +178,7 @@ ingredients:
     quantity: 480
     unit: ml
     item: plant-based cooking cream
-    grams: 480
+    grams: 486.9
     milliliters: 480
     fdcId: 82011214
     matchConfidence: high

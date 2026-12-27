@@ -101,7 +101,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: taco seasoning
-    grams: 3
+    grams: 2.8
     milliliters: 4.92892
     fdcId: 84009072
     matchConfidence: medium

@@ -55,7 +55,7 @@ ingredients:
     quantity: 1.5
     unit: tsp
     item: stone-ground mustard
-    grams: 8
+    grams: 7.8
     milliliters: 7.39338
     fdcId: 82011013
     matchConfidence: medium
@@ -103,7 +103,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: white miso
-    grams: 25
+    grams: 25.8
     milliliters: 22.1802
     fdcId: 81017044
     matchConfidence: high

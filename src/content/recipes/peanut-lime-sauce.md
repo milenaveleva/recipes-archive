@@ -81,7 +81,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: light brown sugar
-    grams: 25.1
+    grams: 27.5
     milliliters: 29.5736
     fdcId: 81003004
     matchConfidence: high

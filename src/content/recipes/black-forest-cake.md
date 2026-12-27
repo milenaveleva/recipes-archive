@@ -98,7 +98,7 @@ ingredients:
     unit: tbsp
     item: whole-wheat flour
     note: for dusting the tin
-    grams: 8
+    grams: 7.5
     milliliters: 14.7868
     fdcId: 790085
     matchConfidence: medium
@@ -142,7 +142,7 @@ ingredients:
     quantity: 650
     unit: ml
     item: plant-based whipping cream
-    grams: 650
+    grams: 659.4
     milliliters: 650
     fdcId: 82011214
     matchConfidence: medium

@@ -64,7 +64,7 @@ ingredients:
     unit: tbsp
     item: whole-wheat flour
     note: for dredging
-    grams: 16
+    grams: 15
     milliliters: 29.5736
     fdcId: 790085
     matchConfidence: high

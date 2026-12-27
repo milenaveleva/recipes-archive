@@ -37,7 +37,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: fine cornmeal
-    grams: 18
+    grams: 18.9
     milliliters: 29.5736
     fdcId: 93000043
     matchConfidence: high

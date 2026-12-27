@@ -56,7 +56,7 @@ ingredients:
     quantity: 240
     unit: ml
     item: strong brewed coffee
-    grams: 240
+    grams: 240.4
     milliliters: 240
     fdcId: 93000471
     matchConfidence: high

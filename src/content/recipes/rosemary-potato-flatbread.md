@@ -55,7 +55,7 @@ ingredients:
     quantity: 0.5
     unit: cup
     item: cassava flour
-    grams: 60
+    grams: 65.1
     milliliters: 118.294
     fdcId: 87006184
     matchConfidence: medium

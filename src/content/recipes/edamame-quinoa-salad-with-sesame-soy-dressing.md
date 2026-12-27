@@ -31,7 +31,7 @@ ingredients:
     quantity: 75
     unit: ml
     item: rice vinegar
-    grams: 75
+    grams: 75.5
     milliliters: 75
     fdcId: 81017016
     matchConfidence: high

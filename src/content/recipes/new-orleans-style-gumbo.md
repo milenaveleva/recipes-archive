@@ -61,7 +61,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: red miso
-    grams: 17
+    grams: 17.2
     milliliters: 14.7868
     fdcId: 81017045
     matchConfidence: high

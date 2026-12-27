@@ -133,7 +133,7 @@ ingredients:
     quantity: 4
     unit: tbsp
     item: rice vinegar
-    grams: 60
+    grams: 59.5
     milliliters: 59.1472
     fdcId: 81017016
     matchConfidence: high

@@ -272,7 +272,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: white miso
-    grams: 12
+    grams: 11.5
     milliliters: 9.85784
     fdcId: 81017044
     matchConfidence: high

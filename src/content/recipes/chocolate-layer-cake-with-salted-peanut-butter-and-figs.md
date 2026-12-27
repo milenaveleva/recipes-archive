@@ -94,7 +94,7 @@ ingredients:
     quantity: 160
     unit: ml
     item: plant-based whipping cream
-    grams: 160
+    grams: 162.3
     milliliters: 160
     fdcId: 82011214
     matchConfidence: medium

@@ -36,7 +36,7 @@ ingredients:
     quantity: 15
     unit: ml
     item: plant-based cooking cream
-    grams: 15
+    grams: 15.2
     milliliters: 15
     fdcId: 82011214
     matchConfidence: high

@@ -63,7 +63,7 @@ ingredients:
     quantity: 60
     unit: ml
     item: rice vinegar
-    grams: 60
+    grams: 60.4
     milliliters: 60
     fdcId: 81017016
     matchConfidence: high
@@ -100,7 +100,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: light brown sugar
-    grams: 25.1
+    grams: 27.5
     milliliters: 29.5736
     fdcId: 81003004
     matchConfidence: high

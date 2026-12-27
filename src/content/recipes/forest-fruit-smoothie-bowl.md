@@ -55,7 +55,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: rolled oats
-    grams: 16
+    grams: 11.8
     milliliters: 29.5736
     fdcId: 84006143
     matchConfidence: high

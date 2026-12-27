@@ -107,7 +107,7 @@ ingredients:
     quantity: 1.5
     unit: tsp
     item: Dijon mustard
-    grams: 7.5
+    grams: 7.8
     milliliters: 7.39338
     fdcId: 82011013
     matchConfidence: high

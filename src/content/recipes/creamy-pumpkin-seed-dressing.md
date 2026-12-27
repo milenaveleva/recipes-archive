@@ -75,7 +75,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: stone-ground mustard
-    grams: 5
+    grams: 5.2
     milliliters: 4.92892
     fdcId: 82011013
     matchConfidence: medium

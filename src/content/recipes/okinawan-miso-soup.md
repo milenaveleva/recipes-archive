@@ -78,7 +78,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: white (shiro) miso paste
-    grams: 36
+    grams: 34.4
     milliliters: 29.5736
     fdcId: 81017044
     matchConfidence: medium

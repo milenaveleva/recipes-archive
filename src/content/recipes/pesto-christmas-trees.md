@@ -30,7 +30,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: basil pesto
-    grams: 30
+    grams: 31.5
     milliliters: 29.5736
     fdcId: 86001958
     matchConfidence: high

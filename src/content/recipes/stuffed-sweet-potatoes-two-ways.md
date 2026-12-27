@@ -42,7 +42,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: Dijon mustard
-    grams: 22
+    grams: 23.3
     milliliters: 22.1802
     fdcId: 82011013
     matchConfidence: high
@@ -212,7 +212,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: rice vinegar
-    grams: 10
+    grams: 9.9
     milliliters: 9.85784
     fdcId: 81017016
     matchConfidence: high

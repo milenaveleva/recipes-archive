@@ -106,7 +106,7 @@ ingredients:
     unit: ml
     item: plant-based whipping cream
     note: whipped
-    grams: 200
+    grams: 202.9
     milliliters: 200
     fdcId: 82011214
     matchConfidence: medium

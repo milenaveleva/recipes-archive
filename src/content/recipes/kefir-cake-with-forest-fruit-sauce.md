@@ -50,7 +50,7 @@ ingredients:
     quantity: 180
     unit: ml
     item: kefir
-    grams: 185
+    grams: 184.9
     milliliters: 180
     fdcId: 82019865
     matchConfidence: high

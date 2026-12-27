@@ -41,7 +41,7 @@ ingredients:
     quantity: 80
     unit: ml
     item: rice vinegar
-    grams: 80
+    grams: 80.5
     milliliters: 80
     fdcId: 81017016
     matchConfidence: high

@@ -73,7 +73,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: salad dressing
-    grams: 45
+    grams: 48.8
     milliliters: 44.3604
     fdcId: 88897310
     matchConfidence: high

@@ -56,7 +56,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: Dijon mustard
-    grams: 5
+    grams: 5.2
     milliliters: 4.92892
     fdcId: 82011013
     matchConfidence: high
@@ -103,7 +103,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: white miso
-    grams: 25
+    grams: 25.8
     milliliters: 22.1802
     fdcId: 81017044
     matchConfidence: high

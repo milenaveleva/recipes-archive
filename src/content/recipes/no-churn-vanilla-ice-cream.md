@@ -20,7 +20,7 @@ ingredients:
     unit: ml
     item: plant-based cooking cream
     note: chilled
-    grams: 480
+    grams: 486.9
     milliliters: 480
     fdcId: 82011214
     matchConfidence: high

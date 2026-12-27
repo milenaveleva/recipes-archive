@@ -62,7 +62,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: caster sugar
-    grams: 12.6
+    grams: 12.5
     milliliters: 14.7868
     fdcId: 92009002
     matchConfidence: high
@@ -112,7 +112,7 @@ ingredients:
     quantity: 120
     unit: ml
     item: rice vinegar
-    grams: 120
+    grams: 120.7
     milliliters: 120
     fdcId: 81017016
     matchConfidence: high

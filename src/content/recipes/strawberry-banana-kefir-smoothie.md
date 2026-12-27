@@ -20,7 +20,7 @@ ingredients:
     quantity: 100
     unit: ml
     item: kefir
-    grams: 103
+    grams: 102.7
     milliliters: 100
     fdcId: 82019865
     matchConfidence: high

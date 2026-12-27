@@ -42,7 +42,7 @@ ingredients:
     unit: ml
     item: decaffeinated black tea
     note: brewed from 4 tea bags
-    grams: 480
+    grams: 480.8
     milliliters: 480
     fdcId: 84009115
     matchConfidence: high
@@ -53,7 +53,7 @@ ingredients:
     unit: ml
     item: cranberry juice
     note: chilled
-    grams: 960
+    grams: 1026.6
     milliliters: 960
     fdcId: 2003594
     matchConfidence: medium

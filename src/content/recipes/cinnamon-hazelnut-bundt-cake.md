@@ -100,7 +100,7 @@ ingredients:
     unit: tbsp
     item: whole-wheat flour
     note: for the tin
-    grams: 8
+    grams: 7.5
     milliliters: 14.7868
     fdcId: 790085
     matchConfidence: medium

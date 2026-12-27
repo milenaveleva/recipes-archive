@@ -20,7 +20,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: rice vinegar
-    grams: 22
+    grams: 22.3
     milliliters: 22.1802
     fdcId: 81017016
     matchConfidence: high

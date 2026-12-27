@@ -18,7 +18,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: matcha powder
-    grams: 4
+    grams: 4.2
     milliliters: 9.85784
     matchConfidence: high
     cooking: raw

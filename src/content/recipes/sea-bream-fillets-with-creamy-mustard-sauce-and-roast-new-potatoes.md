@@ -32,7 +32,7 @@ ingredients:
     quantity: 400
     unit: ml
     item: plant-based cooking cream
-    grams: 400
+    grams: 405.8
     milliliters: 400
     fdcId: 82011214
     matchConfidence: high
@@ -41,7 +41,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: Dijon mustard
-    grams: 45
+    grams: 46.7
     milliliters: 44.3604
     fdcId: 82011013
     matchConfidence: medium

@@ -90,7 +90,7 @@ ingredients:
     quantity: 4
     unit: tsp
     item: mustard powder
-    grams: 10
+    grams: 8.4
     milliliters: 19.71568
     fdcId: 84005972
     matchConfidence: medium

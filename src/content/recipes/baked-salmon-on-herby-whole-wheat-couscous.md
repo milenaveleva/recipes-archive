@@ -65,7 +65,7 @@ ingredients:
     quantity: 70
     unit: ml
     item: plant-based cooking cream
-    grams: 70
+    grams: 71
     milliliters: 70
     fdcId: 82011214
     matchConfidence: high

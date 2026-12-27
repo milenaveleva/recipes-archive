@@ -20,7 +20,7 @@ ingredients:
     quantity: 240
     unit: ml
     item: plant-based cooking cream
-    grams: 240
+    grams: 243.5
     milliliters: 240
     fdcId: 82011214
     matchConfidence: high
@@ -29,7 +29,7 @@ ingredients:
     quantity: 240
     unit: ml
     item: plant-based cooking cream
-    grams: 240
+    grams: 243.5
     milliliters: 240
     fdcId: 82011214
     matchConfidence: high

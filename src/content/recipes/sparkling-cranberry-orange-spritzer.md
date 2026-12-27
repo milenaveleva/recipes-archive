@@ -18,7 +18,7 @@ ingredients:
     quantity: 480
     unit: ml
     item: cranberry juice
-    grams: 499
+    grams: 513.3
     milliliters: 480
     fdcId: 2003594
     matchConfidence: medium

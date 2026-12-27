@@ -127,7 +127,7 @@ ingredients:
     unit: tbsp
     item: white miso
     note: dissolved in 1 tbsp water
-    grams: 17
+    grams: 17.2
     milliliters: 14.7868
     fdcId: 81017044
     matchConfidence: medium

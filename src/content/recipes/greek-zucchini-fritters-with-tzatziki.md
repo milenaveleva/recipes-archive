@@ -38,7 +38,7 @@ ingredients:
     quantity: 4
     unit: tbsp
     item: whole-wheat flour
-    grams: 32
+    grams: 30
     milliliters: 59.1472
     fdcId: 790085
     matchConfidence: high

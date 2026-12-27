@@ -101,7 +101,7 @@ ingredients:
     quantity: 500
     unit: ml
     item: plant-based cooking cream
-    grams: 500
+    grams: 507.2
     milliliters: 500
     fdcId: 82011214
     matchConfidence: high

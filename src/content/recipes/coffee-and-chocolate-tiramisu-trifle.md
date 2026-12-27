@@ -31,7 +31,7 @@ ingredients:
     quantity: 450
     unit: ml
     item: plant-based whipping cream
-    grams: 450
+    grams: 456.5
     milliliters: 450
     fdcId: 82011214
     matchConfidence: medium

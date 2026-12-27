@@ -61,7 +61,7 @@ ingredients:
     quantity: 2
     unit: cups
     item: oat flour
-    grams: 180
+    grams: 208
     milliliters: 473.176
     fdcId: 89030190
     matchConfidence: high

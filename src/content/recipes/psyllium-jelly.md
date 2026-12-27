@@ -21,7 +21,7 @@ ingredients:
     unit: ml
     item: cranberry juice
     note: unsweetened
-    grams: 165
+    grams: 171.1
     milliliters: 160
     fdcId: 2003594
     matchConfidence: medium
