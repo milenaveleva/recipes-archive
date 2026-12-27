@@ -131,7 +131,7 @@ nutrition:
     manganese: 18
     copper: 11
   processing:
-    minimallyProcessedPct: 37.4
+    minimallyProcessedPct: 37.3
     ultraProcessedPct: 26.9
     band: highly-processed
     containsUltraProcessed: true

@@ -92,7 +92,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 566
-    energyKj: 2367
+    energyKj: 2368
     protein_g: 32.8
     fat_g: 32.9
     satFat_g: 13.4
@@ -123,7 +123,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 24.6
-    nr: 43.9
+    nr: 43.8
     lim: 19.3
     penalties:
       satFat: 11.9
@@ -134,7 +134,7 @@ nutrition:
       - name: "slices whole-wheat sourdough bread"
         pct: 34
       - name: "Trappist cheese"
-        pct: 28
+        pct: 27
       - name: "eggs"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)

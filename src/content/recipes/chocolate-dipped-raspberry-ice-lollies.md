@@ -71,23 +71,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 339
-    energyKj: 1419
+    energyKcal: 342
+    energyKj: 1430
     protein_g: 3.6
     fat_g: 19.4
     satFat_g: 9.1
-    carbs_g: 40.6
+    carbs_g: 40
     fiber_g: 6.2
     sugar_g: 31.6
     sodium_mg: 23
-    availableCarb_g: 34.3
+    availableCarb_g: 33.8
   glycemic:
     gi: 46
     gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: D
     points: 11
@@ -102,11 +102,11 @@ nutrition:
     score: 2
     band: poor
     nrf: -1.1
-    nr: 29.6
-    lim: 30.7
+    nr: 29.4
+    lim: 30.5
     penalties:
-      satFat: 13.4
-      freeSugar: 17
+      satFat: 13.3
+      freeSugar: 16.9
       sodium: 0.3
     coverage: 1
     energySources:
@@ -115,7 +115,7 @@ nutrition:
       - name: "white chocolate"
         pct: 32
       - name: "honey"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -129,8 +129,8 @@ nutrition:
     vitK: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 33.6
-    ultraProcessedPct: 66.4
+    minimallyProcessedPct: 34.1
+    ultraProcessedPct: 65.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

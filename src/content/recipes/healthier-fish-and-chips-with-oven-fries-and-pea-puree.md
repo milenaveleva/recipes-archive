@@ -104,19 +104,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2051
+    energyKcal: 489
+    energyKj: 2046
     protein_g: 39.8
     fat_g: 8.3
     satFat_g: 1.5
-    carbs_g: 69.8
+    carbs_g: 68.2
     fiber_g: 11.4
     sugar_g: 6.8
     sodium_mg: 150
-    availableCarb_g: 58.3
+    availableCarb_g: 56.7
   glycemic:
     gi: 72
-    gl: 41
+    gl: 40
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -134,9 +134,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.3
-    nr: 65.3
-    lim: 2.9
+    nrf: 62.5
+    nr: 65.5
+    lim: 3
     penalties:
       satFat: 1.5
       freeSugar: 0.1
@@ -144,7 +144,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 31
+        pct: 30
       - name: "cod fillet"
         pct: 22
       - name: "whole-grain corn breadcrumbs"

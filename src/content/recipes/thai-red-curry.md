@@ -151,7 +151,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 195
-    energyKj: 814
+    energyKj: 817
     protein_g: 5
     fat_g: 12.1
     satFat_g: 7.4
@@ -159,7 +159,7 @@ nutrition:
     fiber_g: 4.1
     sugar_g: 10.1
     sodium_mg: 597
-    availableCarb_g: 13.6
+    availableCarb_g: 13.5
   glycemic:
     gi: 25
     gl: 3
@@ -181,11 +181,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.1
-    nr: 79.5
-    lim: 35.4
+    nrf: 43.9
+    nr: 79.2
+    lim: 35.3
     penalties:
-      satFat: 19.1
+      satFat: 19
       freeSugar: 3
       sodium: 13.3
     coverage: 1
@@ -195,7 +195,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 15
       - name: "cauliflower rice"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -215,8 +215,8 @@ nutrition:
     phosphorus: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 49.2
-    ultraProcessedPct: 39.9
+    minimallyProcessedPct: 49.4
+    ultraProcessedPct: 39.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

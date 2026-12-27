@@ -118,23 +118,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 468
-    energyKj: 1958
+    energyKcal: 469
+    energyKj: 1961
     protein_g: 12
-    fat_g: 21.8
+    fat_g: 21.9
     satFat_g: 2.8
-    carbs_g: 59
+    carbs_g: 58.4
     fiber_g: 5.9
     sugar_g: 16.2
     sodium_mg: 680
-    availableCarb_g: 53.1
+    availableCarb_g: 52.4
   glycemic:
     gi: 59
-    gl: 29
+    gl: 28
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: B
     points: 1
@@ -149,7 +149,7 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.3
+    nrf: 20.4
     nr: 33
     lim: 12.6
     penalties:
@@ -163,7 +163,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "plant-based cooking cream"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -184,8 +184,8 @@ nutrition:
     iron: 13
     vitK: 11
   processing:
-    minimallyProcessedPct: 51.2
-    ultraProcessedPct: 18
+    minimallyProcessedPct: 51
+    ultraProcessedPct: 18.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -196,21 +196,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.306
+    load: 35.32
     estimatedShare: 0.031
     ratios:
-      oligos: 35.306
+      oligos: 35.32
       fructose: 17.41
       polyols: 11.207
       lactose: 0
     perServing:
       fructan_g: 6.717
-      gos_g: 0.53
+      gos_g: 0.534
       excessFructose_g: 2.612
       lactose_g: 0
       sorbitol_g: 0.344
       mannitol_g: 2.242
-      total_g: 12.445
+      total_g: 12.449
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

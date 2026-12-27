@@ -78,22 +78,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 209
-    energyKj: 872
+    energyKj: 873
     protein_g: 3.2
     fat_g: 12.3
     satFat_g: 3.1
-    carbs_g: 22.1
+    carbs_g: 21.8
     fiber_g: 1.7
     sugar_g: 6.8
     sodium_mg: 85
-    availableCarb_g: 20.3
+    availableCarb_g: 20
   glycemic:
     gi: 54
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: D
     points: 11
@@ -117,7 +117,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "puff pastry"
-        pct: 81
+        pct: 80
       - name: "honey"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)

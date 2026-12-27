@@ -107,23 +107,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 115
-    energyKj: 481
+    energyKcal: 116
+    energyKj: 484
     protein_g: 3.4
     fat_g: 6.6
     satFat_g: 0.8
-    carbs_g: 11.9
+    carbs_g: 11.8
     fiber_g: 2.8
     sugar_g: 7.3
     sodium_mg: 27
-    availableCarb_g: 9.1
+    availableCarb_g: 9
   glycemic:
     gi: 45
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: -1
@@ -138,17 +138,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58
-    nr: 70.2
-    lim: 12.2
+    nrf: 57.6
+    nr: 69.7
+    lim: 12.1
     penalties:
       satFat: 3.5
-      freeSugar: 7.7
+      freeSugar: 7.6
       sodium: 1
     coverage: 1
     energySources:
       - name: "pistachios"
-        pct: 52
+        pct: 51
       - name: "honey"
         pct: 15
       - name: "sesame seeds"

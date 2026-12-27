@@ -128,15 +128,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 178
-    energyKj: 743
+    energyKj: 744
     protein_g: 10.6
     fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 35.9
+    carbs_g: 35.3
     fiber_g: 8.6
     sugar_g: 4
-    sodium_mg: 120
-    availableCarb_g: 27.3
+    sodium_mg: 122
+    availableCarb_g: 26.7
   glycemic:
     gi: 31
     gl: 7
@@ -158,13 +158,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.6
-    nr: 86.5
-    lim: 3.8
+    nrf: 82.5
+    nr: 86.4
+    lim: 3.9
     penalties:
       satFat: 0.5
       freeSugar: 0.4
-      sodium: 2.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "pinto beans"
@@ -191,7 +191,7 @@ nutrition:
     potassium: 14
     zinc: 11
   processing:
-    minimallyProcessedPct: 95.1
+    minimallyProcessedPct: 95
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

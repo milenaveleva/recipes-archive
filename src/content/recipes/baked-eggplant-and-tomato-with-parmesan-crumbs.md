@@ -87,16 +87,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1173
+    energyKcal: 282
+    energyKj: 1180
     protein_g: 13
     fat_g: 20
     satFat_g: 8.4
-    carbs_g: 14.5
+    carbs_g: 14.4
     fiber_g: 4.9
     sugar_g: 6.7
     sodium_mg: 331
-    availableCarb_g: 9.5
+    availableCarb_g: 9.4
   glycemic:
     gi: 51
     gl: 5
@@ -117,17 +117,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32
-    nr: 52.5
-    lim: 20.4
+    nrf: 31.8
+    nr: 52.2
+    lim: 20.3
     penalties:
-      satFat: 15
+      satFat: 14.9
       freeSugar: 0.3
       sodium: 5.1
     coverage: 1
     energySources:
       - name: "mozzarella cheese"
-        pct: 38
+        pct: 37
       - name: "olive oil"
         pct: 29
       - name: "grated parmesan cheese"
@@ -155,7 +155,7 @@ nutrition:
     potassium: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 44
+    minimallyProcessedPct: 44.3
     ultraProcessedPct: 8.7
     band: moderately-processed
     containsUltraProcessed: true

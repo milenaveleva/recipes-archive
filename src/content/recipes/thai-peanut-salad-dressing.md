@@ -99,8 +99,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 62
-    energyKj: 260
+    energyKcal: 63
+    energyKj: 262
     protein_g: 7.2
     fat_g: 0.1
     satFat_g: 0
@@ -130,13 +130,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.5
-    nr: 75.6
-    lim: 23.1
+    nrf: 52.1
+    nr: 75.1
+    lim: 22.9
     penalties:
       satFat: 0.1
-      freeSugar: 10.4
-      sodium: 12.6
+      freeSugar: 10.3
+      sodium: 12.5
     coverage: 1
     energySources:
       - name: "powdered peanut butter"
@@ -151,7 +151,7 @@ nutrition:
     copper: 27
     magnesium: 12
   processing:
-    minimallyProcessedPct: 94.4
+    minimallyProcessedPct: 94.5
     ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true

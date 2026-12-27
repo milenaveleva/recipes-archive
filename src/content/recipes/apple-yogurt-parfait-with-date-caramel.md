@@ -115,16 +115,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 535
-    energyKj: 2240
+    energyKcal: 536
+    energyKj: 2242
     protein_g: 27.3
     fat_g: 23.7
     satFat_g: 6.9
-    carbs_g: 58.3
+    carbs_g: 57.8
     fiber_g: 8.5
     sugar_g: 44.7
     sodium_mg: 151
-    availableCarb_g: 46.9
+    availableCarb_g: 46.4
   glycemic:
     gi: 44
     gl: 20
@@ -146,7 +146,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 24.1
-    nr: 32.6
+    nr: 32.5
     lim: 8.4
     penalties:
       satFat: 6.4
@@ -159,7 +159,7 @@ nutrition:
       - name: "apples"
         pct: 18
       - name: "tahini"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -89,23 +89,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1224
+    energyKcal: 294
+    energyKj: 1229
     protein_g: 12.1
     fat_g: 2.3
     satFat_g: 0.5
-    carbs_g: 63.4
+    carbs_g: 62.5
     fiber_g: 15.2
     sugar_g: 41.3
     sodium_mg: 235
-    availableCarb_g: 48.2
+    availableCarb_g: 47.2
   glycemic:
     gi: 42
     gl: 19
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: -4
@@ -119,8 +119,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 158.1
-    nr: 163
+    nrf: 157.4
+    nr: 162.3
     lim: 4.9
     penalties:
       satFat: 0.8
@@ -131,9 +131,9 @@ nutrition:
       - name: "mango"
         pct: 43
       - name: "cucumber"
-        pct: 18
+        pct: 17
       - name: "tomatoes"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

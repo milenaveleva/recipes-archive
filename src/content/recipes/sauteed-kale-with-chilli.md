@@ -84,9 +84,9 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 138.3
-    nr: 146.7
-    lim: 8.5
+    nrf: 138.2
+    nr: 146.6
+    lim: 8.4
     penalties:
       satFat: 6.8
       freeSugar: 0

@@ -74,8 +74,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 151
-    energyKj: 631
+    energyKcal: 152
+    energyKj: 635
     protein_g: 2.4
     fat_g: 7.4
     satFat_g: 1.1
@@ -105,8 +105,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73.6
-    nr: 77.4
+    nrf: 73.2
+    nr: 76.9
     lim: 3.8
     penalties:
       satFat: 3.7

@@ -42,8 +42,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 198
-    energyKj: 828
+    energyKcal: 200
+    energyKj: 838
     protein_g: 11.9
     fat_g: 4.5
     satFat_g: 1.7
@@ -72,21 +72,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.2
-    nr: 73.1
-    lim: 28.9
+    nrf: 43.7
+    nr: 72.2
+    lim: 28.5
     penalties:
       satFat: 4.3
-      freeSugar: 17.6
+      freeSugar: 17.4
       sodium: 6.9
     coverage: 1
     energySources:
       - name: "cottage cheese"
-        pct: 49
+        pct: 48
       - name: "honey"
         pct: 35
       - name: "fresh strawberries"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -100,8 +100,8 @@ nutrition:
     pantothenicAcid: 14
     copper: 10
   processing:
-    minimallyProcessedPct: 51.1
-    ultraProcessedPct: 48.9
+    minimallyProcessedPct: 51.7
+    ultraProcessedPct: 48.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

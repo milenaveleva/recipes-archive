@@ -146,16 +146,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 389
-    energyKj: 1627
+    energyKcal: 392
+    energyKj: 1640
     protein_g: 15.7
     fat_g: 14.8
     satFat_g: 2.3
-    carbs_g: 53.5
+    carbs_g: 53.1
     fiber_g: 10.7
     sugar_g: 12.1
-    sodium_mg: 55
-    availableCarb_g: 42.8
+    sodium_mg: 56
+    availableCarb_g: 42.3
   glycemic:
     gi: 43
     gl: 17
@@ -177,8 +177,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.9
-    nr: 64.9
+    nrf: 59.4
+    nr: 64.4
     lim: 5
     penalties:
       satFat: 2.9
@@ -187,17 +187,17 @@ nutrition:
     coverage: 1
     energySources:
       - name: "French lentils"
-        pct: 35
+        pct: 34
       - name: "olive oil"
         pct: 31
       - name: "yellow potatoes"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 76
     vitC: 73
-    vitB6: 32
+    vitB6: 33
     vitE: 28
     niacin: 28
     thiamin: 22

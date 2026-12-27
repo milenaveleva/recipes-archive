@@ -49,8 +49,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 32
-    energyKj: 135
+    energyKcal: 33
+    energyKj: 136
     protein_g: 0.4
     fat_g: 1.5
     satFat_g: 0.2
@@ -79,12 +79,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.9
-    nr: 23.6
-    lim: 28.5
+    nrf: -4.6
+    nr: 23.7
+    lim: 28.3
     penalties:
       satFat: 2.6
-      freeSugar: 25.4
+      freeSugar: 25.2
       sodium: 0.5
     coverage: 1
     energySources:
@@ -95,8 +95,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 52.5
-    ultraProcessedPct: 47.5
+    minimallyProcessedPct: 52
+    ultraProcessedPct: 48
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -109,18 +109,18 @@ nutrition:
     load: 1.73
     estimatedShare: 0
     ratios:
-      oligos: 0.199
+      oligos: 0.202
       fructose: 1.73
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.005
-      gos_g: 0.054
+      gos_g: 0.055
       excessFructose_g: 0.259
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.318
+      total_g: 0.319
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

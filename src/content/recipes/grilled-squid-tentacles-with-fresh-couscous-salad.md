@@ -218,16 +218,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 647
-    energyKj: 2706
+    energyKcal: 648
+    energyKj: 2713
     protein_g: 35.2
     fat_g: 18.9
     satFat_g: 3
-    carbs_g: 88.5
+    carbs_g: 88
     fiber_g: 8.8
     sugar_g: 13.5
     sodium_mg: 237
-    availableCarb_g: 79.2
+    availableCarb_g: 78.6
   glycemic:
     gi: 61
     gl: 48
@@ -249,8 +249,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69.6
-    nr: 73.7
+    nrf: 69.4
+    nr: 73.4
     lim: 4
     penalties:
       satFat: 2.3
@@ -259,7 +259,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "couscous"
-        pct: 45
+        pct: 44
       - name: "squid tentacles"
         pct: 20
       - name: "extra virgin olive oil"

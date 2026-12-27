@@ -103,21 +103,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 657
+    energyKcal: 158
+    energyKj: 659
     protein_g: 3.1
     fat_g: 1.2
     satFat_g: 0.5
-    carbs_g: 35
+    carbs_g: 33.9
     fiber_g: 3.1
     sugar_g: 29.8
     sodium_mg: 36
-    availableCarb_g: 31.9
+    availableCarb_g: 30.8
   glycemic:
     gi: 61
-    gl: 20
+    gl: 19
     giBand: medium
-    glBand: high
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 98
   nutriScore:
@@ -133,19 +133,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40
-    nr: 70.4
-    lim: 30.5
+    nrf: 39.8
+    nr: 70.1
+    lim: 30.3
     penalties:
       satFat: 1.6
-      freeSugar: 27.9
+      freeSugar: 27.8
       sodium: 1
     coverage: 1
     energySources:
       - name: "caster sugar"
         pct: 56
       - name: "kiwi fruit"
-        pct: 15
+        pct: 14
       - name: "lactose-free plain yoghurt"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)

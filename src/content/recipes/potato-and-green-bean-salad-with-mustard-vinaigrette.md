@@ -103,16 +103,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 297
-    energyKj: 1244
+    energyKcal: 298
+    energyKj: 1247
     protein_g: 5.4
     fat_g: 19
     satFat_g: 2.6
-    carbs_g: 29.1
+    carbs_g: 28.4
     fiber_g: 5.6
     sugar_g: 5.7
     sodium_mg: 35
-    availableCarb_g: 23.4
+    availableCarb_g: 22.8
   glycemic:
     gi: 65
     gl: 15
@@ -134,9 +134,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.7
-    nr: 46.6
-    lim: 5
+    nrf: 41.6
+    nr: 46.5
+    lim: 4.9
     penalties:
       satFat: 4.4
       freeSugar: 0
@@ -146,7 +146,7 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 41
       - name: "baby potatoes"
-        pct: 29
+        pct: 28
       - name: "roasted walnuts"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)

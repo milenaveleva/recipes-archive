@@ -82,16 +82,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 33
+    energyKcal: 34
     energyKj: 140
     protein_g: 0.4
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 7.6
+    carbs_g: 7.3
     fiber_g: 0.3
     sugar_g: 5.7
     sodium_mg: 1
-    availableCarb_g: 7.3
+    availableCarb_g: 7.1
   glycemic:
     gi: 59
     gl: 4
@@ -113,12 +113,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.9
-    nr: 27.8
+    nrf: -5.7
+    nr: 28
     lim: 33.7
     penalties:
       satFat: 0.2
-      freeSugar: 33.4
+      freeSugar: 33.3
       sodium: 0.1
     coverage: 1
     energySources:
@@ -127,7 +127,7 @@ nutrition:
       - name: "potato"
         pct: 20
       - name: "mustard powder"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

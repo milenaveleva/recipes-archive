@@ -104,16 +104,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1330
+    energyKcal: 320
+    energyKj: 1338
     protein_g: 19
     fat_g: 6.9
     satFat_g: 2.1
-    carbs_g: 50.8
+    carbs_g: 50
     fiber_g: 11.6
     sugar_g: 12.8
     sodium_mg: 568
-    availableCarb_g: 39.2
+    availableCarb_g: 38.4
   glycemic:
     gi: 30
     gl: 10
@@ -135,19 +135,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.1
-    nr: 89.7
-    lim: 11.6
+    nrf: 77.7
+    nr: 89.2
+    lim: 11.5
     penalties:
       satFat: 3.3
       freeSugar: 0.5
-      sodium: 7.8
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "white beans"
         pct: 37
       - name: "sun-dried tomatoes"
-        pct: 18
+        pct: 17
       - name: "Parmesan"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -174,8 +174,8 @@ nutrition:
     pantothenicAcid: 20
     choline: 13
   processing:
-    minimallyProcessedPct: 66.3
-    ultraProcessedPct: 11.2
+    minimallyProcessedPct: 65.6
+    ultraProcessedPct: 11.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -186,21 +186,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.256
+    load: 20.262
     estimatedShare: 0.039
     ratios:
-      oligos: 20.256
+      oligos: 20.262
       fructose: 10.268
       polyols: 0
       lactose: 0.011
     perServing:
       fructan_g: 3.796
-      gos_g: 0.501
+      gos_g: 0.503
       excessFructose_g: 1.54
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.849
+      total_g: 5.85
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

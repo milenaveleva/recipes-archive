@@ -135,16 +135,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 953
+    energyKcal: 229
+    energyKj: 960
     protein_g: 9.7
-    fat_g: 8.6
+    fat_g: 8.7
     satFat_g: 1.4
-    carbs_g: 31.1
-    fiber_g: 6.4
+    carbs_g: 30.5
+    fiber_g: 6.5
     sugar_g: 17.3
-    sodium_mg: 341
-    availableCarb_g: 24.6
+    sodium_mg: 349
+    availableCarb_g: 24
   glycemic:
     gi: 50
     gl: 11
@@ -166,13 +166,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.3
-    nr: 59.3
-    lim: 10
+    nrf: 48.9
+    nr: 59
+    lim: 10.1
     penalties:
       satFat: 3.1
       freeSugar: 0.3
-      sodium: 6.5
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
@@ -199,7 +199,7 @@ nutrition:
     pantothenicAcid: 12
     vitB6: 12
   processing:
-    minimallyProcessedPct: 96.2
+    minimallyProcessedPct: 95.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

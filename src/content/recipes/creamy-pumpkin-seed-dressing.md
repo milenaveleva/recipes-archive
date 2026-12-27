@@ -105,11 +105,11 @@ nutrition:
     protein_g: 5.5
     fat_g: 11
     satFat_g: 1.9
-    carbs_g: 4.8
-    fiber_g: 1.3
+    carbs_g: 4.3
+    fiber_g: 1.4
     sugar_g: 2.2
-    sodium_mg: 44
-    availableCarb_g: 3.4
+    sodium_mg: 45
+    availableCarb_g: 2.9
   glycemic:
     gi: 50
     gl: 1
@@ -131,9 +131,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
+    nrf: 39.5
     nr: 50.3
-    lim: 10.7
+    lim: 10.8
     penalties:
       satFat: 6.7
       freeSugar: 2.6
@@ -154,7 +154,7 @@ nutrition:
     zinc: 13
     niacin: 11
   processing:
-    minimallyProcessedPct: 97.9
+    minimallyProcessedPct: 97.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

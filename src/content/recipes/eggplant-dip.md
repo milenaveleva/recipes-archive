@@ -63,16 +63,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 401
+    energyKcal: 97
+    energyKj: 406
     protein_g: 2.8
     fat_g: 5.6
     satFat_g: 0.8
-    carbs_g: 11.1
+    carbs_g: 11
     fiber_g: 5.1
     sugar_g: 5.5
     sodium_mg: 9
-    availableCarb_g: 5.8
+    availableCarb_g: 5.7
   glycemic:
     gi: 36
     gl: 2
@@ -93,9 +93,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.9
-    nr: 56.7
-    lim: 4.8
+    nrf: 51.2
+    nr: 55.9
+    lim: 4.7
     penalties:
       satFat: 4.3
       freeSugar: 0.1
@@ -103,7 +103,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 47
+        pct: 46
       - name: "eggplant"
         pct: 35
       - name: "garlic-infused olive oil"

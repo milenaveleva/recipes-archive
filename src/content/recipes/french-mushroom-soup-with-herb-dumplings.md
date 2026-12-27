@@ -153,11 +153,11 @@ nutrition:
     protein_g: 8.3
     fat_g: 16.6
     satFat_g: 2.6
-    carbs_g: 25.2
+    carbs_g: 25
     fiber_g: 3.7
     sugar_g: 4.6
     sodium_mg: 790
-    availableCarb_g: 21.5
+    availableCarb_g: 21.3
   glycemic:
     gi: 57
     gl: 11
@@ -185,7 +185,7 @@ nutrition:
     penalties:
       satFat: 4.7
       freeSugar: 0.5
-      sodium: 12.4
+      sodium: 12.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"

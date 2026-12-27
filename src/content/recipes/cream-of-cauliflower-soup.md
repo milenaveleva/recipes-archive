@@ -90,18 +90,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 288
-    energyKj: 1206
+    energyKcal: 290
+    energyKj: 1215
     protein_g: 6.2
-    fat_g: 22.8
+    fat_g: 22.9
     satFat_g: 3.1
     carbs_g: 17.7
     fiber_g: 4.7
     sugar_g: 4.8
     sodium_mg: 21
-    availableCarb_g: 10.9
+    availableCarb_g: 10.8
   glycemic:
-    gi: 41
+    gi: 40
     gl: 5
     giBand: low
     glBand: low
@@ -120,8 +120,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.4
-    nr: 59.1
+    nrf: 53.2
+    nr: 58.8
     lim: 5.7
     penalties:
       satFat: 5.4
@@ -134,7 +134,7 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 20
       - name: "cauliflower"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -153,8 +153,8 @@ nutrition:
     magnesium: 11
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 80
-    ultraProcessedPct: 20
+    minimallyProcessedPct: 79.8
+    ultraProcessedPct: 20.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -167,18 +167,18 @@ nutrition:
     load: 21.128
     estimatedShare: 0
     ratios:
-      oligos: 6.5
+      oligos: 6.51
       fructose: 0.902
       polyols: 21.128
       lactose: 0
     perServing:
-      fructan_g: 1.114
-      gos_g: 0.304
+      fructan_g: 1.115
+      gos_g: 0.306
       excessFructose_g: 0.135
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 4.226
-      total_g: 5.779
+      total_g: 5.782
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -97,16 +97,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1074
-    energyKj: 4493
-    protein_g: 35.4
-    fat_g: 62
+    energyKcal: 1076
+    energyKj: 4500
+    protein_g: 35.5
+    fat_g: 62.2
     satFat_g: 17.3
-    carbs_g: 98.3
+    carbs_g: 98.1
     fiber_g: 9.6
     sugar_g: 9.9
     sodium_mg: 1216
-    availableCarb_g: 88.7
+    availableCarb_g: 88.5
   glycemic:
     gi: 65
     gl: 57
@@ -167,7 +167,7 @@ nutrition:
     vitB12: 13
   processing:
     minimallyProcessedPct: 27.6
-    ultraProcessedPct: 10.7
+    ultraProcessedPct: 10.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -177,21 +177,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.3
-    estimatedShare: 0.599
+    load: 13.321
+    estimatedShare: 0.597
     ratios:
-      oligos: 13.3
+      oligos: 13.321
       fructose: 0.32
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.395
-      gos_g: 0.448
+      gos_g: 0.454
       excessFructose_g: 0.048
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.891
+      total_g: 2.897
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

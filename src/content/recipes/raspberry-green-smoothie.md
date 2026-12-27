@@ -94,23 +94,23 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 179
-    energyKj: 748
+    energyKcal: 181
+    energyKj: 756
     protein_g: 3.4
     fat_g: 8.3
     satFat_g: 1.5
-    carbs_g: 27.7
+    carbs_g: 26.9
     fiber_g: 10.3
     sugar_g: 14.2
     sodium_mg: 24
-    availableCarb_g: 17.4
+    availableCarb_g: 16.6
   glycemic:
     gi: 53
-    gl: 9
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 78
   nutriScore:
     grade: B
     points: 2
@@ -125,21 +125,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.4
-    nr: 93.3
-    lim: 8.9
+    nrf: 83.5
+    nr: 92.3
+    lim: 8.8
     penalties:
       satFat: 4.2
-      freeSugar: 4.1
+      freeSugar: 4
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 46
+        pct: 45
       - name: "fresh figs"
         pct: 32
       - name: "frozen raspberries"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

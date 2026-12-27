@@ -62,16 +62,16 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 29
-    energyKj: 121
+    energyKcal: 28
+    energyKj: 119
     protein_g: 1.1
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 5.7
+    carbs_g: 5.3
     fiber_g: 0.6
     sugar_g: 3.9
     sodium_mg: 1
-    availableCarb_g: 5.2
+    availableCarb_g: 4.7
   glycemic:
     gi: 48
     gl: 2
@@ -93,17 +93,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 149.4
-    nr: 177.9
-    lim: 28.5
+    nrf: 151.4
+    nr: 180.3
+    lim: 28.9
     penalties:
       satFat: 1.5
-      freeSugar: 26.8
+      freeSugar: 27.2
       sodium: 0.2
-    coverage: 0.84
+    coverage: 0.83
     energySources:
       - name: "orange"
-        pct: 73
+        pct: 72
       - name: "sage"
         pct: 11
       - name: "sunflower sprouts"

@@ -46,16 +46,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 6
-    energyKj: 26
+    energyKcal: 8
+    energyKj: 32
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 1.2
+    carbs_g: 0.8
     fiber_g: 0.2
     sugar_g: 0.6
     sodium_mg: 1908
-    availableCarb_g: 1.1
+    availableCarb_g: 0.7
   glycemic:
     gi: 48
     gl: 0
@@ -70,25 +70,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -1195.4
-    nr: 152.8
-    lim: 1348.2
+    nrf: -938.6
+    nr: 142.4
+    lim: 1081
     penalties:
-      satFat: 2.3
-      freeSugar: 8.4
-      sodium: 1337.5
+      satFat: 1.9
+      freeSugar: 6.7
+      sodium: 1072.4
     coverage: 1
     energySources:
-      - name: "lemon juice"
-        pct: 51
       - name: "lemons"
-        pct: 49
+        pct: 59
+      - name: "lemon juice"
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

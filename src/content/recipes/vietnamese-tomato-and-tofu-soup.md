@@ -104,23 +104,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 369
-    energyKj: 1543
+    energyKcal: 370
+    energyKj: 1548
     protein_g: 30.3
     fat_g: 20.5
     satFat_g: 2.7
-    carbs_g: 19.1
+    carbs_g: 18.9
     fiber_g: 6.7
     sugar_g: 9.5
     sodium_mg: 1411
-    availableCarb_g: 12.3
+    availableCarb_g: 12.2
   glycemic:
     gi: 19
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 42
+    measuredGiPct: 41
   nutriScore:
     grade: B
     points: 1
@@ -135,9 +135,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.6
-    nr: 85.2
-    lim: 20.7
+    nrf: 64.4
+    nr: 85
+    lim: 20.6
     penalties:
       satFat: 3.7
       freeSugar: 0.3
@@ -145,7 +145,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 63
+        pct: 62
       - name: "sunflower oil"
         pct: 17
       - name: "tomatoes"
@@ -173,7 +173,7 @@ nutrition:
     vitA: 14
     pantothenicAcid: 14
   processing:
-    minimallyProcessedPct: 30.8
+    minimallyProcessedPct: 31
     ultraProcessedPct: 4.3
     band: moderately-processed
     containsUltraProcessed: true

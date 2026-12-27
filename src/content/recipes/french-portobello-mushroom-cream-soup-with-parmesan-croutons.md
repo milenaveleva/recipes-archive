@@ -138,16 +138,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 387
-    energyKj: 1617
+    energyKcal: 388
+    energyKj: 1621
     protein_g: 13.5
-    fat_g: 19.5
+    fat_g: 19.6
     satFat_g: 3.8
-    carbs_g: 41.7
+    carbs_g: 41.5
     fiber_g: 4.8
     sugar_g: 6.2
     sodium_mg: 1019
-    availableCarb_g: 36.9
+    availableCarb_g: 36.7
   glycemic:
     gi: 65
     gl: 23
@@ -175,7 +175,7 @@ nutrition:
     penalties:
       satFat: 5
       freeSugar: 0.3
-      sodium: 11.5
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -203,8 +203,8 @@ nutrition:
     calcium: 13
     manganese: 11
   processing:
-    minimallyProcessedPct: 34.6
-    ultraProcessedPct: 17.6
+    minimallyProcessedPct: 34.5
+    ultraProcessedPct: 17.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,21 +215,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.674
-    estimatedShare: 0.127
+    load: 11.684
+    estimatedShare: 0.126
     ratios:
-      oligos: 11.674
+      oligos: 11.684
       fructose: 0.348
       polyols: 10.212
       lactose: 0.09
     perServing:
-      fructan_g: 2.13
-      gos_g: 0.367
+      fructan_g: 2.131
+      gos_g: 0.37
       excessFructose_g: 0.052
       lactose_g: 0.09
       sorbitol_g: 0.105
       mannitol_g: 2.042
-      total_g: 4.787
+      total_g: 4.79
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

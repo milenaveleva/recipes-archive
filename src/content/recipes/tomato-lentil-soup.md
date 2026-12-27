@@ -186,16 +186,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 201
-    energyKj: 843
+    energyKcal: 202
+    energyKj: 846
     protein_g: 7.6
     fat_g: 7.8
     satFat_g: 0.7
-    carbs_g: 28.1
+    carbs_g: 27.6
     fiber_g: 5.8
     sugar_g: 9.2
     sodium_mg: 216
-    availableCarb_g: 22.1
+    availableCarb_g: 21.7
   glycemic:
     gi: 28
     gl: 6
@@ -217,17 +217,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69.4
-    nr: 75.8
+    nrf: 69.2
+    nr: 75.5
     lim: 6.4
     penalties:
       satFat: 1.6
       freeSugar: 0.1
-      sodium: 4.7
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 33
+        pct: 32
       - name: "rapeseed oil"
         pct: 31
       - name: "canned diced tomatoes"
@@ -250,7 +250,7 @@ nutrition:
     pantothenicAcid: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 82.9
+    minimallyProcessedPct: 83.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

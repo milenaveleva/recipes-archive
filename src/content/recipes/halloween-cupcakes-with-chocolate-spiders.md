@@ -123,8 +123,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 446
-    energyKj: 1867
+    energyKcal: 447
+    energyKj: 1871
     protein_g: 7.5
     fat_g: 27.8
     satFat_g: 7.2
@@ -165,9 +165,9 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 27
       - name: "dark chocolate"
-        pct: 22
+        pct: 21
       - name: "honey"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -182,8 +182,8 @@ nutrition:
     zinc: 15
     vitK: 10
   processing:
-    minimallyProcessedPct: 67
-    ultraProcessedPct: 33
+    minimallyProcessedPct: 66.9
+    ultraProcessedPct: 33.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -197,18 +197,18 @@ nutrition:
     load: 8.65
     estimatedShare: 0
     ratios:
-      oligos: 1.497
+      oligos: 1.506
       fructose: 8.65
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.206
-      gos_g: 0.243
+      gos_g: 0.245
       excessFructose_g: 1.297
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.747
+      total_g: 1.749
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

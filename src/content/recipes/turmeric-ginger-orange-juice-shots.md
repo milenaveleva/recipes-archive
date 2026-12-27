@@ -54,22 +54,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 85
-    energyKj: 357
+    energyKj: 354
     protein_g: 2.2
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 18.2
+    carbs_g: 17.3
     fiber_g: 0.3
     sugar_g: 8
     sodium_mg: 7
-    availableCarb_g: 17.8
+    availableCarb_g: 16.9
   glycemic:
     gi: 44
-    gl: 7
+    gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 54
   nutriScore:
     grade: C
     points: 3
@@ -84,17 +84,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 71.1
-    nr: 90.9
-    lim: 19.8
+    nrf: 71.8
+    nr: 91.9
+    lim: 20
     penalties:
       satFat: 0.7
-      freeSugar: 18.8
+      freeSugar: 19
       sodium: 0.4
-    coverage: 0.46
+    coverage: 0.45
     energySources:
       - name: "oranges"
-        pct: 46
+        pct: 45
       - name: "fresh ginger"
         pct: 24
       - name: "cloves garlic"

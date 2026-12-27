@@ -62,19 +62,19 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 272
-    energyKj: 1139
+    energyKcal: 271
+    energyKj: 1136
     protein_g: 2.2
     fat_g: 1
     satFat_g: 0.3
-    carbs_g: 68.6
+    carbs_g: 68
     fiber_g: 10.1
     sugar_g: 46.3
     sodium_mg: 6
-    availableCarb_g: 58.5
+    availableCarb_g: 57.8
   glycemic:
     gi: 52
-    gl: 31
+    gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -92,8 +92,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 54.6
+    nrf: 40.8
+    nr: 54.7
     lim: 13.9
     penalties:
       satFat: 0.5
@@ -102,7 +102,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 41
+        pct: 40
       - name: "mangoes"
         pct: 23
       - name: "frozen wild blueberries"

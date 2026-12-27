@@ -115,8 +115,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 616
-    energyKj: 2578
+    energyKcal: 618
+    energyKj: 2586
     protein_g: 13.8
     fat_g: 33
     satFat_g: 7.9
@@ -146,12 +146,12 @@ nutrition:
     score: 4
     band: low
     nrf: 10.7
-    nr: 23
+    nr: 22.9
     lim: 12.3
     penalties:
       satFat: 6.4
       freeSugar: 0.6
-      sodium: 5.3
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "cornmeal or polenta"
@@ -181,7 +181,7 @@ nutrition:
     selenium: 14
     iron: 10
   processing:
-    minimallyProcessedPct: 82.9
+    minimallyProcessedPct: 83
     ultraProcessedPct: 1.5
     band: minimally-processed
     containsUltraProcessed: true

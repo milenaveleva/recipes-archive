@@ -121,19 +121,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 527
-    energyKj: 2205
+    energyKcal: 533
+    energyKj: 2228
     protein_g: 7.5
     fat_g: 4.8
     satFat_g: 0.6
-    carbs_g: 125
+    carbs_g: 124
     fiber_g: 21.5
     sugar_g: 82.3
     sodium_mg: 222
-    availableCarb_g: 99.6
+    availableCarb_g: 98.5
   glycemic:
     gi: 49
-    gl: 50
+    gl: 49
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -145,23 +145,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 53.2
-    nr: 63.1
-    lim: 9.9
+    nrf: 52.6
+    nr: 62.5
+    lim: 9.8
     penalties:
-      satFat: 0.6
-      freeSugar: 7.6
+      satFat: 0.5
+      freeSugar: 7.5
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 42
+        pct: 41
       - name: "Medjool date"
         pct: 13
       - name: "Medjool date, pitted"
@@ -187,7 +187,7 @@ nutrition:
     calcium: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 91.4
+    minimallyProcessedPct: 91.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

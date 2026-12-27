@@ -116,15 +116,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 63
-    energyKj: 263
+    energyKj: 265
     protein_g: 0.7
     fat_g: 3.7
     satFat_g: 0.5
-    carbs_g: 7.1
+    carbs_g: 6.9
     fiber_g: 0.9
     sugar_g: 5.7
-    sodium_mg: 30
-    availableCarb_g: 6.2
+    sodium_mg: 31
+    availableCarb_g: 6
   glycemic:
     gi: 48
     gl: 3
@@ -146,9 +146,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.7
-    nr: 59.4
-    lim: 6.7
+    nrf: 52.4
+    nr: 59.2
+    lim: 6.8
     penalties:
       satFat: 4.3
       freeSugar: 0.4
@@ -156,7 +156,7 @@ nutrition:
     coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 48
+        pct: 47
       - name: "ripe mango"
         pct: 41
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,7 +164,7 @@ nutrition:
   micronutrients:
     vitC: 17
   processing:
-    minimallyProcessedPct: 96.9
+    minimallyProcessedPct: 96.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

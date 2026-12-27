@@ -83,23 +83,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 122
-    energyKj: 511
+    energyKcal: 120
+    energyKj: 501
     protein_g: 2.5
     fat_g: 0.7
     satFat_g: 0.1
-    carbs_g: 28.7
+    carbs_g: 26.1
     fiber_g: 4.6
     sugar_g: 17.4
     sodium_mg: 14
-    availableCarb_g: 24.1
+    availableCarb_g: 21.5
   glycemic:
     gi: 64
-    gl: 15
+    gl: 13
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: B
     points: 1
@@ -113,17 +113,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 152.4
-    nr: 160.7
-    lim: 8.3
+    nrf: 153.5
+    nr: 162
+    lim: 8.5
     penalties:
       satFat: 0.4
-      freeSugar: 7.4
+      freeSugar: 7.6
       sodium: 0.5
     coverage: 0.98
     energySources:
       - name: "kiwi"
-        pct: 38
+        pct: 37
       - name: "pineapple"
         pct: 35
       - name: "cucumber"

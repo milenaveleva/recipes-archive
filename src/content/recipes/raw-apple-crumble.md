@@ -98,19 +98,19 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1080
+    energyKcal: 259
+    energyKj: 1082
     protein_g: 3.4
     fat_g: 10.7
     satFat_g: 0.8
-    carbs_g: 41
+    carbs_g: 40.4
     fiber_g: 6.8
     sugar_g: 30.5
     sodium_mg: 5
-    availableCarb_g: 32.8
+    availableCarb_g: 32.2
   glycemic:
     gi: 48
-    gl: 16
+    gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -130,11 +130,11 @@ nutrition:
     score: 6
     band: moderate
     nrf: 30.8
-    nr: 37.7
+    nr: 37.6
     lim: 6.8
     penalties:
       satFat: 1.6
-      freeSugar: 5.2
+      freeSugar: 5.1
       sodium: 0.1
     coverage: 1
     energySources:

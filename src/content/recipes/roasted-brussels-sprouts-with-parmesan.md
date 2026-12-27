@@ -80,23 +80,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 205
-    energyKj: 856
+    energyKcal: 204
+    energyKj: 852
     protein_g: 12.8
     fat_g: 11.5
     satFat_g: 3.5
-    carbs_g: 16.6
+    carbs_g: 15.6
     fiber_g: 8.1
     sugar_g: 5.7
     sodium_mg: 206
-    availableCarb_g: 8.3
+    availableCarb_g: 7.3
   glycemic:
     gi: 38
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 7
+    measuredGiPct: 8
   nutriScore:
     grade: A
     points: -6
@@ -104,15 +104,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
     score: 9
     band: high
-    nrf: 148.8
-    nr: 161.8
+    nrf: 149.6
+    nr: 162.6
     lim: 13
     penalties:
       satFat: 8.6
@@ -123,7 +123,7 @@ nutrition:
       - name: "Brussels sprouts"
         pct: 38
       - name: "Parmesan"
-        pct: 30
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 29
     version: NRF9.3 (vitamin E, free sugars)
@@ -148,7 +148,7 @@ nutrition:
     magnesium: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 69.6
+    minimallyProcessedPct: 69.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

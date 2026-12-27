@@ -141,11 +141,11 @@ nutrition:
     protein_g: 6.9
     fat_g: 20.7
     satFat_g: 11.6
-    carbs_g: 22.3
+    carbs_g: 22.1
     fiber_g: 0.6
     sugar_g: 16.8
     sodium_mg: 213
-    availableCarb_g: 21.6
+    availableCarb_g: 21.4
   glycemic:
     gi: 60
     gl: 13
@@ -189,7 +189,7 @@ nutrition:
     selenium: 16
     riboflavin: 14
   processing:
-    minimallyProcessedPct: 21
+    minimallyProcessedPct: 21.1
     ultraProcessedPct: 73.9
     band: highly-processed
     containsUltraProcessed: true

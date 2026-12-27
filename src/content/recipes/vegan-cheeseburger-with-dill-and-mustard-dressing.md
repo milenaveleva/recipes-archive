@@ -158,16 +158,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2187
+    energyKcal: 527
+    energyKj: 2204
     protein_g: 21
     fat_g: 23.5
     satFat_g: 5.9
-    carbs_g: 62.6
+    carbs_g: 62.3
     fiber_g: 12
     sugar_g: 17.2
-    sodium_mg: 1403
-    availableCarb_g: 50.6
+    sodium_mg: 1410
+    availableCarb_g: 50.4
   glycemic:
     gi: 61
     gl: 31
@@ -188,17 +188,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.1
-    nr: 51.8
-    lim: 20.7
+    nrf: 30.9
+    nr: 51.4
+    lim: 20.6
     penalties:
-      satFat: 5.7
+      satFat: 5.6
       freeSugar: 3.3
-      sodium: 11.7
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "whole-wheat hamburger buns"
-        pct: 34
+        pct: 33
       - name: "vegan burger patties"
         pct: 30
       - name: "extra virgin olive oil"
@@ -223,8 +223,8 @@ nutrition:
     thiamin: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 18.3
-    ultraProcessedPct: 74.1
+    minimallyProcessedPct: 18.4
+    ultraProcessedPct: 73.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

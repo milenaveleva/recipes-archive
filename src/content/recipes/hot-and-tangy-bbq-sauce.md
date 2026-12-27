@@ -200,11 +200,11 @@ nutrition:
     protein_g: 0.3
     fat_g: 2.7
     satFat_g: 0.4
-    carbs_g: 8.8
+    carbs_g: 8.6
     fiber_g: 0.3
     sugar_g: 7.3
     sodium_mg: 167
-    availableCarb_g: 8.5
+    availableCarb_g: 8.3
   glycemic:
     gi: 62
     gl: 5
@@ -225,13 +225,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.3
+    nrf: 8.4
     nr: 45.3
     lim: 36.9
     penalties:
       satFat: 3.5
       freeSugar: 21.4
-      sodium: 12
+      sodium: 12.1
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
@@ -243,7 +243,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 78.8
+    minimallyProcessedPct: 78.9
     ultraProcessedPct: 12.1
     band: moderately-processed
     containsUltraProcessed: true

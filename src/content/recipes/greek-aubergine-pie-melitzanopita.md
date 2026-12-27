@@ -120,12 +120,12 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 569
-    energyKj: 2379
+    energyKcal: 570
+    energyKj: 2386
     protein_g: 20.5
     fat_g: 32.8
     satFat_g: 10.8
-    carbs_g: 52.3
+    carbs_g: 52.2
     fiber_g: 8.6
     sugar_g: 9.3
     sodium_mg: 1329
@@ -151,21 +151,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.2
-    nr: 33.9
-    lim: 19.8
+    nrf: 14.1
+    nr: 33.8
+    lim: 19.7
     penalties:
       satFat: 9.5
       freeSugar: 0.1
-      sodium: 10.2
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "filo pastry"
         pct: 33
-      - name: "feta cheese"
-        pct: 24
       - name: "extra virgin olive oil"
         pct: 24
+      - name: "feta cheese"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -191,8 +191,8 @@ nutrition:
     iron: 14
     vitC: 12
   processing:
-    minimallyProcessedPct: 43.2
-    ultraProcessedPct: 33.3
+    minimallyProcessedPct: 43.3
+    ultraProcessedPct: 33.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -174,23 +174,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 533
-    energyKj: 2229
+    energyKcal: 534
+    energyKj: 2232
     protein_g: 33.6
     fat_g: 22.5
     satFat_g: 5.4
-    carbs_g: 57.2
+    carbs_g: 56.8
     fiber_g: 16.6
     sugar_g: 17.5
     sodium_mg: 202
-    availableCarb_g: 40.6
+    availableCarb_g: 40.2
   glycemic:
-    gi: 28
+    gi: 27
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 61
   nutriScore:
     grade: A
     points: -6
@@ -205,8 +205,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.6
-    nr: 91.5
+    nrf: 84.5
+    nr: 91.3
     lim: 6.9
     penalties:
       satFat: 5.1

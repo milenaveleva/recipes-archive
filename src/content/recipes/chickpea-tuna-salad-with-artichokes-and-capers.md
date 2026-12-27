@@ -144,16 +144,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 153
+    energyKcal: 154
     energyKj: 642
     protein_g: 9.1
     fat_g: 4
     satFat_g: 0.7
-    carbs_g: 22.7
+    carbs_g: 22.5
     fiber_g: 5.1
     sugar_g: 4.5
-    sodium_mg: 293
-    availableCarb_g: 17.5
+    sodium_mg: 292
+    availableCarb_g: 17.3
   glycemic:
     gi: 35
     gl: 5
@@ -177,7 +177,7 @@ nutrition:
     band: moderate
     nrf: 39.1
     nr: 49.7
-    lim: 10.7
+    lim: 10.6
     penalties:
       satFat: 2.2
       freeSugar: 0.2
@@ -198,7 +198,6 @@ nutrition:
     thiamin: 21
     copper: 18
     niacin: 14
-    phosphorus: 10
   processing:
     minimallyProcessedPct: 84.6
     ultraProcessedPct: 0

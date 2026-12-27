@@ -55,22 +55,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 79
-    energyKj: 329
+    energyKj: 331
     protein_g: 1.9
     fat_g: 0.6
     satFat_g: 0.1
-    carbs_g: 17.8
+    carbs_g: 17.4
     fiber_g: 0.7
     sugar_g: 14.8
     sodium_mg: 130
-    availableCarb_g: 14.6
+    availableCarb_g: 14.3
   glycemic:
     gi: 40
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: B
     points: 0
@@ -85,13 +85,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.9
-    nr: 85.4
-    lim: 45.5
+    nrf: 39.7
+    nr: 85
+    lim: 45.3
     penalties:
       satFat: 0.7
-      freeSugar: 37.6
-      sodium: 7.2
+      freeSugar: 37.4
+      sodium: 7.1
     coverage: 0
     energySources:
       - name: "apples"
@@ -99,7 +99,7 @@ nutrition:
       - name: "celery"
         pct: 16
       - name: "fresh ginger"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

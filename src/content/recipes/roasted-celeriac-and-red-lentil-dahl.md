@@ -167,15 +167,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 801
-    energyKj: 3353
+    energyKj: 3350
     protein_g: 30.2
     fat_g: 20.4
     satFat_g: 9.6
-    carbs_g: 133.5
+    carbs_g: 132.9
     fiber_g: 16.3
     sugar_g: 10.9
     sodium_mg: 328
-    availableCarb_g: 114.5
+    availableCarb_g: 113.9
   glycemic:
     gi: 47
     gl: 54

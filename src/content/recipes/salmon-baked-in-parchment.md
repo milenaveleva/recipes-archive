@@ -126,15 +126,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 623
-    energyKj: 2606
+    energyKj: 2608
     protein_g: 36.7
     fat_g: 45.7
     satFat_g: 8.1
-    carbs_g: 17.5
+    carbs_g: 17.2
     fiber_g: 2.5
     sugar_g: 3.2
     sodium_mg: 231
-    availableCarb_g: 14.5
+    availableCarb_g: 14.2
   glycemic:
     gi: 59
     gl: 8
@@ -157,7 +157,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 35
-    nr: 43.2
+    nr: 43.1
     lim: 8.1
     penalties:
       satFat: 6.5
@@ -170,7 +170,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 39
       - name: "small new potatoes"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

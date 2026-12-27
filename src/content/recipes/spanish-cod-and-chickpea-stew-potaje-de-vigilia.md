@@ -146,22 +146,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 392
-    energyKj: 1641
+    energyKj: 1639
     protein_g: 33.6
     fat_g: 15.8
     satFat_g: 2.7
-    carbs_g: 32.5
+    carbs_g: 32.1
     fiber_g: 7.3
     sugar_g: 8.1
     sodium_mg: 636
-    availableCarb_g: 25.2
+    availableCarb_g: 24.8
   glycemic:
-    gi: 33
+    gi: 34
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -2
@@ -176,13 +176,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.1
-    nr: 68.7
+    nrf: 58.2
+    nr: 68.8
     lim: 10.6
     penalties:
       satFat: 3.4
       freeSugar: 0.1
-      sodium: 7
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -215,7 +215,7 @@ nutrition:
     phosphorus: 15
     calcium: 10
   processing:
-    minimallyProcessedPct: 93.9
+    minimallyProcessedPct: 94
     ultraProcessedPct: 1.7
     band: minimally-processed
     containsUltraProcessed: true

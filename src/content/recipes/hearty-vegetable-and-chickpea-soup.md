@@ -169,18 +169,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 223
-    energyKj: 932
+    energyKj: 933
     protein_g: 6.6
     fat_g: 7.3
     satFat_g: 1.1
-    carbs_g: 37
+    carbs_g: 36.5
     fiber_g: 8.4
     sugar_g: 13.4
     sodium_mg: 197
-    availableCarb_g: 28.3
+    availableCarb_g: 27.8
   glycemic:
     gi: 48
-    gl: 14
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -199,8 +199,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 116.9
-    nr: 123.3
+    nrf: 116.7
+    nr: 123
     lim: 6.3
     penalties:
       satFat: 2.5
@@ -209,7 +209,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 25
+        pct: 24
       - name: "kabocha squash"
         pct: 21
       - name: "chickpeas"
@@ -233,7 +233,7 @@ nutrition:
     pantothenicAcid: 13
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 87.6
+    minimallyProcessedPct: 87.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

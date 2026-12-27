@@ -70,7 +70,7 @@ nutrition:
     fiber_g: 0.5
     sugar_g: 0.1
     sodium_mg: 89
-    availableCarb_g: 1.2
+    availableCarb_g: 1.1
   glycemic:
     gi: 0
     gl: 0

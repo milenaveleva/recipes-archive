@@ -152,12 +152,12 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1366
+    energyKcal: 328
+    energyKj: 1372
     protein_g: 36.2
     fat_g: 6.5
     satFat_g: 0.7
-    carbs_g: 32.7
+    carbs_g: 32.6
     fiber_g: 4.7
     sugar_g: 18.3
     sodium_mg: 1362
@@ -183,17 +183,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.2
-    nr: 76.1
-    lim: 26.9
+    nrf: 49
+    nr: 75.8
+    lim: 26.8
     penalties:
       satFat: 1.1
-      freeSugar: 7.7
+      freeSugar: 7.6
       sodium: 18.1
     coverage: 1
     energySources:
       - name: "soy curls"
-        pct: 65
+        pct: 64
       - name: "canola oil"
         pct: 10
       - name: "red bell peppers"
@@ -210,8 +210,8 @@ nutrition:
     vitE: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 29.2
-    ultraProcessedPct: 64.7
+    minimallyProcessedPct: 29.5
+    ultraProcessedPct: 64.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

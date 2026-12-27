@@ -127,7 +127,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 331
-    energyKj: 1384
+    energyKj: 1385
     protein_g: 4.4
     fat_g: 27.1
     satFat_g: 4.8
@@ -191,10 +191,10 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.445
-    estimatedShare: 0.639
+    load: 0.446
+    estimatedShare: 0.637
     ratios:
-      oligos: 0.445
+      oligos: 0.446
       fructose: 0
       polyols: 0
       lactose: 0.004

@@ -60,8 +60,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 47
-    energyKj: 199
+    energyKcal: 50
+    energyKj: 210
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
@@ -84,28 +84,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 1
     band: poor
-    nrf: -65.4
-    nr: 17.6
-    lim: 83
+    nrf: -61.9
+    nr: 16.7
+    lim: 78.5
     penalties:
-      satFat: 0.4
-      freeSugar: 28.8
-      sodium: 53.8
+      satFat: 0.3
+      freeSugar: 27.3
+      sodium: 50.9
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 58
+        pct: 55
       - name: "young ginger"
-        pct: 29
+        pct: 28
       - name: "rice vinegar"
-        pct: 13
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

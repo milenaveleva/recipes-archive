@@ -103,23 +103,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1268
+    energyKcal: 306
+    energyKj: 1281
     protein_g: 7.6
     fat_g: 1.4
     satFat_g: 0.3
-    carbs_g: 71.1
+    carbs_g: 70.9
     fiber_g: 12.1
     sugar_g: 25.9
     sodium_mg: 988
-    availableCarb_g: 59.1
+    availableCarb_g: 58.9
   glycemic:
     gi: 55
     gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 1
@@ -134,13 +134,13 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 114.2
-    nr: 129.3
-    lim: 15.2
+    nrf: 113
+    nr: 128
+    lim: 15
     penalties:
       satFat: 0.4
-      freeSugar: 0.6
-      sodium: 14.2
+      freeSugar: 0.5
+      sodium: 14
     coverage: 1
     energySources:
       - name: "kabocha squash"
@@ -164,8 +164,8 @@ nutrition:
     thiamin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 94.2
-    ultraProcessedPct: 5.8
+    minimallyProcessedPct: 94.3
+    ultraProcessedPct: 5.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

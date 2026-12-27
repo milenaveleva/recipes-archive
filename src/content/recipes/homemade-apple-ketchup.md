@@ -110,15 +110,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 31
-    energyKj: 128
+    energyKj: 131
     protein_g: 0.7
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 7.2
+    carbs_g: 7.1
     fiber_g: 1.2
     sugar_g: 5.6
     sodium_mg: 4
-    availableCarb_g: 6
+    availableCarb_g: 5.9
   glycemic:
     gi: 47
     gl: 3
@@ -139,21 +139,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.3
-    nr: 102.2
-    lim: 18.9
+    nrf: 81.8
+    nr: 100.3
+    lim: 18.5
     penalties:
       satFat: 0.5
-      freeSugar: 17.8
+      freeSugar: 17.5
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "tomatoes"
-        pct: 36
+        pct: 37
       - name: "honey"
-        pct: 36
+        pct: 35
       - name: "apples"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -98,16 +98,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1685
+    energyKcal: 405
+    energyKj: 1693
     protein_g: 4.3
     fat_g: 34.3
     satFat_g: 4.9
-    carbs_g: 23
+    carbs_g: 22.9
     fiber_g: 7.5
     sugar_g: 14.1
     sodium_mg: 18
-    availableCarb_g: 15.4
+    availableCarb_g: 15.3
   glycemic:
     gi: 31
     gl: 4
@@ -129,20 +129,20 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.7
-    nr: 74
-    lim: 6.3
+    nrf: 67.4
+    nr: 73.6
+    lim: 6.2
     penalties:
-      satFat: 6.1
+      satFat: 6
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 75
-      - name: "bell peppers"
-        pct: 6
+        pct: 74
       - name: "aubergine"
+        pct: 7
+      - name: "bell peppers"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder

@@ -79,19 +79,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 50
-    energyKj: 209
+    energyKcal: 49
+    energyKj: 207
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 11.8
+    carbs_g: 11.2
     fiber_g: 0.1
     sugar_g: 9.8
     sodium_mg: 5
-    availableCarb_g: 11.7
+    availableCarb_g: 11.1
   glycemic:
-    gi: 49
-    gl: 6
+    gi: 50
+    gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -109,19 +109,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.5
-    nr: 92.4
-    lim: 39.9
+    nrf: 53.2
+    nr: 93.6
+    lim: 40.4
     penalties:
       satFat: 0.2
-      freeSugar: 39.2
+      freeSugar: 39.7
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "orange juice"
-        pct: 58
+        pct: 57
       - name: "maple syrup"
-        pct: 40
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

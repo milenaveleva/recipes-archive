@@ -53,16 +53,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 170
-    energyKj: 713
+    energyKcal: 171
+    energyKj: 715
     protein_g: 1.2
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 44.6
+    carbs_g: 44.1
     fiber_g: 6.9
     sugar_g: 35.2
     sodium_mg: 34
-    availableCarb_g: 35.9
+    availableCarb_g: 35.4
   glycemic:
     gi: 49
     gl: 17
@@ -83,19 +83,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.5
-    nr: 38.7
+    nrf: 27.4
+    nr: 38.6
     lim: 11.2
     penalties:
       satFat: 0.2
-      freeSugar: 10.2
+      freeSugar: 10.1
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "red apple"
         pct: 55
       - name: "Medjool date, pitted"
-        pct: 42
+        pct: 41
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

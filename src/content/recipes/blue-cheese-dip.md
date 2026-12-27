@@ -66,15 +66,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 90
-    energyKj: 375
+    energyKj: 378
     protein_g: 6
     fat_g: 6.7
     satFat_g: 4.1
-    carbs_g: 1.4
+    carbs_g: 1.2
     fiber_g: 0.1
     sugar_g: 0.9
     sodium_mg: 244
-    availableCarb_g: 1.2
+    availableCarb_g: 1.1
   glycemic:
     gi: 22
     gl: 0
@@ -96,13 +96,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 3.4
-    nr: 38.5
-    lim: 35.1
+    nrf: 3.3
+    nr: 38.2
+    lim: 34.9
     penalties:
-      satFat: 23.1
+      satFat: 22.9
       freeSugar: 0.2
-      sodium: 11.9
+      sodium: 11.8
     coverage: 1
     energySources:
       - name: "blue cheese"
@@ -110,15 +110,15 @@ nutrition:
       - name: "Greek yogurt"
         pct: 20
       - name: "plant-based sour cream"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 16
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 21.4
-    ultraProcessedPct: 5.5
+    minimallyProcessedPct: 21.8
+    ultraProcessedPct: 5.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

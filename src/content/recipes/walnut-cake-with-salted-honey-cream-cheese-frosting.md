@@ -161,16 +161,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 538
-    energyKj: 2252
+    energyKcal: 539
+    energyKj: 2253
     protein_g: 7.1
     fat_g: 44.6
     satFat_g: 10.8
-    carbs_g: 28.3
+    carbs_g: 28.1
     fiber_g: 2.2
     sugar_g: 17
-    sodium_mg: 222
-    availableCarb_g: 26
+    sodium_mg: 223
+    availableCarb_g: 25.9
   glycemic:
     gi: 61
     gl: 16
@@ -203,7 +203,7 @@ nutrition:
       - name: "sunflower oil"
         pct: 24
       - name: "plain cream cheese"
-        pct: 22
+        pct: 21
       - name: "extra virgin olive oil"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -233,13 +233,13 @@ nutrition:
     load: 5.933
     estimatedShare: 0
     ratios:
-      oligos: 0.875
+      oligos: 0.877
       fructose: 5.933
       polyols: 0
       lactose: 1.764
     perServing:
-      fructan_g: 0.161
-      gos_g: 0.1
+      fructan_g: 0.162
+      gos_g: 0.101
       excessFructose_g: 0.89
       lactose_g: 1.764
       sorbitol_g: 0

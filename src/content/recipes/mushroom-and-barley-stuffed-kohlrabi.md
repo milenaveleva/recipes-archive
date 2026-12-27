@@ -116,15 +116,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 261
-    energyKj: 1091
+    energyKj: 1092
     protein_g: 10.3
     fat_g: 8.3
     satFat_g: 0.9
-    carbs_g: 40.9
+    carbs_g: 40.4
     fiber_g: 9.2
     sugar_g: 8.6
     sodium_mg: 337
-    availableCarb_g: 31.5
+    availableCarb_g: 31
   glycemic:
     gi: 31
     gl: 9
@@ -146,8 +146,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 88.9
-    nr: 96.5
+    nrf: 88.8
+    nr: 96.4
     lim: 7.6
     penalties:
       satFat: 1.8
@@ -160,7 +160,7 @@ nutrition:
       - name: "sunflower oil"
         pct: 23
       - name: "kohlrabi"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -182,8 +182,8 @@ nutrition:
     iron: 14
     zinc: 12
   processing:
-    minimallyProcessedPct: 92.1
-    ultraProcessedPct: 7.9
+    minimallyProcessedPct: 91.9
+    ultraProcessedPct: 8.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

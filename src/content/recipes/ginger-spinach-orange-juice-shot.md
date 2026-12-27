@@ -44,22 +44,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 25
-    energyKj: 105
+    energyKj: 103
     protein_g: 0.7
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 5.2
+    carbs_g: 4.8
     fiber_g: 0.1
     sugar_g: 3.7
     sodium_mg: 11
-    availableCarb_g: 5.1
+    availableCarb_g: 4.6
   glycemic:
     gi: 47
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: B
     points: 1
@@ -74,17 +74,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 151.8
-    nr: 183.9
-    lim: 32.2
+    nrf: 152.7
+    nr: 185.5
+    lim: 32.8
     penalties:
       satFat: 0.5
-      freeSugar: 29.7
+      freeSugar: 30.3
       sodium: 2
-    coverage: 0.79
+    coverage: 0.78
     energySources:
       - name: "orange"
-        pct: 79
+        pct: 78
       - name: "spinach"
         pct: 11
       - name: "fresh ginger"

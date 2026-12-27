@@ -97,15 +97,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 274
-    energyKj: 1146
+    energyKj: 1145
     protein_g: 5.4
     fat_g: 19.4
     satFat_g: 8.7
-    carbs_g: 20
+    carbs_g: 19.7
     fiber_g: 1.5
     sugar_g: 10.4
     sodium_mg: 229
-    availableCarb_g: 18.5
+    availableCarb_g: 18.2
   glycemic:
     gi: 50
     gl: 9
@@ -131,14 +131,14 @@ nutrition:
     lim: 25.5
     penalties:
       satFat: 15.8
-      freeSugar: 6
+      freeSugar: 6.1
       sodium: 3.6
     coverage: 1
     energySources:
       - name: "lactose-free cream cheese"
         pct: 48
       - name: "whole-wheat crackers"
-        pct: 19
+        pct: 20
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)

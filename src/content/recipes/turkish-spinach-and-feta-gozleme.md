@@ -98,17 +98,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 518
-    energyKj: 2167
+    energyKj: 2166
     protein_g: 21.2
     fat_g: 25.2
     satFat_g: 9.3
-    carbs_g: 56.3
+    carbs_g: 56.1
     fiber_g: 9.4
     sugar_g: 0.7
     sodium_mg: 973
-    availableCarb_g: 46.9
+    availableCarb_g: 46.7
   glycemic:
-    gi: 73
+    gi: 74
     gl: 33
     giBand: high
     glBand: high
@@ -129,7 +129,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 32.6
-    nr: 49.7
+    nr: 49.8
     lim: 17.2
     penalties:
       satFat: 9
@@ -138,7 +138,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 50
+        pct: 51
       - name: "feta"
         pct: 26
       - name: "extra virgin olive oil"

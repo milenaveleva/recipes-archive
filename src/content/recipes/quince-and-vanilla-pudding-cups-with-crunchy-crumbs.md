@@ -89,8 +89,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 223
-    energyKj: 934
+    energyKcal: 224
+    energyKj: 939
     protein_g: 2.7
     fat_g: 8.8
     satFat_g: 1.6
@@ -119,9 +119,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.1
-    nr: 23.8
-    lim: 9.7
+    nrf: 14
+    nr: 23.6
+    lim: 9.6
     penalties:
       satFat: 3.5
       freeSugar: 5
@@ -129,7 +129,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "oat biscuits"
-        pct: 28
+        pct: 27
       - name: "oat milk"
         pct: 25
       - name: "packet (40 g) vanilla pudding powder"
@@ -141,7 +141,7 @@ nutrition:
     copper: 12
     vitE: 11
   processing:
-    minimallyProcessedPct: 47
+    minimallyProcessedPct: 47.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

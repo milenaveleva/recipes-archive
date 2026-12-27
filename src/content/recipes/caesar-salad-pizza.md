@@ -148,19 +148,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 465
-    energyKj: 1947
+    energyKcal: 462
+    energyKj: 1932
     protein_g: 8.8
     fat_g: 10.7
     satFat_g: 1.9
-    carbs_g: 87.8
+    carbs_g: 86.2
     fiber_g: 8.9
     sugar_g: 10.8
     sodium_mg: 62
-    availableCarb_g: 78.9
+    availableCarb_g: 77.3
   glycemic:
     gi: 70
-    gl: 53
+    gl: 52
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -179,11 +179,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.8
-    nr: 62.6
+    nrf: 60.1
+    nr: 62.9
     lim: 2.8
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0.2
       sodium: 0.6
     coverage: 1
@@ -193,14 +193,14 @@ nutrition:
       - name: "cashews"
         pct: 28
       - name: "sweet potato"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 99
     vitK: 92
     copper: 92
-    manganese: 53
+    manganese: 52
     vitC: 47
     folate: 41
     vitB6: 32
@@ -225,21 +225,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.916
-    estimatedShare: 0.265
+    load: 13.834
+    estimatedShare: 0.266
     ratios:
-      oligos: 13.916
+      oligos: 13.834
       fructose: 3.578
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.27
-      gos_g: 0.769
+      fructan_g: 2.254
+      gos_g: 0.768
       excessFructose_g: 0.537
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.576
+      total_g: 3.559
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

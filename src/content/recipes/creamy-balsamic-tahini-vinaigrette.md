@@ -98,16 +98,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 86
-    energyKj: 362
+    energyKcal: 87
+    energyKj: 365
     protein_g: 2.4
     fat_g: 6
     satFat_g: 0.8
-    carbs_g: 6.5
+    carbs_g: 6.1
     fiber_g: 1.4
     sugar_g: 2.5
-    sodium_mg: 47
-    availableCarb_g: 5.1
+    sodium_mg: 46
+    availableCarb_g: 4.7
   glycemic:
     gi: 44
     gl: 2
@@ -129,17 +129,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.4
-    nr: 30.9
-    lim: 10.4
+    nrf: 20.3
+    nr: 30.6
+    lim: 10.3
     penalties:
       satFat: 4.8
       freeSugar: 3.2
-      sodium: 2.4
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 82
+        pct: 81
+      - name: "balsamic vinegar"
+        pct: 5
       - name: "honey"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -147,7 +149,6 @@ nutrition:
   micronutrients:
     copper: 23
     thiamin: 13
-    manganese: 10
   processing:
     minimallyProcessedPct: 97.1
     ultraProcessedPct: 0

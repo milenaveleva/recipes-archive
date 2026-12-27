@@ -140,8 +140,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 575
-    energyKj: 2407
+    energyKcal: 577
+    energyKj: 2416
     protein_g: 19.3
     fat_g: 16.2
     satFat_g: 2.2
@@ -171,11 +171,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.1
-    nr: 49.1
+    nrf: 44.9
+    nr: 48.9
     lim: 4
     penalties:
-      satFat: 2
+      satFat: 1.9
       freeSugar: 0.5
       sodium: 1.5
     coverage: 1
@@ -183,7 +183,7 @@ nutrition:
       - name: "quinoa"
         pct: 46
       - name: "chickpeas"
-        pct: 18
+        pct: 17
       - name: "olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -208,7 +208,7 @@ nutrition:
     choline: 18
     selenium: 14
   processing:
-    minimallyProcessedPct: 92.8
+    minimallyProcessedPct: 92.5
     ultraProcessedPct: 0.7
     band: minimally-processed
     containsUltraProcessed: true

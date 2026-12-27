@@ -126,16 +126,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 853
-    energyKj: 3567
-    protein_g: 19.5
-    fat_g: 75.1
-    satFat_g: 9.4
-    carbs_g: 28.9
+    energyKcal: 858
+    energyKj: 3590
+    protein_g: 19.6
+    fat_g: 75.3
+    satFat_g: 9.5
+    carbs_g: 28.5
     fiber_g: 8.4
     sugar_g: 10.7
     sodium_mg: 995
-    availableCarb_g: 20.5
+    availableCarb_g: 20.1
   glycemic:
     gi: 15
     gl: 2
@@ -157,25 +157,25 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.1
-    nr: 35.8
-    lim: 10.8
+    nrf: 25
+    nr: 35.7
+    lim: 10.7
     penalties:
       satFat: 5.5
       freeSugar: 0.1
-      sodium: 5.1
+      sodium: 5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 39
       - name: "plant-based cooking cream"
-        pct: 22
+        pct: 23
       - name: "plant-based fillet steaks"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 129
+    vitE: 130
     copper: 82
     manganese: 79
     vitK: 38
@@ -193,8 +193,8 @@ nutrition:
     vitC: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 56.5
-    ultraProcessedPct: 43.5
+    minimallyProcessedPct: 56.1
+    ultraProcessedPct: 43.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -207,21 +207,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.391
-    estimatedShare: 0.065
+    load: 22.425
+    estimatedShare: 0.064
     ratios:
-      oligos: 22.391
+      oligos: 22.425
       fructose: 3.454
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.477
-      gos_g: 1.475
+      fructan_g: 3.478
+      gos_g: 1.485
       excessFructose_g: 0.518
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.47
+      total_g: 5.481
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

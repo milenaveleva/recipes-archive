@@ -91,22 +91,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 42
-    energyKj: 176
+    energyKj: 175
     protein_g: 2.7
     fat_g: 0.6
     satFat_g: 0.1
-    carbs_g: 7.2
+    carbs_g: 6.7
     fiber_g: 0.6
     sugar_g: 5.9
     sodium_mg: 54
-    availableCarb_g: 5.3
+    availableCarb_g: 4.8
   glycemic:
-    gi: 40
+    gi: 39
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: B
     points: -3
@@ -120,17 +120,17 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 209
-    nr: 243.7
-    lim: 34.7
+    nrf: 209.8
+    nr: 244.7
+    lim: 34.9
     penalties:
       satFat: 1.1
-      freeSugar: 28
+      freeSugar: 28.2
       sodium: 5.6
-    coverage: 0.47
+    coverage: 0.46
     energySources:
       - name: "orange, peeled"
-        pct: 47
+        pct: 46
       - name: "kale leaves"
         pct: 17
       - name: "blackberries"

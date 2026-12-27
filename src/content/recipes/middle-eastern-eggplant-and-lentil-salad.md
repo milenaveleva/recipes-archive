@@ -141,23 +141,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 573
-    energyKj: 2399
+    energyKcal: 575
+    energyKj: 2404
     protein_g: 22.2
     fat_g: 28.8
     satFat_g: 3.6
-    carbs_g: 64.4
+    carbs_g: 63.5
     fiber_g: 15.7
     sugar_g: 13.4
     sodium_mg: 21
-    availableCarb_g: 48.5
+    availableCarb_g: 47.6
   glycemic:
     gi: 24
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: -5
@@ -172,8 +172,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.8
-    nr: 41.2
+    nrf: 37.7
+    nr: 41.1
     lim: 3.4
     penalties:
       satFat: 3.2

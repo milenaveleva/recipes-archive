@@ -91,16 +91,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1560
+    energyKcal: 374
+    energyKj: 1566
     protein_g: 2.1
     fat_g: 40.1
     satFat_g: 6.4
-    carbs_g: 0.9
+    carbs_g: 0.7
     fiber_g: 0
     sugar_g: 0.3
     sodium_mg: 47
-    availableCarb_g: 0.9
+    availableCarb_g: 0.7
   glycemic:
     gi: 100
     gl: 0
@@ -121,17 +121,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.7
-    nr: 19.9
+    nrf: 10.6
+    nr: 19.8
     lim: 9.2
     penalties:
-      satFat: 8.6
+      satFat: 8.5
       freeSugar: 0.1
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 89
+        pct: 88
       - name: "egg yolks"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)

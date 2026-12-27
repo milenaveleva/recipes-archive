@@ -174,23 +174,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 317
-    energyKj: 1327
+    energyKcal: 316
+    energyKj: 1322
     protein_g: 11.9
     fat_g: 13.9
     satFat_g: 1.6
-    carbs_g: 40.8
+    carbs_g: 39.6
     fiber_g: 9.3
     sugar_g: 25.6
     sodium_mg: 47
-    availableCarb_g: 31.5
+    availableCarb_g: 30.2
   glycemic:
     gi: 49
-    gl: 15
+    gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: D
     points: 7
@@ -204,13 +204,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.7
-    nr: 56.8
+    nrf: 49.9
+    nr: 57
     lim: 7.1
     penalties:
       satFat: 2.6
       freeSugar: 3.8
-      sodium: 0.6
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "soy milk"

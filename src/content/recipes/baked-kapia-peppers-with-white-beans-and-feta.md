@@ -117,11 +117,11 @@ nutrition:
     protein_g: 16.9
     fat_g: 19.3
     satFat_g: 7.1
-    carbs_g: 40.9
+    carbs_g: 40.6
     fiber_g: 9.9
     sugar_g: 12.9
     sodium_mg: 881
-    availableCarb_g: 29.5
+    availableCarb_g: 29.2
   glycemic:
     gi: 32
     gl: 9
@@ -143,8 +143,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 97
-    nr: 116.3
+    nrf: 97.1
+    nr: 116.4
     lim: 19.3
     penalties:
       satFat: 9.3
@@ -182,7 +182,7 @@ nutrition:
     selenium: 20
     vitB12: 15
   processing:
-    minimallyProcessedPct: 64.8
+    minimallyProcessedPct: 64.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

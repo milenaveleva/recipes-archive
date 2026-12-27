@@ -64,7 +64,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 12
-    energyKj: 49
+    energyKj: 51
     protein_g: 0.5
     fat_g: 0.1
     satFat_g: 0
@@ -75,7 +75,7 @@ nutrition:
     availableCarb_g: 1.7
   glycemic:
     gi: 31
-    gl: 1
+    gl: 0
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -93,8 +93,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 211.6
-    nr: 214.1
+    nrf: 203.8
+    nr: 206.1
     lim: 2.4
     penalties:
       satFat: 0.8
@@ -104,8 +104,6 @@ nutrition:
     energySources:
       - name: "ripe plum tomatoes"
         pct: 89
-      - name: "spring onion greens"
-        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

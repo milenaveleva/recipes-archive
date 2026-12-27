@@ -69,8 +69,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 105
-    energyKj: 439
+    energyKcal: 107
+    energyKj: 446
     protein_g: 4.5
     fat_g: 7.5
     satFat_g: 3.2
@@ -98,21 +98,21 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 49.1
-    nr: 68
-    lim: 18.8
+    nrf: 48.4
+    nr: 66.9
+    lim: 18.5
     penalties:
-      satFat: 15.4
+      satFat: 15.2
       freeSugar: 0
       sodium: 3.4
     coverage: 1
     energySources:
       - name: "bocconcini"
-        pct: 49
+        pct: 48
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 28
       - name: "cherry tomatoes"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -122,7 +122,7 @@ nutrition:
     vitB12: 14
     vitA: 12
   processing:
-    minimallyProcessedPct: 51
+    minimallyProcessedPct: 51.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

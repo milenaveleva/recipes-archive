@@ -91,8 +91,8 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 135
-    energyKj: 564
+    energyKcal: 136
+    energyKj: 570
     protein_g: 11.4
     fat_g: 6.4
     satFat_g: 1.1
@@ -122,21 +122,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.2
-    nr: 57.8
-    lim: 26.6
+    nrf: 30.9
+    nr: 57.2
+    lim: 26.3
     penalties:
       satFat: 4
-      freeSugar: 6.5
-      sodium: 16.1
+      freeSugar: 6.4
+      sodium: 15.9
     coverage: 1
     energySources:
       - name: "extra firm tofu"
-        pct: 67
+        pct: 66
       - name: "honey"
         pct: 13
       - name: "toasted sesame oil"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -151,7 +151,7 @@ nutrition:
     phosphorus: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 27.1
+    minimallyProcessedPct: 27.9
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

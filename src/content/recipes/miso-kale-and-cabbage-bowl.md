@@ -186,16 +186,16 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 611
-    energyKj: 2558
+    energyKcal: 613
+    energyKj: 2563
     protein_g: 30.5
     fat_g: 19
     satFat_g: 2.6
-    carbs_g: 86.9
+    carbs_g: 86.7
     fiber_g: 14.4
     sugar_g: 12.7
-    sodium_mg: 655
-    availableCarb_g: 72.5
+    sodium_mg: 654
+    availableCarb_g: 72.3
   glycemic:
     gi: 55
     gl: 39
@@ -217,17 +217,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.4
-    nr: 63.7
+    nrf: 55.3
+    nr: 63.5
     lim: 8.2
     penalties:
       satFat: 2.2
       freeSugar: 1.4
-      sodium: 4.7
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "soba noodles"
-        pct: 45
+        pct: 44
       - name: "unsalted peanuts"
         pct: 18
       - name: "frozen shelled edamame"
@@ -255,7 +255,7 @@ nutrition:
     calcium: 19
     choline: 13
   processing:
-    minimallyProcessedPct: 52.9
+    minimallyProcessedPct: 53.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -175,15 +175,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 102
-    energyKj: 428
+    energyKj: 429
     protein_g: 2
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 24.7
+    carbs_g: 24.4
     fiber_g: 3.8
     sugar_g: 11.6
     sodium_mg: 69
-    availableCarb_g: 20.6
+    availableCarb_g: 20.2
   glycemic:
     gi: 54
     gl: 10
@@ -205,8 +205,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 133.8
-    nr: 149
+    nrf: 133.6
+    nr: 148.7
     lim: 15.1
     penalties:
       satFat: 0.4
@@ -215,7 +215,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "butternut squash"
-        pct: 44
+        pct: 43
       - name: "raw honey"
         pct: 23
       - name: "apple"

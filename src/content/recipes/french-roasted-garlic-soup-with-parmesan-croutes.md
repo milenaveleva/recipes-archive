@@ -140,16 +140,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1787
+    energyKcal: 428
+    energyKj: 1791
     protein_g: 14.2
-    fat_g: 21.3
+    fat_g: 21.4
     satFat_g: 4.2
-    carbs_g: 47.1
+    carbs_g: 46.8
     fiber_g: 5
     sugar_g: 3.6
     sodium_mg: 1022
-    availableCarb_g: 42.1
+    availableCarb_g: 41.9
   glycemic:
     gi: 66
     gl: 22
@@ -185,7 +185,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 25
       - name: "plant-based whipping cream"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -205,8 +205,8 @@ nutrition:
     vitK: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 39.2
-    ultraProcessedPct: 16.1
+    minimallyProcessedPct: 39.1
+    ultraProcessedPct: 16.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -217,21 +217,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.256
+    load: 46.266
     estimatedShare: 0.036
     ratios:
-      oligos: 46.256
+      oligos: 46.266
       fructose: 0.864
       polyols: 0
       lactose: 0.014
     perServing:
       fructan_g: 8.913
-      gos_g: 0.501
+      gos_g: 0.504
       excessFructose_g: 0.13
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 9.557
+      total_g: 9.56
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

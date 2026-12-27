@@ -199,16 +199,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 585
-    energyKj: 2449
+    energyKcal: 586
+    energyKj: 2451
     protein_g: 29.8
     fat_g: 14.8
     satFat_g: 1.8
-    carbs_g: 93.8
+    carbs_g: 92.8
     fiber_g: 21.2
     sugar_g: 25.1
     sodium_mg: 88
-    availableCarb_g: 72.6
+    availableCarb_g: 71.6
   glycemic:
     gi: 36
     gl: 24
@@ -230,8 +230,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 71.5
-    nr: 73.9
+    nrf: 71.4
+    nr: 73.8
     lim: 2.4
     penalties:
       satFat: 1.6
@@ -243,6 +243,8 @@ nutrition:
         pct: 60
       - name: "tahini"
         pct: 15
+      - name: "red onion"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

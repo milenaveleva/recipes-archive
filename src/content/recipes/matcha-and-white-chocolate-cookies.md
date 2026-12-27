@@ -111,7 +111,7 @@ nutrition:
     fat_g: 10.8
     satFat_g: 2.8
     carbs_g: 26.1
-    fiber_g: 2
+    fiber_g: 2.1
     sugar_g: 13.1
     sodium_mg: 115
     availableCarb_g: 24
@@ -136,7 +136,7 @@ nutrition:
     score: 2
     band: poor
     nrf: 0.6
-    nr: 21.4
+    nr: 21.5
     lim: 20.9
     penalties:
       satFat: 6.5

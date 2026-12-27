@@ -122,16 +122,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1001
-    energyKj: 4188
+    energyKcal: 1002
+    energyKj: 4193
     protein_g: 25.4
     fat_g: 52.5
     satFat_g: 10
-    carbs_g: 112.3
+    carbs_g: 111
     fiber_g: 11.3
     sugar_g: 43.2
     sodium_mg: 450
-    availableCarb_g: 101
+    availableCarb_g: 99.7
   glycemic:
     gi: 50
     gl: 49
@@ -163,7 +163,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "bulgur"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 24
       - name: "walnuts"

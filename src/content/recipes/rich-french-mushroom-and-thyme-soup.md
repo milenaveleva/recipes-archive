@@ -155,16 +155,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 323
-    energyKj: 1352
+    energyKcal: 325
+    energyKj: 1358
     protein_g: 9.9
     fat_g: 12.7
     satFat_g: 1.8
-    carbs_g: 44.6
+    carbs_g: 44.5
     fiber_g: 4.8
     sugar_g: 6.2
     sodium_mg: 944
-    availableCarb_g: 39.8
+    availableCarb_g: 39.7
   glycemic:
     gi: 64
     gl: 24
@@ -186,19 +186,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.5
-    nr: 38.3
-    lim: 15.9
+    nrf: 22.4
+    nr: 38.2
+    lim: 15.8
     penalties:
       satFat: 2.7
-      freeSugar: 0.5
-      sodium: 12.7
+      freeSugar: 0.4
+      sodium: 12.6
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
-        pct: 45
+        pct: 44
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 32
       - name: "cremini mushrooms"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -222,7 +222,7 @@ nutrition:
     vitC: 13
     iron: 12
   processing:
-    minimallyProcessedPct: 51.6
+    minimallyProcessedPct: 51.8
     ultraProcessedPct: 3.8
     band: minimally-processed
     containsUltraProcessed: true

@@ -73,16 +73,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 234
-    energyKj: 979
+    energyKcal: 236
+    energyKj: 986
     protein_g: 3.6
     fat_g: 0.8
     satFat_g: 0.1
-    carbs_g: 57.1
+    carbs_g: 56
     fiber_g: 8.1
     sugar_g: 36.5
     sodium_mg: 8
-    availableCarb_g: 49.1
+    availableCarb_g: 48
   glycemic:
     gi: 56
     gl: 27
@@ -103,21 +103,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 113.4
-    nr: 121.2
+    nrf: 112.5
+    nr: 120.2
     lim: 7.7
     penalties:
       satFat: 0.3
-      freeSugar: 7.3
-      sodium: 0.2
+      freeSugar: 7.2
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "frozen bananas"
         pct: 47
       - name: "pineapple"
-        pct: 19
+        pct: 18
       - name: "strawberries"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

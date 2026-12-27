@@ -93,8 +93,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 371
-    energyKj: 1550
+    energyKcal: 372
+    energyKj: 1558
     protein_g: 7.8
     fat_g: 19.6
     satFat_g: 4.7
@@ -124,11 +124,11 @@ nutrition:
     score: 3
     band: low
     nrf: 7.3
-    nr: 26.9
-    lim: 19.6
+    nr: 26.8
+    lim: 19.5
     penalties:
-      satFat: 6.4
-      freeSugar: 12.3
+      satFat: 6.3
+      freeSugar: 12.2
       sodium: 0.9
     coverage: 1
     energySources:
@@ -136,8 +136,8 @@ nutrition:
         pct: 24
       - name: "honey"
         pct: 16
-      - name: "ground hazelnuts"
-        pct: 15
+      - name: "plant-based sour cream"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -151,8 +151,8 @@ nutrition:
     phosphorus: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 51.1
-    ultraProcessedPct: 39
+    minimallyProcessedPct: 50.8
+    ultraProcessedPct: 39.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

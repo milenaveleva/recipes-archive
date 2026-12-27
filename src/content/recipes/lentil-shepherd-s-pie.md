@@ -187,19 +187,19 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1560
+    energyKcal: 372
+    energyKj: 1555
     protein_g: 18.4
     fat_g: 1.1
     satFat_g: 0.2
-    carbs_g: 78.4
+    carbs_g: 77
     fiber_g: 12.1
     sugar_g: 7.3
     sodium_mg: 525
-    availableCarb_g: 66.2
+    availableCarb_g: 64.8
   glycemic:
     gi: 41
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -218,8 +218,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.6
-    nr: 64.4
+    nrf: 57.8
+    nr: 64.6
     lim: 6.8
     penalties:
       satFat: 0.3

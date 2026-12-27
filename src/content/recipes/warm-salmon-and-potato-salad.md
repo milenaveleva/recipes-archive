@@ -110,15 +110,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 340
-    energyKj: 1424
+    energyKj: 1423
     protein_g: 13.8
     fat_g: 19.9
     satFat_g: 2.5
-    carbs_g: 28.3
+    carbs_g: 27.3
     fiber_g: 3.9
     sugar_g: 1.8
-    sodium_mg: 262
-    availableCarb_g: 24.5
+    sodium_mg: 265
+    availableCarb_g: 23.5
   glycemic:
     gi: 72
     gl: 17
@@ -140,13 +140,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.5
+    nrf: 49.6
     nr: 56.6
-    lim: 7
+    lim: 7.1
     penalties:
       satFat: 3.6
       freeSugar: 0.1
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "avocado oil"
@@ -178,7 +178,7 @@ nutrition:
     choline: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 81.1
+    minimallyProcessedPct: 81
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

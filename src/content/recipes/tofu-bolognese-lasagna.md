@@ -290,15 +290,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 499
-    energyKj: 2090
+    energyKj: 2089
     protein_g: 30.8
     fat_g: 22
     satFat_g: 3.2
-    carbs_g: 50.7
+    carbs_g: 50.4
     fiber_g: 12.1
     sugar_g: 15.8
-    sodium_mg: 316
-    availableCarb_g: 38.4
+    sodium_mg: 315
+    availableCarb_g: 38.1
   glycemic:
     gi: 36
     gl: 13
@@ -326,7 +326,7 @@ nutrition:
     penalties:
       satFat: 3.2
       freeSugar: 2.6
-      sodium: 2.8
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "extra-firm tofu"

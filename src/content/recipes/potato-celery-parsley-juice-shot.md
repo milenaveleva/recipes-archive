@@ -43,19 +43,19 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 41
-    energyKj: 170
+    energyKcal: 40
+    energyKj: 169
     protein_g: 1.5
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 8.5
+    carbs_g: 8.2
     fiber_g: 0.2
     sugar_g: 0.8
     sodium_mg: 30
-    availableCarb_g: 8
+    availableCarb_g: 7.7
   glycemic:
     gi: 73
-    gl: 6
+    gl: 5
     giBand: high
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -73,11 +73,11 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 128.5
-    nr: 136.2
+    nrf: 129.4
+    nr: 137.2
     lim: 7.8
     penalties:
-      satFat: 0.4
+      satFat: 0.5
       freeSugar: 4.2
       sodium: 3.2
     coverage: 0

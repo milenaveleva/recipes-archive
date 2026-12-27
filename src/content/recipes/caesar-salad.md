@@ -116,8 +116,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 944
+    energyKcal: 227
+    energyKj: 948
     protein_g: 16.1
     fat_g: 12.5
     satFat_g: 5.2
@@ -146,13 +146,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.2
-    nr: 63.3
-    lim: 26.1
+    nrf: 37
+    nr: 63
+    lim: 25.9
     penalties:
-      satFat: 11.6
+      satFat: 11.5
       freeSugar: 0
-      sodium: 14.5
+      sodium: 14.4
     coverage: 1
     energySources:
       - name: "eggs"
@@ -181,8 +181,8 @@ nutrition:
     copper: 12
     vitB6: 10
   processing:
-    minimallyProcessedPct: 50.6
-    ultraProcessedPct: 18.6
+    minimallyProcessedPct: 50.7
+    ultraProcessedPct: 18.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

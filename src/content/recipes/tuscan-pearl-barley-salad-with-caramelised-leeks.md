@@ -122,8 +122,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 609
-    energyKj: 2548
+    energyKcal: 610
+    energyKj: 2551
     protein_g: 16.4
     fat_g: 30.2
     satFat_g: 5.6
@@ -153,13 +153,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.1
-    nr: 34.9
+    nrf: 26
+    nr: 34.8
     lim: 8.8
     penalties:
       satFat: 4.6
       freeSugar: 0.1
-      sodium: 4.2
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "pearl barley"
@@ -191,7 +191,7 @@ nutrition:
     riboflavin: 11
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 90.5
+    minimallyProcessedPct: 90.6
     ultraProcessedPct: 1
     band: minimally-processed
     containsUltraProcessed: true

@@ -160,11 +160,11 @@ nutrition:
     protein_g: 2
     fat_g: 8
     satFat_g: 1.2
-    carbs_g: 26.6
+    carbs_g: 26.5
     fiber_g: 1.2
     sugar_g: 16.3
     sodium_mg: 78
-    availableCarb_g: 25.3
+    availableCarb_g: 25.2
   glycemic:
     gi: 68
     gl: 17
@@ -205,8 +205,8 @@ nutrition:
   micronutrients:
     manganese: 28
   processing:
-    minimallyProcessedPct: 97.7
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 97.6
+    ultraProcessedPct: 2.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

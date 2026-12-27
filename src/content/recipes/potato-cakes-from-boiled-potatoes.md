@@ -75,16 +75,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 234
-    energyKj: 978
+    energyKcal: 233
+    energyKj: 975
     protein_g: 10.1
     fat_g: 3.8
     satFat_g: 1
-    carbs_g: 42.7
+    carbs_g: 42
     fiber_g: 5.8
     sugar_g: 1.3
     sodium_mg: 45
-    availableCarb_g: 36.9
+    availableCarb_g: 36.1
   glycemic:
     gi: 73
     gl: 26
@@ -106,8 +106,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.6
-    nr: 53.5
+    nrf: 50.7
+    nr: 53.6
     lim: 2.9
     penalties:
       satFat: 2.1
@@ -116,7 +116,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 44
+        pct: 43
       - name: "whole-wheat flour"
         pct: 37
       - name: "eggs"

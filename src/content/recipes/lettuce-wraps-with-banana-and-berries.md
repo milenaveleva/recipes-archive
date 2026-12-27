@@ -60,23 +60,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 604
-    energyKj: 2529
+    energyKcal: 608
+    energyKj: 2546
     protein_g: 11.1
     fat_g: 3.6
     satFat_g: 0.7
-    carbs_g: 147.1
+    carbs_g: 142.1
     fiber_g: 30.3
     sugar_g: 72.9
     sodium_mg: 38
-    availableCarb_g: 116.6
+    availableCarb_g: 111.5
   glycemic:
     gi: 50
-    gl: 57
+    gl: 55
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -4
@@ -90,8 +90,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.3
-    nr: 79.5
+    nrf: 77.7
+    nr: 79
     lim: 1.3
     penalties:
       satFat: 0.6
@@ -100,9 +100,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 70
+        pct: 69
       - name: "raspberries"
-        pct: 18
+        pct: 19
       - name: "cucumber"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)

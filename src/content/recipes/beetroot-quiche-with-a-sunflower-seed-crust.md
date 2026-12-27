@@ -66,7 +66,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 136
-    energyKj: 568
+    energyKj: 570
     protein_g: 6.6
     fat_g: 10.3
     satFat_g: 2.5
@@ -95,11 +95,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.5
-    nr: 74
-    lim: 17.5
+    nrf: 56.3
+    nr: 73.7
+    lim: 17.4
     penalties:
-      satFat: 9.3
+      satFat: 9.2
       freeSugar: 0
       sodium: 8.2
     coverage: 1
@@ -109,7 +109,7 @@ nutrition:
       - name: "feta cheese"
         pct: 25
       - name: "beetroot"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -125,7 +125,7 @@ nutrition:
     zinc: 11
   processing:
     minimallyProcessedPct: 71.5
-    ultraProcessedPct: 3.9
+    ultraProcessedPct: 4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

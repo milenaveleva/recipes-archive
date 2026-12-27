@@ -108,7 +108,7 @@ nutrition:
     fiber_g: 1.1
     sugar_g: 3.4
     sodium_mg: 1
-    availableCarb_g: 5.2
+    availableCarb_g: 5.1
   glycemic:
     gi: 56
     gl: 3
@@ -141,7 +141,7 @@ nutrition:
       - name: "dried cranberries"
         pct: 45
       - name: "sugar"
-        pct: 28
+        pct: 29
       - name: "blueberries"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)

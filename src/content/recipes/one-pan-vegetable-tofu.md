@@ -148,19 +148,19 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 371
-    energyKj: 1554
+    energyKj: 1551
     protein_g: 22.9
     fat_g: 16.4
     satFat_g: 2
-    carbs_g: 37.3
+    carbs_g: 36.5
     fiber_g: 7.6
     sugar_g: 17.6
     sodium_mg: 829
-    availableCarb_g: 28.8
+    availableCarb_g: 28.1
   glycemic:
-    gi: 55
+    gi: 56
     gl: 15
-    giBand: low
+    giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 40
@@ -178,8 +178,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 91.9
-    nr: 108.9
+    nrf: 92.1
+    nr: 109.2
     lim: 17.1
     penalties:
       satFat: 2.6
@@ -188,7 +188,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "plain firm tofu"
-        pct: 41
+        pct: 42
       - name: "rapeseed oil"
         pct: 17
       - name: "honey"
@@ -216,7 +216,7 @@ nutrition:
     pantothenicAcid: 19
     potassium: 19
   processing:
-    minimallyProcessedPct: 55.1
+    minimallyProcessedPct: 55
     ultraProcessedPct: 0.5
     band: minimally-processed
     containsUltraProcessed: true

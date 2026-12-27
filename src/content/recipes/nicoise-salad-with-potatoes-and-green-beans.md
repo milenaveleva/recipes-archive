@@ -140,16 +140,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 319
-    energyKj: 1335
+    energyKcal: 320
+    energyKj: 1339
     protein_g: 8.8
     fat_g: 3.7
     satFat_g: 0.5
-    carbs_g: 68.1
+    carbs_g: 66.3
     fiber_g: 10.8
     sugar_g: 22.9
     sodium_mg: 212
-    availableCarb_g: 57.2
+    availableCarb_g: 55.4
   glycemic:
     gi: 56
     gl: 31
@@ -171,8 +171,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 86.8
-    nr: 98.9
+    nrf: 86.6
+    nr: 98.7
     lim: 12.1
     penalties:
       satFat: 0.8
@@ -185,7 +185,7 @@ nutrition:
       - name: "raw honey"
         pct: 16
       - name: "cherry tomatoes"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -208,7 +208,7 @@ nutrition:
     zinc: 14
     calcium: 12
   processing:
-    minimallyProcessedPct: 90.2
+    minimallyProcessedPct: 90.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

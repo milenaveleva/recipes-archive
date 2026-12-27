@@ -158,23 +158,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 397
-    energyKj: 1661
+    energyKcal: 396
+    energyKj: 1656
     protein_g: 33.4
     fat_g: 15.4
     satFat_g: 1.9
-    carbs_g: 34.2
+    carbs_g: 33
     fiber_g: 6
     sugar_g: 6.3
     sodium_mg: 598
-    availableCarb_g: 28.2
+    availableCarb_g: 27
   glycemic:
     gi: 61
-    gl: 16
+    gl: 15
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: 0
@@ -189,8 +189,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.2
-    nr: 63.4
+    nrf: 54.4
+    nr: 63.6
     lim: 9.2
     penalties:
       satFat: 2.5
@@ -201,7 +201,7 @@ nutrition:
       - name: "cod fillets"
         pct: 29
       - name: "potatoes"
-        pct: 24
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)

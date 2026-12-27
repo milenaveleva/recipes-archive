@@ -159,23 +159,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 442
-    energyKj: 1851
+    energyKcal: 445
+    energyKj: 1862
     protein_g: 15.5
     fat_g: 23.7
     satFat_g: 7.3
-    carbs_g: 47.5
+    carbs_g: 47.2
     fiber_g: 11.4
     sugar_g: 9.9
     sodium_mg: 559
-    availableCarb_g: 36.1
+    availableCarb_g: 35.7
   glycemic:
     gi: 43
     gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: 0
@@ -190,20 +190,20 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.7
-    nr: 69.6
-    lim: 13.9
+    nrf: 55.4
+    nr: 69.2
+    lim: 13.8
     penalties:
-      satFat: 8.3
+      satFat: 8.2
       freeSugar: 0.1
       sodium: 5.5
     coverage: 1
     energySources:
-      - name: "corn tortillas"
-        pct: 23
-      - name: "grated cheddar"
-        pct: 23
       - name: "avocado"
+        pct: 22
+      - name: "corn tortillas"
+        pct: 22
+      - name: "grated cheddar"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -228,8 +228,8 @@ nutrition:
     thiamin: 17
     selenium: 15
   processing:
-    minimallyProcessedPct: 42.3
-    ultraProcessedPct: 49.9
+    minimallyProcessedPct: 42.6
+    ultraProcessedPct: 49.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

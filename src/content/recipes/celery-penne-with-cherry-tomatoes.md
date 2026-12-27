@@ -105,8 +105,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 474
-    energyKj: 1984
+    energyKcal: 475
+    energyKj: 1988
     protein_g: 18.2
     fat_g: 18.3
     satFat_g: 4.6
@@ -136,13 +136,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.6
-    nr: 44.5
+    nrf: 36.5
+    nr: 44.4
     lim: 7.8
     penalties:
       satFat: 4.9
       freeSugar: 0
-      sodium: 3
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat penne"

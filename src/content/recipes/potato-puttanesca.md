@@ -100,19 +100,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 236
-    energyKj: 986
+    energyKcal: 238
+    energyKj: 997
     protein_g: 6.8
     fat_g: 1.2
     satFat_g: 0.2
-    carbs_g: 53
+    carbs_g: 51.8
     fiber_g: 7.4
     sugar_g: 6.7
     sodium_mg: 271
-    availableCarb_g: 45.6
+    availableCarb_g: 44.4
   glycemic:
     gi: 54
-    gl: 24
+    gl: 23
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -131,19 +131,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.2
-    nr: 90.6
-    lim: 6.4
+    nrf: 83.3
+    nr: 89.6
+    lim: 6.3
     penalties:
       satFat: 0.5
       freeSugar: 0.9
-      sodium: 5
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 68
+        pct: 67
       - name: "tomato passata"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -163,7 +163,7 @@ nutrition:
     folate: 13
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 73.5
+    minimallyProcessedPct: 72.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

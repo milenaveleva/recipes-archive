@@ -113,15 +113,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 830
-    energyKj: 3472
+    energyKj: 3474
     protein_g: 28.8
     fat_g: 49.8
     satFat_g: 20
-    carbs_g: 72.2
+    carbs_g: 71.1
     fiber_g: 11.3
     sugar_g: 10.3
     sodium_mg: 610
-    availableCarb_g: 60.7
+    availableCarb_g: 59.6
   glycemic:
     gi: 75
     gl: 42
@@ -144,7 +144,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 33.4
-    nr: 48.8
+    nr: 48.7
     lim: 15.4
     penalties:
       satFat: 12
@@ -183,7 +183,7 @@ nutrition:
     vitB12: 27
     choline: 26
   processing:
-    minimallyProcessedPct: 65.1
+    minimallyProcessedPct: 65
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -131,12 +131,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 234
-    energyKj: 979
+    energyKcal: 237
+    energyKj: 993
     protein_g: 9.6
     fat_g: 2.4
     satFat_g: 0.4
-    carbs_g: 50.8
+    carbs_g: 50.7
     fiber_g: 11.8
     sugar_g: 27.8
     sodium_mg: 62
@@ -162,19 +162,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 174.8
-    nr: 176.7
-    lim: 2
+    nrf: 172.2
+    nr: 174.1
+    lim: 1.9
     penalties:
       satFat: 0.8
       freeSugar: 0
-      sodium: 1.2
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "tangerine segments"
         pct: 49
       - name: "cauliflower"
-        pct: 25
+        pct: 26
       - name: "cherry tomatoes"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)

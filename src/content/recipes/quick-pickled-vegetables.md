@@ -104,16 +104,16 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 613
-    energyKj: 2563
+    energyKcal: 637
+    energyKj: 2667
     protein_g: 8.1
     fat_g: 1.4
     satFat_g: 0.4
-    carbs_g: 150.2
+    carbs_g: 149.6
     fiber_g: 10
     sugar_g: 115.6
     sodium_mg: 448
-    availableCarb_g: 131.9
+    availableCarb_g: 131.3
   glycemic:
     gi: 53
     gl: 73
@@ -122,8 +122,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 78
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -134,19 +134,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 3.2
-    nr: 40.1
-    lim: 37
+    nrf: 3
+    nr: 38.6
+    lim: 35.5
     penalties:
       satFat: 0.3
-      freeSugar: 33.5
-      sodium: 3.2
+      freeSugar: 32.2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 67
+        pct: 65
       - name: "celeriac"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

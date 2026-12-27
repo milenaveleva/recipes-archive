@@ -60,23 +60,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 66
-    energyKj: 276
+    energyKcal: 68
+    energyKj: 286
     protein_g: 0.2
     fat_g: 0.6
     satFat_g: 0
-    carbs_g: 15.2
+    carbs_g: 15.7
     fiber_g: 0.4
-    sugar_g: 8.8
+    sugar_g: 9.1
     sodium_mg: 14
-    availableCarb_g: 14.7
+    availableCarb_g: 15.2
   glycemic:
     gi: 49
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 25
+    measuredGiPct: 24
   nutriScore:
     grade: C
     points: 3
@@ -90,25 +90,25 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.4
-    nr: 45.2
-    lim: 16.8
+    nrf: 27.7
+    nr: 44.7
+    lim: 17
     penalties:
       satFat: 0.1
-      freeSugar: 15.8
+      freeSugar: 16
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "cranberry juice"
-        pct: 74
+        pct: 75
       - name: "lychees"
-        pct: 21
+        pct: 20
       - name: "blueberries"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 15
+    manganese: 16
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

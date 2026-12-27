@@ -132,8 +132,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 447
-    energyKj: 1870
+    energyKcal: 448
+    energyKj: 1874
     protein_g: 11.9
     fat_g: 10.3
     satFat_g: 1.3
@@ -162,9 +162,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.4
+    nrf: 34.3
     nr: 39.5
-    lim: 5.2
+    lim: 5.1
     penalties:
       satFat: 1.4
       freeSugar: 2.7
@@ -176,7 +176,7 @@ nutrition:
       - name: "almond butter"
         pct: 11
       - name: "firm pears"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

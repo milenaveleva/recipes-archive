@@ -112,11 +112,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 446
-    energyKj: 1864
+    energyKj: 1868
     protein_g: 17.4
     fat_g: 13.4
     satFat_g: 2.2
-    carbs_g: 66.3
+    carbs_g: 66.2
     fiber_g: 4.9
     sugar_g: 2.1
     sodium_mg: 447
@@ -142,7 +142,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 30.3
-    nr: 37.2
+    nr: 37.1
     lim: 6.9
     penalties:
       satFat: 2.5
@@ -151,7 +151,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 62
+        pct: 61
       - name: "plant-based salmon"
         pct: 17
       - name: "avocado"

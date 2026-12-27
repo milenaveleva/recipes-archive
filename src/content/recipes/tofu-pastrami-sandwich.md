@@ -153,14 +153,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 316
-    energyKj: 1320
+    energyKj: 1324
     protein_g: 20.4
     fat_g: 10.7
     satFat_g: 1.9
-    carbs_g: 38.1
+    carbs_g: 38.2
     fiber_g: 7.3
     sugar_g: 5.8
-    sodium_mg: 1034
+    sodium_mg: 1040
     availableCarb_g: 30.9
   glycemic:
     gi: 62
@@ -183,13 +183,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38
-    nr: 56.4
-    lim: 18.4
+    nrf: 37.9
+    nr: 56.3
+    lim: 18.5
     penalties:
       satFat: 3
       freeSugar: 1.2
-      sodium: 14.2
+      sodium: 14.3
     coverage: 1
     energySources:
       - name: "slices rye bread"
@@ -220,7 +220,7 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 10.3
-    ultraProcessedPct: 41.5
+    ultraProcessedPct: 41.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -236,14 +236,14 @@ nutrition:
     ratios:
       oligos: 8.151
       fructose: 1.096
-      polyols: 0.077
+      polyols: 0.078
       lactose: 0.117
     perServing:
       fructan_g: 1.645
       gos_g: 0.335
       excessFructose_g: 0.164
       lactose_g: 0.117
-      sorbitol_g: 0.015
+      sorbitol_g: 0.016
       mannitol_g: 0
       total_g: 2.277
     method: FODMAP v2 (Varney 2017 cut-offs)

@@ -85,16 +85,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1412
+    energyKcal: 340
+    energyKj: 1424
     protein_g: 1.2
     fat_g: 0.7
     satFat_g: 0.1
-    carbs_g: 86.6
+    carbs_g: 85.1
     fiber_g: 7.8
     sugar_g: 74.8
     sodium_mg: 6
-    availableCarb_g: 76.4
+    availableCarb_g: 74.8
   glycemic:
     gi: 52
     gl: 39
@@ -116,16 +116,16 @@ nutrition:
     score: 2
     band: poor
     nrf: -0.9
-    nr: 23.9
-    lim: 24.9
+    nr: 23.7
+    lim: 24.7
     penalties:
       satFat: 0.2
-      freeSugar: 24.6
+      freeSugar: 24.4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "apples"
-        pct: 49
+        pct: 50
       - name: "honey"
         pct: 49
     version: NRF9.3 (vitamin E, free sugars)

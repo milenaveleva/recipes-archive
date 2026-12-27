@@ -117,8 +117,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 618
-    energyKj: 2584
+    energyKcal: 619
+    energyKj: 2589
     protein_g: 25.9
     fat_g: 33.7
     satFat_g: 14.7
@@ -149,7 +149,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 20.8
-    nr: 36.3
+    nr: 36.2
     lim: 15.4
     penalties:
       satFat: 11.9
@@ -185,7 +185,7 @@ nutrition:
     pantothenicAcid: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 66.1
+    minimallyProcessedPct: 66.2
     ultraProcessedPct: 23.6
     band: highly-processed
     containsUltraProcessed: true

@@ -80,23 +80,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 77
-    energyKj: 324
+    energyKcal: 79
+    energyKj: 330
     protein_g: 2.1
     fat_g: 3.7
     satFat_g: 0.5
-    carbs_g: 9.3
+    carbs_g: 9.2
     fiber_g: 1
     sugar_g: 4.8
-    sodium_mg: 233
-    availableCarb_g: 8.3
+    sodium_mg: 232
+    availableCarb_g: 8.2
   glycemic:
     gi: 54
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 55
   nutriScore:
     grade: D
     points: 14
@@ -111,27 +111,27 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.6
-    nr: 23.1
-    lim: 27.7
+    nrf: -4.5
+    nr: 22.7
+    lim: 27.2
     penalties:
       satFat: 3.4
-      freeSugar: 11.2
-      sodium: 13.1
+      freeSugar: 11.1
+      sodium: 12.8
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 57
+        pct: 56
       - name: "honey"
-        pct: 23
+        pct: 22
       - name: "white miso"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 15
   processing:
-    minimallyProcessedPct: 85.8
+    minimallyProcessedPct: 86.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

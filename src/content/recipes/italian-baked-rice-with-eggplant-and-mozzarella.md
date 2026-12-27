@@ -129,18 +129,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 723
-    energyKj: 3025
+    energyKcal: 724
+    energyKj: 3027
     protein_g: 27
     fat_g: 32.4
     satFat_g: 13.2
-    carbs_g: 86.7
+    carbs_g: 85.9
     fiber_g: 11.6
     sugar_g: 16.8
     sodium_mg: 1904
-    availableCarb_g: 74.9
+    availableCarb_g: 74.1
   glycemic:
-    gi: 60
+    gi: 61
     gl: 44
     giBand: medium
     glBand: high
@@ -160,13 +160,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.4
-    nr: 47.1
+    nrf: 26.3
+    nr: 47
     lim: 20.7
     penalties:
       satFat: 9.1
       freeSugar: 0.1
-      sodium: 11.5
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -199,7 +199,7 @@ nutrition:
     folate: 21
     selenium: 16
   processing:
-    minimallyProcessedPct: 60.4
+    minimallyProcessedPct: 60.5
     ultraProcessedPct: 1.2
     band: minimally-processed
     containsUltraProcessed: true

@@ -209,16 +209,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1686
+    energyKcal: 404
+    energyKj: 1692
     protein_g: 18.3
     fat_g: 8.2
     satFat_g: 1.2
-    carbs_g: 69.5
+    carbs_g: 69.4
     fiber_g: 10.9
     sugar_g: 12.5
     sodium_mg: 505
-    availableCarb_g: 58.4
+    availableCarb_g: 58.3
   glycemic:
     gi: 36
     gl: 20
@@ -240,8 +240,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.5
-    nr: 46.3
+    nrf: 36.4
+    nr: 46.1
     lim: 9.7
     penalties:
       satFat: 1.5
@@ -250,7 +250,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "green lentils"
-        pct: 41
+        pct: 40
       - name: "oat flour"
         pct: 14
       - name: "rolled oats"

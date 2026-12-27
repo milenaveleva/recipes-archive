@@ -69,16 +69,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 72
-    energyKj: 300
+    energyKcal: 71
+    energyKj: 298
     protein_g: 2.2
     fat_g: 3.2
     satFat_g: 0.5
-    carbs_g: 9.8
+    carbs_g: 9.4
     fiber_g: 2.6
     sugar_g: 5.9
     sodium_mg: 246
-    availableCarb_g: 7.3
+    availableCarb_g: 6.8
   glycemic:
     gi: 31
     gl: 2
@@ -100,19 +100,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.2
-    nr: 99.9
-    lim: 18.7
+    nrf: 81.7
+    nr: 100.4
+    lim: 18.8
     penalties:
-      satFat: 3.4
+      satFat: 3.5
       freeSugar: 0.3
-      sodium: 14.9
+      sodium: 15
     coverage: 1
     energySources:
       - name: "canned crushed tomatoes"
-        pct: 64
+        pct: 63
       - name: "garlic-infused olive oil"
-        pct: 35
+        pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -124,7 +124,7 @@ nutrition:
     manganese: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 36.4
+    minimallyProcessedPct: 36.6
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

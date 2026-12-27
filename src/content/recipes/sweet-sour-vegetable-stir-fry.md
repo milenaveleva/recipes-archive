@@ -143,23 +143,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1148
+    energyKcal: 273
+    energyKj: 1141
     protein_g: 8
     fat_g: 1
     satFat_g: 0.2
-    carbs_g: 63.3
+    carbs_g: 61.6
     fiber_g: 9.3
     sugar_g: 41.5
     sodium_mg: 91
-    availableCarb_g: 53
+    availableCarb_g: 51.4
   glycemic:
-    gi: 46
-    gl: 24
+    gi: 47
+    gl: 23
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: -3
@@ -174,13 +174,13 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 122.4
-    nr: 146.7
-    lim: 24.2
+    nrf: 123.2
+    nr: 147.5
+    lim: 24.4
     penalties:
       satFat: 0.5
-      freeSugar: 22.3
-      sodium: 1.4
+      freeSugar: 22.5
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "pineapple juice"

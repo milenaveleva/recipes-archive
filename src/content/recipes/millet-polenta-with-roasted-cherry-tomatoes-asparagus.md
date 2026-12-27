@@ -116,16 +116,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 402
-    energyKj: 1683
+    energyKcal: 404
+    energyKj: 1690
     protein_g: 15.4
     fat_g: 3.5
     satFat_g: 0.7
-    carbs_g: 81.6
+    carbs_g: 81.1
     fiber_g: 8.7
     sugar_g: 15.3
     sodium_mg: 1122
-    availableCarb_g: 72.8
+    availableCarb_g: 72.3
   glycemic:
     gi: 69
     gl: 48
@@ -147,9 +147,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.8
-    nr: 59.8
-    lim: 15
+    nrf: 44.6
+    nr: 59.5
+    lim: 14.9
     penalties:
       satFat: 0.9
       freeSugar: 1.9
@@ -159,7 +159,7 @@ nutrition:
       - name: "millet"
         pct: 70
       - name: "cherry tomatoes"
-        pct: 10
+        pct: 11
       - name: "asparagus"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)

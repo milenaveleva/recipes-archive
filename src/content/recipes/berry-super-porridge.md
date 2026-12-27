@@ -79,8 +79,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1789
+    energyKcal: 429
+    energyKj: 1796
     protein_g: 11.4
     fat_g: 23.5
     satFat_g: 5.9
@@ -109,8 +109,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.8
-    nr: 50.1
+    nrf: 42.6
+    nr: 49.9
     lim: 7.3
     penalties:
       satFat: 6.9
@@ -119,7 +119,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "fine rolled oats"
-        pct: 36
+        pct: 35
       - name: "a few nuts, finely chopped"
         pct: 15
       - name: "extra nuts and seeds"
@@ -143,7 +143,7 @@ nutrition:
     vitB6: 13
     potassium: 11
   processing:
-    minimallyProcessedPct: 74.3
+    minimallyProcessedPct: 74.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

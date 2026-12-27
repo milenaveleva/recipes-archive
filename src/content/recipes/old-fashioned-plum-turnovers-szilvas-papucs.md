@@ -103,7 +103,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 520
-    energyKj: 2176
+    energyKj: 2177
     protein_g: 10.4
     fat_g: 27.2
     satFat_g: 4
@@ -144,7 +144,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 42
       - name: "whole-wheat flour"
-        pct: 34
+        pct: 33
       - name: "honey"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -164,8 +164,8 @@ nutrition:
     riboflavin: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 98.7
-    ultraProcessedPct: 1.3
+    minimallyProcessedPct: 98.6
+    ultraProcessedPct: 1.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

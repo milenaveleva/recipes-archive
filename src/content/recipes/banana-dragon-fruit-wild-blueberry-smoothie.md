@@ -54,16 +54,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 407
-    energyKj: 1702
+    energyKcal: 406
+    energyKj: 1698
     protein_g: 4
     fat_g: 1.5
     satFat_g: 0.4
-    carbs_g: 104.5
+    carbs_g: 103.5
     fiber_g: 20.4
     sugar_g: 56.2
     sodium_mg: 13
-    availableCarb_g: 84.1
+    availableCarb_g: 83.1
   glycemic:
     gi: 52
     gl: 43
@@ -84,8 +84,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
-    nr: 50.9
+    nrf: 43.5
+    nr: 51
     lim: 7.5
     penalties:
       satFat: 0.4

@@ -96,19 +96,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2442
+    energyKcal: 583
+    energyKj: 2441
     protein_g: 15.8
     fat_g: 22.7
     satFat_g: 3.2
-    carbs_g: 85.3
+    carbs_g: 83.8
     fiber_g: 12.4
     sugar_g: 6
     sodium_mg: 41
-    availableCarb_g: 72.8
+    availableCarb_g: 71.4
   glycemic:
-    gi: 74
-    gl: 51
+    gi: 73
+    gl: 50
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -163,8 +163,8 @@ nutrition:
     folate: 17
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 95.5
-    ultraProcessedPct: 4.5
+    minimallyProcessedPct: 95.4
+    ultraProcessedPct: 4.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

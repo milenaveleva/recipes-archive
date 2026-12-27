@@ -153,23 +153,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2170
-    protein_g: 18.4
-    fat_g: 26.8
+    energyKcal: 525
+    energyKj: 2195
+    protein_g: 18.5
+    fat_g: 26.9
     satFat_g: 6.3
-    carbs_g: 56.5
+    carbs_g: 56
     fiber_g: 10.8
     sugar_g: 16.9
-    sodium_mg: 1189
-    availableCarb_g: 45.4
+    sodium_mg: 1190
+    availableCarb_g: 45
   glycemic:
-    gi: 37
-    gl: 16
+    gi: 36
+    gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 1
@@ -184,17 +184,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54
-    nr: 71.5
-    lim: 17.5
+    nrf: 53.5
+    nr: 70.8
+    lim: 17.3
     penalties:
-      satFat: 6.1
+      satFat: 6
       freeSugar: 1.4
-      sodium: 10
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "passata"
-        pct: 15
+        pct: 16
       - name: "plant-based cooking cream"
         pct: 15
       - name: "slices cheddar cheese"
@@ -223,8 +223,8 @@ nutrition:
     calcium: 23
     choline: 13
   processing:
-    minimallyProcessedPct: 43.4
-    ultraProcessedPct: 32.3
+    minimallyProcessedPct: 42.8
+    ultraProcessedPct: 32.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -236,21 +236,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.822
-    estimatedShare: 0.134
+    load: 11.836
+    estimatedShare: 0.133
     ratios:
-      oligos: 11.822
+      oligos: 11.836
       fructose: 0.274
       polyols: 3.333
       lactose: 0.026
     perServing:
       fructan_g: 2.048
-      gos_g: 0.538
+      gos_g: 0.541
       excessFructose_g: 0.041
       lactose_g: 0.026
       sorbitol_g: 0.048
       mannitol_g: 0.667
-      total_g: 3.368
+      total_g: 3.372
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -64,11 +64,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 115
-    energyKj: 481
+    energyKj: 483
     protein_g: 2.7
     fat_g: 2.2
     satFat_g: 0.3
-    carbs_g: 21.8
+    carbs_g: 21.9
     fiber_g: 1.6
     sugar_g: 12.5
     sodium_mg: 68
@@ -93,13 +93,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.2
-    nr: 45.4
+    nrf: 32.7
+    nr: 46.9
     lim: 14.2
     penalties:
       satFat: 1.4
-      freeSugar: 10.3
-      sodium: 2.6
+      freeSugar: 10.2
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "oat milk"
@@ -111,14 +111,14 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 97
+    vitK: 102
+    folate: 13
     vitE: 12
-    folate: 12
     vitA: 11
     copper: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 29
+    minimallyProcessedPct: 29.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -130,18 +130,18 @@ nutrition:
     load: 2.457
     estimatedShare: 0
     ratios:
-      oligos: 0.53
+      oligos: 0.536
       fructose: 2.457
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.084
+      fructan_g: 0.085
       gos_g: 0.064
       excessFructose_g: 0.368
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.516
+      total_g: 0.517
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

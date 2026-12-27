@@ -149,16 +149,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 687
-    energyKj: 2875
+    energyKcal: 689
+    energyKj: 2885
     protein_g: 36.5
     fat_g: 26.8
     satFat_g: 3.3
-    carbs_g: 87
+    carbs_g: 86.8
     fiber_g: 24
     sugar_g: 18.6
-    sodium_mg: 1175
-    availableCarb_g: 63
+    sodium_mg: 1183
+    availableCarb_g: 62.8
   glycemic:
     gi: 43
     gl: 25
@@ -179,13 +179,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.2
-    nr: 68.9
+    nrf: 58
+    nr: 68.7
     lim: 10.7
     penalties:
       satFat: 2.4
       freeSugar: 0.9
-      sodium: 7.4
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -207,7 +207,7 @@ nutrition:
     vitA: 54
     vitE: 48
     riboflavin: 48
-    thiamin: 45
+    thiamin: 46
     iron: 45
     zinc: 45
     phosphorus: 43
@@ -218,7 +218,7 @@ nutrition:
     calcium: 20
     selenium: 17
   processing:
-    minimallyProcessedPct: 91.2
+    minimallyProcessedPct: 91.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

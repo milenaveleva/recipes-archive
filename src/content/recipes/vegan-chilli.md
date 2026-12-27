@@ -166,16 +166,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 537
-    energyKj: 2247
+    energyKcal: 536
+    energyKj: 2244
     protein_g: 21.6
     fat_g: 13
     satFat_g: 1.9
-    carbs_g: 94.2
+    carbs_g: 93.2
     fiber_g: 21
     sugar_g: 21.7
     sodium_mg: 520
-    availableCarb_g: 72.6
+    availableCarb_g: 71.7
   glycemic:
     gi: 50
     gl: 34
@@ -197,8 +197,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 91.9
-    nr: 97.9
+    nrf: 92
+    nr: 98
     lim: 6
     penalties:
       satFat: 1.7
@@ -206,9 +206,9 @@ nutrition:
       sodium: 4.2
     coverage: 1
     energySources:
-      - name: "sweet potatoes"
-        pct: 20
       - name: "kidney beans"
+        pct: 21
+      - name: "sweet potatoes"
         pct: 20
       - name: "extra virgin olive oil"
         pct: 17
@@ -236,7 +236,7 @@ nutrition:
     choline: 14
     selenium: 10
   processing:
-    minimallyProcessedPct: 87.2
+    minimallyProcessedPct: 87.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

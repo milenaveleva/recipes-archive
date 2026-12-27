@@ -138,8 +138,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 544
-    energyKj: 2277
+    energyKcal: 547
+    energyKj: 2288
     protein_g: 70.1
     fat_g: 23
     satFat_g: 3.7
@@ -169,8 +169,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.5
-    nr: 69.5
+    nrf: 60.2
+    nr: 69.2
     lim: 9
     penalties:
       satFat: 3.4
@@ -202,7 +202,7 @@ nutrition:
     vitA: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 97.5
+    minimallyProcessedPct: 97.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

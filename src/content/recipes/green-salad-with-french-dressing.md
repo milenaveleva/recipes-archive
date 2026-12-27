@@ -145,23 +145,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 243
-    energyKj: 1016
+    energyKcal: 244
+    energyKj: 1021
     protein_g: 7.1
     fat_g: 1.2
     satFat_g: 0.2
-    carbs_g: 55.1
+    carbs_g: 53.8
     fiber_g: 8.3
     sugar_g: 41.5
     sodium_mg: 120
-    availableCarb_g: 46.5
+    availableCarb_g: 45.2
   glycemic:
     gi: 48
     gl: 21
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -3
@@ -176,21 +176,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 125.4
-    nr: 143.5
-    lim: 18.1
+    nrf: 124.8
+    nr: 142.8
+    lim: 18
     penalties:
       satFat: 0.5
-      freeSugar: 15.4
-      sodium: 2.2
+      freeSugar: 15.3
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "raw honey"
         pct: 29
       - name: "mango"
-        pct: 22
+        pct: 21
       - name: "tomatoes"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

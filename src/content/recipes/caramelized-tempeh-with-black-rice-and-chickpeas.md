@@ -195,16 +195,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 922
-    energyKj: 3858
+    energyKcal: 924
+    energyKj: 3866
     protein_g: 52.5
     fat_g: 31.2
     satFat_g: 4.3
-    carbs_g: 118.9
+    carbs_g: 118.4
     fiber_g: 22
     sugar_g: 10.9
     sodium_mg: 1141
-    availableCarb_g: 96.9
+    availableCarb_g: 96.4
   glycemic:
     gi: 37
     gl: 35
@@ -226,8 +226,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.9
-    nr: 45.4
+    nrf: 36.8
+    nr: 45.3
     lim: 8.5
     penalties:
       satFat: 2.3
@@ -236,7 +236,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 43
+        pct: 44
       - name: "black rice"
         pct: 30
       - name: "chickpeas"
@@ -262,7 +262,7 @@ nutrition:
     vitC: 22
     calcium: 20
   processing:
-    minimallyProcessedPct: 97.3
+    minimallyProcessedPct: 97.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

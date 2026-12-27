@@ -183,14 +183,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 643
-    energyKj: 2689
+    energyKj: 2690
     protein_g: 46.2
     fat_g: 36.5
     satFat_g: 4
     carbs_g: 33.1
     fiber_g: 3.4
     sugar_g: 7.1
-    sodium_mg: 1809
+    sodium_mg: 1812
     availableCarb_g: 29.7
   glycemic:
     gi: 57
@@ -219,7 +219,7 @@ nutrition:
     penalties:
       satFat: 3.1
       freeSugar: 1.2
-      sodium: 12.2
+      sodium: 12.3
     coverage: 1
     energySources:
       - name: "canola oil"

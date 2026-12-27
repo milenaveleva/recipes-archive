@@ -88,23 +88,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 144
-    energyKj: 604
+    energyKcal: 148
+    energyKj: 620
     protein_g: 7.3
     fat_g: 1.7
     satFat_g: 0.3
-    carbs_g: 29.3
+    carbs_g: 29
     fiber_g: 8.8
     sugar_g: 18.5
     sodium_mg: 50
-    availableCarb_g: 20.5
+    availableCarb_g: 20.2
   glycemic:
     gi: 24
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 71
   nutriScore:
     grade: A
     points: -5
@@ -119,9 +119,9 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 197.3
-    nr: 200.7
-    lim: 3.4
+    nrf: 192.4
+    nr: 195.7
+    lim: 3.3
     penalties:
       satFat: 1.2
       freeSugar: 0.7
@@ -129,9 +129,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "plum tomatoes"
-        pct: 52
+        pct: 53
       - name: "zucchini"
-        pct: 25
+        pct: 24
       - name: "tomato paste"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)

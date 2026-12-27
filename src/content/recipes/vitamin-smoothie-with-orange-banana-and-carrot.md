@@ -61,16 +61,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 209
-    energyKj: 876
+    energyKcal: 212
+    energyKj: 885
     protein_g: 3.5
     fat_g: 0.9
     satFat_g: 0.3
-    carbs_g: 51.3
+    carbs_g: 50.6
     fiber_g: 8.6
     sugar_g: 29.8
     sodium_mg: 44
-    availableCarb_g: 42.7
+    availableCarb_g: 42
   glycemic:
     gi: 47
     gl: 20
@@ -92,19 +92,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 108.2
-    nr: 116.9
-    lim: 8.6
+    nrf: 107.2
+    nr: 115.7
+    lim: 8.5
     penalties:
       satFat: 0.6
-      freeSugar: 7.1
+      freeSugar: 7
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 54
+        pct: 53
       - name: "organic orange"
-        pct: 29
+        pct: 30
       - name: "carrot"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)

@@ -215,19 +215,19 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 658
-    energyKj: 2754
-    protein_g: 10.6
-    fat_g: 27.9
-    satFat_g: 4.7
-    carbs_g: 94.2
-    fiber_g: 6.5
+    energyKcal: 668
+    energyKj: 2794
+    protein_g: 10.9
+    fat_g: 28.1
+    satFat_g: 4.8
+    carbs_g: 95.7
+    fiber_g: 6.7
     sugar_g: 53.1
     sodium_mg: 127
-    availableCarb_g: 87.7
+    availableCarb_g: 89
   glycemic:
     gi: 58
-    gl: 50
+    gl: 51
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -246,43 +246,43 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.2
-    nr: 27.9
-    lim: 17.7
+    nrf: 10.6
+    nr: 28.1
+    lim: 17.5
     penalties:
       satFat: 3.6
-      freeSugar: 13.2
+      freeSugar: 13.1
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 27
+        pct: 26
       - name: "cashews"
-        pct: 21
-      - name: "extra virgin olive oil"
-        pct: 12
+        pct: 20
+      - name: "oat flour"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 109
-    copper: 96
-    magnesium: 37
-    phosphorus: 33
+    manganese: 112
+    copper: 97
+    magnesium: 38
+    phosphorus: 34
     vitA: 32
-    zinc: 27
-    thiamin: 26
-    niacin: 26
-    selenium: 25
-    iron: 23
+    zinc: 28
+    thiamin: 27
+    niacin: 27
+    selenium: 26
+    iron: 24
+    vitE: 22
     vitB6: 22
-    vitE: 21
     vitK: 16
     pantothenicAcid: 13
     potassium: 12
     riboflavin: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 97.7
+    minimallyProcessedPct: 97.8
     ultraProcessedPct: 1.3
     band: minimally-processed
     containsUltraProcessed: true
@@ -296,18 +296,18 @@ nutrition:
     load: 20.869
     estimatedShare: 0.013
     ratios:
-      oligos: 3.929
+      oligos: 3.984
       fructose: 20.672
       polyols: 1.901
       lactose: 0
     perServing:
-      fructan_g: 0.361
-      gos_g: 0.764
+      fructan_g: 0.37
+      gos_g: 0.772
       excessFructose_g: 3.101
       lactose_g: 0
       sorbitol_g: 0.039
       mannitol_g: 0.38
-      total_g: 4.646
+      total_g: 4.662
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

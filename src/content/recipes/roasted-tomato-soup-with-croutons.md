@@ -114,16 +114,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 296
-    energyKj: 1237
+    energyKcal: 295
+    energyKj: 1236
     protein_g: 6.3
     fat_g: 15.4
     satFat_g: 2.4
-    carbs_g: 35
+    carbs_g: 34.9
     fiber_g: 4.3
     sugar_g: 10.4
     sodium_mg: 622
-    availableCarb_g: 30.7
+    availableCarb_g: 30.6
   glycemic:
     gi: 57
     gl: 16
@@ -151,7 +151,7 @@ nutrition:
     penalties:
       satFat: 4
       freeSugar: 2.3
-      sodium: 9.1
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"

@@ -106,8 +106,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1227
+    energyKcal: 295
+    energyKj: 1233
     protein_g: 13.4
     fat_g: 9.2
     satFat_g: 4.8
@@ -115,7 +115,7 @@ nutrition:
     fiber_g: 5.8
     sugar_g: 5.4
     sodium_mg: 701
-    availableCarb_g: 36.3
+    availableCarb_g: 36.2
   glycemic:
     gi: 53
     gl: 19
@@ -137,17 +137,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.9
-    nr: 51.9
+    nrf: 31.8
+    nr: 51.7
     lim: 20
     penalties:
       satFat: 8.1
       freeSugar: 1.6
-      sodium: 10.4
+      sodium: 10.3
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
-        pct: 59
+        pct: 58
       - name: "feta"
         pct: 16
       - name: "grated mozzarella"
@@ -176,8 +176,8 @@ nutrition:
     vitB12: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 6
-    ultraProcessedPct: 63.8
+    minimallyProcessedPct: 6.1
+    ultraProcessedPct: 63.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -111,16 +111,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 87
-    energyKj: 365
-    protein_g: 1.8
-    fat_g: 0.8
+    energyKcal: 90
+    energyKj: 377
+    protein_g: 1.9
+    fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 19.3
+    carbs_g: 19.8
     fiber_g: 2.3
     sugar_g: 8.2
     sodium_mg: 12
-    availableCarb_g: 17
+    availableCarb_g: 17.5
   glycemic:
     gi: 53
     gl: 9
@@ -141,25 +141,25 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.8
-    nr: 29.5
-    lim: 16.7
+    nrf: 13.5
+    nr: 29.8
+    lim: 16.2
     penalties:
       satFat: 0.9
-      freeSugar: 15.2
+      freeSugar: 14.8
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 30
-      - name: "rolled oats"
         pct: 29
+      - name: "rolled oats"
+        pct: 28
       - name: "oat flour"
-        pct: 26
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 23
+    manganese: 24
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -173,18 +173,18 @@ nutrition:
     load: 3.963
     estimatedShare: 0
     ratios:
-      oligos: 0.292
+      oligos: 0.308
       fructose: 3.963
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.047
-      gos_g: 0.04
+      fructan_g: 0.049
+      gos_g: 0.043
       excessFructose_g: 0.594
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.681
+      total_g: 0.686
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

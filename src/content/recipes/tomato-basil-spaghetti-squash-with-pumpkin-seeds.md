@@ -83,11 +83,11 @@ nutrition:
     protein_g: 6.7
     fat_g: 13.5
     satFat_g: 2.9
-    carbs_g: 16.5
+    carbs_g: 16.3
     fiber_g: 4.1
     sugar_g: 7.2
     sodium_mg: 232
-    availableCarb_g: 12.4
+    availableCarb_g: 12.2
   glycemic:
     gi: 42
     gl: 5
@@ -142,7 +142,7 @@ nutrition:
     vitC: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 79.1
+    minimallyProcessedPct: 79.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

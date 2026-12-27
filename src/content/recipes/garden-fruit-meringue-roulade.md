@@ -96,23 +96,23 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 149
-    energyKj: 623
+    energyKcal: 150
+    energyKj: 628
     protein_g: 2.8
-    fat_g: 3.9
+    fat_g: 4
     satFat_g: 0.4
-    carbs_g: 26.1
+    carbs_g: 26
     fiber_g: 2.1
     sugar_g: 21.6
     sodium_mg: 31
-    availableCarb_g: 24
+    availableCarb_g: 23.9
   glycemic:
     gi: 60
     gl: 14
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 78
   nutriScore:
     grade: C
     points: 5
@@ -126,12 +126,12 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 3
-    nr: 31
-    lim: 28
+    nrf: 3.1
+    nr: 30.9
+    lim: 27.8
     penalties:
       satFat: 1.4
-      freeSugar: 25.7
+      freeSugar: 25.5
       sodium: 0.9
     coverage: 1
     energySources:
@@ -140,15 +140,15 @@ nutrition:
       - name: "plant-based whipping cream"
         pct: 26
       - name: "frozen mixed berries"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 18
     vitE: 12
   processing:
-    minimallyProcessedPct: 74.3
-    ultraProcessedPct: 25.7
+    minimallyProcessedPct: 74
+    ultraProcessedPct: 26
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -161,18 +161,18 @@ nutrition:
     load: 8.98
     estimatedShare: 0
     ratios:
-      oligos: 0.497
+      oligos: 0.504
       fructose: 8.98
       polyols: 0.1
       lactose: 0.01
     perServing:
       fructan_g: 0.013
-      gos_g: 0.134
+      gos_g: 0.136
       excessFructose_g: 1.347
       lactose_g: 0.01
       sorbitol_g: 0
       mannitol_g: 0.02
-      total_g: 1.523
+      total_g: 1.525
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

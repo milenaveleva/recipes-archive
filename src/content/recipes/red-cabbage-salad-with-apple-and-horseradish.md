@@ -73,16 +73,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 677
+    energyKcal: 163
+    energyKj: 684
     protein_g: 3.8
     fat_g: 8.7
     satFat_g: 1
-    carbs_g: 19.7
+    carbs_g: 19.4
     fiber_g: 5.1
     sugar_g: 11.3
     sodium_mg: 42
-    availableCarb_g: 14.3
+    availableCarb_g: 13.9
   glycemic:
     gi: 37
     gl: 5
@@ -102,11 +102,11 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 9
+    score: 8
     band: high
-    nrf: 113.3
-    nr: 117.4
-    lim: 4.2
+    nrf: 112.1
+    nr: 116.2
+    lim: 4.1
     penalties:
       satFat: 3
       freeSugar: 0
@@ -114,11 +114,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 33
+        pct: 32
       - name: "red cabbage"
         pct: 30
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

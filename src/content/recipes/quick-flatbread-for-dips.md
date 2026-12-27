@@ -46,8 +46,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 909
+    energyKcal: 218
+    energyKj: 914
     protein_g: 7.9
     fat_g: 3.3
     satFat_g: 1.1
@@ -76,8 +76,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.9
-    nr: 37.2
+    nrf: 32.8
+    nr: 37
     lim: 4.2
     penalties:
       satFat: 2.6
@@ -86,7 +86,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole spelt flour"
-        pct: 87
+        pct: 86
       - name: "plain yogurt"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)

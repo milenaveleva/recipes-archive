@@ -116,14 +116,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 204
-    energyKj: 854
-    protein_g: 12.1
+    energyKj: 855
+    protein_g: 12.2
     fat_g: 5.3
     satFat_g: 0.8
-    carbs_g: 31
+    carbs_g: 31.1
     fiber_g: 8
     sugar_g: 6.1
-    sodium_mg: 133
+    sodium_mg: 136
     availableCarb_g: 23.1
   glycemic:
     gi: 41
@@ -146,19 +146,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.8
-    nr: 71
+    nrf: 64.7
+    nr: 70.9
     lim: 6.2
     penalties:
       satFat: 1.9
       freeSugar: 1.4
-      sodium: 2.8
+      sodium: 2.9
     coverage: 1
     energySources:
-      - name: "rolled oats"
-        pct: 26
       - name: "black beans"
         pct: 26
+      - name: "rolled oats"
+        pct: 25
       - name: "shelled edamame"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -180,7 +180,7 @@ nutrition:
     pantothenicAcid: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 81.2
+    minimallyProcessedPct: 81.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

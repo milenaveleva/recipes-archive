@@ -95,16 +95,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 310
+    energyKcal: 75
+    energyKj: 314
     protein_g: 2.8
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 17
+    carbs_g: 16.9
     fiber_g: 3.9
     sugar_g: 9.7
     sodium_mg: 26
-    availableCarb_g: 11.9
+    availableCarb_g: 11.7
   glycemic:
     gi: 33
     gl: 4
@@ -126,9 +126,9 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 227.8
-    nr: 230.3
-    lim: 2.5
+    nrf: 226.5
+    nr: 228.9
+    lim: 2.4
     penalties:
       satFat: 0.9
       freeSugar: 0
@@ -136,9 +136,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "red bell peppers"
-        pct: 42
+        pct: 41
       - name: "plum tomatoes"
-        pct: 28
+        pct: 29
       - name: "onion"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)

@@ -238,23 +238,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 383
-    energyKj: 1602
+    energyKcal: 387
+    energyKj: 1619
     protein_g: 13.4
     fat_g: 26.7
     satFat_g: 3.7
-    carbs_g: 29.1
+    carbs_g: 28
     fiber_g: 10.4
     sugar_g: 10.3
     sodium_mg: 89
-    availableCarb_g: 14.5
+    availableCarb_g: 13.4
   glycemic:
-    gi: 11
+    gi: 10
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 14
+    measuredGiPct: 13
   nutriScore:
     grade: A
     points: -3
@@ -269,11 +269,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 89.8
-    nr: 95.9
-    lim: 6.2
+    nrf: 88.8
+    nr: 94.9
+    lim: 6.1
     penalties:
-      satFat: 4.9
+      satFat: 4.8
       freeSugar: 0.3
       sodium: 1
     coverage: 0.99
@@ -281,9 +281,9 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 52
       - name: "cauliflower"
-        pct: 18
+        pct: 19
       - name: "plain soy yogurt"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -306,8 +306,8 @@ nutrition:
     zinc: 15
     calcium: 10
   processing:
-    minimallyProcessedPct: 84.7
-    ultraProcessedPct: 15.3
+    minimallyProcessedPct: 84.3
+    ultraProcessedPct: 15.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

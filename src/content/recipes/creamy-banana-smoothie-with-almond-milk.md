@@ -57,15 +57,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 164
-    energyKj: 684
+    energyKj: 688
     protein_g: 3.5
     fat_g: 2.9
     satFat_g: 1.3
-    carbs_g: 31.1
+    carbs_g: 30.6
     fiber_g: 3.3
     sugar_g: 17.6
     sodium_mg: 74
-    availableCarb_g: 27.9
+    availableCarb_g: 27.4
   glycemic:
     gi: 48
     gl: 13
@@ -86,9 +86,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.8
-    nr: 40.3
-    lim: 10.5
+    nrf: 29.6
+    nr: 40.1
+    lim: 10.4
     penalties:
       satFat: 4
       freeSugar: 4.5
@@ -96,9 +96,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "ripe bananas"
-        pct: 69
+        pct: 68
       - name: "plain yogurt"
-        pct: 21
+        pct: 22
       - name: "almond milk"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)

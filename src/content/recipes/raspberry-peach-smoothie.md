@@ -79,23 +79,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 199
-    energyKj: 833
+    energyKcal: 201
+    energyKj: 841
     protein_g: 4
     fat_g: 1.5
     satFat_g: 0.4
-    carbs_g: 48.3
+    carbs_g: 46.7
     fiber_g: 10.9
     sugar_g: 31.3
     sodium_mg: 128
-    availableCarb_g: 36.2
+    availableCarb_g: 34.7
   glycemic:
     gi: 50
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 80
   nutriScore:
     grade: C
     points: 5
@@ -109,19 +109,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 86.2
-    nr: 103
-    lim: 16.8
+    nrf: 85.4
+    nr: 102
+    lim: 16.6
     penalties:
       satFat: 0.9
-      freeSugar: 13
+      freeSugar: 12.9
       sodium: 2.8
     coverage: 1
     energySources:
       - name: "frozen banana"
-        pct: 28
+        pct: 27
       - name: "raspberries"
-        pct: 21
+        pct: 22
       - name: "mango"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)

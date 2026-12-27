@@ -143,11 +143,11 @@ nutrition:
     protein_g: 19.1
     fat_g: 32.6
     satFat_g: 9.1
-    carbs_g: 48.4
+    carbs_g: 47.9
     fiber_g: 8.6
     sugar_g: 6.8
     sodium_mg: 749
-    availableCarb_g: 39.8
+    availableCarb_g: 39.4
   glycemic:
     gi: 63
     gl: 24
@@ -169,7 +169,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36
+    nrf: 36.1
     nr: 50.4
     lim: 14.4
     penalties:

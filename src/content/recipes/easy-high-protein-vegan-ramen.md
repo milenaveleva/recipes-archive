@@ -191,8 +191,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1403
+    energyKcal: 337
+    energyKj: 1410
     protein_g: 22.8
     fat_g: 9.1
     satFat_g: 1.3
@@ -207,7 +207,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 71
   nutriScore:
     grade: A
     points: 0
@@ -222,13 +222,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.8
-    nr: 77.7
+    nrf: 68.4
+    nr: 77.3
     lim: 8.9
     penalties:
       satFat: 2
       freeSugar: 1.2
-      sodium: 5.7
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "whole-wheat ramen noodles"
@@ -259,8 +259,8 @@ nutrition:
     vitA: 21
     calcium: 11
   processing:
-    minimallyProcessedPct: 73.3
-    ultraProcessedPct: 2.5
+    minimallyProcessedPct: 73.1
+    ultraProcessedPct: 2.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -77,23 +77,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 102
-    energyKj: 427
+    energyKcal: 103
+    energyKj: 430
     protein_g: 2.7
     fat_g: 4.4
     satFat_g: 2.6
-    carbs_g: 13.8
+    carbs_g: 13.5
     fiber_g: 2.1
     sugar_g: 7.5
     sodium_mg: 33
-    availableCarb_g: 11.7
+    availableCarb_g: 11.4
   glycemic:
     gi: 50
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: C
     points: 4
@@ -107,17 +107,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.1
-    nr: 53.8
-    lim: 22.7
+    nrf: 30.9
+    nr: 53.5
+    lim: 22.6
     penalties:
-      satFat: 12.6
+      satFat: 12.5
       freeSugar: 8.7
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-milk ricotta"
-        pct: 40
+        pct: 39
       - name: "orange marmalade"
         pct: 20
       - name: "dark chocolate (about 60 % cacao)"
@@ -130,8 +130,8 @@ nutrition:
     manganese: 12
     vitB12: 10
   processing:
-    minimallyProcessedPct: 20.7
-    ultraProcessedPct: 79.3
+    minimallyProcessedPct: 21.1
+    ultraProcessedPct: 78.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

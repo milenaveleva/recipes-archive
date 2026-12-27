@@ -90,15 +90,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 250
-    energyKj: 1044
+    energyKj: 1047
     protein_g: 2.4
     fat_g: 4.6
     satFat_g: 3.9
-    carbs_g: 53.1
+    carbs_g: 52.9
     fiber_g: 7
     sugar_g: 42.6
     sodium_mg: 9
-    availableCarb_g: 46.1
+    availableCarb_g: 45.9
   glycemic:
     gi: 54
     gl: 25
@@ -119,8 +119,8 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.8
-    nr: 30.7
+    nrf: 13.7
+    nr: 30.6
     lim: 16.9
     penalties:
       satFat: 7.7
@@ -129,9 +129,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "Medjool dates"
-        pct: 43
+        pct: 42
       - name: "raisins"
-        pct: 29
+        pct: 28
       - name: "shredded coconut"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)

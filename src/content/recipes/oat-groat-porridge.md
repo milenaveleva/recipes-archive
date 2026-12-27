@@ -92,16 +92,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 307
-    energyKj: 1283
+    energyKcal: 306
+    energyKj: 1282
     protein_g: 10.3
     fat_g: 8.9
     satFat_g: 1.5
-    carbs_g: 50
+    carbs_g: 49.8
     fiber_g: 7.4
     sugar_g: 9.8
     sodium_mg: 33
-    availableCarb_g: 42.6
+    availableCarb_g: 42.4
   glycemic:
     gi: 53
     gl: 22
@@ -123,7 +123,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 28.7
-    nr: 31.5
+    nr: 31.6
     lim: 2.8
     penalties:
       satFat: 2.4
@@ -132,7 +132,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "oat groats"
-        pct: 51
+        pct: 52
       - name: "tahini"
         pct: 22
       - name: "bananas"

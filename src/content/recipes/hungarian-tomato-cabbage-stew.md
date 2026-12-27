@@ -110,18 +110,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 985
+    energyKcal: 239
+    energyKj: 1000
     protein_g: 6.7
     fat_g: 7.6
     satFat_g: 0.9
-    carbs_g: 39.9
+    carbs_g: 39.6
     fiber_g: 9.9
     sugar_g: 17.7
     sodium_mg: 257
-    availableCarb_g: 30
+    availableCarb_g: 29.7
   glycemic:
-    gi: 44
+    gi: 45
     gl: 13
     giBand: low
     glBand: medium
@@ -141,21 +141,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 95.6
-    nr: 106.8
-    lim: 11.2
+    nrf: 94.2
+    nr: 105.2
+    lim: 11
     penalties:
       satFat: 1.9
-      freeSugar: 4.6
+      freeSugar: 4.5
       sodium: 4.7
     coverage: 1
     energySources:
-      - name: "white cabbage"
-        pct: 26
       - name: "sunflower oil"
         pct: 26
+      - name: "white cabbage"
+        pct: 25
       - name: "tomato purée"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -177,7 +177,7 @@ nutrition:
     calcium: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 76.3
+    minimallyProcessedPct: 75.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

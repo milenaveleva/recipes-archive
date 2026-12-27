@@ -137,16 +137,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1025
+    energyKcal: 247
+    energyKj: 1032
     protein_g: 6.3
-    fat_g: 18.7
+    fat_g: 18.8
     satFat_g: 2.5
-    carbs_g: 14.1
+    carbs_g: 13.9
     fiber_g: 2.3
     sugar_g: 6
     sodium_mg: 875
-    availableCarb_g: 11.8
+    availableCarb_g: 11.6
   glycemic:
     gi: 27
     gl: 2
@@ -169,18 +169,18 @@ nutrition:
     score: 5
     band: moderate
     nrf: 24.4
-    nr: 45.4
-    lim: 21
+    nr: 45.3
+    lim: 20.9
     penalties:
       satFat: 5
       freeSugar: 0.4
-      sodium: 15.5
+      sodium: 15.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 43
       - name: "plant-based cooking cream"
-        pct: 23
+        pct: 24
       - name: "chestnut mushrooms"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -203,8 +203,8 @@ nutrition:
     folate: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 65.7
-    ultraProcessedPct: 28
+    minimallyProcessedPct: 65.2
+    ultraProcessedPct: 28.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,21 +215,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.064
+    load: 15.074
     estimatedShare: 0.108
     ratios:
-      oligos: 15.064
+      oligos: 15.074
       fructose: 0.508
       polyols: 11.207
       lactose: 0
     perServing:
       fructan_g: 2.814
-      gos_g: 0.27
+      gos_g: 0.273
       excessFructose_g: 0.076
       lactose_g: 0
       sorbitol_g: 0.115
       mannitol_g: 2.242
-      total_g: 5.516
+      total_g: 5.519
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

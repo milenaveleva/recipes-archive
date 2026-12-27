@@ -88,16 +88,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 339
-    energyKj: 1420
+    energyKcal: 345
+    energyKj: 1444
     protein_g: 4.9
     fat_g: 19.5
     satFat_g: 2
-    carbs_g: 40.8
+    carbs_g: 40.6
     fiber_g: 9.6
     sugar_g: 28.9
     sodium_mg: 19
-    availableCarb_g: 31.2
+    availableCarb_g: 31
   glycemic:
     gi: 50
     gl: 15
@@ -118,12 +118,12 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.9
-    nr: 43.6
-    lim: 12.7
+    nrf: 30.4
+    nr: 42.9
+    lim: 12.5
     penalties:
       satFat: 2.9
-      freeSugar: 9.6
+      freeSugar: 9.4
       sodium: 0.2
     coverage: 1
     energySources:
@@ -132,7 +132,7 @@ nutrition:
       - name: "plant-based whipping cream"
         pct: 28
       - name: "quince"
-        pct: 25
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -146,8 +146,8 @@ nutrition:
     vitB6: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 71.7
-    ultraProcessedPct: 28.3
+    minimallyProcessedPct: 72.2
+    ultraProcessedPct: 27.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

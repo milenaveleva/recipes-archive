@@ -147,16 +147,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 290
-    energyKj: 1215
+    energyKcal: 294
+    energyKj: 1231
     protein_g: 7.2
     fat_g: 9.9
     satFat_g: 1.5
-    carbs_g: 46.8
+    carbs_g: 46.6
     fiber_g: 6.7
     sugar_g: 9.7
     sodium_mg: 982
-    availableCarb_g: 39.2
+    availableCarb_g: 39
   glycemic:
     gi: 47
     gl: 18
@@ -178,21 +178,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.4
-    nr: 79.8
-    lim: 18.4
+    nrf: 60.6
+    nr: 78.7
+    lim: 18.1
     penalties:
       satFat: 2.6
-      freeSugar: 1.1
-      sodium: 14.7
+      freeSugar: 1
+      sodium: 14.5
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 23
       - name: "tomato passata"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -215,7 +215,7 @@ nutrition:
     folate: 11
     selenium: 11
   processing:
-    minimallyProcessedPct: 72.9
+    minimallyProcessedPct: 71.8
     ultraProcessedPct: 7.9
     band: minimally-processed
     containsUltraProcessed: true

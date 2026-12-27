@@ -164,7 +164,7 @@ nutrition:
     fiber_g: 12.9
     sugar_g: 9.6
     sodium_mg: 668
-    availableCarb_g: 44.6
+    availableCarb_g: 44.5
   glycemic:
     gi: 68
     gl: 30

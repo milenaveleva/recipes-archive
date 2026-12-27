@@ -146,22 +146,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 421
-    energyKj: 1762
-    protein_g: 11.1
-    fat_g: 27.8
+    energyKj: 1761
+    protein_g: 11.2
+    fat_g: 27.9
     satFat_g: 9.5
-    carbs_g: 33
+    carbs_g: 32
     fiber_g: 3.7
     sugar_g: 22.5
     sodium_mg: 107
-    availableCarb_g: 29.3
+    availableCarb_g: 28.2
   glycemic:
     gi: 54
     gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
     grade: C
     points: 7
@@ -175,33 +175,33 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.2
-    nr: 34
+    nrf: 14.3
+    nr: 34.1
     lim: 19.8
     penalties:
       satFat: 11.3
-      freeSugar: 7.3
+      freeSugar: 7.4
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "cocoa oat biscuits"
         pct: 25
       - name: "plain cream cheese"
-        pct: 17
+        pct: 16
       - name: "quark"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 38
-    vitE: 25
+    vitE: 26
     vitK: 19
     niacin: 13
     magnesium: 13
     copper: 12
   processing:
-    minimallyProcessedPct: 46
-    ultraProcessedPct: 28.6
+    minimallyProcessedPct: 45.8
+    ultraProcessedPct: 28.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,18 +215,18 @@ nutrition:
     load: 5.539
     estimatedShare: 0
     ratios:
-      oligos: 0.826
+      oligos: 0.835
       fructose: 5.539
       polyols: 0
       lactose: 1.963
     perServing:
       fructan_g: 0.042
-      gos_g: 0.204
+      gos_g: 0.207
       excessFructose_g: 0.831
       lactose_g: 1.963
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.04
+      total_g: 3.043
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

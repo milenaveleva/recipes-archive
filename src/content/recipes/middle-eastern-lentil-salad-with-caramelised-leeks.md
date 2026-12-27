@@ -143,15 +143,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 671
-    energyKj: 2809
+    energyKj: 2807
     protein_g: 27.5
     fat_g: 37.2
     satFat_g: 9.1
-    carbs_g: 62.8
+    carbs_g: 62
     fiber_g: 12.2
     sugar_g: 10.1
     sodium_mg: 726
-    availableCarb_g: 50.6
+    availableCarb_g: 49.8
   glycemic:
     gi: 24
     gl: 10
@@ -173,9 +173,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.8
+    nrf: 28.9
     nr: 40.4
-    lim: 11.5
+    lim: 11.6
     penalties:
       satFat: 6.8
       freeSugar: 0.1
@@ -183,7 +183,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 30
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 18
       - name: "feta cheese"

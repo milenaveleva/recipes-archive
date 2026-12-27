@@ -161,16 +161,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2393
+    energyKcal: 573
+    energyKj: 2397
     protein_g: 25.1
     fat_g: 33.5
     satFat_g: 8.6
-    carbs_g: 52
+    carbs_g: 51.1
     fiber_g: 19.2
     sugar_g: 14.5
     sodium_mg: 797
-    availableCarb_g: 32.8
+    availableCarb_g: 31.9
   glycemic:
     gi: 34
     gl: 11
@@ -192,13 +192,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.1
-    nr: 53.7
+    nrf: 40
+    nr: 53.6
     lim: 13.6
     penalties:
       satFat: 7.5
       freeSugar: 0.1
-      sodium: 6.1
+      sodium: 6
     coverage: 1
     energySources:
       - name: "beluga lentils"

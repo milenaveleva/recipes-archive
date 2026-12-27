@@ -128,7 +128,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.8
+    nrf: 36.7
     nr: 46.5
     lim: 9.7
     penalties:

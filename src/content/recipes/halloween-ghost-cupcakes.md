@@ -140,8 +140,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 192
-    energyKj: 805
+    energyKcal: 193
+    energyKj: 806
     protein_g: 6.3
     fat_g: 7.8
     satFat_g: 2.7
@@ -149,7 +149,7 @@ nutrition:
     fiber_g: 2.1
     sugar_g: 10.8
     sodium_mg: 210
-    availableCarb_g: 22.5
+    availableCarb_g: 22.4
   glycemic:
     gi: 57
     gl: 13
@@ -176,7 +176,7 @@ nutrition:
     penalties:
       satFat: 7.1
       freeSugar: 9.3
-      sodium: 4.8
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -190,8 +190,8 @@ nutrition:
   micronutrients:
     vitA: 11
   processing:
-    minimallyProcessedPct: 90
-    ultraProcessedPct: 10
+    minimallyProcessedPct: 89.9
+    ultraProcessedPct: 10.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -205,13 +205,13 @@ nutrition:
     load: 3.654
     estimatedShare: 0.018
     ratios:
-      oligos: 1.022
+      oligos: 1.023
       fructose: 3.604
       polyols: 0.475
       lactose: 0.985
     perServing:
       fructan_g: 0.189
-      gos_g: 0.106
+      gos_g: 0.107
       excessFructose_g: 0.541
       lactose_g: 0.985
       sorbitol_g: 0.01

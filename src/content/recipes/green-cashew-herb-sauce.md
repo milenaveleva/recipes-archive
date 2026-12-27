@@ -88,15 +88,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 176
-    energyKj: 737
+    energyKj: 738
     protein_g: 5.9
     fat_g: 12.5
     satFat_g: 2.2
-    carbs_g: 10.9
+    carbs_g: 10.7
     fiber_g: 1.6
     sugar_g: 2.1
-    sodium_mg: 95
-    availableCarb_g: 9.4
+    sodium_mg: 96
+    availableCarb_g: 9.1
   glycemic:
     gi: 35
     gl: 3
@@ -124,7 +124,7 @@ nutrition:
     penalties:
       satFat: 6.3
       freeSugar: 0.2
-      sodium: 2.3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "cashews"

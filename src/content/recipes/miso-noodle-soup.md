@@ -126,17 +126,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 214
-    energyKj: 895
+    energyKj: 896
     protein_g: 15.9
     fat_g: 10
     satFat_g: 1.4
-    carbs_g: 19
+    carbs_g: 19.1
     fiber_g: 7.9
     sugar_g: 7.4
-    sodium_mg: 628
+    sodium_mg: 632
     availableCarb_g: 11.1
   glycemic:
-    gi: 56
+    gi: 57
     gl: 6
     giBand: medium
     glBand: low
@@ -155,9 +155,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.2
-    nr: 83.8
-    lim: 18.6
+    nrf: 65
+    nr: 83.7
+    lim: 18.7
     penalties:
       satFat: 3.3
       freeSugar: 2.5
@@ -165,9 +165,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 48
+        pct: 47
       - name: "white miso"
-        pct: 16
+        pct: 17
       - name: "sesame seeds"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -178,7 +178,7 @@ nutrition:
     calcium: 42
     niacin: 33
     vitK: 30
-    selenium: 29
+    selenium: 30
     iron: 21
     magnesium: 20
     vitC: 19

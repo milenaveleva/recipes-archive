@@ -94,16 +94,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 310
+    energyKcal: 75
+    energyKj: 313
     protein_g: 0.9
     fat_g: 5.4
     satFat_g: 0.8
-    carbs_g: 6.5
+    carbs_g: 6.4
     fiber_g: 2
     sugar_g: 3.9
-    sodium_mg: 66
-    availableCarb_g: 4.4
+    sodium_mg: 68
+    availableCarb_g: 4.3
   glycemic:
     gi: 42
     gl: 2
@@ -125,17 +125,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 86.9
-    nr: 97.9
+    nrf: 86.1
+    nr: 97.1
     lim: 11
     penalties:
-      satFat: 5.1
+      satFat: 5
       freeSugar: 2
-      sodium: 3.9
+      sodium: 4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 61
+        pct: 60
       - name: "carrots"
         pct: 12
       - name: "apple (Pink Lady)"
@@ -149,7 +149,7 @@ nutrition:
     manganese: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 96.1
+    minimallyProcessedPct: 95.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

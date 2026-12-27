@@ -131,8 +131,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 580
-    energyKj: 2426
+    energyKcal: 581
+    energyKj: 2430
     protein_g: 22.2
     fat_g: 22.9
     satFat_g: 9.9
@@ -140,7 +140,7 @@ nutrition:
     fiber_g: 9.2
     sugar_g: 7
     sodium_mg: 374
-    availableCarb_g: 66.7
+    availableCarb_g: 66.6
   glycemic:
     gi: 65
     gl: 42
@@ -162,9 +162,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.5
+    nrf: 31.4
     nr: 42.9
-    lim: 11.5
+    lim: 11.4
     penalties:
       satFat: 8.6
       freeSugar: 0.1
@@ -172,7 +172,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 47
+        pct: 46
       - name: "trappista cheese"
         pct: 25
       - name: "extra virgin olive oil"
@@ -202,8 +202,8 @@ nutrition:
     choline: 14
     vitA: 13
   processing:
-    minimallyProcessedPct: 67.2
-    ultraProcessedPct: 32.8
+    minimallyProcessedPct: 67.1
+    ultraProcessedPct: 32.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -161,16 +161,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2468
+    energyKcal: 593
+    energyKj: 2482
     protein_g: 25
     fat_g: 13.7
     satFat_g: 2.2
-    carbs_g: 101.8
+    carbs_g: 101.6
     fiber_g: 20.7
     sugar_g: 19.4
     sodium_mg: 210
-    availableCarb_g: 81.1
+    availableCarb_g: 80.9
   glycemic:
     gi: 68
     gl: 52
@@ -192,8 +192,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.9
-    nr: 66.3
+    nrf: 62.5
+    nr: 65.9
     lim: 3.4
     penalties:
       satFat: 1.8
@@ -204,7 +204,7 @@ nutrition:
       - name: "whole-wheat flour"
         pct: 57
       - name: "beetroot"
-        pct: 12
+        pct: 13
       - name: "sunflower oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)

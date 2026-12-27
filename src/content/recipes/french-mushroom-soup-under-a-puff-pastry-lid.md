@@ -149,16 +149,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1585
-    protein_g: 8
-    fat_g: 26.9
+    energyKcal: 380
+    energyKj: 1589
+    protein_g: 8.1
+    fat_g: 27
     satFat_g: 5.3
-    carbs_g: 27.5
+    carbs_g: 27.3
     fiber_g: 2.9
     sugar_g: 5.2
     sodium_mg: 595
-    availableCarb_g: 24.6
+    availableCarb_g: 24.4
   glycemic:
     gi: 44
     gl: 10
@@ -230,21 +230,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.047
-    estimatedShare: 0.12
+    load: 10.058
+    estimatedShare: 0.119
     ratios:
-      oligos: 10.047
+      oligos: 10.058
       fructose: 0.298
       polyols: 7.196
       lactose: 0.165
     perServing:
       fructan_g: 1.817
-      gos_g: 0.34
+      gos_g: 0.343
       excessFructose_g: 0.045
       lactose_g: 0.165
       sorbitol_g: 0.087
       mannitol_g: 1.439
-      total_g: 3.893
+      total_g: 3.896
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

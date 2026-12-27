@@ -111,19 +111,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 782
-    energyKj: 3271
+    energyKcal: 786
+    energyKj: 3289
     protein_g: 24.5
     fat_g: 37.4
     satFat_g: 7.1
-    carbs_g: 100.8
+    carbs_g: 99.4
     fiber_g: 28.4
     sugar_g: 37.8
     sodium_mg: 198
-    availableCarb_g: 72.4
+    availableCarb_g: 71
   glycemic:
     gi: 52
-    gl: 35
+    gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -142,8 +142,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 72.1
-    nr: 77.7
+    nrf: 71.7
+    nr: 77.3
     lim: 5.6
     penalties:
       satFat: 4.5
@@ -156,7 +156,7 @@ nutrition:
       - name: "yellow wax beans"
         pct: 23
       - name: "plain yogurt"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

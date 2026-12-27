@@ -161,23 +161,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 471
-    energyKj: 1972
+    energyKcal: 473
+    energyKj: 1980
     protein_g: 29.1
     fat_g: 28.2
     satFat_g: 2.9
-    carbs_g: 30.1
+    carbs_g: 30
     fiber_g: 9.7
     sugar_g: 16
     sodium_mg: 197
-    availableCarb_g: 20.4
+    availableCarb_g: 20.3
   glycemic:
     gi: 34
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 57
   nutriScore:
     grade: A
     points: -2
@@ -185,16 +185,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.038
   balance:
     score: 8
     band: high
-    nrf: 75.6
-    nr: 80.6
-    lim: 5
+    nrf: 75.3
+    nr: 80.2
+    lim: 4.9
     penalties:
       satFat: 3
       freeSugar: 0.1
@@ -206,7 +206,7 @@ nutrition:
       - name: "firm tofu"
         pct: 37
       - name: "Medjool dates"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -230,7 +230,7 @@ nutrition:
     potassium: 23
     pantothenicAcid: 14
   processing:
-    minimallyProcessedPct: 62.3
+    minimallyProcessedPct: 62.5
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true

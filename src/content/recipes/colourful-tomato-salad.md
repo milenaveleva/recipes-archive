@@ -68,19 +68,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1079
+    energyKcal: 262
+    energyKj: 1098
     protein_g: 2.5
     fat_g: 18.9
     satFat_g: 2.7
-    carbs_g: 21.1
+    carbs_g: 21
     fiber_g: 3.4
     sugar_g: 17.3
     sodium_mg: 16
-    availableCarb_g: 17.8
+    availableCarb_g: 17.6
   glycemic:
     gi: 48
-    gl: 9
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -98,17 +98,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
-    nr: 53.8
-    lim: 13.4
+    nrf: 39.7
+    nr: 52.9
+    lim: 13.1
     penalties:
-      satFat: 5.2
-      freeSugar: 8
+      satFat: 5.1
+      freeSugar: 7.8
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 64
+        pct: 63
       - name: "mixed tomatoes"
         pct: 18
       - name: "honey"

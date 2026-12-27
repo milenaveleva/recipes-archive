@@ -145,16 +145,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 430
-    energyKj: 1800
+    energyKcal: 431
+    energyKj: 1804
     protein_g: 15.7
     fat_g: 16.6
     satFat_g: 2.4
-    carbs_g: 59.8
+    carbs_g: 59.4
     fiber_g: 10.7
     sugar_g: 11
     sodium_mg: 157
-    availableCarb_g: 49.1
+    availableCarb_g: 48.7
   glycemic:
     gi: 63
     gl: 29
@@ -176,8 +176,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 71.1
-    nr: 75.5
+    nrf: 71
+    nr: 75.4
     lim: 4.4
     penalties:
       satFat: 2.8
@@ -186,7 +186,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 41
+        pct: 40
       - name: "sunflower oil"
         pct: 21
       - name: "eggs"
@@ -214,8 +214,8 @@ nutrition:
     choline: 17
     folate: 16
   processing:
-    minimallyProcessedPct: 86
-    ultraProcessedPct: 6.1
+    minimallyProcessedPct: 85.8
+    ultraProcessedPct: 6.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

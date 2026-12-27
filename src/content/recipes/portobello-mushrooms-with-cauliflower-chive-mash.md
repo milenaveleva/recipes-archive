@@ -78,12 +78,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 100
-    energyKj: 416
+    energyKcal: 101
+    energyKj: 423
     protein_g: 8.5
     fat_g: 1.3
     satFat_g: 0.1
-    carbs_g: 18.1
+    carbs_g: 18
     fiber_g: 6.9
     sugar_g: 9.1
     sodium_mg: 43
@@ -109,9 +109,9 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 192.3
-    nr: 194.9
-    lim: 2.6
+    nrf: 189.2
+    nr: 191.8
+    lim: 2.5
     penalties:
       satFat: 0.7
       freeSugar: 0
@@ -119,7 +119,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "portobello mushrooms"
-        pct: 49
+        pct: 48
       - name: "cauliflower"
         pct: 45
     version: NRF9.3 (vitamin E, free sugars)
@@ -142,7 +142,7 @@ nutrition:
     zinc: 15
     magnesium: 12
   processing:
-    minimallyProcessedPct: 97.5
+    minimallyProcessedPct: 97.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

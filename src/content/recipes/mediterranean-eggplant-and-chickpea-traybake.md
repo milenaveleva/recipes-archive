@@ -117,16 +117,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1246
+    energyKcal: 300
+    energyKj: 1254
     protein_g: 8.9
     fat_g: 15.5
     satFat_g: 2.1
-    carbs_g: 35.8
+    carbs_g: 35.5
     fiber_g: 10.2
     sugar_g: 14.5
     sodium_mg: 199
-    availableCarb_g: 25.5
+    availableCarb_g: 25.1
   glycemic:
     gi: 35
     gl: 8
@@ -148,8 +148,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.8
-    nr: 65.3
+    nrf: 58.5
+    nr: 64.9
     lim: 6.5
     penalties:
       satFat: 3.6
@@ -162,7 +162,7 @@ nutrition:
       - name: "chickpeas"
         pct: 27
       - name: "chopped tomatoes"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -183,7 +183,7 @@ nutrition:
     phosphorus: 12
     zinc: 12
   processing:
-    minimallyProcessedPct: 88.4
+    minimallyProcessedPct: 88.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

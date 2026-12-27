@@ -110,11 +110,11 @@ nutrition:
     protein_g: 4.6
     fat_g: 10.7
     satFat_g: 1.7
-    carbs_g: 39.2
+    carbs_g: 39.1
     fiber_g: 3
     sugar_g: 18.6
     sodium_mg: 71
-    availableCarb_g: 36.2
+    availableCarb_g: 36.1
   glycemic:
     gi: 59
     gl: 21
@@ -145,7 +145,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 34
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 31
       - name: "honey"
@@ -176,7 +176,7 @@ nutrition:
     load: 4.325
     estimatedShare: 0
     ratios:
-      oligos: 1.244
+      oligos: 1.243
       fructose: 4.325
       polyols: 0
       lactose: 0

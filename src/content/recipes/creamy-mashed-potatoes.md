@@ -45,19 +45,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 450
-    energyKj: 1882
+    energyKcal: 451
+    energyKj: 1887
     protein_g: 7.3
-    fat_g: 29.6
+    fat_g: 29.7
     satFat_g: 3.9
-    carbs_g: 41
+    carbs_g: 39.8
     fiber_g: 4.9
-    sugar_g: 3
+    sugar_g: 3.1
     sodium_mg: 33
-    availableCarb_g: 36.2
+    availableCarb_g: 34.9
   glycemic:
     gi: 76
-    gl: 27
+    gl: 26
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -76,7 +76,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 36.9
-    nr: 41.5
+    nr: 41.6
     lim: 4.6
     penalties:
       satFat: 4.3
@@ -85,7 +85,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "floury potatoes"
-        pct: 38
+        pct: 37
       - name: "extra virgin olive oil"
         pct: 37
       - name: "plant-based cooking cream"
@@ -93,7 +93,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 54
+    vitE: 55
     vitB6: 44
     vitC: 41
     copper: 38
@@ -108,8 +108,8 @@ nutrition:
     iron: 13
     folate: 10
   processing:
-    minimallyProcessedPct: 74.4
-    ultraProcessedPct: 25.6
+    minimallyProcessedPct: 74.1
+    ultraProcessedPct: 25.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -119,21 +119,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.415
+    load: 1.435
     estimatedShare: 0
     ratios:
-      oligos: 1.415
+      oligos: 1.435
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.023
-      gos_g: 0.401
+      fructan_g: 0.024
+      gos_g: 0.407
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.424
+      total_g: 0.431
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

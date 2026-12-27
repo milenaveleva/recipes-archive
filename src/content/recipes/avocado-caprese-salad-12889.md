@@ -78,12 +78,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 390
-    energyKj: 1630
+    energyKcal: 392
+    energyKj: 1638
     protein_g: 14.9
     fat_g: 31.1
     satFat_g: 11.7
-    carbs_g: 16.2
+    carbs_g: 16.1
     fiber_g: 7.2
     sugar_g: 6.8
     sodium_mg: 257
@@ -108,9 +108,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.6
-    nr: 55.5
-    lim: 17.9
+    nrf: 37.4
+    nr: 55.2
+    lim: 17.8
     penalties:
       satFat: 15
       freeSugar: 0
@@ -120,7 +120,7 @@ nutrition:
       - name: "mozzarella"
         pct: 41
       - name: "ripe avocados"
-        pct: 32
+        pct: 31
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -145,7 +145,7 @@ nutrition:
     thiamin: 12
     magnesium: 12
   processing:
-    minimallyProcessedPct: 58.7
+    minimallyProcessedPct: 59
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

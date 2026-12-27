@@ -174,16 +174,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 188
-    energyKj: 788
+    energyKcal: 191
+    energyKj: 801
     protein_g: 8.2
     fat_g: 13.8
     satFat_g: 1.6
-    carbs_g: 9.4
+    carbs_g: 8.7
     fiber_g: 2.7
     sugar_g: 3.2
-    sodium_mg: 110
-    availableCarb_g: 6.6
+    sodium_mg: 111
+    availableCarb_g: 6
   glycemic:
     gi: 53
     gl: 3
@@ -205,19 +205,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.7
-    nr: 58.4
-    lim: 8.6
+    nrf: 48.9
+    nr: 57.4
+    lim: 8.5
     penalties:
       satFat: 4.1
-      freeSugar: 2
+      freeSugar: 1.9
       sodium: 2.5
     coverage: 1
     energySources:
       - name: "hemp hearts"
-        pct: 47
+        pct: 46
       - name: "pistachios"
-        pct: 24
+        pct: 23
       - name: "olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -233,10 +233,10 @@ nutrition:
     zinc: 18
     vitC: 17
     vitB6: 17
-    iron: 14
+    iron: 15
     folate: 13
   processing:
-    minimallyProcessedPct: 95.3
+    minimallyProcessedPct: 95.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -115,8 +115,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 290
-    energyKj: 1212
+    energyKcal: 293
+    energyKj: 1224
     protein_g: 15.2
     fat_g: 9.8
     satFat_g: 5.5
@@ -145,13 +145,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48.3
-    nr: 70.7
-    lim: 22.4
+    nrf: 47.8
+    nr: 70
+    lim: 22.2
     penalties:
-      satFat: 9.4
-      freeSugar: 12.1
-      sodium: 0.9
+      satFat: 9.3
+      freeSugar: 12
+      sodium: 0.8
     coverage: 0.99
     energySources:
       - name: "quark"
@@ -159,7 +159,7 @@ nutrition:
       - name: "honey"
         pct: 24
       - name: "strawberries"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -126,23 +126,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 33
-    energyKj: 140
+    energyKcal: 34
+    energyKj: 143
     protein_g: 1.9
     fat_g: 1.2
     satFat_g: 0.5
-    carbs_g: 3.9
+    carbs_g: 3.8
     fiber_g: 0.4
     sugar_g: 2.3
     sodium_mg: 115
-    availableCarb_g: 3.4
+    availableCarb_g: 3.3
   glycemic:
     gi: 32
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 44
+    measuredGiPct: 46
   nutriScore:
     grade: A
     points: 0
@@ -156,13 +156,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48.3
-    nr: 73.8
-    lim: 25.5
+    nrf: 47.2
+    nr: 72.1
+    lim: 24.9
     penalties:
-      satFat: 7.9
-      freeSugar: 2.6
-      sodium: 15
+      satFat: 7.8
+      freeSugar: 2.5
+      sodium: 14.6
     coverage: 1
     energySources:
       - name: "lactose-free plain yogurt"
@@ -170,12 +170,12 @@ nutrition:
       - name: "plant-based sour cream"
         pct: 25
       - name: "Persian cucumbers (3 small)"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 74.9
-    ultraProcessedPct: 25.1
+    minimallyProcessedPct: 74.6
+    ultraProcessedPct: 25.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

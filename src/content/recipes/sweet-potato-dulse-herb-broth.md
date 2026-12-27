@@ -124,16 +124,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 421
-    energyKj: 1761
+    energyKcal: 420
+    energyKj: 1758
     protein_g: 11.8
     fat_g: 1.4
     satFat_g: 0.3
-    carbs_g: 100
+    carbs_g: 99.5
     fiber_g: 19.1
     sugar_g: 23.6
     sodium_mg: 732
-    availableCarb_g: 80.1
+    availableCarb_g: 79.6
   glycemic:
     gi: 42
     gl: 30
@@ -155,8 +155,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 132.5
-    nr: 140.5
+    nrf: 132.7
+    nr: 140.7
     lim: 8
     penalties:
       satFat: 0.4
@@ -167,7 +167,7 @@ nutrition:
       - name: "sweet potatoes"
         pct: 53
       - name: "onions"
-        pct: 21
+        pct: 20
       - name: "garlic"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)

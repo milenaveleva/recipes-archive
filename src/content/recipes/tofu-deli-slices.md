@@ -137,13 +137,13 @@ nutrition:
     protein_g: 20.8
     fat_g: 12.3
     satFat_g: 1.8
-    carbs_g: 6.1
+    carbs_g: 5.9
     fiber_g: 3.4
     sugar_g: 1.7
-    sodium_mg: 63
-    availableCarb_g: 2.6
+    sodium_mg: 61
+    availableCarb_g: 2.5
   glycemic:
-    gi: 34
+    gi: 33
     gl: 1
     giBand: low
     glBand: low
@@ -165,7 +165,7 @@ nutrition:
     band: moderate
     nrf: 71
     nr: 76.6
-    lim: 5.7
+    lim: 5.6
     penalties:
       satFat: 4.3
       freeSugar: 0.1
@@ -181,8 +181,8 @@ nutrition:
   micronutrients:
     manganese: 61
     calcium: 60
-    copper: 51
-    selenium: 37
+    copper: 50
+    selenium: 36
     thiamin: 35
     niacin: 27
     phosphorus: 20
@@ -192,7 +192,7 @@ nutrition:
     folate: 12
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 15.8
+    minimallyProcessedPct: 15.9
     ultraProcessedPct: 0.1
     band: moderately-processed
     containsUltraProcessed: true

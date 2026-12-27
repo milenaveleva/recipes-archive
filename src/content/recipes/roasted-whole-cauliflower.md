@@ -99,16 +99,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 59
-    energyKj: 245
+    energyKcal: 60
+    energyKj: 250
     protein_g: 3.6
     fat_g: 0.7
     satFat_g: 0.1
-    carbs_g: 12.5
+    carbs_g: 12.3
     fiber_g: 4.3
     sugar_g: 6.2
     sodium_mg: 21
-    availableCarb_g: 6.1
+    availableCarb_g: 5.9
   glycemic:
     gi: 25
     gl: 2
@@ -130,19 +130,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 191.7
-    nr: 204.6
-    lim: 12.9
+    nrf: 189.9
+    nr: 202.6
+    lim: 12.7
     penalties:
       satFat: 1
-      freeSugar: 10.3
+      freeSugar: 10.1
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "head cauliflower"
-        pct: 58
+        pct: 59
       - name: "raw honey"
-        pct: 20
+        pct: 19
       - name: "paprika"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)

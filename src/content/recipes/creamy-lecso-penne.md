@@ -101,16 +101,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 455
-    energyKj: 1903
+    energyKcal: 456
+    energyKj: 1910
     protein_g: 14.1
-    fat_g: 16.8
+    fat_g: 16.9
     satFat_g: 2.2
-    carbs_g: 66.5
+    carbs_g: 66.4
     fiber_g: 9.5
     sugar_g: 7.5
     sodium_mg: 20
-    availableCarb_g: 57
+    availableCarb_g: 56.9
   glycemic:
     gi: 48
     gl: 26
@@ -132,8 +132,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.2
-    nr: 47.8
+    nrf: 45.1
+    nr: 47.7
     lim: 2.6
     penalties:
       satFat: 2.4
@@ -142,7 +142,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 61
+        pct: 60
       - name: "plant-based cooking cream"
         pct: 17
       - name: "extra virgin olive oil"
@@ -160,7 +160,7 @@ nutrition:
     magnesium: 28
     zinc: 26
     thiamin: 25
-    phosphorus: 24
+    phosphorus: 25
     folate: 19
     pantothenicAcid: 18
     iron: 17
@@ -168,8 +168,8 @@ nutrition:
     riboflavin: 15
     potassium: 10
   processing:
-    minimallyProcessedPct: 83.1
-    ultraProcessedPct: 16.9
+    minimallyProcessedPct: 82.9
+    ultraProcessedPct: 17.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -179,21 +179,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.52
-    estimatedShare: 0.085
+    load: 7.534
+    estimatedShare: 0.084
     ratios:
-      oligos: 7.52
+      oligos: 7.534
       fructose: 1.742
       polyols: 0.105
       lactose: 0
     perServing:
       fructan_g: 1.301
-      gos_g: 0.353
+      gos_g: 0.357
       excessFructose_g: 0.261
       lactose_g: 0
       sorbitol_g: 0.021
       mannitol_g: 0
-      total_g: 1.936
+      total_g: 1.94
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -216,23 +216,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 409
-    energyKj: 1712
+    energyKcal: 422
+    energyKj: 1764
     protein_g: 6.5
-    fat_g: 4
+    fat_g: 4.1
     satFat_g: 0.5
-    carbs_g: 90.9
-    fiber_g: 8.2
+    carbs_g: 93.2
+    fiber_g: 8.4
     sugar_g: 5.3
     sodium_mg: 85
-    availableCarb_g: 82.4
+    availableCarb_g: 84.5
   glycemic:
     gi: 77
-    gl: 62
+    gl: 63
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: 0
@@ -247,19 +247,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48.1
-    nr: 49.6
+    nrf: 47.1
+    nr: 48.5
     lim: 1.5
     penalties:
-      satFat: 0.6
+      satFat: 0.5
       freeSugar: 0
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "cassava flour"
-        pct: 38
+        pct: 40
       - name: "potatoes"
-        pct: 27
+        pct: 26
       - name: "potato starch"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -269,7 +269,7 @@ nutrition:
     vitC: 70
     copper: 53
     thiamin: 44
-    manganese: 43
+    manganese: 44
     vitB6: 41
     niacin: 26
     potassium: 24
@@ -281,8 +281,9 @@ nutrition:
     phosphorus: 15
     zinc: 12
     vitA: 11
+    calcium: 10
   processing:
-    minimallyProcessedPct: 97.7
+    minimallyProcessedPct: 97.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -291,21 +292,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.177
-    estimatedShare: 0.028
+    load: 10.438
+    estimatedShare: 0.029
     ratios:
-      oligos: 10.177
+      oligos: 10.438
       fructose: 1.105
       polyols: 0.594
       lactose: 0
     perServing:
-      fructan_g: 1.949
-      gos_g: 0.095
+      fructan_g: 1.998
+      gos_g: 0.098
       excessFructose_g: 0.166
       lactose_g: 0
       sorbitol_g: 0.014
       mannitol_g: 0.119
-      total_g: 2.342
+      total_g: 2.394
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

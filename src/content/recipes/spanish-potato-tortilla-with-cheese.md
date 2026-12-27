@@ -72,23 +72,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 498
-    energyKj: 2082
+    energyKcal: 497
+    energyKj: 2077
     protein_g: 16.4
     fat_g: 34.8
     satFat_g: 8.3
-    carbs_g: 31.7
+    carbs_g: 30.8
     fiber_g: 4.1
     sugar_g: 3.7
     sodium_mg: 307
-    availableCarb_g: 27.7
+    availableCarb_g: 26.7
   glycemic:
     gi: 63
     gl: 16
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: C
     points: 3
@@ -103,7 +103,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 30.5
-    nr: 41.4
+    nr: 41.5
     lim: 11
     penalties:
       satFat: 8.3
@@ -114,7 +114,7 @@ nutrition:
       - name: "sunflower oil"
         pct: 42
       - name: "potatoes"
-        pct: 23
+        pct: 22
       - name: "sliced Edam cheese"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -141,8 +141,8 @@ nutrition:
     thiamin: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 82.5
-    ultraProcessedPct: 17.5
+    minimallyProcessedPct: 82.4
+    ultraProcessedPct: 17.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

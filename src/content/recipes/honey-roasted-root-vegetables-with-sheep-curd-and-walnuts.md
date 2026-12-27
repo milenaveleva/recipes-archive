@@ -122,16 +122,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 438
-    energyKj: 1834
+    energyKcal: 440
+    energyKj: 1839
     protein_g: 12.8
     fat_g: 27.7
     satFat_g: 7.8
-    carbs_g: 39
+    carbs_g: 38.7
     fiber_g: 8.7
     sugar_g: 21.2
     sodium_mg: 854
-    availableCarb_g: 29.8
+    availableCarb_g: 29.5
   glycemic:
     gi: 51
     gl: 14
@@ -153,20 +153,20 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 62.8
-    lim: 19.4
+    nrf: 43.3
+    nr: 62.6
+    lim: 19.3
     penalties:
       satFat: 8.9
       freeSugar: 2
-      sodium: 8.5
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "sheep curd cheese"
         pct: 23
-      - name: "extra virgin olive oil"
-        pct: 21
       - name: "walnuts"
+        pct: 20
+      - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -192,7 +192,7 @@ nutrition:
     vitB12: 15
     selenium: 14
   processing:
-    minimallyProcessedPct: 77.1
+    minimallyProcessedPct: 77.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

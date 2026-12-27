@@ -111,23 +111,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 169
-    energyKj: 709
-    protein_g: 13.3
+    energyKcal: 168
+    energyKj: 702
+    protein_g: 13.2
     fat_g: 4.2
     satFat_g: 0.6
-    carbs_g: 24.2
+    carbs_g: 23.8
     fiber_g: 8.9
     sugar_g: 6.2
-    sodium_mg: 1158
-    availableCarb_g: 15.2
+    sodium_mg: 1138
+    availableCarb_g: 14.8
   glycemic:
-    gi: 61
+    gi: 60
     gl: 8
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 22
+    measuredGiPct: 21
   nutriScore:
     grade: B
     points: 2
@@ -141,17 +141,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73.1
-    nr: 104.6
-    lim: 31.4
+    nrf: 74
+    nr: 105.3
+    lim: 31.2
     penalties:
       satFat: 1.7
       freeSugar: 0
-      sodium: 29.7
+      sodium: 29.5
     coverage: 1
     energySources:
       - name: "white (shiro) miso paste"
-        pct: 22
+        pct: 21
       - name: "soft tofu"
         pct: 20
       - name: "frozen shelled edamame"
@@ -173,12 +173,12 @@ nutrition:
     phosphorus: 19
     thiamin: 18
     zinc: 16
-    selenium: 16
     potassium: 15
+    selenium: 15
     calcium: 13
     choline: 11
   processing:
-    minimallyProcessedPct: 55.7
+    minimallyProcessedPct: 56.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -52,14 +52,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 198
-    energyKj: 826
+    energyKj: 827
     protein_g: 0.1
     fat_g: 21.8
     satFat_g: 3.1
     carbs_g: 0.2
     fiber_g: 0.1
     sugar_g: 0.1
-    sodium_mg: 29
+    sodium_mg: 30
     availableCarb_g: 0.2
   glycemic:
     gi: 0
@@ -88,7 +88,7 @@ nutrition:
     penalties:
       satFat: 7.8
       freeSugar: 0
-      sodium: 0.6
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -99,7 +99,7 @@ nutrition:
     vitE: 33
     vitK: 11
   processing:
-    minimallyProcessedPct: 99
+    minimallyProcessedPct: 98.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

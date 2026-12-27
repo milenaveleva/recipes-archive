@@ -117,8 +117,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 81
-    energyKj: 339
+    energyKcal: 82
+    energyKj: 341
     protein_g: 9.3
     fat_g: 0.8
     satFat_g: 0.2
@@ -148,18 +148,18 @@ nutrition:
     score: 2
     band: poor
     nrf: -3.7
-    nr: 102.4
-    lim: 106.1
+    nr: 101.8
+    lim: 105.5
     penalties:
       satFat: 1.3
       freeSugar: 2.2
-      sodium: 102.7
+      sodium: 102.1
     coverage: 1
     energySources:
       - name: "tiger prawns"
-        pct: 32
+        pct: 31
       - name: "enoki mushrooms"
-        pct: 22
+        pct: 21
       - name: "vegetable stock"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,8 +177,8 @@ nutrition:
     magnesium: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 66.8
-    ultraProcessedPct: 19.6
+    minimallyProcessedPct: 67
+    ultraProcessedPct: 19.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -211,12 +211,12 @@ nutrition:
       oligos: 1.699
       fructose: 2.677
       polyols: 6.797
-      lactose: 1.569
+      lactose: 1.568
     perServing:
       fructan_g: 0.355
       gos_g: 0.154
       excessFructose_g: 0.402
-      lactose_g: 1.569
+      lactose_g: 1.568
       sorbitol_g: 1.359
       mannitol_g: 0
       total_g: 3.839

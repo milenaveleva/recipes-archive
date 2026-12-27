@@ -158,16 +158,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1356
+    energyKcal: 325
+    energyKj: 1359
     protein_g: 22.4
     fat_g: 7.7
     satFat_g: 1.1
-    carbs_g: 47.2
+    carbs_g: 46.4
     fiber_g: 11.5
     sugar_g: 8.6
-    sodium_mg: 454
-    availableCarb_g: 35.2
+    sodium_mg: 460
+    availableCarb_g: 34.4
   glycemic:
     gi: 33
     gl: 11
@@ -189,13 +189,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.7
-    nr: 58.8
+    nrf: 50.6
+    nr: 58.7
     lim: 8.1
     penalties:
       satFat: 1.6
       freeSugar: 0.3
-      sodium: 6.1
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -227,7 +227,7 @@ nutrition:
     choline: 15
     selenium: 15
   processing:
-    minimallyProcessedPct: 78.8
+    minimallyProcessedPct: 78.6
     ultraProcessedPct: 0.4
     band: minimally-processed
     containsUltraProcessed: true

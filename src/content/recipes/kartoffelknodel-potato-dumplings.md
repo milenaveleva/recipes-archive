@@ -87,19 +87,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1457
+    energyKcal: 347
+    energyKj: 1454
     protein_g: 9.3
     fat_g: 13.1
     satFat_g: 2.3
-    carbs_g: 51
+    carbs_g: 50
     fiber_g: 5.4
     sugar_g: 2.2
     sodium_mg: 111
-    availableCarb_g: 45.6
+    availableCarb_g: 44.6
   glycemic:
     gi: 78
-    gl: 36
+    gl: 35
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -118,7 +118,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 36.2
-    nr: 41.2
+    nr: 41.3
     lim: 5
     penalties:
       satFat: 3.3
@@ -127,7 +127,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 37
+        pct: 36
       - name: "extra virgin olive oil"
         pct: 26
       - name: "brown rice flour"

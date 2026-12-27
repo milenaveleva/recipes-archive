@@ -57,16 +57,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 243
-    energyKj: 1018
-    protein_g: 3.7
-    fat_g: 11.3
+    energyKcal: 245
+    energyKj: 1025
+    protein_g: 3.8
+    fat_g: 11.4
     satFat_g: 1.3
-    carbs_g: 32.9
+    carbs_g: 32.7
     fiber_g: 2.3
     sugar_g: 29.3
     sodium_mg: 29
-    availableCarb_g: 30.4
+    availableCarb_g: 30.2
   glycemic:
     gi: 55
     gl: 16
@@ -88,16 +88,16 @@ nutrition:
     score: 6
     band: moderate
     nrf: 36.9
-    nr: 54.3
-    lim: 17.4
+    nr: 54.2
+    lim: 17.3
     penalties:
       satFat: 2.6
-      freeSugar: 14.3
+      freeSugar: 14.2
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "plant-based whipping cream"
-        pct: 47
+        pct: 48
       - name: "honey"
         pct: 29
       - name: "watermelon, halved"
@@ -107,13 +107,13 @@ nutrition:
   micronutrients:
     vitC: 38
     vitE: 27
-    vitA: 24
+    vitA: 25
     copper: 15
     vitB6: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 52.7
-    ultraProcessedPct: 47.3
+    minimallyProcessedPct: 52.2
+    ultraProcessedPct: 47.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -126,18 +126,18 @@ nutrition:
     load: 22.462
     estimatedShare: 0
     ratios:
-      oligos: 3.763
+      oligos: 3.784
       fructose: 22.462
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.493
-      gos_g: 0.401
+      gos_g: 0.407
       excessFructose_g: 3.369
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.263
+      total_g: 4.27
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

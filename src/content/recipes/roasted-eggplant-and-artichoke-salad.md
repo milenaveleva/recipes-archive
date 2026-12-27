@@ -141,23 +141,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1504
-    protein_g: 22.6
+    energyKcal: 361
+    energyKj: 1509
+    protein_g: 22.7
     fat_g: 19.2
     satFat_g: 3
-    carbs_g: 33.9
+    carbs_g: 32.7
     fiber_g: 19.7
     sugar_g: 9.3
-    sodium_mg: 413
-    availableCarb_g: 14
+    sodium_mg: 416
+    availableCarb_g: 12.9
   glycemic:
     gi: 26
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 22
+    measuredGiPct: 18
   nutriScore:
     grade: A
     points: -7
@@ -172,9 +172,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.3
-    nr: 77.7
-    lim: 9.4
+    nrf: 68
+    nr: 77.5
+    lim: 9.5
     penalties:
       satFat: 4.2
       freeSugar: 0.2
@@ -182,7 +182,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "black soybeans"
-        pct: 34
+        pct: 33
       - name: "pumpkin seeds"
         pct: 24
       - name: "tahini"
@@ -203,8 +203,8 @@ nutrition:
     thiamin: 20
     folate: 16
     calcium: 14
+    vitE: 13
     pantothenicAcid: 13
-    vitE: 12
     vitB6: 12
     riboflavin: 11
   processing:

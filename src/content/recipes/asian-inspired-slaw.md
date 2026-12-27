@@ -134,26 +134,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 103
-    energyKj: 430
+    energyKcal: 105
+    energyKj: 439
     protein_g: 1.1
     fat_g: 7.7
     satFat_g: 1.2
-    carbs_g: 8
+    carbs_g: 8.2
     fiber_g: 1.5
-    sugar_g: 5.5
+    sugar_g: 5.8
     sodium_mg: 76
-    availableCarb_g: 6.3
+    availableCarb_g: 6.6
   glycemic:
-    gi: 47
+    gi: 48
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 60
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -164,21 +164,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.3
-    nr: 74.3
-    lim: 14.9
+    nrf: 57.5
+    nr: 72.7
+    lim: 15.2
     penalties:
-      satFat: 5.7
-      freeSugar: 6.1
+      satFat: 5.5
+      freeSugar: 6.5
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 30
+        pct: 29
       - name: "toasted sesame oil"
-        pct: 30
+        pct: 29
       - name: "light brown sugar"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -186,7 +186,7 @@ nutrition:
     vitK: 32
     vitA: 13
   processing:
-    minimallyProcessedPct: 97.9
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

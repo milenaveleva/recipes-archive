@@ -153,8 +153,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 239
-    energyKj: 1000
+    energyKcal: 240
+    energyKj: 1003
     protein_g: 12.8
     fat_g: 13.3
     satFat_g: 2.5
@@ -183,8 +183,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 70.8
-    nr: 78.3
+    nrf: 70.6
+    nr: 78.1
     lim: 7.6
     penalties:
       satFat: 5.3
@@ -197,7 +197,7 @@ nutrition:
       - name: "sunflower oil"
         pct: 26
       - name: "shredded summer squash"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -221,8 +221,8 @@ nutrition:
     thiamin: 15
     iron: 15
   processing:
-    minimallyProcessedPct: 91.2
-    ultraProcessedPct: 8.8
+    minimallyProcessedPct: 91
+    ultraProcessedPct: 9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -193,16 +193,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 251
-    energyKj: 1052
+    energyKcal: 255
+    energyKj: 1066
     protein_g: 9.8
     fat_g: 12.8
     satFat_g: 2.4
-    carbs_g: 32.9
+    carbs_g: 32.8
     fiber_g: 14.6
     sugar_g: 12.3
     sodium_mg: 37
-    availableCarb_g: 14.8
+    availableCarb_g: 14.7
   glycemic:
     gi: 15
     gl: 2
@@ -224,9 +224,9 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 157.2
-    nr: 163
-    lim: 5.8
+    nrf: 155.1
+    nr: 160.8
+    lim: 5.7
     penalties:
       satFat: 4.7
       freeSugar: 0.4
@@ -234,9 +234,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 49
+        pct: 48
       - name: "cauliflower"
-        pct: 23
+        pct: 24
       - name: "tomato"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)

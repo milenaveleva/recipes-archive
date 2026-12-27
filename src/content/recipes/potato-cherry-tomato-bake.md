@@ -93,18 +93,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 253
-    energyKj: 1058
+    energyKj: 1057
     protein_g: 7.1
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 59
+    carbs_g: 57.3
     fiber_g: 7.5
     sugar_g: 7.4
     sodium_mg: 22
-    availableCarb_g: 51.6
+    availableCarb_g: 49.9
   glycemic:
-    gi: 74
-    gl: 37
+    gi: 73
+    gl: 36
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -123,8 +123,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.6
-    nr: 78.4
+    nrf: 76.7
+    nr: 78.5
     lim: 1.7
     penalties:
       satFat: 0.2
@@ -133,9 +133,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 84
+        pct: 83
       - name: "cherry tomatoes"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

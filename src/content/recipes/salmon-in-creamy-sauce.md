@@ -118,16 +118,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 650
-    energyKj: 2721
+    energyKcal: 652
+    energyKj: 2729
     protein_g: 42.9
-    fat_g: 47.9
-    satFat_g: 8.4
-    carbs_g: 13
+    fat_g: 48
+    satFat_g: 8.5
+    carbs_g: 12.9
     fiber_g: 2.3
     sugar_g: 6.5
     sodium_mg: 565
-    availableCarb_g: 10.7
+    availableCarb_g: 10.6
   glycemic:
     gi: 24
     gl: 2
@@ -142,7 +142,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.024
@@ -150,7 +150,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 35.1
-    nr: 45.6
+    nr: 45.5
     lim: 10.4
     penalties:
       satFat: 6.5
@@ -186,11 +186,11 @@ nutrition:
     manganese: 23
     folate: 22
     magnesium: 22
+    iron: 12
     zinc: 12
-    iron: 11
   processing:
-    minimallyProcessedPct: 87.1
-    ultraProcessedPct: 12.9
+    minimallyProcessedPct: 86.9
+    ultraProcessedPct: 13.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,21 +201,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.44
+    load: 13.453
     estimatedShare: 0.084
     ratios:
-      oligos: 13.44
+      oligos: 13.453
       fructose: 1.174
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.416
-      gos_g: 0.367
+      gos_g: 0.37
       excessFructose_g: 0.176
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.958
+      total_g: 2.962
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

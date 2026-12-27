@@ -97,16 +97,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 406
-    energyKj: 1699
+    energyKcal: 407
+    energyKj: 1703
     protein_g: 20.2
     fat_g: 22.1
     satFat_g: 5.2
-    carbs_g: 36.7
+    carbs_g: 36.5
     fiber_g: 9.8
     sugar_g: 5.7
     sodium_mg: 576
-    availableCarb_g: 26.6
+    availableCarb_g: 26.5
   glycemic:
     gi: 64
     gl: 17
@@ -128,13 +128,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
-    nr: 53.3
+    nrf: 39.5
+    nr: 53.2
     lim: 13.7
     penalties:
       satFat: 6.4
-      freeSugar: 1.2
-      sodium: 6.2
+      freeSugar: 1.1
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
@@ -168,8 +168,8 @@ nutrition:
     vitA: 17
     calcium: 14
   processing:
-    minimallyProcessedPct: 61.7
-    ultraProcessedPct: 35.5
+    minimallyProcessedPct: 61.6
+    ultraProcessedPct: 35.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

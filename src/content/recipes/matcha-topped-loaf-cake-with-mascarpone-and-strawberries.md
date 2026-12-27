@@ -134,8 +134,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 415
-    energyKj: 1738
+    energyKcal: 416
+    energyKj: 1739
     protein_g: 7.7
     fat_g: 28.4
     satFat_g: 9.3
@@ -166,7 +166,7 @@ nutrition:
     band: low
     nrf: 8.6
     nr: 26.2
-    lim: 17.7
+    lim: 17.6
     penalties:
       satFat: 11.2
       freeSugar: 5.6
@@ -207,7 +207,7 @@ nutrition:
     load: 4.945
     estimatedShare: 0
     ratios:
-      oligos: 1.312
+      oligos: 1.313
       fructose: 4.945
       polyols: 0
       lactose: 0.748

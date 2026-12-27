@@ -54,7 +54,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 88
-    energyKj: 368
+    energyKj: 369
     protein_g: 2.9
     fat_g: 0.4
     satFat_g: 0.1
@@ -84,8 +84,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.1
-    nr: 47
+    nrf: 46
+    nr: 46.9
     lim: 0.9
     penalties:
       satFat: 0.3
@@ -94,7 +94,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "russet potatoes"
-        pct: 93
+        pct: 92
       - name: "plant-based sour cream"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -104,8 +104,8 @@ nutrition:
     copper: 14
     niacin: 10
   processing:
-    minimallyProcessedPct: 92.9
-    ultraProcessedPct: 7.1
+    minimallyProcessedPct: 92.6
+    ultraProcessedPct: 7.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

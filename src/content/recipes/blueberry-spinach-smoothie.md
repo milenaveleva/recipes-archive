@@ -90,21 +90,21 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 340
-    energyKj: 1423
+    energyKcal: 338
+    energyKj: 1414
     protein_g: 8.8
     fat_g: 12.4
     satFat_g: 1.1
-    carbs_g: 53.2
+    carbs_g: 51.2
     fiber_g: 10
     sugar_g: 28.7
     sodium_mg: 242
-    availableCarb_g: 43.2
+    availableCarb_g: 41.2
   glycemic:
     gi: 46
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: high
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 84
   nutriScore:
@@ -120,8 +120,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69.6
-    nr: 78.1
+    nrf: 70
+    nr: 78.6
     lim: 8.5
     penalties:
       satFat: 1.6
@@ -130,7 +130,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "frozen banana"
-        pct: 32
+        pct: 33
       - name: "almond butter"
         pct: 30
       - name: "frozen blueberries"
@@ -157,7 +157,7 @@ nutrition:
     zinc: 12
     thiamin: 11
   processing:
-    minimallyProcessedPct: 88.2
+    minimallyProcessedPct: 88.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

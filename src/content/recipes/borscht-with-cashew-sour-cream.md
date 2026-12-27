@@ -165,18 +165,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 411
-    energyKj: 1719
+    energyKj: 1721
     protein_g: 13.2
     fat_g: 16.2
     satFat_g: 2.9
-    carbs_g: 58.3
+    carbs_g: 57.1
     fiber_g: 10.6
     sugar_g: 23.6
     sodium_mg: 1176
-    availableCarb_g: 47.8
+    availableCarb_g: 46.5
   glycemic:
     gi: 50
-    gl: 22
+    gl: 21
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -195,17 +195,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.4
-    nr: 66
+    nrf: 47.3
+    nr: 65.9
     lim: 18.6
     penalties:
       satFat: 3.6
       freeSugar: 2.6
-      sodium: 12.5
+      sodium: 12.4
     coverage: 1
     energySources:
       - name: "raw cashews"
-        pct: 50
+        pct: 49
       - name: "potatoes"
         pct: 15
       - name: "beetroot"

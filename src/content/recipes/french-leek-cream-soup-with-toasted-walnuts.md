@@ -132,16 +132,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1367
+    energyKcal: 328
+    energyKj: 1371
     protein_g: 6.3
-    fat_g: 19.7
+    fat_g: 19.8
     satFat_g: 2.3
-    carbs_g: 33.2
+    carbs_g: 33
     fiber_g: 4.4
     sugar_g: 10
     sodium_mg: 679
-    availableCarb_g: 28.9
+    availableCarb_g: 28.6
   glycemic:
     gi: 33
     gl: 5
@@ -163,9 +163,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.8
+    nrf: 40.7
     nr: 53.7
-    lim: 13
+    lim: 12.9
     penalties:
       satFat: 3.6
       freeSugar: 0.4
@@ -175,7 +175,7 @@ nutrition:
       - name: "leeks"
         pct: 38
       - name: "walnuts"
-        pct: 22
+        pct: 21
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -198,8 +198,8 @@ nutrition:
     pantothenicAcid: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 78.9
-    ultraProcessedPct: 21.1
+    minimallyProcessedPct: 78.7
+    ultraProcessedPct: 21.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -210,21 +210,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 61.252
+    load: 61.262
     estimatedShare: 0.035
     ratios:
-      oligos: 61.252
+      oligos: 61.262
       fructose: 5.403
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 11.764
-      gos_g: 0.574
+      gos_g: 0.577
       excessFructose_g: 0.81
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 13.148
+      total_g: 13.151
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

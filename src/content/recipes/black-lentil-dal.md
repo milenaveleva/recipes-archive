@@ -205,16 +205,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 536
-    energyKj: 2243
+    energyKcal: 538
+    energyKj: 2251
     protein_g: 31.4
-    fat_g: 15
+    fat_g: 15.2
     satFat_g: 1.7
     carbs_g: 83.5
     fiber_g: 29.4
     sugar_g: 13.3
     sodium_mg: 209
-    availableCarb_g: 54.2
+    availableCarb_g: 54.1
   glycemic:
     gi: 22
     gl: 11
@@ -236,8 +236,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73.9
-    nr: 78.3
+    nrf: 73.7
+    nr: 78.2
     lim: 4.5
     penalties:
       satFat: 1.6
@@ -246,7 +246,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "black lentils"
-        pct: 54
+        pct: 53
       - name: "plant-based cooking cream"
         pct: 23
       - name: "sweet potato"
@@ -257,25 +257,25 @@ nutrition:
     selenium: 115
     copper: 105
     manganese: 104
+    vitK: 100
     riboflavin: 100
-    vitK: 99
     niacin: 53
     vitE: 50
     iron: 49
     vitC: 41
     vitB6: 38
     zinc: 38
+    vitA: 34
     thiamin: 34
     pantothenicAcid: 34
     magnesium: 34
     phosphorus: 34
-    vitA: 33
     potassium: 32
-    folate: 29
+    folate: 30
     calcium: 13
   processing:
-    minimallyProcessedPct: 69.6
-    ultraProcessedPct: 30.4
+    minimallyProcessedPct: 69.4
+    ultraProcessedPct: 30.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -287,21 +287,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.135
+    load: 18.157
     estimatedShare: 0.392
     ratios:
-      oligos: 18.135
+      oligos: 18.157
       fructose: 0.16
       polyols: 0.11
       lactose: 0
     perServing:
-      fructan_g: 2.922
-      gos_g: 1.138
+      fructan_g: 2.923
+      gos_g: 1.144
       excessFructose_g: 0.024
       lactose_g: 0
       sorbitol_g: 0.022
       mannitol_g: 0
-      total_g: 4.107
+      total_g: 4.113
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

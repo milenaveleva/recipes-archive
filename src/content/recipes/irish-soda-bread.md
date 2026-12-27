@@ -58,8 +58,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 144
-    energyKj: 604
+    energyKcal: 145
+    energyKj: 605
     protein_g: 5.9
     fat_g: 1.4
     satFat_g: 0.2
@@ -89,7 +89,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 33.4
-    nr: 37.1
+    nr: 37
     lim: 3.7
     penalties:
       satFat: 0.7
@@ -100,7 +100,7 @@ nutrition:
       - name: "whole-wheat flour"
         pct: 90
       - name: "oat milk"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

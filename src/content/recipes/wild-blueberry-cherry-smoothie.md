@@ -67,15 +67,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 197
-    energyKj: 825
+    energyKj: 822
     protein_g: 2.7
     fat_g: 0.7
     satFat_g: 0.2
-    carbs_g: 48.6
+    carbs_g: 47.5
     fiber_g: 6
     sugar_g: 31
     sodium_mg: 3
-    availableCarb_g: 41.3
+    availableCarb_g: 40.2
   glycemic:
     gi: 54
     gl: 22
@@ -94,10 +94,10 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 48.5
-    nr: 60.7
+    nrf: 48.7
+    nr: 60.9
     lim: 12.2
     penalties:
       satFat: 0.4

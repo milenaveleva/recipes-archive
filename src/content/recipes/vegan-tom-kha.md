@@ -195,15 +195,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 208
-    energyKj: 870
+    energyKj: 871
     protein_g: 11.7
     fat_g: 9.7
     satFat_g: 5.9
-    carbs_g: 20.9
+    carbs_g: 20.7
     fiber_g: 4.3
     sugar_g: 9.6
     sodium_mg: 1102
-    availableCarb_g: 15.8
+    availableCarb_g: 15.7
   glycemic:
     gi: 36
     gl: 5
@@ -225,13 +225,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73.7
-    nr: 112.8
+    nrf: 73.6
+    nr: 112.6
     lim: 39
     penalties:
-      satFat: 14.3
+      satFat: 14.2
       freeSugar: 1.7
-      sodium: 23.1
+      sodium: 23
     coverage: 1
     energySources:
       - name: "marinated tofu"
@@ -239,7 +239,7 @@ nutrition:
       - name: "reduced-fat coconut milk"
         pct: 27
       - name: "parsley roots"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -263,7 +263,7 @@ nutrition:
     vitA: 11
     vitE: 11
   processing:
-    minimallyProcessedPct: 35.7
+    minimallyProcessedPct: 35.8
     ultraProcessedPct: 32.2
     band: highly-processed
     containsUltraProcessed: true

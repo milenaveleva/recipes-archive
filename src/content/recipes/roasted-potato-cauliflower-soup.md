@@ -101,23 +101,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1202
+    energyKcal: 286
+    energyKj: 1196
     protein_g: 9.7
     fat_g: 2
     satFat_g: 0.4
-    carbs_g: 64.3
+    carbs_g: 62.8
     fiber_g: 11.4
     sugar_g: 12.8
     sodium_mg: 635
-    availableCarb_g: 50.5
+    availableCarb_g: 49
   glycemic:
     gi: 64
-    gl: 32
+    gl: 31
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 64
   nutriScore:
     grade: B
     points: 1
@@ -132,13 +132,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.3
-    nr: 88.9
-    lim: 10.6
+    nrf: 78.7
+    nr: 89.4
+    lim: 10.7
     penalties:
       satFat: 0.7
       freeSugar: 0.3
-      sodium: 9.6
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "potatoes"

@@ -103,8 +103,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1209
+    energyKcal: 290
+    energyKj: 1213
     protein_g: 11
     fat_g: 17.1
     satFat_g: 2.4
@@ -134,13 +134,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
-    nr: 53.5
+    nrf: 39.7
+    nr: 53.3
     lim: 13.6
     penalties:
       satFat: 4.1
       freeSugar: 0
-      sodium: 9.6
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -170,8 +170,8 @@ nutrition:
     iron: 13
     potassium: 12
   processing:
-    minimallyProcessedPct: 90.9
-    ultraProcessedPct: 9.1
+    minimallyProcessedPct: 90.7
+    ultraProcessedPct: 9.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

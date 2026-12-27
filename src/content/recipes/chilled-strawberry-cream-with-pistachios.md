@@ -89,10 +89,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 282
-    energyKj: 1178
+    energyKcal: 286
+    energyKj: 1196
     protein_g: 7.6
-    fat_g: 18.9
+    fat_g: 19
     satFat_g: 6.9
     carbs_g: 21.8
     fiber_g: 2.9
@@ -119,21 +119,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.3
-    nr: 70.5
-    lim: 17.2
+    nrf: 52.6
+    nr: 69.7
+    lim: 17
     penalties:
-      satFat: 12.2
-      freeSugar: 4.4
+      satFat: 12.1
+      freeSugar: 4.3
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "full-fat quark"
-        pct: 41
+        pct: 40
       - name: "plant-based cooking cream"
         pct: 27
       - name: "fresh strawberries"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -148,8 +148,8 @@ nutrition:
     phosphorus: 12
     vitB12: 10
   processing:
-    minimallyProcessedPct: 68.9
-    ultraProcessedPct: 27.2
+    minimallyProcessedPct: 68.8
+    ultraProcessedPct: 27.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -162,18 +162,18 @@ nutrition:
     load: 3.466
     estimatedShare: 0
     ratios:
-      oligos: 1.419
+      oligos: 1.433
       fructose: 3.464
       polyols: 0.003
       lactose: 2
     perServing:
       fructan_g: 0.041
-      gos_g: 0.385
+      gos_g: 0.388
       excessFructose_g: 0.52
       lactose_g: 2
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 2.945
+      total_g: 2.949
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

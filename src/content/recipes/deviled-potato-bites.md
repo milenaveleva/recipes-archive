@@ -128,15 +128,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 38
-    energyKj: 158
+    energyKj: 157
     protein_g: 1.1
     fat_g: 0.8
     satFat_g: 0.1
-    carbs_g: 7.1
+    carbs_g: 6.9
     fiber_g: 1
     sugar_g: 0.6
     sodium_mg: 99
-    availableCarb_g: 6.1
+    availableCarb_g: 5.9
   glycemic:
     gi: 75
     gl: 4
@@ -158,13 +158,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.1
-    nr: 59.7
-    lim: 14.6
+    nrf: 45.3
+    nr: 60
+    lim: 14.7
     penalties:
       satFat: 1.6
       freeSugar: 1.6
-      sodium: 11.4
+      sodium: 11.5
     coverage: 1
     energySources:
       - name: "potatoes"

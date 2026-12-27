@@ -112,19 +112,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 722
-    energyKj: 3019
+    energyKcal: 724
+    energyKj: 3029
     protein_g: 11.8
     fat_g: 37.7
     satFat_g: 7.1
-    carbs_g: 96.8
+    carbs_g: 96.1
     fiber_g: 26.1
     sugar_g: 62.8
     sodium_mg: 37
-    availableCarb_g: 70.6
+    availableCarb_g: 69.9
   glycemic:
     gi: 42
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -143,8 +143,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79
-    nr: 85
+    nrf: 78.7
+    nr: 84.7
     lim: 6
     penalties:
       satFat: 4.9
@@ -157,7 +157,7 @@ nutrition:
       - name: "diced mango"
         pct: 29
       - name: "diced tomatoes"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

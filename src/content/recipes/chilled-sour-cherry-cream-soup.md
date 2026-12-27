@@ -121,8 +121,8 @@ nutrition:
     manganese: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 54.2
-    ultraProcessedPct: 45.8
+    minimallyProcessedPct: 54.1
+    ultraProcessedPct: 45.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -105,19 +105,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1666
+    energyKcal: 399
+    energyKj: 1671
     protein_g: 6
     fat_g: 21
     satFat_g: 2.2
-    carbs_g: 49.4
+    carbs_g: 48
     fiber_g: 6.2
     sugar_g: 8.9
     sodium_mg: 157
-    availableCarb_g: 43.1
+    availableCarb_g: 41.8
   glycemic:
     gi: 69
-    gl: 29
+    gl: 28
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -136,11 +136,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.4
-    nr: 51.5
+    nrf: 44.2
+    nr: 51.3
     lim: 7.1
     penalties:
-      satFat: 2.8
+      satFat: 2.7
       freeSugar: 2.6
       sodium: 1.7
     coverage: 0.99
@@ -148,7 +148,7 @@ nutrition:
       - name: "sunflower oil"
         pct: 47
       - name: "waxy potatoes"
-        pct: 43
+        pct: 42
       - name: "honey"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)

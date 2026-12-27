@@ -69,16 +69,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 78
-    energyKj: 324
+    energyKcal: 77
+    energyKj: 323
     protein_g: 2.2
     fat_g: 3.8
     satFat_g: 0.6
-    carbs_g: 10
+    carbs_g: 9.5
     fiber_g: 2.6
     sugar_g: 6
     sodium_mg: 247
-    availableCarb_g: 7.4
+    availableCarb_g: 6.9
   glycemic:
     gi: 31
     gl: 2
@@ -100,17 +100,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.7
-    nr: 94.3
-    lim: 17.6
+    nrf: 77.1
+    nr: 94.8
+    lim: 17.7
     penalties:
       satFat: 3.8
       freeSugar: 0
-      sodium: 13.8
+      sodium: 13.9
     coverage: 1
     energySources:
       - name: "canned diced tomatoes"
-        pct: 59
+        pct: 58
       - name: "garlic-infused olive oil"
         pct: 39
     version: NRF9.3 (vitamin E, free sugars)
@@ -125,7 +125,7 @@ nutrition:
     manganese: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 41.4
+    minimallyProcessedPct: 41.6
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

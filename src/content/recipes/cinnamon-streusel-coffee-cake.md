@@ -209,8 +209,8 @@ nutrition:
     vitE: 19
     niacin: 10
   processing:
-    minimallyProcessedPct: 98.2
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 98.1
+    ultraProcessedPct: 1.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

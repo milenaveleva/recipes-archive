@@ -141,16 +141,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1950
+    energyKcal: 467
+    energyKj: 1954
     protein_g: 20.3
     fat_g: 27
     satFat_g: 4.7
-    carbs_g: 41
+    carbs_g: 40.6
     fiber_g: 11.1
     sugar_g: 4.9
     sodium_mg: 177
-    availableCarb_g: 30
+    availableCarb_g: 29.6
   glycemic:
     gi: 30
     gl: 8
@@ -172,13 +172,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.8
-    nr: 53.6
-    lim: 6.8
+    nrf: 46.7
+    nr: 53.5
+    lim: 6.7
     penalties:
       satFat: 5
       freeSugar: 0.1
-      sodium: 1.7
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "white beans"

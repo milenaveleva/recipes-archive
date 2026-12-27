@@ -62,8 +62,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 952
+    energyKcal: 231
+    energyKj: 967
     protein_g: 0.6
     fat_g: 20
     satFat_g: 2.8
@@ -93,18 +93,18 @@ nutrition:
     score: 3
     band: low
     nrf: 4.7
-    nr: 18.2
-    lim: 13.5
+    nr: 17.9
+    lim: 13.3
     penalties:
-      satFat: 6.2
-      freeSugar: 7.2
+      satFat: 6.1
+      freeSugar: 7.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 79
+        pct: 78
       - name: "honey"
-        pct: 15
+        pct: 14
       - name: "shallots"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)

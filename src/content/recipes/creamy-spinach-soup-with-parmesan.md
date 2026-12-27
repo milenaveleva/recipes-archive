@@ -87,18 +87,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 700
-    protein_g: 9.1
-    fat_g: 11
+    energyKcal: 168
+    energyKj: 701
+    protein_g: 9.2
+    fat_g: 11.1
     satFat_g: 2.1
-    carbs_g: 10.2
+    carbs_g: 9.7
     fiber_g: 4.7
     sugar_g: 2.3
     sodium_mg: 357
-    availableCarb_g: 5.5
+    availableCarb_g: 5
   glycemic:
-    gi: 7
+    gi: 8
     gl: 0
     giBand: low
     glBand: low
@@ -118,8 +118,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 191.2
-    nr: 206.8
+    nrf: 190.9
+    nr: 206.6
     lim: 15.6
     penalties:
       satFat: 6.3
@@ -128,7 +128,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 34
+        pct: 35
       - name: "frozen leaf spinach"
         pct: 30
       - name: "extra virgin olive oil"
@@ -154,8 +154,8 @@ nutrition:
     phosphorus: 13
     zinc: 13
   processing:
-    minimallyProcessedPct: 52.2
-    ultraProcessedPct: 35.5
+    minimallyProcessedPct: 51.7
+    ultraProcessedPct: 36
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -166,21 +166,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.193
-    estimatedShare: 0.189
+    load: 5.204
+    estimatedShare: 0.188
     ratios:
-      oligos: 5.193
+      oligos: 5.204
       fructose: 0.547
       polyols: 0
       lactose: 0.045
     perServing:
       fructan_g: 0.874
-      gos_g: 0.236
+      gos_g: 0.239
       excessFructose_g: 0.082
       lactose_g: 0.045
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.236
+      total_g: 1.24
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

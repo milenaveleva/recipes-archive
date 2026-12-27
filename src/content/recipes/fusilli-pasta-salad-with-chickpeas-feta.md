@@ -156,16 +156,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1447
+    energyKcal: 348
+    energyKj: 1455
     protein_g: 13.9
     fat_g: 15.3
-    satFat_g: 5.3
-    carbs_g: 41.4
+    satFat_g: 5.4
+    carbs_g: 41.3
     fiber_g: 6.2
     sugar_g: 4.7
-    sodium_mg: 569
-    availableCarb_g: 35
+    sodium_mg: 571
+    availableCarb_g: 34.9
   glycemic:
     gi: 46
     gl: 16
@@ -187,13 +187,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.5
-    nr: 47.4
-    lim: 14.9
+    nrf: 32.3
+    nr: 47.2
+    lim: 14.8
     penalties:
       satFat: 7.7
       freeSugar: 0
-      sodium: 7.2
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "whole-wheat fusilli"
@@ -225,7 +225,7 @@ nutrition:
     calcium: 12
     vitA: 11
   processing:
-    minimallyProcessedPct: 77.1
+    minimallyProcessedPct: 77.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

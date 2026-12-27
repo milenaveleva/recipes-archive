@@ -115,14 +115,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 280
-    energyKj: 1170
+    energyKj: 1172
     protein_g: 22.3
     fat_g: 9.9
     satFat_g: 1.8
     carbs_g: 28.3
     fiber_g: 5.8
     sugar_g: 4.3
-    sodium_mg: 388
+    sodium_mg: 393
     availableCarb_g: 22.5
   glycemic:
     gi: 70
@@ -145,13 +145,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.8
-    nr: 64.5
+    nrf: 53.7
+    nr: 64.4
     lim: 10.7
     penalties:
       satFat: 3.1
       freeSugar: 1.5
-      sodium: 6
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
@@ -181,7 +181,7 @@ nutrition:
     vitK: 10
   processing:
     minimallyProcessedPct: 7.4
-    ultraProcessedPct: 48.1
+    ultraProcessedPct: 48
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

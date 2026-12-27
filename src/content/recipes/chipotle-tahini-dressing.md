@@ -83,15 +83,15 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 113
-    energyKj: 474
+    energyKcal: 114
+    energyKj: 476
     protein_g: 3.3
     fat_g: 7.4
     satFat_g: 1
-    carbs_g: 9.3
+    carbs_g: 9.4
     fiber_g: 1.9
     sugar_g: 3.6
-    sodium_mg: 178
+    sodium_mg: 184
     availableCarb_g: 7.5
   glycemic:
     gi: 58
@@ -115,11 +115,11 @@ nutrition:
     band: low
     nrf: 12.3
     nr: 28.9
-    lim: 16.5
+    lim: 16.7
     penalties:
       satFat: 4.6
       freeSugar: 5.1
-      sodium: 6.8
+      sodium: 7
     coverage: 1
     energySources:
       - name: "tahini"
@@ -137,7 +137,7 @@ nutrition:
     phosphorus: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 88.4
+    minimallyProcessedPct: 88.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -148,23 +148,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 943
+    energyKcal: 226
+    energyKj: 947
     protein_g: 8.1
     fat_g: 1.3
     satFat_g: 0.3
-    carbs_g: 49.8
+    carbs_g: 48.5
     fiber_g: 8.8
     sugar_g: 12.4
     sodium_mg: 39
-    availableCarb_g: 41
+    availableCarb_g: 39.7
   glycemic:
     gi: 51
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: high
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -2
@@ -179,8 +179,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 110.6
-    nr: 112
+    nrf: 110.2
+    nr: 111.6
     lim: 1.5
     penalties:
       satFat: 0.6
@@ -189,11 +189,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 54
+        pct: 53
       - name: "zucchini"
         pct: 16
       - name: "fresh tomatoes"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

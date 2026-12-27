@@ -124,17 +124,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 214
-    energyKj: 896
-    protein_g: 14.9
-    fat_g: 10.7
+    energyKj: 894
+    protein_g: 14.8
+    fat_g: 10.6
     satFat_g: 1.7
-    carbs_g: 18.2
-    fiber_g: 7
+    carbs_g: 18.1
+    fiber_g: 6.9
     sugar_g: 10.1
-    sodium_mg: 752
+    sodium_mg: 747
     availableCarb_g: 11.2
   glycemic:
-    gi: 25
+    gi: 24
     gl: 2
     giBand: low
     glBand: low
@@ -154,13 +154,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.1
+    nrf: 53.3
     nr: 76.1
     lim: 22.9
     penalties:
       satFat: 3.9
       freeSugar: 3.8
-      sodium: 15.3
+      sodium: 15.2
     coverage: 1
     energySources:
       - name: "super-firm tofu"
@@ -187,9 +187,8 @@ nutrition:
     magnesium: 19
     iron: 18
     potassium: 15
-    folate: 10
   processing:
-    minimallyProcessedPct: 32.8
+    minimallyProcessedPct: 32.9
     ultraProcessedPct: 7.5
     band: moderately-processed
     containsUltraProcessed: true

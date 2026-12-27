@@ -135,23 +135,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1082
+    energyKcal: 261
+    energyKj: 1090
     protein_g: 14.7
     fat_g: 3.6
     satFat_g: 0.5
-    carbs_g: 47
+    carbs_g: 46.2
     fiber_g: 10.1
     sugar_g: 14.6
     sodium_mg: 54
-    availableCarb_g: 36.7
+    availableCarb_g: 35.9
   glycemic:
     gi: 51
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -2
@@ -166,8 +166,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 94.5
-    nr: 96.5
+    nrf: 93.8
+    nr: 95.8
     lim: 2
     penalties:
       satFat: 0.9
@@ -176,11 +176,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "chickpea flour"
-        pct: 64
+        pct: 63
       - name: "red onion"
         pct: 14
       - name: "cherry tomatoes"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

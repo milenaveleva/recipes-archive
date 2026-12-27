@@ -118,8 +118,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 746
-    energyKj: 3122
+    energyKcal: 748
+    energyKj: 3129
     protein_g: 13.5
     fat_g: 57.2
     satFat_g: 23.7
@@ -148,8 +148,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.7
-    nr: 41.5
+    nrf: 21.6
+    nr: 41.4
     lim: 19.8
     penalties:
       satFat: 15.9
@@ -158,7 +158,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "almond flour"
-        pct: 39
+        pct: 38
       - name: "coconut cream"
         pct: 31
       - name: "extra virgin olive oil"
@@ -180,8 +180,8 @@ nutrition:
     potassium: 14
     folate: 12
   processing:
-    minimallyProcessedPct: 68.4
-    ultraProcessedPct: 31.2
+    minimallyProcessedPct: 68.5
+    ultraProcessedPct: 31.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

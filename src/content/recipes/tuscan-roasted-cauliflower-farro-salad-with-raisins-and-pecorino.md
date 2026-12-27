@@ -104,8 +104,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 596
-    energyKj: 2492
+    energyKcal: 598
+    energyKj: 2502
     protein_g: 19.1
     fat_g: 27.6
     satFat_g: 6.5
@@ -135,13 +135,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.4
-    nr: 47.3
+    nrf: 38.3
+    nr: 47.1
     lim: 8.8
     penalties:
-      satFat: 5.5
+      satFat: 5.4
       freeSugar: 0
-      sodium: 3.4
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "farro"

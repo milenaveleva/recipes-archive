@@ -87,18 +87,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 329
-    energyKj: 1378
+    energyKj: 1375
     protein_g: 7.8
     fat_g: 13.5
     satFat_g: 2.5
-    carbs_g: 49.5
+    carbs_g: 47.7
     fiber_g: 10.5
     sugar_g: 3.8
     sodium_mg: 26
-    availableCarb_g: 39
+    availableCarb_g: 37.2
   glycemic:
-    gi: 69
-    gl: 26
+    gi: 68
+    gl: 25
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -116,17 +116,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.7
-    nr: 59
+    nrf: 54.8
+    nr: 59.1
     lim: 4.3
     penalties:
-      satFat: 3.7
+      satFat: 3.8
       freeSugar: 0.2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "all-purpose potatoes"
-        pct: 52
+        pct: 51
       - name: "ripe avocados"
         pct: 37
     version: NRF9.3 (vitamin E, free sugars)
@@ -149,8 +149,8 @@ nutrition:
     zinc: 13
     vitE: 11
   processing:
-    minimallyProcessedPct: 97.5
-    ultraProcessedPct: 2.5
+    minimallyProcessedPct: 97.4
+    ultraProcessedPct: 2.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

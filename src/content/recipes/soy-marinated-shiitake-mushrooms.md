@@ -70,8 +70,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 26
-    energyKj: 110
+    energyKcal: 27
+    energyKj: 114
     protein_g: 1.3
     fat_g: 0.1
     satFat_g: 0
@@ -101,25 +101,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -26.3
-    nr: 50.8
-    lim: 77.1
+    nrf: -25.4
+    nr: 49
+    lim: 74.3
     penalties:
       satFat: 0.1
-      freeSugar: 24.6
-      sodium: 52.4
+      freeSugar: 23.7
+      sodium: 50.5
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 50
+        pct: 48
       - name: "low-sodium soy sauce"
-        pct: 20
-      - name: "shiitake mushrooms, sliced"
         pct: 19
+      - name: "shiitake mushrooms, sliced"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 80
+    minimallyProcessedPct: 80.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

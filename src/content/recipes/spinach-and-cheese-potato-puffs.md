@@ -122,15 +122,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 261
-    energyKj: 1092
+    energyKj: 1090
     protein_g: 9.5
     fat_g: 14.9
     satFat_g: 4.7
-    carbs_g: 23.8
+    carbs_g: 23.3
     fiber_g: 3.3
     sugar_g: 2.3
     sodium_mg: 167
-    availableCarb_g: 20.5
+    availableCarb_g: 20
   glycemic:
     gi: 67
     gl: 13
@@ -152,7 +152,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 37.6
-    nr: 49.3
+    nr: 49.4
     lim: 11.8
     penalties:
       satFat: 9
@@ -160,10 +160,10 @@ nutrition:
       sodium: 2.8
     coverage: 1
     energySources:
-      - name: "floury potatoes"
-        pct: 20
       - name: "Edam cheese"
         pct: 20
+      - name: "floury potatoes"
+        pct: 19
       - name: "egg yolks"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)

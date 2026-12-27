@@ -43,16 +43,16 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 62
-    energyKj: 259
+    energyKcal: 63
+    energyKj: 263
     protein_g: 0.9
     fat_g: 0.3
     satFat_g: 0
-    carbs_g: 15
+    carbs_g: 14.6
     fiber_g: 2.1
     sugar_g: 9.3
     sodium_mg: 1
-    availableCarb_g: 12.9
+    availableCarb_g: 12.5
   glycemic:
     gi: 49
     gl: 6
@@ -73,19 +73,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 122.2
-    nr: 132.2
-    lim: 10
+    nrf: 120.7
+    nr: 130.6
+    lim: 9.9
     penalties:
       satFat: 0.4
-      freeSugar: 9.6
+      freeSugar: 9.4
       sodium: 0
     coverage: 1
     energySources:
       - name: "ripe bananas"
-        pct: 59
+        pct: 58
       - name: "strawberries"
-        pct: 25
+        pct: 27
       - name: "orange juice"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)

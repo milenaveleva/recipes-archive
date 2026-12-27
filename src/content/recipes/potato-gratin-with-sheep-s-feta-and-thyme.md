@@ -100,19 +100,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 380
-    energyKj: 1591
+    energyKcal: 381
+    energyKj: 1593
     protein_g: 12.8
-    fat_g: 20.4
+    fat_g: 20.5
     satFat_g: 6.9
-    carbs_g: 39
+    carbs_g: 37.9
     fiber_g: 5.1
     sugar_g: 3.3
     sodium_mg: 723
-    availableCarb_g: 34
+    availableCarb_g: 32.8
   glycemic:
     gi: 78
-    gl: 26
+    gl: 25
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -131,8 +131,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.9
-    nr: 50.2
+    nrf: 33
+    nr: 50.3
     lim: 17.4
     penalties:
       satFat: 9.1
@@ -145,7 +145,7 @@ nutrition:
       - name: "sheep's milk feta"
         pct: 26
       - name: "plant-based cooking cream"
-        pct: 25
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -170,8 +170,8 @@ nutrition:
     selenium: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 48.4
-    ultraProcessedPct: 25.2
+    minimallyProcessedPct: 48.1
+    ultraProcessedPct: 25.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -181,21 +181,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.151
+    load: 7.168
     estimatedShare: 0
     ratios:
-      oligos: 7.151
+      oligos: 7.168
       fructose: 0.227
       polyols: 0
       lactose: 0.011
     perServing:
       fructan_g: 1.161
-      gos_g: 0.387
+      gos_g: 0.392
       excessFructose_g: 0.034
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.593
+      total_g: 1.598
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

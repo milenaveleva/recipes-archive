@@ -86,23 +86,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 514
-    energyKj: 2152
+    energyKcal: 517
+    energyKj: 2161
     protein_g: 6
     fat_g: 4.1
     satFat_g: 1.9
-    carbs_g: 124.4
+    carbs_g: 122.2
     fiber_g: 22.2
     sugar_g: 89.2
     sodium_mg: 38
-    availableCarb_g: 102.1
+    availableCarb_g: 99.8
   glycemic:
     gi: 48
-    gl: 48
+    gl: 47
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: -2
@@ -116,8 +116,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 116.4
-    nr: 118.7
+    nrf: 115.9
+    nr: 118.1
     lim: 2.2
     penalties:
       satFat: 1.9
@@ -128,9 +128,9 @@ nutrition:
       - name: "papaya"
         pct: 36
       - name: "Medjool dates"
-        pct: 28
+        pct: 27
       - name: "raspberries"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

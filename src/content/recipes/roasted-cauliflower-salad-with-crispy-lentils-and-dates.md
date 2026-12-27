@@ -289,16 +289,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1174
+    energyKcal: 282
+    energyKj: 1179
     protein_g: 13.8
     fat_g: 7.1
     satFat_g: 1
-    carbs_g: 46.7
+    carbs_g: 46
     fiber_g: 11
     sugar_g: 17.3
-    sodium_mg: 177
-    availableCarb_g: 34
+    sodium_mg: 179
+    availableCarb_g: 33.4
   glycemic:
     gi: 31
     gl: 10
@@ -320,13 +320,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 74.6
-    nr: 79.5
+    nrf: 74.3
+    nr: 79.1
     lim: 4.8
     penalties:
       satFat: 1.8
       freeSugar: 0.3
-      sodium: 2.7
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "green lentils"
@@ -356,7 +356,7 @@ nutrition:
     choline: 15
     calcium: 13
   processing:
-    minimallyProcessedPct: 97.2
+    minimallyProcessedPct: 97.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -113,18 +113,18 @@ nutrition:
     protein_g: 7.1
     fat_g: 19.2
     satFat_g: 2.8
-    carbs_g: 48.7
+    carbs_g: 47.5
     fiber_g: 10.8
     sugar_g: 14.2
     sodium_mg: 771
-    availableCarb_g: 37
+    availableCarb_g: 35.8
   glycemic:
     gi: 64
-    gl: 24
+    gl: 23
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: B
     points: 1
@@ -139,8 +139,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76
-    nr: 88.7
+    nrf: 75.9
+    nr: 88.6
     lim: 12.7
     penalties:
       satFat: 3.7
@@ -153,7 +153,7 @@ nutrition:
       - name: "potatoes"
         pct: 30
       - name: "aubergines"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -175,7 +175,7 @@ nutrition:
     phosphorus: 14
     zinc: 11
   processing:
-    minimallyProcessedPct: 90.8
+    minimallyProcessedPct: 90.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

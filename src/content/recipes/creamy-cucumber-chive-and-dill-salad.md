@@ -61,23 +61,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 32
-    energyKj: 133
+    energyKcal: 33
+    energyKj: 136
     protein_g: 1.7
     fat_g: 1.3
     satFat_g: 0.7
-    carbs_g: 3.6
+    carbs_g: 3.4
     fiber_g: 0.4
     sugar_g: 2.2
     sodium_mg: 18
-    availableCarb_g: 3.2
+    availableCarb_g: 3.1
   glycemic:
     gi: 32
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 56
   nutriScore:
     grade: A
     points: -1
@@ -85,27 +85,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 67.3
-    nr: 81.2
-    lim: 13.8
+    nrf: 65.7
+    nr: 79.2
+    lim: 13.5
     penalties:
-      satFat: 11.4
+      satFat: 11.1
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "lactose-free plain yoghurt"
-        pct: 69
+        pct: 70
       - name: "cucumber"
-        pct: 24
+        pct: 23
       - name: "chives"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

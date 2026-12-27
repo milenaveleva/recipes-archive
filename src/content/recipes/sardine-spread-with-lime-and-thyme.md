@@ -98,15 +98,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 131
-    energyKj: 550
-    protein_g: 15.7
+    energyKcal: 132
+    energyKj: 551
+    protein_g: 15.8
     fat_g: 5.1
     satFat_g: 0.8
     carbs_g: 6.1
     fiber_g: 0.8
     sugar_g: 3.4
-    sodium_mg: 203
+    sodium_mg: 205
     availableCarb_g: 5.3
   glycemic:
     gi: 39
@@ -129,13 +129,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57
+    nrf: 56.9
     nr: 66.8
     lim: 9.8
     penalties:
       satFat: 2.9
       freeSugar: 0.2
-      sodium: 6.7
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "boneless sardines in their own juice"
@@ -148,7 +148,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 149
-    selenium: 39
+    selenium: 40
     niacin: 30
     calcium: 18
     phosphorus: 17
@@ -156,7 +156,7 @@ nutrition:
     vitD: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 35.7
+    minimallyProcessedPct: 35.6
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

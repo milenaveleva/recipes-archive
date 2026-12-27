@@ -108,11 +108,11 @@ nutrition:
     protein_g: 32.6
     fat_g: 28.7
     satFat_g: 5.1
-    carbs_g: 60.6
+    carbs_g: 60.1
     fiber_g: 10
     sugar_g: 5.5
     sodium_mg: 88
-    availableCarb_g: 50.6
+    availableCarb_g: 50.1
   glycemic:
     gi: 50
     gl: 25
@@ -144,7 +144,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "white quinoa"
-        pct: 44
+        pct: 45
       - name: "salmon fillet"
         pct: 28
       - name: "avocado"

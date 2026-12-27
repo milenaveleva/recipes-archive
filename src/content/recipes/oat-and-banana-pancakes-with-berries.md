@@ -103,23 +103,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2233
+    energyKcal: 536
+    energyKj: 2241
     protein_g: 19.9
     fat_g: 19.5
     satFat_g: 4.9
-    carbs_g: 74.8
+    carbs_g: 74.1
     fiber_g: 10.4
     sugar_g: 23.6
     sodium_mg: 128
-    availableCarb_g: 64.4
+    availableCarb_g: 63.7
   glycemic:
     gi: 55
     gl: 35
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: B
     points: 1
@@ -133,8 +133,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.8
-    nr: 38.6
+    nrf: 29.7
+    nr: 38.5
     lim: 8.8
     penalties:
       satFat: 4.5
@@ -147,7 +147,7 @@ nutrition:
       - name: "eggs"
         pct: 19
       - name: "ripe bananas"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

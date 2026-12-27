@@ -83,22 +83,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 238
-    energyKj: 996
+    energyKj: 994
     protein_g: 4.3
     fat_g: 13
     satFat_g: 2.9
-    carbs_g: 29.9
+    carbs_g: 29.3
     fiber_g: 7.8
     sugar_g: 14.9
     sodium_mg: 10
-    availableCarb_g: 22.1
+    availableCarb_g: 21.5
   glycemic:
     gi: 49
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: -3
@@ -113,18 +113,18 @@ nutrition:
     score: 6
     band: moderate
     nrf: 34.2
-    nr: 42.9
+    nr: 43
     lim: 8.8
     penalties:
-      satFat: 6
-      freeSugar: 2.5
+      satFat: 6.1
+      freeSugar: 2.6
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "ripe avocado"
         pct: 52
       - name: "banana"
-        pct: 27
+        pct: 26
       - name: "Greek yogurt"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)

@@ -106,7 +106,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 239
-    energyKj: 998
+    energyKj: 999
     protein_g: 7.7
     fat_g: 3.3
     satFat_g: 0.6
@@ -136,8 +136,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 148.4
-    nr: 159.9
+    nrf: 148.3
+    nr: 159.8
     lim: 11.5
     penalties:
       satFat: 1.2

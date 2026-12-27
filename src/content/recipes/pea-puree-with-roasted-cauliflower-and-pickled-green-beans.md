@@ -164,16 +164,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 607
-    energyKj: 2538
+    energyKcal: 618
+    energyKj: 2586
     protein_g: 11.1
     fat_g: 42.2
     satFat_g: 5.9
-    carbs_g: 51.9
+    carbs_g: 51.5
     fiber_g: 10.9
     sugar_g: 32.1
     sodium_mg: 200
-    availableCarb_g: 38.9
+    availableCarb_g: 38.5
   glycemic:
     gi: 46
     gl: 17
@@ -195,21 +195,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40
-    nr: 52.1
-    lim: 12.1
+    nrf: 39.3
+    nr: 51.2
+    lim: 11.9
     penalties:
-      satFat: 4.9
-      freeSugar: 5.8
+      satFat: 4.8
+      freeSugar: 5.7
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 55
+        pct: 54
       - name: "honey"
-        pct: 12
-      - name: "frozen green peas"
         pct: 11
+      - name: "frozen green peas"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -232,8 +232,8 @@ nutrition:
     choline: 18
     vitA: 10
   processing:
-    minimallyProcessedPct: 89.5
-    ultraProcessedPct: 6.8
+    minimallyProcessedPct: 89.6
+    ultraProcessedPct: 6.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -247,18 +247,18 @@ nutrition:
     load: 21.382
     estimatedShare: 0.029
     ratios:
-      oligos: 19.775
+      oligos: 19.782
       fructose: 10.644
       polyols: 21.382
       lactose: 0
     perServing:
       fructan_g: 3.723
-      gos_g: 0.291
+      gos_g: 0.293
       excessFructose_g: 1.597
       lactose_g: 0
       sorbitol_g: 0.077
       mannitol_g: 4.276
-      total_g: 9.964
+      total_g: 9.966
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

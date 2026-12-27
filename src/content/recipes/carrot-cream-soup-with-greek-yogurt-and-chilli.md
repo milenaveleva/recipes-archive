@@ -134,22 +134,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 170
-    energyKj: 713
+    energyKj: 712
     protein_g: 2.7
     fat_g: 9.7
     satFat_g: 2.7
-    carbs_g: 19.8
+    carbs_g: 19.1
     fiber_g: 3.3
     sugar_g: 12.5
     sodium_mg: 636
-    availableCarb_g: 16.5
+    availableCarb_g: 15.8
   glycemic:
     gi: 37
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: C
     points: 3
@@ -163,8 +163,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.9
-    nr: 89.9
+    nrf: 60
+    nr: 90
     lim: 30
     penalties:
       satFat: 8
@@ -175,7 +175,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 35
       - name: "carrots"
-        pct: 23
+        pct: 22
       - name: "fat-free Greek yogurt"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -190,8 +190,8 @@ nutrition:
     potassium: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 93.3
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 93.2
+    ultraProcessedPct: 6.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

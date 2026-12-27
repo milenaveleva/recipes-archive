@@ -136,16 +136,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 431
-    energyKj: 1804
+    energyKcal: 432
+    energyKj: 1806
     protein_g: 31.4
     fat_g: 8.5
     satFat_g: 1.2
-    carbs_g: 65.1
+    carbs_g: 65
     fiber_g: 15.5
     sugar_g: 6.2
-    sodium_mg: 392
-    availableCarb_g: 49.6
+    sodium_mg: 394
+    availableCarb_g: 49.5
   glycemic:
     gi: 40
     gl: 19
@@ -167,8 +167,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.7
-    nr: 67.2
+    nrf: 61.6
+    nr: 67.1
     lim: 5.5
     penalties:
       satFat: 1.4
@@ -177,7 +177,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 42
+        pct: 41
       - name: "firm tofu"
         pct: 24
       - name: "quinoa"

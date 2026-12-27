@@ -93,7 +93,7 @@ nutrition:
     nr: 80.7
     lim: 17.2
     penalties:
-      satFat: 8.4
+      satFat: 8.3
       freeSugar: 0
       sodium: 8.9
     coverage: 1

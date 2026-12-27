@@ -104,16 +104,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 561
-    energyKj: 2347
+    energyKcal: 562
+    energyKj: 2351
     protein_g: 18.9
     fat_g: 20.6
     satFat_g: 4.8
-    carbs_g: 83.1
+    carbs_g: 82.4
     fiber_g: 15.9
     sugar_g: 16.3
     sodium_mg: 1001
-    availableCarb_g: 67.1
+    availableCarb_g: 66.4
   glycemic:
     gi: 46
     gl: 30
@@ -135,13 +135,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.2
-    nr: 48.2
+    nrf: 36.1
+    nr: 48.1
     lim: 12
     penalties:
       satFat: 4.3
       freeSugar: 0
-      sodium: 7.8
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -173,7 +173,7 @@ nutrition:
     calcium: 14
     vitB12: 13
   processing:
-    minimallyProcessedPct: 77.7
+    minimallyProcessedPct: 77.8
     ultraProcessedPct: 10.1
     band: moderately-processed
     containsUltraProcessed: true

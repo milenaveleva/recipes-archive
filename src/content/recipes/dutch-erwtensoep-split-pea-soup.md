@@ -102,15 +102,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 299
-    energyKj: 1251
+    energyKj: 1249
     protein_g: 17.4
     fat_g: 1.5
     satFat_g: 0.3
-    carbs_g: 58.6
+    carbs_g: 58.2
     fiber_g: 9.3
     sugar_g: 6
     sodium_mg: 1017
-    availableCarb_g: 49.2
+    availableCarb_g: 48.8
   glycemic:
     gi: 32
     gl: 15
@@ -131,9 +131,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.4
+    nrf: 38.5
     nr: 54.2
-    lim: 15.7
+    lim: 15.8
     penalties:
       satFat: 0.5
       freeSugar: 0.5
@@ -143,7 +143,7 @@ nutrition:
       - name: "green split peas"
         pct: 74
       - name: "potato"
-        pct: 13
+        pct: 12
       - name: "vegetable broth"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)

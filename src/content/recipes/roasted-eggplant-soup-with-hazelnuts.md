@@ -113,16 +113,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 495
-    energyKj: 2069
+    energyKcal: 496
+    energyKj: 2076
     protein_g: 7.7
     fat_g: 39.5
     satFat_g: 5.3
-    carbs_g: 31.6
+    carbs_g: 31.5
     fiber_g: 8.9
     sugar_g: 13.8
     sodium_mg: 55
-    availableCarb_g: 22.5
+    availableCarb_g: 22.3
   glycemic:
     gi: 56
     gl: 12
@@ -144,8 +144,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.6
-    nr: 33.5
+    nrf: 27.5
+    nr: 33.3
     lim: 5.8
     penalties:
       satFat: 5.3
@@ -154,7 +154,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 46
+        pct: 45
       - name: "hazelnuts"
         pct: 26
       - name: "oat milk"
@@ -179,7 +179,7 @@ nutrition:
     iron: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 88.5
+    minimallyProcessedPct: 88.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

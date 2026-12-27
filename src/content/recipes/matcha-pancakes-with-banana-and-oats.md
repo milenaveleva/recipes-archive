@@ -68,15 +68,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 394
-    energyKj: 1650
+    energyKj: 1649
     protein_g: 9.3
     fat_g: 11.8
     satFat_g: 2.8
-    carbs_g: 66.9
+    carbs_g: 66.6
     fiber_g: 8.2
     sugar_g: 25.5
     sodium_mg: 27
-    availableCarb_g: 58.7
+    availableCarb_g: 58.4
   glycemic:
     gi: 55
     gl: 32
@@ -145,15 +145,15 @@ nutrition:
       oligos: 2.426
       fructose: 0
       polyols: 0.493
-      lactose: 1.741
+      lactose: 1.736
     perServing:
       fructan_g: 0.438
       gos_g: 0.165
       excessFructose_g: 0
-      lactose_g: 1.741
+      lactose_g: 1.736
       sorbitol_g: 0.099
       mannitol_g: 0
-      total_g: 2.442
+      total_g: 2.437
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

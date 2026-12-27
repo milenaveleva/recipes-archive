@@ -76,11 +76,11 @@ nutrition:
     protein_g: 2.8
     fat_g: 1.5
     satFat_g: 0.2
-    carbs_g: 13
+    carbs_g: 12.7
     fiber_g: 4
     sugar_g: 5.5
     sodium_mg: 10
-    availableCarb_g: 9
+    availableCarb_g: 8.7
   glycemic:
     gi: 39
     gl: 2
@@ -102,8 +102,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 106.2
-    nr: 109
+    nrf: 106.3
+    nr: 109.1
     lim: 2.7
     penalties:
       satFat: 1.8
@@ -112,7 +112,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "green beans"
-        pct: 51
+        pct: 52
       - name: "shallot"
         pct: 21
       - name: "extra virgin olive oil"

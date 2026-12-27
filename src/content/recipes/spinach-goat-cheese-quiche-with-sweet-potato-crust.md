@@ -115,7 +115,7 @@ nutrition:
     sodium_mg: 160
     availableCarb_g: 11.7
   glycemic:
-    gi: 75
+    gi: 76
     gl: 9
     giBand: high
     glBand: low
@@ -135,7 +135,7 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64
+    nrf: 64.1
     nr: 78.3
     lim: 14.2
     penalties:

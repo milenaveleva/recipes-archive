@@ -121,14 +121,14 @@ nutrition:
     protein_g: 14.9
     fat_g: 1.2
     satFat_g: 0.2
-    carbs_g: 92.4
+    carbs_g: 90.1
     fiber_g: 16.5
     sugar_g: 22
     sodium_mg: 41
-    availableCarb_g: 75.9
+    availableCarb_g: 73.6
   glycemic:
     gi: 56
-    gl: 40
+    gl: 39
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -147,7 +147,7 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 87.4
+    nrf: 87.5
     nr: 91.2
     lim: 3.7
     penalties:
@@ -161,7 +161,7 @@ nutrition:
       - name: "frozen peas"
         pct: 18
       - name: "cherry tomatoes"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

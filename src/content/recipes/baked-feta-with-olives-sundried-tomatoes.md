@@ -87,7 +87,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 151
-    energyKj: 630
+    energyKj: 631
     protein_g: 6.5
     fat_g: 13.1
     satFat_g: 6.2
@@ -124,7 +124,7 @@ nutrition:
     penalties:
       satFat: 20.5
       freeSugar: 0
-      sodium: 22.6
+      sodium: 22.5
     coverage: 1
     energySources:
       - name: "feta"

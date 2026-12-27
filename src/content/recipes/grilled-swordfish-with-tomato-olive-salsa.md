@@ -172,15 +172,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 296
-    energyKj: 1236
+    energyKj: 1240
     protein_g: 20.3
     fat_g: 22.2
     satFat_g: 3.6
-    carbs_g: 4.5
+    carbs_g: 4.4
     fiber_g: 1.9
     sugar_g: 2.1
     sodium_mg: 453
-    availableCarb_g: 2.7
+    availableCarb_g: 2.6
   glycemic:
     gi: 39
     gl: 1
@@ -202,13 +202,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.4
-    nr: 40.3
-    lim: 12.9
+    nrf: 27.3
+    nr: 40.1
+    lim: 12.8
     penalties:
       satFat: 6.2
       freeSugar: 0
-      sodium: 6.7
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"

@@ -72,16 +72,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 87
-    energyKj: 363
+    energyKcal: 86
+    energyKj: 361
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 21.4
+    carbs_g: 20.9
     fiber_g: 0.4
     sugar_g: 19.7
     sodium_mg: 4
-    availableCarb_g: 21
+    availableCarb_g: 20.5
   glycemic:
     gi: 54
     gl: 11
@@ -102,19 +102,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -36.7
-    nr: 9
-    lim: 45.7
+    nrf: -36.9
+    nr: 9.1
+    lim: 46
     penalties:
       satFat: 0.2
-      freeSugar: 45.3
+      freeSugar: 45.6
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "raw honey"
         pct: 54
       - name: "apple juice"
-        pct: 45
+        pct: 44
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

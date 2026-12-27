@@ -117,8 +117,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 212
-    energyKj: 887
+    energyKcal: 213
+    energyKj: 890
     protein_g: 7.7
     fat_g: 6.3
     satFat_g: 1.2
@@ -147,9 +147,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 106
-    nr: 115.7
-    lim: 9.8
+    nrf: 105.6
+    nr: 115.3
+    lim: 9.7
     penalties:
       satFat: 2.8
       freeSugar: 6.4
@@ -157,7 +157,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 38
+        pct: 37
       - name: "avocado"
         pct: 29
       - name: "raw honey"

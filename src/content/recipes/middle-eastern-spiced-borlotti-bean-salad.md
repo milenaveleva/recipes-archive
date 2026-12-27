@@ -135,16 +135,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 725
-    energyKj: 3032
+    energyKcal: 726
+    energyKj: 3040
     protein_g: 34.4
     fat_g: 38.6
     satFat_g: 14.1
-    carbs_g: 72.7
+    carbs_g: 71.3
     fiber_g: 25.7
     sugar_g: 15.3
     sodium_mg: 1459
-    availableCarb_g: 47
+    availableCarb_g: 45.7
   glycemic:
     gi: 40
     gl: 16
@@ -166,13 +166,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.3
-    nr: 71
-    lim: 18.7
+    nrf: 52.2
+    nr: 70.8
+    lim: 18.6
     penalties:
-      satFat: 9.8
+      satFat: 9.7
       freeSugar: 0.2
-      sodium: 8.8
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "borlotti beans"
@@ -205,7 +205,7 @@ nutrition:
     potassium: 35
     pantothenicAcid: 33
   processing:
-    minimallyProcessedPct: 72
+    minimallyProcessedPct: 72.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

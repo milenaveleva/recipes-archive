@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 223
-    energyKj: 932
+    energyKcal: 226
+    energyKj: 945
     protein_g: 6.9
     fat_g: 7.1
     satFat_g: 0.9
-    carbs_g: 37.7
+    carbs_g: 37.5
     fiber_g: 9.7
     sugar_g: 12.5
     sodium_mg: 469
-    availableCarb_g: 28
+    availableCarb_g: 27.8
   glycemic:
     gi: 50
     gl: 13
@@ -141,13 +141,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.6
-    nr: 69.2
-    lim: 11.6
+    nrf: 56.8
+    nr: 68.2
+    lim: 11.4
     penalties:
-      satFat: 2.1
+      satFat: 2
       freeSugar: 0.3
-      sodium: 9.2
+      sodium: 9
     coverage: 1
     energySources:
       - name: "parsnips"
@@ -175,8 +175,8 @@ nutrition:
     vitE: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 87.3
-    ultraProcessedPct: 12.7
+    minimallyProcessedPct: 87.1
+    ultraProcessedPct: 12.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

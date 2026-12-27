@@ -77,18 +77,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 290
-    energyKj: 1215
+    energyKj: 1213
     protein_g: 5.2
     fat_g: 15.2
     satFat_g: 2.2
-    carbs_g: 35.4
+    carbs_g: 34.4
     fiber_g: 4.4
-    sugar_g: 2
+    sugar_g: 2.1
     sodium_mg: 18
-    availableCarb_g: 31
+    availableCarb_g: 30
   glycemic:
     gi: 81
-    gl: 24
+    gl: 23
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -107,8 +107,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
-    nr: 44.4
+    nrf: 40.5
+    nr: 44.6
     lim: 4
     penalties:
       satFat: 3.8
@@ -119,7 +119,7 @@ nutrition:
       - name: "waxy potatoes"
         pct: 48
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 35
       - name: "plant-based cooking cream"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -139,8 +139,8 @@ nutrition:
     vitK: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 86.8
-    ultraProcessedPct: 13.2
+    minimallyProcessedPct: 86.6
+    ultraProcessedPct: 13.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -150,21 +150,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.742
+    load: 6.749
     estimatedShare: 0
     ratios:
-      oligos: 6.742
+      oligos: 6.749
       fructose: 0.094
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.238
-      gos_g: 0.158
+      gos_g: 0.16
       excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.41
+      total_g: 1.412
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

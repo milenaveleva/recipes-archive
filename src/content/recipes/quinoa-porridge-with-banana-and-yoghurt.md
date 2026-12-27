@@ -86,19 +86,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 376
-    energyKj: 1575
+    energyKcal: 378
+    energyKj: 1580
     protein_g: 11.3
     fat_g: 7.9
     satFat_g: 1.9
-    carbs_g: 67.3
+    carbs_g: 67.2
     fiber_g: 4.5
     sugar_g: 21.2
     sodium_mg: 116
-    availableCarb_g: 62.8
+    availableCarb_g: 62.7
   glycemic:
     gi: 57
-    gl: 36
+    gl: 35
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -116,12 +116,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.3
-    nr: 32.3
+    nrf: 26.2
+    nr: 32.2
     lim: 6
     penalties:
       satFat: 2.6
-      freeSugar: 2.2
+      freeSugar: 2.1
       sodium: 1.3
     coverage: 1
     energySources:
@@ -129,8 +129,8 @@ nutrition:
         pct: 47
       - name: "oat milk"
         pct: 30
-      - name: "banana"
-        pct: 9
+      - name: "lactose-free plain yoghurt"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -150,7 +150,7 @@ nutrition:
     iron: 12
     selenium: 10
   processing:
-    minimallyProcessedPct: 69.8
+    minimallyProcessedPct: 69.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

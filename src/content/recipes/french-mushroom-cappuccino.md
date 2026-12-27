@@ -129,16 +129,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 244
-    energyKj: 1022
+    energyKcal: 245
+    energyKj: 1026
     protein_g: 5.6
-    fat_g: 18.1
-    satFat_g: 2.4
-    carbs_g: 15.6
+    fat_g: 18.2
+    satFat_g: 2.5
+    carbs_g: 15.4
     fiber_g: 1.6
     sugar_g: 6.9
     sodium_mg: 595
-    availableCarb_g: 14
+    availableCarb_g: 13.8
   glycemic:
     gi: 41
     gl: 5
@@ -166,7 +166,7 @@ nutrition:
     penalties:
       satFat: 5
       freeSugar: 0.4
-      sodium: 10.6
+      sodium: 10.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -174,7 +174,7 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 24
       - name: "cremini mushrooms"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -193,8 +193,8 @@ nutrition:
     vitB6: 14
     iron: 11
   processing:
-    minimallyProcessedPct: 63.1
-    ultraProcessedPct: 27.6
+    minimallyProcessedPct: 62.8
+    ultraProcessedPct: 27.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -209,18 +209,18 @@ nutrition:
     load: 11.207
     estimatedShare: 0.049
     ratios:
-      oligos: 10.778
+      oligos: 10.789
       fructose: 0.348
       polyols: 11.207
       lactose: 0
     perServing:
-      fructan_g: 1.971
-      gos_g: 0.267
+      fructan_g: 1.972
+      gos_g: 0.269
       excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0.115
       mannitol_g: 2.242
-      total_g: 4.647
+      total_g: 4.65
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

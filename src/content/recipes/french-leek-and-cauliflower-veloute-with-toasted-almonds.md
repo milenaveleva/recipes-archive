@@ -110,10 +110,10 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 313
-    energyKj: 1309
+    energyKcal: 315
+    energyKj: 1317
     protein_g: 8.1
-    fat_g: 21.3
+    fat_g: 21.4
     satFat_g: 2.6
     carbs_g: 25.9
     fiber_g: 6
@@ -141,8 +141,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.2
-    nr: 74.8
+    nrf: 61.9
+    nr: 74.5
     lim: 12.6
     penalties:
       satFat: 4.2
@@ -154,7 +154,7 @@ nutrition:
         pct: 29
       - name: "leeks"
         pct: 20
-      - name: "flaked almonds"
+      - name: "plant-based cooking cream"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -164,7 +164,7 @@ nutrition:
     vitE: 49
     manganese: 45
     copper: 39
-    folate: 30
+    folate: 31
     vitB6: 29
     pantothenicAcid: 22
     magnesium: 20
@@ -178,8 +178,8 @@ nutrition:
     phosphorus: 13
     calcium: 10
   processing:
-    minimallyProcessedPct: 78.4
-    ultraProcessedPct: 21.6
+    minimallyProcessedPct: 78.3
+    ultraProcessedPct: 21.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -190,21 +190,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.606
+    load: 33.616
     estimatedShare: 0.054
     ratios:
-      oligos: 33.606
+      oligos: 33.616
       fructose: 3.438
       polyols: 17.606
       lactose: 0
     perServing:
       fructan_g: 6.396
-      gos_g: 0.42
+      gos_g: 0.423
       excessFructose_g: 0.516
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 3.521
-      total_g: 10.853
+      total_g: 10.856
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

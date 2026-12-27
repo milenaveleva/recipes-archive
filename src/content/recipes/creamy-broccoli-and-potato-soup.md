@@ -105,23 +105,23 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1170
+    energyKcal: 277
+    energyKj: 1161
     protein_g: 11
     fat_g: 1.3
     satFat_g: 0.3
-    carbs_g: 62.4
+    carbs_g: 58.9
     fiber_g: 12.1
     sugar_g: 8.5
     sodium_mg: 123
-    availableCarb_g: 49.6
+    availableCarb_g: 46.1
   glycemic:
     gi: 54
-    gl: 25
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -1
@@ -136,8 +136,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 156
-    nr: 158.9
+    nrf: 157.3
+    nr: 160.2
     lim: 2.9
     penalties:
       satFat: 0.6
@@ -148,7 +148,7 @@ nutrition:
       - name: "potatoes"
         pct: 57
       - name: "broccoli"
-        pct: 22
+        pct: 21
       - name: "carrot"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)

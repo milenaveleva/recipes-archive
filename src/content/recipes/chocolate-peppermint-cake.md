@@ -192,13 +192,13 @@ nutrition:
     energyKcal: 270
     energyKj: 1128
     protein_g: 2.7
-    fat_g: 12
+    fat_g: 12.1
     satFat_g: 2.6
-    carbs_g: 37.9
+    carbs_g: 37.8
     fiber_g: 1.6
     sugar_g: 23.8
-    sodium_mg: 59
-    availableCarb_g: 36.3
+    sodium_mg: 60
+    availableCarb_g: 36.2
   glycemic:
     gi: 66
     gl: 24
@@ -242,8 +242,8 @@ nutrition:
     vitE: 16
     magnesium: 10
   processing:
-    minimallyProcessedPct: 87.1
-    ultraProcessedPct: 11.9
+    minimallyProcessedPct: 87
+    ultraProcessedPct: 12
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -254,16 +254,16 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.118
+    load: 0.119
     estimatedShare: 0.012
     ratios:
-      oligos: 0.118
+      oligos: 0.119
       fructose: 0.004
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.004
-      gos_g: 0.031
+      gos_g: 0.032
       excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0

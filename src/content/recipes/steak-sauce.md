@@ -106,16 +106,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 30
-    energyKj: 126
+    energyKcal: 31
+    energyKj: 129
     protein_g: 0.2
     fat_g: 1.2
     satFat_g: 0.2
-    carbs_g: 4.6
+    carbs_g: 4.5
     fiber_g: 0.1
     sugar_g: 3.7
-    sodium_mg: 159
-    availableCarb_g: 4.5
+    sodium_mg: 160
+    availableCarb_g: 4.4
   glycemic:
     gi: 63
     gl: 3
@@ -130,7 +130,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.001
@@ -138,25 +138,25 @@ nutrition:
     score: 2
     band: poor
     nrf: 0.8
-    nr: 42.7
-    lim: 41.9
+    nr: 41.7
+    lim: 41
     penalties:
-      satFat: 3.1
-      freeSugar: 15.7
-      sodium: 23
+      satFat: 3
+      freeSugar: 15.4
+      sodium: 22.6
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 34
+        pct: 33
       - name: "Worcestershire sauce"
-        pct: 21
+        pct: 20
       - name: "balsamic vinegar"
-        pct: 14
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 61.3
-    ultraProcessedPct: 25.6
+    minimallyProcessedPct: 62.1
+    ultraProcessedPct: 25
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

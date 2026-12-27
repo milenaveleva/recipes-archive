@@ -145,22 +145,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 421
-    energyKj: 1763
+    energyKj: 1761
     protein_g: 13.1
     fat_g: 21
     satFat_g: 2.6
-    carbs_g: 50.1
+    carbs_g: 49.4
     fiber_g: 10.3
     sugar_g: 12.8
     sodium_mg: 313
-    availableCarb_g: 39.8
+    availableCarb_g: 39
   glycemic:
     gi: 44
     gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: -4
@@ -176,7 +176,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 44.7
-    nr: 51.6
+    nr: 51.7
     lim: 6.9
     penalties:
       satFat: 3.1
@@ -185,7 +185,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 29
       - name: "whole-wheat pitas"
         pct: 20
       - name: "chickpeas"
@@ -214,7 +214,7 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 71.4
-    ultraProcessedPct: 20.4
+    ultraProcessedPct: 20.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

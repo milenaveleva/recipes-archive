@@ -53,23 +53,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 58
-    energyKj: 241
+    energyKcal: 57
+    energyKj: 240
     protein_g: 0.8
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 13.7
+    carbs_g: 12.8
     fiber_g: 1
     sugar_g: 11
     sodium_mg: 6
-    availableCarb_g: 12.7
+    availableCarb_g: 11.7
   glycemic:
-    gi: 60
-    gl: 8
+    gi: 59
+    gl: 7
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: -2
@@ -84,19 +84,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.7
-    nr: 65.7
-    lim: 37
+    nrf: 28.9
+    nr: 66.1
+    lim: 37.2
     penalties:
       satFat: 0.4
-      freeSugar: 36.2
+      freeSugar: 36.4
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "brown sugar"
         pct: 63
       - name: "rhubarb"
-        pct: 20
+        pct: 19
       - name: "orange juice"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)

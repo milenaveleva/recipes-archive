@@ -149,15 +149,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 430
-    energyKj: 1798
+    energyKj: 1800
     protein_g: 15.2
     fat_g: 22.8
     satFat_g: 3.5
-    carbs_g: 46.4
+    carbs_g: 46.1
     fiber_g: 10.2
     sugar_g: 14.2
-    sodium_mg: 151
-    availableCarb_g: 35.7
+    sodium_mg: 155
+    availableCarb_g: 35.5
   glycemic:
     gi: 39
     gl: 13
@@ -178,13 +178,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 72.7
+    nrf: 72.6
     nr: 80.3
     lim: 7.6
     penalties:
       satFat: 4.1
       freeSugar: 2
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "cashews"
@@ -208,7 +208,7 @@ nutrition:
     vitB6: 27
     phosphorus: 27
     zinc: 26
-    vitE: 24
+    vitE: 25
     iron: 21
     riboflavin: 20
     potassium: 18
@@ -216,7 +216,7 @@ nutrition:
     selenium: 15
     calcium: 11
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

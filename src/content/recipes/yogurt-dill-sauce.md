@@ -72,8 +72,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 27
-    energyKj: 112
+    energyKcal: 28
+    energyKj: 117
     protein_g: 1.4
     fat_g: 1.5
     satFat_g: 0.7
@@ -103,13 +103,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.5
-    nr: 61.8
-    lim: 25.4
+    nrf: 35.2
+    nr: 59.6
+    lim: 24.5
     penalties:
-      satFat: 13.4
+      satFat: 13
       freeSugar: 0
-      sodium: 11.9
+      sodium: 11.5
     coverage: 1
     energySources:
       - name: "lactose-free plain yogurt"

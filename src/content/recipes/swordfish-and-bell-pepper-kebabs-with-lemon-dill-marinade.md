@@ -97,16 +97,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 255
-    energyKj: 1069
+    energyKcal: 256
+    energyKj: 1070
     protein_g: 20
     fat_g: 17.5
     satFat_g: 3
-    carbs_g: 5.1
+    carbs_g: 4.7
     fiber_g: 0.9
     sugar_g: 2.8
-    sodium_mg: 126
-    availableCarb_g: 3.6
+    sodium_mg: 128
+    availableCarb_g: 3.2
   glycemic:
     gi: 32
     gl: 1
@@ -134,11 +134,11 @@ nutrition:
     penalties:
       satFat: 5.8
       freeSugar: 0.2
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 48
+        pct: 47
       - name: "swordfish"
         pct: 41
       - name: "red bell peppers"
@@ -155,7 +155,7 @@ nutrition:
     vitB6: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 98.9
+    minimallyProcessedPct: 98.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

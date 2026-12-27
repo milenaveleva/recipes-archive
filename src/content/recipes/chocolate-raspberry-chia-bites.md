@@ -62,23 +62,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 84
-    energyKj: 352
+    energyKcal: 85
+    energyKj: 354
     protein_g: 1.4
     fat_g: 5.5
     satFat_g: 2.6
-    carbs_g: 8.8
+    carbs_g: 8.6
     fiber_g: 2.8
     sugar_g: 4.7
     sodium_mg: 2
-    availableCarb_g: 6
+    availableCarb_g: 5.8
   glycemic:
     gi: 40
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 89
   nutriScore:
     grade: C
     points: 9
@@ -92,12 +92,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.3
-    nr: 46.3
-    lim: 25
+    nrf: 21.2
+    nr: 46.1
+    lim: 24.9
     penalties:
-      satFat: 15.3
-      freeSugar: 9.6
+      satFat: 15.2
+      freeSugar: 9.5
       sodium: 0.1
     coverage: 1
     energySources:
@@ -106,15 +106,15 @@ nutrition:
       - name: "chia seeds"
         pct: 11
       - name: "frozen raspberries"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 25
     manganese: 17
   processing:
-    minimallyProcessedPct: 31.6
-    ultraProcessedPct: 68.4
+    minimallyProcessedPct: 31.9
+    ultraProcessedPct: 68.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

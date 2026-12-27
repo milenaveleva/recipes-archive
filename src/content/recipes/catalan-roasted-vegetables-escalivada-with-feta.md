@@ -109,8 +109,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 341
-    energyKj: 1429
+    energyKcal: 345
+    energyKj: 1442
     protein_g: 11.6
     fat_g: 24.8
     satFat_g: 7.6
@@ -140,19 +140,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 70.8
-    nr: 90.8
-    lim: 20
+    nrf: 70.1
+    nr: 89.9
+    lim: 19.8
     penalties:
-      satFat: 11.1
+      satFat: 11
       freeSugar: 0
-      sodium: 8.9
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 31
       - name: "feta cheese"
-        pct: 30
+        pct: 29
       - name: "flaked almonds"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -179,7 +179,7 @@ nutrition:
     selenium: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 70.3
+    minimallyProcessedPct: 70.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

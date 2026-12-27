@@ -88,16 +88,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 32
+    energyKcal: 31
     energyKj: 132
     protein_g: 1
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 7.1
+    carbs_g: 6.9
     fiber_g: 0.9
     sugar_g: 5.2
     sodium_mg: 13
-    availableCarb_g: 6.1
+    availableCarb_g: 5.9
   glycemic:
     gi: 41
     gl: 2
@@ -119,9 +119,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.7
-    nr: 102.2
-    lim: 22.5
+    nrf: 79.9
+    nr: 102.4
+    lim: 22.6
     penalties:
       satFat: 0.4
       freeSugar: 20.3
@@ -131,7 +131,7 @@ nutrition:
       - name: "tomato paste"
         pct: 60
       - name: "raw honey"
-        pct: 18
+        pct: 19
       - name: "apple juice"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)

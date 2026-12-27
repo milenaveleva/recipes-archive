@@ -184,23 +184,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 205
-    energyKj: 859
+    energyKcal: 207
+    energyKj: 865
     protein_g: 12.2
     fat_g: 1.3
     satFat_g: 0.3
-    carbs_g: 44.6
+    carbs_g: 43.7
     fiber_g: 13.4
     sugar_g: 20.9
     sodium_mg: 196
-    availableCarb_g: 26.9
+    availableCarb_g: 26
   glycemic:
-    gi: 28
+    gi: 27
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 40
+    measuredGiPct: 39
   nutriScore:
     grade: A
     points: -4
@@ -215,9 +215,9 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 190.5
-    nr: 205.1
-    lim: 14.6
+    nrf: 189.8
+    nr: 204.3
+    lim: 14.5
     penalties:
       satFat: 0.7
       freeSugar: 9.7
@@ -225,9 +225,9 @@ nutrition:
     coverage: 0.97
     energySources:
       - name: "cauliflower"
-        pct: 34
+        pct: 35
       - name: "freshly squeezed orange juice"
-        pct: 15
+        pct: 14
       - name: "nori sheets"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)

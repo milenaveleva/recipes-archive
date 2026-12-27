@@ -82,15 +82,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 72
-    energyKj: 299
+    energyKj: 301
     protein_g: 1
     fat_g: 3.7
     satFat_g: 0.6
-    carbs_g: 10.1
+    carbs_g: 9.8
     fiber_g: 3
     sugar_g: 4.9
     sodium_mg: 70
-    availableCarb_g: 7.1
+    availableCarb_g: 6.8
   glycemic:
     gi: 32
     gl: 2
@@ -112,8 +112,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 153.5
-    nr: 161.8
+    nrf: 153.2
+    nr: 161.4
     lim: 8.3
     penalties:
       satFat: 4
@@ -122,7 +122,7 @@ nutrition:
     coverage: 0.99
     energySources:
       - name: "carrots"
-        pct: 54
+        pct: 53
       - name: "olive oil"
         pct: 42
     version: NRF9.3 (vitamin E, free sugars)

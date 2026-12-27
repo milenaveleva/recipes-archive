@@ -101,23 +101,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 741
+    energyKcal: 178
+    energyKj: 743
     protein_g: 5.1
     fat_g: 1.1
     satFat_g: 0.2
-    carbs_g: 39.6
+    carbs_g: 38.4
     fiber_g: 5
     sugar_g: 27
     sodium_mg: 33
-    availableCarb_g: 33.7
+    availableCarb_g: 32.4
   glycemic:
     gi: 45
-    gl: 14
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -4
@@ -132,8 +132,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 112.1
-    nr: 114
+    nrf: 111.7
+    nr: 113.6
     lim: 1.9
     penalties:
       satFat: 0.5
@@ -142,9 +142,9 @@ nutrition:
     coverage: 0.99
     energySources:
       - name: "seedless watermelon"
-        pct: 56
+        pct: 55
       - name: "tomatoes"
-        pct: 19
+        pct: 20
       - name: "English cucumber"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)

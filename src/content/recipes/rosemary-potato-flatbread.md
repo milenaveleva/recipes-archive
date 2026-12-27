@@ -82,19 +82,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 538
-    energyKj: 2251
+    energyKcal: 544
+    energyKj: 2276
     protein_g: 9.8
     fat_g: 0.7
     satFat_g: 0.2
-    carbs_g: 128.9
-    fiber_g: 11.5
+    carbs_g: 128.5
+    fiber_g: 11.6
     sugar_g: 3.9
     sodium_mg: 31
-    availableCarb_g: 117.4
+    availableCarb_g: 116.9
   glycemic:
     gi: 83
-    gl: 96
+    gl: 95
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -113,8 +113,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.3
-    nr: 45.7
+    nrf: 45
+    nr: 45.4
     lim: 0.4
     penalties:
       satFat: 0.2
@@ -123,22 +123,22 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 63
+        pct: 61
       - name: "cassava flour"
-        pct: 19
+        pct: 21
       - name: "potato starch"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 79
-    vitB6: 78
-    copper: 62
+    vitB6: 79
+    copper: 63
     potassium: 43
     niacin: 40
-    manganese: 37
-    magnesium: 28
-    thiamin: 27
+    manganese: 38
+    magnesium: 29
+    thiamin: 28
     pantothenicAcid: 25
     iron: 24
     phosphorus: 23
@@ -156,21 +156,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.764
-    estimatedShare: 0.023
+    load: 4.939
+    estimatedShare: 0.024
     ratios:
-      oligos: 4.764
+      oligos: 4.939
       fructose: 0.197
       polyols: 0.011
       lactose: 0
     perServing:
-      fructan_g: 0.914
-      gos_g: 0.038
+      fructan_g: 0.948
+      gos_g: 0.04
       excessFructose_g: 0.03
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 0.984
+      total_g: 1.019
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

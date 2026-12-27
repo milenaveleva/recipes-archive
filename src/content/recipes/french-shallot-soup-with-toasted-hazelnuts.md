@@ -92,16 +92,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 330
-    energyKj: 1381
+    energyKcal: 331
+    energyKj: 1384
     protein_g: 6.7
-    fat_g: 23.4
+    fat_g: 23.5
     satFat_g: 2.7
-    carbs_g: 25.9
+    carbs_g: 25.6
     fiber_g: 5.4
-    sugar_g: 11.9
+    sugar_g: 12
     sodium_mg: 543
-    availableCarb_g: 20.5
+    availableCarb_g: 20.2
   glycemic:
     gi: 31
     gl: 4
@@ -124,12 +124,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 29.3
-    nr: 40.7
+    nr: 40.8
     lim: 11.4
     penalties:
       satFat: 4
       freeSugar: 0.2
-      sodium: 7.2
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "shallots"
@@ -147,8 +147,8 @@ nutrition:
     vitB6: 31
     thiamin: 15
     iron: 14
+    magnesium: 14
     folate: 13
-    magnesium: 13
     potassium: 13
     pantothenicAcid: 12
     vitK: 11
@@ -156,8 +156,8 @@ nutrition:
     phosphorus: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 79.8
-    ultraProcessedPct: 20.2
+    minimallyProcessedPct: 79.5
+    ultraProcessedPct: 20.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -168,21 +168,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 61.745
+    load: 61.756
     estimatedShare: 0.03
     ratios:
-      oligos: 61.745
+      oligos: 61.756
       fructose: 2.5
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 11.974
-      gos_g: 0.481
+      fructan_g: 11.975
+      gos_g: 0.484
       excessFructose_g: 0.375
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 12.83
+      total_g: 12.834
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

@@ -52,16 +52,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 92
-    energyKj: 383
+    energyKcal: 91
+    energyKj: 382
     protein_g: 1.2
     fat_g: 5.4
     satFat_g: 0.8
-    carbs_g: 11.2
+    carbs_g: 10.8
     fiber_g: 3.3
     sugar_g: 5.3
     sodium_mg: 83
-    availableCarb_g: 7.9
+    availableCarb_g: 7.5
   glycemic:
     gi: 31
     gl: 2
@@ -83,8 +83,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 146.6
-    nr: 155.1
+    nrf: 146.7
+    nr: 155.2
     lim: 8.5
     penalties:
       satFat: 4.5
@@ -95,7 +95,7 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 50
       - name: "carrots"
-        pct: 48
+        pct: 47
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

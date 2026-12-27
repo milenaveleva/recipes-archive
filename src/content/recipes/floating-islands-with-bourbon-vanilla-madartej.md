@@ -66,15 +66,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 522
-    energyKj: 2183
+    energyKcal: 524
+    energyKj: 2194
     protein_g: 20.3
-    fat_g: 28.3
+    fat_g: 28.5
     satFat_g: 5.8
     carbs_g: 46
     fiber_g: 0.1
     sugar_g: 38.5
-    sodium_mg: 257
+    sodium_mg: 258
     availableCarb_g: 45.9
   glycemic:
     gi: 58
@@ -96,19 +96,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.9
+    nrf: 11
     nr: 30.4
-    lim: 19.5
+    lim: 19.4
     penalties:
       satFat: 5.6
-      freeSugar: 11.8
+      freeSugar: 11.7
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "eggs"
         pct: 33
       - name: "plant-based cooking cream"
-        pct: 29
+        pct: 30
       - name: "honey"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -133,8 +133,8 @@ nutrition:
     thiamin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 57.5
-    ultraProcessedPct: 29.4
+    minimallyProcessedPct: 57.2
+    ultraProcessedPct: 29.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -147,18 +147,18 @@ nutrition:
     load: 12.975
     estimatedShare: 0
     ratios:
-      oligos: 2.236
+      oligos: 2.263
       fructose: 12.975
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.087
-      gos_g: 0.584
+      gos_g: 0.592
       excessFructose_g: 1.946
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.617
+      total_g: 2.625
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -92,11 +92,11 @@ nutrition:
     protein_g: 28.6
     fat_g: 17.2
     satFat_g: 3.1
-    carbs_g: 61.7
+    carbs_g: 61.6
     fiber_g: 7.7
     sugar_g: 6.1
     sodium_mg: 230
-    availableCarb_g: 54
+    availableCarb_g: 53.8
   glycemic:
     gi: 53
     gl: 28

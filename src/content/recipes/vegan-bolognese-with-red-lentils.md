@@ -142,16 +142,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 560
-    energyKj: 2342
+    energyKcal: 566
+    energyKj: 2368
     protein_g: 23.4
     fat_g: 12.8
     satFat_g: 1.9
-    carbs_g: 95.8
+    carbs_g: 95.6
     fiber_g: 16.1
     sugar_g: 14.5
     sodium_mg: 712
-    availableCarb_g: 79.4
+    availableCarb_g: 79.2
   glycemic:
     gi: 41
     gl: 32
@@ -173,9 +173,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.3
-    nr: 61.2
-    lim: 7.9
+    nrf: 52.7
+    nr: 60.5
+    lim: 7.8
     penalties:
       satFat: 1.7
       freeSugar: 0.7
@@ -185,7 +185,7 @@ nutrition:
       - name: "whole-wheat spaghetti"
         pct: 49
       - name: "tomato passata"
-        pct: 14
+        pct: 15
       - name: "vegan plant-based mince"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -211,7 +211,7 @@ nutrition:
     riboflavin: 24
     calcium: 10
   processing:
-    minimallyProcessedPct: 72.8
+    minimallyProcessedPct: 71.9
     ultraProcessedPct: 12.9
     band: moderately-processed
     containsUltraProcessed: true

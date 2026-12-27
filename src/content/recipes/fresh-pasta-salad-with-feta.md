@@ -125,16 +125,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1364
+    energyKcal: 327
+    energyKj: 1368
     protein_g: 11.3
     fat_g: 13.8
     satFat_g: 4.2
-    carbs_g: 41.9
+    carbs_g: 41.7
     fiber_g: 5.6
-    sugar_g: 5.6
-    sodium_mg: 412
-    availableCarb_g: 36.3
+    sugar_g: 5.7
+    sodium_mg: 414
+    availableCarb_g: 36.1
   glycemic:
     gi: 49
     gl: 17
@@ -156,7 +156,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 26.7
-    nr: 39.7
+    nr: 39.6
     lim: 12.9
     penalties:
       satFat: 6.5
@@ -173,7 +173,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    selenium: 76
+    selenium: 77
     manganese: 70
     vitK: 37
     niacin: 32

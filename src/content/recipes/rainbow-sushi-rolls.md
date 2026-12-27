@@ -127,23 +127,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 421
-    energyKj: 1759
+    energyKcal: 423
+    energyKj: 1771
     protein_g: 27.5
     fat_g: 12.3
     satFat_g: 2.8
-    carbs_g: 51.5
+    carbs_g: 51.4
     fiber_g: 3.3
     sugar_g: 23.1
     sodium_mg: 92
-    availableCarb_g: 48.2
+    availableCarb_g: 48.1
   glycemic:
     gi: 60
     gl: 29
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: 0
@@ -157,13 +157,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.2
-    nr: 39.8
-    lim: 12.6
+    nrf: 27
+    nr: 39.5
+    lim: 12.5
     penalties:
-      satFat: 3.4
-      freeSugar: 8.3
-      sodium: 1
+      satFat: 3.3
+      freeSugar: 8.2
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
@@ -175,7 +175,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitB12: 141
+    vitB12: 140
     niacin: 119
     selenium: 110
     vitB6: 54

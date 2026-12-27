@@ -129,16 +129,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 513
-    energyKj: 2148
+    energyKcal: 515
+    energyKj: 2156
     protein_g: 25.2
     fat_g: 20.9
     satFat_g: 8.9
-    carbs_g: 64.5
+    carbs_g: 63.5
     fiber_g: 15
     sugar_g: 33.9
     sodium_mg: 980
-    availableCarb_g: 47.4
+    availableCarb_g: 46.4
   glycemic:
     gi: 38
     gl: 18
@@ -160,8 +160,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 186.7
-    nr: 203.6
+    nrf: 186.3
+    nr: 203.2
     lim: 16.9
     penalties:
       satFat: 8.6
@@ -172,7 +172,7 @@ nutrition:
       - name: "feta cheese"
         pct: 26
       - name: "Hokkaido pumpkin"
-        pct: 15
+        pct: 14
       - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -200,8 +200,8 @@ nutrition:
     selenium: 21
     choline: 16
   processing:
-    minimallyProcessedPct: 69.6
-    ultraProcessedPct: 4.1
+    minimallyProcessedPct: 69.5
+    ultraProcessedPct: 4.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

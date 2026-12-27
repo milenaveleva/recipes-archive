@@ -107,16 +107,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2442
+    energyKcal: 586
+    energyKj: 2454
     protein_g: 27.2
     fat_g: 48.2
     satFat_g: 7.3
-    carbs_g: 11.1
+    carbs_g: 10.4
     fiber_g: 1.6
     sugar_g: 6.9
     sodium_mg: 307
-    availableCarb_g: 9.4
+    availableCarb_g: 8.8
   glycemic:
     gi: 81
     gl: 6
@@ -138,8 +138,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
-    nr: 53
+    nrf: 42.1
+    nr: 52.7
     lim: 10.6
     penalties:
       satFat: 6.2
@@ -150,7 +150,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 72
       - name: "shrimp"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

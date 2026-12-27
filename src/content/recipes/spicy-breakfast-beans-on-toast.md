@@ -118,19 +118,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 356
-    energyKj: 1491
+    energyKcal: 358
+    energyKj: 1496
     protein_g: 19.4
     fat_g: 10.1
     satFat_g: 4.4
-    carbs_g: 52.3
+    carbs_g: 52
     fiber_g: 10.9
     sugar_g: 9.4
     sodium_mg: 873
-    availableCarb_g: 41.4
+    availableCarb_g: 41.1
   glycemic:
     gi: 48
-    gl: 19
+    gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -149,13 +149,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.2
-    nr: 64.2
-    lim: 18
+    nrf: 46
+    nr: 63.9
+    lim: 17.9
     penalties:
       satFat: 6.2
       freeSugar: 1.1
-      sodium: 10.7
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "white beans"
@@ -188,8 +188,8 @@ nutrition:
     vitB12: 18
     choline: 11
   processing:
-    minimallyProcessedPct: 40.3
-    ultraProcessedPct: 27
+    minimallyProcessedPct: 40.2
+    ultraProcessedPct: 26.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

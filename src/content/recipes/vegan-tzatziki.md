@@ -78,23 +78,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 67
-    energyKj: 279
+    energyKcal: 66
+    energyKj: 278
     protein_g: 2.6
     fat_g: 1.2
     satFat_g: 0.2
-    carbs_g: 11.9
+    carbs_g: 11.7
     fiber_g: 1
     sugar_g: 6.3
     sodium_mg: 18
-    availableCarb_g: 10.9
+    availableCarb_g: 10.6
   glycemic:
     gi: 37
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: 0
@@ -109,7 +109,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.3
+    nrf: 40.4
     nr: 43.3
     lim: 3
     penalties:
@@ -119,14 +119,14 @@ nutrition:
     coverage: 1
     energySources:
       - name: "plain unsweetened cashew yogurt"
-        pct: 81
+        pct: 82
       - name: "cucumber"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 17.6
-    ultraProcessedPct: 81.5
+    minimallyProcessedPct: 17.5
+    ultraProcessedPct: 81.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

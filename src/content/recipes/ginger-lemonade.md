@@ -96,11 +96,11 @@ nutrition:
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 43.3
+    carbs_g: 42.1
     fiber_g: 0.2
     sugar_g: 41.8
     sodium_mg: 8
-    availableCarb_g: 43.1
+    availableCarb_g: 41.9
   glycemic:
     gi: 60
     gl: 25
@@ -123,7 +123,7 @@ nutrition:
     band: poor
     nrf: -35.4
     nr: 12.8
-    lim: 48.1
+    lim: 48.2
     penalties:
       satFat: 0
       freeSugar: 47.9

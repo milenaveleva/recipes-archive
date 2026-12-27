@@ -92,19 +92,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 910
+    energyKcal: 217
+    energyKj: 909
     protein_g: 5.7
     fat_g: 3.4
     satFat_g: 0.5
-    carbs_g: 44.7
+    carbs_g: 42.9
     fiber_g: 7
     sugar_g: 4.8
     sodium_mg: 165
-    availableCarb_g: 37.4
+    availableCarb_g: 35.5
   glycemic:
     gi: 59
-    gl: 22
+    gl: 21
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -116,15 +116,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 8
     band: high
-    nrf: 80
-    nr: 84.7
+    nrf: 80.2
+    nr: 84.9
     lim: 4.7
     penalties:
       satFat: 1
@@ -137,7 +137,7 @@ nutrition:
       - name: "pitted kalamata olives"
         pct: 14
       - name: "cherry tomatoes"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -156,7 +156,7 @@ nutrition:
     phosphorus: 12
     vitE: 11
   processing:
-    minimallyProcessedPct: 85.7
+    minimallyProcessedPct: 85.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

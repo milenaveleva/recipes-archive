@@ -129,16 +129,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 707
-    energyKj: 2960
+    energyKcal: 711
+    energyKj: 2975
     protein_g: 14.2
-    fat_g: 49.4
+    fat_g: 49.5
     satFat_g: 6.7
-    carbs_g: 56.2
+    carbs_g: 56
     fiber_g: 8.9
     sugar_g: 7.9
     sodium_mg: 351
-    availableCarb_g: 46.8
+    availableCarb_g: 46.6
   glycemic:
     gi: 64
     gl: 29
@@ -160,13 +160,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.6
-    nr: 36.5
+    nrf: 29.5
+    nr: 36.4
     lim: 6.9
     penalties:
       satFat: 4.7
       freeSugar: 0
-      sodium: 2.2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -178,7 +178,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 85
+    vitE: 86
     niacin: 71
     copper: 67
     vitK: 64
@@ -199,7 +199,7 @@ nutrition:
     vitA: 12
   processing:
     minimallyProcessedPct: 63.1
-    ultraProcessedPct: 10.8
+    ultraProcessedPct: 11
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -209,21 +209,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.926
+    load: 13.94
     estimatedShare: 0.039
     ratios:
-      oligos: 13.926
+      oligos: 13.94
       fructose: 1.04
       polyols: 1.189
       lactose: 0
     perServing:
       fructan_g: 2.423
-      gos_g: 0.545
+      gos_g: 0.549
       excessFructose_g: 0.156
       lactose_g: 0
       sorbitol_g: 0.046
       mannitol_g: 0.238
-      total_g: 3.408
+      total_g: 3.412
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

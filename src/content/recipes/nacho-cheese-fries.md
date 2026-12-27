@@ -136,16 +136,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 308
-    energyKj: 1289
+    energyKcal: 307
+    energyKj: 1285
     protein_g: 8.5
     fat_g: 0.7
     satFat_g: 0.2
-    carbs_g: 70.8
+    carbs_g: 69.6
     fiber_g: 7.9
     sugar_g: 4.3
     sodium_mg: 43
-    availableCarb_g: 62.8
+    availableCarb_g: 61.6
   glycemic:
     gi: 73
     gl: 44
@@ -167,8 +167,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.5
-    nr: 68.6
+    nrf: 67.7
+    nr: 68.7
     lim: 1
     penalties:
       satFat: 0.3
@@ -179,7 +179,7 @@ nutrition:
       - name: "russet potatoes"
         pct: 55
       - name: "potato"
-        pct: 35
+        pct: 34
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

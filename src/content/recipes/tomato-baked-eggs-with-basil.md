@@ -87,8 +87,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 347
-    energyKj: 1451
+    energyKcal: 350
+    energyKj: 1464
     protein_g: 14.7
     fat_g: 26.4
     satFat_g: 5.5
@@ -118,11 +118,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.5
-    nr: 60.3
-    lim: 9.8
+    nrf: 50
+    nr: 59.8
+    lim: 9.7
     penalties:
-      satFat: 8
+      satFat: 7.9
       freeSugar: 0
       sodium: 1.9
     coverage: 1
@@ -132,7 +132,7 @@ nutrition:
       - name: "eggs"
         pct: 40
       - name: "cherry tomatoes"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 526
-    energyKj: 2200
+    energyKcal: 531
+    energyKj: 2220
     protein_g: 11.2
     fat_g: 12.6
     satFat_g: 1.8
-    carbs_g: 99.9
+    carbs_g: 99.7
     fiber_g: 15.9
     sugar_g: 31.5
     sodium_mg: 16
-    availableCarb_g: 84
+    availableCarb_g: 83.7
   glycemic:
     gi: 60
     gl: 50
@@ -141,17 +141,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 100.5
-    nr: 103.2
-    lim: 2.7
+    nrf: 99.6
+    nr: 102.3
+    lim: 2.6
     penalties:
-      satFat: 1.8
+      satFat: 1.7
       freeSugar: 0.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "kabocha squash"
-        pct: 65
+        pct: 66
       - name: "tahini"
         pct: 15
       - name: "brown rice"

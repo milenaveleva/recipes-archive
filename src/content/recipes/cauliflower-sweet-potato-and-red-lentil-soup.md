@@ -140,8 +140,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 457
-    energyKj: 1912
+    energyKcal: 458
+    energyKj: 1916
     protein_g: 17.1
     fat_g: 15.3
     satFat_g: 2.2
@@ -171,13 +171,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.8
-    nr: 68.7
+    nrf: 58.7
+    nr: 68.5
     lim: 9.8
     penalties:
       satFat: 2.5
       freeSugar: 0.2
-      sodium: 7.2
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "red lentils"
@@ -185,7 +185,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "sweet potato"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

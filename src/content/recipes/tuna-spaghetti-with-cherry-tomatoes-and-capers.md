@@ -112,16 +112,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 690
-    energyKj: 2887
+    energyKcal: 692
+    energyKj: 2896
     protein_g: 39.4
     fat_g: 30.2
     satFat_g: 6.6
-    carbs_g: 70.2
+    carbs_g: 70
     fiber_g: 10.4
     sugar_g: 9.3
     sodium_mg: 1865
-    availableCarb_g: 59.8
+    availableCarb_g: 59.7
   glycemic:
     gi: 47
     gl: 27
@@ -143,13 +143,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.7
-    nr: 48.3
-    lim: 16.6
+    nrf: 31.6
+    nr: 48.1
+    lim: 16.5
     penalties:
       satFat: 4.8
       freeSugar: 0
-      sodium: 11.8
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"

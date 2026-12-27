@@ -140,16 +140,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 97
-    energyKj: 407
-    protein_g: 1.4
-    fat_g: 4.1
+    energyKcal: 100
+    energyKj: 420
+    protein_g: 1.5
+    fat_g: 4.2
     satFat_g: 0.5
-    carbs_g: 14.1
+    carbs_g: 14.7
     fiber_g: 1.2
     sugar_g: 7.2
     sodium_mg: 24
-    availableCarb_g: 13
+    availableCarb_g: 13.4
   glycemic:
     gi: 54
     gl: 7
@@ -159,7 +159,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -170,25 +170,25 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 9.3
-    nr: 26.7
-    lim: 17.4
+    nrf: 10.1
+    nr: 27.1
+    lim: 17
     penalties:
       satFat: 2.7
-      freeSugar: 13.7
-      sodium: 1.1
+      freeSugar: 13.3
+      sodium: 1
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 27
-      - name: "extra virgin olive oil"
-        pct: 23
+        pct: 26
       - name: "oat flour"
-        pct: 23
+        pct: 25
+      - name: "extra virgin olive oil"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 17
+    manganese: 18
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -202,18 +202,18 @@ nutrition:
     load: 3.961
     estimatedShare: 0
     ratios:
-      oligos: 0.194
+      oligos: 0.211
       fructose: 3.96
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.034
-      gos_g: 0.023
+      fructan_g: 0.037
+      gos_g: 0.026
       excessFructose_g: 0.594
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.652
+      total_g: 0.657
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

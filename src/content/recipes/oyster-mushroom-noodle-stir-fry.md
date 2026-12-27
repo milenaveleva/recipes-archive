@@ -126,16 +126,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 499
-    energyKj: 2087
+    energyKcal: 500
+    energyKj: 2092
     protein_g: 16.9
     fat_g: 13.2
     satFat_g: 1.9
-    carbs_g: 84.9
+    carbs_g: 84.8
     fiber_g: 13.3
     sugar_g: 19.1
     sodium_mg: 1063
-    availableCarb_g: 71.5
+    availableCarb_g: 71.4
   glycemic:
     gi: 49
     gl: 35
@@ -156,13 +156,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
-    nr: 56.2
-    lim: 16.4
+    nrf: 39.7
+    nr: 56.1
+    lim: 16.3
     penalties:
       satFat: 1.9
       freeSugar: 5.2
-      sodium: 9.3
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "whole-wheat noodles"
@@ -193,7 +193,7 @@ nutrition:
     vitE: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 43.1
+    minimallyProcessedPct: 43.2
     ultraProcessedPct: 2.8
     band: moderately-processed
     containsUltraProcessed: true

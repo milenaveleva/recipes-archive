@@ -58,19 +58,19 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1585
+    energyKcal: 374
+    energyKj: 1565
     protein_g: 6.6
     fat_g: 1.8
     satFat_g: 0.2
-    carbs_g: 85.2
+    carbs_g: 80
     fiber_g: 1.1
     sugar_g: 68.9
     sodium_mg: 12
-    availableCarb_g: 82.7
+    availableCarb_g: 77.4
   glycemic:
     gi: 49
-    gl: 39
+    gl: 37
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -89,19 +89,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.2
-    nr: 101
-    lim: 36.8
+    nrf: 65
+    nr: 102.3
+    lim: 37.3
     penalties:
       satFat: 0.3
-      freeSugar: 36.4
+      freeSugar: 36.8
       sodium: 0.1
-    coverage: 0.46
+    coverage: 0.45
     energySources:
       - name: "watermelon"
-        pct: 50
+        pct: 51
       - name: "orange juice"
-        pct: 46
+        pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

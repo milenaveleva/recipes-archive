@@ -172,16 +172,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1253
+    energyKcal: 299
+    energyKj: 1252
     protein_g: 15.4
     fat_g: 4.3
     satFat_g: 0.7
-    carbs_g: 55.2
+    carbs_g: 54.8
     fiber_g: 10.3
     sugar_g: 17.7
     sodium_mg: 2986
-    availableCarb_g: 44.4
+    availableCarb_g: 44
   glycemic:
     gi: 42
     gl: 16
@@ -203,13 +203,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.5
-    nr: 92.4
-    lim: 45.9
+    nrf: 46.6
+    nr: 92.6
+    lim: 46
     penalties:
       satFat: 1.2
       freeSugar: 1.4
-      sodium: 43.3
+      sodium: 43.4
     coverage: 1
     energySources:
       - name: "chickpea flour"

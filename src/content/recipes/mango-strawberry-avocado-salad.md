@@ -133,8 +133,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 477
-    energyKj: 1997
+    energyKcal: 479
+    energyKj: 2003
     protein_g: 11.6
     fat_g: 25.3
     satFat_g: 3.6
@@ -163,8 +163,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.4
-    nr: 64.2
+    nrf: 59.2
+    nr: 64
     lim: 4.8
     penalties:
       satFat: 3.7
@@ -173,7 +173,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "tortilla chips"
-        pct: 30
+        pct: 29
       - name: "avocado"
         pct: 23
       - name: "mangoes"
@@ -200,7 +200,7 @@ nutrition:
     vitA: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 70.4
+    minimallyProcessedPct: 70.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

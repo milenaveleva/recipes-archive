@@ -119,18 +119,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 72
-    energyKj: 303
+    energyKcal: 73
+    energyKj: 305
     protein_g: 2.7
     fat_g: 0.6
     satFat_g: 0.1
     carbs_g: 15.3
     fiber_g: 2.6
-    sugar_g: 3.6
-    sodium_mg: 140
+    sugar_g: 3.7
+    sodium_mg: 146
     availableCarb_g: 12.7
   glycemic:
-    gi: 36
+    gi: 37
     gl: 4
     giBand: low
     glBand: low
@@ -150,13 +150,13 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 131.9
-    nr: 141
-    lim: 9
+    nrf: 131
+    nr: 140.4
+    lim: 9.4
     penalties:
       satFat: 0.6
       freeSugar: 0
-      sodium: 8.4
+      sodium: 8.7
     coverage: 0.81
     energySources:
       - name: "shallot"
@@ -175,7 +175,7 @@ nutrition:
     vitB6: 16
     iron: 14
   processing:
-    minimallyProcessedPct: 84.3
+    minimallyProcessedPct: 83.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -107,23 +107,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 957
+    energyKcal: 231
+    energyKj: 966
     protein_g: 4.7
     fat_g: 6.9
     satFat_g: 0.6
-    carbs_g: 43.2
+    carbs_g: 42.4
     fiber_g: 12.4
     sugar_g: 26.7
     sodium_mg: 89
-    availableCarb_g: 30.8
+    availableCarb_g: 30
   glycemic:
     gi: 54
     gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: 0
@@ -137,12 +137,12 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.2
-    nr: 61.4
-    lim: 18.1
+    nrf: 42.8
+    nr: 60.8
+    lim: 18
     penalties:
       satFat: 1.3
-      freeSugar: 15.1
+      freeSugar: 15
       sodium: 1.7
     coverage: 1
     energySources:
@@ -151,7 +151,7 @@ nutrition:
       - name: "chia seeds"
         pct: 30
       - name: "raspberries"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -165,7 +165,7 @@ nutrition:
     zinc: 13
     vitB6: 11
   processing:
-    minimallyProcessedPct: 92.1
+    minimallyProcessedPct: 92.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -151,15 +151,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 279
-    energyKj: 1166
+    energyKj: 1168
     protein_g: 9.4
     fat_g: 1.2
     satFat_g: 0.3
-    carbs_g: 62
+    carbs_g: 61.6
     fiber_g: 7.4
     sugar_g: 11.9
     sodium_mg: 17
-    availableCarb_g: 52.5
+    availableCarb_g: 52.1
   glycemic:
     gi: 57
     gl: 29
@@ -181,8 +181,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63.1
-    nr: 68.2
+    nrf: 63
+    nr: 68.1
     lim: 5.1
     penalties:
       satFat: 0.6
@@ -191,7 +191,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "gold potatoes"
-        pct: 72
+        pct: 71
       - name: "mushrooms"
         pct: 10
       - name: "raw honey"

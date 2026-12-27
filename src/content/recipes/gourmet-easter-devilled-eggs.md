@@ -93,7 +93,7 @@ nutrition:
     carbs_g: 0.7
     fiber_g: 0.1
     sugar_g: 0.4
-    sodium_mg: 188
+    sodium_mg: 189
     availableCarb_g: 0.6
   glycemic:
     gi: 17
@@ -101,7 +101,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 21
+    measuredGiPct: 20
   nutriScore:
     grade: C
     points: 4
@@ -115,13 +115,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.8
+    nrf: 46.7
     nr: 75.3
-    lim: 28.5
+    lim: 28.6
     penalties:
       satFat: 10.1
       freeSugar: 0
-      sodium: 18.4
+      sodium: 18.5
     coverage: 1
     energySources:
       - name: "eggs"
@@ -136,7 +136,7 @@ nutrition:
     selenium: 14
     choline: 11
   processing:
-    minimallyProcessedPct: 83.8
+    minimallyProcessedPct: 83.7
     ultraProcessedPct: 11.7
     band: moderately-processed
     containsUltraProcessed: true

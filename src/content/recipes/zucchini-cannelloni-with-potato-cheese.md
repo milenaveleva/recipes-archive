@@ -175,23 +175,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 742
+    energyKcal: 176
+    energyKj: 738
     protein_g: 6.6
     fat_g: 1
     satFat_g: 0.2
-    carbs_g: 39.3
+    carbs_g: 37.9
     fiber_g: 7.8
     sugar_g: 11.1
     sodium_mg: 267
-    availableCarb_g: 31.4
+    availableCarb_g: 30.1
   glycemic:
     gi: 47
-    gl: 14
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -2
@@ -206,13 +206,13 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 115.6
-    nr: 123
+    nrf: 116.2
+    nr: 123.6
     lim: 7.4
     penalties:
       satFat: 0.6
       freeSugar: 0.2
-      sodium: 6.5
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -242,7 +242,7 @@ nutrition:
     phosphorus: 14
     zinc: 12
   processing:
-    minimallyProcessedPct: 76.5
+    minimallyProcessedPct: 76.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

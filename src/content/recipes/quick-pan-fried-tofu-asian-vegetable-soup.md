@@ -108,23 +108,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1401
+    energyKcal: 334
+    energyKj: 1397
     protein_g: 22.8
     fat_g: 18.2
     satFat_g: 2.6
-    carbs_g: 24.5
+    carbs_g: 23.6
     fiber_g: 9
     sugar_g: 9.8
     sodium_mg: 1769
-    availableCarb_g: 15.2
+    availableCarb_g: 14.2
   glycemic:
-    gi: 22
+    gi: 21
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 25
+    measuredGiPct: 26
   nutriScore:
     grade: B
     points: 1
@@ -139,11 +139,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.8
-    nr: 110.1
-    lim: 27.3
+    nrf: 83
+    nr: 110.4
+    lim: 27.4
     penalties:
-      satFat: 3.8
+      satFat: 3.9
       freeSugar: 0.5
       sodium: 23
     coverage: 1
@@ -153,7 +153,7 @@ nutrition:
       - name: "sunflower oil"
         pct: 25
       - name: "broccoli florets"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -178,7 +178,7 @@ nutrition:
     potassium: 23
     choline: 15
   processing:
-    minimallyProcessedPct: 50.8
+    minimallyProcessedPct: 50.7
     ultraProcessedPct: 5.9
     band: minimally-processed
     containsUltraProcessed: true

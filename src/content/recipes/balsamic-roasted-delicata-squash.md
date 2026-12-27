@@ -98,16 +98,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 84
-    energyKj: 352
+    energyKcal: 86
+    energyKj: 358
     protein_g: 1.5
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 19.7
+    carbs_g: 19.6
     fiber_g: 2.6
     sugar_g: 7.2
-    sodium_mg: 64
-    availableCarb_g: 17.2
+    sodium_mg: 67
+    availableCarb_g: 17
   glycemic:
     gi: 59
     gl: 10
@@ -129,19 +129,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.2
-    nr: 83.6
+    nrf: 75
+    nr: 82.4
     lim: 7.4
     penalties:
       satFat: 0.4
-      freeSugar: 3.7
-      sodium: 3.3
+      freeSugar: 3.6
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "delicata squash"
-        pct: 76
+        pct: 75
       - name: "balsamic vinegar"
-        pct: 8
+        pct: 9
       - name: "honey"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,7 +156,7 @@ nutrition:
     potassium: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 95.4
+    minimallyProcessedPct: 95.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

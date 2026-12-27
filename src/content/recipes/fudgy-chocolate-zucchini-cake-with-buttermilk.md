@@ -106,11 +106,11 @@ nutrition:
     protein_g: 3.9
     fat_g: 5.9
     satFat_g: 1.9
-    carbs_g: 19.8
+    carbs_g: 19.7
     fiber_g: 2.9
     sugar_g: 5.1
     sodium_mg: 87
-    availableCarb_g: 16.9
+    availableCarb_g: 16.8
   glycemic:
     gi: 52
     gl: 9
@@ -153,8 +153,8 @@ nutrition:
     magnesium: 11
     manganese: 10
   processing:
-    minimallyProcessedPct: 74.8
-    ultraProcessedPct: 25.2
+    minimallyProcessedPct: 74.7
+    ultraProcessedPct: 25.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

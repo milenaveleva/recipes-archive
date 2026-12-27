@@ -139,7 +139,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 41
+        pct: 42
       - name: "light brown sugar"
         pct: 31
       - name: "yellow mustard"
@@ -149,7 +149,7 @@ nutrition:
   micronutrients:
     selenium: 19
   processing:
-    minimallyProcessedPct: 74.8
+    minimallyProcessedPct: 74.9
     ultraProcessedPct: 1.8
     band: minimally-processed
     containsUltraProcessed: true

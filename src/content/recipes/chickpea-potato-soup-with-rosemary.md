@@ -154,11 +154,11 @@ nutrition:
     protein_g: 11.8
     fat_g: 6.5
     satFat_g: 0.9
-    carbs_g: 43.2
+    carbs_g: 42.7
     fiber_g: 8.4
     sugar_g: 8.1
-    sodium_mg: 219
-    availableCarb_g: 34.8
+    sodium_mg: 220
+    availableCarb_g: 34.2
   glycemic:
     gi: 45
     gl: 14
@@ -186,7 +186,7 @@ nutrition:
     penalties:
       satFat: 1.7
       freeSugar: 1.3
-      sodium: 3.6
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "chickpeas"

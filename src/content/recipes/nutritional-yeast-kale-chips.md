@@ -82,8 +82,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 203.1
-    nr: 209.4
+    nrf: 202.8
+    nr: 209.2
     lim: 6.3
     penalties:
       satFat: 3.8
@@ -94,7 +94,7 @@ nutrition:
       - name: "avocado oil"
         pct: 44
       - name: "curly kale"
-        pct: 36
+        pct: 37
       - name: "nutritional yeast"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)

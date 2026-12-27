@@ -180,15 +180,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 446
-    energyKj: 1866
+    energyKj: 1865
     protein_g: 10.5
     fat_g: 2.8
     satFat_g: 0.1
-    carbs_g: 98.7
+    carbs_g: 98.4
     fiber_g: 8.1
     sugar_g: 22
     sodium_mg: 1644
-    availableCarb_g: 90.6
+    availableCarb_g: 90.3
   glycemic:
     gi: 50
     gl: 44
@@ -219,7 +219,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice ramen noodles"
-        pct: 57
+        pct: 58
       - name: "coconut aminos"
         pct: 19
       - name: "dried shiitake mushrooms"

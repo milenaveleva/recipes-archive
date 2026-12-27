@@ -170,16 +170,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 548
-    energyKj: 2292
+    energyKcal: 552
+    energyKj: 2309
     protein_g: 21.2
     fat_g: 22.9
     satFat_g: 2.9
-    carbs_g: 70.3
+    carbs_g: 70.2
     fiber_g: 12.1
     sugar_g: 28.5
-    sodium_mg: 1028
-    availableCarb_g: 58.2
+    sodium_mg: 1034
+    availableCarb_g: 58.1
   glycemic:
     gi: 59
     gl: 33
@@ -200,13 +200,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.6
-    nr: 51
-    lim: 15.4
+    nrf: 35.4
+    nr: 50.7
+    lim: 15.3
     penalties:
       satFat: 2.7
       freeSugar: 4.5
-      sodium: 8.2
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "whole-wheat hamburger buns"
@@ -235,7 +235,7 @@ nutrition:
     pantothenicAcid: 13
   processing:
     minimallyProcessedPct: 33.9
-    ultraProcessedPct: 60.3
+    ultraProcessedPct: 60.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

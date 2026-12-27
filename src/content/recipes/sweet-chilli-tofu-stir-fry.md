@@ -129,23 +129,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 667
-    energyKj: 2790
+    energyKcal: 666
+    energyKj: 2788
     protein_g: 40.8
     fat_g: 41.2
     satFat_g: 5.5
-    carbs_g: 38.5
+    carbs_g: 37.7
     fiber_g: 9.6
     sugar_g: 18.9
     sodium_mg: 790
-    availableCarb_g: 27.7
+    availableCarb_g: 26.9
   glycemic:
     gi: 54
-    gl: 15
+    gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 44
+    measuredGiPct: 46
   nutriScore:
     grade: B
     points: 2
@@ -160,13 +160,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.8
-    nr: 88.3
+    nrf: 75.9
+    nr: 88.4
     lim: 12.5
     penalties:
       satFat: 4.1
       freeSugar: 3.2
-      sodium: 5.1
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "firm tofu"
@@ -198,7 +198,7 @@ nutrition:
     pantothenicAcid: 22
     vitA: 17
   processing:
-    minimallyProcessedPct: 45.2
+    minimallyProcessedPct: 45.1
     ultraProcessedPct: 7.4
     band: moderately-processed
     containsUltraProcessed: true

@@ -148,16 +148,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 452
-    energyKj: 1892
-    protein_g: 13.2
-    fat_g: 23.3
+    energyKcal: 453
+    energyKj: 1896
+    protein_g: 13.3
+    fat_g: 23.4
     satFat_g: 3.1
-    carbs_g: 50.1
+    carbs_g: 49.9
     fiber_g: 5.5
     sugar_g: 7.7
     sodium_mg: 943
-    availableCarb_g: 44.6
+    availableCarb_g: 44.4
   glycemic:
     gi: 61
     gl: 25
@@ -185,7 +185,7 @@ nutrition:
     penalties:
       satFat: 3.4
       freeSugar: 0.3
-      sodium: 9.1
+      sodium: 9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -216,8 +216,8 @@ nutrition:
     iron: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 52.7
-    ultraProcessedPct: 15.4
+    minimallyProcessedPct: 52.6
+    ultraProcessedPct: 15.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -228,21 +228,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.641
+    load: 26.651
     estimatedShare: 0.066
     ratios:
-      oligos: 26.641
+      oligos: 26.651
       fructose: 0.762
       polyols: 16.811
       lactose: 0
     perServing:
       fructan_g: 5.062
-      gos_g: 0.429
+      gos_g: 0.432
       excessFructose_g: 0.114
       lactose_g: 0
       sorbitol_g: 0.172
       mannitol_g: 3.362
-      total_g: 9.14
+      total_g: 9.143
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

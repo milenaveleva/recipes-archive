@@ -106,8 +106,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 181
-    energyKj: 756
+    energyKcal: 183
+    energyKj: 765
     protein_g: 5.9
     fat_g: 10.7
     satFat_g: 1.5
@@ -137,19 +137,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.6
-    nr: 55.7
-    lim: 6.2
+    nrf: 49
+    nr: 55.1
+    lim: 6.1
     penalties:
       satFat: 4.1
       freeSugar: 0.8
-      sodium: 1.3
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 50
+        pct: 49
       - name: "red kidney beans"
-        pct: 37
+        pct: 36
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -162,7 +162,7 @@ nutrition:
     iron: 12
     niacin: 10
   processing:
-    minimallyProcessedPct: 98.1
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

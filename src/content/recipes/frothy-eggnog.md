@@ -73,16 +73,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 119
-    energyKj: 497
-    protein_g: 2.8
-    fat_g: 5.4
+    energyKcal: 120
+    energyKj: 500
+    protein_g: 2.9
+    fat_g: 5.5
     satFat_g: 0.9
     carbs_g: 14.5
     fiber_g: 0
     sugar_g: 13.1
     sodium_mg: 36
-    availableCarb_g: 14.4
+    availableCarb_g: 14.5
   glycemic:
     gi: 63
     gl: 9
@@ -103,19 +103,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -2.1
+    nrf: -2
     nr: 22.8
-    lim: 24.9
+    lim: 24.8
     penalties:
       satFat: 3.9
-      freeSugar: 19.7
+      freeSugar: 19.6
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "sugar"
         pct: 39
       - name: "plant-based cream"
-        pct: 33
+        pct: 34
       - name: "eggs"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -123,8 +123,8 @@ nutrition:
   micronutrients:
     vitE: 11
   processing:
-    minimallyProcessedPct: 57
-    ultraProcessedPct: 33.2
+    minimallyProcessedPct: 56.7
+    ultraProcessedPct: 33.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -134,21 +134,21 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.545
+    load: 0.552
     estimatedShare: 0
     ratios:
-      oligos: 0.545
+      oligos: 0.552
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.018
-      gos_g: 0.146
+      gos_g: 0.148
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.164
+      total_g: 0.166
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

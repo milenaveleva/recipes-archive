@@ -148,23 +148,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 956
+    energyKcal: 228
+    energyKj: 955
     protein_g: 5
     fat_g: 12.8
     satFat_g: 6.6
-    carbs_g: 24.8
+    carbs_g: 24.4
     fiber_g: 3
     sugar_g: 5.7
     sodium_mg: 662
-    availableCarb_g: 21.8
+    availableCarb_g: 21.5
   glycemic:
-    gi: 52
-    gl: 9
+    gi: 51
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 53
   nutriScore:
     grade: B
     points: 2
@@ -179,11 +179,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.8
+    nrf: 21.9
     nr: 49.3
-    lim: 27.4
+    lim: 27.5
     penalties:
-      satFat: 14.4
+      satFat: 14.5
       freeSugar: 0.4
       sodium: 12.6
     coverage: 1
@@ -192,8 +192,8 @@ nutrition:
         pct: 25
       - name: "extra virgin olive oil"
         pct: 22
-      - name: "potatoes"
-        pct: 19
+      - name: "leeks"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -213,7 +213,7 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 63.8
-    ultraProcessedPct: 29.6
+    ultraProcessedPct: 29.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

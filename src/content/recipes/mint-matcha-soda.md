@@ -70,11 +70,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 27
-    energyKj: 113
-    protein_g: 0.3
+    energyKj: 114
+    protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 5.2
+    carbs_g: 5.3
     fiber_g: 0.5
     sugar_g: 4.3
     sodium_mg: 8
@@ -93,31 +93,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 31
-    nr: 62.6
-    lim: 31.6
+    nrf: 34.2
+    nr: 65.5
+    lim: 31.3
     penalties:
       satFat: 0.2
-      freeSugar: 30.1
+      freeSugar: 29.8
       sodium: 1.3
     coverage: 0.99
     energySources:
       - name: "maple syrup"
-        pct: 67
+        pct: 66
       - name: "vanilla extract"
         pct: 23
       - name: "matcha powder"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 24
+    vitK: 27
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -128,15 +128,15 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.028
+    load: 0.031
     estimatedShare: 1
     ratios:
-      oligos: 0.028
+      oligos: 0.031
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.004
+      fructan_g: 0.005
       gos_g: 0.001
       excessFructose_g: 0
       lactose_g: 0

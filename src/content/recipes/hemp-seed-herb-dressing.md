@@ -108,16 +108,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 103
-    energyKj: 429
+    energyKcal: 105
+    energyKj: 440
     protein_g: 5.1
     fat_g: 6.1
     satFat_g: 0.6
-    carbs_g: 7.5
+    carbs_g: 7.3
     fiber_g: 1.3
     sugar_g: 4.2
-    sodium_mg: 87
-    availableCarb_g: 6.2
+    sodium_mg: 88
+    availableCarb_g: 6
   glycemic:
     gi: 61
     gl: 3
@@ -137,21 +137,21 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 49
-    nr: 62.7
-    lim: 13.7
+    nrf: 47.9
+    nr: 61.3
+    lim: 13.4
     penalties:
-      satFat: 2.9
-      freeSugar: 7.1
-      sodium: 3.7
+      satFat: 2.8
+      freeSugar: 6.9
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
-        pct: 69
+        pct: 68
       - name: "honey"
-        pct: 14
+        pct: 13
       - name: "white miso"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,7 +166,7 @@ nutrition:
     niacin: 15
     zinc: 13
   processing:
-    minimallyProcessedPct: 93.2
+    minimallyProcessedPct: 93.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

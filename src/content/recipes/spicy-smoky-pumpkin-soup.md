@@ -153,16 +153,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 206
-    energyKj: 861
+    energyKcal: 207
+    energyKj: 867
     protein_g: 2.6
     fat_g: 11.8
     satFat_g: 1.7
-    carbs_g: 23
+    carbs_g: 23.2
     fiber_g: 1.1
-    sugar_g: 19.5
+    sugar_g: 19.7
     sodium_mg: 345
-    availableCarb_g: 21.8
+    availableCarb_g: 22
   glycemic:
     gi: 55
     gl: 12
@@ -184,19 +184,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.7
-    nr: 49.4
-    lim: 13.7
+    nrf: 35.4
+    nr: 49.2
+    lim: 13.8
     penalties:
       satFat: 4.2
-      freeSugar: 2.3
-      sodium: 7.3
+      freeSugar: 2.4
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "canned pumpkin purée"
         pct: 35
       - name: "plant-based cream"
-        pct: 22
+        pct: 23
       - name: "olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -208,8 +208,8 @@ nutrition:
     copper: 13
     manganese: 12
   processing:
-    minimallyProcessedPct: 39.2
-    ultraProcessedPct: 25.3
+    minimallyProcessedPct: 39.3
+    ultraProcessedPct: 25.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -223,18 +223,18 @@ nutrition:
     load: 6.375
     estimatedShare: 1
     ratios:
-      oligos: 1.649
+      oligos: 1.657
       fructose: 0.298
       polyols: 6.375
       lactose: 0
     perServing:
       fructan_g: 0.189
-      gos_g: 0.214
+      gos_g: 0.216
       excessFructose_g: 0.045
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 1.275
-      total_g: 1.724
+      total_g: 1.726
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

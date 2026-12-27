@@ -153,12 +153,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 288
-    energyKj: 1205
-    protein_g: 13.2
-    fat_g: 15.4
+    energyKcal: 290
+    energyKj: 1212
+    protein_g: 13.3
+    fat_g: 15.6
     satFat_g: 2.1
-    carbs_g: 25
+    carbs_g: 25.1
     fiber_g: 1.9
     sugar_g: 2.3
     sodium_mg: 379
@@ -205,7 +205,7 @@ nutrition:
     vitB12: 248
     selenium: 33
     vitK: 31
-    vitE: 29
+    vitE: 30
     vitB6: 25
     copper: 24
     niacin: 22
@@ -218,32 +218,32 @@ nutrition:
     pantothenicAcid: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 68.1
-    ultraProcessedPct: 31.9
+    minimallyProcessedPct: 67.7
+    ultraProcessedPct: 32.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.506
+    load: 2.522
     estimatedShare: 0.099
     ratios:
-      oligos: 2.506
+      oligos: 2.522
       fructose: 0.379
       polyols: 0.313
       lactose: 0
     perServing:
       fructan_g: 0.282
-      gos_g: 0.332
+      gos_g: 0.337
       excessFructose_g: 0.057
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.063
-      total_g: 0.734
+      total_g: 0.739
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

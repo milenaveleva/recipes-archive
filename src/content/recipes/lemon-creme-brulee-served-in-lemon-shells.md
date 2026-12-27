@@ -77,16 +77,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 175
-    energyKj: 733
+    energyKcal: 177
+    energyKj: 740
     protein_g: 3.9
-    fat_g: 11.7
-    satFat_g: 2.1
-    carbs_g: 13.7
+    fat_g: 11.8
+    satFat_g: 2.2
+    carbs_g: 13.4
     fiber_g: 0.1
     sugar_g: 12.7
     sodium_mg: 21
-    availableCarb_g: 13.6
+    availableCarb_g: 13.3
   glycemic:
     gi: 56
     gl: 7
@@ -107,17 +107,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.3
+    nrf: 10.5
     nr: 30.3
-    lim: 20
+    lim: 19.9
     penalties:
       satFat: 6.1
-      freeSugar: 13.3
+      freeSugar: 13.2
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 49
+        pct: 50
       - name: "honey"
         pct: 26
       - name: "egg yolks"
@@ -129,8 +129,8 @@ nutrition:
     choline: 15
     selenium: 13
   processing:
-    minimallyProcessedPct: 50.8
-    ultraProcessedPct: 49.2
+    minimallyProcessedPct: 50.3
+    ultraProcessedPct: 49.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -143,18 +143,18 @@ nutrition:
     load: 4.901
     estimatedShare: 0
     ratios:
-      oligos: 1.075
+      oligos: 1.09
       fructose: 4.901
       polyols: 0
       lactose: 0.009
     perServing:
       fructan_g: 0.02
-      gos_g: 0.301
+      gos_g: 0.305
       excessFructose_g: 0.735
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.065
+      total_g: 1.07
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

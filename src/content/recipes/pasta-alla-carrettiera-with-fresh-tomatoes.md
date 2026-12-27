@@ -93,12 +93,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 462
-    energyKj: 1933
+    energyKcal: 463
+    energyKj: 1936
     protein_g: 15.8
     fat_g: 19.1
     satFat_g: 4.9
-    carbs_g: 61.2
+    carbs_g: 61.1
     fiber_g: 8.8
     sugar_g: 5
     sodium_mg: 378
@@ -124,8 +124,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.4
-    nr: 40.2
+    nrf: 31.3
+    nr: 40.1
     lim: 8.8
     penalties:
       satFat: 5.3
@@ -134,7 +134,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 60
+        pct: 59
       - name: "extra virgin olive oil"
         pct: 23
       - name: "aged pecorino"

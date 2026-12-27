@@ -114,23 +114,23 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 192
-    energyKj: 804
+    energyKcal: 193
+    energyKj: 806
     protein_g: 11.5
     fat_g: 5.4
     satFat_g: 2
-    carbs_g: 26.1
+    carbs_g: 25.2
     fiber_g: 3.4
     sugar_g: 13.8
-    sodium_mg: 150
-    availableCarb_g: 22.7
+    sodium_mg: 155
+    availableCarb_g: 21.8
   glycemic:
     gi: 43
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: -2
@@ -145,19 +145,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.9
-    nr: 47
-    lim: 15
+    nrf: 31.8
+    nr: 46.9
+    lim: 15.1
     penalties:
       satFat: 5.2
       freeSugar: 6.4
-      sodium: 3.4
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "Greek-style yogurt"
         pct: 38
       - name: "chickpeas"
-        pct: 27
+        pct: 26
       - name: "honey"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -180,7 +180,7 @@ nutrition:
     potassium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 96
+    minimallyProcessedPct: 95.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

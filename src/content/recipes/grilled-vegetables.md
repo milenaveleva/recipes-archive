@@ -79,8 +79,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 133
-    energyKj: 558
+    energyKcal: 135
+    energyKj: 564
     protein_g: 2.3
     fat_g: 9.4
     satFat_g: 1.4
@@ -103,16 +103,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 8
     band: high
-    nrf: 92.1
-    nr: 97.4
-    lim: 5.3
+    nrf: 91.2
+    nr: 96.4
+    lim: 5.2
     penalties:
       satFat: 5.1
       freeSugar: 0
@@ -120,9 +120,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 60
+        pct: 59
       - name: "eggplant"
-        pct: 26
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

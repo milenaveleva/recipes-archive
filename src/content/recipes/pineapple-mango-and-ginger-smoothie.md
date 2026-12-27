@@ -64,19 +64,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 820
+    energyKcal: 195
+    energyKj: 815
     protein_g: 2.3
     fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 47.3
+    carbs_g: 46
     fiber_g: 5
     sugar_g: 38.9
     sodium_mg: 8
-    availableCarb_g: 42.2
+    availableCarb_g: 41
   glycemic:
     gi: 63
-    gl: 27
+    gl: 26
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -95,19 +95,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 105.4
-    nr: 115.9
-    lim: 10.5
+    nrf: 106
+    nr: 116.6
+    lim: 10.6
     penalties:
       satFat: 0.5
-      freeSugar: 9.9
+      freeSugar: 10
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "chopped mango"
-        pct: 53
+        pct: 54
       - name: "chopped pineapple"
-        pct: 45
+        pct: 44
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

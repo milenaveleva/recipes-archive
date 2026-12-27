@@ -98,23 +98,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 224
-    energyKj: 935
+    energyKcal: 226
+    energyKj: 944
     protein_g: 7.6
     fat_g: 13.7
     satFat_g: 3.4
-    carbs_g: 21
+    carbs_g: 20.9
     fiber_g: 7.1
     sugar_g: 12.1
     sodium_mg: 156
-    availableCarb_g: 13.8
+    availableCarb_g: 13.7
   glycemic:
     gi: 37
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 23
+    measuredGiPct: 22
   nutriScore:
     grade: A
     points: -4
@@ -129,11 +129,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 98.9
-    nr: 109.5
-    lim: 10.6
+    nrf: 98.1
+    nr: 108.6
+    lim: 10.5
     penalties:
-      satFat: 7.6
+      satFat: 7.5
       freeSugar: 0
       sodium: 3
     coverage: 1
@@ -143,7 +143,7 @@ nutrition:
       - name: "Parmesan"
         pct: 21
       - name: "eggplants"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -163,7 +163,7 @@ nutrition:
     thiamin: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 79.1
+    minimallyProcessedPct: 79.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

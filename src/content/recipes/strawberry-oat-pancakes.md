@@ -128,16 +128,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 650
-    energyKj: 2721
+    energyKcal: 655
+    energyKj: 2741
     protein_g: 12.8
     fat_g: 6.5
     satFat_g: 1
-    carbs_g: 139.6
+    carbs_g: 139.3
     fiber_g: 13.5
     sugar_g: 71.2
     sodium_mg: 795
-    availableCarb_g: 126.1
+    availableCarb_g: 125.8
   glycemic:
     gi: 55
     gl: 69
@@ -158,21 +158,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34
-    nr: 56
-    lim: 22
+    nrf: 33.8
+    nr: 55.6
+    lim: 21.9
     penalties:
       satFat: 0.8
-      freeSugar: 15.9
+      freeSugar: 15.8
       sodium: 5.3
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 43
+        pct: 42
       - name: "raw honey"
         pct: 32
       - name: "strawberries"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

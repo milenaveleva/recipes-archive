@@ -89,8 +89,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 100
-    energyKj: 418
+    energyKcal: 101
+    energyKj: 423
     protein_g: 2.7
     fat_g: 8
     satFat_g: 1.7
@@ -119,11 +119,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.4
-    nr: 29.8
-    lim: 9.4
+    nrf: 20.2
+    nr: 29.4
+    lim: 9.2
     penalties:
-      satFat: 8.3
+      satFat: 8.2
       freeSugar: 0
       sodium: 1
     coverage: 1
@@ -131,7 +131,7 @@ nutrition:
       - name: "walnut halves"
         pct: 44
       - name: "lactose-free plain yogurt"
-        pct: 29
+        pct: 30
       - name: "garlic-infused olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)

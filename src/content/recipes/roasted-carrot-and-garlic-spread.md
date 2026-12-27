@@ -110,11 +110,11 @@ nutrition:
     protein_g: 4.3
     fat_g: 5.4
     satFat_g: 1.4
-    carbs_g: 13.8
+    carbs_g: 13.5
     fiber_g: 2.8
     sugar_g: 4.2
     sodium_mg: 121
-    availableCarb_g: 11
+    availableCarb_g: 10.7
   glycemic:
     gi: 57
     gl: 6
@@ -136,9 +136,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.1
-    nr: 96.8
-    lim: 11.6
+    nrf: 85.3
+    nr: 96.9
+    lim: 11.7
     penalties:
       satFat: 6
       freeSugar: 1.1
@@ -160,8 +160,8 @@ nutrition:
     vitE: 13
     niacin: 13
   processing:
-    minimallyProcessedPct: 66.7
-    ultraProcessedPct: 33.3
+    minimallyProcessedPct: 66.6
+    ultraProcessedPct: 33.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

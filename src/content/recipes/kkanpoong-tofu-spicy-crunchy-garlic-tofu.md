@@ -164,8 +164,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 736
-    energyKj: 3080
+    energyKcal: 738
+    energyKj: 3086
     protein_g: 26
     fat_g: 52.5
     satFat_g: 5.6
@@ -175,7 +175,7 @@ nutrition:
     sodium_mg: 263
     availableCarb_g: 36.3
   glycemic:
-    gi: 67
+    gi: 68
     gl: 23
     giBand: medium
     glBand: high
@@ -196,20 +196,20 @@ nutrition:
     score: 5
     band: moderate
     nrf: 27.1
-    nr: 37.5
+    nr: 37.4
     lim: 10.4
     penalties:
       satFat: 3.8
-      freeSugar: 5.1
+      freeSugar: 5
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "rapeseed oil"
         pct: 41
       - name: "extra firm tofu"
-        pct: 28
+        pct: 27
       - name: "honey"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

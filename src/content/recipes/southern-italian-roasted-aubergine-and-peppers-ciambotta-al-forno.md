@@ -99,8 +99,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 870
+    energyKcal: 211
+    energyKj: 882
     protein_g: 4.2
     fat_g: 12.3
     satFat_g: 1.8
@@ -108,7 +108,7 @@ nutrition:
     fiber_g: 8.3
     sugar_g: 13.4
     sodium_mg: 8
-    availableCarb_g: 15.5
+    availableCarb_g: 15.4
   glycemic:
     gi: 34
     gl: 5
@@ -130,9 +130,9 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 123.7
-    nr: 128.2
-    lim: 4.5
+    nrf: 122.1
+    nr: 126.5
+    lim: 4.4
     penalties:
       satFat: 4.3
       freeSugar: 0
@@ -140,7 +140,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 51
+        pct: 50
       - name: "aubergines"
         pct: 17
       - name: "red pointed peppers"

@@ -113,16 +113,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1171
+    energyKcal: 284
+    energyKj: 1187
     protein_g: 21.8
     fat_g: 10.4
     satFat_g: 1.5
-    carbs_g: 25.5
+    carbs_g: 24.2
     fiber_g: 1.4
     sugar_g: 19.8
     sodium_mg: 1666
-    availableCarb_g: 24
+    availableCarb_g: 22.7
   glycemic:
     gi: 54
     gl: 11
@@ -144,17 +144,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.8
-    nr: 60.3
-    lim: 41.5
+    nrf: 18.5
+    nr: 59.5
+    lim: 41
     penalties:
       satFat: 2.6
-      freeSugar: 13
-      sodium: 25.9
+      freeSugar: 12.8
+      sodium: 25.5
     coverage: 1
     energySources:
       - name: "flounder fillets"
-        pct: 35
+        pct: 34
       - name: "honey"
         pct: 25
       - name: "sunflower oil"
@@ -180,7 +180,7 @@ nutrition:
     potassium: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 92.8
+    minimallyProcessedPct: 92.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

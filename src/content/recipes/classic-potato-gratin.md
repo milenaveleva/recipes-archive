@@ -82,12 +82,12 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 685
+    energyKcal: 165
+    energyKj: 691
     protein_g: 5.4
-    fat_g: 10.3
+    fat_g: 10.4
     satFat_g: 2.4
-    carbs_g: 12.8
+    carbs_g: 12.9
     fiber_g: 0.9
     sugar_g: 1.3
     sodium_mg: 75
@@ -101,7 +101,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -114,8 +114,8 @@ nutrition:
     score: 6
     band: moderate
     nrf: 31.9
-    nr: 41.3
-    lim: 9.4
+    nr: 41.2
+    lim: 9.3
     penalties:
       satFat: 7.4
       freeSugar: 0
@@ -123,7 +123,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 48
+        pct: 49
       - name: "russet potatoes"
         pct: 31
       - name: "Gruyère cheese"
@@ -131,13 +131,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 18
+    vitE: 19
     vitB6: 14
     copper: 14
     niacin: 10
   processing:
-    minimallyProcessedPct: 31.5
-    ultraProcessedPct: 48.2
+    minimallyProcessedPct: 31.2
+    ultraProcessedPct: 48.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -147,21 +147,21 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.97
+    load: 0.984
     estimatedShare: 0
     ratios:
-      oligos: 0.97
+      oligos: 0.984
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.016
-      gos_g: 0.275
+      gos_g: 0.279
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.291
+      total_g: 0.295
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

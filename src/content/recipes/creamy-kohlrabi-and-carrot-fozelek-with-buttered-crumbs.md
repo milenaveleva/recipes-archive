@@ -128,20 +128,20 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 282
-    energyKj: 1180
+    energyKj: 1182
     protein_g: 9.1
     fat_g: 15.5
     satFat_g: 2.1
-    carbs_g: 30.1
+    carbs_g: 29.7
     fiber_g: 7
     sugar_g: 8.9
     sodium_mg: 562
-    availableCarb_g: 22.9
+    availableCarb_g: 22.5
   glycemic:
     gi: 50
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 57
   nutriScore:
@@ -158,13 +158,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.1
-    nr: 89.1
+    nrf: 76
+    nr: 89
     lim: 13
     penalties:
       satFat: 3.7
       freeSugar: 0.6
-      sodium: 8.7
+      sodium: 8.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -194,8 +194,8 @@ nutrition:
     pantothenicAcid: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 76.9
-    ultraProcessedPct: 23.1
+    minimallyProcessedPct: 76.7
+    ultraProcessedPct: 23.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

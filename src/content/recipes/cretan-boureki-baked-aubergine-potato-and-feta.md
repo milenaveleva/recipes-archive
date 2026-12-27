@@ -112,23 +112,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 458
-    energyKj: 1916
-    protein_g: 16
+    energyKcal: 457
+    energyKj: 1914
+    protein_g: 15.9
     fat_g: 27.8
     satFat_g: 10.1
-    carbs_g: 40.3
+    carbs_g: 39.3
     fiber_g: 8.7
     sugar_g: 7.7
     sodium_mg: 944
-    availableCarb_g: 31.4
+    availableCarb_g: 30.4
   glycemic:
     gi: 73
-    gl: 23
+    gl: 22
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 84
   nutriScore:
     grade: C
     points: 4
@@ -143,8 +143,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.1
-    nr: 44.1
+    nrf: 24
+    nr: 44
     lim: 20
     penalties:
       satFat: 11
@@ -157,23 +157,23 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "potatoes"
-        pct: 25
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     riboflavin: 46
     vitB6: 44
-    copper: 42
-    manganese: 39
-    niacin: 38
+    copper: 41
+    manganese: 38
+    niacin: 37
     vitC: 30
     phosphorus: 28
     vitB12: 26
     pantothenicAcid: 25
     vitE: 24
     zinc: 24
-    selenium: 24
     potassium: 23
+    selenium: 23
     thiamin: 21
     calcium: 21
     magnesium: 19
@@ -190,21 +190,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.67
+    load: 1.659
     estimatedShare: 0.049
     ratios:
-      oligos: 1.67
+      oligos: 1.659
       fructose: 0.02
       polyols: 0
       lactose: 1.015
     perServing:
-      fructan_g: 0.324
-      gos_g: 0.043
+      fructan_g: 0.321
+      gos_g: 0.042
       excessFructose_g: 0.003
       lactose_g: 1.015
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.385
+      total_g: 1.381
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

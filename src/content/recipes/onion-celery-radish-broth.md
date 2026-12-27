@@ -58,16 +58,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 180
-    energyKj: 754
+    energyKcal: 179
+    energyKj: 750
     protein_g: 6.5
     fat_g: 0.9
     satFat_g: 0.3
-    carbs_g: 43.6
+    carbs_g: 42.9
     fiber_g: 12.3
     sugar_g: 20.5
     sodium_mg: 263
-    availableCarb_g: 29
+    availableCarb_g: 28.3
   glycemic:
     gi: 26
     gl: 5
@@ -88,13 +88,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 101.5
-    nr: 108.7
-    lim: 7.1
+    nrf: 102.1
+    nr: 109.2
+    lim: 7.2
     penalties:
       satFat: 0.8
       freeSugar: 0
-      sodium: 6.3
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "onions"

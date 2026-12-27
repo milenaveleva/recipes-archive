@@ -107,16 +107,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 185
-    energyKj: 773
+    energyKcal: 186
+    energyKj: 780
     protein_g: 10.9
     fat_g: 11.9
     satFat_g: 7.4
-    carbs_g: 9.7
+    carbs_g: 9.4
     fiber_g: 2.3
     sugar_g: 6.2
     sodium_mg: 456
-    availableCarb_g: 7.3
+    availableCarb_g: 7.1
   glycemic:
     gi: 20
     gl: 1
@@ -138,19 +138,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.2
-    nr: 75.2
-    lim: 31
+    nrf: 43.8
+    nr: 74.5
+    lim: 30.7
     penalties:
-      satFat: 20.1
+      satFat: 20
       freeSugar: 0.1
-      sodium: 10.7
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "blue cheese"
         pct: 66
       - name: "cherry tomatoes"
-        pct: 10
+        pct: 11
       - name: "head iceberg lettuce"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,8 +166,8 @@ nutrition:
     zinc: 13
     potassium: 12
   processing:
-    minimallyProcessedPct: 30.7
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 31.2
+    ultraProcessedPct: 3.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

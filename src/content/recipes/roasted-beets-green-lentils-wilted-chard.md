@@ -135,16 +135,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 791
-    energyKj: 3309
+    energyKcal: 795
+    energyKj: 3328
     protein_g: 36.5
     fat_g: 26
     satFat_g: 3.2
-    carbs_g: 116.5
+    carbs_g: 115.5
     fiber_g: 27.6
     sugar_g: 33
     sodium_mg: 602
-    availableCarb_g: 88.9
+    availableCarb_g: 87.8
   glycemic:
     gi: 30
     gl: 25
@@ -166,9 +166,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.9
-    nr: 72.4
-    lim: 5.5
+    nrf: 66.5
+    nr: 72
+    lim: 5.4
     penalties:
       satFat: 2
       freeSugar: 0.1
@@ -178,7 +178,7 @@ nutrition:
       - name: "green lentils"
         pct: 41
       - name: "beets"
-        pct: 18
+        pct: 19
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)

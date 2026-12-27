@@ -88,16 +88,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1059
+    energyKcal: 254
+    energyKj: 1063
     protein_g: 7.7
     fat_g: 15.3
     satFat_g: 2.1
-    carbs_g: 24.1
+    carbs_g: 23.8
     fiber_g: 6.1
     sugar_g: 7.8
     sodium_mg: 149
-    availableCarb_g: 18
+    availableCarb_g: 17.7
   glycemic:
     gi: 45
     gl: 7
@@ -119,8 +119,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.8
-    nr: 38.6
+    nrf: 31.7
+    nr: 38.4
     lim: 6.8
     penalties:
       satFat: 4.1
@@ -129,7 +129,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 35
       - name: "chickpeas"
         pct: 31
       - name: "tahini"

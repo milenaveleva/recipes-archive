@@ -105,23 +105,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1455
+    energyKcal: 347
+    energyKj: 1453
     protein_g: 21.5
     fat_g: 12.9
     satFat_g: 1.9
-    carbs_g: 39.1
+    carbs_g: 38.4
     fiber_g: 5.2
     sugar_g: 7.7
     sodium_mg: 678
-    availableCarb_g: 33.8
+    availableCarb_g: 33.2
   glycemic:
     gi: 56
-    gl: 15
+    gl: 14
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: 0
@@ -136,8 +136,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.4
-    nr: 69.8
+    nrf: 58.5
+    nr: 69.9
     lim: 11.4
     penalties:
       satFat: 2.7
@@ -147,9 +147,9 @@ nutrition:
     energySources:
       - name: "extra virgin olive oil"
         pct: 30
-      - name: "potatoes"
-        pct: 22
       - name: "cod fillet"
+        pct: 21
+      - name: "potatoes"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -170,8 +170,8 @@ nutrition:
     pantothenicAcid: 13
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 97.2
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 97.1
+    ultraProcessedPct: 2.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

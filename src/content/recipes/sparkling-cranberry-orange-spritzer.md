@@ -82,22 +82,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 152
-    energyKj: 637
+    energyKj: 636
     protein_g: 1
     fat_g: 0.7
     satFat_g: 0
-    carbs_g: 35.8
+    carbs_g: 34.8
     fiber_g: 0.5
-    sugar_g: 28.1
+    sugar_g: 28.2
     sodium_mg: 12
-    availableCarb_g: 35.3
+    availableCarb_g: 34.2
   glycemic:
     gi: 52
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 72
   nutriScore:
     grade: D
     points: 9
@@ -111,21 +111,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.7
-    nr: 66.8
-    lim: 37.1
+    nrf: 29.8
+    nr: 67.1
+    lim: 37.3
     penalties:
       satFat: 0.1
-      freeSugar: 36.6
+      freeSugar: 36.8
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "fresh orange juice"
-        pct: 38
+        pct: 37
       - name: "raw honey"
         pct: 35
       - name: "cranberry juice"
-        pct: 26
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -107,8 +107,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 117
-    energyKj: 491
+    energyKcal: 119
+    energyKj: 497
     protein_g: 3
     fat_g: 7.3
     satFat_g: 1
@@ -138,17 +138,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.5
-    nr: 32.1
-    lim: 18.6
+    nrf: 13.4
+    nr: 31.7
+    lim: 18.4
     penalties:
-      satFat: 4.4
-      freeSugar: 7.8
-      sodium: 6.5
+      satFat: 4.3
+      freeSugar: 7.7
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 75
+        pct: 74
       - name: "honey"
         pct: 10
       - name: "coconut aminos"
@@ -161,7 +161,7 @@ nutrition:
     manganese: 13
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 92.2
+    minimallyProcessedPct: 92.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

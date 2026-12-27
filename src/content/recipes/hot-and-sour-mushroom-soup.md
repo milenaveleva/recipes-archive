@@ -167,8 +167,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1084
+    energyKcal: 261
+    energyKj: 1093
     protein_g: 17.6
     fat_g: 11.5
     satFat_g: 1.7
@@ -198,13 +198,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.1
-    nr: 62.7
-    lim: 29.6
+    nrf: 32.8
+    nr: 62.2
+    lim: 29.3
     penalties:
-      satFat: 3.4
+      satFat: 3.3
       freeSugar: 1.9
-      sodium: 24.3
+      sodium: 24.1
     coverage: 1
     energySources:
       - name: "firm tofu"
@@ -235,8 +235,8 @@ nutrition:
     vitE: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 59.9
-    ultraProcessedPct: 4.8
+    minimallyProcessedPct: 60.3
+    ultraProcessedPct: 4.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

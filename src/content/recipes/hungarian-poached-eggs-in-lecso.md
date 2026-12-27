@@ -116,16 +116,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 568
-    energyKj: 2378
+    energyKcal: 570
+    energyKj: 2386
     protein_g: 28.2
     fat_g: 27.7
     satFat_g: 5.3
-    carbs_g: 57.5
+    carbs_g: 57.3
     fiber_g: 11.8
     sugar_g: 15.1
     sodium_mg: 542
-    availableCarb_g: 45.7
+    availableCarb_g: 45.5
   glycemic:
     gi: 61
     gl: 26
@@ -147,12 +147,12 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.6
-    nr: 91.5
-    lim: 9.9
+    nrf: 81.3
+    nr: 91.1
+    lim: 9.8
     penalties:
       satFat: 4.7
-      freeSugar: 1.1
+      freeSugar: 1
       sodium: 4.1
     coverage: 1
     energySources:
@@ -161,7 +161,7 @@ nutrition:
       - name: "eggs"
         pct: 24
       - name: "sunflower oil"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -189,7 +189,7 @@ nutrition:
     vitD: 11
   processing:
     minimallyProcessedPct: 62.5
-    ultraProcessedPct: 3.7
+    ultraProcessedPct: 3.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

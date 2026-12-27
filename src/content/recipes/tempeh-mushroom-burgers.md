@@ -170,16 +170,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1079
+    energyKcal: 259
+    energyKj: 1085
     protein_g: 18.8
     fat_g: 8
     satFat_g: 1
-    carbs_g: 33.1
+    carbs_g: 33
     fiber_g: 10.2
     sugar_g: 3.4
     sodium_mg: 211
-    availableCarb_g: 22.1
+    availableCarb_g: 22
   glycemic:
     gi: 30
     gl: 6
@@ -201,13 +201,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.5
-    nr: 70.9
-    lim: 6.4
+    nrf: 64.1
+    nr: 70.5
+    lim: 6.3
     penalties:
       satFat: 2
       freeSugar: 0.8
-      sodium: 3.6
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "tempeh"

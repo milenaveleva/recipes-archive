@@ -82,8 +82,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 140.2
-    nr: 158.1
+    nrf: 140.1
+    nr: 158
     lim: 17.9
     penalties:
       satFat: 10.2
@@ -107,7 +107,7 @@ nutrition:
     riboflavin: 16
     calcium: 12
   processing:
-    minimallyProcessedPct: 76.4
+    minimallyProcessedPct: 76.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

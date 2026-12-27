@@ -136,19 +136,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 249
-    energyKj: 1042
+    energyKcal: 248
+    energyKj: 1039
     protein_g: 8.3
     fat_g: 11.3
     satFat_g: 3.5
-    carbs_g: 30.4
+    carbs_g: 29.6
     fiber_g: 3.7
     sugar_g: 3.2
     sodium_mg: 275
-    availableCarb_g: 26.7
+    availableCarb_g: 25.9
   glycemic:
     gi: 79
-    gl: 21
+    gl: 20
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -167,9 +167,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.5
-    nr: 50.4
-    lim: 11.9
+    nrf: 38.6
+    nr: 50.6
+    lim: 12
     penalties:
       satFat: 7.1
       freeSugar: 0
@@ -181,7 +181,7 @@ nutrition:
       - name: "Manchego cheese"
         pct: 21
       - name: "plant-based cooking cream"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -199,8 +199,8 @@ nutrition:
     pantothenicAcid: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 54.4
-    ultraProcessedPct: 16.4
+    minimallyProcessedPct: 54.2
+    ultraProcessedPct: 16.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

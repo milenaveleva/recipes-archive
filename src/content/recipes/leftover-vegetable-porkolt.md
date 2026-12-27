@@ -110,16 +110,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 193
-    energyKj: 809
+    energyKcal: 194
+    energyKj: 810
     protein_g: 5.2
     fat_g: 11.4
     satFat_g: 1.2
-    carbs_g: 22.6
+    carbs_g: 22.4
     fiber_g: 9.5
     sugar_g: 8.7
     sodium_mg: 345
-    availableCarb_g: 12.3
+    availableCarb_g: 12.1
   glycemic:
     gi: 32
     gl: 3
@@ -141,13 +141,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 100.4
-    nr: 111.4
+    nrf: 100.2
+    nr: 111.2
     lim: 11
     penalties:
       satFat: 3.2
       freeSugar: 0
-      sodium: 7.8
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "sunflower oil"

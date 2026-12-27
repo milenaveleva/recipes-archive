@@ -74,19 +74,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 264
-    energyKj: 1105
+    energyKcal: 260
+    energyKj: 1089
     protein_g: 5.8
     fat_g: 2.9
     satFat_g: 0.4
-    carbs_g: 58.6
+    carbs_g: 54.7
     fiber_g: 10
     sugar_g: 31.4
     sodium_mg: 75
-    availableCarb_g: 48.6
+    availableCarb_g: 44.7
   glycemic:
     gi: 58
-    gl: 28
+    gl: 25
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -104,19 +104,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 136.6
-    nr: 138.7
+    nrf: 138.6
+    nr: 140.7
     lim: 2.1
     penalties:
       satFat: 0.8
       freeSugar: 0
-      sodium: 1.2
+      sodium: 1.3
     coverage: 1
     energySources:
+      - name: "banana"
+        pct: 36
       - name: "kiwi fruit"
         pct: 36
-      - name: "banana"
-        pct: 35
       - name: "oat milk"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -139,7 +139,7 @@ nutrition:
     calcium: 14
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 78.5
+    minimallyProcessedPct: 78.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

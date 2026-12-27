@@ -132,23 +132,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 556
-    energyKj: 2324
+    energyKcal: 558
+    energyKj: 2334
     protein_g: 26.1
     fat_g: 31.4
     satFat_g: 13
-    carbs_g: 47.7
+    carbs_g: 46.4
     fiber_g: 10.9
     sugar_g: 11.8
     sodium_mg: 1403
-    availableCarb_g: 36.8
+    availableCarb_g: 35.5
   glycemic:
     gi: 37
-    gl: 13
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: 0
@@ -163,17 +163,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.3
-    nr: 59.2
-    lim: 22.9
+    nrf: 36.1
+    nr: 59
+    lim: 22.8
     penalties:
       satFat: 11.7
       freeSugar: 0.2
-      sodium: 11
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "feta cheese"
-        pct: 37
+        pct: 36
       - name: "red kidney beans"
         pct: 24
       - name: "extra virgin olive oil"
@@ -202,7 +202,7 @@ nutrition:
     magnesium: 25
     selenium: 25
   processing:
-    minimallyProcessedPct: 63.5
+    minimallyProcessedPct: 63.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

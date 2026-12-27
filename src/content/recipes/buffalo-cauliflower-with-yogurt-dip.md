@@ -130,8 +130,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1814
+    energyKcal: 436
+    energyKj: 1826
     protein_g: 14.6
     fat_g: 17.9
     satFat_g: 3.6
@@ -161,11 +161,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53
-    nr: 65.1
+    nrf: 52.7
+    nr: 64.7
     lim: 12
     penalties:
-      satFat: 4.2
+      satFat: 4.1
       freeSugar: 3.1
       sodium: 4.7
     coverage: 1
@@ -200,8 +200,8 @@ nutrition:
     vitA: 14
     calcium: 12
   processing:
-    minimallyProcessedPct: 95.9
-    ultraProcessedPct: 4.1
+    minimallyProcessedPct: 96
+    ultraProcessedPct: 4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

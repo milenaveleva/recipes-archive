@@ -63,15 +63,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 453
-    energyKj: 1897
+    energyKcal: 455
+    energyKj: 1903
     protein_g: 7.2
-    fat_g: 33.1
+    fat_g: 33.3
     satFat_g: 7.7
-    carbs_g: 32.3
+    carbs_g: 32.4
     fiber_g: 1.4
     sugar_g: 1.2
-    sodium_mg: 337
+    sodium_mg: 341
     availableCarb_g: 30.9
   glycemic:
     gi: 52
@@ -93,13 +93,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 3.8
-    nr: 15.5
+    nrf: 3.9
+    nr: 15.6
     lim: 11.7
     penalties:
       satFat: 8.5
       freeSugar: 0
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "puff pastry"
@@ -123,31 +123,31 @@ nutrition:
     iron: 12
   processing:
     minimallyProcessedPct: 3.8
-    ultraProcessedPct: 83.3
+    ultraProcessedPct: 83.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "puff pastry"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.85
-    estimatedShare: 0.119
+    load: 1.859
+    estimatedShare: 0.122
     ratios:
-      oligos: 1.85
-      fructose: 0.2
+      oligos: 1.859
+      fructose: 0.202
       polyols: 0
-      lactose: 0.12
+      lactose: 0.125
     perServing:
-      fructan_g: 0.327
+      fructan_g: 0.329
       gos_g: 0.197
       excessFructose_g: 0.03
-      lactose_g: 0.12
+      lactose_g: 0.125
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.674
+      total_g: 0.68
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

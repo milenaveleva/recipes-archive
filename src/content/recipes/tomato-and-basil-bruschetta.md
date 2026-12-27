@@ -77,16 +77,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1247
+    energyKcal: 300
+    energyKj: 1253
     protein_g: 7
     fat_g: 15.3
     satFat_g: 2.3
-    carbs_g: 36.3
+    carbs_g: 36.2
     fiber_g: 6.2
     sugar_g: 3.9
     sodium_mg: 338
-    availableCarb_g: 30.1
+    availableCarb_g: 30
   glycemic:
     gi: 58
     gl: 17
@@ -108,11 +108,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.3
-    nr: 41.3
-    lim: 9
+    nrf: 32.1
+    nr: 41.1
+    lim: 8.9
     penalties:
-      satFat: 3.9
+      satFat: 3.8
       freeSugar: 0.2
       sodium: 4.9
     coverage: 1
@@ -122,7 +122,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 40
       - name: "tomatoes"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -133,7 +133,7 @@ nutrition:
     niacin: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 48.2
+    minimallyProcessedPct: 48.4
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

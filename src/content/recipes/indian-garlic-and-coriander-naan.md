@@ -129,8 +129,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1343
+    energyKcal: 322
+    energyKj: 1346
     protein_g: 12.6
     fat_g: 6.5
     satFat_g: 1.4
@@ -160,8 +160,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.3
-    nr: 38.2
+    nrf: 35.2
+    nr: 38.1
     lim: 2.9
     penalties:
       satFat: 2.1
@@ -170,11 +170,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 80
+        pct: 79
+      - name: "plain yogurt"
+        pct: 6
       - name: "extra virgin olive oil"
         pct: 6
-      - name: "plain yogurt"
-        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

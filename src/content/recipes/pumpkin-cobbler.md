@@ -195,9 +195,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 334
-    energyKj: 1396
+    energyKj: 1397
     protein_g: 3.2
-    fat_g: 13.2
+    fat_g: 13.3
     satFat_g: 1.8
     carbs_g: 51.2
     fiber_g: 1.5
@@ -225,7 +225,7 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 6.2
+    nrf: 6.3
     nr: 26
     lim: 19.7
     penalties:
@@ -249,8 +249,8 @@ nutrition:
     phosphorus: 16
     vitE: 12
   processing:
-    minimallyProcessedPct: 77.1
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 77
+    ultraProcessedPct: 3.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -263,7 +263,7 @@ nutrition:
     load: 4.781
     estimatedShare: 1
     ratios:
-      oligos: 0.894
+      oligos: 0.897
       fructose: 0.003
       polyols: 4.781
       lactose: 0

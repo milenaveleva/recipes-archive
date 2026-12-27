@@ -193,16 +193,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 431
-    energyKj: 1803
-    protein_g: 24
+    energyKcal: 430
+    energyKj: 1799
+    protein_g: 23.9
     fat_g: 13.6
     satFat_g: 1.7
-    carbs_g: 59.2
+    carbs_g: 58.3
     fiber_g: 12
     sugar_g: 5.9
-    sodium_mg: 364
-    availableCarb_g: 47.2
+    sodium_mg: 353
+    availableCarb_g: 46.3
   glycemic:
     gi: 44
     gl: 18
@@ -224,19 +224,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.6
+    nrf: 55.8
     nr: 61.9
-    lim: 6.3
+    lim: 6.2
     penalties:
       satFat: 1.9
       freeSugar: 0.7
-      sodium: 3.7
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "white beans"
         pct: 28
       - name: "hemp hearts"
-        pct: 27
+        pct: 28
       - name: "amaranth"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -247,7 +247,7 @@ nutrition:
     thiamin: 68
     magnesium: 68
     vitK: 57
-    phosphorus: 55
+    phosphorus: 54
     niacin: 46
     folate: 42
     zinc: 42
@@ -260,7 +260,7 @@ nutrition:
     pantothenicAcid: 17
     calcium: 14
   processing:
-    minimallyProcessedPct: 88.5
+    minimallyProcessedPct: 88.7
     ultraProcessedPct: 1
     band: minimally-processed
     containsUltraProcessed: true

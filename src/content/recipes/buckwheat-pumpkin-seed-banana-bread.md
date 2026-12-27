@@ -118,15 +118,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 240
-    energyKj: 1003
+    energyKj: 1002
     protein_g: 9.9
     fat_g: 11.3
     satFat_g: 1.9
-    carbs_g: 26.6
+    carbs_g: 26.3
     fiber_g: 4.7
     sugar_g: 6.1
     sodium_mg: 147
-    availableCarb_g: 21.9
+    availableCarb_g: 21.6
   glycemic:
     gi: 52
     gl: 11
@@ -161,7 +161,7 @@ nutrition:
       - name: "buckwheat flour"
         pct: 24
       - name: "bananas"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

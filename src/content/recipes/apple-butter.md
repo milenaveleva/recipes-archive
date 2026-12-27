@@ -81,19 +81,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 88
-    energyKj: 368
+    energyKcal: 89
+    energyKj: 372
     protein_g: 0.5
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 22.8
+    carbs_g: 22.2
     fiber_g: 3.7
     sugar_g: 17.1
     sodium_mg: 3
-    availableCarb_g: 18
+    availableCarb_g: 17.4
   glycemic:
     gi: 42
-    gl: 8
+    gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -111,13 +111,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.9
-    nr: 39.2
+    nrf: 33.6
+    nr: 38.9
     lim: 5.3
     penalties:
       satFat: 0.5
       freeSugar: 4.7
-      sodium: 0.2
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "red apples"

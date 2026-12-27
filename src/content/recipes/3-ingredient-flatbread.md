@@ -52,8 +52,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 576
+    energyKcal: 139
+    energyKj: 580
     protein_g: 3.1
     fat_g: 3.1
     satFat_g: 1
@@ -82,9 +82,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.4
-    nr: 25.5
-    lim: 5.1
+    nrf: 20.3
+    nr: 25.3
+    lim: 5
     penalties:
       satFat: 3.6
       freeSugar: 0
@@ -92,7 +92,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 78
+        pct: 77
       - name: "lactose-free plain yoghurt"
         pct: 15
       - name: "extra virgin olive oil"

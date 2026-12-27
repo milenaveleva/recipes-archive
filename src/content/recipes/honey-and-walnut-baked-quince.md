@@ -88,16 +88,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1411
+    energyKcal: 343
+    energyKj: 1434
     protein_g: 2.9
     fat_g: 15.4
     satFat_g: 1.7
-    carbs_g: 52.9
+    carbs_g: 52.4
     fiber_g: 12.3
     sugar_g: 38.1
     sodium_mg: 3
-    availableCarb_g: 40.7
+    availableCarb_g: 40.2
   glycemic:
     gi: 52
     gl: 21
@@ -118,21 +118,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.9
-    nr: 40.9
-    lim: 13
+    nrf: 27.4
+    nr: 40.2
+    lim: 12.8
     penalties:
-      satFat: 2.5
-      freeSugar: 10.5
+      satFat: 2.4
+      freeSugar: 10.3
       sodium: 0
     coverage: 1
     energySources:
       - name: "quinces (about 1 kg)"
-        pct: 33
+        pct: 34
       - name: "walnuts"
         pct: 31
       - name: "honey"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

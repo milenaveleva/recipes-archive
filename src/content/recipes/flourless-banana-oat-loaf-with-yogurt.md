@@ -125,20 +125,20 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 283
-    energyKj: 1183
+    energyKj: 1182
     protein_g: 10.3
     fat_g: 8.4
     satFat_g: 1.7
-    carbs_g: 43.9
+    carbs_g: 43.6
     fiber_g: 6.3
     sugar_g: 17.6
     sodium_mg: 358
-    availableCarb_g: 37.6
+    availableCarb_g: 37.3
   glycemic:
     gi: 53
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: high
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 98
   nutriScore:
@@ -155,7 +155,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 35.1
-    nr: 43.6
+    nr: 43.7
     lim: 8.5
     penalties:
       satFat: 3
@@ -166,7 +166,7 @@ nutrition:
       - name: "rolled oats"
         pct: 31
       - name: "ripe bananas"
-        pct: 20
+        pct: 19
       - name: "hemp seeds"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)

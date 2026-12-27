@@ -119,7 +119,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 91
-    energyKj: 381
+    energyKj: 382
     protein_g: 3.6
     fat_g: 1.4
     satFat_g: 0.2
@@ -149,13 +149,13 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 136.2
-    nr: 153.2
+    nrf: 135.7
+    nr: 152.7
     lim: 17
     penalties:
       satFat: 1.1
       freeSugar: 6.8
-      sodium: 9.1
+      sodium: 9
     coverage: 1
     energySources:
       - name: "Roma tomatoes"

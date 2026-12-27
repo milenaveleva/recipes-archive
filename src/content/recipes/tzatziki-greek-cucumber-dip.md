@@ -86,22 +86,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 308
-    energyKj: 1289
+    energyKj: 1288
     protein_g: 10.2
     fat_g: 25.2
     satFat_g: 5.3
-    carbs_g: 10.6
+    carbs_g: 9.9
     fiber_g: 0.9
     sugar_g: 6.7
     sodium_mg: 1184
-    availableCarb_g: 9.7
+    availableCarb_g: 9
   glycemic:
     gi: 33
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 48
   nutriScore:
     grade: C
     points: 5
@@ -117,7 +117,7 @@ nutrition:
     score: 3
     band: low
     nrf: 5.4
-    nr: 30.7
+    nr: 30.8
     lim: 25.4
     penalties:
       satFat: 8.6

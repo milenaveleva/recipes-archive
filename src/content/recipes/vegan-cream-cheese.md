@@ -111,15 +111,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 256
-    energyKj: 1071
+    energyKj: 1072
     protein_g: 17.2
     fat_g: 16.9
     satFat_g: 2.9
-    carbs_g: 10.2
+    carbs_g: 9.9
     fiber_g: 2.9
     sugar_g: 2.8
-    sodium_mg: 147
-    availableCarb_g: 7.2
+    sodium_mg: 148
+    availableCarb_g: 7
   glycemic:
     gi: 46
     gl: 3
@@ -152,7 +152,7 @@ nutrition:
       - name: "extra-firm tofu"
         pct: 47
       - name: "cashews"
-        pct: 27
+        pct: 26
       - name: "olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)

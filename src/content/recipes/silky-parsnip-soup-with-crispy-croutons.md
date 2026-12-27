@@ -176,19 +176,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 269
-    energyKj: 1125
+    energyKcal: 271
+    energyKj: 1132
     protein_g: 9.9
     fat_g: 6.2
     satFat_g: 0.9
-    carbs_g: 48.3
+    carbs_g: 47.9
     fiber_g: 9.9
     sugar_g: 11.4
     sodium_mg: 192
-    availableCarb_g: 38.4
+    availableCarb_g: 38
   glycemic:
     gi: 62
-    gl: 23
+    gl: 22
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -206,8 +206,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.6
-    nr: 70.2
+    nrf: 64.2
+    nr: 69.8
     lim: 5.6
     penalties:
       satFat: 1.6
@@ -216,11 +216,11 @@ nutrition:
     coverage: 0.99
     energySources:
       - name: "parsnips"
-        pct: 27
+        pct: 28
       - name: "slices whole-wheat sourdough bread"
         pct: 27
       - name: "potato"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -245,7 +245,7 @@ nutrition:
     calcium: 10
   processing:
     minimallyProcessedPct: 65.4
-    ultraProcessedPct: 7.8
+    ultraProcessedPct: 8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

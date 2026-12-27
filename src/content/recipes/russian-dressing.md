@@ -86,13 +86,13 @@ nutrition:
     protein_g: 2.1
     fat_g: 1.2
     satFat_g: 0.5
-    carbs_g: 2.2
+    carbs_g: 2.1
     fiber_g: 0.1
     sugar_g: 1.6
     sodium_mg: 70
-    availableCarb_g: 2.1
+    availableCarb_g: 2
   glycemic:
-    gi: 42
+    gi: 41
     gl: 1
     giBand: low
     glBand: low
@@ -111,24 +111,24 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.8
-    nr: 49.9
-    lim: 24.1
+    nrf: 25.9
+    nr: 50.1
+    lim: 24.2
     penalties:
       satFat: 10
-      freeSugar: 3
+      freeSugar: 3.1
       sodium: 11.1
     coverage: 1
     energySources:
       - name: "Greek yogurt"
         pct: 80
       - name: "ketchup"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 81.5
-    ultraProcessedPct: 6.8
+    minimallyProcessedPct: 81.7
+    ultraProcessedPct: 6.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

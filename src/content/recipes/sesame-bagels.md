@@ -121,19 +121,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 697
-    energyKj: 2917
-    protein_g: 9.8
+    energyKcal: 711
+    energyKj: 2975
+    protein_g: 9.9
     fat_g: 35.3
     satFat_g: 7.6
-    carbs_g: 92.5
-    fiber_g: 15
+    carbs_g: 96.1
+    fiber_g: 15.2
     sugar_g: 15
     sodium_mg: 184
-    availableCarb_g: 77.5
+    availableCarb_g: 80.8
   glycemic:
     gi: 67
-    gl: 51
+    gl: 54
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -151,29 +151,29 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.9
-    nr: 28.4
-    lim: 9.5
+    nrf: 18.8
+    nr: 28.1
+    lim: 9.4
     penalties:
-      satFat: 5.4
-      freeSugar: 3
+      satFat: 5.3
+      freeSugar: 2.9
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 27
       - name: "cassava flour"
-        pct: 24
+        pct: 25
       - name: "sesame seeds"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 104
+    manganese: 105
     copper: 90
     magnesium: 38
+    vitE: 37
     phosphorus: 37
-    vitE: 36
     selenium: 30
     niacin: 24
     iron: 24
@@ -193,21 +193,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.054
-    estimatedShare: 0.32
+    load: 5.332
+    estimatedShare: 0.308
     ratios:
-      oligos: 5.054
+      oligos: 5.332
       fructose: 4.36
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.942
-      gos_g: 0.244
+      fructan_g: 0.995
+      gos_g: 0.247
       excessFructose_g: 0.654
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.84
+      total_g: 1.896
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

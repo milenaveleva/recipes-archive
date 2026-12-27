@@ -188,15 +188,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 664
-    energyKj: 2778
+    energyKcal: 665
+    energyKj: 2780
     protein_g: 29.9
     fat_g: 25.2
     satFat_g: 3.8
     carbs_g: 86.5
     fiber_g: 14.1
     sugar_g: 10.6
-    sodium_mg: 296
+    sodium_mg: 298
     availableCarb_g: 72.4
   glycemic:
     gi: 55
@@ -219,13 +219,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.9
-    nr: 54.7
+    nrf: 49.8
+    nr: 54.6
     lim: 4.8
     penalties:
       satFat: 2.9
       freeSugar: 0
-      sodium: 1.9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"

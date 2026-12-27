@@ -132,19 +132,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 292
-    energyKj: 1220
+    energyKcal: 291
+    energyKj: 1218
     protein_g: 8.5
     fat_g: 6.4
     satFat_g: 1.2
-    carbs_g: 55.4
+    carbs_g: 54.1
     fiber_g: 10.7
     sugar_g: 6.7
     sodium_mg: 21
-    availableCarb_g: 44.6
+    availableCarb_g: 43.2
   glycemic:
     gi: 60
-    gl: 26
+    gl: 25
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -163,8 +163,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 77.6
-    nr: 80.1
+    nrf: 77.8
+    nr: 80.2
     lim: 2.4
     penalties:
       satFat: 2.1
@@ -173,7 +173,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 58
+        pct: 57
       - name: "avocado, mashed"
         pct: 20
       - name: "asparagus"

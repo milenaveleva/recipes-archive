@@ -82,23 +82,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 435
-    energyKj: 1822
+    energyKcal: 434
+    energyKj: 1815
     protein_g: 7.5
     fat_g: 27.5
     satFat_g: 14.8
-    carbs_g: 40.5
+    carbs_g: 38.7
     fiber_g: 7.1
     sugar_g: 25.8
     sodium_mg: 197
-    availableCarb_g: 33.4
+    availableCarb_g: 31.6
   glycemic:
-    gi: 55
-    gl: 18
+    gi: 54
+    gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: E
     points: 12
@@ -112,9 +112,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.4
-    nr: 44.6
-    lim: 21.3
+    nrf: 23.5
+    nr: 44.8
+    lim: 21.4
     penalties:
       satFat: 17
       freeSugar: 2.3
@@ -124,7 +124,7 @@ nutrition:
       - name: "coconut cream"
         pct: 36
       - name: "almond butter"
-        pct: 23
+        pct: 24
       - name: "blueberries"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -147,7 +147,7 @@ nutrition:
     folate: 12
     thiamin: 11
   processing:
-    minimallyProcessedPct: 90.8
+    minimallyProcessedPct: 90.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

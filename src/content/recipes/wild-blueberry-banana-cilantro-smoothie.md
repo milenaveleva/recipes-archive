@@ -96,19 +96,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 507
-    energyKj: 2122
+    energyKcal: 504
+    energyKj: 2110
     protein_g: 10.4
     fat_g: 2.4
     satFat_g: 0.6
-    carbs_g: 123.1
+    carbs_g: 120.3
     fiber_g: 24.2
     sugar_g: 67.3
     sodium_mg: 221
-    availableCarb_g: 98.9
+    availableCarb_g: 96.1
   glycemic:
     gi: 51
-    gl: 50
+    gl: 48
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -126,19 +126,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.8
-    nr: 90.6
-    lim: 13.8
+    nrf: 77.2
+    nr: 91.1
+    lim: 13.9
     penalties:
       satFat: 0.5
-      freeSugar: 11.3
+      freeSugar: 11.4
       sodium: 1.9
     coverage: 0.98
     energySources:
       - name: "bananas"
         pct: 44
       - name: "wild blueberries"
-        pct: 29
+        pct: 30
       - name: "fresh orange juice"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)

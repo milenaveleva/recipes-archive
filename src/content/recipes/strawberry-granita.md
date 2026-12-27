@@ -45,8 +45,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 57
-    energyKj: 237
+    energyKcal: 58
+    energyKj: 245
     protein_g: 0.5
     fat_g: 0.2
     satFat_g: 0
@@ -75,19 +75,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 98.6
-    nr: 128
-    lim: 29.3
+    nrf: 98.7
+    nr: 127.1
+    lim: 28.5
     penalties:
       satFat: 0
-      freeSugar: 29.3
+      freeSugar: 28.5
       sodium: 0
     coverage: 1
     energySources:
       - name: "cane sugar"
-        pct: 59
+        pct: 57
       - name: "strawberries"
-        pct: 41
+        pct: 43
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

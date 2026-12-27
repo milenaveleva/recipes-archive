@@ -84,19 +84,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 404
-    energyKj: 1692
+    energyKcal: 405
+    energyKj: 1695
     protein_g: 8.5
     fat_g: 10.7
     satFat_g: 5.6
-    carbs_g: 73
+    carbs_g: 70.7
     fiber_g: 9.1
     sugar_g: 53.1
     sodium_mg: 56
-    availableCarb_g: 63.9
+    availableCarb_g: 61.7
   glycemic:
     gi: 57
-    gl: 36
+    gl: 35
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -114,8 +114,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.8
-    nr: 83.2
+    nrf: 75.7
+    nr: 83.1
     lim: 7.5
     penalties:
       satFat: 6.9
@@ -124,10 +124,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "frozen mango cubes"
-        pct: 24
+        pct: 23
       - name: "frozen pineapple cubes"
-        pct: 20
-      - name: "banana"
+        pct: 19
+      - name: "plain yogurt"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder

@@ -42,16 +42,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 81
-    energyKj: 339
+    energyKcal: 82
+    energyKj: 345
     protein_g: 1.3
     fat_g: 0.3
     satFat_g: 0
-    carbs_g: 19.4
+    carbs_g: 19.1
     fiber_g: 2.5
     sugar_g: 16
     sodium_mg: 2
-    availableCarb_g: 16.9
+    availableCarb_g: 16.5
   glycemic:
     gi: 50
     gl: 8
@@ -72,8 +72,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 138.4
-    nr: 138.6
+    nrf: 137.7
+    nr: 138
     lim: 0.2
     penalties:
       satFat: 0.2
@@ -82,11 +82,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "seedless grapes"
-        pct: 46
+        pct: 45
       - name: "strawberries"
-        pct: 29
+        pct: 31
       - name: "clementines"
-        pct: 25
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

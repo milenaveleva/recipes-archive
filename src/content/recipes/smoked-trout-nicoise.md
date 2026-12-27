@@ -150,16 +150,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 362
-    energyKj: 1516
+    energyKcal: 366
+    energyKj: 1530
     protein_g: 15
-    fat_g: 22
+    fat_g: 22.1
     satFat_g: 3.6
-    carbs_g: 29.6
+    carbs_g: 28.9
     fiber_g: 7.2
     sugar_g: 5
-    sodium_mg: 845
-    availableCarb_g: 22.4
+    sodium_mg: 848
+    availableCarb_g: 21.8
   glycemic:
     gi: 64
     gl: 14
@@ -181,9 +181,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.6
-    nr: 71.7
-    lim: 15.1
+    nrf: 56.1
+    nr: 71
+    lim: 15
     penalties:
       satFat: 4.9
       freeSugar: 0
@@ -195,7 +195,7 @@ nutrition:
       - name: "small waxy potatoes"
         pct: 21
       - name: "smoked trout"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -222,7 +222,7 @@ nutrition:
     vitD: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 75.7
+    minimallyProcessedPct: 75.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

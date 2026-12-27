@@ -104,8 +104,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 197
-    energyKj: 824
+    energyKcal: 198
+    energyKj: 829
     protein_g: 3.4
     fat_g: 14.1
     satFat_g: 2.3
@@ -135,9 +135,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 102.2
-    nr: 108.3
-    lim: 6.1
+    nrf: 101.7
+    nr: 107.7
+    lim: 6
     penalties:
       satFat: 5.7
       freeSugar: 0
@@ -145,9 +145,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 62
+        pct: 61
       - name: "eggplant"
-        pct: 13
+        pct: 14
       - name: "zucchini"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)

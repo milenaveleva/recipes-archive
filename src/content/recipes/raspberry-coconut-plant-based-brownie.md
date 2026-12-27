@@ -141,23 +141,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1149
+    energyKcal: 276
+    energyKj: 1154
     protein_g: 7.2
     fat_g: 16.3
     satFat_g: 3.3
-    carbs_g: 29.2
+    carbs_g: 29
     fiber_g: 8.7
     sugar_g: 17.2
     sodium_mg: 33
-    availableCarb_g: 20.5
+    availableCarb_g: 20.2
   glycemic:
     gi: 47
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: 0
@@ -171,11 +171,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.5
-    nr: 45.6
-    lim: 9.1
+    nrf: 36.4
+    nr: 45.4
+    lim: 9
     penalties:
-      satFat: 6
+      satFat: 5.9
       freeSugar: 2.6
       sodium: 0.5
     coverage: 1
@@ -185,7 +185,7 @@ nutrition:
       - name: "dates"
         pct: 23
       - name: "almonds"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

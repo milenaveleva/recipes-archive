@@ -157,16 +157,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 102
-    energyKj: 426
+    energyKcal: 103
+    energyKj: 433
     protein_g: 6.8
     fat_g: 1.5
     satFat_g: 0.2
-    carbs_g: 18.9
+    carbs_g: 18.5
     fiber_g: 6
     sugar_g: 5.3
     sodium_mg: 441
-    availableCarb_g: 11.6
+    availableCarb_g: 11.1
   glycemic:
     gi: 45
     gl: 5
@@ -188,13 +188,13 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 126.9
-    nr: 147.3
-    lim: 20.5
+    nrf: 125
+    nr: 145.2
+    lim: 20.2
     penalties:
       satFat: 1.1
       freeSugar: 0.5
-      sodium: 18.8
+      sodium: 18.5
     coverage: 1
     energySources:
       - name: "cauliflower florets"

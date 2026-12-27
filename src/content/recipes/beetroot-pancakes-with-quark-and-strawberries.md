@@ -122,8 +122,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1926
+    energyKcal: 462
+    energyKj: 1932
     protein_g: 21.5
     fat_g: 16.1
     satFat_g: 7
@@ -153,8 +153,8 @@ nutrition:
     score: 5
     band: moderate
     nrf: 22.7
-    nr: 39
-    lim: 16.3
+    nr: 38.9
+    lim: 16.2
     penalties:
       satFat: 7.6
       freeSugar: 6.8
@@ -162,7 +162,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "semi-skimmed quark"
-        pct: 28
+        pct: 27
       - name: "whole-grain spelt flour"
         pct: 25
       - name: "honey"
@@ -187,7 +187,7 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 84.9
-    ultraProcessedPct: 3
+    ultraProcessedPct: 3.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

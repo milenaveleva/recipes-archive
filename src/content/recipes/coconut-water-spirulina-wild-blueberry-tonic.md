@@ -67,8 +67,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 577
+    energyKcal: 139
+    energyKj: 580
     protein_g: 7.5
     fat_g: 1.6
     satFat_g: 1.3
@@ -97,13 +97,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.2
-    nr: 138.6
-    lim: 59.4
+    nrf: 78.8
+    nr: 137.9
+    lim: 59.1
     penalties:
       satFat: 4.8
-      freeSugar: 29.4
-      sodium: 25.2
+      freeSugar: 29.2
+      sodium: 25.1
     coverage: 0.94
     energySources:
       - name: "coconut water"

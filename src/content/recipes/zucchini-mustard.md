@@ -71,15 +71,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 32
-    energyKj: 134
+    energyKj: 135
     protein_g: 0.3
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 7.3
+    carbs_g: 7.1
     fiber_g: 0.1
     sugar_g: 6.8
     sodium_mg: 1
-    availableCarb_g: 7.2
+    availableCarb_g: 6.9
   glycemic:
     gi: 58
     gl: 4
@@ -101,12 +101,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -19.7
-    nr: 22.2
-    lim: 42
+    nrf: -19.5
+    nr: 22.3
+    lim: 41.8
     penalties:
       satFat: 0.3
-      freeSugar: 41.6
+      freeSugar: 41.4
       sodium: 0.1
     coverage: 1
     energySources:
@@ -115,7 +115,7 @@ nutrition:
       - name: "mustard powder"
         pct: 9
       - name: "lemon juice"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

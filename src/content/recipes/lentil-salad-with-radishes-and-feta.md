@@ -105,7 +105,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 657
-    energyKj: 2747
+    energyKj: 2750
     protein_g: 25.7
     fat_g: 41.9
     satFat_g: 12
@@ -136,12 +136,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 24.9
-    nr: 46.9
-    lim: 22
+    nr: 46.8
+    lim: 21.9
     penalties:
       satFat: 9.1
       freeSugar: 4.5
-      sodium: 8.4
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "avocado"

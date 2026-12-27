@@ -51,23 +51,23 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 224
-    energyKj: 936
+    energyKcal: 223
+    energyKj: 935
     protein_g: 6.3
     fat_g: 1.4
     satFat_g: 0.4
-    carbs_g: 48.7
+    carbs_g: 46.9
     fiber_g: 1.8
     sugar_g: 37.6
     sodium_mg: 179
-    availableCarb_g: 43.5
+    availableCarb_g: 41.8
   glycemic:
     gi: 41
-    gl: 19
+    gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 59
   nutriScore:
     grade: B
     points: -1
@@ -81,19 +81,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.1
+    nrf: 34.2
     nr: 72.1
-    lim: 37.9
+    lim: 38
     penalties:
       satFat: 0.8
-      freeSugar: 33.6
+      freeSugar: 33.7
       sodium: 3.5
     coverage: 0
     energySources:
       - name: "apples"
         pct: 52
       - name: "cucumbers"
-        pct: 29
+        pct: 28
       - name: "fennel bulb"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)

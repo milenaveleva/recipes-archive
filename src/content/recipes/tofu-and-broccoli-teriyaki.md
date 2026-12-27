@@ -125,8 +125,8 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 410
-    energyKj: 1717
+    energyKcal: 414
+    energyKj: 1734
     protein_g: 33.9
     fat_g: 15.6
     satFat_g: 2.2
@@ -156,13 +156,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 93.7
-    nr: 118.7
-    lim: 25
+    nrf: 92.8
+    nr: 117.6
+    lim: 24.8
     penalties:
       satFat: 2.7
-      freeSugar: 8.1
-      sodium: 14.3
+      freeSugar: 8
+      sodium: 14.1
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -192,7 +192,7 @@ nutrition:
     folate: 14
     vitA: 11
   processing:
-    minimallyProcessedPct: 42.3
+    minimallyProcessedPct: 42.8
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

@@ -52,23 +52,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 90
-    energyKj: 376
+    energyKcal: 89
+    energyKj: 374
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 22.2
+    carbs_g: 21.6
     fiber_g: 0.3
     sugar_g: 19
     sodium_mg: 12
-    availableCarb_g: 21.9
+    availableCarb_g: 21.4
   glycemic:
     gi: 58
     gl: 12
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 85
   nutriScore:
     grade: C
     points: 3
@@ -82,19 +82,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -15.2
-    nr: 27.8
-    lim: 43
+    nrf: -15.3
+    nr: 28
+    lim: 43.2
     penalties:
       satFat: 0
-      freeSugar: 42.4
+      freeSugar: 42.6
       sodium: 0.6
-    coverage: 0.86
+    coverage: 0.87
     energySources:
       - name: "raw honey"
-        pct: 77
+        pct: 78
       - name: "fresh cranberries"
-        pct: 14
+        pct: 13
       - name: "lime juice"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)

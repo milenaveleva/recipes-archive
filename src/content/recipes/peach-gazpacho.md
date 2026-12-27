@@ -114,22 +114,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 106
-    energyKj: 442
+    energyKj: 445
     protein_g: 3
     fat_g: 0.7
     satFat_g: 0.1
-    carbs_g: 24.2
+    carbs_g: 24
     fiber_g: 4.1
     sugar_g: 18.6
     sodium_mg: 6
-    availableCarb_g: 19.6
+    availableCarb_g: 19.4
   glycemic:
-    gi: 62
+    gi: 63
     gl: 12
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: -4
@@ -144,9 +144,9 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 126
-    nr: 129.6
-    lim: 3.7
+    nrf: 125.2
+    nr: 128.8
+    lim: 3.6
     penalties:
       satFat: 0.4
       freeSugar: 3
@@ -154,9 +154,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "ripe peaches"
-        pct: 58
+        pct: 57
       - name: "tomatoes"
-        pct: 16
+        pct: 17
       - name: "English cucumber"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)

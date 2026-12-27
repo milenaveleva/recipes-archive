@@ -149,16 +149,16 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 537
-    energyKj: 2248
+    energyKcal: 538
+    energyKj: 2251
     protein_g: 9.7
-    fat_g: 34.2
+    fat_g: 34.3
     satFat_g: 10
-    carbs_g: 49.9
+    carbs_g: 49.4
     fiber_g: 4.5
     sugar_g: 26.1
     sodium_mg: 144
-    availableCarb_g: 45.4
+    availableCarb_g: 44.9
   glycemic:
     gi: 64
     gl: 28
@@ -181,7 +181,7 @@ nutrition:
     band: low
     nrf: 9.1
     nr: 28.3
-    lim: 19.3
+    lim: 19.2
     penalties:
       satFat: 9.3
       freeSugar: 8.7
@@ -218,7 +218,7 @@ nutrition:
     vitB12: 10
   processing:
     minimallyProcessedPct: 72.2
-    ultraProcessedPct: 7.1
+    ultraProcessedPct: 7.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -231,18 +231,18 @@ nutrition:
     load: 10.157
     estimatedShare: 0
     ratios:
-      oligos: 1.954
+      oligos: 1.961
       fructose: 10.157
       polyols: 0.05
       lactose: 0.897
     perServing:
       fructan_g: 0.341
-      gos_g: 0.239
+      gos_g: 0.241
       excessFructose_g: 1.523
       lactose_g: 0.897
       sorbitol_g: 0
       mannitol_g: 0.01
-      total_g: 3.01
+      total_g: 3.013
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

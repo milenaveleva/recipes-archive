@@ -102,16 +102,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 470
-    energyKj: 1965
+    energyKcal: 471
+    energyKj: 1971
     protein_g: 13.8
     fat_g: 6.6
     satFat_g: 1.5
-    carbs_g: 93.2
+    carbs_g: 93.1
     fiber_g: 8.8
     sugar_g: 35.3
     sodium_mg: 184
-    availableCarb_g: 84.4
+    availableCarb_g: 84.3
   glycemic:
     gi: 59
     gl: 50
@@ -132,9 +132,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31
-    nr: 44.2
-    lim: 13.2
+    nrf: 30.9
+    nr: 44.1
+    lim: 13.1
     penalties:
       satFat: 1.6
       freeSugar: 9.9
@@ -142,7 +142,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 50
+        pct: 49
       - name: "honey"
         pct: 20
       - name: "eggs"

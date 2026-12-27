@@ -88,7 +88,7 @@ nutrition:
     availableCarb_g: 51.6
   glycemic:
     gi: 37
-    gl: 18
+    gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -108,7 +108,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 40.4
-    nr: 42.8
+    nr: 42.7
     lim: 2.4
     penalties:
       satFat: 2.1

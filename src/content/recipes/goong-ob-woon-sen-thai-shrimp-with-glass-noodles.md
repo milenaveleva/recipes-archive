@@ -150,7 +150,7 @@ nutrition:
     protein_g: 18.2
     fat_g: 14.9
     satFat_g: 2.2
-    carbs_g: 81.5
+    carbs_g: 81.4
     fiber_g: 2.2
     sugar_g: 8.2
     sodium_mg: 1211

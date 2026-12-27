@@ -308,16 +308,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 811
-    energyKj: 3393
+    energyKcal: 814
+    energyKj: 3407
     protein_g: 11.3
-    fat_g: 35.7
+    fat_g: 35.8
     satFat_g: 5
-    carbs_g: 119.3
+    carbs_g: 118.7
     fiber_g: 12.5
     sugar_g: 67.9
     sodium_mg: 35
-    availableCarb_g: 100.9
+    availableCarb_g: 100.3
   glycemic:
     gi: 59
     gl: 59
@@ -338,19 +338,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.1
-    nr: 26
+    nrf: 12
+    nr: 25.9
     lim: 13.9
     penalties:
       satFat: 3.1
-      freeSugar: 10.7
+      freeSugar: 10.6
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 24
       - name: "honey"
-        pct: 20
+        pct: 19
       - name: "whole-wheat flour"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -374,8 +374,8 @@ nutrition:
     vitC: 12
     choline: 11
   processing:
-    minimallyProcessedPct: 91.4
-    ultraProcessedPct: 6.3
+    minimallyProcessedPct: 91.3
+    ultraProcessedPct: 6.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -388,18 +388,18 @@ nutrition:
     load: 99.021
     estimatedShare: 0
     ratios:
-      oligos: 2.539
+      oligos: 2.549
       fructose: 74.222
       polyols: 24.799
       lactose: 0.004
     perServing:
-      fructan_g: 0.417
-      gos_g: 0.341
+      fructan_g: 0.418
+      gos_g: 0.343
       excessFructose_g: 11.133
       lactose_g: 0.004
       sorbitol_g: 4.96
       mannitol_g: 0
-      total_g: 16.855
+      total_g: 16.858
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

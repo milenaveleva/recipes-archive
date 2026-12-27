@@ -141,16 +141,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 269
-    energyKj: 1123
+    energyKcal: 270
+    energyKj: 1129
     protein_g: 6.6
-    fat_g: 21.4
-    satFat_g: 2.8
-    carbs_g: 14.2
+    fat_g: 21.5
+    satFat_g: 2.9
+    carbs_g: 13.9
     fiber_g: 3.5
     sugar_g: 4.7
     sodium_mg: 659
-    availableCarb_g: 10.5
+    availableCarb_g: 10.2
   glycemic:
     gi: 26
     gl: 2
@@ -178,11 +178,11 @@ nutrition:
     penalties:
       satFat: 5.3
       freeSugar: 0.5
-      sodium: 10.7
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 44
       - name: "plant-based cooking cream"
         pct: 29
       - name: "oyster mushrooms"
@@ -199,15 +199,15 @@ nutrition:
     phosphorus: 16
     vitB6: 15
     potassium: 15
-    manganese: 14
+    manganese: 15
     iron: 13
     folate: 12
     zinc: 12
     vitK: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 67.3
-    ultraProcessedPct: 32.7
+    minimallyProcessedPct: 67
+    ultraProcessedPct: 33
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -218,21 +218,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.745
+    load: 11.759
     estimatedShare: 0.136
     ratios:
-      oligos: 11.745
+      oligos: 11.759
       fructose: 0.377
       polyols: 1.25
       lactose: 0
     perServing:
       fructan_g: 2.122
-      gos_g: 0.321
+      gos_g: 0.325
       excessFructose_g: 0.057
       lactose_g: 0
       sorbitol_g: 0.052
       mannitol_g: 0.25
-      total_g: 2.801
+      total_g: 2.806
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

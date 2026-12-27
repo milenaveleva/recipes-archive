@@ -190,16 +190,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 471
-    energyKj: 1972
+    energyKcal: 472
+    energyKj: 1977
     protein_g: 21.8
     fat_g: 19.1
     satFat_g: 2.7
-    carbs_g: 61.7
+    carbs_g: 60.9
     fiber_g: 17.3
     sugar_g: 10.7
-    sodium_mg: 145
-    availableCarb_g: 44.4
+    sodium_mg: 147
+    availableCarb_g: 43.7
   glycemic:
     gi: 38
     gl: 16
@@ -221,13 +221,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.8
-    nr: 68
+    nrf: 62.7
+    nr: 67.8
     lim: 5.2
     penalties:
       satFat: 2.8
       freeSugar: 1
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "tahini"

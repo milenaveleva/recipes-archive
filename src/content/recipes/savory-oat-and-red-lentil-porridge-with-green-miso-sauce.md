@@ -151,17 +151,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 368
-    energyKj: 1540
+    energyKj: 1538
     protein_g: 14.9
     fat_g: 14.1
     satFat_g: 1.5
-    carbs_g: 49.9
+    carbs_g: 49.5
     fiber_g: 9.1
     sugar_g: 4.8
-    sodium_mg: 113
-    availableCarb_g: 40.8
+    sodium_mg: 112
+    availableCarb_g: 40.4
   glycemic:
-    gi: 39
+    gi: 38
     gl: 15
     giBand: low
     glBand: medium
@@ -195,7 +195,7 @@ nutrition:
       - name: "split red lentils"
         pct: 30
       - name: "steel-cut oats"
-        pct: 28
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -203,10 +203,10 @@ nutrition:
     copper: 82
     vitK: 53
     iron: 23
-    phosphorus: 23
     zinc: 23
     thiamin: 22
     niacin: 22
+    phosphorus: 22
     magnesium: 21
     selenium: 18
     folate: 17
@@ -214,7 +214,7 @@ nutrition:
     vitC: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 96.3
+    minimallyProcessedPct: 96.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

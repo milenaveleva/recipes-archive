@@ -151,18 +151,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 137
-    energyKj: 574
+    energyKcal: 138
+    energyKj: 575
     protein_g: 3.2
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 32
+    carbs_g: 31.3
     fiber_g: 4.1
     sugar_g: 7.9
     sodium_mg: 44
-    availableCarb_g: 27.9
+    availableCarb_g: 27.2
   glycemic:
-    gi: 58
+    gi: 59
     gl: 16
     giBand: medium
     glBand: medium
@@ -181,8 +181,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78
-    nr: 82.8
+    nrf: 77.8
+    nr: 82.6
     lim: 4.8
     penalties:
       satFat: 0.4
@@ -195,7 +195,7 @@ nutrition:
       - name: "potato"
         pct: 20
       - name: "ripe tomatoes"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

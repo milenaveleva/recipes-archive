@@ -138,19 +138,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 368
-    energyKj: 1539
+    energyKcal: 367
+    energyKj: 1534
     protein_g: 6.6
     fat_g: 19.4
     satFat_g: 2.8
-    carbs_g: 45.5
+    carbs_g: 44.5
     fiber_g: 7.2
     sugar_g: 6.4
     sodium_mg: 59
-    availableCarb_g: 37.5
+    availableCarb_g: 36.6
   glycemic:
     gi: 60
-    gl: 21
+    gl: 20
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -169,8 +169,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.5
-    nr: 50.9
+    nrf: 46.6
+    nr: 51.1
     lim: 4.5
     penalties:
       satFat: 3.8
@@ -183,7 +183,7 @@ nutrition:
       - name: "waxy potatoes"
         pct: 20
       - name: "whole-wheat flour"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -225,16 +225,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 745
-    energyKj: 3119
+    energyKcal: 746
+    energyKj: 3120
     protein_g: 47.4
     fat_g: 25.3
     satFat_g: 8.5
-    carbs_g: 92.6
+    carbs_g: 92.5
     fiber_g: 20.7
     sugar_g: 14.1
-    sodium_mg: 1361
-    availableCarb_g: 71.6
+    sodium_mg: 1363
+    availableCarb_g: 71.5
   glycemic:
     gi: 39
     gl: 26
@@ -270,14 +270,14 @@ nutrition:
       - name: "extra-firm tofu"
         pct: 23
       - name: "green lentils"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 128
     copper: 124
     thiamin: 113
-    niacin: 100
+    niacin: 101
     manganese: 97
     calcium: 90
     folate: 70

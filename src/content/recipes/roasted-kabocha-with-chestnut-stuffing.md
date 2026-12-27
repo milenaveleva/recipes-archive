@@ -192,16 +192,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 746
-    energyKj: 3121
+    energyKcal: 751
+    energyKj: 3144
     protein_g: 15.3
     fat_g: 4.3
     satFat_g: 0.8
-    carbs_g: 175.3
+    carbs_g: 174.5
     fiber_g: 27.2
     sugar_g: 53.4
     sodium_mg: 230
-    availableCarb_g: 147.7
+    availableCarb_g: 146.9
   glycemic:
     gi: 62
     gl: 88
@@ -223,8 +223,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 99.5
-    nr: 101.4
+    nrf: 98.7
+    nr: 100.7
     lim: 2
     penalties:
       satFat: 0.5
@@ -235,7 +235,7 @@ nutrition:
       - name: "kabocha squash"
         pct: 55
       - name: "roasted chestnuts"
-        pct: 34
+        pct: 33
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

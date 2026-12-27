@@ -109,18 +109,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 405
-    energyKj: 1696
+    energyKj: 1695
     protein_g: 7.7
     fat_g: 9.8
     satFat_g: 1.4
-    carbs_g: 77.6
+    carbs_g: 76.5
     fiber_g: 11.9
     sugar_g: 16.1
     sodium_mg: 128
-    availableCarb_g: 65.8
+    availableCarb_g: 64.6
   glycemic:
     gi: 77
-    gl: 50
+    gl: 49
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -151,7 +151,7 @@ nutrition:
       - name: "sweet potatoes"
         pct: 32
       - name: "potatoes"
-        pct: 28
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)

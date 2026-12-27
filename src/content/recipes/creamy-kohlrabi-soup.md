@@ -97,23 +97,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1166
+    energyKcal: 280
+    energyKj: 1170
     protein_g: 6.7
-    fat_g: 19.6
+    fat_g: 19.8
     satFat_g: 2.6
-    carbs_g: 21
+    carbs_g: 20.7
     fiber_g: 4.2
     sugar_g: 7.2
     sodium_mg: 731
-    availableCarb_g: 16.6
+    availableCarb_g: 16.2
   glycemic:
-    gi: 45
+    gi: 46
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 39
+    measuredGiPct: 40
   nutriScore:
     grade: B
     points: 2
@@ -128,9 +128,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.6
+    nrf: 45.5
     nr: 62
-    lim: 16.5
+    lim: 16.4
     penalties:
       satFat: 4.7
       freeSugar: 0.4
@@ -147,7 +147,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 67
-    copper: 33
+    copper: 34
     vitE: 32
     manganese: 30
     vitK: 27
@@ -159,8 +159,8 @@ nutrition:
     phosphorus: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 68
-    ultraProcessedPct: 32
+    minimallyProcessedPct: 67.7
+    ultraProcessedPct: 32.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -171,21 +171,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.415
+    load: 8.429
     estimatedShare: 0.202
     ratios:
-      oligos: 8.415
+      oligos: 8.429
       fructose: 0
       polyols: 0.938
       lactose: 0
     perServing:
       fructan_g: 1.432
-      gos_g: 0.393
+      gos_g: 0.397
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.188
       mannitol_g: 0
-      total_g: 2.012
+      total_g: 2.016
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

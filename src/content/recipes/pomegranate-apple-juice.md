@@ -36,18 +36,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 136
-    energyKj: 570
+    energyKj: 567
     protein_g: 2
     fat_g: 1.4
     satFat_g: 0.2
-    carbs_g: 29.7
+    carbs_g: 28.4
     fiber_g: 0.9
     sugar_g: 26.5
     sodium_mg: 4
-    availableCarb_g: 27.9
+    availableCarb_g: 26.6
   glycemic:
     gi: 50
-    gl: 14
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -65,19 +65,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.2
-    nr: 30.4
-    lim: 39.7
+    nrf: -9.3
+    nr: 30.5
+    lim: 39.8
     penalties:
       satFat: 0.6
-      freeSugar: 38.9
+      freeSugar: 39.1
       sodium: 0.1
     coverage: 0
     energySources:
       - name: "pomegranates"
-        pct: 58
+        pct: 57
       - name: "red apples"
-        pct: 42
+        pct: 43
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -71,19 +71,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 60
-    energyKj: 250
+    energyKcal: 59
+    energyKj: 249
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 14.8
+    carbs_g: 14.6
     fiber_g: 0.5
     sugar_g: 12.9
     sodium_mg: 5
-    availableCarb_g: 14.3
+    availableCarb_g: 14.1
   glycemic:
     gi: 63
-    gl: 9
+    gl: 8
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -101,17 +101,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -12.5
-    nr: 24.9
-    lim: 37.5
+    nrf: -12.6
+    nr: 25.1
+    lim: 37.6
     penalties:
       satFat: 0.1
-      freeSugar: 37.1
-      sodium: 0.3
+      freeSugar: 37.2
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 72
+        pct: 73
       - name: "blueberries"
         pct: 18
       - name: "lime juice"

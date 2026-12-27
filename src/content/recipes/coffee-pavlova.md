@@ -84,16 +84,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 666
+    energyKcal: 160
+    energyKj: 670
     protein_g: 3.2
-    fat_g: 5.6
-    satFat_g: 0.6
+    fat_g: 5.7
+    satFat_g: 0.7
     carbs_g: 24.1
     fiber_g: 0.1
     sugar_g: 21.3
     sodium_mg: 38
-    availableCarb_g: 23.9
+    availableCarb_g: 24
   glycemic:
     gi: 61
     gl: 14
@@ -114,19 +114,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.3
-    nr: 19.6
-    lim: 28.9
+    nrf: -9.1
+    nr: 19.7
+    lim: 28.7
     penalties:
-      satFat: 2
-      freeSugar: 25.8
+      satFat: 2.1
+      freeSugar: 25.6
       sodium: 1
     coverage: 1
     energySources:
       - name: "honey"
         pct: 52
       - name: "plant-based whipping cream"
-        pct: 36
+        pct: 37
       - name: "egg whites"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -134,8 +134,8 @@ nutrition:
   micronutrients:
     vitE: 13
   processing:
-    minimallyProcessedPct: 63.9
-    ultraProcessedPct: 36.1
+    minimallyProcessedPct: 63.5
+    ultraProcessedPct: 36.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -148,18 +148,18 @@ nutrition:
     load: 8.675
     estimatedShare: 0
     ratios:
-      oligos: 0.729
+      oligos: 0.739
       fructose: 8.675
       polyols: 0
       lactose: 0.012
     perServing:
       fructan_g: 0.015
-      gos_g: 0.201
+      gos_g: 0.204
       excessFructose_g: 1.301
       lactose_g: 0.012
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.529
+      total_g: 1.532
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

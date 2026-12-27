@@ -135,7 +135,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 296
-    energyKj: 1238
+    energyKj: 1240
     protein_g: 8.6
     fat_g: 13.2
     satFat_g: 2
@@ -167,7 +167,7 @@ nutrition:
     band: moderate
     nrf: 27.9
     nr: 45.2
-    lim: 17.3
+    lim: 17.2
     penalties:
       satFat: 3.4
       freeSugar: 0.4
@@ -177,7 +177,7 @@ nutrition:
       - name: "buckwheat groats"
         pct: 44
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 35
       - name: "brown button mushrooms"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)

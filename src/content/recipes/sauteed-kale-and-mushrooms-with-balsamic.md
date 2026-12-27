@@ -112,8 +112,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 60
-    energyKj: 250
-    protein_g: 4.7
+    energyKj: 253
+    protein_g: 4.6
     fat_g: 2.2
     satFat_g: 0.2
     carbs_g: 7.5
@@ -142,13 +142,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 184.2
-    nr: 190.9
-    lim: 6.7
+    nrf: 181.8
+    nr: 188.4
+    lim: 6.6
     penalties:
-      satFat: 2.1
+      satFat: 2
       freeSugar: 1.1
-      sodium: 3.5
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "hemp seeds"

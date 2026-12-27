@@ -110,11 +110,11 @@ nutrition:
     protein_g: 3.6
     fat_g: 9
     satFat_g: 1.5
-    carbs_g: 39.5
+    carbs_g: 39.3
     fiber_g: 1.4
     sugar_g: 20.4
     sodium_mg: 152
-    availableCarb_g: 38.1
+    availableCarb_g: 37.9
   glycemic:
     gi: 70
     gl: 27
@@ -159,8 +159,8 @@ nutrition:
     niacin: 12
     vitB6: 10
   processing:
-    minimallyProcessedPct: 97.8
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 97.7
+    ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

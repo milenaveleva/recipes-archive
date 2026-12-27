@@ -59,18 +59,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 258
-    energyKj: 1081
+    energyKj: 1079
     protein_g: 6.8
     fat_g: 9.2
     satFat_g: 1.5
-    carbs_g: 39.7
+    carbs_g: 38.8
     fiber_g: 5
     sugar_g: 1.3
     sodium_mg: 22
-    availableCarb_g: 34.6
+    availableCarb_g: 33.8
   glycemic:
     gi: 75
-    gl: 26
+    gl: 25
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -88,8 +88,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.9
-    nr: 44.1
+    nrf: 41
+    nr: 44.2
     lim: 3.2
     penalties:
       satFat: 2.8
@@ -102,7 +102,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 27
       - name: "whole-wheat flour"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

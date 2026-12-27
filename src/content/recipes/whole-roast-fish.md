@@ -79,8 +79,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 849
+    energyKcal: 207
+    energyKj: 865
     protein_g: 22.5
     fat_g: 11.9
     satFat_g: 2
@@ -110,19 +110,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.2
-    nr: 58.6
-    lim: 6.4
+    nrf: 51.2
+    nr: 57.5
+    lim: 6.3
     penalties:
-      satFat: 4.8
+      satFat: 4.7
       freeSugar: 0
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole red snapper"
-        pct: 50
+        pct: 49
       - name: "garlic-infused olive oil"
-        pct: 45
+        pct: 44
+      - name: "lemon"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -156,8 +156,8 @@ nutrition:
     vitA: 10
     vitE: 10
   processing:
-    minimallyProcessedPct: 19.9
-    ultraProcessedPct: 79.2
+    minimallyProcessedPct: 20
+    ultraProcessedPct: 79.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

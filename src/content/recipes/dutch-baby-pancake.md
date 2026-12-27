@@ -80,15 +80,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 176
-    energyKj: 737
+    energyKj: 736
     protein_g: 4.8
     fat_g: 8.3
     satFat_g: 1.7
-    carbs_g: 21.2
+    carbs_g: 20.8
     fiber_g: 1.2
     sugar_g: 4.7
     sodium_mg: 47
-    availableCarb_g: 20
+    availableCarb_g: 19.6
   glycemic:
     gi: 73
     gl: 14
@@ -119,7 +119,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 36
+        pct: 37
       - name: "extra virgin olive oil"
         pct: 26
       - name: "eggs"

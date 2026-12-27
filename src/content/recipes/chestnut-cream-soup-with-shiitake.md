@@ -127,11 +127,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 339
-    energyKj: 1420
+    energyKcal: 341
+    energyKj: 1427
     protein_g: 5.7
-    fat_g: 17.7
-    satFat_g: 2.4
+    fat_g: 17.8
+    satFat_g: 2.5
     carbs_g: 42.5
     fiber_g: 6.2
     sugar_g: 8
@@ -159,25 +159,25 @@ nutrition:
     score: 6
     band: moderate
     nrf: 40.6
-    nr: 49.3
+    nr: 49.2
     lim: 8.7
     penalties:
       satFat: 3.6
       freeSugar: 0.1
-      sodium: 5
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "cooked chestnuts"
         pct: 42
       - name: "plant-based cooking cream"
-        pct: 28
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 41
-    vitE: 34
+    vitE: 35
     vitB6: 28
     niacin: 26
     pantothenicAcid: 24
@@ -191,8 +191,8 @@ nutrition:
     phosphorus: 13
     potassium: 13
   processing:
-    minimallyProcessedPct: 27.8
-    ultraProcessedPct: 29.9
+    minimallyProcessedPct: 27.7
+    ultraProcessedPct: 30.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -203,21 +203,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.615
-    estimatedShare: 0.186
+    load: 15.632
+    estimatedShare: 0.185
     ratios:
-      oligos: 15.615
+      oligos: 15.632
       fructose: 1.02
       polyols: 0.251
       lactose: 0
     perServing:
       fructan_g: 2.754
-      gos_g: 0.641
+      gos_g: 0.646
       excessFructose_g: 0.153
       lactose_g: 0
       sorbitol_g: 0.013
       mannitol_g: 0.05
-      total_g: 3.612
+      total_g: 3.617
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

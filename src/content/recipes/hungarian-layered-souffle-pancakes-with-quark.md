@@ -112,7 +112,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 517
-    energyKj: 2163
+    energyKj: 2165
     protein_g: 21.5
     fat_g: 25
     satFat_g: 7.7
@@ -146,7 +146,7 @@ nutrition:
     lim: 14.9
     penalties:
       satFat: 7.4
-      freeSugar: 6.4
+      freeSugar: 6.3
       sodium: 1.1
     coverage: 1
     energySources:
@@ -176,8 +176,8 @@ nutrition:
     vitB6: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 91.4
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 91.3
+    ultraProcessedPct: 2.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

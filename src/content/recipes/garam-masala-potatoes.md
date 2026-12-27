@@ -169,23 +169,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 372
-    energyKj: 1557
+    energyKcal: 371
+    energyKj: 1551
     protein_g: 11.1
     fat_g: 1.3
     satFat_g: 0.3
-    carbs_g: 85.3
+    carbs_g: 82.9
     fiber_g: 12.2
     sugar_g: 9.6
     sodium_mg: 398
-    availableCarb_g: 72.4
+    availableCarb_g: 70
   glycemic:
     gi: 68
-    gl: 48
+    gl: 46
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: 0
@@ -200,13 +200,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 98.7
-    nr: 104
+    nrf: 99.1
+    nr: 104.3
     lim: 5.3
     penalties:
-      satFat: 0.4
+      satFat: 0.5
       freeSugar: 0.2
-      sodium: 4.6
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "potatoes"

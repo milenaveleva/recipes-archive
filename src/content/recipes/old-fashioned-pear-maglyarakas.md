@@ -138,16 +138,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 565
-    energyKj: 2362
+    energyKcal: 566
+    energyKj: 2367
     protein_g: 13.6
     fat_g: 22.7
     satFat_g: 3.3
-    carbs_g: 81.2
+    carbs_g: 81
     fiber_g: 8.3
     sugar_g: 45.2
     sodium_mg: 294
-    availableCarb_g: 68.8
+    availableCarb_g: 68.6
   glycemic:
     gi: 60
     gl: 41
@@ -169,11 +169,11 @@ nutrition:
     score: 4
     band: low
     nrf: 10.9
-    nr: 26.1
-    lim: 15.2
+    nr: 26
+    lim: 15.1
     penalties:
       satFat: 3
-      freeSugar: 10
+      freeSugar: 9.9
       sodium: 2.3
     coverage: 1
     energySources:
@@ -182,7 +182,7 @@ nutrition:
       - name: "whole-wheat crescent rolls"
         pct: 19
       - name: "pears"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -205,7 +205,7 @@ nutrition:
     vitB12: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 62.6
+    minimallyProcessedPct: 62.7
     ultraProcessedPct: 30.7
     band: highly-processed
     containsUltraProcessed: true

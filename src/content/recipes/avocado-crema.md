@@ -86,8 +86,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 78
-    energyKj: 327
+    energyKcal: 79
+    energyKj: 329
     protein_g: 1.5
     fat_g: 6.6
     satFat_g: 1.5
@@ -117,11 +117,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37
-    nr: 47.5
-    lim: 10.5
+    nrf: 36.7
+    nr: 47.1
+    lim: 10.4
     penalties:
-      satFat: 9.8
+      satFat: 9.7
       freeSugar: 0.1
       sodium: 0.6
     coverage: 1
@@ -129,7 +129,7 @@ nutrition:
       - name: "ripe avocado"
         pct: 70
       - name: "plain yogurt"
-        pct: 18
+        pct: 19
       - name: "olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)

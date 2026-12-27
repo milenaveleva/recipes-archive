@@ -166,15 +166,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 553
-    energyKj: 2312
+    energyKj: 2315
     protein_g: 29.1
     fat_g: 17.4
     satFat_g: 2.6
-    carbs_g: 78.6
+    carbs_g: 78.5
     fiber_g: 17.2
     sugar_g: 13
     sodium_mg: 1290
-    availableCarb_g: 61.1
+    availableCarb_g: 61
   glycemic:
     gi: 42
     gl: 25
@@ -196,8 +196,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55
-    nr: 68
+    nrf: 54.9
+    nr: 67.9
     lim: 13
     penalties:
       satFat: 2.4
@@ -206,7 +206,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 27
+        pct: 28
       - name: "Yukon Gold potatoes"
         pct: 22
       - name: "green lentils"

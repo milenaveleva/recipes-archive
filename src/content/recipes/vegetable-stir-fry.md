@@ -159,23 +159,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1952
+    energyKcal: 468
+    energyKj: 1958
     protein_g: 22.7
     fat_g: 13.9
     satFat_g: 2.2
-    carbs_g: 75.7
+    carbs_g: 74.7
     fiber_g: 22.5
     sugar_g: 41.5
     sodium_mg: 608
-    availableCarb_g: 48.5
+    availableCarb_g: 47.5
   glycemic:
     gi: 34
-    gl: 17
+    gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 44
+    measuredGiPct: 45
   nutriScore:
     grade: A
     points: -5
@@ -190,13 +190,13 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 136.6
-    nr: 147
+    nrf: 136.1
+    nr: 146.5
     lim: 10.4
     penalties:
       satFat: 2.4
       freeSugar: 2.4
-      sodium: 5.7
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "cauliflower rice"

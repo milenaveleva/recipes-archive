@@ -77,23 +77,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 125
-    energyKj: 523
+    energyKcal: 127
+    energyKj: 533
     protein_g: 2.4
     fat_g: 7.1
     satFat_g: 1
-    carbs_g: 14.7
+    carbs_g: 14.6
     fiber_g: 3.7
     sugar_g: 10
     sodium_mg: 34
-    availableCarb_g: 11.1
+    availableCarb_g: 11
   glycemic:
     gi: 42
-    gl: 5
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -4
@@ -101,25 +101,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 9
     band: high
-    nrf: 127.3
-    nr: 132.5
-    lim: 5.2
+    nrf: 125
+    nr: 130.1
+    lim: 5.1
     penalties:
-      satFat: 4
+      satFat: 3.9
       freeSugar: 0
-      sodium: 1.2
+      sodium: 1.1
     coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 48
+        pct: 47
       - name: "orange"
-        pct: 24
+        pct: 25
       - name: "lettuce"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)

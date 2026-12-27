@@ -128,16 +128,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 354
-    energyKj: 1481
+    energyKcal: 355
+    energyKj: 1485
     protein_g: 9.3
     fat_g: 18.4
-    satFat_g: 2.3
-    carbs_g: 41.3
+    satFat_g: 2.4
+    carbs_g: 41.1
     fiber_g: 6.8
     sugar_g: 5.6
     sodium_mg: 876
-    availableCarb_g: 34.4
+    availableCarb_g: 34.3
   glycemic:
     gi: 66
     gl: 21
@@ -159,13 +159,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.1
+    nrf: 20.2
     nr: 34.5
     lim: 14.4
     penalties:
       satFat: 3.3
       freeSugar: 0.3
-      sodium: 10.8
+      sodium: 10.7
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -183,18 +183,18 @@ nutrition:
     thiamin: 34
     riboflavin: 32
     pantothenicAcid: 32
+    vitB6: 29
     vitE: 28
-    vitB6: 28
-    folate: 25
+    folate: 26
     manganese: 22
-    phosphorus: 20
+    phosphorus: 21
     zinc: 19
     magnesium: 14
     potassium: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 39.8
-    ultraProcessedPct: 19.4
+    minimallyProcessedPct: 39.7
+    ultraProcessedPct: 19.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -205,21 +205,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.443
-    estimatedShare: 0.127
+    load: 12.453
+    estimatedShare: 0.126
     ratios:
-      oligos: 12.443
+      oligos: 12.453
       fructose: 0.358
       polyols: 0.628
       lactose: 0
     perServing:
       fructan_g: 2.281
-      gos_g: 0.371
+      gos_g: 0.373
       excessFructose_g: 0.054
       lactose_g: 0
       sorbitol_g: 0.024
       mannitol_g: 0.126
-      total_g: 2.855
+      total_g: 2.858
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

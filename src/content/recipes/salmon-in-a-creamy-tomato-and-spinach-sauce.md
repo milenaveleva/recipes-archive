@@ -119,16 +119,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 636
-    energyKj: 2662
+    energyKcal: 638
+    energyKj: 2671
     protein_g: 42.9
-    fat_g: 46.4
+    fat_g: 46.5
     satFat_g: 8.2
-    carbs_g: 13
+    carbs_g: 12.9
     fiber_g: 2.3
     sugar_g: 6.5
-    sodium_mg: 594
-    availableCarb_g: 10.7
+    sodium_mg: 595
+    availableCarb_g: 10.6
   glycemic:
     gi: 24
     gl: 2
@@ -150,13 +150,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.6
-    nr: 46.3
+    nrf: 35.5
+    nr: 46.2
     lim: 10.7
     penalties:
-      satFat: 6.5
+      satFat: 6.4
       freeSugar: 0.2
-      sodium: 4.1
+      sodium: 4
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -190,8 +190,8 @@ nutrition:
     zinc: 12
     iron: 11
   processing:
-    minimallyProcessedPct: 86.7
-    ultraProcessedPct: 13.3
+    minimallyProcessedPct: 86.5
+    ultraProcessedPct: 13.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -202,21 +202,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.518
+    load: 13.532
     estimatedShare: 0.089
     ratios:
-      oligos: 13.518
+      oligos: 13.532
       fructose: 1.174
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.431
-      gos_g: 0.367
+      gos_g: 0.371
       excessFructose_g: 0.176
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.974
+      total_g: 2.978
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

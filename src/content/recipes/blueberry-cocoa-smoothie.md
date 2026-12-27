@@ -120,19 +120,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 415
-    energyKj: 1737
+    energyKcal: 414
+    energyKj: 1733
     protein_g: 16
     fat_g: 17.8
     satFat_g: 3.4
-    carbs_g: 52.5
+    carbs_g: 50.5
     fiber_g: 12
     sugar_g: 33
     sodium_mg: 23
-    availableCarb_g: 40.5
+    availableCarb_g: 38.5
   glycemic:
     gi: 48
-    gl: 19
+    gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -150,8 +150,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.9
-    nr: 59.9
+    nrf: 52
+    nr: 60.1
     lim: 8.1
     penalties:
       satFat: 4.1
@@ -162,7 +162,7 @@ nutrition:
       - name: "pumpkin seeds"
         pct: 23
       - name: "frozen blueberries"
-        pct: 21
+        pct: 20
       - name: "Medjool date"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -188,7 +188,7 @@ nutrition:
     vitA: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 84.4
+    minimallyProcessedPct: 84.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

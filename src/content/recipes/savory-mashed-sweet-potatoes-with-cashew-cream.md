@@ -115,11 +115,11 @@ nutrition:
     protein_g: 8.4
     fat_g: 10.6
     satFat_g: 1.9
-    carbs_g: 53.3
+    carbs_g: 53.2
     fiber_g: 5.5
     sugar_g: 11.1
-    sodium_mg: 148
-    availableCarb_g: 47.8
+    sodium_mg: 149
+    availableCarb_g: 47.7
   glycemic:
     gi: 44
     gl: 20
@@ -147,7 +147,7 @@ nutrition:
     penalties:
       satFat: 2.8
       freeSugar: 0
-      sodium: 1.9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "sweet potatoes"

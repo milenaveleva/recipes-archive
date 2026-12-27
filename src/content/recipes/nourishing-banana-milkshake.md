@@ -77,16 +77,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1363
+    energyKcal: 328
+    energyKj: 1373
     protein_g: 10.1
     fat_g: 7.5
     satFat_g: 3.2
-    carbs_g: 58
+    carbs_g: 57.5
     fiber_g: 6.9
     sugar_g: 20.8
     sodium_mg: 70
-    availableCarb_g: 51.1
+    availableCarb_g: 50.6
   glycemic:
     gi: 52
     gl: 26
@@ -101,25 +101,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 30.9
-    nr: 39
-    lim: 8.1
+    nrf: 30.7
+    nr: 38.7
+    lim: 8
     penalties:
-      satFat: 5
+      satFat: 4.9
       freeSugar: 2.2
       sodium: 0.9
     coverage: 1
     energySources:
-      - name: "banana"
-        pct: 34
       - name: "quick-cooking rolled oats"
         pct: 34
+      - name: "banana"
+        pct: 33
       - name: "plain yogurt"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -142,7 +142,7 @@ nutrition:
     iron: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 93.2
+    minimallyProcessedPct: 93.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

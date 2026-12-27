@@ -42,10 +42,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 170
-    energyKj: 711
-    protein_g: 6.9
-    fat_g: 12.7
+    energyKcal: 171
+    energyKj: 716
+    protein_g: 7
+    fat_g: 12.8
     satFat_g: 4.2
     carbs_g: 7
     fiber_g: 0
@@ -58,7 +58,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: C
     points: 7
@@ -72,17 +72,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 7.1
+    nrf: 7.3
     nr: 26.7
-    lim: 19.5
+    lim: 19.4
     penalties:
-      satFat: 12.3
-      freeSugar: 6.7
+      satFat: 12.2
+      freeSugar: 6.6
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "chocolate-coated quark bars"
-        pct: 55
+        pct: 54
       - name: "plant-based whipping cream"
         pct: 38
       - name: "plant-based cooking cream"
@@ -105,21 +105,21 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.943
+    load: 0.957
     estimatedShare: 0
     ratios:
-      oligos: 0.943
+      oligos: 0.957
       fructose: 0
       polyols: 0
       lactose: 0.479
     perServing:
       fructan_g: 0.016
-      gos_g: 0.267
+      gos_g: 0.271
       excessFructose_g: 0
       lactose_g: 0.479
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.762
+      total_g: 0.766
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

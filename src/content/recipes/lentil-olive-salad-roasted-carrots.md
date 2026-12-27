@@ -179,16 +179,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 648
-    energyKj: 2711
+    energyKcal: 649
+    energyKj: 2714
     protein_g: 25.1
     fat_g: 28.3
     satFat_g: 3.4
-    carbs_g: 81.5
+    carbs_g: 81.2
     fiber_g: 16.4
     sugar_g: 22.3
     sodium_mg: 664
-    availableCarb_g: 65.1
+    availableCarb_g: 64.7
   glycemic:
     gi: 29
     gl: 18
@@ -209,13 +209,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.3
+    nrf: 50.2
     nr: 59.1
-    lim: 8.9
+    lim: 8.8
     penalties:
       satFat: 2.6
       freeSugar: 1.8
-      sodium: 4.5
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "black lentils"

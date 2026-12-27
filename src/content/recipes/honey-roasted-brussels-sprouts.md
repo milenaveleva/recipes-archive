@@ -78,23 +78,23 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 163
-    energyKj: 681
+    energyKcal: 161
+    energyKj: 676
     protein_g: 9.6
     fat_g: 1
     satFat_g: 0.1
-    carbs_g: 34.5
+    carbs_g: 32.8
     fiber_g: 10.9
     sugar_g: 20.8
     sodium_mg: 14
-    availableCarb_g: 23.4
+    availableCarb_g: 21.7
   glycemic:
-    gi: 51
-    gl: 12
+    gi: 52
+    gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 62
   nutriScore:
     grade: A
     points: -6
@@ -107,21 +107,21 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 9
-    band: high
-    nrf: 164.6
-    nr: 181.6
-    lim: 17.1
+    score: 10
+    band: excellent
+    nrf: 165.1
+    nr: 182.3
+    lim: 17.2
     penalties:
       satFat: 0.4
-      freeSugar: 16.3
+      freeSugar: 16.4
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "Brussels sprouts"
         pct: 65
       - name: "raw honey"
-        pct: 32
+        pct: 33
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

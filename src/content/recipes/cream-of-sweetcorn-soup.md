@@ -100,16 +100,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 189
-    energyKj: 790
-    protein_g: 5.3
-    fat_g: 12.4
+    energyKcal: 190
+    energyKj: 795
+    protein_g: 5.4
+    fat_g: 12.5
     satFat_g: 1.5
-    carbs_g: 16
+    carbs_g: 15.8
     fiber_g: 3.6
     sugar_g: 4.9
     sodium_mg: 16
-    availableCarb_g: 12
+    availableCarb_g: 11.9
   glycemic:
     gi: 44
     gl: 4
@@ -155,8 +155,8 @@ nutrition:
     copper: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 59.4
-    ultraProcessedPct: 40.6
+    minimallyProcessedPct: 58.9
+    ultraProcessedPct: 41.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -166,21 +166,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.406
+    load: 12.42
     estimatedShare: 0.01
     ratios:
-      oligos: 12.406
+      oligos: 12.42
       fructose: 0.03
       polyols: 2.019
       lactose: 0
     perServing:
       fructan_g: 2.168
-      gos_g: 0.408
+      gos_g: 0.412
       excessFructose_g: 0.005
       lactose_g: 0
       sorbitol_g: 0.404
       mannitol_g: 0
-      total_g: 2.984
+      total_g: 2.988
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

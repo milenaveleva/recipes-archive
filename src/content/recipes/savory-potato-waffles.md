@@ -149,19 +149,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1586
+    energyKcal: 376
+    energyKj: 1575
     protein_g: 12
     fat_g: 0.7
     satFat_g: 0.2
-    carbs_g: 86.8
+    carbs_g: 84.2
     fiber_g: 11.3
     sugar_g: 6.2
     sodium_mg: 192
-    availableCarb_g: 75.5
+    availableCarb_g: 72.9
   glycemic:
     gi: 76
-    gl: 56
+    gl: 54
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -180,8 +180,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 71.6
-    nr: 74
+    nrf: 72.1
+    nr: 74.5
     lim: 2.4
     penalties:
       satFat: 0.2
@@ -191,6 +191,8 @@ nutrition:
     energySources:
       - name: "potatoes"
         pct: 89
+      - name: "cremini mushrooms"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

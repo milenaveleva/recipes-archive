@@ -109,18 +109,18 @@ nutrition:
     protein_g: 6
     fat_g: 3.2
     satFat_g: 1.5
-    carbs_g: 5.8
+    carbs_g: 5.4
     fiber_g: 0.4
     sugar_g: 4.2
     sodium_mg: 24
-    availableCarb_g: 5.3
+    availableCarb_g: 4.9
   glycemic:
     gi: 36
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 67
   nutriScore:
     grade: A
     points: -1
@@ -147,7 +147,7 @@ nutrition:
       - name: "Greek yogurt"
         pct: 79
       - name: "cucumber"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

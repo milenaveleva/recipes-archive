@@ -57,7 +57,7 @@ nutrition:
     protein_g: 0
     fat_g: 13.6
     satFat_g: 2.1
-    carbs_g: 0.6
+    carbs_g: 0.7
     fiber_g: 0
     sugar_g: 0.6
     sodium_mg: 15

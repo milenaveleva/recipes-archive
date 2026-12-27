@@ -147,16 +147,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 781
+    energyKcal: 189
+    energyKj: 790
     protein_g: 6.4
     fat_g: 1.5
     satFat_g: 0.2
-    carbs_g: 40.8
+    carbs_g: 40.6
     fiber_g: 7.6
     sugar_g: 18.5
     sodium_mg: 761
-    availableCarb_g: 33.2
+    availableCarb_g: 33
   glycemic:
     gi: 39
     gl: 12
@@ -178,19 +178,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 98.2
-    nr: 120.9
-    lim: 22.7
+    nrf: 97
+    nr: 119.5
+    lim: 22.5
     penalties:
       satFat: 0.6
-      freeSugar: 4.4
-      sodium: 17.7
+      freeSugar: 4.3
+      sodium: 17.5
     coverage: 1
     energySources:
       - name: "sweet potato"
         pct: 30
       - name: "fresh tomatoes"
-        pct: 22
+        pct: 23
       - name: "red onion"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -214,8 +214,8 @@ nutrition:
     folate: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 93.2
-    ultraProcessedPct: 6.8
+    minimallyProcessedPct: 93.3
+    ultraProcessedPct: 6.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

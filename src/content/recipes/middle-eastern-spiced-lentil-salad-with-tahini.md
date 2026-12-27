@@ -154,18 +154,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 552
-    energyKj: 2311
+    energyKj: 2309
     protein_g: 20.9
     fat_g: 28.5
     satFat_g: 3.6
-    carbs_g: 58.9
+    carbs_g: 57.9
     fiber_g: 11.8
     sugar_g: 9.5
     sodium_mg: 20
-    availableCarb_g: 47
+    availableCarb_g: 46.1
   glycemic:
-    gi: 23
-    gl: 10
+    gi: 22
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -184,7 +184,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.9
+    nrf: 33
     nr: 36.5
     lim: 3.5
     penalties:
@@ -194,7 +194,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 38
+        pct: 39
       - name: "extra virgin olive oil"
         pct: 22
       - name: "walnuts"

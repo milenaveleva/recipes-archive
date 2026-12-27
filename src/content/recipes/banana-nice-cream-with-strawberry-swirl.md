@@ -55,16 +55,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 370
-    energyKj: 1549
+    energyKcal: 372
+    energyKj: 1558
     protein_g: 4.1
     fat_g: 1.1
     satFat_g: 0.3
-    carbs_g: 91.6
+    carbs_g: 90.6
     fiber_g: 11.3
     sugar_g: 60.7
     sodium_mg: 3
-    availableCarb_g: 80.4
+    availableCarb_g: 79.4
   glycemic:
     gi: 52
     gl: 41
@@ -85,17 +85,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.9
-    nr: 66.5
-    lim: 7.7
+    nrf: 58.6
+    nr: 66.2
+    lim: 7.6
     penalties:
       satFat: 0.4
-      freeSugar: 7.3
+      freeSugar: 7.2
       sodium: 0
     coverage: 1
     energySources:
       - name: "frozen bananas"
-        pct: 60
+        pct: 59
       - name: "Medjool dates"
         pct: 30
       - name: "strawberries"

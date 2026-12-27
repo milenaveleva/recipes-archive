@@ -105,18 +105,18 @@ nutrition:
     protein_g: 5.6
     fat_g: 9.1
     satFat_g: 2.7
-    carbs_g: 13.4
+    carbs_g: 13.2
     fiber_g: 3.9
     sugar_g: 1.2
     sodium_mg: 123
-    availableCarb_g: 9.6
+    availableCarb_g: 9.4
   glycemic:
-    gi: 50
+    gi: 51
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -1
@@ -162,8 +162,8 @@ nutrition:
     calcium: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 74.2
-    ultraProcessedPct: 25.8
+    minimallyProcessedPct: 74.1
+    ultraProcessedPct: 25.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

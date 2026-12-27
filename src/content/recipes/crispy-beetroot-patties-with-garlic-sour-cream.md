@@ -131,8 +131,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 528
-    energyKj: 2210
+    energyKcal: 531
+    energyKj: 2220
     protein_g: 23.1
     fat_g: 31.1
     satFat_g: 10.8
@@ -140,7 +140,7 @@ nutrition:
     fiber_g: 8.8
     sugar_g: 12
     sodium_mg: 623
-    availableCarb_g: 34.7
+    availableCarb_g: 34.6
   glycemic:
     gi: 67
     gl: 22
@@ -162,9 +162,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.3
-    nr: 46.2
-    lim: 15.9
+    nrf: 30.2
+    nr: 46
+    lim: 15.8
     penalties:
       satFat: 10.2
       freeSugar: 0.5
@@ -172,7 +172,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "trappista cheese"
-        pct: 28
+        pct: 27
       - name: "sunflower oil"
         pct: 22
       - name: "whole-wheat breadcrumbs"
@@ -202,8 +202,8 @@ nutrition:
     potassium: 16
     vitA: 14
   processing:
-    minimallyProcessedPct: 50
-    ultraProcessedPct: 50
+    minimallyProcessedPct: 50.1
+    ultraProcessedPct: 49.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -135,23 +135,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 209
-    energyKj: 875
-    protein_g: 4.2
+    energyKcal: 210
+    energyKj: 877
+    protein_g: 4.3
     fat_g: 12.9
     satFat_g: 1.5
-    carbs_g: 21.7
+    carbs_g: 21.4
     fiber_g: 3.9
     sugar_g: 8
     sodium_mg: 656
-    availableCarb_g: 16.2
+    availableCarb_g: 16
   glycemic:
     gi: 34
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 56
   nutriScore:
     grade: B
     points: 1
@@ -167,7 +167,7 @@ nutrition:
     score: 7
     band: moderate
     nrf: 69.6
-    nr: 87.4
+    nr: 87.3
     lim: 17.7
     penalties:
       satFat: 3.6
@@ -178,14 +178,14 @@ nutrition:
       - name: "sunflower oil"
         pct: 29
       - name: "plant-based cooking cream"
-        pct: 18
+        pct: 19
       - name: "parsley root"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 49
-    vitE: 40
+    vitE: 41
     vitC: 29
     vitK: 28
     potassium: 16
@@ -196,8 +196,8 @@ nutrition:
     magnesium: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 76.9
-    ultraProcessedPct: 23.1
+    minimallyProcessedPct: 76.7
+    ultraProcessedPct: 23.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -208,21 +208,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.876
-    estimatedShare: 0.164
+    load: 8.882
+    estimatedShare: 0.163
     ratios:
-      oligos: 8.876
+      oligos: 8.882
       fructose: 1.074
       polyols: 8.092
       lactose: 0
     perServing:
       fructan_g: 1.601
-      gos_g: 0.221
+      gos_g: 0.223
       excessFructose_g: 0.161
       lactose_g: 0
       sorbitol_g: 0.114
       mannitol_g: 1.619
-      total_g: 3.716
+      total_g: 3.718
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

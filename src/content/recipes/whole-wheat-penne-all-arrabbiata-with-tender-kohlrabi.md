@@ -96,16 +96,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 478
-    energyKj: 1999
+    energyKcal: 477
+    energyKj: 1998
     protein_g: 19.2
     fat_g: 16.3
     satFat_g: 4
-    carbs_g: 69.3
+    carbs_g: 68.8
     fiber_g: 11.1
     sugar_g: 8.6
     sodium_mg: 417
-    availableCarb_g: 58.1
+    availableCarb_g: 57.6
   glycemic:
     gi: 47
     gl: 27
@@ -164,7 +164,7 @@ nutrition:
     folate: 17
     potassium: 15
   processing:
-    minimallyProcessedPct: 82
+    minimallyProcessedPct: 82.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

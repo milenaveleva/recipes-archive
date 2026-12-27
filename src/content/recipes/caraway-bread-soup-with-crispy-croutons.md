@@ -137,16 +137,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1405
+    energyKcal: 335
+    energyKj: 1404
     protein_g: 15.8
     fat_g: 12.9
     satFat_g: 2.5
-    carbs_g: 42.4
-    fiber_g: 6.4
+    carbs_g: 42.1
+    fiber_g: 6.3
     sugar_g: 6.2
     sodium_mg: 1085
-    availableCarb_g: 36
+    availableCarb_g: 35.8
   glycemic:
     gi: 67
     gl: 23
@@ -168,13 +168,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.2
-    nr: 48.9
+    nrf: 29.1
+    nr: 48.8
     lim: 19.7
     penalties:
       satFat: 3.7
       freeSugar: 2
-      sodium: 14
+      sodium: 14.1
     coverage: 1
     energySources:
       - name: "stale whole-grain sourdough bread"
@@ -196,18 +196,18 @@ nutrition:
     riboflavin: 24
     pantothenicAcid: 21
     phosphorus: 21
-    vitB6: 19
-    iron: 19
     magnesium: 19
     zinc: 19
+    vitB6: 18
+    iron: 18
     folate: 15
     choline: 15
     vitC: 14
     calcium: 13
     vitA: 11
   processing:
-    minimallyProcessedPct: 38
-    ultraProcessedPct: 8.4
+    minimallyProcessedPct: 37.8
+    ultraProcessedPct: 8.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -218,21 +218,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.866
+    load: 9.854
     estimatedShare: 0.229
     ratios:
-      oligos: 9.866
+      oligos: 9.854
       fructose: 0.187
       polyols: 0.011
       lactose: 0.075
     perServing:
-      fructan_g: 1.783
-      gos_g: 0.323
+      fructan_g: 1.781
+      gos_g: 0.322
       excessFructose_g: 0.028
       lactose_g: 0.075
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 2.212
+      total_g: 2.208
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

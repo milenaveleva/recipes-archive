@@ -95,13 +95,13 @@ nutrition:
     energyKcal: 63
     energyKj: 265
     protein_g: 3
-    fat_g: 2.9
+    fat_g: 3
     satFat_g: 0.5
-    carbs_g: 7.5
+    carbs_g: 7.4
     fiber_g: 2.8
     sugar_g: 4
-    sodium_mg: 75
-    availableCarb_g: 4.8
+    sodium_mg: 77
+    availableCarb_g: 4.6
   glycemic:
     gi: 39
     gl: 2
@@ -123,17 +123,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 143.6
-    nr: 154.3
-    lim: 10.6
+    nrf: 143.3
+    nr: 154
+    lim: 10.7
     penalties:
       satFat: 3.8
       freeSugar: 1.7
-      sodium: 5.2
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "sunflower seeds"
-        pct: 40
+        pct: 39
       - name: "cabbage"
         pct: 20
       - name: "carrots"
@@ -149,7 +149,7 @@ nutrition:
     folate: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 95.4
+    minimallyProcessedPct: 95.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

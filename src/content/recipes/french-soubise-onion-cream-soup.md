@@ -104,15 +104,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 286
-    energyKj: 1196
-    protein_g: 5.1
-    fat_g: 15.6
+    energyKj: 1197
+    protein_g: 5.2
+    fat_g: 15.7
     satFat_g: 2.2
-    carbs_g: 33.1
+    carbs_g: 32.7
     fiber_g: 4
     sugar_g: 10.5
-    sodium_mg: 709
-    availableCarb_g: 29.1
+    sodium_mg: 710
+    availableCarb_g: 28.7
   glycemic:
     gi: 50
     gl: 11
@@ -134,7 +134,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 19.6
-    nr: 34.5
+    nr: 34.6
     lim: 14.9
     penalties:
       satFat: 3.8
@@ -145,7 +145,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 29
       - name: "onions"
-        pct: 28
+        pct: 27
       - name: "plant-based cooking cream"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,16 +156,16 @@ nutrition:
     copper: 21
     vitB6: 20
     thiamin: 17
+    niacin: 15
     vitC: 14
-    niacin: 14
     pantothenicAcid: 11
     magnesium: 11
     phosphorus: 11
     vitK: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 75.5
-    ultraProcessedPct: 24.5
+    minimallyProcessedPct: 75.2
+    ultraProcessedPct: 24.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -176,21 +176,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.687
+    load: 36.697
     estimatedShare: 0.056
     ratios:
-      oligos: 36.687
+      oligos: 36.697
       fructose: 0.007
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 6.795
-      gos_g: 0.616
+      gos_g: 0.619
       excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 7.412
+      total_g: 7.416
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

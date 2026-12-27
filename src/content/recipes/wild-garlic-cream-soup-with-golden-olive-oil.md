@@ -111,23 +111,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 362
-    energyKj: 1513
+    energyKcal: 365
+    energyKj: 1528
     protein_g: 6.5
-    fat_g: 32.3
+    fat_g: 32.6
     satFat_g: 4
-    carbs_g: 11.9
+    carbs_g: 11.5
     fiber_g: 1.2
-    sugar_g: 4.2
-    sodium_mg: 455
-    availableCarb_g: 10.6
+    sugar_g: 4.3
+    sodium_mg: 456
+    availableCarb_g: 10.3
   glycemic:
-    gi: 39
+    gi: 38
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 50
   nutriScore:
     grade: C
     points: 3
@@ -142,12 +142,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 28.2
-    nr: 39.4
-    lim: 11.2
+    nr: 39.3
+    lim: 11.1
     penalties:
       satFat: 5.5
       freeSugar: 0.2
-      sodium: 5.5
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
@@ -162,7 +162,7 @@ nutrition:
     vitE: 67
     vitK: 41
     copper: 27
-    manganese: 17
+    manganese: 18
     vitA: 15
     vitC: 14
     vitB6: 12
@@ -171,8 +171,8 @@ nutrition:
     magnesium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 34.3
-    ultraProcessedPct: 65.7
+    minimallyProcessedPct: 33.9
+    ultraProcessedPct: 66.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -183,21 +183,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.943
-    estimatedShare: 0.477
+    load: 9.983
+    estimatedShare: 0.474
     ratios:
-      oligos: 9.943
+      oligos: 9.983
       fructose: 0.173
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.439
-      gos_g: 0.832
+      fructan_g: 1.44
+      gos_g: 0.844
       excessFructose_g: 0.026
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.298
+      total_g: 2.31
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

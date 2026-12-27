@@ -111,23 +111,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 89
-    energyKj: 371
+    energyKcal: 92
+    energyKj: 384
     protein_g: 0.2
     fat_g: 0.5
     satFat_g: 0
-    carbs_g: 21
+    carbs_g: 21.5
     fiber_g: 0.3
-    sugar_g: 15.1
-    sodium_mg: 9
-    availableCarb_g: 20.7
+    sugar_g: 15.5
+    sodium_mg: 10
+    availableCarb_g: 21.2
   glycemic:
     gi: 55
-    gl: 11
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 50
   nutriScore:
     grade: D
     points: 8
@@ -141,25 +141,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7
-    nr: 20.2
-    lim: 27.2
+    nrf: -6.5
+    nr: 20.5
+    lim: 27.1
     penalties:
       satFat: 0.1
-      freeSugar: 26.6
+      freeSugar: 26.5
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "cranberry juice"
-        pct: 49
+        pct: 51
       - name: "sugar"
-        pct: 32
+        pct: 31
       - name: "red seedless grapes"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 13
+    manganese: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

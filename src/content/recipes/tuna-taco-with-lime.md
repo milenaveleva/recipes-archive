@@ -72,7 +72,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 219
-    energyKj: 916
+    energyKj: 917
     protein_g: 28.6
     fat_g: 6.3
     satFat_g: 1.5
@@ -102,7 +102,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 45.1
-    nr: 55.4
+    nr: 55.3
     lim: 10.2
     penalties:
       satFat: 3.4
@@ -113,7 +113,7 @@ nutrition:
       - name: "canned tuna in water"
         pct: 47
       - name: "corn taco shell"
-        pct: 28
+        pct: 27
       - name: "Greek yogurt"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -132,7 +132,7 @@ nutrition:
     copper: 10
   processing:
     minimallyProcessedPct: 22.2
-    ultraProcessedPct: 2.9
+    ultraProcessedPct: 3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

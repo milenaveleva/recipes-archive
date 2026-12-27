@@ -63,7 +63,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 76
-    energyKj: 318
+    energyKj: 319
     protein_g: 1.7
     fat_g: 0.5
     satFat_g: 0.1
@@ -81,7 +81,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: beverage
     version: "2023"
     coverage: 1
@@ -93,12 +93,12 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.1
-    nr: 88
-    lim: 40.8
+    nrf: 47
+    nr: 87.6
+    lim: 40.7
     penalties:
       satFat: 0.8
-      freeSugar: 39.7
+      freeSugar: 39.5
       sodium: 0.3
     coverage: 0
     energySources:

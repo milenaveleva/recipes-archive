@@ -120,7 +120,7 @@ nutrition:
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 8.6
+    carbs_g: 8.5
     fiber_g: 0.4
     sugar_g: 7.2
     sodium_mg: 78
@@ -131,7 +131,7 @@ nutrition:
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: B
     points: 2
@@ -146,9 +146,9 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 1.6
+    nrf: 1.7
     nr: 45.9
-    lim: 44.2
+    lim: 44.3
     penalties:
       satFat: 0.4
       freeSugar: 34.4
@@ -158,7 +158,7 @@ nutrition:
       - name: "honey"
         pct: 69
       - name: "cucumber"
-        pct: 15
+        pct: 14
       - name: "onion"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)

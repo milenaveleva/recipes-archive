@@ -178,16 +178,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1036
+    energyKcal: 249
+    energyKj: 1040
     protein_g: 20.7
-    fat_g: 13.4
+    fat_g: 13.5
     satFat_g: 1.9
-    carbs_g: 12
+    carbs_g: 11.5
     fiber_g: 1.9
     sugar_g: 6.6
     sodium_mg: 840
-    availableCarb_g: 10.1
+    availableCarb_g: 9.5
   glycemic:
     gi: 34
     gl: 3
@@ -209,13 +209,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.5
-    nr: 69.8
-    lim: 20.3
+    nrf: 49.4
+    nr: 69.6
+    lim: 20.2
     penalties:
       satFat: 3.8
       freeSugar: 1.8
-      sodium: 14.8
+      sodium: 14.7
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
@@ -239,8 +239,8 @@ nutrition:
     vitB6: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 64
-    ultraProcessedPct: 36
+    minimallyProcessedPct: 63.6
+    ultraProcessedPct: 36.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -251,21 +251,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.624
-    estimatedShare: 0.183
+    load: 9.638
+    estimatedShare: 0.182
     ratios:
-      oligos: 9.624
+      oligos: 9.638
       fructose: 0.261
       polyols: 2.056
       lactose: 0
     perServing:
       fructan_g: 1.671
-      gos_g: 0.349
+      gos_g: 0.352
       excessFructose_g: 0.039
       lactose_g: 0
       sorbitol_g: 0.035
       mannitol_g: 0.411
-      total_g: 2.504
+      total_g: 2.508
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

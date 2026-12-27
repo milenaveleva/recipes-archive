@@ -105,16 +105,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 383
-    energyKj: 1604
+    energyKcal: 385
+    energyKj: 1609
     protein_g: 11.4
     fat_g: 13.7
     satFat_g: 3
-    carbs_g: 56.7
+    carbs_g: 56.3
     fiber_g: 6.4
     sugar_g: 14.4
     sodium_mg: 236
-    availableCarb_g: 50.3
+    availableCarb_g: 50
   glycemic:
     gi: 58
     gl: 29
@@ -135,9 +135,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.3
-    nr: 39.1
-    lim: 9.8
+    nrf: 29.2
+    nr: 39
+    lim: 9.7
     penalties:
       satFat: 3.9
       freeSugar: 3.2
@@ -145,7 +145,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "wholegrain spelt flour"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 17
       - name: "eggs"

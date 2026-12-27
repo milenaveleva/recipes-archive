@@ -44,19 +44,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1026
+    energyKcal: 239
+    energyKj: 1001
     protein_g: 3.2
     fat_g: 1.4
     satFat_g: 0.1
-    carbs_g: 59
+    carbs_g: 53
     fiber_g: 8.2
     sugar_g: 42.1
     sodium_mg: 9
-    availableCarb_g: 50.8
+    availableCarb_g: 44.8
   glycemic:
     gi: 59
-    gl: 29
+    gl: 26
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -74,17 +74,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 128.6
-    nr: 143.5
-    lim: 14.8
+    nrf: 129.3
+    nr: 144.5
+    lim: 15.2
     penalties:
       satFat: 0.2
-      freeSugar: 14.5
+      freeSugar: 14.9
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "ripe kiwis"
-        pct: 68
+        pct: 67
       - name: "raw honey"
         pct: 29
     version: NRF9.3 (vitamin E, free sugars)

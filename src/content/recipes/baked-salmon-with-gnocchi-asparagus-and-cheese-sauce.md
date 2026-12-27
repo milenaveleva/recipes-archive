@@ -69,15 +69,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 688
-    energyKj: 2880
-    protein_g: 34
-    fat_g: 40.7
+    energyKcal: 691
+    energyKj: 2891
+    protein_g: 34.1
+    fat_g: 40.9
     satFat_g: 8.1
-    carbs_g: 48.3
+    carbs_g: 48.4
     fiber_g: 3.6
-    sugar_g: 6.2
-    sodium_mg: 589
+    sugar_g: 6.3
+    sodium_mg: 590
     availableCarb_g: 44.7
   glycemic:
     gi: 64
@@ -103,7 +103,7 @@ nutrition:
     nr: 34.7
     lim: 9.6
     penalties:
-      satFat: 5.9
+      satFat: 5.8
       freeSugar: 0
       sodium: 3.7
     coverage: 1
@@ -113,7 +113,7 @@ nutrition:
       - name: "salmon fillet"
         pct: 25
       - name: "plant-based cooking cream"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -139,8 +139,8 @@ nutrition:
     iron: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 39.6
-    ultraProcessedPct: 22.3
+    minimallyProcessedPct: 39.4
+    ultraProcessedPct: 22.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -150,21 +150,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.351
-    estimatedShare: 0.725
+    load: 9.379
+    estimatedShare: 0.722
     ratios:
-      oligos: 9.351
+      oligos: 9.379
       fructose: 0.933
       polyols: 0.186
       lactose: 0.113
     perServing:
-      fructan_g: 1.524
-      gos_g: 0.535
+      fructan_g: 1.525
+      gos_g: 0.543
       excessFructose_g: 0.14
       lactose_g: 0.113
       sorbitol_g: 0
       mannitol_g: 0.037
-      total_g: 2.349
+      total_g: 2.357
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

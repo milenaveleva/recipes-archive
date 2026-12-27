@@ -51,7 +51,7 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 60
+    energyKcal: 59
     energyKj: 249
     protein_g: 1.6
     fat_g: 0.5
@@ -81,12 +81,12 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 128
-    nr: 169.2
+    nrf: 128.1
+    nr: 169.4
     lim: 41.3
     penalties:
       satFat: 0.8
-      freeSugar: 38.4
+      freeSugar: 38.5
       sodium: 2
     coverage: 0.08
     energySources:

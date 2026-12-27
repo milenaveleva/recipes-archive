@@ -116,15 +116,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 390
-    energyKj: 1633
-    protein_g: 23.8
-    fat_g: 13.4
+    energyKcal: 395
+    energyKj: 1652
+    protein_g: 23.9
+    fat_g: 13.8
     satFat_g: 4
     carbs_g: 47.1
-    fiber_g: 7
+    fiber_g: 7.1
     sugar_g: 5.6
-    sodium_mg: 185
+    sodium_mg: 196
     availableCarb_g: 40.1
   glycemic:
     gi: 46
@@ -140,34 +140,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 44.1
+    nrf: 44
     nr: 51.2
-    lim: 7.1
+    lim: 7.2
     penalties:
       satFat: 5.1
       freeSugar: 0
-      sodium: 2.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat pasta (elbow macaroni)"
         pct: 50
       - name: "eggs"
-        pct: 41
+        pct: 40
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 145
-    manganese: 84
-    riboflavin: 51
+    manganese: 85
+    riboflavin: 52
     choline: 51
     niacin: 48
-    vitK: 46
+    vitK: 47
     copper: 46
     pantothenicAcid: 41
     phosphorus: 35
@@ -180,11 +180,11 @@ nutrition:
     vitC: 22
     folate: 21
     thiamin: 19
-    vitE: 14
+    vitE: 15
     potassium: 12
     vitD: 10
   processing:
-    minimallyProcessedPct: 98.8
+    minimallyProcessedPct: 97.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -193,21 +193,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.09
-    estimatedShare: 0.187
+    load: 5.114
+    estimatedShare: 0.191
     ratios:
-      oligos: 5.09
-      fructose: 1.892
+      oligos: 5.114
+      fructose: 1.899
       polyols: 0.012
-      lactose: 0.014
+      lactose: 0.027
     perServing:
-      fructan_g: 1.014
+      fructan_g: 1.018
       gos_g: 0.084
-      excessFructose_g: 0.284
-      lactose_g: 0.014
+      excessFructose_g: 0.285
+      lactose_g: 0.027
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 1.397
+      total_g: 1.417
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

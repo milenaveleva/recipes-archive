@@ -290,23 +290,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1123
+    energyKcal: 272
+    energyKj: 1137
     protein_g: 10.7
     fat_g: 2.3
     satFat_g: 0.4
-    carbs_g: 57.7
+    carbs_g: 56.8
     fiber_g: 11.8
     sugar_g: 37.8
     sodium_mg: 86
-    availableCarb_g: 44.5
+    availableCarb_g: 43.6
   glycemic:
     gi: 36
-    gl: 16
+    gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: -3
@@ -314,26 +314,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.013
   balance:
     score: 9
     band: high
-    nrf: 159.1
-    nr: 163.4
-    lim: 4.3
+    nrf: 157.1
+    nr: 161.3
+    lim: 4.2
     penalties:
-      satFat: 0.7
+      satFat: 0.6
       freeSugar: 2.2
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "sun-dried tomatoes"
-        pct: 29
+        pct: 28
       - name: "cherry tomatoes"
-        pct: 26
+        pct: 27
       - name: "Medjool date"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)

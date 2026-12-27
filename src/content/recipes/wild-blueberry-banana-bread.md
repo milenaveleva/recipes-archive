@@ -99,15 +99,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 495
-    energyKj: 2072
+    energyKj: 2071
     protein_g: 9.9
     fat_g: 10.4
     satFat_g: 1.4
-    carbs_g: 93.4
+    carbs_g: 93
     fiber_g: 7.1
     sugar_g: 47.7
     sodium_mg: 128
-    availableCarb_g: 86.3
+    availableCarb_g: 85.9
   glycemic:
     gi: 55
     gl: 47
@@ -142,7 +142,7 @@ nutrition:
       - name: "raw honey"
         pct: 28
       - name: "ripe bananas"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

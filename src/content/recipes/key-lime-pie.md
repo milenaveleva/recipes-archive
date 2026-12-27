@@ -98,7 +98,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 249
-    energyKj: 1040
+    energyKj: 1041
     protein_g: 3.1
     fat_g: 9.1
     satFat_g: 1.6
@@ -128,7 +128,7 @@ nutrition:
     score: 1
     band: poor
     nrf: -9.6
-    nr: 18.2
+    nr: 18.3
     lim: 27.8
     penalties:
       satFat: 3.2
@@ -146,11 +146,11 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 16
-    vitE: 11
+    vitE: 12
     copper: 11
   processing:
     minimallyProcessedPct: 66.3
-    ultraProcessedPct: 9.3
+    ultraProcessedPct: 9.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -163,18 +163,18 @@ nutrition:
     load: 11.459
     estimatedShare: 0
     ratios:
-      oligos: 0.652
+      oligos: 0.655
       fructose: 11.459
       polyols: 0
       lactose: 0.004
     perServing:
       fructan_g: 0.069
-      gos_g: 0.123
+      gos_g: 0.124
       excessFructose_g: 1.719
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.915
+      total_g: 1.916
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

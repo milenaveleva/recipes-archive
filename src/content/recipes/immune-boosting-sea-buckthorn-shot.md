@@ -64,16 +64,16 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 133
-    energyKj: 557
+    energyKcal: 136
+    energyKj: 570
     protein_g: 2.6
     fat_g: 2.3
     satFat_g: 0.5
-    carbs_g: 26.6
+    carbs_g: 26
     fiber_g: 1
     sugar_g: 18.1
     sodium_mg: 88
-    availableCarb_g: 24.2
+    availableCarb_g: 23.7
   glycemic:
     gi: 41
     gl: 10
@@ -95,17 +95,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 121
-    nr: 153.1
-    lim: 32.1
+    nrf: 118.3
+    nr: 149.7
+    lim: 31.4
     penalties:
       satFat: 2
-      freeSugar: 27.2
-      sodium: 2.9
+      freeSugar: 26.6
+      sodium: 2.8
     coverage: 0
     energySources:
       - name: "apples"
-        pct: 43
+        pct: 42
       - name: "ginger root"
         pct: 19
       - name: "carrots"

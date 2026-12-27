@@ -89,16 +89,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 51
-    energyKj: 213
+    energyKcal: 53
+    energyKj: 221
     protein_g: 1
     fat_g: 1.2
     satFat_g: 0.2
-    carbs_g: 9.4
+    carbs_g: 9.3
     fiber_g: 0.6
     sugar_g: 6.1
-    sodium_mg: 105
-    availableCarb_g: 8.8
+    sodium_mg: 106
+    availableCarb_g: 8.7
   glycemic:
     gi: 55
     gl: 5
@@ -120,17 +120,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11
-    nr: 44
-    lim: 33
+    nrf: 10.5
+    nr: 42.4
+    lim: 31.9
     penalties:
       satFat: 1.7
-      freeSugar: 22.3
-      sodium: 9
+      freeSugar: 21.5
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 34
+        pct: 33
       - name: "sesame seeds"
         pct: 19
       - name: "white miso"
@@ -138,7 +138,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 82.8
+    minimallyProcessedPct: 83.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

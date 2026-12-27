@@ -123,16 +123,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 995
-    energyKj: 4164
-    protein_g: 52.5
-    fat_g: 59.4
-    satFat_g: 12.5
-    carbs_g: 66.9
+    energyKcal: 997
+    energyKj: 4172
+    protein_g: 52.6
+    fat_g: 59.6
+    satFat_g: 12.6
+    carbs_g: 66.2
     fiber_g: 8.8
     sugar_g: 5.4
     sodium_mg: 1048
-    availableCarb_g: 58.1
+    availableCarb_g: 57.4
   glycemic:
     gi: 46
     gl: 26
@@ -177,10 +177,10 @@ nutrition:
     niacin: 180
     vitB12: 163
     manganese: 137
-    vitE: 88
+    vitE: 89
     vitB6: 76
     copper: 75
-    phosphorus: 69
+    phosphorus: 70
     vitD: 66
     pantothenicAcid: 58
     thiamin: 53
@@ -195,8 +195,8 @@ nutrition:
     calcium: 29
     choline: 24
   processing:
-    minimallyProcessedPct: 79.2
-    ultraProcessedPct: 12.6
+    minimallyProcessedPct: 79
+    ultraProcessedPct: 12.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -207,21 +207,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.912
-    estimatedShare: 0.375
+    load: 6.933
+    estimatedShare: 0.374
     ratios:
-      oligos: 6.912
+      oligos: 6.933
       fructose: 0.611
       polyols: 0
       lactose: 0.18
     perServing:
-      fructan_g: 1.155
-      gos_g: 0.48
+      fructan_g: 1.156
+      gos_g: 0.486
       excessFructose_g: 0.092
       lactose_g: 0.18
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.907
+      total_g: 1.913
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

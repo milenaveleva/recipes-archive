@@ -65,16 +65,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 430
-    energyKj: 1799
-    protein_g: 14.5
+    energyKcal: 431
+    energyKj: 1804
+    protein_g: 14.6
     fat_g: 22.1
     satFat_g: 10.3
     carbs_g: 48.8
     fiber_g: 10.9
     sugar_g: 6.3
-    sodium_mg: 1468
-    availableCarb_g: 37.8
+    sodium_mg: 1473
+    availableCarb_g: 37.9
   glycemic:
     gi: 57
     gl: 21
@@ -95,13 +95,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.5
-    nr: 51.1
+    nrf: 23.4
+    nr: 51
     lim: 27.6
     penalties:
       satFat: 11.9
       freeSugar: 0.8
-      sodium: 14.8
+      sodium: 14.9
     coverage: 1
     energySources:
       - name: "slices whole-grain rye bread"

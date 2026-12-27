@@ -105,7 +105,7 @@ nutrition:
     band: moderate
     nrf: 47.8
     nr: 55.6
-    lim: 7.9
+    lim: 7.8
     penalties:
       satFat: 1.4
       freeSugar: 0.2

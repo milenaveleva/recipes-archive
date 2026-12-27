@@ -71,20 +71,20 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 339
-    energyKj: 1418
+    energyKj: 1417
     protein_g: 8.4
     fat_g: 15.6
     satFat_g: 3.2
-    carbs_g: 43.8
+    carbs_g: 43.4
     fiber_g: 5
     sugar_g: 23.2
     sodium_mg: 49
-    availableCarb_g: 38.8
+    availableCarb_g: 38.4
   glycemic:
     gi: 52
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: high
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 100
   nutriScore:
@@ -110,7 +110,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 46
+        pct: 47
       - name: "banana"
         pct: 27
       - name: "oat milk"

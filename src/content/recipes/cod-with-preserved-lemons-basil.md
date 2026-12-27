@@ -72,8 +72,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 195
-    energyKj: 816
+    energyKcal: 197
+    energyKj: 822
     protein_g: 25.9
     fat_g: 9.9
     satFat_g: 1.6
@@ -103,9 +103,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51
-    nr: 57.2
-    lim: 6.3
+    nrf: 50.6
+    nr: 56.8
+    lim: 6.2
     penalties:
       satFat: 4
       freeSugar: 0
@@ -113,7 +113,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "cod loin"
-        pct: 56
+        pct: 55
       - name: "garlic-infused olive oil"
         pct: 41
     version: NRF9.3 (vitamin E, free sugars)

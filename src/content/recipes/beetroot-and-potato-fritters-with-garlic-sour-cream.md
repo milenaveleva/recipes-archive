@@ -122,16 +122,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 328
-    energyKj: 1370
+    energyKcal: 330
+    energyKj: 1379
     protein_g: 12.4
     fat_g: 13.7
     satFat_g: 2
-    carbs_g: 42.8
+    carbs_g: 42.4
     fiber_g: 8.3
     sugar_g: 9.8
     sodium_mg: 736
-    availableCarb_g: 34.5
+    availableCarb_g: 34.1
   glycemic:
     gi: 65
     gl: 22
@@ -153,13 +153,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.2
-    nr: 58
+    nrf: 44.9
+    nr: 57.6
     lim: 12.8
     penalties:
-      satFat: 3.1
+      satFat: 3
       freeSugar: 0
-      sodium: 9.8
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "sunflower oil, for frying"
@@ -190,8 +190,8 @@ nutrition:
     choline: 16
     thiamin: 15
   processing:
-    minimallyProcessedPct: 92
-    ultraProcessedPct: 8
+    minimallyProcessedPct: 91.8
+    ultraProcessedPct: 8.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

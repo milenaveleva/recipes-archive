@@ -100,15 +100,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 240
-    energyKj: 1002
+    energyKj: 1003
     protein_g: 6.3
     fat_g: 8.4
     satFat_g: 1.2
-    carbs_g: 36.8
+    carbs_g: 36.7
     fiber_g: 4.4
     sugar_g: 7.2
-    sodium_mg: 209
-    availableCarb_g: 32.4
+    sodium_mg: 211
+    availableCarb_g: 32.3
   glycemic:
     gi: 43
     gl: 13
@@ -157,7 +157,7 @@ nutrition:
     riboflavin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 92.7
+    minimallyProcessedPct: 92.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

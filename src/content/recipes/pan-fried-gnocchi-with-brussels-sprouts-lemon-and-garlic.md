@@ -101,23 +101,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 874
-    energyKj: 3657
+    energyKcal: 873
+    energyKj: 3652
     protein_g: 29.6
     fat_g: 38
     satFat_g: 9
-    carbs_g: 111.4
+    carbs_g: 109.2
     fiber_g: 15.6
     sugar_g: 15.2
     sodium_mg: 1021
-    availableCarb_g: 95.6
+    availableCarb_g: 93.4
   glycemic:
     gi: 65
     gl: 60
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: B
     points: 2
@@ -132,8 +132,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48
-    nr: 58.4
+    nrf: 48.1
+    nr: 58.5
     lim: 10.4
     penalties:
       satFat: 5.1
@@ -144,7 +144,7 @@ nutrition:
       - name: "potato gnocchi"
         pct: 48
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "Parmesan"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -171,7 +171,7 @@ nutrition:
     vitA: 14
     iron: 13
   processing:
-    minimallyProcessedPct: 40
+    minimallyProcessedPct: 39.9
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

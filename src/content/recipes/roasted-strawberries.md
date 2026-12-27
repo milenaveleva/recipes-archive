@@ -35,8 +35,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 53
-    energyKj: 224
+    energyKcal: 56
+    energyKj: 235
     protein_g: 0.8
     fat_g: 0.2
     satFat_g: 0
@@ -65,19 +65,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 127.1
-    nr: 143.9
-    lim: 16.8
+    nrf: 125.9
+    nr: 141.9
+    lim: 16
     penalties:
       satFat: 0
-      freeSugar: 16.8
+      freeSugar: 16
       sodium: 0
     coverage: 1
     energySources:
       - name: "strawberries"
-        pct: 66
+        pct: 68
       - name: "sugar"
-        pct: 34
+        pct: 32
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -78,11 +78,11 @@ nutrition:
     protein_g: 3.8
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 24.7
+    carbs_g: 24.2
     fiber_g: 8.2
     sugar_g: 14.7
     sodium_mg: 2050
-    availableCarb_g: 16
+    availableCarb_g: 15.6
   glycemic:
     gi: 41
     gl: 6
@@ -109,7 +109,7 @@ nutrition:
     penalties:
       satFat: 0.6
       freeSugar: 0
-      sodium: 88.3
+      sodium: 88.2
     coverage: 1
     energySources:
       - name: "white cabbage"

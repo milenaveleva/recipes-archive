@@ -80,22 +80,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 41
-    energyKj: 172
+    energyKj: 170
     protein_g: 2.5
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 7.1
+    carbs_g: 6.6
     fiber_g: 0.6
     sugar_g: 5.2
     sodium_mg: 42
-    availableCarb_g: 6.4
+    availableCarb_g: 5.9
   glycemic:
     gi: 46
-    gl: 3
+    gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 73
   nutriScore:
     grade: B
     points: -3
@@ -110,19 +110,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 220.3
-    nr: 250.7
-    lim: 30.5
+    nrf: 221.6
+    nr: 252.4
+    lim: 30.8
     penalties:
       satFat: 0.9
-      freeSugar: 25
+      freeSugar: 25.3
       sodium: 4.5
     coverage: 0.54
     energySources:
       - name: "orange"
-        pct: 48
+        pct: 47
       - name: "cabbage"
-        pct: 14
+        pct: 15
       - name: "kale"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)

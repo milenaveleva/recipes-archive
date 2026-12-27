@@ -122,16 +122,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1234
+    energyKcal: 298
+    energyKj: 1248
     protein_g: 5.7
     fat_g: 18.5
     satFat_g: 2.4
-    carbs_g: 32.5
+    carbs_g: 31.9
     fiber_g: 12
     sugar_g: 18.2
     sodium_mg: 16
-    availableCarb_g: 20.2
+    availableCarb_g: 19.5
   glycemic:
     gi: 38
     gl: 6
@@ -153,9 +153,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.3
-    nr: 62.7
-    lim: 5.4
+    nrf: 56.7
+    nr: 62.1
+    lim: 5.3
     penalties:
       satFat: 4
       freeSugar: 1.2
@@ -163,9 +163,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 40
       - name: "aubergines"
-        pct: 23
+        pct: 24
       - name: "pine nuts"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)

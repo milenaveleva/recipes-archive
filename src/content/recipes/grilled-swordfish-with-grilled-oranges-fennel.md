@@ -112,8 +112,8 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 944
+    energyKcal: 227
+    energyKj: 949
     protein_g: 26.9
     fat_g: 9.8
     satFat_g: 1.9
@@ -121,14 +121,14 @@ nutrition:
     fiber_g: 2.7
     sugar_g: 5.9
     sodium_mg: 196
-    availableCarb_g: 6.3
+    availableCarb_g: 6.2
   glycemic:
     gi: 44
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -3
@@ -143,9 +143,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59
-    nr: 67
-    lim: 8
+    nrf: 58.8
+    nr: 66.7
+    lim: 7.9
     penalties:
       satFat: 4.2
       freeSugar: 0
@@ -157,7 +157,7 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 18
       - name: "navel oranges"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

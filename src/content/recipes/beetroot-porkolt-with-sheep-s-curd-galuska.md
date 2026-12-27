@@ -168,16 +168,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 621
-    energyKj: 2599
+    energyKcal: 624
+    energyKj: 2613
     protein_g: 27.1
     fat_g: 24.6
     satFat_g: 7.9
-    carbs_g: 81.2
+    carbs_g: 81.1
     fiber_g: 16.9
     sugar_g: 17.4
     sodium_mg: 1106
-    availableCarb_g: 64.3
+    availableCarb_g: 64.2
   glycemic:
     gi: 67
     gl: 41
@@ -199,9 +199,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
-    nr: 56.5
-    lim: 14.1
+    nrf: 42.2
+    nr: 56.2
+    lim: 14
     penalties:
       satFat: 6.3
       freeSugar: 0
@@ -209,7 +209,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 41
+        pct: 40
       - name: "sheep's curd cheese"
         pct: 16
       - name: "sunflower oil"
@@ -240,7 +240,7 @@ nutrition:
     choline: 20
   processing:
     minimallyProcessedPct: 80.5
-    ultraProcessedPct: 3.1
+    ultraProcessedPct: 3.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

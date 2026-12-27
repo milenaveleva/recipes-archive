@@ -98,8 +98,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 572
-    energyKj: 2395
+    energyKcal: 573
+    energyKj: 2398
     protein_g: 18
     fat_g: 32.7
     satFat_g: 9.2
@@ -134,13 +134,13 @@ nutrition:
     penalties:
       satFat: 8
       freeSugar: 0
-      sodium: 7.4
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "potato gnocchi"
         pct: 37
       - name: "green pesto"
-        pct: 27
+        pct: 26
       - name: "mozzarella"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,7 +163,7 @@ nutrition:
     vitB6: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 15.7
+    minimallyProcessedPct: 15.9
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

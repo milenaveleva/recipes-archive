@@ -143,14 +143,14 @@ nutrition:
     protein_g: 7.5
     fat_g: 7.4
     satFat_g: 0.8
-    carbs_g: 31
+    carbs_g: 30.4
     fiber_g: 8
     sugar_g: 10.5
     sodium_mg: 545
-    availableCarb_g: 22.9
+    availableCarb_g: 22.3
   glycemic:
     gi: 47
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -169,8 +169,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.1
-    nr: 80.4
+    nrf: 65.2
+    nr: 80.5
     lim: 15.3
     penalties:
       satFat: 2.1

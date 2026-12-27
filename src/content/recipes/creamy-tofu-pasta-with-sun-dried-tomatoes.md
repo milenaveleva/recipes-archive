@@ -111,11 +111,11 @@ nutrition:
     protein_g: 24.5
     fat_g: 22.6
     satFat_g: 3.4
-    carbs_g: 62.7
+    carbs_g: 62.6
     fiber_g: 10.1
     sugar_g: 4.3
-    sodium_mg: 165
-    availableCarb_g: 52.6
+    sodium_mg: 166
+    availableCarb_g: 52.5
   glycemic:
     gi: 51
     gl: 26
@@ -137,13 +137,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.6
+    nrf: 35.5
     nr: 40.1
     lim: 4.6
     penalties:
       satFat: 3.2
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"

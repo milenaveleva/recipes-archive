@@ -75,12 +75,12 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 123
-    energyKj: 513
-    protein_g: 2.3
+    energyKj: 515
+    protein_g: 2.4
     fat_g: 1.5
     satFat_g: 0.2
-    carbs_g: 25.1
-    fiber_g: 1.7
+    carbs_g: 25.2
+    fiber_g: 1.8
     sugar_g: 13.5
     sodium_mg: 51
     availableCarb_g: 23.4
@@ -104,33 +104,33 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.2
-    nr: 56.2
-    lim: 17
+    nrf: 40.6
+    nr: 57.5
+    lim: 16.9
     penalties:
       satFat: 0.9
-      freeSugar: 14.3
+      freeSugar: 14.2
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "oat milk"
         pct: 44
       - name: "honey"
-        pct: 29
+        pct: 28
       - name: "agar powder"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 74
+    vitK: 79
     manganese: 20
     folate: 17
     magnesium: 16
     iron: 12
+    copper: 12
     vitE: 11
-    copper: 11
   processing:
-    minimallyProcessedPct: 55.6
+    minimallyProcessedPct: 55.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -142,18 +142,18 @@ nutrition:
     load: 3.668
     estimatedShare: 0
     ratios:
-      oligos: 0.363
+      oligos: 0.369
       fructose: 3.668
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.057
+      fructan_g: 0.058
       gos_g: 0.043
       excessFructose_g: 0.55
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.651
+      total_g: 0.652
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

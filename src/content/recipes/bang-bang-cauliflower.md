@@ -140,8 +140,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 322
-    energyKj: 1346
+    energyKcal: 323
+    energyKj: 1351
     protein_g: 11
     fat_g: 5.9
     satFat_g: 1.3
@@ -149,7 +149,7 @@ nutrition:
     fiber_g: 7.8
     sugar_g: 14
     sodium_mg: 576
-    availableCarb_g: 51.2
+    availableCarb_g: 51.1
   glycemic:
     gi: 59
     gl: 31
@@ -171,9 +171,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48
-    nr: 62.7
-    lim: 14.8
+    nrf: 47.8
+    nr: 62.5
+    lim: 14.7
     penalties:
       satFat: 2
       freeSugar: 5
@@ -183,7 +183,7 @@ nutrition:
       - name: "crackers"
         pct: 32
       - name: "whole-wheat flour"
-        pct: 20
+        pct: 19
       - name: "cornstarch"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -207,7 +207,7 @@ nutrition:
     potassium: 14
     iron: 13
   processing:
-    minimallyProcessedPct: 60.6
+    minimallyProcessedPct: 60.8
     ultraProcessedPct: 2.4
     band: minimally-processed
     containsUltraProcessed: true

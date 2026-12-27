@@ -170,23 +170,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1316
+    energyKcal: 316
+    energyKj: 1323
     protein_g: 23.7
     fat_g: 7.3
     satFat_g: 1.2
-    carbs_g: 47.5
+    carbs_g: 47.2
     fiber_g: 18
     sugar_g: 8.4
-    sodium_mg: 256
-    availableCarb_g: 29.5
+    sodium_mg: 257
+    availableCarb_g: 29.1
   glycemic:
     gi: 29
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 62
   nutriScore:
     grade: A
     points: -2
@@ -201,8 +201,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 162.5
-    nr: 169.4
+    nrf: 161.6
+    nr: 168.4
     lim: 6.9
     penalties:
       satFat: 1.9
@@ -213,7 +213,7 @@ nutrition:
       - name: "white beans"
         pct: 39
       - name: "broccoli"
-        pct: 23
+        pct: 24
       - name: "pumpkin seeds"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -238,7 +238,7 @@ nutrition:
     vitB6: 11
   processing:
     minimallyProcessedPct: 94.7
-    ultraProcessedPct: 2.6
+    ultraProcessedPct: 2.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

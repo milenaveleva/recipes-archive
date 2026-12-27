@@ -125,15 +125,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 470
-    energyKj: 1966
+    energyKcal: 471
+    energyKj: 1972
     protein_g: 16.6
-    fat_g: 18.2
+    fat_g: 18.3
     satFat_g: 2.5
     carbs_g: 64.7
     fiber_g: 9.4
     sugar_g: 7.2
-    sodium_mg: 86
+    sodium_mg: 87
     availableCarb_g: 55.3
   glycemic:
     gi: 46
@@ -166,9 +166,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 59
+        pct: 58
       - name: "plant-based cooking cream"
-        pct: 16
+        pct: 17
       - name: "rapeseed or sunflower oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -193,8 +193,8 @@ nutrition:
     potassium: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 79.6
-    ultraProcessedPct: 16.3
+    minimallyProcessedPct: 79.4
+    ultraProcessedPct: 16.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -204,21 +204,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.269
+    load: 9.282
     estimatedShare: 0.07
     ratios:
-      oligos: 9.269
+      oligos: 9.282
       fructose: 2.953
       polyols: 0
       lactose: 0.006
     perServing:
       fructan_g: 1.65
-      gos_g: 0.354
+      gos_g: 0.357
       excessFructose_g: 0.443
       lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.452
+      total_g: 2.456
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

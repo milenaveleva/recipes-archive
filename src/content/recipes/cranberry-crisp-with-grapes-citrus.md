@@ -112,16 +112,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 214
-    energyKj: 897
+    energyKcal: 215
+    energyKj: 900
     protein_g: 1.7
     fat_g: 5.6
     satFat_g: 0.8
-    carbs_g: 40.8
+    carbs_g: 40.6
     fiber_g: 3.1
     sugar_g: 29.3
     sodium_mg: 3
-    availableCarb_g: 37.8
+    availableCarb_g: 37.6
   glycemic:
     gi: 63
     gl: 24
@@ -143,16 +143,16 @@ nutrition:
     score: 4
     band: low
     nrf: 14.7
-    nr: 34.5
+    nr: 34.3
     lim: 19.7
     penalties:
       satFat: 1.9
-      freeSugar: 17.8
+      freeSugar: 17.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "light brown sugar"
-        pct: 36
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 21
       - name: "navel oranges"

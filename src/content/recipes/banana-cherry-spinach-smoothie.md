@@ -51,19 +51,19 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1429
+    energyKcal: 341
+    energyKj: 1428
     protein_g: 6
     fat_g: 1.4
     satFat_g: 0.4
-    carbs_g: 82.7
+    carbs_g: 80.5
     fiber_g: 10.8
     sugar_g: 49.6
     sodium_mg: 50
-    availableCarb_g: 69.3
+    availableCarb_g: 67.1
   glycemic:
-    gi: 54
-    gl: 37
+    gi: 55
+    gl: 36
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -91,7 +91,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 65
+        pct: 64
       - name: "pitted sweet cherries"
         pct: 29
     version: NRF9.3 (vitamin E, free sugars)

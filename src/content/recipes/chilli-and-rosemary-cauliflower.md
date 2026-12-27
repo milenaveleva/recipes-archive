@@ -96,8 +96,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 123
-    energyKj: 514
+    energyKcal: 124
+    energyKj: 520
     protein_g: 4.6
     fat_g: 7.7
     satFat_g: 2.7
@@ -127,11 +127,11 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 128.3
-    nr: 140.5
-    lim: 12.2
+    nrf: 126.6
+    nr: 138.7
+    lim: 12.1
     penalties:
-      satFat: 11.1
+      satFat: 11
       freeSugar: 0.4
       sodium: 0.7
     coverage: 1
@@ -139,7 +139,7 @@ nutrition:
       - name: "cauliflower"
         pct: 38
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 36
       - name: "reduced-fat coconut milk"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -158,8 +158,8 @@ nutrition:
     vitE: 10
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 82.8
-    ultraProcessedPct: 17.2
+    minimallyProcessedPct: 83
+    ultraProcessedPct: 17
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

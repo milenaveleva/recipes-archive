@@ -61,7 +61,7 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 27
+    energyKcal: 28
     energyKj: 115
     protein_g: 0.9
     fat_g: 0.2
@@ -91,12 +91,12 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 96.1
-    nr: 140.4
-    lim: 44.3
+    nrf: 95.7
+    nr: 139.9
+    lim: 44.1
     penalties:
       satFat: 3.3
-      freeSugar: 23.3
+      freeSugar: 23.2
       sodium: 17.6
     coverage: 1
     energySources:

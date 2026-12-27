@@ -192,15 +192,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 253
-    energyKj: 1058
+    energyKj: 1057
     protein_g: 15.2
     fat_g: 1.5
     satFat_g: 0.2
-    carbs_g: 51
+    carbs_g: 50.5
     fiber_g: 12.4
     sugar_g: 11.6
     sodium_mg: 567
-    availableCarb_g: 38.4
+    availableCarb_g: 37.9
   glycemic:
     gi: 37
     gl: 13
@@ -222,13 +222,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.1
-    nr: 92.9
+    nrf: 81.3
+    nr: 93.1
     lim: 11.8
     penalties:
       satFat: 0.5
       freeSugar: 1.6
-      sodium: 9.7
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "kidney beans"

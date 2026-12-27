@@ -70,16 +70,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 41
-    energyKj: 173
+    energyKcal: 43
+    energyKj: 178
     protein_g: 1.1
     fat_g: 0.2
     satFat_g: 0
     carbs_g: 8.9
     fiber_g: 0.5
     sugar_g: 4.9
-    sodium_mg: 280
-    availableCarb_g: 8.4
+    sodium_mg: 278
+    availableCarb_g: 8.3
   glycemic:
     gi: 61
     gl: 5
@@ -101,25 +101,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -25.9
-    nr: 25.1
-    lim: 51
+    nrf: -25.1
+    nr: 24.2
+    lim: 49.3
     penalties:
       satFat: 0.5
-      freeSugar: 21.1
-      sodium: 29.4
+      freeSugar: 20.4
+      sodium: 28.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 42
+        pct: 41
       - name: "white miso"
-        pct: 32
+        pct: 31
       - name: "rice vinegar"
-        pct: 8
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 62.6
+    minimallyProcessedPct: 64
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -131,7 +131,7 @@ nutrition:
     load: 1.854
     estimatedShare: 0
     ratios:
-      oligos: 1.382
+      oligos: 1.381
       fructose: 1.854
       polyols: 0
       lactose: 0

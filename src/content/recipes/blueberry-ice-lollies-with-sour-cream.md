@@ -47,15 +47,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 31
-    energyKj: 130
+    energyKj: 129
     protein_g: 0.8
     fat_g: 0.4
     satFat_g: 0
-    carbs_g: 6.7
+    carbs_g: 6.3
     fiber_g: 1
     sugar_g: 3.9
     sodium_mg: 5
-    availableCarb_g: 5.7
+    availableCarb_g: 5.4
   glycemic:
     gi: 50
     gl: 3
@@ -74,11 +74,11 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 48.3
-    nr: 49.8
-    lim: 1.4
+    nrf: 48.6
+    nr: 50.1
+    lim: 1.5
     penalties:
       satFat: 0.8
       freeSugar: 0
@@ -88,14 +88,14 @@ nutrition:
       - name: "banana"
         pct: 45
       - name: "blueberries"
-        pct: 38
+        pct: 37
       - name: "plant-based sour cream"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 83.1
-    ultraProcessedPct: 16.9
+    minimallyProcessedPct: 82.5
+    ultraProcessedPct: 17.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

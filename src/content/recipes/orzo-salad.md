@@ -132,15 +132,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 297
-    energyKj: 1241
+    energyKj: 1244
     protein_g: 8.6
     fat_g: 10.7
     satFat_g: 1.5
-    carbs_g: 44.5
+    carbs_g: 44.3
     fiber_g: 6.2
     sugar_g: 4.1
     sodium_mg: 11
-    availableCarb_g: 38.3
+    availableCarb_g: 38.1
   glycemic:
     gi: 49
     gl: 18
@@ -162,8 +162,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.5
-    nr: 41.3
+    nrf: 38.4
+    nr: 41.2
     lim: 2.8
     penalties:
       satFat: 2.6
@@ -175,6 +175,8 @@ nutrition:
         pct: 66
       - name: "extra virgin olive oil"
         pct: 27
+      - name: "cherry tomatoes"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

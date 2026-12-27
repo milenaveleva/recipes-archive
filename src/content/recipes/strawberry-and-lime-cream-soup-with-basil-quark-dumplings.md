@@ -118,8 +118,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1268
+    energyKcal: 307
+    energyKj: 1283
     protein_g: 16.9
     fat_g: 14.1
     satFat_g: 6.2
@@ -148,11 +148,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.5
-    nr: 70.5
-    lim: 17
+    nrf: 53
+    nr: 69.7
+    lim: 16.8
     penalties:
-      satFat: 10.2
+      satFat: 10.1
       freeSugar: 5.8
       sodium: 0.9
     coverage: 1
@@ -162,7 +162,7 @@ nutrition:
       - name: "Greek yogurt"
         pct: 16
       - name: "strawberries"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -195,18 +195,18 @@ nutrition:
     load: 4.51
     estimatedShare: 0
     ratios:
-      oligos: 0.847
+      oligos: 0.854
       fructose: 4.51
       polyols: 0
       lactose: 3.875
     perServing:
       fructan_g: 0.092
-      gos_g: 0.16
+      gos_g: 0.162
       excessFructose_g: 0.676
       lactose_g: 3.875
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.804
+      total_g: 4.806
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

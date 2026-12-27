@@ -74,16 +74,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 391
-    energyKj: 1638
+    energyKcal: 397
+    energyKj: 1662
     protein_g: 7.2
     fat_g: 1.8
     satFat_g: 0.3
-    carbs_g: 93.9
+    carbs_g: 92.1
     fiber_g: 14.6
     sugar_g: 58.3
     sodium_mg: 51
-    availableCarb_g: 79.3
+    availableCarb_g: 77.5
   glycemic:
     gi: 49
     gl: 38
@@ -104,9 +104,9 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 142.4
-    nr: 149
-    lim: 6.6
+    nrf: 140.3
+    nr: 146.8
+    lim: 6.5
     penalties:
       satFat: 0.4
       freeSugar: 5.6
@@ -114,9 +114,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 56
+        pct: 55
       - name: "strawberries"
-        pct: 26
+        pct: 28
       - name: "orange juice"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)

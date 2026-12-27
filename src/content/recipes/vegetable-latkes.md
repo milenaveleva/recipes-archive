@@ -98,11 +98,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 201
-    energyKj: 840
+    energyKj: 842
     protein_g: 5.1
     fat_g: 12.2
     satFat_g: 1.4
-    carbs_g: 18.7
+    carbs_g: 18.6
     fiber_g: 2.1
     sugar_g: 2.7
     sodium_mg: 56
@@ -129,7 +129,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 33.7
-    nr: 38.3
+    nr: 38.2
     lim: 4.6
     penalties:
       satFat: 3.4
@@ -142,7 +142,7 @@ nutrition:
       - name: "russet potatoes"
         pct: 26
       - name: "eggs"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -158,8 +158,8 @@ nutrition:
     potassium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 95.8
-    ultraProcessedPct: 4.2
+    minimallyProcessedPct: 95.7
+    ultraProcessedPct: 4.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -149,16 +149,16 @@ nutrition:
     score: 7
     band: moderate
     nrf: 50.7
-    nr: 73.2
-    lim: 22.5
+    nr: 73.3
+    lim: 22.6
     penalties:
-      satFat: 6.3
+      satFat: 6.4
       freeSugar: 4
-      sodium: 12.2
+      sodium: 12.3
     coverage: 0.94
     energySources:
       - name: "buttermilk powder"
-        pct: 78
+        pct: 79
       - name: "sugar"
         pct: 7
       - name: "dried dill weed"
@@ -166,8 +166,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 21.8
-    ultraProcessedPct: 78.2
+    minimallyProcessedPct: 21.4
+    ultraProcessedPct: 78.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

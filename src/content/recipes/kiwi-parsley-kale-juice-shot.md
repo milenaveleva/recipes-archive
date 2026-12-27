@@ -84,23 +84,23 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 51
-    energyKj: 215
+    energyKcal: 50
+    energyKj: 210
     protein_g: 2.1
     fat_g: 0.6
     satFat_g: 0.1
-    carbs_g: 9.6
+    carbs_g: 8.3
     fiber_g: 0.5
     sugar_g: 6.6
     sodium_mg: 30
-    availableCarb_g: 9
+    availableCarb_g: 7.7
   glycemic:
-    gi: 52
-    gl: 5
+    gi: 51
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 85
   nutriScore:
     grade: B
     points: -1
@@ -115,19 +115,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 167.5
-    nr: 196.4
-    lim: 29
+    nrf: 169.2
+    nr: 198.9
+    lim: 29.7
     penalties:
       satFat: 0.7
-      freeSugar: 25.7
-      sodium: 2.5
+      freeSugar: 26.4
+      sodium: 2.6
     coverage: 0
     energySources:
       - name: "kiwi"
         pct: 65
       - name: "parsley"
-        pct: 12
+        pct: 13
       - name: "portobello mushroom"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)

@@ -144,15 +144,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 568
-    energyKj: 2378
+    energyKj: 2377
     protein_g: 23.5
     fat_g: 19.3
     satFat_g: 5.6
-    carbs_g: 81.5
+    carbs_g: 80.3
     fiber_g: 13
     sugar_g: 14.5
     sodium_mg: 480
-    availableCarb_g: 68.5
+    availableCarb_g: 67.3
   glycemic:
     gi: 34
     gl: 21
@@ -188,7 +188,7 @@ nutrition:
       - name: "bulgur"
         pct: 22
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

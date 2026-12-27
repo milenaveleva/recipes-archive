@@ -120,19 +120,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1146
-    protein_g: 5.1
-    fat_g: 3.3
+    energyKcal: 288
+    energyKj: 1205
+    protein_g: 5.6
+    fat_g: 3.5
     satFat_g: 0.5
-    carbs_g: 58.1
-    fiber_g: 4.3
+    carbs_g: 60.8
+    fiber_g: 4.6
     sugar_g: 13.1
     sodium_mg: 167
-    availableCarb_g: 53.9
+    availableCarb_g: 56.2
   glycemic:
     gi: 61
-    gl: 33
+    gl: 34
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -150,34 +150,34 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.3
-    nr: 28.1
-    lim: 8.8
+    nrf: 20.1
+    nr: 28.6
+    lim: 8.5
     penalties:
       satFat: 0.9
-      freeSugar: 5.3
-      sodium: 2.7
+      freeSugar: 5
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "oat flour"
-        pct: 39
+        pct: 42
       - name: "tapioca starch"
-        pct: 23
+        pct: 22
       - name: "millet flour"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 53
-    phosphorus: 28
-    selenium: 26
-    copper: 25
-    magnesium: 16
+    manganese: 58
+    phosphorus: 29
+    selenium: 28
+    copper: 26
+    magnesium: 17
     calcium: 15
-    iron: 14
-    thiamin: 13
-    niacin: 12
-    zinc: 10
+    iron: 15
+    thiamin: 14
+    niacin: 13
+    zinc: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -191,18 +191,18 @@ nutrition:
     load: 7.791
     estimatedShare: 0
     ratios:
-      oligos: 0.943
+      oligos: 1.021
       fructose: 7.791
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.175
-      gos_g: 0.1
+      fructan_g: 0.188
+      gos_g: 0.111
       excessFructose_g: 1.169
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.444
+      total_g: 1.467
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

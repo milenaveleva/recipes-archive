@@ -88,22 +88,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 109
-    energyKj: 457
+    energyKj: 455
     protein_g: 2.6
     fat_g: 3.6
     satFat_g: 0.6
-    carbs_g: 17.5
+    carbs_g: 17
     fiber_g: 1.9
     sugar_g: 2.2
     sodium_mg: 835
-    availableCarb_g: 15.5
+    availableCarb_g: 15.1
   glycemic:
     gi: 61
-    gl: 9
+    gl: 8
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: B
     points: 2
@@ -118,19 +118,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.1
-    nr: 51
-    lim: 36.9
+    nrf: 14.2
+    nr: 51.3
+    lim: 37.1
     penalties:
       satFat: 2.6
       freeSugar: 1.1
-      sodium: 33.2
+      sodium: 33.3
     coverage: 1
     energySources:
       - name: "all-purpose potatoes"
         pct: 51
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 28
       - name: "vegetable stock"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -143,8 +143,8 @@ nutrition:
     thiamin: 10
     niacin: 10
   processing:
-    minimallyProcessedPct: 86.4
-    ultraProcessedPct: 13.6
+    minimallyProcessedPct: 86.3
+    ultraProcessedPct: 13.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

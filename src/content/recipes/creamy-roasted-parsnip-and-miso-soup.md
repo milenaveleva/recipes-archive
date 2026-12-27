@@ -98,8 +98,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 306
-    energyKj: 1282
+    energyKcal: 308
+    energyKj: 1289
     protein_g: 9.9
     fat_g: 19.8
     satFat_g: 2.1
@@ -129,17 +129,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42
-    nr: 51.7
+    nrf: 41.8
+    nr: 51.4
     lim: 9.7
     penalties:
       satFat: 3.5
       freeSugar: 0
-      sodium: 6.3
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
-        pct: 39
+        pct: 38
       - name: "parsnips"
         pct: 22
       - name: "avocado oil"
@@ -163,7 +163,7 @@ nutrition:
     riboflavin: 12
     vitC: 11
   processing:
-    minimallyProcessedPct: 88.2
+    minimallyProcessedPct: 88.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

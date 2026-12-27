@@ -71,16 +71,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 724
+    energyKcal: 178
+    energyKj: 746
     protein_g: 4.6
     fat_g: 4
     satFat_g: 2.3
-    carbs_g: 30.7
+    carbs_g: 30.5
     fiber_g: 2.2
     sugar_g: 27.3
     sodium_mg: 55
-    availableCarb_g: 28.5
+    availableCarb_g: 28.3
   glycemic:
     gi: 50
     gl: 14
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.7
-    nr: 81.5
-    lim: 29.7
+    nrf: 50.3
+    nr: 79.1
+    lim: 28.9
     penalties:
-      satFat: 6.5
-      freeSugar: 21.9
-      sodium: 1.4
+      satFat: 6.3
+      freeSugar: 21.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "plain yogurt"
         pct: 41
       - name: "honey"
-        pct: 40
+        pct: 39
       - name: "strawberries"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

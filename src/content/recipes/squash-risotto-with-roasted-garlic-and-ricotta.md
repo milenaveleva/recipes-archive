@@ -140,18 +140,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 544
-    energyKj: 2276
+    energyKj: 2277
     protein_g: 16.5
     fat_g: 18.4
     satFat_g: 6.2
-    carbs_g: 80.2
+    carbs_g: 79.8
     fiber_g: 4.1
     sugar_g: 7.8
     sodium_mg: 1021
-    availableCarb_g: 76
+    availableCarb_g: 75.7
   glycemic:
     gi: 65
-    gl: 48
+    gl: 47
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -208,8 +208,8 @@ nutrition:
     selenium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 74.1
-    ultraProcessedPct: 16.4
+    minimallyProcessedPct: 74
+    ultraProcessedPct: 16.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -221,21 +221,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.485
+    load: 11.49
     estimatedShare: 0.248
     ratios:
-      oligos: 11.485
+      oligos: 11.49
       fructose: 2.078
       polyols: 5.969
       lactose: 1.614
     perServing:
       fructan_g: 2.105
-      gos_g: 0.237
+      gos_g: 0.238
       excessFructose_g: 0.312
       lactose_g: 1.614
       sorbitol_g: 0
       mannitol_g: 1.194
-      total_g: 5.462
+      total_g: 5.463
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

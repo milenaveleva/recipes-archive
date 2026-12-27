@@ -98,11 +98,11 @@ nutrition:
     protein_g: 11
     fat_g: 26.9
     satFat_g: 10.7
-    carbs_g: 21
+    carbs_g: 20.9
     fiber_g: 1.5
     sugar_g: 1.9
     sodium_mg: 298
-    availableCarb_g: 19.6
+    availableCarb_g: 19.4
   glycemic:
     gi: 48
     gl: 9
@@ -125,7 +125,7 @@ nutrition:
     score: 4
     band: low
     nrf: 8.7
-    nr: 26.9
+    nr: 26.8
     lim: 18.1
     penalties:
       satFat: 14.6
@@ -158,8 +158,8 @@ nutrition:
     zinc: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 10.3
-    ultraProcessedPct: 89.7
+    minimallyProcessedPct: 10.2
+    ultraProcessedPct: 89.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

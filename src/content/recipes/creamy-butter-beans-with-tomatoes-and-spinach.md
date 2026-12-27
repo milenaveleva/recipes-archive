@@ -114,23 +114,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 150
-    energyKj: 628
+    energyKcal: 151
+    energyKj: 631
     protein_g: 7.7
     fat_g: 3.6
     satFat_g: 0.5
-    carbs_g: 25.3
+    carbs_g: 25.1
     fiber_g: 7
     sugar_g: 6.5
     sodium_mg: 66
-    availableCarb_g: 18.3
+    availableCarb_g: 18
   glycemic:
     gi: 34
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 99
   nutriScore:
     grade: A
     points: -7
@@ -138,19 +138,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 8
     band: high
-    nrf: 86
-    nr: 92.5
+    nrf: 85.5
+    nr: 91.9
     lim: 6.4
     penalties:
       satFat: 1.8
-      freeSugar: 2.8
+      freeSugar: 2.7
       sodium: 1.9
     coverage: 1
     energySources:
@@ -158,8 +158,8 @@ nutrition:
         pct: 53
       - name: "hummus"
         pct: 15
-      - name: "olive oil"
-        pct: 9
+      - name: "cherry tomatoes"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -178,7 +178,7 @@ nutrition:
     phosphorus: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 84.5
+    minimallyProcessedPct: 84.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

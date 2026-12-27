@@ -36,19 +36,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1923
+    energyKcal: 457
+    energyKj: 1914
     protein_g: 8.9
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 109.6
+    carbs_g: 107.2
     fiber_g: 9
     sugar_g: 38.3
     sodium_mg: 27
-    availableCarb_g: 100.6
+    availableCarb_g: 98.2
   glycemic:
     gi: 72
-    gl: 73
+    gl: 71
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -66,19 +66,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30
-    nr: 45.5
-    lim: 15.5
+    nrf: 30.1
+    nr: 45.7
+    lim: 15.6
     penalties:
       satFat: 0.1
-      freeSugar: 15.1
+      freeSugar: 15.2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 70
+        pct: 69
       - name: "raw honey"
-        pct: 30
+        pct: 31
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

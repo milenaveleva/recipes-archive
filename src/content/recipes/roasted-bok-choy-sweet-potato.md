@@ -124,16 +124,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 608
-    energyKj: 2545
+    energyKcal: 611
+    energyKj: 2556
     protein_g: 7.8
     fat_g: 20
     satFat_g: 2.7
-    carbs_g: 106.1
+    carbs_g: 103.8
     fiber_g: 13.5
     sugar_g: 21
     sodium_mg: 110
-    availableCarb_g: 92.6
+    availableCarb_g: 90.3
   glycemic:
     gi: 78
     gl: 69
@@ -154,8 +154,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73.3
-    nr: 77.8
+    nrf: 73
+    nr: 77.5
     lim: 4.5
     penalties:
       satFat: 2.2
@@ -164,7 +164,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "Japanese sweet potato"
-        pct: 55
+        pct: 56
       - name: "extra virgin olive oil"
         pct: 20
       - name: "baby bok choy"

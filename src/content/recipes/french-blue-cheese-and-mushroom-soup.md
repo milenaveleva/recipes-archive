@@ -134,16 +134,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1950
+    energyKcal: 467
+    energyKj: 1954
     protein_g: 15.9
-    fat_g: 26.5
+    fat_g: 26.6
     satFat_g: 6.2
-    carbs_g: 43.3
+    carbs_g: 43.2
     fiber_g: 4.7
     sugar_g: 5.4
     sodium_mg: 1085
-    availableCarb_g: 38.7
+    availableCarb_g: 38.5
   glycemic:
     gi: 64
     gl: 23
@@ -165,7 +165,7 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15
+    nrf: 15.1
     nr: 32
     lim: 17
     penalties:
@@ -178,7 +178,7 @@ nutrition:
         pct: 31
       - name: "blue cheese"
         pct: 15
-      - name: "extra virgin olive oil"
+      - name: "walnuts"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -202,8 +202,8 @@ nutrition:
     vitA: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 39.8
-    ultraProcessedPct: 14.6
+    minimallyProcessedPct: 39.7
+    ultraProcessedPct: 14.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -214,21 +214,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.827
+    load: 11.837
     estimatedShare: 0.143
     ratios:
-      oligos: 11.827
+      oligos: 11.837
       fructose: 0.348
       polyols: 11.207
       lactose: 0
     perServing:
       fructan_g: 2.165
-      gos_g: 0.38
+      gos_g: 0.383
       excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0.115
       mannitol_g: 2.242
-      total_g: 4.953
+      total_g: 4.956
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

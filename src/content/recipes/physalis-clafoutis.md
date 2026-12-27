@@ -97,8 +97,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 197
-    energyKj: 826
+    energyKcal: 198
+    energyKj: 829
     protein_g: 5.1
     fat_g: 8.1
     satFat_g: 1.5
@@ -127,19 +127,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.9
+    nrf: 11
     nr: 31.2
     lim: 20.2
     penalties:
       satFat: 3.7
-      freeSugar: 15.6
+      freeSugar: 15.5
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "honey"
         pct: 31
       - name: "plant-based cooking cream"
-        pct: 24
+        pct: 25
       - name: "whole-wheat flour"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -152,8 +152,8 @@ nutrition:
     choline: 11
     copper: 10
   processing:
-    minimallyProcessedPct: 68.5
-    ultraProcessedPct: 24.3
+    minimallyProcessedPct: 68.3
+    ultraProcessedPct: 24.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -166,18 +166,18 @@ nutrition:
     load: 7.168
     estimatedShare: 0
     ratios:
-      oligos: 0.958
+      oligos: 0.967
       fructose: 7.168
       polyols: 0
       lactose: 0.003
     perServing:
       fructan_g: 0.088
-      gos_g: 0.199
+      gos_g: 0.202
       excessFructose_g: 1.075
       lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.366
+      total_g: 1.368
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

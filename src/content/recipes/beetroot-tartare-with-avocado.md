@@ -132,15 +132,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1364
+    energyKcal: 328
+    energyKj: 1371
     protein_g: 7
     fat_g: 22.3
     satFat_g: 3.4
     carbs_g: 27.8
     fiber_g: 7
     sugar_g: 8.8
-    sodium_mg: 582
+    sodium_mg: 585
     availableCarb_g: 20.8
   glycemic:
     gi: 69
@@ -163,9 +163,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.5
-    nr: 39.3
-    lim: 13.8
+    nrf: 25.4
+    nr: 39.1
+    lim: 13.7
     penalties:
       satFat: 5.2
       freeSugar: 0.8
@@ -176,7 +176,7 @@ nutrition:
         pct: 46
       - name: "slices whole-wheat bread"
         pct: 26
-      - name: "avocado"
+      - name: "beetroot"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -199,7 +199,7 @@ nutrition:
     zinc: 11
   processing:
     minimallyProcessedPct: 71.9
-    ultraProcessedPct: 26
+    ultraProcessedPct: 25.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -86,8 +86,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 31
-    energyKj: 130
+    energyKcal: 32
+    energyKj: 133
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
@@ -116,19 +116,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 93.2
-    nr: 133.9
-    lim: 40.8
+    nrf: 91.2
+    nr: 131
+    lim: 39.9
     penalties:
       satFat: 0
-      freeSugar: 27.3
-      sodium: 13.4
+      freeSugar: 26.7
+      sodium: 13.1
     coverage: 1
     energySources:
       - name: "slice candied ginger"
-        pct: 53
+        pct: 52
       - name: "strawberries"
-        pct: 18
+        pct: 19
       - name: "lime juice"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -136,7 +136,7 @@ nutrition:
   micronutrients:
     vitC: 30
   processing:
-    minimallyProcessedPct: 47.3
+    minimallyProcessedPct: 48.5
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

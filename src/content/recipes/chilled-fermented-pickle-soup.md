@@ -102,8 +102,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 261
-    energyKj: 1092
+    energyKcal: 262
+    energyKj: 1095
     protein_g: 14.2
     fat_g: 15.4
     satFat_g: 3.9
@@ -134,12 +134,12 @@ nutrition:
     score: 2
     band: poor
     nrf: 0.1
-    nr: 43.3
-    lim: 43.2
+    nr: 43.2
+    lim: 43.1
     penalties:
       satFat: 7.5
       freeSugar: 0.6
-      sodium: 35.1
+      sodium: 35
     coverage: 1
     energySources:
       - name: "Greek yogurt"
@@ -166,8 +166,8 @@ nutrition:
     magnesium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 67.5
-    ultraProcessedPct: 8
+    minimallyProcessedPct: 67.3
+    ultraProcessedPct: 8.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

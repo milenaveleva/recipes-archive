@@ -101,16 +101,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 262
-    energyKj: 1094
+    energyKcal: 261
+    energyKj: 1093
     protein_g: 7
     fat_g: 17.3
     satFat_g: 9.2
-    carbs_g: 20.3
+    carbs_g: 20
     fiber_g: 1.7
     sugar_g: 4.3
     sodium_mg: 315
-    availableCarb_g: 18.6
+    availableCarb_g: 18.3
   glycemic:
     gi: 48
     gl: 9
@@ -135,7 +135,7 @@ nutrition:
     nr: 29.4
     lim: 23.2
     penalties:
-      satFat: 17.5
+      satFat: 17.6
       freeSugar: 0.4
       sodium: 5.2
     coverage: 1
@@ -157,7 +157,7 @@ nutrition:
     phosphorus: 10
   processing:
     minimallyProcessedPct: 11.9
-    ultraProcessedPct: 85.5
+    ultraProcessedPct: 85.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -84,19 +84,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 343
-    energyKj: 1436
+    energyKcal: 342
+    energyKj: 1432
     protein_g: 6.3
     fat_g: 13.7
     satFat_g: 2
-    carbs_g: 52.4
+    carbs_g: 51.3
     fiber_g: 7.7
     sugar_g: 5.9
     sodium_mg: 19
-    availableCarb_g: 44.7
+    availableCarb_g: 43.5
   glycemic:
     gi: 74
-    gl: 32
+    gl: 31
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -115,8 +115,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 72.7
-    nr: 75.8
+    nrf: 72.9
+    nr: 76
     lim: 3.1
     penalties:
       satFat: 2.9
@@ -125,7 +125,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 44
+        pct: 43
       - name: "extra virgin olive oil"
         pct: 35
       - name: "winter squash"

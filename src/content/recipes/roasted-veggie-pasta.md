@@ -119,16 +119,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1786
+    energyKcal: 429
+    energyKj: 1794
     protein_g: 13.5
     fat_g: 4.1
     satFat_g: 0.2
-    carbs_g: 89.2
+    carbs_g: 88.8
     fiber_g: 10.5
     sugar_g: 14.9
     sodium_mg: 79
-    availableCarb_g: 78.6
+    availableCarb_g: 78.2
   glycemic:
     gi: 46
     gl: 34
@@ -150,8 +150,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.9
-    nr: 77
+    nrf: 75.6
+    nr: 76.7
     lim: 1.1
     penalties:
       satFat: 0.3
@@ -160,7 +160,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice pasta"
-        pct: 67
+        pct: 66
       - name: "cherry tomatoes"
         pct: 10
       - name: "carrot"

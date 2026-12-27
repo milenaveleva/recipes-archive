@@ -64,15 +64,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 347
-    energyKj: 1450
-    protein_g: 5.9
-    fat_g: 14.2
+    energyKcal: 348
+    energyKj: 1458
+    protein_g: 6
+    fat_g: 14.4
     satFat_g: 3.3
     carbs_g: 48
     fiber_g: 3.5
     sugar_g: 23
-    sodium_mg: 22
+    sodium_mg: 23
     availableCarb_g: 44.5
   glycemic:
     gi: 48
@@ -95,7 +95,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 22
-    nr: 37.2
+    nr: 37.1
     lim: 15.2
     penalties:
       satFat: 4.8
@@ -106,7 +106,7 @@ nutrition:
       - name: "plain chestnut purée"
         pct: 37
       - name: "plant-based whipping cream"
-        pct: 33
+        pct: 34
       - name: "honey"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -120,8 +120,8 @@ nutrition:
     magnesium: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 54.3
-    ultraProcessedPct: 45.7
+    minimallyProcessedPct: 54
+    ultraProcessedPct: 46
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -135,18 +135,18 @@ nutrition:
     load: 6.055
     estimatedShare: 0
     ratios:
-      oligos: 2.739
+      oligos: 2.759
       fructose: 6.055
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.224
-      gos_g: 0.598
+      gos_g: 0.603
       excessFructose_g: 0.908
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.73
+      total_g: 1.736
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

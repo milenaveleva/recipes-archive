@@ -147,16 +147,16 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1266
+    energyKcal: 304
+    energyKj: 1273
     protein_g: 24.3
     fat_g: 5.9
     satFat_g: 0.7
     carbs_g: 41.6
     fiber_g: 7.2
     sugar_g: 15.8
-    sodium_mg: 1038
-    availableCarb_g: 34.4
+    sodium_mg: 1039
+    availableCarb_g: 34.5
   glycemic:
     gi: 49
     gl: 17
@@ -178,13 +178,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.9
-    nr: 78.6
-    lim: 24.7
+    nrf: 53.6
+    nr: 78.2
+    lim: 24.6
     penalties:
       satFat: 1.2
-      freeSugar: 8.6
-      sodium: 14.9
+      freeSugar: 8.5
+      sodium: 14.8
     coverage: 1
     energySources:
       - name: "soy curls"
@@ -203,8 +203,8 @@ nutrition:
     magnesium: 16
     potassium: 10
   processing:
-    minimallyProcessedPct: 34.1
-    ultraProcessedPct: 35.9
+    minimallyProcessedPct: 34.4
+    ultraProcessedPct: 35.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

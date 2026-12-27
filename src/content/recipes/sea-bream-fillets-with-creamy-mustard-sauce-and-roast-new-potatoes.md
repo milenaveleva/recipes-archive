@@ -101,16 +101,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1072
-    energyKj: 4486
-    protein_g: 50.9
-    fat_g: 79.4
-    satFat_g: 9.7
-    carbs_g: 40.9
+    energyKcal: 1082
+    energyKj: 4526
+    protein_g: 51
+    fat_g: 80
+    satFat_g: 9.8
+    carbs_g: 40.4
     fiber_g: 4.9
     sugar_g: 7.6
-    sodium_mg: 846
-    availableCarb_g: 36
+    sodium_mg: 866
+    availableCarb_g: 35.5
   glycemic:
     gi: 66
     gl: 22
@@ -131,13 +131,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.5
-    nr: 41.5
-    lim: 8
+    nrf: 33.3
+    nr: 41.4
+    lim: 8.1
     penalties:
       satFat: 4.5
       freeSugar: 0.1
-      sodium: 3.4
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
@@ -150,12 +150,12 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 188
-    niacin: 158
-    vitE: 150
+    niacin: 159
+    vitE: 151
     vitB6: 105
     phosphorus: 62
     potassium: 51
-    magnesium: 42
+    magnesium: 43
     vitC: 37
     thiamin: 33
     copper: 31
@@ -168,11 +168,11 @@ nutrition:
     pantothenicAcid: 18
     riboflavin: 17
     vitK: 16
-    vitA: 13
+    vitA: 14
     calcium: 11
   processing:
-    minimallyProcessedPct: 67.3
-    ultraProcessedPct: 28.6
+    minimallyProcessedPct: 66.9
+    ultraProcessedPct: 28.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -182,21 +182,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.117
+    load: 13.172
     estimatedShare: 0
     ratios:
-      oligos: 13.117
+      oligos: 13.172
       fructose: 0.095
       polyols: 0.037
       lactose: 0
     perServing:
-      fructan_g: 1.824
-      gos_g: 1.177
+      fructan_g: 1.825
+      gos_g: 1.192
       excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0
-      total_g: 3.022
+      total_g: 3.039
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

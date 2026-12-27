@@ -122,23 +122,23 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 642
-    energyKj: 2685
+    energyKcal: 641
+    energyKj: 2683
     protein_g: 27.9
     fat_g: 26.8
     satFat_g: 9.1
-    carbs_g: 78.6
+    carbs_g: 77.8
     fiber_g: 12.3
     sugar_g: 5.3
     sodium_mg: 426
-    availableCarb_g: 65.9
+    availableCarb_g: 65.1
   glycemic:
     gi: 52
     gl: 33
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 1
@@ -153,7 +153,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.7
+    nrf: 39.8
     nr: 49.7
     lim: 10
     penalties:

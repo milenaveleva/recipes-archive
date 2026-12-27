@@ -124,8 +124,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 276
-    energyKj: 1156
+    energyKcal: 277
+    energyKj: 1159
     protein_g: 6.6
     fat_g: 20.4
     satFat_g: 4.4
@@ -155,16 +155,16 @@ nutrition:
     score: 5
     band: moderate
     nrf: 29.7
-    nr: 45.4
-    lim: 15.7
+    nr: 45.3
+    lim: 15.6
     penalties:
       satFat: 7.9
-      freeSugar: 7.4
+      freeSugar: 7.3
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "almond flour"
-        pct: 47
+        pct: 46
       - name: "fat-free Greek yogurt"
         pct: 18
       - name: "extra virgin olive oil"

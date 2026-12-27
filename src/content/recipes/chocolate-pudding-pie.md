@@ -177,15 +177,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1260
+    energyKcal: 303
+    energyKj: 1267
     protein_g: 4.3
-    fat_g: 19.7
+    fat_g: 19.9
     satFat_g: 3.6
     carbs_g: 26.7
     fiber_g: 1.5
     sugar_g: 11.1
-    sodium_mg: 23
+    sodium_mg: 24
     availableCarb_g: 25.2
   glycemic:
     gi: 63
@@ -207,7 +207,7 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.3
+    nrf: 12.4
     nr: 25.2
     lim: 12.9
     penalties:
@@ -219,7 +219,7 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 31
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 21
       - name: "brown rice flour"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -231,8 +231,8 @@ nutrition:
     magnesium: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 55.4
-    ultraProcessedPct: 44.6
+    minimallyProcessedPct: 55.1
+    ultraProcessedPct: 44.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -244,21 +244,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.164
+    load: 1.18
     estimatedShare: 0
     ratios:
-      oligos: 1.164
+      oligos: 1.18
       fructose: 0.001
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.019
-      gos_g: 0.33
+      gos_g: 0.335
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.349
+      total_g: 0.354
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

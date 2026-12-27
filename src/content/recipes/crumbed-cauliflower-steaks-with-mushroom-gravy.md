@@ -179,19 +179,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1878
-    protein_g: 17.8
+    energyKcal: 454
+    energyKj: 1899
+    protein_g: 17.9
     fat_g: 4.5
     satFat_g: 0.6
-    carbs_g: 93.3
+    carbs_g: 94
     fiber_g: 14.9
     sugar_g: 13.9
     sodium_mg: 575
-    availableCarb_g: 74.7
+    availableCarb_g: 75.3
   glycemic:
     gi: 51
-    gl: 38
+    gl: 39
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -210,13 +210,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.6
-    nr: 68.4
-    lim: 6.9
+    nrf: 61
+    nr: 67.8
+    lim: 6.8
     penalties:
       satFat: 0.6
       freeSugar: 0.7
-      sodium: 5.6
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -261,18 +261,18 @@ nutrition:
     load: 33.288
     estimatedShare: 0
     ratios:
-      oligos: 17.896
+      oligos: 17.957
       fructose: 1.34
       polyols: 33.288
       lactose: 0
     perServing:
-      fructan_g: 3.242
+      fructan_g: 3.253
       gos_g: 0.889
       excessFructose_g: 0.201
       lactose_g: 0
       sorbitol_g: 0.048
       mannitol_g: 6.658
-      total_g: 11.038
+      total_g: 11.05
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -162,16 +162,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 706
-    energyKj: 2955
+    energyKcal: 708
+    energyKj: 2963
     protein_g: 10.5
-    fat_g: 39.4
+    fat_g: 39.5
     satFat_g: 11.9
     carbs_g: 78.8
     fiber_g: 3.9
     sugar_g: 53.8
-    sodium_mg: 117
-    availableCarb_g: 74.9
+    sodium_mg: 118
+    availableCarb_g: 75
   glycemic:
     gi: 62
     gl: 46
@@ -181,7 +181,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 16
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -192,9 +192,9 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -2.2
-    nr: 21.4
-    lim: 23.7
+    nrf: -2.1
+    nr: 21.5
+    lim: 23.6
     penalties:
       satFat: 8.4
       freeSugar: 14.5
@@ -211,7 +211,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 64
-    vitE: 53
+    vitE: 54
     copper: 32
     niacin: 22
     phosphorus: 21
@@ -219,14 +219,14 @@ nutrition:
     selenium: 19
     magnesium: 17
     zinc: 16
-    thiamin: 13
+    thiamin: 14
     vitK: 12
     iron: 12
     riboflavin: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 67.4
-    ultraProcessedPct: 16.3
+    minimallyProcessedPct: 67.2
+    ultraProcessedPct: 16.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -239,18 +239,18 @@ nutrition:
     load: 21.625
     estimatedShare: 0
     ratios:
-      oligos: 3.013
+      oligos: 3.033
       fructose: 21.625
       polyols: 0
       lactose: 0.934
     perServing:
       fructan_g: 0.384
-      gos_g: 0.52
+      gos_g: 0.526
       excessFructose_g: 3.244
       lactose_g: 0.934
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.082
+      total_g: 5.088
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

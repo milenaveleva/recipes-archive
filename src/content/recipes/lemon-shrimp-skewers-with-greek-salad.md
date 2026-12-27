@@ -126,23 +126,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 765
-    energyKj: 3202
+    energyKcal: 767
+    energyKj: 3211
     protein_g: 42.6
     fat_g: 53.8
     satFat_g: 16.5
-    carbs_g: 31.2
+    carbs_g: 29.9
     fiber_g: 7.1
     sugar_g: 16.7
     sodium_mg: 2038
-    availableCarb_g: 24.1
+    availableCarb_g: 22.8
   glycemic:
     gi: 51
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 60
   nutriScore:
     grade: C
     points: 3
@@ -157,19 +157,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.3
-    nr: 60.4
+    nrf: 36.2
+    nr: 60.2
     lim: 24
     penalties:
-      satFat: 10.8
+      satFat: 10.7
       freeSugar: 1.7
-      sodium: 11.6
+      sodium: 11.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 31
       - name: "feta"
-        pct: 27
+        pct: 26
       - name: "shrimp"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -196,7 +196,7 @@ nutrition:
     thiamin: 21
     folate: 19
   processing:
-    minimallyProcessedPct: 61.8
+    minimallyProcessedPct: 61.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

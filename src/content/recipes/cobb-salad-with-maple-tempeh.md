@@ -208,21 +208,21 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 508
-    energyKj: 2124
+    energyKcal: 512
+    energyKj: 2142
     protein_g: 16.8
     fat_g: 35
     satFat_g: 11
-    carbs_g: 36.8
+    carbs_g: 36.6
     fiber_g: 10.7
     sugar_g: 11.4
-    sodium_mg: 700
-    availableCarb_g: 26
+    sodium_mg: 706
+    availableCarb_g: 25.9
   glycemic:
     gi: 41
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 82
   nutriScore:
@@ -239,9 +239,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.7
-    nr: 53.8
-    lim: 18.1
+    nrf: 35.4
+    nr: 53.4
+    lim: 18
     penalties:
       satFat: 10.8
       freeSugar: 1.3
@@ -251,9 +251,9 @@ nutrition:
       - name: "tempeh"
         pct: 24
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 23
       - name: "plant-based feta"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -277,7 +277,7 @@ nutrition:
     calcium: 12
   processing:
     minimallyProcessedPct: 79.3
-    ultraProcessedPct: 17.6
+    ultraProcessedPct: 17.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

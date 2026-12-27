@@ -163,23 +163,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1166
+    energyKcal: 281
+    energyKj: 1174
     protein_g: 13.2
     fat_g: 8.7
     satFat_g: 1.1
-    carbs_g: 41.5
+    carbs_g: 41
     fiber_g: 8.7
     sugar_g: 15.7
-    sodium_mg: 371
-    availableCarb_g: 32.3
+    sodium_mg: 370
+    availableCarb_g: 31.9
   glycemic:
     gi: 38
     gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 74
   nutriScore:
     grade: A
     points: 0
@@ -194,17 +194,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.2
-    nr: 73
-    lim: 8.8
+    nrf: 63.7
+    nr: 72.5
+    lim: 8.7
     penalties:
       satFat: 2
       freeSugar: 1
-      sodium: 5.8
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "French lentils"
-        pct: 26
+        pct: 25
       - name: "tahini"
         pct: 24
       - name: "Medjool dates"
@@ -228,7 +228,7 @@ nutrition:
     pantothenicAcid: 15
     potassium: 15
   processing:
-    minimallyProcessedPct: 94.1
+    minimallyProcessedPct: 94.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

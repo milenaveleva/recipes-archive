@@ -72,16 +72,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 100
-    energyKj: 418
+    energyKcal: 102
+    energyKj: 427
     protein_g: 2.8
     fat_g: 5
     satFat_g: 0.7
-    carbs_g: 14.7
+    carbs_g: 14.6
     fiber_g: 7.2
     sugar_g: 8.1
     sodium_mg: 7
-    availableCarb_g: 7.3
+    availableCarb_g: 7.1
   glycemic:
     gi: 36
     gl: 3
@@ -103,11 +103,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69.5
-    nr: 73.6
-    lim: 4.1
+    nrf: 68.1
+    nr: 72.1
+    lim: 4
     penalties:
-      satFat: 3.6
+      satFat: 3.5
       freeSugar: 0.2
       sodium: 0.3
     coverage: 1
@@ -115,9 +115,9 @@ nutrition:
       - name: "aubergines"
         pct: 52
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 29
       - name: "tahini"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

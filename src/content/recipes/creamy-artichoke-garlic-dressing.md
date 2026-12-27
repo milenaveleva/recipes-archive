@@ -90,15 +90,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 119
-    energyKj: 499
+    energyKcal: 121
+    energyKj: 507
     protein_g: 5.5
     fat_g: 5.7
     satFat_g: 0.6
     carbs_g: 13.6
     fiber_g: 4.1
     sugar_g: 7.3
-    sodium_mg: 396
+    sodium_mg: 401
     availableCarb_g: 9.5
   glycemic:
     gi: 41
@@ -121,27 +121,27 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.3
-    nr: 77.8
-    lim: 26.5
+    nrf: 50.6
+    nr: 76.9
+    lim: 26.3
     penalties:
-      satFat: 2.4
-      freeSugar: 9.7
+      satFat: 2.3
+      freeSugar: 9.6
       sodium: 14.4
     coverage: 1
     energySources:
       - name: "hemp seeds"
-        pct: 50
-      - name: "honey"
-        pct: 20
+        pct: 49
       - name: "canned artichoke hearts"
-        pct: 18
+        pct: 19
+      - name: "honey"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 43
     copper: 28
-    magnesium: 22
+    magnesium: 23
     phosphorus: 17
     niacin: 15
     folate: 15
@@ -150,7 +150,7 @@ nutrition:
     zinc: 13
     vitE: 10
   processing:
-    minimallyProcessedPct: 75.6
+    minimallyProcessedPct: 74.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

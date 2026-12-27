@@ -129,23 +129,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 71
-    energyKj: 298
+    energyKcal: 72
+    energyKj: 300
     protein_g: 1.1
     fat_g: 3.9
     satFat_g: 0.5
-    carbs_g: 8.9
+    carbs_g: 8.6
     fiber_g: 2
     sugar_g: 6
     sodium_mg: 29
-    availableCarb_g: 6.9
+    availableCarb_g: 6.5
   glycemic:
     gi: 51
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 69
   nutriScore:
     grade: A
     points: -4
@@ -159,19 +159,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 96
-    nr: 106.4
+    nrf: 95.4
+    nr: 105.7
     lim: 10.4
     penalties:
       satFat: 3.8
       freeSugar: 4.8
-      sodium: 1.7
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 42
       - name: "fresh blueberries"
-        pct: 18
+        pct: 17
       - name: "sugar"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -182,7 +182,7 @@ nutrition:
     vitA: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

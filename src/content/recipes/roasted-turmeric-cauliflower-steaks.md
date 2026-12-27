@@ -77,8 +77,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 101
-    energyKj: 422
+    energyKcal: 103
+    energyKj: 432
     protein_g: 6.2
     fat_g: 3.8
     satFat_g: 0.6
@@ -108,17 +108,17 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 183.8
-    nr: 187.5
-    lim: 3.8
+    nrf: 181.9
+    nr: 185.6
+    lim: 3.7
     penalties:
-      satFat: 2.9
+      satFat: 2.8
       freeSugar: 0
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "head cauliflower"
-        pct: 65
+        pct: 66
       - name: "extra virgin olive oil"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)

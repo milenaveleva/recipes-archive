@@ -99,23 +99,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 524
-    energyKj: 2193
+    energyKcal: 525
+    energyKj: 2195
     protein_g: 26.1
     fat_g: 14
     satFat_g: 2.5
-    carbs_g: 80.7
+    carbs_g: 79.7
     fiber_g: 14.3
     sugar_g: 9.6
     sodium_mg: 70
-    availableCarb_g: 65.8
+    availableCarb_g: 64.8
   glycemic:
     gi: 44
-    gl: 29
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: -1
@@ -130,8 +130,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 74.8
-    nr: 77.8
+    nrf: 74.7
+    nr: 77.7
     lim: 3
     penalties:
       satFat: 2.4
@@ -140,11 +140,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 53
+        pct: 52
       - name: "cashews"
         pct: 22
       - name: "broccoli"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

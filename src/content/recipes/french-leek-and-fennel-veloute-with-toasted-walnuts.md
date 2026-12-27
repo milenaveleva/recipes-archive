@@ -110,16 +110,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 283
-    energyKj: 1186
+    energyKcal: 284
+    energyKj: 1190
     protein_g: 5.3
-    fat_g: 21.1
+    fat_g: 21.2
     satFat_g: 2.5
-    carbs_g: 19.9
+    carbs_g: 19.8
     fiber_g: 3.8
     sugar_g: 6.9
-    sodium_mg: 631
-    availableCarb_g: 16.2
+    sodium_mg: 632
+    availableCarb_g: 16
   glycemic:
     gi: 30
     gl: 3
@@ -150,11 +150,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 26
       - name: "walnuts"
         pct: 25
       - name: "plant-based cooking cream"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -173,8 +173,8 @@ nutrition:
     potassium: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 76
-    ultraProcessedPct: 24
+    minimallyProcessedPct: 75.7
+    ultraProcessedPct: 24.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -185,21 +185,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.598
+    load: 27.609
     estimatedShare: 0.07
     ratios:
-      oligos: 27.598
+      oligos: 27.609
       fructose: 2.361
       polyols: 0.158
       lactose: 0
     perServing:
       fructan_g: 5.199
-      gos_g: 0.408
+      gos_g: 0.411
       excessFructose_g: 0.354
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.032
-      total_g: 5.993
+      total_g: 5.996
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

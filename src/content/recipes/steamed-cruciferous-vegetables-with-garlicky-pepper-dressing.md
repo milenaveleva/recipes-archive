@@ -109,8 +109,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 51
-    energyKj: 215
+    energyKcal: 54
+    energyKj: 225
     protein_g: 2.3
     fat_g: 1.4
     satFat_g: 0.1
@@ -133,26 +133,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 9
+    score: 8
     band: high
-    nrf: 112.7
-    nr: 131.5
-    lim: 18.8
+    nrf: 107.7
+    nr: 125.6
+    lim: 18
     penalties:
-      satFat: 1.4
-      freeSugar: 17
+      satFat: 1.3
+      freeSugar: 16.2
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 34
+        pct: 33
       - name: "hemp seeds"
-        pct: 29
+        pct: 28
       - name: "broccoli florets"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)

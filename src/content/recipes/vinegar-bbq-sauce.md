@@ -123,7 +123,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 94.7
+    minimallyProcessedPct: 94.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

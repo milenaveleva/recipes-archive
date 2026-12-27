@@ -93,15 +93,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 126
-    energyKj: 526
+    energyKj: 528
     protein_g: 8.5
     fat_g: 7.5
     satFat_g: 3.8
-    carbs_g: 6.9
+    carbs_g: 6.8
     fiber_g: 1.5
     sugar_g: 4
     sodium_mg: 162
-    availableCarb_g: 5.3
+    availableCarb_g: 5.2
   glycemic:
     gi: 34
     gl: 1
@@ -123,11 +123,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
-    nr: 63
-    lim: 20.6
+    nrf: 42.1
+    nr: 62.7
+    lim: 20.5
     penalties:
-      satFat: 15
+      satFat: 14.9
       freeSugar: 0
       sodium: 5.6
     coverage: 1
@@ -137,7 +137,7 @@ nutrition:
       - name: "quark"
         pct: 30
       - name: "tomatoes"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -146,7 +146,7 @@ nutrition:
     vitK: 13
     niacin: 12
   processing:
-    minimallyProcessedPct: 62.8
+    minimallyProcessedPct: 63
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

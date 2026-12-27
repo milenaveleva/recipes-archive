@@ -88,8 +88,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 178
-    energyKj: 744
+    energyKcal: 182
+    energyKj: 760
     protein_g: 2.4
     fat_g: 13.9
     satFat_g: 2.2
@@ -107,7 +107,7 @@ nutrition:
     measuredGiPct: 56
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -119,21 +119,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.2
-    nr: 62
-    lim: 7.9
+    nrf: 53
+    nr: 60.7
+    lim: 7.7
     penalties:
-      satFat: 6.1
+      satFat: 6
       freeSugar: 0
-      sodium: 1.8
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 68
+        pct: 67
       - name: "eggplant"
         pct: 16
       - name: "cherry tomatoes"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

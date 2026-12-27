@@ -228,23 +228,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 469
-    energyKj: 1964
+    energyKcal: 467
+    energyKj: 1955
     protein_g: 21.6
     fat_g: 3.2
     satFat_g: 0.7
-    carbs_g: 99.1
+    carbs_g: 96
     fiber_g: 19.7
     sugar_g: 39
     sodium_mg: 2521
-    availableCarb_g: 77.3
+    availableCarb_g: 74.2
   glycemic:
     gi: 37
-    gl: 26
+    gl: 24
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: B
     points: 1
@@ -259,17 +259,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.8
-    nr: 107.9
-    lim: 25.2
+    nrf: 83.1
+    nr: 108.4
+    lim: 25.3
     penalties:
       satFat: 0.8
       freeSugar: 1
-      sodium: 23.3
+      sodium: 23.4
     coverage: 1
     energySources:
       - name: "crushed tomatoes"
-        pct: 27
+        pct: 26
       - name: "potatoes"
         pct: 23
       - name: "dry-packed sun-dried tomatoes"
@@ -298,7 +298,7 @@ nutrition:
     calcium: 24
     vitA: 21
   processing:
-    minimallyProcessedPct: 66.6
+    minimallyProcessedPct: 66.7
     ultraProcessedPct: 6.8
     band: minimally-processed
     containsUltraProcessed: true

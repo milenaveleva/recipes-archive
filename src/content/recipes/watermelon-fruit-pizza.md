@@ -67,19 +67,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 172
-    energyKj: 718
+    energyKcal: 171
+    energyKj: 716
     protein_g: 3
     fat_g: 0.9
     satFat_g: 0.1
-    carbs_g: 40
+    carbs_g: 38.8
     fiber_g: 3.5
     sugar_g: 32.5
     sodium_mg: 5
-    availableCarb_g: 35.7
+    availableCarb_g: 34.5
   glycemic:
     gi: 49
-    gl: 17
+    gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -91,14 +91,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 86.8
-    nr: 87.4
+    nrf: 87.1
+    nr: 87.6
     lim: 0.5
     penalties:
       satFat: 0.3
@@ -109,9 +109,9 @@ nutrition:
       - name: "watermelon"
         pct: 67
       - name: "mango"
-        pct: 18
+        pct: 19
       - name: "blueberries"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

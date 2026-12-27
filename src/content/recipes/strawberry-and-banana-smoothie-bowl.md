@@ -96,16 +96,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 309
-    energyKj: 1295
+    energyKcal: 313
+    energyKj: 1308
     protein_g: 10.8
     fat_g: 9.2
     satFat_g: 2.3
-    carbs_g: 50.5
+    carbs_g: 49.6
     fiber_g: 9.5
     sugar_g: 30.8
     sodium_mg: 26
-    availableCarb_g: 41
+    availableCarb_g: 40
   glycemic:
     gi: 47
     gl: 19
@@ -126,9 +126,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 87.1
-    nr: 91.2
-    lim: 4.1
+    nrf: 86.2
+    nr: 90.2
+    lim: 4
     penalties:
       satFat: 3.7
       freeSugar: 0
@@ -140,7 +140,7 @@ nutrition:
       - name: "Greek yogurt"
         pct: 22
       - name: "strawberries"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

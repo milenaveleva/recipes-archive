@@ -70,16 +70,16 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 23
-    energyKj: 95
+    energyKcal: 22
+    energyKj: 94
     protein_g: 2
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 3.5
+    carbs_g: 3.4
     fiber_g: 1
     sugar_g: 1.7
     sodium_mg: 24
-    availableCarb_g: 2.3
+    availableCarb_g: 2.1
   glycemic:
     gi: 39
     gl: 0
@@ -101,17 +101,17 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 218
-    nr: 238.8
-    lim: 20.8
+    nrf: 218.8
+    nr: 239.7
+    lim: 20.9
     penalties:
       satFat: 2.2
-      freeSugar: 14
+      freeSugar: 14.1
       sodium: 4.6
     coverage: 0.25
     energySources:
       - name: "Brussels sprouts"
-        pct: 43
+        pct: 42
       - name: "thyme"
         pct: 15
       - name: "asparagus spears"

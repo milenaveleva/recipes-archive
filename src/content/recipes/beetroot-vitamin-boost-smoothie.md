@@ -68,23 +68,23 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 122
-    energyKj: 510
+    energyKcal: 123
+    energyKj: 513
     protein_g: 2.3
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 30.3
+    carbs_g: 29.6
     fiber_g: 6.2
     sugar_g: 19.7
     sodium_mg: 102
-    availableCarb_g: 23.4
+    availableCarb_g: 22.7
   glycemic:
     gi: 48
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: C
     points: 3
@@ -99,19 +99,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 108
-    nr: 123
-    lim: 15
+    nrf: 107.3
+    nr: 122.2
+    lim: 14.9
     penalties:
       satFat: 0.3
-      freeSugar: 11
+      freeSugar: 10.9
       sodium: 3.6
     coverage: 1
     energySources:
       - name: "apple"
         pct: 38
       - name: "beetroot"
-        pct: 25
+        pct: 26
       - name: "carrots"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)

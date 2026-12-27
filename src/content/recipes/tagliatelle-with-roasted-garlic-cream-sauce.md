@@ -108,16 +108,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 533
-    energyKj: 2232
+    energyKcal: 534
+    energyKj: 2235
     protein_g: 17.2
     fat_g: 23.5
     satFat_g: 4
-    carbs_g: 67.9
+    carbs_g: 67.8
     fiber_g: 9.1
     sugar_g: 4.8
     sodium_mg: 112
-    availableCarb_g: 58.8
+    availableCarb_g: 58.7
   glycemic:
     gi: 49
     gl: 26
@@ -151,7 +151,7 @@ nutrition:
       - name: "whole-wheat tagliatelle"
         pct: 52
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
       - name: "plant-based cooking cream"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -174,8 +174,8 @@ nutrition:
     folate: 14
     calcium: 10
   processing:
-    minimallyProcessedPct: 82.2
-    ultraProcessedPct: 10.8
+    minimallyProcessedPct: 82
+    ultraProcessedPct: 11
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -185,21 +185,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.944
+    load: 27.954
     estimatedShare: 0.024
     ratios:
-      oligos: 27.944
+      oligos: 27.954
       fructose: 0.655
       polyols: 0
       lactose: 0.008
     perServing:
       fructan_g: 5.351
-      gos_g: 0.369
+      gos_g: 0.372
       excessFructose_g: 0.098
       lactose_g: 0.008
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.826
+      total_g: 5.829
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

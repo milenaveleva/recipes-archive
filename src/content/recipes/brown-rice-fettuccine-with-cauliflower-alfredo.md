@@ -90,16 +90,16 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 332
-    energyKj: 1390
+    energyKcal: 333
+    energyKj: 1394
     protein_g: 8.7
     fat_g: 3.7
     satFat_g: 0.1
-    carbs_g: 68.8
+    carbs_g: 68.6
     fiber_g: 4.4
     sugar_g: 3.7
     sodium_mg: 61
-    availableCarb_g: 62.9
+    availableCarb_g: 62.7
   glycemic:
     gi: 48
     gl: 30
@@ -121,8 +121,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 44.5
+    nrf: 43.4
+    nr: 44.4
     lim: 1.1
     penalties:
       satFat: 0.2
@@ -131,7 +131,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice fettuccine"
-        pct: 86
+        pct: 85
       - name: "cauliflower"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)

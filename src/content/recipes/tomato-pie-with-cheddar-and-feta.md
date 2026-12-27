@@ -146,23 +146,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 394
-    energyKj: 1647
+    energyKcal: 395
+    energyKj: 1651
     protein_g: 15.2
     fat_g: 25.8
     satFat_g: 8.2
-    carbs_g: 27.4
+    carbs_g: 27.2
     fiber_g: 4.4
     sugar_g: 2.2
     sodium_mg: 453
-    availableCarb_g: 23.1
+    availableCarb_g: 22.8
   glycemic:
     gi: 68
     gl: 15
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 95
   nutriScore:
     grade: C
     points: 6
@@ -186,7 +186,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 30
       - name: "whole-wheat flour"
         pct: 29
       - name: "cheddar"

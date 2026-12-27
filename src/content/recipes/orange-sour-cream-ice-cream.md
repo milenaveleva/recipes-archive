@@ -67,16 +67,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 666
+    energyKcal: 161
+    energyKj: 675
     protein_g: 6.5
     fat_g: 3.2
     satFat_g: 0.4
-    carbs_g: 26.4
+    carbs_g: 26
     fiber_g: 1.7
     sugar_g: 21.9
     sodium_mg: 57
-    availableCarb_g: 24.7
+    availableCarb_g: 24.4
   glycemic:
     gi: 50
     gl: 12
@@ -97,19 +97,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.4
-    nr: 52.6
-    lim: 28.2
+    nrf: 24.1
+    nr: 51.9
+    lim: 27.8
     penalties:
-      satFat: 1.2
-      freeSugar: 25.5
+      satFat: 1.1
+      freeSugar: 25.1
       sodium: 1.5
     coverage: 1
     energySources:
+      - name: "plant-based sour cream"
+        pct: 44
       - name: "honey"
         pct: 44
-      - name: "plant-based sour cream"
-        pct: 43
       - name: "orange juice"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -120,8 +120,8 @@ nutrition:
     manganese: 17
     folate: 10
   processing:
-    minimallyProcessedPct: 57.2
-    ultraProcessedPct: 42.8
+    minimallyProcessedPct: 56.4
+    ultraProcessedPct: 43.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

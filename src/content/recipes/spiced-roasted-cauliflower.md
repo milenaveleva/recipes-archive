@@ -54,8 +54,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 197
-    energyKj: 825
+    energyKcal: 200
+    energyKj: 835
     protein_g: 6.4
     fat_g: 14.4
     satFat_g: 1.5
@@ -84,9 +84,9 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 128.9
-    nr: 133.3
-    lim: 4.4
+    nrf: 127.4
+    nr: 131.7
+    lim: 4.3
     penalties:
       satFat: 3.9
       freeSugar: 0
@@ -94,9 +94,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 62
+        pct: 61
       - name: "cauliflower"
-        pct: 36
+        pct: 37
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

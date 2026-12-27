@@ -56,14 +56,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 33
-    energyKj: 137
+    energyKj: 140
     protein_g: 0.1
     fat_g: 0.2
     satFat_g: 0
     carbs_g: 9.1
     fiber_g: 3
     sugar_g: 3.9
-    sodium_mg: 5
+    sodium_mg: 6
     availableCarb_g: 6.1
   glycemic:
     gi: 51
@@ -71,7 +71,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 33
+    measuredGiPct: 32
   nutriScore:
     grade: A
     points: -1
@@ -85,21 +85,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.4
-    nr: 69.9
+    nrf: 44.6
+    nr: 69.1
     lim: 24.5
     penalties:
       satFat: 0.2
-      freeSugar: 23.6
+      freeSugar: 23.5
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "cranberry juice"
-        pct: 54
+        pct: 55
       - name: "honey"
-        pct: 24
+        pct: 23
       - name: "whole psyllium husks"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

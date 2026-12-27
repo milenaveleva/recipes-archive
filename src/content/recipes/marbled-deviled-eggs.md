@@ -66,14 +66,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 39
-    energyKj: 163
+    energyKj: 164
     protein_g: 3.5
     fat_g: 2.6
     satFat_g: 0.9
     carbs_g: 0.4
     fiber_g: 0
     sugar_g: 0.3
-    sodium_mg: 46
+    sodium_mg: 47
     availableCarb_g: 0.4
   glycemic:
     gi: 12
@@ -114,7 +114,7 @@ nutrition:
     selenium: 15
     choline: 11
   processing:
-    minimallyProcessedPct: 98.3
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

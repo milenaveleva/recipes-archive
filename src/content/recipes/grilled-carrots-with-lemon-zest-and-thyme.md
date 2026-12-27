@@ -95,16 +95,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 992
+    energyKcal: 236
+    energyKj: 989
     protein_g: 6.2
     fat_g: 16.1
     satFat_g: 5.1
-    carbs_g: 19.7
+    carbs_g: 19.1
     fiber_g: 5.9
     sugar_g: 9.6
     sodium_mg: 599
-    availableCarb_g: 13.8
+    availableCarb_g: 13.2
   glycemic:
     gi: 32
     gl: 4
@@ -126,9 +126,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 101
-    nr: 122.8
-    lim: 21.8
+    nrf: 101.2
+    nr: 123.1
+    lim: 21.9
     penalties:
       satFat: 10.8
       freeSugar: 0
@@ -138,7 +138,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 38
       - name: "carrots"
-        pct: 33
+        pct: 32
       - name: "feta"
         pct: 29
     version: NRF9.3 (vitamin E, free sugars)

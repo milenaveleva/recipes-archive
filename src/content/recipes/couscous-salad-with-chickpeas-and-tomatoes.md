@@ -117,16 +117,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 806
-    energyKj: 3372
+    energyKcal: 810
+    energyKj: 3389
     protein_g: 17
     fat_g: 48.2
     satFat_g: 6.8
-    carbs_g: 80.2
+    carbs_g: 79.9
     fiber_g: 8.6
     sugar_g: 7.4
     sodium_mg: 18
-    availableCarb_g: 71.6
+    availableCarb_g: 71.3
   glycemic:
     gi: 60
     gl: 41
@@ -148,9 +148,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.4
-    nr: 28.7
-    lim: 4.4
+    nrf: 24.2
+    nr: 28.6
+    lim: 4.3
     penalties:
       satFat: 4.2
       freeSugar: 0
@@ -158,7 +158,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 44
       - name: "couscous"
         pct: 36
       - name: "chickpeas"

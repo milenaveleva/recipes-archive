@@ -115,15 +115,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 70
-    energyKj: 292
+    energyKcal: 73
+    energyKj: 307
     protein_g: 1.4
-    fat_g: 3.9
+    fat_g: 4.1
     satFat_g: 0.6
     carbs_g: 8.3
     fiber_g: 1.8
     sugar_g: 5.4
-    sodium_mg: 54
+    sodium_mg: 57
     availableCarb_g: 6.4
   glycemic:
     gi: 45
@@ -134,7 +134,7 @@ nutrition:
     measuredGiPct: 77
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -146,9 +146,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 94.6
-    nr: 102.3
-    lim: 7.7
+    nrf: 89.7
+    nr: 97.5
+    lim: 7.8
     penalties:
       satFat: 4.4
       freeSugar: 0
@@ -156,11 +156,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "salad dressing"
-        pct: 51
+        pct: 52
       - name: "navel oranges"
-        pct: 24
+        pct: 23
       - name: "red cabbage"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -168,8 +168,8 @@ nutrition:
     vitK: 21
     vitA: 10
   processing:
-    minimallyProcessedPct: 46.9
-    ultraProcessedPct: 53.1
+    minimallyProcessedPct: 45.5
+    ultraProcessedPct: 54.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -183,18 +183,18 @@ nutrition:
     load: 0.723
     estimatedShare: 0.071
     ratios:
-      oligos: 0.352
+      oligos: 0.355
       fructose: 0.595
       polyols: 0.395
       lactose: 0.157
     perServing:
-      fructan_g: 0.056
+      fructan_g: 0.057
       gos_g: 0.017
       excessFructose_g: 0.089
       lactose_g: 0.157
       sorbitol_g: 0.026
       mannitol_g: 0.079
-      total_g: 0.424
+      total_g: 0.425
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

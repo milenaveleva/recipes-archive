@@ -56,7 +56,7 @@ nutrition:
     protein_g: 0.4
     fat_g: 0
     satFat_g: 0
-    carbs_g: 0.4
+    carbs_g: 0.3
     fiber_g: 0
     sugar_g: 0.3
     sodium_mg: 1
@@ -81,12 +81,12 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13
-    nr: 36.4
-    lim: 23.4
+    nrf: 13.1
+    nr: 36.6
+    lim: 23.5
     penalties:
       satFat: 0.1
-      freeSugar: 21.2
+      freeSugar: 21.3
       sodium: 2
     coverage: 1
     energySources:

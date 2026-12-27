@@ -69,22 +69,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 66
-    energyKj: 276
+    energyKj: 274
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 16.7
+    carbs_g: 16.2
     fiber_g: 1.2
     sugar_g: 13.9
     sodium_mg: 3
-    availableCarb_g: 15.4
+    availableCarb_g: 15
   glycemic:
-    gi: 62
+    gi: 63
     gl: 9
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 84
   nutriScore:
     grade: C
     points: 6
@@ -98,19 +98,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.1
-    nr: 33
-    lim: 38.1
+    nrf: -5.2
+    nr: 33.2
+    lim: 38.3
     penalties:
       satFat: 0.1
-      freeSugar: 37.8
+      freeSugar: 38.1
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 75
+        pct: 76
       - name: "fresh cranberries"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

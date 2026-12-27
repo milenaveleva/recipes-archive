@@ -119,11 +119,11 @@ nutrition:
     protein_g: 4.8
     fat_g: 14.4
     satFat_g: 6
-    carbs_g: 9.2
+    carbs_g: 9.1
     fiber_g: 1.4
     sugar_g: 5.3
     sodium_mg: 91
-    availableCarb_g: 7.9
+    availableCarb_g: 7.7
   glycemic:
     gi: 49
     gl: 4
@@ -163,7 +163,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 26.5
-    ultraProcessedPct: 46.6
+    ultraProcessedPct: 46.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -177,7 +177,7 @@ nutrition:
     load: 1.282
     estimatedShare: 0.374
     ratios:
-      oligos: 0.19
+      oligos: 0.191
       fructose: 0.937
       polyols: 0
       lactose: 1.282
@@ -188,7 +188,7 @@ nutrition:
       lactose_g: 1.282
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.478
+      total_g: 1.479
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

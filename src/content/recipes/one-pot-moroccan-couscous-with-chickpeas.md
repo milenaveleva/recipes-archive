@@ -201,8 +201,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 623
-    energyKj: 2606
+    energyKcal: 626
+    energyKj: 2618
     protein_g: 19
     fat_g: 21.9
     satFat_g: 3.8
@@ -232,8 +232,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.5
-    nr: 54.8
+    nrf: 49.3
+    nr: 54.6
     lim: 5.3
     penalties:
       satFat: 3.1
@@ -269,8 +269,8 @@ nutrition:
     zinc: 21
     selenium: 10
   processing:
-    minimallyProcessedPct: 97.9
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 97.8
+    ultraProcessedPct: 1.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

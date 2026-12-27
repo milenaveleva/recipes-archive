@@ -97,11 +97,11 @@ nutrition:
     protein_g: 17.5
     fat_g: 5
     satFat_g: 0.8
-    carbs_g: 47.5
+    carbs_g: 47.4
     fiber_g: 8.7
     sugar_g: 2.6
     sodium_mg: 15
-    availableCarb_g: 38.8
+    availableCarb_g: 38.7
   glycemic:
     gi: 17
     gl: 6
@@ -133,7 +133,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 83
+        pct: 84
       - name: "olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)

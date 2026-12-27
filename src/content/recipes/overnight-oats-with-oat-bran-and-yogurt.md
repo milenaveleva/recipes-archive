@@ -122,7 +122,7 @@ nutrition:
     zinc: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 79.8
+    minimallyProcessedPct: 79.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

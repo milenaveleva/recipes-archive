@@ -129,8 +129,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 421
-    energyKj: 1760
+    energyKcal: 422
+    energyKj: 1766
     protein_g: 20.3
     fat_g: 29.9
     satFat_g: 10.6
@@ -160,9 +160,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.7
-    nr: 46
-    lim: 18.3
+    nrf: 27.6
+    nr: 45.8
+    lim: 18.2
     penalties:
       satFat: 12.6
       freeSugar: 0.2
@@ -199,8 +199,8 @@ nutrition:
     thiamin: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 42.9
-    ultraProcessedPct: 37.9
+    minimallyProcessedPct: 43.1
+    ultraProcessedPct: 37.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

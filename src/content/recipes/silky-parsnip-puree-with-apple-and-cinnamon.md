@@ -77,16 +77,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 393
-    energyKj: 1644
+    energyKcal: 395
+    energyKj: 1651
     protein_g: 2.3
     fat_g: 30.6
     satFat_g: 4.2
-    carbs_g: 30.4
+    carbs_g: 30.3
     fiber_g: 6.2
     sugar_g: 17.6
     sodium_mg: 22
-    availableCarb_g: 24
+    availableCarb_g: 23.8
   glycemic:
     gi: 52
     gl: 12
@@ -107,9 +107,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.5
-    nr: 29.3
-    lim: 8.8
+    nrf: 20.4
+    nr: 29.2
+    lim: 8.7
     penalties:
       satFat: 5.4
       freeSugar: 3.1
@@ -117,7 +117,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 69
+        pct: 68
       - name: "parsnips"
         pct: 17
       - name: "honey"

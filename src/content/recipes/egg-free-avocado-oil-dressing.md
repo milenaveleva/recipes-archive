@@ -57,11 +57,11 @@ nutrition:
     protein_g: 0.1
     fat_g: 13.8
     satFat_g: 1.6
-    carbs_g: 0.3
+    carbs_g: 0.2
     fiber_g: 0.1
     sugar_g: 0.1
-    sodium_mg: 26
-    availableCarb_g: 0.2
+    sodium_mg: 27
+    availableCarb_g: 0.1
   nutriScore:
     grade: D
     points: 15
@@ -77,7 +77,7 @@ nutrition:
     band: moderate
     nrf: 27.8
     nr: 35.1
-    lim: 7.3
+    lim: 7.4
     penalties:
       satFat: 6.3
       freeSugar: 0.1

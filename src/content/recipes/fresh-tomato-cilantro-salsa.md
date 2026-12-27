@@ -79,8 +79,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 25
-    energyKj: 104
+    energyKcal: 26
+    energyKj: 108
     protein_g: 1.1
     fat_g: 0.3
     satFat_g: 0
@@ -103,24 +103,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 10
     band: excellent
-    nrf: 182.6
-    nr: 185.4
-    lim: 2.8
+    nrf: 177.1
+    nr: 179.8
+    lim: 2.7
     penalties:
-      satFat: 0.7
+      satFat: 0.6
       freeSugar: 1
-      sodium: 1.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "tomato"
-        pct: 67
+        pct: 68
       - name: "red onion"
         pct: 13
       - name: "lime juice"

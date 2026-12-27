@@ -161,7 +161,7 @@ nutrition:
     carbs_g: 26.9
     fiber_g: 7.6
     sugar_g: 3.6
-    sodium_mg: 153
+    sodium_mg: 155
     availableCarb_g: 19.3
   glycemic:
     gi: 38
@@ -186,11 +186,11 @@ nutrition:
     band: high
     nrf: 75.5
     nr: 81.1
-    lim: 5.6
+    lim: 5.7
     penalties:
       satFat: 2.3
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "cannellini beans"

@@ -73,9 +73,9 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 114
-    energyKj: 479
-    protein_g: 2.7
+    energyKcal: 116
+    energyKj: 485
+    protein_g: 2.8
     fat_g: 2.3
     satFat_g: 0.3
     carbs_g: 21.9
@@ -103,32 +103,32 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 72.9
-    nr: 81.3
-    lim: 8.5
+    nrf: 73.5
+    nr: 81.9
+    lim: 8.4
     penalties:
       satFat: 1.4
       freeSugar: 4.5
-      sodium: 2.6
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 71
+        pct: 70
       - name: "strawberries"
-        pct: 13
+        pct: 14
       - name: "honey"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 74
+    vitK: 79
     vitC: 43
     manganese: 19
     copper: 13
     folate: 12
     vitE: 11
   processing:
-    minimallyProcessedPct: 28.5
+    minimallyProcessedPct: 29.5
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -140,7 +140,7 @@ nutrition:
     load: 1.393
     estimatedShare: 0
     ratios:
-      oligos: 0.503
+      oligos: 0.509
       fructose: 1.393
       polyols: 0
       lactose: 0
@@ -151,7 +151,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.351
+      total_g: 0.353
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

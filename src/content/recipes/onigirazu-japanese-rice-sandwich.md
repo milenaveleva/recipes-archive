@@ -108,16 +108,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 494
-    energyKj: 2069
+    energyKcal: 498
+    energyKj: 2083
     protein_g: 16.8
     fat_g: 12.6
     satFat_g: 2.9
-    carbs_g: 81.6
+    carbs_g: 81.1
     fiber_g: 6.3
     sugar_g: 11.5
     sodium_mg: 238
-    availableCarb_g: 75.2
+    availableCarb_g: 74.8
   glycemic:
     gi: 64
     gl: 47
@@ -138,17 +138,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45
-    nr: 52.4
-    lim: 7.4
+    nrf: 44.7
+    nr: 52
+    lim: 7.3
     penalties:
       satFat: 2.9
-      freeSugar: 2.4
+      freeSugar: 2.3
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 56
+        pct: 55
       - name: "egg"
         pct: 14
       - name: "sunflower oil"

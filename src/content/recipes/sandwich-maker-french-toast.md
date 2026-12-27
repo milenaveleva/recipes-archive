@@ -54,16 +54,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 620
+    energyKcal: 147
+    energyKj: 616
     protein_g: 8.1
     fat_g: 4.2
     satFat_g: 1.1
-    carbs_g: 20.7
+    carbs_g: 20.5
     fiber_g: 2.3
     sugar_g: 3.3
     sodium_mg: 199
-    availableCarb_g: 18.4
+    availableCarb_g: 18.2
   glycemic:
     gi: 74
     gl: 13
@@ -86,35 +86,35 @@ nutrition:
     band: moderate
     nrf: 30.8
     nr: 42
-    lim: 11.2
+    lim: 11.3
     penalties:
       satFat: 3.8
       freeSugar: 1.6
-      sodium: 5.8
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
         pct: 52
       - name: "egg"
-        pct: 23
+        pct: 24
       - name: "oat milk"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 40
+    manganese: 39
     selenium: 31
     niacin: 19
     thiamin: 14
     copper: 14
     riboflavin: 13
     choline: 13
-    phosphorus: 12
     pantothenicAcid: 11
+    phosphorus: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 32.8
-    ultraProcessedPct: 51.9
+    minimallyProcessedPct: 32.4
+    ultraProcessedPct: 52.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -127,18 +127,18 @@ nutrition:
     load: 2.432
     estimatedShare: 0
     ratios:
-      oligos: 0.783
+      oligos: 0.771
       fructose: 2.432
       polyols: 0
       lactose: 0.003
     perServing:
-      fructan_g: 0.144
-      gos_g: 0.091
+      fructan_g: 0.142
+      gos_g: 0.09
       excessFructose_g: 0.365
       lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.603
+      total_g: 0.599
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

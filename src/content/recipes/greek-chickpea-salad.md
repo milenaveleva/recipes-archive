@@ -124,23 +124,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1257
+    energyKcal: 301
+    energyKj: 1259
     protein_g: 10.9
     fat_g: 19.2
     satFat_g: 5.5
-    carbs_g: 23.6
+    carbs_g: 23.1
     fiber_g: 5.3
     sugar_g: 6.9
-    sodium_mg: 627
-    availableCarb_g: 18.3
+    sodium_mg: 625
+    availableCarb_g: 17.8
   glycemic:
     gi: 37
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -2
@@ -156,12 +156,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 25.1
-    nr: 43.5
-    lim: 18.4
+    nr: 43.4
+    lim: 18.3
     penalties:
       satFat: 9.2
       freeSugar: 0.1
-      sodium: 9.1
+      sodium: 9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -169,7 +169,7 @@ nutrition:
       - name: "chickpeas"
         pct: 29
       - name: "feta"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -188,7 +188,6 @@ nutrition:
     zinc: 15
     thiamin: 14
     calcium: 12
-    magnesium: 10
     potassium: 10
   processing:
     minimallyProcessedPct: 71.4

@@ -91,15 +91,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 86
-    energyKj: 360
+    energyKj: 359
     protein_g: 3
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 19.4
+    carbs_g: 19
     fiber_g: 3.9
     sugar_g: 0.7
     sodium_mg: 34
-    availableCarb_g: 15.5
+    availableCarb_g: 15.1
   glycemic:
     gi: 39
     gl: 5
@@ -121,8 +121,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.3
-    nr: 70.6
+    nrf: 68.6
+    nr: 70.9
     lim: 2.4
     penalties:
       satFat: 0.7
@@ -134,6 +134,8 @@ nutrition:
         pct: 76
       - name: "garlic powder"
         pct: 6
+      - name: "sheet nori, torn"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

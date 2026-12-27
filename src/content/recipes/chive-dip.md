@@ -60,7 +60,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 59
-    energyKj: 245
+    energyKj: 248
     protein_g: 6.2
     fat_g: 2.5
     satFat_g: 0.8
@@ -90,19 +90,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
-    nr: 58.6
-    lim: 16.4
+    nrf: 41.7
+    nr: 57.9
+    lim: 16.2
     penalties:
       satFat: 6.4
       freeSugar: 0
-      sodium: 10
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "curd cheese"
-        pct: 62
+        pct: 61
       - name: "plant-based sour cream"
-        pct: 34
+        pct: 35
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -137,16 +137,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 509
-    energyKj: 2128
+    energyKcal: 510
+    energyKj: 2133
     protein_g: 13
-    fat_g: 29.5
+    fat_g: 29.6
     satFat_g: 3.6
-    carbs_g: 51.3
+    carbs_g: 50.9
     fiber_g: 6.9
-    sugar_g: 5.3
+    sugar_g: 5.4
     sodium_mg: 877
-    availableCarb_g: 44.3
+    availableCarb_g: 44
   glycemic:
     gi: 65
     gl: 22
@@ -168,7 +168,7 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23
+    nrf: 23.1
     nr: 34.3
     lim: 11.2
     penalties:
@@ -177,17 +177,17 @@ nutrition:
       sodium: 7.5
     coverage: 1
     energySources:
-      - name: "extra virgin olive oil"
-        pct: 28
       - name: "whole-wheat baguette"
         pct: 28
+      - name: "extra virgin olive oil"
+        pct: 27
       - name: "plant-based cooking cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 57
-    copper: 50
+    copper: 51
     manganese: 49
     selenium: 47
     vitB6: 43
@@ -203,8 +203,8 @@ nutrition:
     potassium: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 54.4
-    ultraProcessedPct: 17.3
+    minimallyProcessedPct: 54.2
+    ultraProcessedPct: 17.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,21 +215,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 53.835
+    load: 53.848
     estimatedShare: 0.037
     ratios:
-      oligos: 53.835
+      oligos: 53.848
       fructose: 1.164
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 10.368
-      gos_g: 0.61
+      gos_g: 0.614
       excessFructose_g: 0.175
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 11.152
+      total_g: 11.156
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

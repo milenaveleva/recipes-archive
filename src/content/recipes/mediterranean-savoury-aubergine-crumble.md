@@ -108,8 +108,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 483
-    energyKj: 2023
+    energyKcal: 486
+    energyKj: 2034
     protein_g: 11.9
     fat_g: 34.4
     satFat_g: 5.9
@@ -117,7 +117,7 @@ nutrition:
     fiber_g: 9.4
     sugar_g: 9.9
     sodium_mg: 155
-    availableCarb_g: 26.9
+    availableCarb_g: 26.8
   glycemic:
     gi: 57
     gl: 15
@@ -139,8 +139,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.9
-    nr: 42.4
+    nrf: 34.7
+    nr: 42.2
     lim: 7.5
     penalties:
       satFat: 6.1
@@ -149,7 +149,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 47
+        pct: 46
       - name: "whole-wheat flour"
         pct: 18
       - name: "pine nuts"
@@ -176,7 +176,7 @@ nutrition:
     riboflavin: 12
     folate: 12
   processing:
-    minimallyProcessedPct: 90.3
+    minimallyProcessedPct: 90.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -72,23 +72,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 85
-    energyKj: 356
+    energyKcal: 87
+    energyKj: 365
     protein_g: 3.4
     fat_g: 5.4
     satFat_g: 2.2
-    carbs_g: 5.8
+    carbs_g: 5.6
     fiber_g: 0.2
     sugar_g: 4.2
     sodium_mg: 41
-    availableCarb_g: 5.6
+    availableCarb_g: 5.4
   glycemic:
     gi: 29
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: 0
@@ -102,21 +102,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25
-    nr: 40.3
-    lim: 15.2
+    nrf: 24.4
+    nr: 39.2
+    lim: 14.9
     penalties:
-      satFat: 13
-      freeSugar: 0.2
+      satFat: 12.6
+      freeSugar: 0.1
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "lactose-free plain yogurt"
         pct: 68
       - name: "garlic-infused olive oil"
-        pct: 24
+        pct: 23
       - name: "cucumber"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

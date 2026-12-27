@@ -82,23 +82,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 209
-    energyKj: 875
+    energyKcal: 212
+    energyKj: 886
     protein_g: 0.4
     fat_g: 19.1
     satFat_g: 2.7
-    carbs_g: 9.5
+    carbs_g: 9.1
     fiber_g: 0.9
-    sugar_g: 6
+    sugar_g: 6.1
     sodium_mg: 22
-    availableCarb_g: 8.6
+    availableCarb_g: 8.2
   glycemic:
     gi: 43
-    gl: 4
+    gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 74
   nutriScore:
     grade: C
     points: 7
@@ -113,17 +113,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.7
-    nr: 31.9
-    lim: 11.2
+    nrf: 20.4
+    nr: 31.5
+    lim: 11.1
     penalties:
-      satFat: 6.4
+      satFat: 6.3
       freeSugar: 4.3
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
-        pct: 72
+        pct: 71
       - name: "toasted sesame oil"
         pct: 10
       - name: "honey"

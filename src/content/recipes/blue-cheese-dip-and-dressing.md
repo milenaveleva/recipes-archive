@@ -67,15 +67,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 123
-    energyKj: 513
+    energyKj: 516
     protein_g: 7.7
     fat_g: 9.4
     satFat_g: 6
-    carbs_g: 1.9
+    carbs_g: 1.6
     fiber_g: 0.1
     sugar_g: 1.2
     sodium_mg: 360
-    availableCarb_g: 1.7
+    availableCarb_g: 1.5
   glycemic:
     gi: 23
     gl: 0
@@ -98,12 +98,12 @@ nutrition:
     score: 3
     band: low
     nrf: 1.5
-    nr: 38.8
-    lim: 37.3
+    nr: 38.6
+    lim: 37.1
     penalties:
-      satFat: 24.3
+      satFat: 24.2
       freeSugar: 0.2
-      sodium: 12.8
+      sodium: 12.7
     coverage: 1
     energySources:
       - name: "blue cheese"
@@ -120,8 +120,8 @@ nutrition:
     riboflavin: 12
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 16.3
-    ultraProcessedPct: 4.7
+    minimallyProcessedPct: 16.6
+    ultraProcessedPct: 4.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

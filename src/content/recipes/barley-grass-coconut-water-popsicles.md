@@ -61,22 +61,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 41
-    energyKj: 172
+    energyKj: 173
     protein_g: 0.8
     fat_g: 0.2
     satFat_g: 0.1
-    carbs_g: 9.9
+    carbs_g: 9.8
     fiber_g: 1.4
     sugar_g: 8.3
     sodium_mg: 87
-    availableCarb_g: 8
+    availableCarb_g: 7.8
   glycemic:
     gi: 45
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 71
   nutriScore:
     grade: C
     points: 3
@@ -90,21 +90,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.9
-    nr: 65.9
-    lim: 50
+    nrf: 15.8
+    nr: 65.5
+    lim: 49.7
     penalties:
       satFat: 1.7
-      freeSugar: 39.1
-      sodium: 9.2
+      freeSugar: 38.8
+      sodium: 9.1
     coverage: 0.98
     energySources:
       - name: "raw honey"
-        pct: 57
+        pct: 56
       - name: "coconut water"
         pct: 32
       - name: "raspberries"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

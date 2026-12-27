@@ -101,11 +101,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 391
-    energyKj: 1636
+    energyKj: 1638
     protein_g: 23.9
     fat_g: 25.8
     satFat_g: 9.8
-    carbs_g: 19.2
+    carbs_g: 19.1
     fiber_g: 5.4
     sugar_g: 7.2
     sodium_mg: 491
@@ -131,8 +131,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 61.9
+    nrf: 43.9
+    nr: 61.8
     lim: 17.9
     penalties:
       satFat: 12.5
@@ -171,8 +171,8 @@ nutrition:
     thiamin: 13
     potassium: 10
   processing:
-    minimallyProcessedPct: 62.5
-    ultraProcessedPct: 37.5
+    minimallyProcessedPct: 62.4
+    ultraProcessedPct: 37.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

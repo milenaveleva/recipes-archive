@@ -57,18 +57,18 @@ nutrition:
     protein_g: 4.3
     fat_g: 1.3
     satFat_g: 0.3
-    carbs_g: 52.9
+    carbs_g: 51.3
     fiber_g: 1.8
     sugar_g: 40.6
     sodium_mg: 140
-    availableCarb_g: 47.7
+    availableCarb_g: 46.1
   glycemic:
-    gi: 43
+    gi: 44
     gl: 21
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 71
   nutriScore:
     grade: B
     points: -1
@@ -83,7 +83,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 16.8
-    nr: 55.2
+    nr: 55.3
     lim: 38.4
     penalties:
       satFat: 0.7
@@ -92,9 +92,9 @@ nutrition:
     coverage: 0
     energySources:
       - name: "apples"
-        pct: 50
+        pct: 51
       - name: "cucumbers"
-        pct: 28
+        pct: 27
       - name: "wild blueberries"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)

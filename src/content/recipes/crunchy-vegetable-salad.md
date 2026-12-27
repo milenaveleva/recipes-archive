@@ -62,15 +62,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 33
-    energyKj: 140
+    energyKj: 139
     protein_g: 1.1
     fat_g: 0.2
     satFat_g: 0.1
-    carbs_g: 7.8
+    carbs_g: 7.6
     fiber_g: 1.8
     sugar_g: 4.2
     sodium_mg: 25
-    availableCarb_g: 5.7
+    availableCarb_g: 5.5
   glycemic:
     gi: 34
     gl: 2
@@ -92,8 +92,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 282.1
-    nr: 286.2
+    nrf: 282.6
+    nr: 286.7
     lim: 4.1
     penalties:
       satFat: 0.8
@@ -106,7 +106,7 @@ nutrition:
       - name: "red bell pepper"
         pct: 31
       - name: "Persian cucumbers"
-        pct: 26
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

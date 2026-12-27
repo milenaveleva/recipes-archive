@@ -111,23 +111,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 459
-    energyKj: 1920
+    energyKcal: 458
+    energyKj: 1917
     protein_g: 25.9
     fat_g: 30.6
     satFat_g: 9
-    carbs_g: 22.6
+    carbs_g: 21.7
     fiber_g: 5.1
     sugar_g: 11.8
     sodium_mg: 941
-    availableCarb_g: 17.4
+    availableCarb_g: 16.6
   glycemic:
     gi: 31
-    gl: 5
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: B
     points: 2
@@ -142,8 +142,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
-    nr: 60.9
+    nrf: 42.3
+    nr: 61
     lim: 18.7
     penalties:
       satFat: 9.8
@@ -154,7 +154,7 @@ nutrition:
       - name: "eggs"
         pct: 30
       - name: "sunflower oil"
-        pct: 26
+        pct: 27
       - name: "parmesan"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -183,7 +183,7 @@ nutrition:
     magnesium: 18
     vitD: 10
   processing:
-    minimallyProcessedPct: 63
+    minimallyProcessedPct: 63.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -150,15 +150,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 89
-    energyKj: 374
+    energyKj: 372
     protein_g: 3.5
     fat_g: 3.3
     satFat_g: 0.4
-    carbs_g: 12.6
+    carbs_g: 12.4
     fiber_g: 2.5
-    sugar_g: 1.8
+    sugar_g: 1.7
     sodium_mg: 8
-    availableCarb_g: 10.1
+    availableCarb_g: 9.9
   glycemic:
     gi: 55
     gl: 5
@@ -180,8 +180,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.8
-    nr: 65.3
+    nrf: 62.9
+    nr: 65.4
     lim: 2.5
     penalties:
       satFat: 2.1
@@ -198,7 +198,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 25
+    manganese: 24
     copper: 23
     vitK: 16
     magnesium: 11
@@ -216,18 +216,18 @@ nutrition:
     load: 1.489
     estimatedShare: 0.01
     ratios:
-      oligos: 1.086
+      oligos: 1.08
       fructose: 1.463
       polyols: 0.029
       lactose: 0
     perServing:
-      fructan_g: 0.201
-      gos_g: 0.064
+      fructan_g: 0.2
+      gos_g: 0.063
       excessFructose_g: 0.22
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0.006
-      total_g: 0.496
+      total_g: 0.494
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

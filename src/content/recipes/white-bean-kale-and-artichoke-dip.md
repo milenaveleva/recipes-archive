@@ -115,16 +115,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 393
-    energyKj: 1644
+    energyKcal: 392
+    energyKj: 1642
     protein_g: 17.9
-    fat_g: 20.1
+    fat_g: 20
     satFat_g: 2.9
-    carbs_g: 41.4
+    carbs_g: 40.6
     fiber_g: 12.4
     sugar_g: 4.4
     sodium_mg: 95
-    availableCarb_g: 29
+    availableCarb_g: 28.2
   glycemic:
     gi: 27
     gl: 6
@@ -147,7 +147,7 @@ nutrition:
     score: 7
     band: moderate
     nrf: 68
-    nr: 73
+    nr: 73.1
     lim: 5
     penalties:
       satFat: 3.7
@@ -156,7 +156,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "cashews"
-        pct: 41
+        pct: 42
       - name: "white beans"
         pct: 24
       - name: "marinated artichoke hearts"
@@ -169,7 +169,7 @@ nutrition:
     manganese: 77
     vitC: 61
     thiamin: 51
-    magnesium: 44
+    magnesium: 43
     folate: 31
     niacin: 30
     iron: 29

@@ -35,19 +35,19 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 136
-    energyKj: 571
+    energyKcal: 135
+    energyKj: 563
     protein_g: 2.1
     fat_g: 0.7
     satFat_g: 0.1
-    carbs_g: 31.3
+    carbs_g: 29.6
     fiber_g: 0.6
     sugar_g: 27.5
     sodium_mg: 2
-    availableCarb_g: 29.1
+    availableCarb_g: 27.3
   glycemic:
     gi: 44
-    gl: 13
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -65,19 +65,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.1
-    nr: 105.8
-    lim: 40.7
+    nrf: 66
+    nr: 107.2
+    lim: 41.2
     penalties:
       satFat: 0.2
-      freeSugar: 40.4
+      freeSugar: 40.9
       sodium: 0.1
-    coverage: 0.58
+    coverage: 0.57
     energySources:
       - name: "oranges"
-        pct: 58
+        pct: 57
       - name: "ripe plums"
-        pct: 42
+        pct: 43
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

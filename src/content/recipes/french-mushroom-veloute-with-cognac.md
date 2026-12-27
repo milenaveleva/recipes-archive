@@ -139,16 +139,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 400
-    energyKj: 1672
+    energyKcal: 401
+    energyKj: 1678
     protein_g: 10.8
-    fat_g: 21.7
+    fat_g: 21.8
     satFat_g: 2.8
-    carbs_g: 42.4
+    carbs_g: 42.2
     fiber_g: 4
     sugar_g: 5.4
-    sodium_mg: 878
-    availableCarb_g: 38.4
+    sodium_mg: 879
+    availableCarb_g: 38.2
   glycemic:
     gi: 64
     gl: 23
@@ -176,7 +176,7 @@ nutrition:
     penalties:
       satFat: 3.5
       freeSugar: 0.3
-      sodium: 9.6
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -194,7 +194,7 @@ nutrition:
     niacin: 55
     thiamin: 41
     pantothenicAcid: 39
-    vitE: 34
+    vitE: 35
     folate: 29
     phosphorus: 24
     zinc: 22
@@ -204,8 +204,8 @@ nutrition:
     magnesium: 14
     vitK: 11
   processing:
-    minimallyProcessedPct: 41.9
-    ultraProcessedPct: 22
+    minimallyProcessedPct: 41.8
+    ultraProcessedPct: 22.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -217,21 +217,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.988
+    load: 12.002
     estimatedShare: 0.128
     ratios:
-      oligos: 11.988
+      oligos: 12.002
       fructose: 0.348
       polyols: 11.207
       lactose: 0
     perServing:
-      fructan_g: 2.149
-      gos_g: 0.435
+      fructan_g: 2.15
+      gos_g: 0.438
       excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0.115
       mannitol_g: 2.242
-      total_g: 4.992
+      total_g: 4.997
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

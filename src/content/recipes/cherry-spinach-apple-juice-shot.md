@@ -44,22 +44,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 67
-    energyKj: 279
+    energyKj: 280
     protein_g: 1.8
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 14.8
+    carbs_g: 14.5
     fiber_g: 0.4
     sugar_g: 12.8
     sodium_mg: 32
-    availableCarb_g: 13
+    availableCarb_g: 12.8
   glycemic:
-    gi: 52
+    gi: 54
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 100
   nutriScore:
     grade: C
     points: 3
@@ -73,12 +73,12 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 70.9
-    nr: 111.8
-    lim: 40.9
+    nrf: 70.5
+    nr: 111.2
+    lim: 40.7
     penalties:
       satFat: 0.5
-      freeSugar: 38.4
+      freeSugar: 38.2
       sodium: 2.1
     coverage: 0
     energySources:
@@ -87,7 +87,7 @@ nutrition:
       - name: "apple"
         pct: 43
       - name: "spinach"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

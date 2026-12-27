@@ -79,23 +79,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 223
-    energyKj: 935
+    energyKcal: 224
+    energyKj: 938
     protein_g: 8.8
     fat_g: 10.4
     satFat_g: 5.4
-    carbs_g: 26.5
+    carbs_g: 25.3
     fiber_g: 5.8
     sugar_g: 16.7
     sodium_mg: 97
-    availableCarb_g: 20.7
+    availableCarb_g: 19.5
   glycemic:
-    gi: 68
+    gi: 71
     gl: 13
-    giBand: medium
+    giBand: high
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 100
   nutriScore:
     grade: C
     points: 3
@@ -109,8 +109,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.3
-    nr: 97.1
+    nrf: 80
+    nr: 96.7
     lim: 16.8
     penalties:
       satFat: 12
@@ -119,9 +119,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "pineapple"
-        pct: 31
+        pct: 30
       - name: "lactose-free plain yoghurt"
-        pct: 20
+        pct: 21
       - name: "desiccated coconut"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -147,7 +147,7 @@ nutrition:
     vitB12: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 85.8
+    minimallyProcessedPct: 85.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

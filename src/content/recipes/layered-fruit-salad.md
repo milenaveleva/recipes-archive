@@ -69,19 +69,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1811
+    energyKcal: 430
+    energyKj: 1801
     protein_g: 6.5
     fat_g: 2.8
     satFat_g: 0.4
-    carbs_g: 104.4
+    carbs_g: 98.1
     fiber_g: 18
     sugar_g: 76.1
     sodium_mg: 23
-    availableCarb_g: 86.4
+    availableCarb_g: 80.2
   glycemic:
     gi: 49
-    gl: 42
+    gl: 39
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -99,8 +99,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 150.4
-    nr: 151.2
+    nrf: 150.7
+    nr: 151.5
     lim: 0.7
     penalties:
       satFat: 0.4
@@ -108,9 +108,9 @@ nutrition:
       sodium: 0.2
     coverage: 1
     energySources:
-      - name: "kiwi"
-        pct: 25
       - name: "mango"
+        pct: 24
+      - name: "kiwi"
         pct: 24
       - name: "blueberries"
         pct: 20

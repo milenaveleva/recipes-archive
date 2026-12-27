@@ -170,15 +170,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 714
-    energyKj: 2985
+    energyKj: 2989
     protein_g: 25.5
     fat_g: 19.8
     satFat_g: 9.4
-    carbs_g: 115
+    carbs_g: 114.8
     fiber_g: 13.5
     sugar_g: 10
     sodium_mg: 420
-    availableCarb_g: 101.6
+    availableCarb_g: 101.3
   glycemic:
     gi: 53
     gl: 52
@@ -200,7 +200,7 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.8
+    nrf: 25.7
     nr: 35
     lim: 9.3
     penalties:
@@ -210,7 +210,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 40
+        pct: 39
       - name: "red lentils"
         pct: 30
       - name: "reduced-fat coconut milk"

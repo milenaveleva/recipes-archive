@@ -92,23 +92,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 320
-    energyKj: 1340
+    energyKcal: 321
+    energyKj: 1341
     protein_g: 5.3
     fat_g: 24.5
     satFat_g: 2.9
-    carbs_g: 22.8
+    carbs_g: 21.8
     fiber_g: 6.4
     sugar_g: 11.1
-    sodium_mg: 50
-    availableCarb_g: 16.4
+    sodium_mg: 51
+    availableCarb_g: 15.4
   glycemic:
     gi: 47
-    gl: 8
+    gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: A
     points: 0
@@ -123,7 +123,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 39.5
-    nr: 44.7
+    nr: 44.6
     lim: 5.2
     penalties:
       satFat: 4.5
@@ -136,7 +136,7 @@ nutrition:
       - name: "pecans"
         pct: 31
       - name: "blueberries"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -154,7 +154,7 @@ nutrition:
     zinc: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 99.4
+    minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

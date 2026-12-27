@@ -152,17 +152,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 253
-    energyKj: 1058
+    energyKj: 1057
     protein_g: 18.8
     fat_g: 2.7
     satFat_g: 0.5
-    carbs_g: 44.2
+    carbs_g: 43.9
     fiber_g: 11.5
     sugar_g: 6.8
     sodium_mg: 454
-    availableCarb_g: 32.5
+    availableCarb_g: 32.3
   glycemic:
-    gi: 40
+    gi: 41
     gl: 12
     giBand: low
     glBand: medium
@@ -183,7 +183,7 @@ nutrition:
     score: 8
     band: high
     nrf: 79.6
-    nr: 88.4
+    nr: 88.5
     lim: 8.9
     penalties:
       satFat: 1
@@ -194,7 +194,7 @@ nutrition:
       - name: "split yellow mung beans"
         pct: 77
       - name: "soy milk"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -217,7 +217,7 @@ nutrition:
     selenium: 13
     choline: 12
   processing:
-    minimallyProcessedPct: 86.8
+    minimallyProcessedPct: 86.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -86,16 +86,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 243
-    energyKj: 1016
+    energyKcal: 244
+    energyKj: 1019
     protein_g: 3.6
     fat_g: 10.6
     satFat_g: 1
-    carbs_g: 38.2
+    carbs_g: 37.6
     fiber_g: 7.8
     sugar_g: 22.9
     sodium_mg: 10
-    availableCarb_g: 27.6
+    availableCarb_g: 27
   glycemic:
     gi: 44
     gl: 12
@@ -117,9 +117,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.4
-    nr: 38.1
-    lim: 9.7
+    nrf: 28.3
+    nr: 38
+    lim: 9.6
     penalties:
       satFat: 2
       freeSugar: 7.5
@@ -127,9 +127,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "raw walnuts"
-        pct: 44
+        pct: 43
       - name: "ripe pear"
-        pct: 19
+        pct: 20
       - name: "dried cranberries"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)

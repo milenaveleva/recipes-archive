@@ -169,19 +169,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 500
-    energyKj: 2094
-    protein_g: 16.5
-    fat_g: 29
+    energyKcal: 501
+    energyKj: 2096
+    protein_g: 16.6
+    fat_g: 29.1
     satFat_g: 9.4
-    carbs_g: 46.7
+    carbs_g: 45.6
     fiber_g: 6.2
     sugar_g: 6.1
-    sodium_mg: 176
-    availableCarb_g: 39.6
+    sodium_mg: 177
+    availableCarb_g: 38.5
   glycemic:
-    gi: 73
-    gl: 25
+    gi: 72
+    gl: 24
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -200,7 +200,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.8
+    nrf: 32.9
     nr: 43.8
     lim: 10.9
     penalties:
@@ -214,16 +214,16 @@ nutrition:
       - name: "full-fat quark"
         pct: 23
       - name: "plant-based cooking cream"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    copper: 65
     vitB6: 64
-    copper: 64
     riboflavin: 47
     pantothenicAcid: 45
+    manganese: 45
     niacin: 44
-    manganese: 44
     selenium: 38
     vitC: 37
     vitE: 33
@@ -240,8 +240,8 @@ nutrition:
     iron: 16
     calcium: 10
   processing:
-    minimallyProcessedPct: 83.8
-    ultraProcessedPct: 15.8
+    minimallyProcessedPct: 83.6
+    ultraProcessedPct: 16
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -252,21 +252,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.652
+    load: 32.666
     estimatedShare: 0.043
     ratios:
-      oligos: 32.652
+      oligos: 32.666
       fructose: 0.501
       polyols: 4.122
       lactose: 2.012
     perServing:
       fructan_g: 6.243
-      gos_g: 0.385
+      gos_g: 0.389
       excessFructose_g: 0.075
       lactose_g: 2.012
       sorbitol_g: 0.053
       mannitol_g: 0.824
-      total_g: 9.592
+      total_g: 9.596
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

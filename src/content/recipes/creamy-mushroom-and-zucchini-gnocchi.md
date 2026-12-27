@@ -115,16 +115,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 953
-    energyKj: 3986
+    energyKcal: 956
+    energyKj: 3998
     protein_g: 28.5
-    fat_g: 49.1
+    fat_g: 49.3
     satFat_g: 10.2
-    carbs_g: 103.7
+    carbs_g: 103.8
     fiber_g: 7.9
     sugar_g: 14.8
     sodium_mg: 1634
-    availableCarb_g: 94.3
+    availableCarb_g: 94.4
   glycemic:
     gi: 63
     gl: 60
@@ -152,7 +152,7 @@ nutrition:
     penalties:
       satFat: 5.3
       freeSugar: 0
-      sodium: 7.5
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -164,7 +164,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 64
+    vitE: 65
     copper: 59
     niacin: 54
     riboflavin: 45
@@ -177,7 +177,7 @@ nutrition:
     selenium: 29
     magnesium: 26
     manganese: 25
-    vitB6: 22
+    vitB6: 23
     zinc: 20
     vitA: 16
     folate: 14
@@ -185,8 +185,8 @@ nutrition:
     iron: 13
     vitB12: 10
   processing:
-    minimallyProcessedPct: 27
-    ultraProcessedPct: 16.1
+    minimallyProcessedPct: 26.9
+    ultraProcessedPct: 16.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -196,21 +196,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.912
-    estimatedShare: 0.541
+    load: 12.939
+    estimatedShare: 0.54
     ratios:
-      oligos: 12.912
+      oligos: 12.939
       fructose: 2.624
       polyols: 6.595
       lactose: 0.225
     perServing:
       fructan_g: 2.226
-      gos_g: 0.545
+      gos_g: 0.553
       excessFructose_g: 0.394
       lactose_g: 0.225
       sorbitol_g: 0.084
       mannitol_g: 1.319
-      total_g: 4.793
+      total_g: 4.801
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

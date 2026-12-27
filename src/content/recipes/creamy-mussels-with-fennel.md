@@ -86,16 +86,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1032
-    protein_g: 9.5
-    fat_g: 19.2
+    energyKcal: 248
+    energyKj: 1037
+    protein_g: 9.6
+    fat_g: 19.3
     satFat_g: 2.6
-    carbs_g: 9.9
+    carbs_g: 9.8
     fiber_g: 2.1
-    sugar_g: 3.3
+    sugar_g: 3.4
     sodium_mg: 216
-    availableCarb_g: 7.8
+    availableCarb_g: 7.7
   glycemic:
     gi: 57
     gl: 4
@@ -116,8 +116,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.5
-    nr: 56.5
+    nrf: 47.4
+    nr: 56.4
     lim: 9.1
     penalties:
       satFat: 5.3
@@ -126,7 +126,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
+        pct: 36
       - name: "plant-based cooking cream"
         pct: 31
       - name: "mussels"
@@ -154,8 +154,8 @@ nutrition:
     vitA: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 68.9
-    ultraProcessedPct: 31.1
+    minimallyProcessedPct: 68.5
+    ultraProcessedPct: 31.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -165,21 +165,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.748
+    load: 5.762
     estimatedShare: 0.023
     ratios:
-      oligos: 5.748
+      oligos: 5.762
       fructose: 0
       polyols: 0.146
       lactose: 0
     perServing:
       fructan_g: 0.894
-      gos_g: 0.35
+      gos_g: 0.354
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.029
-      total_g: 1.273
+      total_g: 1.277
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

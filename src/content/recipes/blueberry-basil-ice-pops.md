@@ -52,19 +52,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 78
-    energyKj: 327
+    energyKcal: 77
+    energyKj: 321
     protein_g: 0.8
     fat_g: 0.3
     satFat_g: 0
-    carbs_g: 19.2
+    carbs_g: 17.7
     fiber_g: 2.4
     sugar_g: 14.1
     sodium_mg: 2
-    availableCarb_g: 16.7
+    availableCarb_g: 15.3
   glycemic:
     gi: 53
-    gl: 9
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -82,17 +82,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.9
-    nr: 43.7
-    lim: 10.8
+    nrf: 33.5
+    nr: 44.5
+    lim: 11
     penalties:
       satFat: 0.2
-      freeSugar: 10.5
+      freeSugar: 10.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "blueberries"
-        pct: 76
+        pct: 75
       - name: "maple syrup"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)

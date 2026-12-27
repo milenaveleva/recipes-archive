@@ -138,19 +138,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 738
-    energyKj: 3088
+    energyKcal: 735
+    energyKj: 3077
     protein_g: 17.2
     fat_g: 26.5
     satFat_g: 4.6
-    carbs_g: 117.1
+    carbs_g: 113.6
     fiber_g: 19.1
     sugar_g: 12.4
     sodium_mg: 46
-    availableCarb_g: 98
+    availableCarb_g: 94.5
   glycemic:
     gi: 76
-    gl: 70
+    gl: 68
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -169,17 +169,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.3
-    nr: 58.9
+    nrf: 55.5
+    nr: 59.1
     lim: 3.6
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0.2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 53
+        pct: 52
       - name: "avocado"
         pct: 17
       - name: "raw cashews"

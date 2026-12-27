@@ -79,23 +79,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 222
-    energyKj: 928
-    protein_g: 4.3
-    fat_g: 3.1
-    satFat_g: 0.4
-    carbs_g: 49.5
-    fiber_g: 10.8
+    energyKcal: 214
+    energyKj: 897
+    protein_g: 4
+    fat_g: 3
+    satFat_g: 0.3
+    carbs_g: 47.6
+    fiber_g: 10.6
     sugar_g: 25.7
     sodium_mg: 10
-    availableCarb_g: 38.7
+    availableCarb_g: 37
   glycemic:
     gi: 51
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: high
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: -4
@@ -109,8 +109,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.3
-    nr: 80.3
+    nrf: 80.8
+    nr: 81.8
     lim: 1
     penalties:
       satFat: 0.8
@@ -119,29 +119,27 @@ nutrition:
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 32
+        pct: 33
       - name: "frozen mixed berries"
-        pct: 32
+        pct: 33
       - name: "rolled oats"
-        pct: 13
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 88
+    manganese: 86
     vitC: 71
     copper: 30
     vitB6: 21
     folate: 18
-    magnesium: 17
-    pantothenicAcid: 16
-    niacin: 15
+    magnesium: 16
+    pantothenicAcid: 15
     vitE: 14
+    niacin: 14
     potassium: 13
-    iron: 11
-    thiamin: 10
-    phosphorus: 10
+    iron: 10
   processing:
-    minimallyProcessedPct: 94.8
+    minimallyProcessedPct: 94.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -153,18 +151,18 @@ nutrition:
     load: 3.41
     estimatedShare: 0
     ratios:
-      oligos: 1.889
+      oligos: 1.84
       fructose: 3.357
       polyols: 0.054
       lactose: 0
     perServing:
-      fructan_g: 0.356
-      gos_g: 0.068
+      fructan_g: 0.348
+      gos_g: 0.062
       excessFructose_g: 0.504
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0
-      total_g: 0.939
+      total_g: 0.924
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

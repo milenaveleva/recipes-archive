@@ -174,16 +174,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1387
+    energyKcal: 333
+    energyKj: 1394
     protein_g: 21.9
     fat_g: 4.4
     satFat_g: 0.8
-    carbs_g: 58.8
+    carbs_g: 58.3
     fiber_g: 14.6
     sugar_g: 13.1
-    sodium_mg: 222
-    availableCarb_g: 43.4
+    sodium_mg: 223
+    availableCarb_g: 42.8
   glycemic:
     gi: 31
     gl: 13
@@ -205,8 +205,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 111.5
-    nr: 116.8
+    nrf: 110.9
+    nr: 116.2
     lim: 5.3
     penalties:
       satFat: 1.1
@@ -244,7 +244,7 @@ nutrition:
     calcium: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 79.9
+    minimallyProcessedPct: 79.8
     ultraProcessedPct: 1.8
     band: minimally-processed
     containsUltraProcessed: true

@@ -99,8 +99,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 213
-    energyKj: 892
+    energyKcal: 214
+    energyKj: 894
     protein_g: 2.3
     fat_g: 11.5
     satFat_g: 4.4
@@ -129,7 +129,7 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.7
+    nrf: -7.6
     nr: 23
     lim: 30.7
     penalties:
@@ -143,7 +143,7 @@ nutrition:
       - name: "sugar"
         pct: 23
       - name: "baking chocolate"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -152,8 +152,8 @@ nutrition:
     iron: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 62.9
-    ultraProcessedPct: 37.1
+    minimallyProcessedPct: 62.8
+    ultraProcessedPct: 37.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -164,21 +164,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.284
+    load: 0.288
     estimatedShare: 0.002
     ratios:
-      oligos: 0.284
+      oligos: 0.288
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.005
-      gos_g: 0.08
+      gos_g: 0.081
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.085
+      total_g: 0.086
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

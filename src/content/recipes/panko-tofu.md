@@ -186,8 +186,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1344
+    energyKcal: 324
+    energyKj: 1357
     protein_g: 22.7
     fat_g: 13.1
     satFat_g: 1.9
@@ -217,21 +217,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.5
-    nr: 55.3
-    lim: 21.8
+    nrf: 33.2
+    nr: 54.8
+    lim: 21.6
     penalties:
       satFat: 3
-      freeSugar: 4.7
-      sodium: 14.2
+      freeSugar: 4.6
+      sodium: 14
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 48
+        pct: 47
       - name: "whole-wheat panko breadcrumbs"
         pct: 17
       - name: "sesame oil"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -249,8 +249,8 @@ nutrition:
     vitB6: 12
     folate: 12
   processing:
-    minimallyProcessedPct: 29.6
-    ultraProcessedPct: 17.4
+    minimallyProcessedPct: 30.3
+    ultraProcessedPct: 17.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

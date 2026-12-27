@@ -53,15 +53,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 130
-    energyKj: 543
+    energyKj: 542
     protein_g: 1.7
     fat_g: 0.8
     satFat_g: 0.2
-    carbs_g: 30.9
+    carbs_g: 30.8
     fiber_g: 4.1
     sugar_g: 26.8
     sodium_mg: 2
-    availableCarb_g: 26.9
+    availableCarb_g: 26.7
   glycemic:
     gi: 48
     gl: 13
@@ -82,8 +82,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 98.1
-    nr: 109.5
+    nrf: 98.3
+    nr: 109.7
     lim: 11.4
     penalties:
       satFat: 0.6
@@ -96,7 +96,7 @@ nutrition:
       - name: "mixed berries"
         pct: 14
       - name: "orange juice"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -123,16 +123,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 651
-    energyKj: 2724
+    energyKcal: 652
+    energyKj: 2729
     protein_g: 21.2
     fat_g: 32.4
     satFat_g: 7.9
-    carbs_g: 73.6
+    carbs_g: 73.4
     fiber_g: 10.1
     sugar_g: 12
     sodium_mg: 239
-    availableCarb_g: 63.5
+    availableCarb_g: 63.3
   glycemic:
     gi: 51
     gl: 32

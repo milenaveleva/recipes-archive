@@ -92,16 +92,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 559
+    energyKcal: 135
+    energyKj: 565
     protein_g: 1.6
     fat_g: 10.3
     satFat_g: 1.9
-    carbs_g: 10.8
+    carbs_g: 10.5
     fiber_g: 4.4
     sugar_g: 3.8
     sodium_mg: 73
-    availableCarb_g: 6.3
+    availableCarb_g: 6
   glycemic:
     gi: 46
     gl: 3
@@ -123,17 +123,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28
-    nr: 42.3
-    lim: 14.2
+    nrf: 27.8
+    nr: 41.9
+    lim: 14.1
     penalties:
       satFat: 7.2
       freeSugar: 4.6
-      sodium: 2.4
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "avocados"
-        pct: 82
+        pct: 81
       - name: "honey"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)

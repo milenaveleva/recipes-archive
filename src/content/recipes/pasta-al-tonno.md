@@ -113,16 +113,16 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 455
-    energyKj: 1904
+    energyKcal: 457
+    energyKj: 1910
     protein_g: 24.3
     fat_g: 12.8
     satFat_g: 1.6
-    carbs_g: 65.3
+    carbs_g: 64.9
     fiber_g: 9.2
     sugar_g: 6.4
     sodium_mg: 351
-    availableCarb_g: 56.1
+    availableCarb_g: 55.6
   glycemic:
     gi: 48
     gl: 26
@@ -144,9 +144,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.2
-    nr: 50.4
-    lim: 5.2
+    nrf: 45.1
+    nr: 50.2
+    lim: 5.1
     penalties:
       satFat: 1.7
       freeSugar: 0.1
@@ -182,7 +182,7 @@ nutrition:
     vitA: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 87.8
+    minimallyProcessedPct: 87.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

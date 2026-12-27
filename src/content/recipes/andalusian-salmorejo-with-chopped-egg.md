@@ -73,16 +73,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 382
-    energyKj: 1598
+    energyKcal: 385
+    energyKj: 1610
     protein_g: 10.1
     fat_g: 27.5
     satFat_g: 4.4
-    carbs_g: 26.1
+    carbs_g: 26
     fiber_g: 5.3
     sugar_g: 8.3
     sodium_mg: 219
-    availableCarb_g: 20.8
+    availableCarb_g: 20.7
   glycemic:
     gi: 60
     gl: 12
@@ -104,11 +104,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
-    nr: 50.9
-    lim: 9
+    nrf: 41.6
+    nr: 50.5
+    lim: 8.9
     penalties:
-      satFat: 5.8
+      satFat: 5.7
       freeSugar: 0.7
       sodium: 2.5
     coverage: 1
@@ -116,9 +116,9 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 55
       - name: "whole-wheat bread"
-        pct: 24
+        pct: 23
       - name: "ripe tomatoes"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -142,8 +142,8 @@ nutrition:
     zinc: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 76.4
-    ultraProcessedPct: 23.6
+    minimallyProcessedPct: 76.6
+    ultraProcessedPct: 23.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

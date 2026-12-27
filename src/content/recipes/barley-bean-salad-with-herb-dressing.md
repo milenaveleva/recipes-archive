@@ -175,15 +175,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 282
-    energyKj: 1180
+    energyKj: 1182
     protein_g: 15
     fat_g: 4
     satFat_g: 0.7
-    carbs_g: 52
+    carbs_g: 51.5
     fiber_g: 10.7
     sugar_g: 5.8
-    sodium_mg: 204
-    availableCarb_g: 41.3
+    sodium_mg: 207
+    availableCarb_g: 40.8
   glycemic:
     gi: 29
     gl: 11
@@ -206,12 +206,12 @@ nutrition:
     score: 7
     band: moderate
     nrf: 67.2
-    nr: 73.2
-    lim: 5.9
+    nr: 73.1
+    lim: 6
     penalties:
       satFat: 1.2
       freeSugar: 1.6
-      sodium: 3.1
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "French lentils"
@@ -241,7 +241,7 @@ nutrition:
     riboflavin: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 94.9
+    minimallyProcessedPct: 94.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

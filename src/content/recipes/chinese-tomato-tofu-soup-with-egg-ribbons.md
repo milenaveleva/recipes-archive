@@ -138,8 +138,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 201
-    energyKj: 840
+    energyKcal: 202
+    energyKj: 843
     protein_g: 12.9
     fat_g: 11.5
     satFat_g: 2.3
@@ -169,17 +169,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.9
-    nr: 64.2
-    lim: 23.3
+    nrf: 40.7
+    nr: 63.9
+    lim: 23.2
     penalties:
       satFat: 5.7
       freeSugar: 0.4
-      sodium: 17.2
+      sodium: 17.1
     coverage: 1
     energySources:
       - name: "tofu"
-        pct: 34
+        pct: 33
       - name: "eggs"
         pct: 17
       - name: "vegetable oil"
@@ -206,7 +206,7 @@ nutrition:
     thiamin: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 59.8
+    minimallyProcessedPct: 60
     ultraProcessedPct: 4.9
     band: minimally-processed
     containsUltraProcessed: true

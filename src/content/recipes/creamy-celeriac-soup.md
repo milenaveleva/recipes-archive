@@ -124,22 +124,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 433
-    energyKj: 1810
-    protein_g: 10.8
-    fat_g: 21.9
+    energyKj: 1812
+    protein_g: 10.9
+    fat_g: 22
     satFat_g: 3.5
-    carbs_g: 54.1
+    carbs_g: 53
     fiber_g: 7.6
-    sugar_g: 10.7
+    sugar_g: 10.8
     sodium_mg: 1316
-    availableCarb_g: 41
+    availableCarb_g: 39.9
   glycemic:
     gi: 46
-    gl: 21
+    gl: 20
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 46
   nutriScore:
     grade: B
     points: 1
@@ -155,7 +155,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 35.5
-    nr: 53.8
+    nr: 53.9
     lim: 18.3
     penalties:
       satFat: 4
@@ -163,12 +163,12 @@ nutrition:
       sodium: 13.2
     coverage: 1
     energySources:
+      - name: "plant-based cooking cream"
+        pct: 23
       - name: "celeriac"
         pct: 22
       - name: "potatoes"
-        pct: 22
-      - name: "plant-based cooking cream"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -176,7 +176,7 @@ nutrition:
     vitB6: 52
     copper: 49
     vitC: 44
-    vitE: 40
+    vitE: 41
     phosphorus: 36
     manganese: 35
     pantothenicAcid: 33
@@ -193,8 +193,8 @@ nutrition:
     vitA: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 73.5
-    ultraProcessedPct: 26.5
+    minimallyProcessedPct: 73.2
+    ultraProcessedPct: 26.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -208,18 +208,18 @@ nutrition:
     load: 27.5
     estimatedShare: 0.052
     ratios:
-      oligos: 8.856
+      oligos: 8.873
       fructose: 4.027
       polyols: 27.5
       lactose: 0.006
     perServing:
       fructan_g: 1.427
-      gos_g: 0.462
+      gos_g: 0.467
       excessFructose_g: 0.604
       lactose_g: 0.006
       sorbitol_g: 0.302
       mannitol_g: 5.5
-      total_g: 8.301
+      total_g: 8.306
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -103,11 +103,11 @@ nutrition:
     protein_g: 8.3
     fat_g: 0.8
     satFat_g: 0.1
-    carbs_g: 26.4
+    carbs_g: 26
     fiber_g: 8.9
     sugar_g: 10.1
     sodium_mg: 12
-    availableCarb_g: 17.4
+    availableCarb_g: 17.1
   glycemic:
     gi: 37
     gl: 5
@@ -129,8 +129,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 139.1
-    nr: 140.8
+    nrf: 139.2
+    nr: 140.9
     lim: 1.7
     penalties:
       satFat: 0.5

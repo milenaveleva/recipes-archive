@@ -62,8 +62,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 50
-    energyKj: 210
+    energyKcal: 51
+    energyKj: 215
     protein_g: 0.3
     fat_g: 0
     satFat_g: 0
@@ -92,19 +92,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -19.7
-    nr: 10.7
-    lim: 30.4
+    nrf: -19.2
+    nr: 10.5
+    lim: 29.7
     penalties:
       satFat: 0.1
-      freeSugar: 30
+      freeSugar: 29.4
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 54
+        pct: 53
       - name: "raisins"
-        pct: 39
+        pct: 38
       - name: "red grape juice"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)

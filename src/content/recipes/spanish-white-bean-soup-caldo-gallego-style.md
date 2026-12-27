@@ -78,19 +78,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 308
-    energyKj: 1287
+    energyKcal: 307
+    energyKj: 1284
     protein_g: 17.4
     fat_g: 1
     satFat_g: 0.3
-    carbs_g: 64.1
+    carbs_g: 63.4
     fiber_g: 13.9
     sugar_g: 5.1
     sodium_mg: 689
-    availableCarb_g: 50.2
+    availableCarb_g: 49.6
   glycemic:
-    gi: 44
-    gl: 21
+    gi: 43
+    gl: 20
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -108,13 +108,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73.7
-    nr: 84.2
+    nrf: 73.9
+    nr: 84.4
     lim: 10.5
     penalties:
       satFat: 0.4
       freeSugar: 0.3
-      sodium: 9.7
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "white beans (cannellini)"

@@ -97,10 +97,10 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 690
-    energyKj: 2886
+    energyKcal: 692
+    energyKj: 2897
     protein_g: 26.2
-    fat_g: 37.4
+    fat_g: 37.6
     satFat_g: 7.8
     carbs_g: 67
     fiber_g: 9.8
@@ -140,7 +140,7 @@ nutrition:
       - name: "whole-wheat penne"
         pct: 40
       - name: "plant-based cooking cream"
-        pct: 22
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -150,7 +150,7 @@ nutrition:
     selenium: 125
     copper: 67
     niacin: 62
-    vitE: 56
+    vitE: 57
     phosphorus: 45
     vitC: 44
     magnesium: 38
@@ -167,8 +167,8 @@ nutrition:
     vitA: 18
     vitB12: 13
   processing:
-    minimallyProcessedPct: 64
-    ultraProcessedPct: 22.2
+    minimallyProcessedPct: 63.7
+    ultraProcessedPct: 22.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -178,21 +178,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.368
+    load: 7.395
     estimatedShare: 0.081
     ratios:
-      oligos: 7.368
+      oligos: 7.395
       fructose: 4.507
       polyols: 0
       lactose: 0.028
     perServing:
-      fructan_g: 1.142
-      gos_g: 0.576
+      fructan_g: 1.143
+      gos_g: 0.584
       excessFructose_g: 0.676
       lactose_g: 0.028
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.421
+      total_g: 2.43
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

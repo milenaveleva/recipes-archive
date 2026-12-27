@@ -132,16 +132,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 340
-    energyKj: 1421
+    energyKcal: 341
+    energyKj: 1425
     protein_g: 15.2
     fat_g: 20.5
     satFat_g: 3
-    carbs_g: 27.6
+    carbs_g: 27.4
     fiber_g: 7.4
     sugar_g: 14.9
     sodium_mg: 662
-    availableCarb_g: 19.1
+    availableCarb_g: 19
   glycemic:
     gi: 29
     gl: 6
@@ -163,11 +163,11 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 108.4
-    nr: 121.6
+    nrf: 108.1
+    nr: 121.2
     lim: 13.1
     penalties:
-      satFat: 4.5
+      satFat: 4.4
       freeSugar: 0.2
       sodium: 8.5
     coverage: 1
@@ -177,7 +177,7 @@ nutrition:
       - name: "hazelnuts"
         pct: 19
       - name: "almonds"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -202,8 +202,8 @@ nutrition:
     selenium: 14
     vitB12: 12
   processing:
-    minimallyProcessedPct: 78.8
-    ultraProcessedPct: 21.2
+    minimallyProcessedPct: 78.9
+    ultraProcessedPct: 21.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

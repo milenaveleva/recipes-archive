@@ -127,10 +127,10 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 206
-    energyKj: 861
+    energyKcal: 207
+    energyKj: 868
     protein_g: 6.1
-    fat_g: 14.9
+    fat_g: 15
     satFat_g: 2
     carbs_g: 14.1
     fiber_g: 3.4
@@ -158,13 +158,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.6
-    nr: 68
-    lim: 17.4
+    nrf: 50.3
+    nr: 67.6
+    lim: 17.3
     penalties:
       satFat: 4.9
       freeSugar: 0.4
-      sodium: 12.2
+      sodium: 12.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -172,7 +172,7 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 28
       - name: "cauliflower"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -193,8 +193,8 @@ nutrition:
     zinc: 13
     choline: 11
   processing:
-    minimallyProcessedPct: 67.2
-    ultraProcessedPct: 32.8
+    minimallyProcessedPct: 67
+    ultraProcessedPct: 33
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -208,18 +208,18 @@ nutrition:
     load: 20.81
     estimatedShare: 0.016
     ratios:
-      oligos: 11.124
+      oligos: 11.135
       fructose: 0.913
       polyols: 20.81
       lactose: 0
     perServing:
       fructan_g: 2.033
-      gos_g: 0.263
+      gos_g: 0.266
       excessFructose_g: 0.137
       lactose_g: 0
       sorbitol_g: 0.069
       mannitol_g: 4.162
-      total_g: 6.663
+      total_g: 6.667
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -193,15 +193,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 187
-    energyKj: 784
+    energyKj: 783
     protein_g: 8
     fat_g: 3.8
     satFat_g: 0.6
-    carbs_g: 34.3
+    carbs_g: 33.9
     fiber_g: 7.9
     sugar_g: 7.7
     sodium_mg: 178
-    availableCarb_g: 26.4
+    availableCarb_g: 26
   glycemic:
     gi: 44
     gl: 11
@@ -223,8 +223,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 105.9
-    nr: 111.7
+    nrf: 106
+    nr: 111.8
     lim: 5.8
     penalties:
       satFat: 1.7
@@ -237,7 +237,7 @@ nutrition:
       - name: "whole-wheat elbow pasta"
         pct: 18
       - name: "canned crushed tomatoes"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -261,7 +261,7 @@ nutrition:
     phosphorus: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 85.4
+    minimallyProcessedPct: 85.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

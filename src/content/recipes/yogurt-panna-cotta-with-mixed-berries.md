@@ -77,8 +77,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 784
+    energyKcal: 190
+    energyKj: 796
     protein_g: 4.7
     fat_g: 4.4
     satFat_g: 2.3
@@ -96,7 +96,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -107,18 +107,18 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.7
-    nr: 36.9
-    lim: 26.2
+    nrf: 10.5
+    nr: 36.4
+    lim: 25.8
     penalties:
-      satFat: 6.2
-      freeSugar: 18.6
+      satFat: 6.1
+      freeSugar: 18.3
       sodium: 1.5
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 37
       - name: "plain yogurt"
+        pct: 38
+      - name: "honey"
         pct: 37
       - name: "frozen mixed berries"
         pct: 14
@@ -133,7 +133,7 @@ nutrition:
     vitC: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 91.9
+    minimallyProcessedPct: 92
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

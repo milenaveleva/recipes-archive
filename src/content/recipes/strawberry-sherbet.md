@@ -110,12 +110,12 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 952
+    energyKcal: 229
+    energyKj: 958
     protein_g: 1.9
     fat_g: 3.3
     satFat_g: 0.5
-    carbs_g: 48.1
+    carbs_g: 48
     fiber_g: 1
     sugar_g: 43.3
     sodium_mg: 60
@@ -141,18 +141,18 @@ nutrition:
     score: 2
     band: poor
     nrf: -3.4
-    nr: 31.9
-    lim: 35.4
+    nr: 31.8
+    lim: 35.1
     penalties:
       satFat: 1
-      freeSugar: 33.2
+      freeSugar: 33
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "sugar"
         pct: 44
       - name: "glucose syrup"
-        pct: 23
+        pct: 22
       - name: "plant-based cream"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -162,7 +162,7 @@ nutrition:
     manganese: 12
   processing:
     minimallyProcessedPct: 75.7
-    ultraProcessedPct: 14.3
+    ultraProcessedPct: 14.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -176,18 +176,18 @@ nutrition:
     load: 0.893
     estimatedShare: 1
     ratios:
-      oligos: 0.432
+      oligos: 0.437
       fructose: 0.317
       polyols: 0
       lactose: 0.893
     perServing:
       fructan_g: 0.024
-      gos_g: 0.106
+      gos_g: 0.107
       excessFructose_g: 0.048
       lactose_g: 0.893
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.071
+      total_g: 1.072
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

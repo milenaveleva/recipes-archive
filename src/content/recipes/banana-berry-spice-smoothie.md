@@ -69,19 +69,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 192
-    energyKj: 805
+    energyKcal: 195
+    energyKj: 818
     protein_g: 3.9
     fat_g: 1.3
     satFat_g: 0.5
-    carbs_g: 47.2
+    carbs_g: 46.1
     fiber_g: 10.9
     sugar_g: 26
     sodium_mg: 191
-    availableCarb_g: 35
+    availableCarb_g: 33.9
   glycemic:
-    gi: 44
-    gl: 16
+    gi: 43
+    gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -99,17 +99,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 94.9
-    nr: 110.9
-    lim: 16
+    nrf: 93.4
+    nr: 109.1
+    lim: 15.7
     penalties:
       satFat: 1.2
-      freeSugar: 10.4
-      sodium: 4.3
+      freeSugar: 10.3
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 57
+        pct: 56
       - name: "frozen raspberries"
         pct: 15
       - name: "coconut water"

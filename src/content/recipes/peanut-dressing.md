@@ -90,8 +90,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 266
-    energyKj: 1113
+    energyKcal: 268
+    energyKj: 1121
     protein_g: 7.8
     fat_g: 16.6
     satFat_g: 3.3
@@ -114,18 +114,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 5
     band: moderate
-    nrf: 21
-    nr: 29.1
+    nrf: 20.8
+    nr: 28.9
     lim: 8.1
     penalties:
-      satFat: 6.3
+      satFat: 6.2
       freeSugar: 0.1
       sodium: 1.7
     coverage: 1

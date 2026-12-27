@@ -121,23 +121,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1208
+    energyKcal: 288
+    energyKj: 1206
     protein_g: 7.4
     fat_g: 17.9
     satFat_g: 8.2
-    carbs_g: 27.3
+    carbs_g: 26.8
     fiber_g: 5.5
     sugar_g: 4.1
     sodium_mg: 319
-    availableCarb_g: 21.6
+    availableCarb_g: 21
   glycemic:
     gi: 53
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 82
   nutriScore:
     grade: C
     points: 3
@@ -152,11 +152,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.3
-    nr: 64.3
-    lim: 19
+    nrf: 45.4
+    nr: 64.5
+    lim: 19.1
     penalties:
-      satFat: 14.2
+      satFat: 14.3
       freeSugar: 0
       sodium: 4.8
     coverage: 1
@@ -164,7 +164,7 @@ nutrition:
       - name: "vegan cheddar, shredded"
         pct: 34
       - name: "cashews"
-        pct: 23
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -188,8 +188,8 @@ nutrition:
     vitE: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 66
-    ultraProcessedPct: 34
+    minimallyProcessedPct: 65.9
+    ultraProcessedPct: 34.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

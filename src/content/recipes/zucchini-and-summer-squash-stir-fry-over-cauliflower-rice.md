@@ -108,16 +108,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 947
+    energyKcal: 230
+    energyKj: 962
     protein_g: 14.3
     fat_g: 2.5
     satFat_g: 0.6
-    carbs_g: 46.4
+    carbs_g: 45.8
     fiber_g: 14.5
     sugar_g: 26.6
     sodium_mg: 56
-    availableCarb_g: 25.8
+    availableCarb_g: 25.1
   glycemic:
     gi: 20
     gl: 6
@@ -139,17 +139,17 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 191.8
-    nr: 199.7
-    lim: 7.9
+    nrf: 190.4
+    nr: 198.2
+    lim: 7.8
     penalties:
       satFat: 1.4
-      freeSugar: 5.4
+      freeSugar: 5.3
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "cauliflower florets"
-        pct: 44
+        pct: 45
       - name: "yellow summer squash"
         pct: 17
       - name: "zucchini"

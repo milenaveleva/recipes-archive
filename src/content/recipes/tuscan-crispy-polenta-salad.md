@@ -117,16 +117,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 896
-    energyKj: 3749
+    energyKcal: 898
+    energyKj: 3757
     protein_g: 27.4
     fat_g: 42.2
     satFat_g: 8.3
-    carbs_g: 109.6
+    carbs_g: 108.3
     fiber_g: 16
     sugar_g: 25
     sodium_mg: 359
-    availableCarb_g: 93.7
+    availableCarb_g: 92.3
   glycemic:
     gi: 57
     gl: 53
@@ -148,8 +148,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 48.8
+    nrf: 42.4
+    nr: 48.7
     lim: 6.4
     penalties:
       satFat: 4.6
@@ -162,7 +162,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 20
       - name: "sun-dried tomatoes"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

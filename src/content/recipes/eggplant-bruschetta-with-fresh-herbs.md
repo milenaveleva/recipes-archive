@@ -95,8 +95,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 294
-    energyKj: 1231
+    energyKcal: 298
+    energyKj: 1246
     protein_g: 8.1
     fat_g: 17.1
     satFat_g: 2.5
@@ -126,19 +126,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.2
-    nr: 47.2
-    lim: 9
+    nrf: 37.7
+    nr: 46.6
+    lim: 8.9
     penalties:
       satFat: 4.3
       freeSugar: 1.3
-      sodium: 3.5
+      sodium: 3.4
     coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 45
       - name: "slices whole-wheat sourdough bread"
-        pct: 41
+        pct: 40
       - name: "eggplants"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -161,7 +161,7 @@ nutrition:
     potassium: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 59.2
+    minimallyProcessedPct: 59.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

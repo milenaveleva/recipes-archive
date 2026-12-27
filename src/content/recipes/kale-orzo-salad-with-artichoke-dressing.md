@@ -180,15 +180,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 643
-    energyKj: 2690
+    energyKcal: 645
+    energyKj: 2697
     protein_g: 34.7
-    fat_g: 16.6
+    fat_g: 16.7
     satFat_g: 2.1
     carbs_g: 99.8
     fiber_g: 22.4
     sugar_g: 16.3
-    sodium_mg: 420
+    sodium_mg: 425
     availableCarb_g: 77.4
   glycemic:
     gi: 45
@@ -211,13 +211,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.5
-    nr: 67.7
+    nrf: 61.3
+    nr: 67.6
     lim: 6.3
     penalties:
       satFat: 1.6
       freeSugar: 1.8
-      sodium: 2.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
@@ -250,7 +250,7 @@ nutrition:
     calcium: 20
     choline: 14
   processing:
-    minimallyProcessedPct: 95.7
+    minimallyProcessedPct: 95.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

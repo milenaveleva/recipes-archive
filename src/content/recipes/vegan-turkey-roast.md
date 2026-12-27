@@ -168,14 +168,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 269
-    energyKj: 1126
+    energyKj: 1127
     protein_g: 27.4
     fat_g: 6
     satFat_g: 0.9
-    carbs_g: 27.9
+    carbs_g: 28
     fiber_g: 3
     sugar_g: 9.7
-    sodium_mg: 424
+    sodium_mg: 425
     availableCarb_g: 24.9
   glycemic:
     gi: 47
@@ -191,7 +191,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.002
@@ -226,7 +226,7 @@ nutrition:
     phosphorus: 11
   processing:
     minimallyProcessedPct: 47.8
-    ultraProcessedPct: 43.4
+    ultraProcessedPct: 43.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

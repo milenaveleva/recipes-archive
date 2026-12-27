@@ -55,18 +55,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 79
-    energyKj: 330
+    energyKcal: 78
+    energyKj: 327
     protein_g: 1.3
     fat_g: 2.8
     satFat_g: 2.3
-    carbs_g: 12.4
+    carbs_g: 11.8
     fiber_g: 0.6
     sugar_g: 7.9
     sodium_mg: 43
-    availableCarb_g: 11.8
+    availableCarb_g: 11.2
   glycemic:
-    gi: 45
+    gi: 44
     gl: 5
     giBand: low
     glBand: low
@@ -85,17 +85,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 132.8
-    nr: 169.3
-    lim: 36.5
+    nrf: 133.9
+    nr: 170.7
+    lim: 36.8
     penalties:
-      satFat: 14.8
-      freeSugar: 19.3
+      satFat: 14.9
+      freeSugar: 19.5
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "fresh orange juice"
-        pct: 37
+        pct: 36
       - name: "reduced-fat coconut milk"
         pct: 33
       - name: "fresh carrot juice"
@@ -107,8 +107,8 @@ nutrition:
     vitC: 41
     copper: 10
   processing:
-    minimallyProcessedPct: 67.4
-    ultraProcessedPct: 32.6
+    minimallyProcessedPct: 67.2
+    ultraProcessedPct: 32.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

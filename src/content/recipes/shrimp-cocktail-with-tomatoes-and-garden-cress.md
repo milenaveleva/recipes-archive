@@ -80,15 +80,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 139
-    energyKj: 581
+    energyKj: 583
     protein_g: 22.9
     fat_g: 3
     satFat_g: 1.3
-    carbs_g: 5.2
+    carbs_g: 4.8
     fiber_g: 0.6
     sugar_g: 3.8
     sodium_mg: 126
-    availableCarb_g: 4.7
+    availableCarb_g: 4.2
   glycemic:
     gi: 30
     gl: 1
@@ -109,8 +109,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69.6
-    nr: 78.6
+    nrf: 69.3
+    nr: 78.3
     lim: 9
     penalties:
       satFat: 4.7
@@ -119,7 +119,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "cocktail shrimp"
-        pct: 55
+        pct: 54
       - name: "Greek yogurt"
         pct: 35
       - name: "cherry tomatoes"

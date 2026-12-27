@@ -133,8 +133,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 239
-    energyKj: 1000
+    energyKcal: 240
+    energyKj: 1004
     protein_g: 17
     fat_g: 6.6
     satFat_g: 1
@@ -157,20 +157,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 48.7
-    nr: 71
-    lim: 22.3
+    nrf: 48.5
+    nr: 70.7
+    lim: 22.2
     penalties:
       satFat: 2.1
       freeSugar: 1.4
-      sodium: 18.8
+      sodium: 18.7
     coverage: 1
     energySources:
       - name: "soba noodles"
@@ -198,7 +198,7 @@ nutrition:
     vitA: 11
     folate: 11
   processing:
-    minimallyProcessedPct: 16
+    minimallyProcessedPct: 16.4
     ultraProcessedPct: 4.2
     band: moderately-processed
     containsUltraProcessed: true

@@ -108,7 +108,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 19
-    energyKj: 80
+    energyKj: 81
     protein_g: 0.8
     fat_g: 0.1
     satFat_g: 0
@@ -138,19 +138,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 158.1
-    nr: 175.2
-    lim: 17.1
+    nrf: 157.3
+    nr: 174.1
+    lim: 16.9
     penalties:
       satFat: 0.7
-      freeSugar: 15.2
+      freeSugar: 15
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "head cauliflower"
-        pct: 41
+        pct: 42
       - name: "honey"
-        pct: 31
+        pct: 30
       - name: "red chilli pepper"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)

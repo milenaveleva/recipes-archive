@@ -70,22 +70,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 254
-    energyKj: 1064
+    energyKj: 1063
     protein_g: 5.9
     fat_g: 19.6
     satFat_g: 2.1
-    carbs_g: 16.6
+    carbs_g: 15.8
     fiber_g: 5.8
     sugar_g: 8.7
     sodium_mg: 7
-    availableCarb_g: 10.7
+    availableCarb_g: 9.9
   glycemic:
     gi: 42
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 58
   nutriScore:
     grade: A
     points: -3
@@ -100,8 +100,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 72.9
-    nr: 81.2
+    nrf: 73
+    nr: 81.3
     lim: 8.3
     penalties:
       satFat: 4.2
@@ -112,7 +112,7 @@ nutrition:
       - name: "blanched hazelnuts"
         pct: 39
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "Brussels sprouts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)

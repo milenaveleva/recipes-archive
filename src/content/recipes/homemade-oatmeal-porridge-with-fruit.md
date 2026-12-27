@@ -48,18 +48,18 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 156
-    energyKj: 653
+    energyKcal: 157
+    energyKj: 658
     protein_g: 3.5
     fat_g: 1.3
     satFat_g: 0.2
-    carbs_g: 36.6
+    carbs_g: 36.4
     fiber_g: 5.4
     sugar_g: 19.2
     sodium_mg: 3
-    availableCarb_g: 28.1
+    availableCarb_g: 27.9
   glycemic:
-    gi: 49
+    gi: 50
     gl: 14
     giBand: low
     glBand: medium
@@ -78,8 +78,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
-    nr: 43
+    nrf: 41.9
+    nr: 42.7
     lim: 0.9
     penalties:
       satFat: 0.8
@@ -88,11 +88,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 44
+        pct: 43
       - name: "dried apricots"
         pct: 30
       - name: "seasonal fruit"
-        pct: 27
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -204,16 +204,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 585
-    energyKj: 2449
+    energyKcal: 588
+    energyKj: 2461
     protein_g: 12.5
     fat_g: 5.7
     satFat_g: 1.1
-    carbs_g: 131.1
+    carbs_g: 130.1
     fiber_g: 15.8
     sugar_g: 32.4
     sodium_mg: 150
-    availableCarb_g: 110
+    availableCarb_g: 109.1
   glycemic:
     gi: 58
     gl: 65
@@ -235,17 +235,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63
-    nr: 71.6
-    lim: 8.6
+    nrf: 62.7
+    nr: 71.2
+    lim: 8.5
     penalties:
-      satFat: 1
+      satFat: 0.9
       freeSugar: 6.5
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "cassava flour"
-        pct: 52
+        pct: 51
       - name: "head cauliflower"
         pct: 12
       - name: "raw honey"

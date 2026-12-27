@@ -155,16 +155,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 212
-    energyKj: 888
+    energyKcal: 214
+    energyKj: 895
     protein_g: 12.8
     fat_g: 1.2
     satFat_g: 0.2
-    carbs_g: 43.4
+    carbs_g: 43.3
     fiber_g: 11.5
     sugar_g: 10.1
     sodium_mg: 479
-    availableCarb_g: 31.9
+    availableCarb_g: 31.8
   glycemic:
     gi: 24
     gl: 7
@@ -186,19 +186,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 90.2
-    nr: 102.1
-    lim: 11.9
+    nrf: 89.5
+    nr: 101.3
+    lim: 11.8
     penalties:
       satFat: 0.5
       freeSugar: 1.6
-      sodium: 9.8
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 63
+        pct: 62
       - name: "tomatoes"
-        pct: 16
+        pct: 17
       - name: "tomato salsa"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
@@ -222,8 +222,8 @@ nutrition:
     vitA: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 90.7
-    ultraProcessedPct: 9.3
+    minimallyProcessedPct: 90.8
+    ultraProcessedPct: 9.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

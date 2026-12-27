@@ -99,16 +99,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 656
-    energyKj: 2746
-    protein_g: 40.7
+    energyKcal: 657
+    energyKj: 2750
+    protein_g: 40.8
     fat_g: 31.4
     satFat_g: 17
-    carbs_g: 57.3
+    carbs_g: 57.1
     fiber_g: 9.1
     sugar_g: 8.7
-    sodium_mg: 1262
-    availableCarb_g: 48.2
+    sodium_mg: 1267
+    availableCarb_g: 48
   glycemic:
     gi: 70
     gl: 33
@@ -169,8 +169,8 @@ nutrition:
     potassium: 15
     choline: 13
   processing:
-    minimallyProcessedPct: 5
-    ultraProcessedPct: 85.9
+    minimallyProcessedPct: 5.1
+    ultraProcessedPct: 85.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

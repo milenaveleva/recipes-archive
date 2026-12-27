@@ -53,23 +53,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 783
+    energyKcal: 188
+    energyKj: 787
     protein_g: 4.4
-    fat_g: 9.8
+    fat_g: 9.9
     satFat_g: 1.2
-    carbs_g: 21.7
+    carbs_g: 21
     fiber_g: 2.5
     sugar_g: 1.9
     sodium_mg: 22
-    availableCarb_g: 19.2
+    availableCarb_g: 18.6
   glycemic:
-    gi: 78
-    gl: 15
+    gi: 77
+    gl: 14
     giBand: high
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: 0
@@ -84,8 +84,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.7
-    nr: 50.3
+    nrf: 46.8
+    nr: 50.4
     lim: 3.6
     penalties:
       satFat: 3.1
@@ -94,13 +94,13 @@ nutrition:
     coverage: 1
     energySources:
       - name: "plant-based cream"
-        pct: 49
+        pct: 50
       - name: "floury potatoes"
-        pct: 47
+        pct: 46
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 22
+    vitE: 23
     copper: 22
     vitB6: 21
     vitC: 20
@@ -108,8 +108,8 @@ nutrition:
     niacin: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 50.8
-    ultraProcessedPct: 49.2
+    minimallyProcessedPct: 50.2
+    ultraProcessedPct: 49.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -119,21 +119,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.132
+    load: 1.148
     estimatedShare: 0
     ratios:
-      oligos: 1.132
+      oligos: 1.148
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.019
-      gos_g: 0.321
+      gos_g: 0.326
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.34
+      total_g: 0.344
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

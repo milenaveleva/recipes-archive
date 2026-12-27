@@ -83,18 +83,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 56
-    energyKj: 236
+    energyKj: 234
     protein_g: 1.8
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 11.8
+    carbs_g: 11.4
     fiber_g: 0.4
     sugar_g: 9
     sodium_mg: 24
-    availableCarb_g: 11.1
+    availableCarb_g: 10.7
   glycemic:
     gi: 57
-    gl: 6
+    gl: 5
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -112,19 +112,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.5
-    nr: 83.6
-    lim: 34.2
+    nrf: 49.8
+    nr: 84.2
+    lim: 34.4
     penalties:
       satFat: 0.6
-      freeSugar: 31.7
+      freeSugar: 31.9
       sodium: 1.9
     coverage: 0.17
     energySources:
       - name: "grapes"
         pct: 64
       - name: "lime"
-        pct: 12
+        pct: 13
       - name: "alfalfa sprouts"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)

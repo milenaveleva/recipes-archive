@@ -119,16 +119,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 981
-    energyKj: 4106
-    protein_g: 56.5
-    fat_g: 51.6
+    energyKcal: 984
+    energyKj: 4118
+    protein_g: 56.6
+    fat_g: 51.9
     satFat_g: 9.1
-    carbs_g: 76.5
+    carbs_g: 76.1
     fiber_g: 7.7
     sugar_g: 7.3
-    sodium_mg: 487
-    availableCarb_g: 68.8
+    sodium_mg: 490
+    availableCarb_g: 68.4
   glycemic:
     gi: 64
     gl: 43
@@ -150,7 +150,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.5
+    nrf: 34.4
     nr: 41.3
     lim: 6.9
     penalties:
@@ -174,24 +174,24 @@ nutrition:
     selenium: 124
     vitB6: 108
     vitD: 97
-    vitE: 95
+    vitE: 96
     thiamin: 85
     pantothenicAcid: 76
     phosphorus: 73
-    copper: 68
+    copper: 69
     magnesium: 48
     riboflavin: 43
     vitC: 42
     choline: 39
-    zinc: 35
+    zinc: 36
     folate: 30
     potassium: 29
     vitK: 27
     vitA: 23
     iron: 21
   processing:
-    minimallyProcessedPct: 83.5
-    ultraProcessedPct: 16.1
+    minimallyProcessedPct: 83.2
+    ultraProcessedPct: 16.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -202,21 +202,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.324
-    estimatedShare: 0.112
+    load: 7.351
+    estimatedShare: 0.111
     ratios:
-      oligos: 7.324
+      oligos: 7.351
       fructose: 1.484
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.016
-      gos_g: 0.654
+      fructan_g: 1.017
+      gos_g: 0.662
       excessFructose_g: 0.223
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.893
+      total_g: 1.901
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

@@ -161,16 +161,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 334
-    energyKj: 1397
+    energyKcal: 336
+    energyKj: 1406
     protein_g: 8.8
     fat_g: 27
     satFat_g: 4.2
-    carbs_g: 18.1
+    carbs_g: 17.8
     fiber_g: 6.4
     sugar_g: 7.1
     sodium_mg: 45
-    availableCarb_g: 9.2
+    availableCarb_g: 8.9
   glycemic:
     gi: 17
     gl: 2
@@ -192,20 +192,20 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.3
-    nr: 64.4
+    nrf: 57
+    nr: 64
     lim: 7
     penalties:
-      satFat: 6.4
+      satFat: 6.3
       freeSugar: 0.1
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 44
       - name: "tahini"
         pct: 18
-      - name: "pistachios"
+      - name: "cauliflower"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder

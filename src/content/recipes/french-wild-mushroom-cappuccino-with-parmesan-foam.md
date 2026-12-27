@@ -120,16 +120,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 199
-    energyKj: 834
-    protein_g: 7.3
-    fat_g: 13.1
+    energyKcal: 200
+    energyKj: 836
+    protein_g: 7.4
+    fat_g: 13.2
     satFat_g: 2.6
     carbs_g: 14.3
     fiber_g: 2.9
     sugar_g: 5.7
     sodium_mg: 530
-    availableCarb_g: 11.5
+    availableCarb_g: 11.4
   glycemic:
     gi: 38
     gl: 4
@@ -152,18 +152,18 @@ nutrition:
     score: 5
     band: moderate
     nrf: 28.5
-    nr: 47
-    lim: 18.5
+    nr: 46.9
+    lim: 18.4
     penalties:
       satFat: 6.6
       freeSugar: 0.3
-      sodium: 11.6
+      sodium: 11.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 30
       - name: "plant-based cooking cream"
-        pct: 19
+        pct: 20
       - name: "Parmesan"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -184,8 +184,8 @@ nutrition:
     vitB6: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 54.1
-    ultraProcessedPct: 23
+    minimallyProcessedPct: 53.9
+    ultraProcessedPct: 23.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -196,21 +196,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.153
+    load: 11.16
     estimatedShare: 0.097
     ratios:
-      oligos: 11.153
+      oligos: 11.16
       fructose: 0.4
       polyols: 7.163
       lactose: 0.008
     perServing:
       fructan_g: 2.09
-      gos_g: 0.197
+      gos_g: 0.199
       excessFructose_g: 0.06
       lactose_g: 0.008
       sorbitol_g: 0.086
       mannitol_g: 1.433
-      total_g: 3.873
+      total_g: 3.875
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -156,8 +156,8 @@ ingredients:
     cooking: blanched
 nutrition:
   perServing:
-    energyKcal: 676
-    energyKj: 2829
+    energyKcal: 679
+    energyKj: 2843
     protein_g: 21.8
     fat_g: 16.1
     satFat_g: 2.5
@@ -187,8 +187,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 113.8
-    nr: 117.9
+    nrf: 113.3
+    nr: 117.3
     lim: 4
     penalties:
       satFat: 1.8

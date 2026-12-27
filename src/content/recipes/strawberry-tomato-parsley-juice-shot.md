@@ -71,16 +71,16 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 33
-    energyKj: 139
+    energyKcal: 35
+    energyKj: 145
     protein_g: 1.6
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 6
+    carbs_g: 5.5
     fiber_g: 0.4
     sugar_g: 4.5
     sodium_mg: 28
-    availableCarb_g: 5.5
+    availableCarb_g: 5
   glycemic:
     gi: 32
     gl: 1
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 220.2
-    nr: 251.9
-    lim: 31.7
+    nrf: 215.2
+    nr: 245.6
+    lim: 30.4
     penalties:
-      satFat: 0.8
-      freeSugar: 27.2
-      sodium: 3.7
+      satFat: 0.7
+      freeSugar: 26.1
+      sodium: 3.6
     coverage: 0.1
     energySources:
       - name: "strawberries"
-        pct: 41
+        pct: 43
       - name: "tomato"
         pct: 20
       - name: "parsley"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

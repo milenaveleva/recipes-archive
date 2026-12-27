@@ -189,7 +189,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 453
-    energyKj: 1895
+    energyKj: 1896
     protein_g: 5.1
     fat_g: 20.8
     satFat_g: 4.2
@@ -248,7 +248,7 @@ nutrition:
     selenium: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 85.6
+    minimallyProcessedPct: 85.5
     ultraProcessedPct: 9.7
     band: minimally-processed
     containsUltraProcessed: true
@@ -263,13 +263,13 @@ nutrition:
     load: 1.525
     estimatedShare: 1
     ratios:
-      oligos: 0.373
+      oligos: 0.375
       fructose: 0.005
       polyols: 1.525
       lactose: 0
     perServing:
       fructan_g: 0.037
-      gos_g: 0.057
+      gos_g: 0.058
       excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0

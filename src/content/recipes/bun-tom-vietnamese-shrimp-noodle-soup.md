@@ -164,16 +164,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 463
-    energyKj: 1936
+    energyKcal: 464
+    energyKj: 1941
     protein_g: 34.5
     fat_g: 5.9
     satFat_g: 0.5
-    carbs_g: 70.6
+    carbs_g: 70.5
     fiber_g: 5.4
     sugar_g: 8.7
     sodium_mg: 2991
-    availableCarb_g: 65.2
+    availableCarb_g: 65
   glycemic:
     gi: 50
     gl: 32
@@ -195,13 +195,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.7
-    nr: 53.2
+    nrf: 23.6
+    nr: 53.1
     lim: 29.5
     penalties:
       satFat: 0.5
       freeSugar: 0.9
-      sodium: 28.1
+      sodium: 28
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"

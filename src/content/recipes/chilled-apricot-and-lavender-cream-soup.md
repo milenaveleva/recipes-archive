@@ -94,16 +94,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1121
+    energyKcal: 269
+    energyKj: 1126
     protein_g: 8.4
-    fat_g: 12.2
+    fat_g: 12.3
     satFat_g: 1.9
-    carbs_g: 33.3
+    carbs_g: 33.1
     fiber_g: 4
     sugar_g: 29.4
     sodium_mg: 26
-    availableCarb_g: 29.3
+    availableCarb_g: 29.1
   glycemic:
     gi: 46
     gl: 13
@@ -124,9 +124,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.8
+    nrf: 37.7
     nr: 51.5
-    lim: 13.8
+    lim: 13.7
     penalties:
       satFat: 3.5
       freeSugar: 9.8
@@ -136,7 +136,7 @@ nutrition:
       - name: "apricots"
         pct: 28
       - name: "plant-based whipping cream"
-        pct: 21
+        pct: 22
       - name: "honey"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -155,8 +155,8 @@ nutrition:
     magnesium: 11
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 78.5
-    ultraProcessedPct: 21.5
+    minimallyProcessedPct: 78.2
+    ultraProcessedPct: 21.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -169,18 +169,18 @@ nutrition:
     load: 5.529
     estimatedShare: 0
     ratios:
-      oligos: 2.837
+      oligos: 2.847
       fructose: 5.529
       polyols: 0
       lactose: 1.5
     perServing:
       fructan_g: 0.388
-      gos_g: 0.269
+      gos_g: 0.271
       excessFructose_g: 0.829
       lactose_g: 1.5
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.986
+      total_g: 2.989
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

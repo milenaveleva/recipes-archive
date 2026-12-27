@@ -111,8 +111,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 299
-    energyKj: 1253
+    energyKcal: 300
+    energyKj: 1255
     protein_g: 24.1
     fat_g: 15.4
     satFat_g: 3.4
@@ -142,17 +142,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 63
-    lim: 19.4
+    nrf: 43.6
+    nr: 62.9
+    lim: 19.3
     penalties:
       satFat: 5.7
-      freeSugar: 5.9
-      sodium: 7.8
+      freeSugar: 5.8
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 69
+        pct: 68
       - name: "honey"
         pct: 12
       - name: "reduced-fat coconut milk"
@@ -174,7 +174,7 @@ nutrition:
     folate: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 20.1
+    minimallyProcessedPct: 20.3
     ultraProcessedPct: 5.7
     band: moderately-processed
     containsUltraProcessed: true

@@ -98,9 +98,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 214
-    energyKj: 893
+    energyKj: 895
     protein_g: 2.6
-    fat_g: 14
+    fat_g: 14.1
     satFat_g: 3.8
     carbs_g: 20.2
     fiber_g: 2.2
@@ -128,7 +128,7 @@ nutrition:
     score: 3
     band: low
     nrf: 1.1
-    nr: 21.5
+    nr: 21.6
     lim: 20.5
     penalties:
       satFat: 9
@@ -137,7 +137,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "semisweet chocolate (50–55 %)"
-        pct: 56
+        pct: 55
       - name: "graham crackers"
         pct: 16
       - name: "extra virgin olive oil"
@@ -148,8 +148,8 @@ nutrition:
     manganese: 13
     vitE: 11
   processing:
-    minimallyProcessedPct: 17.9
-    ultraProcessedPct: 66.3
+    minimallyProcessedPct: 17.8
+    ultraProcessedPct: 66.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -160,21 +160,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.523
-    estimatedShare: 0.082
+    load: 0.527
+    estimatedShare: 0.081
     ratios:
-      oligos: 0.523
+      oligos: 0.527
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.05
-      gos_g: 0.107
+      gos_g: 0.108
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.157
+      total_g: 0.158
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -170,8 +170,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 332
-    energyKj: 1389
+    energyKcal: 333
+    energyKj: 1393
     protein_g: 3.7
     fat_g: 17.6
     satFat_g: 1.6
@@ -202,7 +202,7 @@ nutrition:
     score: 4
     band: low
     nrf: 10.8
-    nr: 19.6
+    nr: 19.5
     lim: 8.8
     penalties:
       satFat: 2.5
@@ -213,7 +213,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 40
       - name: "vegetable oil"
-        pct: 39
+        pct: 38
       - name: "cornstarch"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)

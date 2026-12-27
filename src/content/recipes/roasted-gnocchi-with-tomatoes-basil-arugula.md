@@ -98,16 +98,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 400
-    energyKj: 1674
+    energyKcal: 403
+    energyKj: 1687
     protein_g: 10
     fat_g: 17.1
     satFat_g: 3.6
-    carbs_g: 54.1
+    carbs_g: 54
     fiber_g: 5.3
     sugar_g: 11.9
     sodium_mg: 383
-    availableCarb_g: 48.8
+    availableCarb_g: 48.7
   glycemic:
     gi: 60
     gl: 29
@@ -129,13 +129,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.9
-    nr: 48.6
-    lim: 8.7
+    nrf: 39.6
+    nr: 48.2
+    lim: 8.6
     penalties:
-      satFat: 4.5
+      satFat: 4.4
       freeSugar: 0
-      sodium: 4.2
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -143,7 +143,7 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 30
       - name: "cherry tomatoes"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -159,7 +159,7 @@ nutrition:
     folate: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 45.6
+    minimallyProcessedPct: 46
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

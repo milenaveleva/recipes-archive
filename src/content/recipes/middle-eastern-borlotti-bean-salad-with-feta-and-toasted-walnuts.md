@@ -156,19 +156,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 667
-    energyKj: 2791
+    energyKcal: 668
+    energyKj: 2795
     protein_g: 27.4
     fat_g: 32.1
     satFat_g: 8.5
-    carbs_g: 76.3
+    carbs_g: 75.4
     fiber_g: 18.3
     sugar_g: 12.4
     sodium_mg: 929
-    availableCarb_g: 57.9
+    availableCarb_g: 57.1
   glycemic:
     gi: 50
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -193,7 +193,7 @@ nutrition:
     penalties:
       satFat: 6.4
       freeSugar: 0.7
-      sodium: 6.1
+      sodium: 6
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"

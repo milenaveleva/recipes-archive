@@ -100,8 +100,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 558
-    energyKj: 2334
+    energyKcal: 560
+    energyKj: 2343
     protein_g: 20.6
     fat_g: 24.6
     satFat_g: 7.4
@@ -131,13 +131,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.5
-    nr: 36.2
+    nrf: 23.4
+    nr: 36.1
     lim: 12.7
     penalties:
       satFat: 6.6
       freeSugar: 0
-      sodium: 6.1
+      sodium: 6
     coverage: 1
     energySources:
       - name: "whole-wheat orzo pasta"
@@ -168,7 +168,7 @@ nutrition:
     calcium: 17
     potassium: 12
   processing:
-    minimallyProcessedPct: 81.8
+    minimallyProcessedPct: 81.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

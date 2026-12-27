@@ -62,22 +62,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 46
-    energyKj: 191
+    energyKj: 194
     protein_g: 0.3
     fat_g: 0.3
     satFat_g: 0
-    carbs_g: 10.5
+    carbs_g: 10.4
     fiber_g: 0.2
-    sugar_g: 5.3
-    sodium_mg: 6
-    availableCarb_g: 10.3
+    sugar_g: 5.4
+    sodium_mg: 7
+    availableCarb_g: 10.2
   glycemic:
     gi: 47
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 36
+    measuredGiPct: 33
   nutriScore:
     grade: C
     points: 4
@@ -91,21 +91,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.2
-    nr: 91.4
-    lim: 24.2
+    nrf: 66.5
+    nr: 90.8
+    lim: 24.3
     penalties:
       satFat: 0.2
-      freeSugar: 23.4
+      freeSugar: 23.5
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "cranberry juice"
-        pct: 45
+        pct: 46
       - name: "orange juice"
-        pct: 32
+        pct: 30
       - name: "lime juice"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

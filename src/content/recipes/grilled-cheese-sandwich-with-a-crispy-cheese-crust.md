@@ -77,14 +77,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 1169
-    energyKj: 4889
+    energyKj: 4893
     protein_g: 69.4
-    fat_g: 84.4
+    fat_g: 84.5
     satFat_g: 46.6
     carbs_g: 35.4
     fiber_g: 5.3
     sugar_g: 4
-    sodium_mg: 1722
+    sodium_mg: 1729
     availableCarb_g: 30.1
   glycemic:
     gi: 73
@@ -130,11 +130,11 @@ nutrition:
     niacin: 96
     copper: 93
     zinc: 91
-    manganese: 80
+    manganese: 81
     selenium: 78
     riboflavin: 76
     vitA: 73
-    magnesium: 35
+    magnesium: 36
     vitE: 34
     thiamin: 31
     vitK: 25

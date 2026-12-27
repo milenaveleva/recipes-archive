@@ -54,16 +54,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 872
+    energyKcal: 209
+    energyKj: 876
     protein_g: 21
     fat_g: 10.2
     satFat_g: 1.5
-    carbs_g: 10.5
+    carbs_g: 10.1
     fiber_g: 4.6
     sugar_g: 6.3
     sodium_mg: 72
-    availableCarb_g: 5.9
+    availableCarb_g: 5.4
   glycemic:
     gi: 57
     gl: 3
@@ -84,8 +84,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.8
-    nr: 86.2
+    nrf: 80.5
+    nr: 85.8
     lim: 5.3
     penalties:
       satFat: 3.5
@@ -96,7 +96,7 @@ nutrition:
       - name: "plain firm tofu"
         pct: 85
       - name: "beetroot"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -114,7 +114,7 @@ nutrition:
     riboflavin: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 14.9
+    minimallyProcessedPct: 15.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

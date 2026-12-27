@@ -217,8 +217,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 662
-    energyKj: 2771
+    energyKcal: 663
+    energyKj: 2775
     protein_g: 40.1
     fat_g: 21.1
     satFat_g: 2.9
@@ -248,9 +248,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.9
-    nr: 67.4
-    lim: 10.5
+    nrf: 56.8
+    nr: 67.3
+    lim: 10.4
     penalties:
       satFat: 2.2
       freeSugar: 1
@@ -260,7 +260,7 @@ nutrition:
       - name: "quinoa"
         pct: 43
       - name: "tempeh"
-        pct: 27
+        pct: 28
       - name: "frozen shelled edamame"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)

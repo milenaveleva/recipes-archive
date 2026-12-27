@@ -114,8 +114,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 513
-    energyKj: 2145
+    energyKcal: 515
+    energyKj: 2155
     protein_g: 16.5
     fat_g: 23.3
     satFat_g: 4.8
@@ -145,19 +145,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.9
-    nr: 32.9
-    lim: 9.1
+    nrf: 23.8
+    nr: 32.8
+    lim: 9
     penalties:
-      satFat: 4.7
+      satFat: 4.6
       freeSugar: 0.1
-      sodium: 4.4
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 56
+        pct: 55
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 17
       - name: "walnuts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -181,7 +181,7 @@ nutrition:
     calcium: 13
     potassium: 12
   processing:
-    minimallyProcessedPct: 89.9
+    minimallyProcessedPct: 90
     ultraProcessedPct: 0.8
     band: minimally-processed
     containsUltraProcessed: true

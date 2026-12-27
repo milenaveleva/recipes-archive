@@ -119,15 +119,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 102
-    energyKj: 426
+    energyKj: 429
     protein_g: 3.3
-    fat_g: 3.3
-    satFat_g: 0.5
-    carbs_g: 15.9
+    fat_g: 3.4
+    satFat_g: 0.6
+    carbs_g: 15.3
     fiber_g: 2.5
     sugar_g: 11.3
-    sodium_mg: 286
-    availableCarb_g: 13.4
+    sodium_mg: 294
+    availableCarb_g: 12.8
   glycemic:
     gi: 53
     gl: 6
@@ -149,13 +149,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48.2
-    nr: 63.9
-    lim: 15.7
+    nrf: 47.9
+    nr: 63.8
+    lim: 15.9
     penalties:
       satFat: 2.7
       freeSugar: 0.8
-      sodium: 12.2
+      sodium: 12.5
     coverage: 1
     energySources:
       - name: "Medjool dates"
@@ -163,7 +163,7 @@ nutrition:
       - name: "pumpkin seeds"
         pct: 31
       - name: "Dijon mustard"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -174,7 +174,7 @@ nutrition:
     thiamin: 16
     magnesium: 13
   processing:
-    minimallyProcessedPct: 91.5
+    minimallyProcessedPct: 90.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

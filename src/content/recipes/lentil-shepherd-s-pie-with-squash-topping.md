@@ -199,15 +199,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 434
-    energyKj: 1816
+    energyKj: 1815
     protein_g: 25.9
     fat_g: 4
     satFat_g: 0.6
-    carbs_g: 82.3
+    carbs_g: 81.8
     fiber_g: 17.4
     sugar_g: 14.5
-    sodium_mg: 455
-    availableCarb_g: 64.9
+    sodium_mg: 454
+    availableCarb_g: 64.4
   glycemic:
     gi: 30
     gl: 18
@@ -229,13 +229,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.2
+    nrf: 84.3
     nr: 89.7
     lim: 5.4
     penalties:
       satFat: 0.7
       freeSugar: 0.2
-      sodium: 4.6
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "brown lentils"

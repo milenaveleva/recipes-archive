@@ -111,8 +111,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 611
-    energyKj: 2558
+    energyKcal: 615
+    energyKj: 2574
     protein_g: 29.1
     fat_g: 46.2
     satFat_g: 19.7
@@ -120,14 +120,14 @@ nutrition:
     fiber_g: 11.3
     sugar_g: 14
     sodium_mg: 1788
-    availableCarb_g: 13.9
+    availableCarb_g: 13.8
   glycemic:
     gi: 35
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 31
+    measuredGiPct: 30
   nutriScore:
     grade: C
     points: 4
@@ -142,20 +142,20 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.7
-    nr: 51.5
-    lim: 28.8
+    nrf: 22.6
+    nr: 51.2
+    lim: 28.6
     penalties:
-      satFat: 16.1
+      satFat: 16
       freeSugar: 0
-      sodium: 12.7
+      sodium: 12.6
     coverage: 1
     energySources:
       - name: "mozzarella"
         pct: 41
       - name: "extra virgin olive oil"
         pct: 29
-      - name: "Parmesan"
+      - name: "aubergines"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -180,7 +180,7 @@ nutrition:
     magnesium: 21
     thiamin: 16
   processing:
-    minimallyProcessedPct: 46.3
+    minimallyProcessedPct: 46.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

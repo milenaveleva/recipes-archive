@@ -102,16 +102,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 30
-    energyKj: 126
+    energyKcal: 31
+    energyKj: 128
     protein_g: 1.7
     fat_g: 1.8
     satFat_g: 1.2
-    carbs_g: 2
+    carbs_g: 1.9
     fiber_g: 0.4
     sugar_g: 1.3
     sodium_mg: 76
-    availableCarb_g: 1.6
+    availableCarb_g: 1.5
   glycemic:
     gi: 26
     gl: 0
@@ -133,17 +133,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46
-    nr: 76.5
-    lim: 30.5
+    nrf: 45.4
+    nr: 75.4
+    lim: 30
     penalties:
-      satFat: 19.3
+      satFat: 19.1
       freeSugar: 0.1
-      sodium: 11
+      sodium: 10.8
     coverage: 1
     energySources:
       - name: "blue cheese"
-        pct: 57
+        pct: 56
       - name: "cherry tomatoes"
         pct: 16
       - name: "low-fat plain yoghurt"
@@ -151,7 +151,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 33.7
+    minimallyProcessedPct: 34.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

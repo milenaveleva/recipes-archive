@@ -77,16 +77,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1478
+    energyKcal: 352
+    energyKj: 1474
     protein_g: 8.7
     fat_g: 11.9
     satFat_g: 5.3
-    carbs_g: 57.7
+    carbs_g: 56.7
     fiber_g: 9.6
     sugar_g: 17.8
     sodium_mg: 180
-    availableCarb_g: 48.1
+    availableCarb_g: 47.2
   glycemic:
     gi: 53
     gl: 25
@@ -107,8 +107,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.7
-    nr: 38.9
+    nrf: 24.8
+    nr: 39
     lim: 14.2
     penalties:
       satFat: 7.4
@@ -121,7 +121,7 @@ nutrition:
       - name: "plain coconut yogurt"
         pct: 16
       - name: "frozen blueberries"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -139,8 +139,8 @@ nutrition:
     vitK: 12
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 74.1
-    ultraProcessedPct: 16.4
+    minimallyProcessedPct: 74
+    ultraProcessedPct: 16.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

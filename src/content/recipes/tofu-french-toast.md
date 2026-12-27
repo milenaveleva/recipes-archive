@@ -94,11 +94,11 @@ nutrition:
     protein_g: 19.4
     fat_g: 14.2
     satFat_g: 2.6
-    carbs_g: 32.2
+    carbs_g: 32.1
     fiber_g: 5.9
     sugar_g: 11.4
     sodium_mg: 216
-    availableCarb_g: 26.4
+    availableCarb_g: 26.3
   glycemic:
     gi: 63
     gl: 16
@@ -119,7 +119,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.3
+    nrf: 39.4
     nr: 52
     lim: 12.7
     penalties:
@@ -153,7 +153,7 @@ nutrition:
     vitB6: 11
   processing:
     minimallyProcessedPct: 30.6
-    ultraProcessedPct: 29.3
+    ultraProcessedPct: 29.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

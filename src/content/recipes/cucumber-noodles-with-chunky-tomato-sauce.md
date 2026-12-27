@@ -77,22 +77,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 63
-    energyKj: 263
+    energyKj: 265
     protein_g: 2.7
     fat_g: 0.6
     satFat_g: 0.1
-    carbs_g: 13.1
+    carbs_g: 12.4
     fiber_g: 2.8
     sugar_g: 6.7
     sodium_mg: 11
-    availableCarb_g: 10.3
+    availableCarb_g: 9.7
   glycemic:
     gi: 36
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 35
+    measuredGiPct: 36
   nutriScore:
     grade: A
     points: -5
@@ -107,8 +107,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 142.1
-    nr: 144.1
+    nrf: 140.8
+    nr: 142.7
     lim: 2
     penalties:
       satFat: 1
@@ -117,9 +117,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "English cucumber"
-        pct: 54
+        pct: 53
       - name: "tomatoes"
-        pct: 36
+        pct: 37
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

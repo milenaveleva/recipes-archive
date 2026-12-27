@@ -61,19 +61,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 998
+    energyKcal: 236
+    energyKj: 987
     protein_g: 9.8
     fat_g: 1.7
     satFat_g: 0.5
-    carbs_g: 49.6
+    carbs_g: 46.6
     fiber_g: 7.3
     sugar_g: 20.6
     sodium_mg: 13968
-    availableCarb_g: 42.3
+    availableCarb_g: 39.3
   glycemic:
-    gi: 38
-    gl: 15
+    gi: 37
+    gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -92,13 +92,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -139.2
-    nr: 116.6
-    lim: 255.7
+    nrf: -140.6
+    nr: 117.8
+    lim: 258.4
     penalties:
       satFat: 1
       freeSugar: 0
-      sodium: 254.7
+      sodium: 257.4
     coverage: 1
     energySources:
       - name: "pickling cucumbers"

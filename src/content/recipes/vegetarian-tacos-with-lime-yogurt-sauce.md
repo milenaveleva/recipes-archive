@@ -137,16 +137,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 486
-    energyKj: 2034
+    energyKcal: 487
+    energyKj: 2040
     protein_g: 10.2
     fat_g: 32.3
     satFat_g: 5.4
-    carbs_g: 43.5
+    carbs_g: 43.3
     fiber_g: 9.6
     sugar_g: 9.6
-    sodium_mg: 173
-    availableCarb_g: 33.8
+    sodium_mg: 175
+    availableCarb_g: 33.7
   glycemic:
     gi: 54
     gl: 18
@@ -168,11 +168,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 49.6
+    nrf: 42.4
+    nr: 49.5
     lim: 7.2
     penalties:
-      satFat: 5.6
+      satFat: 5.5
       freeSugar: 0.1
       sodium: 1.6
     coverage: 1
@@ -182,7 +182,7 @@ nutrition:
       - name: "ripe avocados"
         pct: 25
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -207,7 +207,7 @@ nutrition:
     zinc: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 65.2
+    minimallyProcessedPct: 65.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

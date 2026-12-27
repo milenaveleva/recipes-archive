@@ -58,18 +58,18 @@ nutrition:
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 9.1
+    carbs_g: 8.9
     fiber_g: 0.8
     sugar_g: 7.8
     sodium_mg: 36
-    availableCarb_g: 8.4
+    availableCarb_g: 8.2
   glycemic:
     gi: 58
     gl: 5
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 80
   nutriScore:
     grade: C
     points: 7
@@ -83,9 +83,9 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.4
+    nrf: -9.5
     nr: 30.9
-    lim: 40.3
+    lim: 40.4
     penalties:
       satFat: 0.1
       freeSugar: 35.9
@@ -95,14 +95,14 @@ nutrition:
       - name: "sugar"
         pct: 72
       - name: "fresh cranberries"
-        pct: 17
+        pct: 16
       - name: "prepared horseradish"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 88.5
-    ultraProcessedPct: 11.5
+    minimallyProcessedPct: 88.4
+    ultraProcessedPct: 11.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

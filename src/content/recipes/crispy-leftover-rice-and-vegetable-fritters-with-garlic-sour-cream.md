@@ -150,19 +150,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 373
-    energyKj: 1562
+    energyKcal: 372
+    energyKj: 1558
     protein_g: 15.4
     fat_g: 19.8
     satFat_g: 7.3
-    carbs_g: 35.4
+    carbs_g: 35
     fiber_g: 4.2
     sugar_g: 4.4
     sodium_mg: 885
-    availableCarb_g: 31.2
+    availableCarb_g: 30.8
   glycemic:
     gi: 64
-    gl: 19
+    gl: 18
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -181,9 +181,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.3
+    nrf: 26.2
     nr: 46.6
-    lim: 20.3
+    lim: 20.4
     penalties:
       satFat: 9.8
       freeSugar: 0.2
@@ -199,7 +199,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 64
+    manganese: 63
     vitK: 59
     selenium: 38
     niacin: 34
@@ -213,16 +213,16 @@ nutrition:
     thiamin: 20
     calcium: 20
     vitC: 19
-    magnesium: 19
     pantothenicAcid: 18
+    magnesium: 18
     vitB12: 17
     choline: 15
     folate: 12
     iron: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 62.9
-    ultraProcessedPct: 37.1
+    minimallyProcessedPct: 62.6
+    ultraProcessedPct: 37.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -234,21 +234,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.059
+    load: 8.041
     estimatedShare: 0
     ratios:
-      oligos: 8.059
+      oligos: 8.041
       fructose: 1.063
       polyols: 1.037
       lactose: 0.068
     perServing:
-      fructan_g: 1.485
-      gos_g: 0.207
+      fructan_g: 1.481
+      gos_g: 0.206
       excessFructose_g: 0.16
       lactose_g: 0.068
       sorbitol_g: 0.021
       mannitol_g: 0.207
-      total_g: 2.148
+      total_g: 2.143
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

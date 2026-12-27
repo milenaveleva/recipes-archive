@@ -55,16 +55,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 190
-    energyKj: 794
+    energyKcal: 188
+    energyKj: 787
     protein_g: 0.3
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 46.6
+    carbs_g: 45.1
     fiber_g: 0.5
     sugar_g: 41.6
     sodium_mg: 16
-    availableCarb_g: 46.1
+    availableCarb_g: 44.5
   glycemic:
     gi: 51
     gl: 23
@@ -85,17 +85,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -32.5
-    nr: 11.9
-    lim: 44.4
+    nrf: -32.8
+    nr: 12
+    lim: 44.8
     penalties:
       satFat: 0.2
-      freeSugar: 43.9
+      freeSugar: 44.2
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "apple juice"
-        pct: 62
+        pct: 61
       - name: "raw honey"
         pct: 37
     version: NRF9.3 (vitamin E, free sugars)

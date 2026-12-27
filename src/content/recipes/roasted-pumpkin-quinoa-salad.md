@@ -202,16 +202,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 945
+    energyKcal: 227
+    energyKj: 948
     protein_g: 4.7
     fat_g: 10.7
     satFat_g: 1.4
-    carbs_g: 30.1
+    carbs_g: 29.7
     fiber_g: 5
     sugar_g: 10.6
     sodium_mg: 5
-    availableCarb_g: 25
+    availableCarb_g: 24.7
   glycemic:
     gi: 56
     gl: 14
@@ -233,9 +233,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.1
-    nr: 70.3
-    lim: 5.2
+    nrf: 64.9
+    nr: 70
+    lim: 5.1
     penalties:
       satFat: 3.2
       freeSugar: 1.9
@@ -245,7 +245,7 @@ nutrition:
       - name: "kabocha squash"
         pct: 29
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 26
       - name: "quinoa"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)

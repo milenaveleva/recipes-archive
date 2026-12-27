@@ -89,23 +89,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 54
-    energyKj: 228
+    energyKcal: 55
+    energyKj: 230
     protein_g: 0.1
     fat_g: 2.3
     satFat_g: 0.4
-    carbs_g: 8.6
+    carbs_g: 8.4
     fiber_g: 0.6
     sugar_g: 7.4
     sodium_mg: 30
-    availableCarb_g: 8
+    availableCarb_g: 7.8
   glycemic:
-    gi: 61
+    gi: 62
     gl: 5
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 85
   nutriScore:
     grade: C
     points: 5
@@ -119,13 +119,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.8
-    nr: 19.6
-    lim: 27.3
+    nrf: -7.7
+    nr: 19.4
+    lim: 27.1
     penalties:
-      satFat: 3.3
-      freeSugar: 21.7
-      sodium: 2.4
+      satFat: 3.2
+      freeSugar: 21.5
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "light brown sugar"

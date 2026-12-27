@@ -127,16 +127,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 461
-    energyKj: 1928
+    energyKcal: 460
+    energyKj: 1925
     protein_g: 15
     fat_g: 21.6
     satFat_g: 8.4
-    carbs_g: 54.7
+    carbs_g: 53.7
     fiber_g: 6.5
     sugar_g: 10.2
     sodium_mg: 1217
-    availableCarb_g: 48.3
+    availableCarb_g: 47.3
   glycemic:
     gi: 63
     gl: 25
@@ -162,7 +162,7 @@ nutrition:
     nr: 36.3
     lim: 21
     penalties:
-      satFat: 9.1
+      satFat: 9.2
       freeSugar: 0.4
       sodium: 11.5
     coverage: 1
@@ -180,13 +180,13 @@ nutrition:
     thiamin: 40
     niacin: 36
     riboflavin: 35
-    folate: 33
+    folate: 32
     copper: 28
     vitB6: 27
     vitA: 25
     phosphorus: 25
     calcium: 21
-    zinc: 20
+    zinc: 19
     manganese: 19
     vitC: 18
     pantothenicAcid: 16
@@ -196,7 +196,7 @@ nutrition:
     vitB12: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 39.6
+    minimallyProcessedPct: 39.4
     ultraProcessedPct: 3
     band: moderately-processed
     containsUltraProcessed: true
@@ -207,21 +207,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 38.967
+    load: 38.961
     estimatedShare: 0.051
     ratios:
-      oligos: 38.967
+      oligos: 38.961
       fructose: 0.114
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 7.356
-      gos_g: 0.539
+      fructan_g: 7.355
+      gos_g: 0.538
       excessFructose_g: 0.017
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 7.912
+      total_g: 7.91
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

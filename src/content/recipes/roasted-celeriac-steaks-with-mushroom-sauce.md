@@ -122,16 +122,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 395
-    energyKj: 1651
+    energyKcal: 396
+    energyKj: 1655
     protein_g: 7.9
-    fat_g: 28.6
+    fat_g: 28.7
     satFat_g: 3.5
-    carbs_g: 31.6
+    carbs_g: 31.3
     fiber_g: 5.8
     sugar_g: 7.7
-    sodium_mg: 443
-    availableCarb_g: 20.3
+    sodium_mg: 444
+    availableCarb_g: 20.1
   glycemic:
     gi: 28
     gl: 7
@@ -154,7 +154,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 39.9
-    nr: 49.4
+    nr: 49.3
     lim: 9.4
     penalties:
       satFat: 4.5
@@ -173,7 +173,7 @@ nutrition:
   micronutrients:
     vitK: 149
     copper: 71
-    vitE: 56
+    vitE: 57
     riboflavin: 40
     selenium: 40
     pantothenicAcid: 39
@@ -190,8 +190,8 @@ nutrition:
     folate: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 79.8
-    ultraProcessedPct: 20.2
+    minimallyProcessedPct: 79.5
+    ultraProcessedPct: 20.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -205,18 +205,18 @@ nutrition:
     load: 34.225
     estimatedShare: 0.051
     ratios:
-      oligos: 8.995
+      oligos: 9.008
       fructose: 3.374
       polyols: 34.225
       lactose: 0
     perServing:
       fructan_g: 1.509
-      gos_g: 0.384
+      gos_g: 0.388
       excessFructose_g: 0.506
       lactose_g: 0
       sorbitol_g: 0.371
       mannitol_g: 6.845
-      total_g: 9.615
+      total_g: 9.619
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

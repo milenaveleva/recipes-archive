@@ -105,15 +105,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 507
-    energyKj: 2121
+    energyKj: 2123
     protein_g: 20.1
     fat_g: 23.3
     satFat_g: 3.4
-    carbs_g: 56.1
+    carbs_g: 55.9
     fiber_g: 4
     sugar_g: 3.9
     sodium_mg: 982
-    availableCarb_g: 52.1
+    availableCarb_g: 51.9
   glycemic:
     gi: 50
     gl: 25
@@ -135,7 +135,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 27.1
-    nr: 39.1
+    nr: 39
     lim: 11.9
     penalties:
       satFat: 3.3
@@ -146,7 +146,7 @@ nutrition:
       - name: "brown rice noodles"
         pct: 34
       - name: "smoked tofu"
-        pct: 26
+        pct: 27
       - name: "extra virgin olive oil"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
@@ -165,7 +165,7 @@ nutrition:
     zinc: 16
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 71.2
+    minimallyProcessedPct: 71
     ultraProcessedPct: 2.4
     band: minimally-processed
     containsUltraProcessed: true

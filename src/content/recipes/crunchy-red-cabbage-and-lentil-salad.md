@@ -184,22 +184,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 443
-    energyKj: 1853
+    energyKj: 1855
     protein_g: 23.3
     fat_g: 23.5
     satFat_g: 3.6
-    carbs_g: 42.8
+    carbs_g: 41.8
     fiber_g: 16.2
     sugar_g: 5.9
-    sodium_mg: 155
-    availableCarb_g: 26.6
+    sodium_mg: 160
+    availableCarb_g: 25.7
   glycemic:
     gi: 23
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 69
   nutriScore:
     grade: A
     points: -6
@@ -214,13 +214,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.6
+    nrf: 61.5
     nr: 68.3
     lim: 6.8
     penalties:
       satFat: 4.1
       freeSugar: 1.1
-      sodium: 1.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "black lentils"
@@ -250,9 +250,9 @@ nutrition:
     pantothenicAcid: 16
     calcium: 14
     vitA: 11
-    vitE: 10
+    vitE: 11
   processing:
-    minimallyProcessedPct: 98.3
+    minimallyProcessedPct: 98.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -154,18 +154,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 842
-    energyKj: 3523
+    energyKj: 3522
     protein_g: 26.2
     fat_g: 46.6
     satFat_g: 13.2
-    carbs_g: 85.9
+    carbs_g: 84.7
     fiber_g: 12.7
     sugar_g: 5.5
     sodium_mg: 344
-    availableCarb_g: 73.2
+    availableCarb_g: 72
   glycemic:
     gi: 74
-    gl: 51
+    gl: 50
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -224,8 +224,8 @@ nutrition:
     choline: 15
     vitA: 13
   processing:
-    minimallyProcessedPct: 80.2
-    ultraProcessedPct: 19.8
+    minimallyProcessedPct: 80.1
+    ultraProcessedPct: 19.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

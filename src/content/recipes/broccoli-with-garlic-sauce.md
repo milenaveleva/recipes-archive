@@ -120,23 +120,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 617
+    energyKcal: 147
+    energyKj: 614
     protein_g: 5.2
     fat_g: 4.6
     satFat_g: 0.8
-    carbs_g: 23.8
+    carbs_g: 22.8
     fiber_g: 4.6
     sugar_g: 10.2
     sodium_mg: 750
-    availableCarb_g: 18.7
+    availableCarb_g: 17.6
   glycemic:
-    gi: 50
-    gl: 9
+    gi: 51
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 11
+    measuredGiPct: 12
   nutriScore:
     grade: B
     points: 2
@@ -151,13 +151,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 107.5
-    nr: 142.5
-    lim: 35
+    nrf: 108
+    nr: 143.3
+    lim: 35.2
     penalties:
       satFat: 2.6
-      freeSugar: 10.3
-      sodium: 22.1
+      freeSugar: 10.4
+      sodium: 22.2
     coverage: 1
     energySources:
       - name: "broccoli florets"
@@ -184,7 +184,7 @@ nutrition:
     phosphorus: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 72.9
+    minimallyProcessedPct: 72.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

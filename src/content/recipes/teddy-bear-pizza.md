@@ -99,16 +99,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 615
-    energyKj: 2574
+    energyKcal: 617
+    energyKj: 2582
     protein_g: 18.6
     fat_g: 39.9
     satFat_g: 8.1
-    carbs_g: 49.7
+    carbs_g: 49.6
     fiber_g: 8.8
     sugar_g: 7.8
     sodium_mg: 473
-    availableCarb_g: 41
+    availableCarb_g: 40.8
   glycemic:
     gi: 55
     gl: 22
@@ -130,8 +130,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.7
-    nr: 45.6
+    nrf: 35.6
+    nr: 45.5
     lim: 9.9
     penalties:
       satFat: 6.6
@@ -140,7 +140,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "rapeseed oil"
-        pct: 40
+        pct: 39
       - name: "whole spelt flour"
         pct: 28
       - name: "mozzarella or maasdam cheese"

@@ -114,8 +114,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1199
+    energyKcal: 289
+    energyKj: 1208
     protein_g: 6
     fat_g: 17.8
     satFat_g: 3.3
@@ -145,9 +145,9 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 142.4
-    nr: 150.8
-    lim: 8.4
+    nrf: 141.3
+    nr: 149.7
+    lim: 8.3
     penalties:
       satFat: 5.8
       freeSugar: 2.2
@@ -157,7 +157,7 @@ nutrition:
       - name: "avocado"
         pct: 64
       - name: "cherry tomatoes"
-        pct: 12
+        pct: 13
       - name: "red bell pepper"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)

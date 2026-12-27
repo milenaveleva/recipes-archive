@@ -134,15 +134,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 305
-    energyKj: 1274
+    energyKj: 1277
     protein_g: 10.5
     fat_g: 16.4
     satFat_g: 2.9
-    carbs_g: 31.1
+    carbs_g: 30.9
     fiber_g: 4.5
     sugar_g: 6.4
     sodium_mg: 913
-    availableCarb_g: 26.6
+    availableCarb_g: 26.4
   glycemic:
     gi: 62
     gl: 14
@@ -176,7 +176,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 36
       - name: "slices whole-wheat sourdough bread"
-        pct: 32
+        pct: 31
       - name: "eggs"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -198,7 +198,7 @@ nutrition:
     vitK: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 64.4
+    minimallyProcessedPct: 64.5
     ultraProcessedPct: 4.1
     band: minimally-processed
     containsUltraProcessed: true

@@ -120,16 +120,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 456
-    energyKj: 1908
+    energyKcal: 457
+    energyKj: 1910
     protein_g: 25.9
     fat_g: 17.7
     satFat_g: 5.5
-    carbs_g: 51.2
+    carbs_g: 51
     fiber_g: 6.2
     sugar_g: 9
     sodium_mg: 1067
-    availableCarb_g: 45
+    availableCarb_g: 44.8
   glycemic:
     gi: 66
     gl: 29
@@ -151,8 +151,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.5
-    nr: 42.5
+    nrf: 24.4
+    nr: 42.4
     lim: 18
     penalties:
       satFat: 6
@@ -161,7 +161,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat sesame burger buns"
-        pct: 39
+        pct: 38
       - name: "plant-based burger patties"
         pct: 25
       - name: "sunflower oil"

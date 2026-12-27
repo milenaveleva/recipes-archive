@@ -125,16 +125,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 515
-    energyKj: 2153
-    protein_g: 19.3
+    energyKcal: 513
+    energyKj: 2146
+    protein_g: 19.2
     fat_g: 23.2
     satFat_g: 9.7
-    carbs_g: 60.9
+    carbs_g: 60.2
     fiber_g: 7.7
     sugar_g: 12.4
     sodium_mg: 1316
-    availableCarb_g: 53.2
+    availableCarb_g: 52.5
   glycemic:
     gi: 61
     gl: 27
@@ -157,12 +157,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 16.8
-    nr: 37.6
+    nr: 37.7
     lim: 20.8
     penalties:
       satFat: 9.4
       freeSugar: 0.3
-      sodium: 11.1
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "Comté cheese"
@@ -182,7 +182,7 @@ nutrition:
     riboflavin: 34
     calcium: 34
     folate: 30
-    manganese: 29
+    manganese: 28
     vitB6: 26
     zinc: 26
     vitB12: 22
@@ -191,11 +191,11 @@ nutrition:
     vitA: 16
     vitK: 16
     vitE: 15
-    iron: 13
     potassium: 13
+    iron: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 38.9
+    minimallyProcessedPct: 38.7
     ultraProcessedPct: 3.2
     band: moderately-processed
     containsUltraProcessed: true
@@ -206,21 +206,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 47.266
+    load: 47.255
     estimatedShare: 0.051
     ratios:
-      oligos: 47.266
+      oligos: 47.255
       fructose: 0.02
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 8.92
-      gos_g: 0.644
+      fructan_g: 8.917
+      gos_g: 0.643
       excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 9.567
+      total_g: 9.564
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

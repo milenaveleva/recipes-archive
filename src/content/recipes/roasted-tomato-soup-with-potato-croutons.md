@@ -138,23 +138,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1684
+    energyKcal: 406
+    energyKj: 1700
     protein_g: 14.3
     fat_g: 2.1
     satFat_g: 0.4
-    carbs_g: 89.7
+    carbs_g: 87.7
     fiber_g: 16.4
     sugar_g: 28.7
     sodium_mg: 590
-    availableCarb_g: 73.2
+    availableCarb_g: 71.2
   glycemic:
     gi: 63
-    gl: 42
+    gl: 41
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: -2
@@ -169,19 +169,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 103.1
-    nr: 112.2
-    lim: 9.1
+    nrf: 102.1
+    nr: 111.1
+    lim: 9
     penalties:
       satFat: 0.5
       freeSugar: 2.2
-      sodium: 6.4
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "potatoes"
         pct: 47
       - name: "plum tomatoes"
-        pct: 31
+        pct: 32
       - name: "shallots"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
@@ -207,8 +207,8 @@ nutrition:
     choline: 15
     calcium: 12
   processing:
-    minimallyProcessedPct: 97.6
-    ultraProcessedPct: 2.4
+    minimallyProcessedPct: 97.7
+    ultraProcessedPct: 2.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
