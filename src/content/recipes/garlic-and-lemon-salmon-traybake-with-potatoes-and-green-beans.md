@@ -121,7 +121,7 @@ nutrition:
     satFat_g: 5.5
     carbs_g: 30.6
     fiber_g: 5.1
-    sugar_g: 3.8
+    sugar_g: 4.2
     sodium_mg: 106
     availableCarb_g: 25.4
   glycemic:
@@ -152,7 +152,7 @@ nutrition:
       satFat: 5.4
       freeSugar: 0.2
       sodium: 0.9
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "salmon fillets"
         pct: 52

@@ -89,9 +89,9 @@ ingredients:
     quantity: 300
     unit: ml
     item: vegetable broth
-    grams: 280.2
+    grams: 300
     milliliters: 300
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 700 ml tomato passata
@@ -142,16 +142,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 560
-    energyKj: 2342
+    energyKcal: 559
+    energyKj: 2339
     protein_g: 23.4
-    fat_g: 12.8
-    satFat_g: 1.9
-    carbs_g: 95.8
-    fiber_g: 16.1
-    sugar_g: 14.5
-    sodium_mg: 712
-    availableCarb_g: 79.4
+    fat_g: 12.9
+    satFat_g: 2
+    carbs_g: 95.4
+    fiber_g: 16.3
+    sugar_g: 14.3
+    sodium_mg: 827
+    availableCarb_g: 78.9
   glycemic:
     gi: 41
     gl: 32
@@ -173,14 +173,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.3
-    nr: 61.2
-    lim: 7.9
+    nrf: 52.1
+    nr: 61
+    lim: 8.9
     penalties:
-      satFat: 1.7
+      satFat: 1.8
       freeSugar: 0.7
-      sodium: 5.5
-    coverage: 1
+      sodium: 6.4
+    coverage: 0.99
     energySources:
       - name: "whole-wheat spaghetti"
         pct: 49
@@ -193,51 +193,50 @@ nutrition:
   micronutrients:
     manganese: 150
     selenium: 116
-    copper: 113
+    copper: 112
     niacin: 76
     vitE: 47
     potassium: 47
     magnesium: 46
-    thiamin: 43
     vitB6: 42
+    thiamin: 41
     phosphorus: 37
     zinc: 36
-    vitA: 32
-    vitK: 31
-    pantothenicAcid: 31
+    vitA: 31
     iron: 31
+    vitK: 30
+    pantothenicAcid: 30
     vitC: 25
     folate: 25
-    riboflavin: 24
+    riboflavin: 23
     calcium: 10
   processing:
-    minimallyProcessedPct: 72.8
-    ultraProcessedPct: 12.9
+    minimallyProcessedPct: 72.9
+    ultraProcessedPct: 12.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "vegan plant-based mince"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.53
-    estimatedShare: 0.187
+    load: 10.289
+    estimatedShare: 0.169
     ratios:
-      oligos: 10.53
+      oligos: 10.289
       fructose: 1.847
       polyols: 2.556
       lactose: 0
     perServing:
-      fructan_g: 1.834
-      gos_g: 0.486
+      fructan_g: 1.788
+      gos_g: 0.484
       excessFructose_g: 0.277
       lactose_g: 0
       sorbitol_g: 0.032
       mannitol_g: 0.511
-      total_g: 3.14
+      total_g: 3.092
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

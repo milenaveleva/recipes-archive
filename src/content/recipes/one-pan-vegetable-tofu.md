@@ -120,9 +120,9 @@ ingredients:
     quantity: 150
     unit: ml
     item: vegetable stock
-    grams: 140.1
+    grams: 150
     milliliters: 150
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 2 tbsp honey
@@ -148,17 +148,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 371
-    energyKj: 1554
+    energyKj: 1552
     protein_g: 22.9
     fat_g: 16.4
     satFat_g: 2
-    carbs_g: 37.3
-    fiber_g: 7.6
-    sugar_g: 17.6
-    sodium_mg: 829
-    availableCarb_g: 28.8
+    carbs_g: 37.1
+    fiber_g: 7.7
+    sugar_g: 17.5
+    sodium_mg: 886
+    availableCarb_g: 28.6
   glycemic:
-    gi: 58
+    gi: 59
     gl: 16
     giBand: medium
     glBand: medium
@@ -178,17 +178,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 91.9
+    nrf: 91
     nr: 108.9
-    lim: 17.1
+    lim: 17.8
     penalties:
-      satFat: 2.6
+      satFat: 2.7
       freeSugar: 4.7
-      sodium: 9.7
+      sodium: 10.4
     coverage: 1
     energySources:
       - name: "plain firm tofu"
-        pct: 41
+        pct: 42
       - name: "rapeseed oil"
         pct: 17
       - name: "honey"
@@ -200,12 +200,12 @@ nutrition:
     vitK: 96
     manganese: 79
     calcium: 59
-    copper: 59
-    vitA: 40
+    copper: 58
+    vitA: 39
     niacin: 37
     selenium: 37
     vitB6: 32
-    riboflavin: 29
+    riboflavin: 28
     folate: 26
     magnesium: 26
     phosphorus: 26
@@ -217,31 +217,29 @@ nutrition:
     potassium: 19
   processing:
     minimallyProcessedPct: 55.1
-    ultraProcessedPct: 0.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.326
-    estimatedShare: 0.157
+    load: 10.206
+    estimatedShare: 0.147
     ratios:
-      oligos: 10.326
+      oligos: 10.206
       fructose: 5.517
       polyols: 1.942
       lactose: 0.158
     perServing:
-      fructan_g: 1.793
-      gos_g: 0.362
+      fructan_g: 1.769
+      gos_g: 0.361
       excessFructose_g: 0.827
       lactose_g: 0.158
       sorbitol_g: 0.372
       mannitol_g: 0.388
-      total_g: 3.9
+      total_g: 3.876
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -43,9 +43,9 @@ ingredients:
     quantity: 750
     unit: ml
     item: vegetable broth
-    grams: 700.6
+    grams: 750
     milliliters: 750
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -111,23 +111,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1497
-    protein_g: 7.3
-    fat_g: 17.1
-    satFat_g: 2.4
-    carbs_g: 47
-    fiber_g: 6.3
-    sugar_g: 8.5
-    sodium_mg: 678
-    availableCarb_g: 40.7
+    energyKcal: 356
+    energyKj: 1489
+    protein_g: 7.2
+    fat_g: 17.3
+    satFat_g: 2.7
+    carbs_g: 46.1
+    fiber_g: 6.7
+    sugar_g: 7.9
+    sodium_mg: 966
+    availableCarb_g: 39.5
   glycemic:
-    gi: 52
+    gi: 54
     gl: 21
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 33
+    measuredGiPct: 34
   nutriScore:
     grade: B
     points: 2
@@ -142,14 +142,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.8
-    nr: 40.7
-    lim: 11.8
+    nrf: 23.9
+    nr: 39.8
+    lim: 15.9
     penalties:
-      satFat: 3.4
+      satFat: 3.8
       freeSugar: 0.2
-      sodium: 8.2
-    coverage: 1
+      sodium: 11.8
+    coverage: 0.98
     energySources:
       - name: "chestnuts"
         pct: 25
@@ -162,47 +162,45 @@ nutrition:
   micronutrients:
     vitE: 29
     vitC: 28
-    niacin: 23
     folate: 23
-    copper: 21
-    thiamin: 19
+    niacin: 22
+    copper: 19
     selenium: 18
-    vitB6: 16
-    iron: 14
-    magnesium: 13
-    phosphorus: 13
+    thiamin: 16
+    vitB6: 15
+    iron: 13
     potassium: 13
-    riboflavin: 12
-    pantothenicAcid: 12
-    manganese: 11
+    magnesium: 12
+    phosphorus: 12
+    pantothenicAcid: 10
+    manganese: 10
   processing:
-    minimallyProcessedPct: 36.9
-    ultraProcessedPct: 18.7
+    minimallyProcessedPct: 37.1
+    ultraProcessedPct: 16.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.931
-    estimatedShare: 0.094
+    load: 28.327
+    estimatedShare: 0.076
     ratios:
-      oligos: 28.931
+      oligos: 28.327
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 5.293
-      gos_g: 0.704
+      fructan_g: 5.177
+      gos_g: 0.7
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.997
+      total_g: 5.877
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

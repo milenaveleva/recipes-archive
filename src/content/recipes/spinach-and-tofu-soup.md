@@ -77,9 +77,9 @@ ingredients:
     quantity: 1.2
     unit: l
     item: vegetable broth
-    grams: 1120.9
+    grams: 1200
     milliliters: 1200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -140,90 +140,87 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 76
-    energyKj: 316
-    protein_g: 3.8
-    fat_g: 4.6
-    satFat_g: 0.6
-    carbs_g: 5.2
-    fiber_g: 0.8
-    sugar_g: 2.4
-    sodium_mg: 713
-    availableCarb_g: 4.2
+    energyKcal: 73
+    energyKj: 306
+    protein_g: 3.7
+    fat_g: 5
+    satFat_g: 1
+    carbs_g: 4.1
+    fiber_g: 1.3
+    sugar_g: 1.6
+    sodium_mg: 1083
+    availableCarb_g: 2.6
   glycemic:
-    gi: 20
+    gi: 30
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 16
+    measuredGiPct: 23
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.004
   balance:
-    score: 5
-    band: moderate
-    nrf: 17.2
-    nr: 64.8
-    lim: 47.6
+    score: 1
+    band: poor
+    nrf: -13.8
+    nr: 60.2
+    lim: 74
     penalties:
-      satFat: 3.7
-      freeSugar: 2.9
-      sodium: 41
-    coverage: 1
+      satFat: 6.6
+      freeSugar: 3
+      sodium: 64.4
+    coverage: 0.87
     energySources:
       - name: "rapeseed oil"
-        pct: 32
+        pct: 33
       - name: "firm tofu"
-        pct: 27
+        pct: 28
       - name: "vegetable broth"
-        pct: 16
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 48
-    copper: 24
-    pantothenicAcid: 17
-    manganese: 14
-    riboflavin: 12
-    niacin: 11
+    vitK: 47
+    copper: 21
+    pantothenicAcid: 14
+    manganese: 13
     selenium: 10
   processing:
-    minimallyProcessedPct: 55.8
-    ultraProcessedPct: 16.1
-    band: moderately-processed
+    minimallyProcessedPct: 57.8
+    ultraProcessedPct: 0.4
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "chili paste"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.432
-    estimatedShare: 0.781
+    load: 1.659
+    estimatedShare: 0.682
     ratios:
-      oligos: 2.432
+      oligos: 1.659
       fructose: 0.313
       polyols: 1.065
       lactose: 0
     perServing:
-      fructan_g: 0.455
-      gos_g: 0.042
+      fructan_g: 0.306
+      gos_g: 0.036
       excessFructose_g: 0.047
       lactose_g: 0
       sorbitol_g: 0.017
       mannitol_g: 0.213
-      total_g: 0.774
+      total_g: 0.62
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

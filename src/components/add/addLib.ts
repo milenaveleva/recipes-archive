@@ -143,6 +143,8 @@ export interface IngredientRow {
   canned?: boolean;
   /** An excluded aromatic simmered in the dish's liquid (counted by the FODMAP estimate). */
   infused?: boolean;
+  /** The recipe's own yield (a stock scored as what it makes): scored and shown, never bought. */
+  yieldLine?: boolean;
   /** The stored group header the line belongs to ("For the sauce"), carried through an edit. */
   group?: string;
 }
@@ -434,6 +436,7 @@ export function normalizeRows(
     proxyOk: r.proxyFdcId != null && r.proxyFdcId === r.selectedFdcId,
     eatenFraction: r.eatenFraction ?? null,
     canned: r.canned,
+    yieldLine: r.yieldLine,
   }));
   const steps = splitLines(form.instructions);
   const { value, changes } = normalizeRecipe(
@@ -468,6 +471,7 @@ export function normalizeRows(
     if (line.proxyOk) row.proxyFdcId = row.selectedFdcId;
     if (line.eatenFraction != null) row.eatenFraction = line.eatenFraction;
     if (line.canned) row.canned = true;
+    if (line.yieldLine) row.yieldLine = true;
     out.push(row);
   });
   // The method is written back only when a step changed, so its own line structure survives.
@@ -562,6 +566,7 @@ function rowToDraftIngredient(row: IngredientRow): DraftIngredient {
     liquid: row.liquid ?? undefined,
     canned: row.canned ? true : undefined,
     infused: row.infused && row.excludeFromNutrition ? true : undefined,
+    yieldLine: row.yieldLine ? true : undefined,
   };
 }
 
@@ -653,6 +658,7 @@ export interface StoredIngredient {
   liquid?: string;
   canned?: boolean;
   infused?: boolean;
+  yieldLine?: boolean;
 }
 
 /** The stored recipe frontmatter fields the editor re-seeds the form from. */
@@ -730,6 +736,7 @@ export function rowsFromIngredients(ingredients: StoredIngredient[]): Ingredient
       liquid: ing.liquid === 'kept' || ing.liquid === 'drained' ? ing.liquid : null,
       ...(ing.canned === true ? { canned: true } : {}),
       ...(ing.infused === true ? { infused: true } : {}),
+      ...(ing.yieldLine === true ? { yieldLine: true } : {}),
       ...(ing.group ? { group: ing.group } : {}),
     };
   });

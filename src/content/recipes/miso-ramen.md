@@ -114,9 +114,9 @@ ingredients:
     quantity: 960
     unit: ml
     item: vegetable broth
-    grams: 896.7
+    grams: 960
     milliliters: 960
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -201,26 +201,26 @@ ingredients:
     cooking: blanched
 nutrition:
   perServing:
-    energyKcal: 638
-    energyKj: 2671
-    protein_g: 29.5
-    fat_g: 19.1
-    satFat_g: 3.8
-    carbs_g: 93.4
-    fiber_g: 15.1
-    sugar_g: 14.5
-    sodium_mg: 2684
-    availableCarb_g: 77.5
+    energyKcal: 633
+    energyKj: 2650
+    protein_g: 29.4
+    fat_g: 19.8
+    satFat_g: 4.6
+    carbs_g: 91.2
+    fiber_g: 16.1
+    sugar_g: 13.1
+    sodium_mg: 3423
+    availableCarb_g: 74.3
   glycemic:
-    gi: 48
+    gi: 50
     gl: 36
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 81
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -232,14 +232,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27
-    nr: 48.7
-    lim: 21.7
+    nrf: 19.9
+    nr: 47.5
+    lim: 27.6
     penalties:
-      satFat: 3
+      satFat: 3.6
       freeSugar: 0.5
-      sodium: 18.3
-    coverage: 1
+      sodium: 23.5
+    coverage: 0.97
     energySources:
       - name: "whole-wheat ramen noodles"
         pct: 49
@@ -251,53 +251,52 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 174
-    manganese: 155
-    copper: 117
-    niacin: 86
-    riboflavin: 74
-    pantothenicAcid: 55
-    vitB6: 54
-    vitK: 50
-    thiamin: 50
-    zinc: 50
-    phosphorus: 47
-    magnesium: 44
+    manganese: 153
+    copper: 112
+    niacin: 82
+    riboflavin: 67
+    vitB6: 51
+    pantothenicAcid: 49
+    zinc: 49
+    vitK: 47
+    phosphorus: 46
+    thiamin: 42
     vitB12: 42
+    magnesium: 42
     folate: 40
-    vitA: 39
-    iron: 39
-    vitC: 30
-    choline: 30
-    potassium: 21
-    calcium: 16
+    iron: 38
+    vitA: 33
+    choline: 29
+    vitC: 28
+    potassium: 19
+    calcium: 15
   processing:
-    minimallyProcessedPct: 83.4
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 84.1
+    ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "doubanjiang"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.087
-    estimatedShare: 0.234
+    load: 17.541
+    estimatedShare: 0.169
     ratios:
-      oligos: 19.087
+      oligos: 17.541
       fructose: 12.446
       polyols: 3.726
       lactose: 0
     perServing:
-      fructan_g: 3.705
-      gos_g: 0.201
+      fructan_g: 3.407
+      gos_g: 0.19
       excessFructose_g: 1.867
       lactose_g: 0
       sorbitol_g: 0.183
       mannitol_g: 0.745
-      total_g: 6.702
+      total_g: 6.393
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

@@ -36,9 +36,9 @@ ingredients:
     quantity: 250
     unit: ml
     item: vegetable broth
-    grams: 233.5
+    grams: 250
     milliliters: 250
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 50 ml plant-based cooking cream
@@ -95,26 +95,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 542
-    energyKj: 2266
+    energyKcal: 540
+    energyKj: 2261
     protein_g: 21.8
-    fat_g: 20.6
-    satFat_g: 2.3
-    carbs_g: 73.5
-    fiber_g: 12.3
-    sugar_g: 7.3
-    sodium_mg: 388
-    availableCarb_g: 61.1
+    fat_g: 20.7
+    satFat_g: 2.5
+    carbs_g: 72.9
+    fiber_g: 12.6
+    sugar_g: 6.9
+    sodium_mg: 581
+    availableCarb_g: 60.3
   glycemic:
     gi: 45
     gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -126,14 +126,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.3
-    nr: 41.7
-    lim: 5.3
+    nrf: 34.2
+    nr: 41.3
+    lim: 7.1
     penalties:
-      satFat: 2.1
+      satFat: 2.3
       freeSugar: 0.1
-      sodium: 3.1
-    coverage: 1
+      sodium: 4.7
+    coverage: 0.99
     energySources:
       - name: "whole-wheat linguine"
         pct: 51
@@ -144,50 +144,49 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    thiamin: 175
+    thiamin: 173
     selenium: 172
-    copper: 123
-    manganese: 123
-    niacin: 97
-    vitK: 72
-    riboflavin: 69
-    pantothenicAcid: 65
+    copper: 122
+    manganese: 122
+    niacin: 96
+    vitK: 71
+    riboflavin: 67
+    pantothenicAcid: 64
     zinc: 48
-    phosphorus: 47
+    phosphorus: 46
     folate: 45
     vitE: 40
     magnesium: 32
-    vitB6: 31
-    potassium: 23
+    vitB6: 30
     iron: 22
+    potassium: 22
   processing:
-    minimallyProcessedPct: 91.8
-    ultraProcessedPct: 8.2
+    minimallyProcessedPct: 92
+    ultraProcessedPct: 7.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.439
-    estimatedShare: 0.136
+    load: 11.207
+    estimatedShare: 0.049
     ratios:
-      oligos: 11.439
+      oligos: 11.037
       fructose: 0.72
       polyols: 11.207
       lactose: 0
     perServing:
-      fructan_g: 2.181
-      gos_g: 0.21
+      fructan_g: 2.103
+      gos_g: 0.207
       excessFructose_g: 0.108
       lactose_g: 0
       sorbitol_g: 0.115
       mannitol_g: 2.242
-      total_g: 4.855
+      total_g: 4.774
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

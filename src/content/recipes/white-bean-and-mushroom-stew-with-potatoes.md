@@ -94,9 +94,9 @@ ingredients:
     quantity: 1200
     unit: ml
     item: vegetable broth
-    grams: 1120.9
+    grams: 1200
     milliliters: 1200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -215,26 +215,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 501
-    energyKj: 2098
+    energyKcal: 498
+    energyKj: 2085
     protein_g: 26.3
-    fat_g: 15.4
-    satFat_g: 7.4
-    carbs_g: 72
-    fiber_g: 15.1
-    sugar_g: 10.7
-    sodium_mg: 1125
-    availableCarb_g: 56.9
+    fat_g: 15.8
+    satFat_g: 7.9
+    carbs_g: 70.6
+    fiber_g: 15.7
+    sugar_g: 9.8
+    sodium_mg: 1587
+    availableCarb_g: 54.9
   glycemic:
-    gi: 51
+    gi: 52
     gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 85
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -246,14 +246,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.7
-    nr: 65.2
-    lim: 17.5
+    nrf: 42.2
+    nr: 64.4
+    lim: 22.1
     penalties:
-      satFat: 7.4
+      satFat: 8
       freeSugar: 0.3
-      sodium: 9.8
-    coverage: 1
+      sodium: 13.8
+    coverage: 0.98
     energySources:
       - name: "tempeh"
         pct: 23
@@ -264,54 +264,53 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 156
-    manganese: 113
-    niacin: 83
-    vitK: 78
-    riboflavin: 73
+    copper: 153
+    manganese: 112
+    niacin: 81
+    vitK: 76
+    riboflavin: 68
     selenium: 68
-    pantothenicAcid: 52
-    vitB6: 51
-    phosphorus: 45
-    vitC: 43
-    thiamin: 41
-    magnesium: 40
-    potassium: 40
-    zinc: 38
-    vitA: 36
-    iron: 36
+    pantothenicAcid: 49
+    vitB6: 49
+    phosphorus: 44
+    vitC: 42
+    magnesium: 39
+    potassium: 39
+    thiamin: 37
+    zinc: 37
+    iron: 35
+    vitA: 33
     folate: 32
-    calcium: 14
     choline: 13
+    calcium: 13
     vitE: 11
   processing:
-    minimallyProcessedPct: 82.6
-    ultraProcessedPct: 16.6
+    minimallyProcessedPct: 83.1
+    ultraProcessedPct: 13.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.776
-    estimatedShare: 0.167
+    load: 13.81
+    estimatedShare: 0.113
     ratios:
-      oligos: 14.776
+      oligos: 13.81
       fructose: 0.502
       polyols: 12.043
       lactose: 0
     perServing:
-      fructan_g: 2.825
-      gos_g: 0.352
+      fructan_g: 2.639
+      gos_g: 0.345
       excessFructose_g: 0.075
       lactose_g: 0
       sorbitol_g: 0.143
       mannitol_g: 2.409
-      total_g: 5.804
+      total_g: 5.611
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

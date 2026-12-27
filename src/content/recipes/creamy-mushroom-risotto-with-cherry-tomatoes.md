@@ -62,7 +62,7 @@ ingredients:
     item: vegetable stock
     grams: 400
     milliliters: 400
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -78,23 +78,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 552
-    energyKj: 2308
-    protein_g: 19.5
-    fat_g: 22.2
-    satFat_g: 6.1
-    carbs_g: 71.7
-    fiber_g: 4.8
-    sugar_g: 6.7
-    sodium_mg: 898
-    availableCarb_g: 64.7
+    energyKcal: 549
+    energyKj: 2296
+    protein_g: 19.4
+    fat_g: 22.5
+    satFat_g: 6.5
+    carbs_g: 70.7
+    fiber_g: 5.2
+    sugar_g: 6
+    sodium_mg: 1167
+    availableCarb_g: 63.2
   glycemic:
-    gi: 63
+    gi: 64
     gl: 42
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 95
   nutriScore:
     grade: C
     points: 3
@@ -108,14 +108,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.8
-    nr: 37.6
-    lim: 12.8
+    nrf: 21.6
+    nr: 36.9
+    lim: 15.3
     penalties:
-      satFat: 5.6
+      satFat: 5.9
       freeSugar: 0.2
-      sodium: 7.1
-    coverage: 1
+      sodium: 9.2
+    coverage: 0.99
     energySources:
       - name: "brown risotto rice"
         pct: 51
@@ -126,32 +126,30 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 137
-    copper: 83
-    niacin: 75
-    pantothenicAcid: 70
-    riboflavin: 56
-    phosphorus: 42
-    thiamin: 37
+    manganese: 136
+    copper: 81
+    niacin: 74
+    pantothenicAcid: 67
+    riboflavin: 53
+    phosphorus: 41
     selenium: 36
-    vitB6: 35
     magnesium: 35
+    vitB6: 34
+    thiamin: 33
     zinc: 29
     calcium: 26
     vitE: 24
     potassium: 20
-    vitC: 19
+    vitC: 18
     vitB12: 15
-    vitA: 13
     iron: 13
+    vitA: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 80.8
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 81.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -160,18 +158,18 @@ nutrition:
     load: 9.892
     estimatedShare: 0
     ratios:
-      oligos: 1.769
+      oligos: 1.021
       fructose: 1
       polyols: 9.892
       lactose: 0.028
     perServing:
-      fructan_g: 0.305
-      gos_g: 0.065
+      fructan_g: 0.162
+      gos_g: 0.059
       excessFructose_g: 0.15
       lactose_g: 0.028
       sorbitol_g: 0.126
       mannitol_g: 1.979
-      total_g: 2.653
+      total_g: 2.503
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

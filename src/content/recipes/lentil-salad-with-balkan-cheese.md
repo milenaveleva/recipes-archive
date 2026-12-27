@@ -30,9 +30,9 @@ ingredients:
     quantity: 800
     unit: ml
     item: vegetable stock
-    grams: 747.3
+    grams: 800
     milliliters: 800
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     eatenFraction: 0.4
     cooking: boiled
@@ -141,26 +141,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 421
-    energyKj: 1763
+    energyKcal: 420
+    energyKj: 1759
     protein_g: 21.8
-    fat_g: 22.2
-    satFat_g: 8.9
-    carbs_g: 37.2
-    fiber_g: 6.8
-    sugar_g: 4.2
-    sodium_mg: 1184
-    availableCarb_g: 30.1
+    fat_g: 22.3
+    satFat_g: 9
+    carbs_g: 36.8
+    fiber_g: 7
+    sugar_g: 3.9
+    sodium_mg: 1307
+    availableCarb_g: 29.5
   glycemic:
     gi: 17
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -170,16 +170,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.8
-    nr: 53.8
-    lim: 22.9
+    nrf: 29.1
+    nr: 53.5
+    lim: 24.4
     penalties:
-      satFat: 10.5
+      satFat: 10.7
       freeSugar: 0.2
-      sodium: 12.2
-    coverage: 1
+      sodium: 13.5
+    coverage: 0.99
     energySources:
       - name: "black beluga lentils"
         pct: 39
@@ -190,53 +190,51 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 59
-    riboflavin: 44
+    vitC: 58
+    riboflavin: 43
     folate: 40
     manganese: 39
     vitB12: 35
-    copper: 35
     niacin: 34
-    thiamin: 33
-    vitB6: 32
+    copper: 34
     vitK: 31
+    thiamin: 31
+    vitB6: 31
     zinc: 28
-    pantothenicAcid: 27
+    pantothenicAcid: 26
     phosphorus: 25
     iron: 24
     vitE: 21
     calcium: 20
-    vitA: 15
+    vitA: 14
     selenium: 14
     choline: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 66.5
-    ultraProcessedPct: 0.9
+    minimallyProcessedPct: 66.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.79
-    estimatedShare: 0.505
+    load: 6.532
+    estimatedShare: 0.488
     ratios:
-      oligos: 6.79
+      oligos: 6.532
       fructose: 1.399
       polyols: 0.095
       lactose: 0.015
     perServing:
-      fructan_g: 1.094
-      gos_g: 0.491
+      fructan_g: 1.045
+      gos_g: 0.489
       excessFructose_g: 0.21
       lactose_g: 0.015
       sorbitol_g: 0.019
       mannitol_g: 0
-      total_g: 1.829
+      total_g: 1.778
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

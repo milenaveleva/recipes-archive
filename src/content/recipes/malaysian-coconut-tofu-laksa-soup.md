@@ -53,9 +53,9 @@ ingredients:
     quantity: 600
     unit: ml
     item: vegetable broth
-    grams: 560.5
+    grams: 600
     milliliters: 600
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -147,23 +147,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 845
-    energyKj: 3537
-    protein_g: 34.2
-    fat_g: 43.2
-    satFat_g: 18.6
-    carbs_g: 86.3
-    fiber_g: 12.5
-    sugar_g: 9.1
-    sodium_mg: 1721
-    availableCarb_g: 73.8
+    energyKcal: 842
+    energyKj: 3524
+    protein_g: 34.1
+    fat_g: 43.6
+    satFat_g: 19.2
+    carbs_g: 84.9
+    fiber_g: 13.1
+    sugar_g: 8.2
+    sodium_mg: 2183
+    availableCarb_g: 71.8
   glycemic:
-    gi: 47
+    gi: 48
     gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 89
   nutriScore:
     grade: C
     points: 3
@@ -178,14 +178,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.2
-    nr: 42.3
-    lim: 20.1
+    nrf: 18.9
+    nr: 41.7
+    lim: 22.9
     penalties:
-      satFat: 11
+      satFat: 11.4
       freeSugar: 0.2
-      sodium: 8.9
-    coverage: 1
+      sodium: 11.3
+    coverage: 0.99
     energySources:
       - name: "whole-wheat thin noodles"
         pct: 41
@@ -196,53 +196,52 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 229
+    manganese: 228
     selenium: 179
-    copper: 116
-    niacin: 82
-    iron: 57
-    magnesium: 56
-    pantothenicAcid: 51
-    zinc: 50
-    phosphorus: 48
-    vitK: 47
+    copper: 113
+    niacin: 80
+    iron: 56
+    magnesium: 55
+    zinc: 49
+    pantothenicAcid: 47
+    phosphorus: 47
+    vitK: 45
     vitE: 41
-    thiamin: 39
-    calcium: 39
-    vitB6: 34
-    riboflavin: 30
-    vitC: 28
+    calcium: 38
+    thiamin: 34
+    vitB6: 32
+    vitC: 27
+    riboflavin: 26
     folate: 24
-    potassium: 18
+    potassium: 16
     choline: 13
   processing:
-    minimallyProcessedPct: 59.1
-    ultraProcessedPct: 21.7
+    minimallyProcessedPct: 59.3
+    ultraProcessedPct: 20
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "reduced-fat coconut milk"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.175
-    estimatedShare: 0.438
+    load: 13.209
+    estimatedShare: 0.4
     ratios:
-      oligos: 14.175
+      oligos: 13.209
       fructose: 2.055
       polyols: 0.02
       lactose: 0
     perServing:
-      fructan_g: 2.745
-      gos_g: 0.293
+      fructan_g: 2.559
+      gos_g: 0.286
       excessFructose_g: 0.308
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 3.35
+      total_g: 3.157
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

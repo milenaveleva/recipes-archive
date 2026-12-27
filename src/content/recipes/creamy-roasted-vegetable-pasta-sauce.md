@@ -140,9 +140,9 @@ ingredients:
     quantity: 720
     unit: ml
     item: vegetable broth
-    grams: 672.6
+    grams: 720
     milliliters: 720
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: black pepper to taste
@@ -162,26 +162,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1149
+    energyKcal: 273
+    energyKj: 1142
     protein_g: 9.9
-    fat_g: 11.5
-    satFat_g: 2
-    carbs_g: 36.2
-    fiber_g: 6.4
-    sugar_g: 9.5
-    sodium_mg: 478
-    availableCarb_g: 29.4
+    fat_g: 11.7
+    satFat_g: 2.3
+    carbs_g: 35.6
+    fiber_g: 6.7
+    sugar_g: 9
+    sodium_mg: 700
+    availableCarb_g: 28.4
   glycemic:
-    gi: 48
+    gi: 49
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 82
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -193,17 +193,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.3
-    nr: 80.1
-    lim: 11.7
+    nrf: 63.6
+    nr: 79.4
+    lim: 15.8
     penalties:
-      satFat: 3.7
+      satFat: 4.1
       freeSugar: 0.5
-      sodium: 7.6
-    coverage: 1
+      sodium: 11.1
+    coverage: 0.98
     energySources:
       - name: "cashews"
-        pct: 39
+        pct: 40
       - name: "cannellini beans"
         pct: 17
       - name: "sweet potato (1 large)"
@@ -211,52 +211,51 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 76
+    copper: 75
     vitC: 72
-    manganese: 44
-    thiamin: 31
-    vitA: 29
-    vitB6: 27
+    manganese: 43
+    thiamin: 29
+    vitA: 27
+    vitB6: 26
     magnesium: 24
-    niacin: 21
-    zinc: 20
+    niacin: 20
     phosphorus: 19
-    pantothenicAcid: 18
+    zinc: 19
     folate: 17
     potassium: 17
-    vitK: 16
+    pantothenicAcid: 16
     iron: 16
+    vitK: 15
     vitE: 13
-    riboflavin: 13
     selenium: 12
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 96.6
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 97.1
+    ultraProcessedPct: 0.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "sriracha"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.334
-    estimatedShare: 0.293
+    load: 12.871
+    estimatedShare: 0.27
     ratios:
-      oligos: 13.334
+      oligos: 12.871
       fructose: 1.496
       polyols: 0.07
       lactose: 0
     perServing:
-      fructan_g: 2.235
-      gos_g: 0.727
+      fructan_g: 2.145
+      gos_g: 0.724
       excessFructose_g: 0.224
       lactose_g: 0
       sorbitol_g: 0.014
       mannitol_g: 0
-      total_g: 3.2
+      total_g: 3.108
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -95,9 +95,9 @@ ingredients:
     unit: ml
     item: vegetable broth
     note: with a squeeze of lemon juice
-    grams: 186.8
+    grams: 200
     milliliters: 200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -142,25 +142,25 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 483
-    energyKj: 2022
+    energyKj: 2020
     protein_g: 72
     fat_g: 13
-    satFat_g: 2.4
-    carbs_g: 21.3
-    fiber_g: 3.3
-    sugar_g: 5.9
-    sodium_mg: 1437
-    availableCarb_g: 18
+    satFat_g: 2.5
+    carbs_g: 21.1
+    fiber_g: 3.4
+    sugar_g: 5.7
+    sodium_mg: 1514
+    availableCarb_g: 17.6
   glycemic:
-    gi: 44
+    gi: 45
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 47
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -172,13 +172,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.4
-    nr: 76.8
-    lim: 15.4
+    nrf: 60.5
+    nr: 76.7
+    lim: 16.2
     penalties:
-      satFat: 2.5
+      satFat: 2.6
       freeSugar: 0
-      sodium: 12.9
+      sodium: 13.6
     coverage: 1
     energySources:
       - name: "mixed sea fish"
@@ -193,14 +193,14 @@ nutrition:
     vitB12: 241
     copper: 137
     niacin: 128
-    manganese: 109
+    manganese: 108
     selenium: 97
     vitK: 71
     vitE: 38
     potassium: 38
     vitC: 35
-    riboflavin: 34
     phosphorus: 34
+    riboflavin: 33
     iron: 33
     magnesium: 31
     vitB6: 25
@@ -208,36 +208,34 @@ nutrition:
     zinc: 23
     folate: 21
     calcium: 20
-    vitA: 19
-    thiamin: 15
+    vitA: 18
+    thiamin: 14
     pantothenicAcid: 14
   processing:
-    minimallyProcessedPct: 87.5
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 87.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.043
-    estimatedShare: 0.145
+    load: 23.882
+    estimatedShare: 0.139
     ratios:
-      oligos: 24.043
+      oligos: 23.882
       fructose: 2.507
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 4.657
-      gos_g: 0.152
+      fructan_g: 4.626
+      gos_g: 0.15
       excessFructose_g: 0.376
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.185
+      total_g: 5.153
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

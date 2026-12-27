@@ -36,9 +36,9 @@ ingredients:
     quantity: 0.25
     unit: cup
     item: vegetable broth
-    grams: 60
+    grams: 59.1
     milliliters: 59.147
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
     proxyOk: true
@@ -97,8 +97,8 @@ nutrition:
     satFat_g: 0.1
     carbs_g: 22.1
     fiber_g: 2.2
-    sugar_g: 0.7
-    sodium_mg: 18
+    sugar_g: 0.6
+    sodium_mg: 25
     availableCarb_g: 19.9
   glycemic:
     gi: 77
@@ -121,13 +121,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.2
-    nr: 51.5
-    lim: 1.3
+    nrf: 49.8
+    nr: 51.4
+    lim: 1.6
     penalties:
-      satFat: 0.4
+      satFat: 0.5
       freeSugar: 0
-      sodium: 0.8
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "yellow potatoes"
@@ -146,32 +146,30 @@ nutrition:
     vitK: 10
     niacin: 10
   processing:
-    minimallyProcessedPct: 99.7
-    ultraProcessedPct: 0.3
+    minimallyProcessedPct: 99.8
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.911
-    estimatedShare: 0.007
+    load: 9.892
+    estimatedShare: 0.005
     ratios:
-      oligos: 9.911
+      oligos: 9.892
       fructose: 0.629
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.936
-      gos_g: 0.047
+      fructan_g: 1.932
+      gos_g: 0.046
       excessFructose_g: 0.094
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.077
+      total_g: 2.073
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

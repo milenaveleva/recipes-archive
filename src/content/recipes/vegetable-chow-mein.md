@@ -162,31 +162,31 @@ ingredients:
     quantity: 80
     unit: ml
     item: cold vegetable broth
-    grams: 74.7
+    grams: 80
     milliliters: 80
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
     proxyOk: true
 nutrition:
   perServing:
     energyKcal: 420
-    energyKj: 1758
+    energyKj: 1757
     protein_g: 9.7
     fat_g: 5.9
     satFat_g: 0.5
     carbs_g: 85.4
     fiber_g: 6.5
-    sugar_g: 15
-    sodium_mg: 335
-    availableCarb_g: 78.8
+    sugar_g: 14.9
+    sodium_mg: 366
+    availableCarb_g: 78.6
   glycemic:
     gi: 50
     gl: 38
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: B
     points: 1
@@ -201,13 +201,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.9
+    nrf: 44.4
     nr: 52.3
-    lim: 7.5
+    lim: 7.8
     penalties:
       satFat: 0.6
       freeSugar: 3.4
-      sodium: 3.5
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "brown rice spaghetti"
@@ -227,38 +227,35 @@ nutrition:
     manganese: 19
     iron: 16
     folate: 14
-    thiamin: 13
+    thiamin: 12
     potassium: 12
     vitE: 11
-    riboflavin: 10
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 96.6
-    ultraProcessedPct: 0.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "cold vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.798
-    estimatedShare: 0.044
+    load: 14.733
+    estimatedShare: 0.04
     ratios:
-      oligos: 14.798
+      oligos: 14.733
       fructose: 2.745
       polyols: 1.555
       lactose: 0
     perServing:
-      fructan_g: 2.823
+      fructan_g: 2.811
       gos_g: 0.185
       excessFructose_g: 0.412
       lactose_g: 0
       sorbitol_g: 0.069
       mannitol_g: 0.311
-      total_g: 3.8
+      total_g: 3.787
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

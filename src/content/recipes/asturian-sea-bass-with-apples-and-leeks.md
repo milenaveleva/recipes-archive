@@ -65,9 +65,9 @@ ingredients:
     quantity: 150
     unit: ml
     item: vegetable broth
-    grams: 140.1
+    grams: 150
     milliliters: 150
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 3 tbsp extra virgin olive oil
@@ -113,25 +113,25 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 365
-    energyKj: 1527
+    energyKj: 1525
     protein_g: 27.4
     fat_g: 18.3
-    satFat_g: 2.9
-    carbs_g: 24.4
-    fiber_g: 2.9
-    sugar_g: 15.8
-    sodium_mg: 219
-    availableCarb_g: 20.9
+    satFat_g: 3
+    carbs_g: 24.2
+    fiber_g: 3
+    sugar_g: 15.7
+    sodium_mg: 277
+    availableCarb_g: 20.7
   glycemic:
-    gi: 43
+    gi: 44
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -143,13 +143,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.9
-    nr: 46
-    lim: 10.1
+    nrf: 34.9
+    nr: 45.8
+    lim: 10.9
     penalties:
-      satFat: 4
+      satFat: 4.1
       freeSugar: 3.5
-      sodium: 2.6
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -168,11 +168,11 @@ nutrition:
     vitD: 38
     vitE: 31
     phosphorus: 26
-    pantothenicAcid: 22
-    magnesium: 20
-    riboflavin: 18
+    pantothenicAcid: 21
+    magnesium: 19
     choline: 18
     thiamin: 17
+    riboflavin: 17
     vitB12: 17
     manganese: 16
     vitC: 13
@@ -180,12 +180,10 @@ nutrition:
     copper: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 99.5
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 99.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -194,18 +192,18 @@ nutrition:
     load: 34.519
     estimatedShare: 0
     ratios:
-      oligos: 13.005
+      oligos: 12.884
       fructose: 31.922
       polyols: 2.597
       lactose: 0
     perServing:
-      fructan_g: 2.527
-      gos_g: 0.074
+      fructan_g: 2.504
+      gos_g: 0.073
       excessFructose_g: 4.788
       lactose_g: 0
       sorbitol_g: 0.519
       mannitol_g: 0
-      total_g: 7.909
+      total_g: 7.885
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

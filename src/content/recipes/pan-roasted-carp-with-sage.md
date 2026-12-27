@@ -28,9 +28,9 @@ ingredients:
     quantity: 100
     unit: ml
     item: vegetable broth
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp lemon juice
@@ -93,25 +93,25 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 412
-    energyKj: 1724
+    energyKj: 1723
     protein_g: 35.1
-    fat_g: 27.7
+    fat_g: 27.8
     satFat_g: 4.4
-    carbs_g: 5.9
-    fiber_g: 0.9
+    carbs_g: 5.8
+    fiber_g: 1
     sugar_g: 0.2
-    sodium_mg: 168
-    availableCarb_g: 5
+    sodium_mg: 206
+    availableCarb_g: 4.8
   glycemic:
-    gi: 72
+    gi: 75
     gl: 3
     giBand: high
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -122,13 +122,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.4
-    nr: 39.5
-    lim: 7.2
+    nrf: 31.8
+    nr: 39.4
+    lim: 7.6
     penalties:
-      satFat: 5.3
+      satFat: 5.4
       freeSugar: 0.1
-      sodium: 1.8
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "skin-on carp fillets"
@@ -143,48 +143,46 @@ nutrition:
     vitD: 198
     vitB12: 108
     phosphorus: 69
-    niacin: 60
+    niacin: 59
     selenium: 49
     zinc: 29
     vitE: 28
     pantothenicAcid: 25
     choline: 24
     thiamin: 22
-    vitB6: 22
-    copper: 18
-    magnesium: 17
-    manganese: 17
+    vitB6: 21
+    copper: 17
     iron: 16
+    magnesium: 16
+    manganese: 16
     potassium: 15
     vitK: 10
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 99.7
-    ultraProcessedPct: 0.3
+    minimallyProcessedPct: 99.8
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.546
-    estimatedShare: 0.255
+    load: 0.466
+    estimatedShare: 0.161
     ratios:
-      oligos: 0.546
+      oligos: 0.466
       fructose: 0.028
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.117
+      fructan_g: 0.101
       gos_g: 0.028
       excessFructose_g: 0.004
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.149
+      total_g: 0.133
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

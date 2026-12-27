@@ -113,7 +113,7 @@ nutrition:
     carbs_g: 57.9
     fiber_g: 6.5
     sugar_g: 8.6
-    sodium_mg: 322
+    sodium_mg: 312
     availableCarb_g: 51.4
   glycemic:
     gi: 65
@@ -136,13 +136,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40
+    nrf: 40.1
     nr: 46.4
-    lim: 6.4
+    lim: 6.3
     penalties:
       satFat: 4.1
       freeSugar: 0
-      sodium: 2.3
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -174,7 +174,7 @@ nutrition:
     pantothenicAcid: 15
     vitB6: 12
   processing:
-    minimallyProcessedPct: 44.2
+    minimallyProcessedPct: 46.2
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

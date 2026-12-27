@@ -98,9 +98,9 @@ ingredients:
     quantity: 200
     unit: ml
     item: vegetable broth
-    grams: 186.8
+    grams: 200
     milliliters: 200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tsp sweet paprika
@@ -191,25 +191,25 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 319
-    energyKj: 1335
+    energyKj: 1333
     protein_g: 12.8
-    fat_g: 11.8
-    satFat_g: 1.7
-    carbs_g: 46.1
-    fiber_g: 11.6
-    sugar_g: 11.1
-    sodium_mg: 350
-    availableCarb_g: 34.5
+    fat_g: 11.9
+    satFat_g: 1.8
+    carbs_g: 45.8
+    fiber_g: 11.7
+    sugar_g: 11
+    sodium_mg: 427
+    availableCarb_g: 34.2
   glycemic:
-    gi: 38
+    gi: 39
     gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -221,14 +221,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.9
-    nr: 68.8
-    lim: 8.9
+    nrf: 58.5
+    nr: 68.6
+    lim: 10.1
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 1.4
-      sodium: 4.8
-    coverage: 1
+      sodium: 5.8
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
         pct: 28
@@ -240,47 +240,45 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 57
-    copper: 44
+    copper: 43
     manganese: 43
     folate: 26
-    iron: 23
     niacin: 22
+    iron: 22
     vitB6: 21
     vitE: 20
     magnesium: 19
     potassium: 19
     thiamin: 18
-    phosphorus: 17
+    phosphorus: 16
     zinc: 16
     vitK: 15
-    riboflavin: 12
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 84.1
-    ultraProcessedPct: 0.8
+    minimallyProcessedPct: 84.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.698
-    estimatedShare: 0.031
+    load: 12.537
+    estimatedShare: 0.02
     ratios:
-      oligos: 12.698
+      oligos: 12.537
       fructose: 1.235
       polyols: 0.888
       lactose: 0
     perServing:
-      fructan_g: 2.348
-      gos_g: 0.417
+      fructan_g: 2.317
+      gos_g: 0.416
       excessFructose_g: 0.185
       lactose_g: 0
       sorbitol_g: 0.178
       mannitol_g: 0
-      total_g: 3.128
+      total_g: 3.096
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

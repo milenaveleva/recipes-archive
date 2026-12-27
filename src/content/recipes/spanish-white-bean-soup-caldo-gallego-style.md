@@ -22,9 +22,9 @@ ingredients:
     quantity: 4
     unit: cups
     item: vegetable broth
-    grams: 884
+    grams: 946.4
     milliliters: 946.352
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -78,26 +78,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 308
-    energyKj: 1287
-    protein_g: 17.4
-    fat_g: 1
-    satFat_g: 0.3
-    carbs_g: 64.1
-    fiber_g: 13.9
-    sugar_g: 5.1
-    sodium_mg: 689
-    availableCarb_g: 50.2
+    energyKcal: 305
+    energyKj: 1276
+    protein_g: 17.3
+    fat_g: 1.4
+    satFat_g: 0.7
+    carbs_g: 63
+    fiber_g: 14.3
+    sugar_g: 4.3
+    sodium_mg: 1054
+    availableCarb_g: 48.7
   glycemic:
-    gi: 44
+    gi: 45
     gl: 21
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 97
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -108,68 +108,66 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73.7
-    nr: 84.2
-    lim: 10.5
+    nrf: 66.8
+    nr: 83.3
+    lim: 16.4
     penalties:
-      satFat: 0.4
+      satFat: 1.1
       freeSugar: 0.3
-      sodium: 9.7
-    coverage: 1
+      sodium: 15
+    coverage: 0.97
     energySources:
       - name: "white beans (cannellini)"
         pct: 66
       - name: "potatoes"
-        pct: 24
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 75
-    manganese: 66
-    vitK: 52
+    copper: 73
+    manganese: 65
+    vitK: 50
     folate: 44
-    vitA: 42
-    vitB6: 33
-    niacin: 30
-    vitC: 29
-    magnesium: 29
-    potassium: 29
-    thiamin: 28
-    iron: 26
+    vitA: 39
+    vitB6: 31
+    niacin: 29
+    vitC: 28
+    magnesium: 28
+    potassium: 28
+    iron: 25
+    thiamin: 24
     zinc: 24
     phosphorus: 21
-    pantothenicAcid: 18
     selenium: 17
-    riboflavin: 15
-    calcium: 13
+    pantothenicAcid: 16
+    calcium: 12
+    riboflavin: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 96.2
-    ultraProcessedPct: 3.8
+    minimallyProcessedPct: 97
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.651
-    estimatedShare: 0.237
+    load: 4.89
+    estimatedShare: 0.149
     ratios:
-      oligos: 5.651
+      oligos: 4.89
       fructose: 0.092
       polyols: 1.555
       lactose: 0
     perServing:
-      fructan_g: 0.967
-      gos_g: 0.505
+      fructan_g: 0.82
+      gos_g: 0.499
       excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0.063
       mannitol_g: 0.311
-      total_g: 1.86
+      total_g: 1.707
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

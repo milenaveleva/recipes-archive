@@ -67,9 +67,9 @@ ingredients:
     quantity: 700
     unit: ml
     item: vegetable broth
-    grams: 653.9
+    grams: 700
     milliliters: 700
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -136,23 +136,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 420
-    energyKj: 1759
-    protein_g: 21.4
-    fat_g: 8.4
-    satFat_g: 1
-    carbs_g: 71.8
-    fiber_g: 13.4
-    sugar_g: 17.3
-    sodium_mg: 523
-    availableCarb_g: 57.7
+    energyKcal: 418
+    energyKj: 1751
+    protein_g: 21.3
+    fat_g: 8.6
+    satFat_g: 1.2
+    carbs_g: 71
+    fiber_g: 13.8
+    sugar_g: 16.7
+    sodium_mg: 792
+    availableCarb_g: 56.5
   glycemic:
     gi: 23
     gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -2
@@ -165,50 +165,49 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 50.2
-    nr: 56.9
-    lim: 6.7
+    nrf: 46.4
+    nr: 56.3
+    lim: 9.9
     penalties:
-      satFat: 1.1
+      satFat: 1.5
       freeSugar: 0.2
-      sodium: 5.4
-    coverage: 1
+      sodium: 8.2
+    coverage: 0.98
     energySources:
       - name: "brown lentils"
-        pct: 58
+        pct: 59
       - name: "sunflower oil"
-        pct: 14
+        pct: 15
       - name: "apples"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 67
-    vitC: 55
-    copper: 52
+    manganese: 66
+    vitC: 54
+    copper: 51
     folate: 46
-    thiamin: 43
-    vitK: 39
-    niacin: 35
-    vitB6: 34
-    iron: 29
-    pantothenicAcid: 25
+    thiamin: 40
+    vitK: 38
+    niacin: 34
+    vitB6: 33
+    iron: 28
+    pantothenicAcid: 23
     zinc: 23
-    phosphorus: 20
-    riboflavin: 19
+    phosphorus: 19
     vitE: 18
+    riboflavin: 17
     choline: 17
     potassium: 17
-    magnesium: 14
+    magnesium: 13
   processing:
-    minimallyProcessedPct: 96.4
-    ultraProcessedPct: 3.6
+    minimallyProcessedPct: 96.9
+    ultraProcessedPct: 1.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
@@ -218,18 +217,18 @@ nutrition:
     load: 24.537
     estimatedShare: 0.053
     ratios:
-      oligos: 12.593
+      oligos: 12.03
       fructose: 22.24
       polyols: 2.297
       lactose: 0.027
     perServing:
-      fructan_g: 2.079
-      gos_g: 0.793
+      fructan_g: 1.97
+      gos_g: 0.789
       excessFructose_g: 3.336
       lactose_g: 0.027
       sorbitol_g: 0.459
       mannitol_g: 0
-      total_g: 6.694
+      total_g: 6.582
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

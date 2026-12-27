@@ -31,9 +31,9 @@ ingredients:
     quantity: 800
     unit: ml
     item: vegetable broth
-    grams: 747.3
+    grams: 800
     milliliters: 800
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -133,23 +133,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 170
-    energyKj: 713
+    energyKcal: 168
+    energyKj: 704
     protein_g: 2.7
-    fat_g: 9.7
-    satFat_g: 2.7
-    carbs_g: 19.8
-    fiber_g: 3.3
-    sugar_g: 12.5
-    sodium_mg: 636
-    availableCarb_g: 16.5
+    fat_g: 9.9
+    satFat_g: 3.1
+    carbs_g: 18.9
+    fiber_g: 3.7
+    sugar_g: 11.9
+    sodium_mg: 944
+    availableCarb_g: 15.2
   glycemic:
-    gi: 37
+    gi: 40
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 88
   nutriScore:
     grade: C
     points: 3
@@ -157,23 +157,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 7
     band: moderate
-    nrf: 59.9
-    nr: 89.9
-    lim: 30
+    nrf: 49.2
+    nr: 88.5
+    lim: 39.3
     penalties:
-      satFat: 8
+      satFat: 9.1
       freeSugar: 5.8
-      sodium: 16.2
-    coverage: 1
+      sodium: 24.4
+    coverage: 0.95
     energySources:
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 36
       - name: "carrots"
         pct: 23
       - name: "fat-free Greek yogurt"
@@ -181,42 +181,38 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 89
-    vitK: 17
+    vitA: 86
+    vitK: 16
     vitE: 12
     vitC: 11
-    vitB6: 11
-    niacin: 10
-    potassium: 10
-    copper: 10
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 93.3
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 94.4
+    ultraProcessedPct: 0.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.191
-    estimatedShare: 0.235
+    load: 6.547
+    estimatedShare: 0.159
     ratios:
-      oligos: 7.191
+      oligos: 6.547
       fructose: 1.889
       polyols: 5.185
       lactose: 0.007
     perServing:
-      fructan_g: 1.362
-      gos_g: 0.08
+      fructan_g: 1.238
+      gos_g: 0.075
       excessFructose_g: 0.283
       lactose_g: 0.007
       sorbitol_g: 0.108
       mannitol_g: 1.037
-      total_g: 2.876
+      total_g: 2.747
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

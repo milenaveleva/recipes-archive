@@ -64,9 +64,9 @@ ingredients:
     quantity: 1
     unit: l
     item: vegetable stock
-    grams: 1014
+    grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -101,26 +101,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 760
-    energyKj: 3181
-    protein_g: 42.4
-    fat_g: 33.9
-    satFat_g: 8.4
-    carbs_g: 73.3
-    fiber_g: 3.9
-    sugar_g: 6.4
-    sodium_mg: 1682
-    availableCarb_g: 69.4
+    energyKcal: 753
+    energyKj: 3150
+    protein_g: 42.2
+    fat_g: 34.6
+    satFat_g: 9.3
+    carbs_g: 70.6
+    fiber_g: 5
+    sugar_g: 4.6
+    sodium_mg: 2333
+    availableCarb_g: 65.7
   glycemic:
-    gi: 64
+    gi: 67
     gl: 42
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -132,17 +132,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.3
-    nr: 39.9
-    lim: 15.6
+    nrf: 18.7
+    nr: 38.7
+    lim: 20.1
     penalties:
-      satFat: 5.5
+      satFat: 6.1
       freeSugar: 0.4
-      sodium: 9.6
-    coverage: 1
+      sodium: 13.5
+    coverage: 0.97
     energySources:
       - name: "salmon fillet"
-        pct: 39
+        pct: 40
       - name: "brown arborio rice"
         pct: 37
       - name: "Grana Padano"
@@ -150,54 +150,52 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 152
     vitB12: 151
-    manganese: 142
-    vitB6: 82
-    pantothenicAcid: 69
+    niacin: 148
+    manganese: 140
+    vitB6: 79
     vitD: 66
     selenium: 66
-    thiamin: 55
+    pantothenicAcid: 62
     vitE: 50
-    phosphorus: 48
-    magnesium: 43
-    copper: 42
-    riboflavin: 32
-    vitC: 30
-    vitA: 23
-    choline: 23
-    zinc: 23
-    potassium: 22
-    calcium: 19
+    thiamin: 47
+    phosphorus: 47
+    magnesium: 41
+    copper: 37
+    vitC: 28
+    riboflavin: 25
+    choline: 22
+    zinc: 21
+    potassium: 20
     folate: 18
-    iron: 17
+    calcium: 18
+    vitA: 16
+    iron: 15
   processing:
-    minimallyProcessedPct: 88.6
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 89.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.53
-    estimatedShare: 0.294
+    load: 11.605
+    estimatedShare: 0.178
     ratios:
-      oligos: 13.53
+      oligos: 11.605
       fructose: 0.17
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.528
-      gos_g: 0.195
+      fructan_g: 2.158
+      gos_g: 0.18
       excessFructose_g: 0.026
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.748
+      total_g: 2.363
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

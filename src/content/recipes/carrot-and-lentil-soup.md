@@ -118,9 +118,9 @@ ingredients:
     quantity: 1440
     unit: ml
     item: low-sodium vegetable broth
-    grams: 1460.8
+    grams: 1440
     milliliters: 1440
-    fdcId: 9000130
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -159,26 +159,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1667
-    protein_g: 22.4
-    fat_g: 6.6
-    satFat_g: 1
-    carbs_g: 69.2
-    fiber_g: 13.3
-    sugar_g: 13.4
-    sodium_mg: 443
-    availableCarb_g: 55.6
+    energyKcal: 400
+    energyKj: 1672
+    protein_g: 22.9
+    fat_g: 7.1
+    satFat_g: 1.5
+    carbs_g: 68.2
+    fiber_g: 13.8
+    sugar_g: 11.9
+    sodium_mg: 1345
+    availableCarb_g: 54.1
   glycemic:
-    gi: 19
+    gi: 20
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 91
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -190,17 +190,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.9
-    nr: 75
-    lim: 7.1
+    nrf: 58.5
+    nr: 75.2
+    lim: 16.7
     penalties:
-      satFat: 1.2
-      freeSugar: 1.1
-      sodium: 4.8
-    coverage: 1
+      satFat: 1.8
+      freeSugar: 0.3
+      sodium: 14.6
+    coverage: 0.98
     energySources:
       - name: "brown lentils"
-        pct: 65
+        pct: 64
       - name: "canned diced tomatoes"
         pct: 12
       - name: "olive oil"
@@ -213,46 +213,44 @@ nutrition:
     vitC: 63
     folate: 54
     thiamin: 49
-    niacin: 47
+    niacin: 48
     vitB6: 40
     iron: 38
     pantothenicAcid: 36
     vitA: 30
     zinc: 27
     vitE: 26
-    potassium: 23
     phosphorus: 22
+    potassium: 22
     riboflavin: 21
     vitK: 18
     choline: 18
     magnesium: 18
   processing:
-    minimallyProcessedPct: 86.2
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 85.9
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "low-sodium vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.177
-    estimatedShare: 0.596
+    load: 12.455
+    estimatedShare: 0.549
     ratios:
-      oligos: 14.177
+      oligos: 12.455
       fructose: 4.974
       polyols: 1.244
       lactose: 0
     perServing:
-      fructan_g: 2.294
-      gos_g: 1.004
+      fructan_g: 1.999
+      gos_g: 0.955
       excessFructose_g: 0.746
       lactose_g: 0
       sorbitol_g: 0.043
       mannitol_g: 0.249
-      total_g: 4.337
+      total_g: 3.993
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

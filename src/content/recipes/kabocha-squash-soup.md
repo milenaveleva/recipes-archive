@@ -29,9 +29,9 @@ ingredients:
     quantity: 3
     unit: cups
     item: vegetable broth
-    grams: 663
+    grams: 709.8
     milliliters: 709.764
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -103,23 +103,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1268
-    protein_g: 7.6
-    fat_g: 1.4
-    satFat_g: 0.3
-    carbs_g: 71.1
-    fiber_g: 12.1
-    sugar_g: 25.9
-    sodium_mg: 988
-    availableCarb_g: 59.1
+    energyKcal: 299
+    energyKj: 1252
+    protein_g: 7.5
+    fat_g: 1.9
+    satFat_g: 0.9
+    carbs_g: 69.5
+    fiber_g: 12.8
+    sugar_g: 24.8
+    sodium_mg: 1535
+    availableCarb_g: 56.7
   glycemic:
-    gi: 55
+    gi: 57
     gl: 30
-    giBand: low
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 92
   nutriScore:
     grade: B
     points: 1
@@ -132,44 +132,38 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 9
+    score: 8
     band: high
-    nrf: 114.2
-    nr: 129.3
-    lim: 15.2
+    nrf: 104.1
+    nr: 128.5
+    lim: 24.3
     penalties:
-      satFat: 0.4
+      satFat: 1.5
       freeSugar: 0.6
-      sodium: 14.2
-    coverage: 1
+      sodium: 22.3
+    coverage: 0.95
     energySources:
       - name: "kabocha squash"
-        pct: 79
+        pct: 80
       - name: "diced onion"
-        pct: 10
+        pct: 11
       - name: "vegetable broth"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 123
+    vitC: 122
     vitE: 75
-    vitA: 67
-    potassium: 31
+    vitA: 63
+    potassium: 29
     magnesium: 20
-    manganese: 14
-    vitB6: 12
-    niacin: 11
-    copper: 11
-    thiamin: 10
-    iron: 10
+    manganese: 13
+    vitB6: 10
   processing:
-    minimallyProcessedPct: 94.2
-    ultraProcessedPct: 5.8
+    minimallyProcessedPct: 95.4
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -178,18 +172,18 @@ nutrition:
     load: 25.2
     estimatedShare: 1
     ratios:
-      oligos: 24.224
+      oligos: 23.081
       fructose: 0.119
       polyols: 25.2
       lactose: 0
     perServing:
-      fructan_g: 4.588
-      gos_g: 0.257
+      fructan_g: 4.368
+      gos_g: 0.248
       excessFructose_g: 0.018
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 5.04
-      total_g: 9.903
+      total_g: 9.675
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:

@@ -85,7 +85,7 @@ ingredients:
     item: vegetable broth
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp lemon juice
@@ -121,17 +121,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 820
-    energyKj: 3433
+    energyKj: 3430
     protein_g: 50.3
-    fat_g: 39.2
-    satFat_g: 6.2
-    carbs_g: 71.2
-    fiber_g: 9.5
-    sugar_g: 7.4
-    sodium_mg: 456
-    availableCarb_g: 61.7
+    fat_g: 39.3
+    satFat_g: 6.3
+    carbs_g: 71
+    fiber_g: 9.6
+    sugar_g: 7.3
+    sodium_mg: 523
+    availableCarb_g: 61.4
   glycemic:
-    gi: 77
+    gi: 78
     gl: 44
     giBand: high
     glBand: high
@@ -151,13 +151,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
-    nr: 49.2
-    lim: 6.8
+    nrf: 41.8
+    nr: 49.1
+    lim: 7.2
     penalties:
       satFat: 3.8
       freeSugar: 0.6
-      sodium: 2.4
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "gilthead sea bream (about 400 g each)"
@@ -171,52 +171,51 @@ nutrition:
   micronutrients:
     vitB12: 224
     niacin: 173
-    vitK: 159
+    vitK: 158
     vitB6: 102
     vitC: 76
     manganese: 67
-    phosphorus: 61
+    phosphorus: 60
     vitE: 59
     potassium: 50
-    copper: 50
-    thiamin: 44
+    copper: 49
+    thiamin: 43
     magnesium: 40
     selenium: 35
-    pantothenicAcid: 32
-    iron: 27
+    pantothenicAcid: 31
+    iron: 26
     vitD: 25
     riboflavin: 24
     zinc: 23
     folate: 21
     calcium: 12
   processing:
-    minimallyProcessedPct: 88.5
-    ultraProcessedPct: 11.5
+    minimallyProcessedPct: 88.6
+    ultraProcessedPct: 11.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "whole-wheat breadcrumbs"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.729
-    estimatedShare: 0.025
+    load: 15.542
+    estimatedShare: 0.013
     ratios:
-      oligos: 15.729
+      oligos: 15.542
       fructose: 0.357
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.999
-      gos_g: 0.204
+      fructan_g: 2.963
+      gos_g: 0.202
       excessFructose_g: 0.053
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.256
+      total_g: 3.219
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

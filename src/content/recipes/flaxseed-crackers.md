@@ -74,25 +74,25 @@ ingredients:
     quantity: 120
     unit: ml
     item: vegetable broth
-    grams: 112.1
+    grams: 120
     milliliters: 120
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 174
-    energyKj: 730
+    energyKj: 729
     protein_g: 6.6
     fat_g: 12.9
-    satFat_g: 1.4
-    carbs_g: 11.4
-    fiber_g: 6.8
-    sugar_g: 0.7
-    sodium_mg: 81
-    availableCarb_g: 4.6
+    satFat_g: 1.5
+    carbs_g: 11.3
+    fiber_g: 6.9
+    sugar_g: 0.6
+    sodium_mg: 118
+    availableCarb_g: 4.4
   glycemic:
-    gi: 23
+    gi: 25
     gl: 1
     giBand: low
     glBand: low
@@ -100,7 +100,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -7
+    points: -6
     category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
@@ -112,14 +112,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.8
-    nr: 51.9
-    lim: 6.1
+    nrf: 44.5
+    nr: 51.7
+    lim: 7.2
     penalties:
-      satFat: 4.1
+      satFat: 4.2
       freeSugar: 0.1
-      sodium: 2
-    coverage: 1
+      sodium: 3
+    coverage: 0.99
     energySources:
       - name: "flaxseed meal"
         pct: 64
@@ -131,39 +131,37 @@ nutrition:
     selenium: 61
     copper: 47
     manganese: 30
-    thiamin: 29
+    thiamin: 28
     magnesium: 27
     niacin: 16
     zinc: 16
     phosphorus: 13
     iron: 12
   processing:
-    minimallyProcessedPct: 99.3
-    ultraProcessedPct: 0.7
+    minimallyProcessedPct: 99.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.928
-    estimatedShare: 0.274
+    load: 5.85
+    estimatedShare: 0.265
     ratios:
-      oligos: 5.928
+      oligos: 5.85
       fructose: 0.078
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.108
+      fructan_g: 1.093
       gos_g: 0.21
       excessFructose_g: 0.012
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.33
+      total_g: 1.314
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

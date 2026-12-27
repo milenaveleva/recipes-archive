@@ -292,7 +292,7 @@ nutrition:
     carbs_g: 42.4
     fiber_g: 8.8
     sugar_g: 17.8
-    sodium_mg: 194
+    sodium_mg: 187
     availableCarb_g: 33.6
   glycemic:
     gi: 41
@@ -315,13 +315,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 95.2
+    nrf: 95.4
     nr: 100.6
-    lim: 5.4
+    lim: 5.2
     penalties:
       satFat: 1.8
       freeSugar: 0.2
-      sodium: 3.4
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -353,7 +353,7 @@ nutrition:
     pantothenicAcid: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 89
+    minimallyProcessedPct: 92.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

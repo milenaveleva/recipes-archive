@@ -64,7 +64,7 @@ ingredients:
     item: vegetable broth
     grams: 500
     milliliters: 500
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -168,23 +168,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 770
-    energyKj: 3223
-    protein_g: 30.2
-    fat_g: 20.6
-    satFat_g: 9.5
-    carbs_g: 125.1
-    fiber_g: 18
-    sugar_g: 12.4
-    sodium_mg: 581
-    availableCarb_g: 107
+    energyKcal: 769
+    energyKj: 3216
+    protein_g: 30.1
+    fat_g: 20.8
+    satFat_g: 9.8
+    carbs_g: 124.5
+    fiber_g: 18.3
+    sugar_g: 11.9
+    sodium_mg: 749
+    availableCarb_g: 106.1
   glycemic:
     gi: 50
     gl: 52
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: 0
@@ -197,16 +197,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 49.6
-    nr: 59.2
-    lim: 9.6
+    nrf: 48.3
+    nr: 59
+    lim: 10.7
     penalties:
-      satFat: 6.2
+      satFat: 6.3
       freeSugar: 0.1
-      sodium: 3.3
-    coverage: 1
+      sodium: 4.2
+    coverage: 0.99
     energySources:
       - name: "brown basmati rice"
         pct: 37
@@ -218,51 +218,50 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 173
-    manganese: 169
-    copper: 145
-    vitC: 132
-    niacin: 86
-    iron: 69
-    thiamin: 60
+    manganese: 168
+    copper: 144
+    vitC: 131
+    niacin: 85
+    iron: 68
+    thiamin: 58
     magnesium: 50
     phosphorus: 46
-    vitB6: 43
     zinc: 43
+    vitB6: 42
     folate: 40
-    pantothenicAcid: 37
+    pantothenicAcid: 35
     potassium: 32
     selenium: 30
     vitE: 29
-    riboflavin: 18
-    calcium: 11
+    riboflavin: 16
+    calcium: 10
   processing:
-    minimallyProcessedPct: 83.6
-    ultraProcessedPct: 12
+    minimallyProcessedPct: 83.7
+    ultraProcessedPct: 11.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "reduced-fat coconut milk"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.995
-    estimatedShare: 0.532
+    load: 12.528
+    estimatedShare: 0.518
     ratios:
-      oligos: 12.995
+      oligos: 12.528
       fructose: 2.108
       polyols: 0.796
       lactose: 0
     perServing:
-      fructan_g: 2.153
-      gos_g: 0.872
+      fructan_g: 2.063
+      gos_g: 0.868
       excessFructose_g: 0.316
       lactose_g: 0
       sorbitol_g: 0.159
       mannitol_g: 0
-      total_g: 3.5
+      total_g: 3.406
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

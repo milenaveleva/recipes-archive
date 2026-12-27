@@ -46,9 +46,9 @@ ingredients:
     quantity: 100
     unit: ml
     item: vegetable broth
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -68,9 +68,9 @@ ingredients:
     quantity: 800
     unit: ml
     item: vegetable stock
-    grams: 747.3
+    grams: 800
     milliliters: 800
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -126,26 +126,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 386
-    energyKj: 1614
-    protein_g: 18.6
-    fat_g: 19.4
-    satFat_g: 8.1
-    carbs_g: 36.1
-    fiber_g: 3.7
-    sugar_g: 4.9
-    sodium_mg: 966
-    availableCarb_g: 32.4
+    energyKcal: 383
+    energyKj: 1604
+    protein_g: 18.5
+    fat_g: 19.7
+    satFat_g: 8.5
+    carbs_g: 35
+    fiber_g: 4.1
+    sugar_g: 4.2
+    sodium_mg: 1312
+    availableCarb_g: 30.9
   glycemic:
-    gi: 64
+    gi: 66
     gl: 19
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 77
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -155,16 +155,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.019
   balance:
-    score: 5
-    band: moderate
-    nrf: 18.4
-    nr: 40.1
-    lim: 21.7
+    score: 4
+    band: low
+    nrf: 12.9
+    nr: 39.1
+    lim: 26.3
     penalties:
-      satFat: 10.5
+      satFat: 11.1
       freeSugar: 0.3
-      sodium: 10.9
-    coverage: 1
+      sodium: 14.9
+    coverage: 0.98
     energySources:
       - name: "Emmental cheese"
         pct: 37
@@ -176,50 +176,46 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 89
-    copper: 85
-    niacin: 60
-    riboflavin: 58
-    pantothenicAcid: 38
-    calcium: 36
-    thiamin: 35
+    copper: 83
+    niacin: 59
+    riboflavin: 55
+    pantothenicAcid: 35
+    calcium: 35
+    thiamin: 32
     folate: 23
     phosphorus: 20
-    vitB6: 19
     zinc: 19
-    potassium: 17
+    vitB6: 17
+    potassium: 16
     magnesium: 14
-    manganese: 14
-    vitA: 13
+    manganese: 13
     vitE: 11
-    iron: 10
+    vitA: 10
   processing:
-    minimallyProcessedPct: 30.5
-    ultraProcessedPct: 2.9
+    minimallyProcessedPct: 30.7
+    ultraProcessedPct: 0
     band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.312
-    estimatedShare: 0.121
+    load: 12.588
+    estimatedShare: 0.072
     ratios:
-      oligos: 13.312
+      oligos: 12.588
       fructose: 0.433
       polyols: 11.207
       lactose: 0
     perServing:
-      fructan_g: 2.582
-      gos_g: 0.154
+      fructan_g: 2.442
+      gos_g: 0.149
       excessFructose_g: 0.065
       lactose_g: 0
       sorbitol_g: 0.115
       mannitol_g: 2.242
-      total_g: 5.157
+      total_g: 5.012
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

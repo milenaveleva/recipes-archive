@@ -115,9 +115,9 @@ ingredients:
     quantity: 500
     unit: ml
     item: vegetable broth
-    grams: 467.1
+    grams: 500
     milliliters: 500
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -131,26 +131,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 530
-    energyKj: 2219
+    energyKcal: 529
+    energyKj: 2214
     protein_g: 8.6
-    fat_g: 35.8
-    satFat_g: 13.7
-    carbs_g: 47
-    fiber_g: 7.4
-    sugar_g: 14.3
-    sodium_mg: 368
-    availableCarb_g: 39.6
+    fat_g: 36
+    satFat_g: 13.9
+    carbs_g: 46.4
+    fiber_g: 7.7
+    sugar_g: 13.9
+    sodium_mg: 560
+    availableCarb_g: 38.8
   glycemic:
-    gi: 54
+    gi: 55
     gl: 20
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -162,14 +162,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.2
-    nr: 85
-    lim: 17.8
+    nrf: 65.1
+    nr: 84.7
+    lim: 19.6
     penalties:
-      satFat: 12.9
-      freeSugar: 1.8
-      sodium: 3
-    coverage: 1
+      satFat: 13.1
+      freeSugar: 1.9
+      sodium: 4.6
+    coverage: 0.99
     energySources:
       - name: "butternut squash"
         pct: 27
@@ -180,31 +180,30 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 171
-    manganese: 72
-    vitC: 70
-    copper: 59
+    vitA: 169
+    manganese: 71
+    vitC: 69
+    copper: 57
     magnesium: 49
     vitE: 46
-    niacin: 38
-    vitB6: 30
-    thiamin: 29
-    iron: 29
+    niacin: 37
+    vitB6: 29
     potassium: 29
-    pantothenicAcid: 28
-    vitK: 25
+    iron: 28
+    thiamin: 27
+    pantothenicAcid: 26
+    vitK: 24
     folate: 23
     phosphorus: 23
     zinc: 17
     calcium: 13
   processing:
-    minimallyProcessedPct: 78.9
-    ultraProcessedPct: 21.1
-    band: highly-processed
+    minimallyProcessedPct: 79.1
+    ultraProcessedPct: 19.9
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "reduced-fat coconut milk"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -213,18 +212,18 @@ nutrition:
     load: 19.313
     estimatedShare: 1
     ratios:
-      oligos: 9.522
+      oligos: 9.119
       fructose: 2.065
       polyols: 19.313
       lactose: 0
     perServing:
-      fructan_g: 1.763
-      gos_g: 0.244
+      fructan_g: 1.686
+      gos_g: 0.241
       excessFructose_g: 0.31
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 3.863
-      total_g: 6.181
+      total_g: 6.1
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

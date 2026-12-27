@@ -45,9 +45,9 @@ ingredients:
     quantity: 200
     unit: ml
     item: vegetable broth
-    grams: 186.8
+    grams: 200
     milliliters: 200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -71,15 +71,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 201
-    energyKj: 843
+    energyKj: 841
     protein_g: 10.2
-    fat_g: 17.1
-    satFat_g: 2.8
-    carbs_g: 2.2
-    fiber_g: 1.2
-    sugar_g: 1
-    sodium_mg: 144
-    availableCarb_g: 1
+    fat_g: 17.2
+    satFat_g: 2.9
+    carbs_g: 2
+    fiber_g: 1.3
+    sugar_g: 0.9
+    sodium_mg: 221
+    availableCarb_g: 0.6
   glycemic:
     gi: 0
     gl: 0
@@ -101,14 +101,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.3
-    nr: 45.5
-    lim: 10.1
+    nrf: 33
+    nr: 45.1
+    lim: 12
     penalties:
-      satFat: 6.9
+      satFat: 7.1
       freeSugar: 0.1
-      sodium: 3.1
-    coverage: 1
+      sodium: 4.8
+    coverage: 0.99
     energySources:
       - name: "olive oil"
         pct: 53
@@ -122,38 +122,36 @@ nutrition:
     selenium: 24
     copper: 24
     calcium: 22
-    pantothenicAcid: 18
+    pantothenicAcid: 17
     vitE: 13
-    niacin: 13
-    iron: 13
+    niacin: 12
+    iron: 12
     zinc: 10
   processing:
-    minimallyProcessedPct: 54.1
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 54.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.79
-    estimatedShare: 0.87
+    load: 0.63
+    estimatedShare: 0.845
     ratios:
-      oligos: 0.79
+      oligos: 0.63
       fructose: 0.009
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.096
-      gos_g: 0.104
+      fructan_g: 0.065
+      gos_g: 0.103
       excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.201
+      total_g: 0.169
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

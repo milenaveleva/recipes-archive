@@ -151,7 +151,7 @@ nutrition:
     carbs_g: 23.9
     fiber_g: 4
     sugar_g: 5.2
-    sodium_mg: 111
+    sodium_mg: 97
     availableCarb_g: 20
   glycemic:
     gi: 29
@@ -162,7 +162,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -174,13 +174,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.8
+    nrf: 43.1
     nr: 47.7
-    lim: 4.9
+    lim: 4.6
     penalties:
       satFat: 2.1
       freeSugar: 0
-      sodium: 2.9
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "red lentils"
@@ -202,7 +202,7 @@ nutrition:
     zinc: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 90.8
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

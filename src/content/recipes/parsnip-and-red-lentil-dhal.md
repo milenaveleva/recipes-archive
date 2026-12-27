@@ -88,9 +88,9 @@ ingredients:
     quantity: 600
     unit: ml
     item: vegetable stock
-    grams: 560.5
+    grams: 600
     milliliters: 600
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -166,16 +166,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 762
-    energyKj: 3187
+    energyKcal: 760
+    energyKj: 3181
     protein_g: 29.3
-    fat_g: 17.2
-    satFat_g: 6.6
-    carbs_g: 131.1
-    fiber_g: 17.3
-    sugar_g: 13.1
-    sodium_mg: 628
-    availableCarb_g: 113.8
+    fat_g: 17.4
+    satFat_g: 6.9
+    carbs_g: 130.4
+    fiber_g: 17.6
+    sugar_g: 12.6
+    sodium_mg: 859
+    availableCarb_g: 112.8
   glycemic:
     gi: 50
     gl: 55
@@ -197,14 +197,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.7
-    nr: 41.7
-    lim: 8
+    nrf: 31.8
+    nr: 41.4
+    lim: 9.5
     penalties:
-      satFat: 4.3
+      satFat: 4.5
       freeSugar: 0.1
-      sodium: 3.6
-    coverage: 1
+      sodium: 4.9
+    coverage: 0.99
     energySources:
       - name: "brown basmati rice"
         pct: 37
@@ -215,52 +215,51 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 148
-    copper: 145
-    niacin: 87
+    manganese: 147
+    copper: 143
+    niacin: 86
     iron: 58
-    thiamin: 55
+    thiamin: 53
     magnesium: 46
     phosphorus: 44
-    zinc: 43
-    vitK: 42
+    zinc: 42
+    vitK: 41
     folate: 38
-    vitB6: 36
-    pantothenicAcid: 35
-    potassium: 30
+    vitB6: 35
+    pantothenicAcid: 33
+    potassium: 29
     selenium: 27
-    vitC: 26
+    vitC: 25
     vitE: 23
-    riboflavin: 16
+    riboflavin: 14
     calcium: 10
   processing:
-    minimallyProcessedPct: 87.5
-    ultraProcessedPct: 8
+    minimallyProcessedPct: 87.7
+    ultraProcessedPct: 7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "reduced-fat coconut milk"
-      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.666
-    estimatedShare: 0.512
+    load: 12.183
+    estimatedShare: 0.495
     ratios:
-      oligos: 12.666
+      oligos: 12.183
       fructose: 2.1
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.11
-      gos_g: 0.801
+      fructan_g: 2.017
+      gos_g: 0.797
       excessFructose_g: 0.315
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.225
+      total_g: 3.129
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

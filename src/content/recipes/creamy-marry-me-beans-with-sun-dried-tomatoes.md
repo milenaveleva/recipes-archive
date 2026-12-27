@@ -27,9 +27,9 @@ ingredients:
     quantity: 200
     unit: ml
     item: vegetable broth
-    grams: 186.8
+    grams: 200
     milliliters: 200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp tomato paste
@@ -127,102 +127,101 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 480
-    energyKj: 2008
+    energyKcal: 479
+    energyKj: 2004
     protein_g: 20.4
-    fat_g: 23.7
-    satFat_g: 3.8
-    carbs_g: 52.8
-    fiber_g: 13.2
-    sugar_g: 12.4
-    sodium_mg: 652
-    availableCarb_g: 39.6
+    fat_g: 23.9
+    satFat_g: 4
+    carbs_g: 52.4
+    fiber_g: 13.4
+    sugar_g: 12.1
+    sodium_mg: 806
+    availableCarb_g: 38.9
   glycemic:
     gi: 31
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
     score: 7
     band: moderate
-    nrf: 54.2
-    nr: 64.5
-    lim: 10.3
+    nrf: 52.3
+    nr: 64.2
+    lim: 11.9
     penalties:
-      satFat: 3.9
+      satFat: 4.1
       freeSugar: 0.4
-      sodium: 5.9
-    coverage: 1
+      sodium: 7.3
+    coverage: 0.99
     energySources:
       - name: "cannellini beans"
         pct: 32
       - name: "rapeseed oil"
         pct: 26
       - name: "sun-dried tomatoes in oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 91
-    copper: 68
+    vitK: 90
     manganese: 68
+    copper: 67
     vitE: 40
     vitC: 39
     potassium: 38
-    niacin: 36
+    niacin: 35
     magnesium: 34
     iron: 33
     phosphorus: 30
-    vitB6: 26
+    vitB6: 25
     zinc: 21
-    calcium: 20
-    vitA: 18
-    riboflavin: 18
-    thiamin: 16
+    calcium: 19
+    vitA: 17
+    riboflavin: 16
+    thiamin: 14
     folate: 12
-    pantothenicAcid: 11
+    pantothenicAcid: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 67.5
-    ultraProcessedPct: 7.4
+    minimallyProcessedPct: 67.7
+    ultraProcessedPct: 6.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.385
-    estimatedShare: 0.036
+    load: 20.063
+    estimatedShare: 0.022
     ratios:
-      oligos: 20.385
+      oligos: 20.063
       fructose: 2.406
       polyols: 0
       lactose: 0.09
     perServing:
-      fructan_g: 3.755
-      gos_g: 0.622
+      fructan_g: 3.693
+      gos_g: 0.62
       excessFructose_g: 0.361
       lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.828
+      total_g: 4.764
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

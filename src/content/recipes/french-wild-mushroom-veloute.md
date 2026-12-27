@@ -58,7 +58,7 @@ ingredients:
     item: vegetable broth
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -78,9 +78,9 @@ ingredients:
     quantity: 800
     unit: ml
     item: vegetable stock
-    grams: 747.3
+    grams: 800
     milliliters: 800
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -129,26 +129,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 240
-    energyKj: 1005
+    energyKcal: 238
+    energyKj: 995
     protein_g: 5.1
-    fat_g: 19.6
-    satFat_g: 2.6
-    carbs_g: 12.7
-    fiber_g: 3.6
-    sugar_g: 4.5
-    sodium_mg: 642
-    availableCarb_g: 9.1
+    fat_g: 19.9
+    satFat_g: 3
+    carbs_g: 11.7
+    fiber_g: 4.1
+    sugar_g: 3.8
+    sodium_mg: 984
+    availableCarb_g: 7.6
   glycemic:
-    gi: 19
+    gi: 23
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -160,68 +160,64 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.9
-    nr: 43.5
-    lim: 17.6
+    nrf: 17.1
+    nr: 42
+    lim: 24.8
     penalties:
-      satFat: 5.5
+      satFat: 6.4
       freeSugar: 0.5
-      sodium: 11.6
-    coverage: 1
+      sodium: 18
+    coverage: 0.96
     energySources:
       - name: "extra virgin olive oil"
         pct: 50
       - name: "plant-based whipping cream"
         pct: 24
       - name: "wild mushrooms"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 73
-    riboflavin: 38
-    niacin: 38
-    pantothenicAcid: 36
+    copper: 71
+    niacin: 36
+    riboflavin: 35
+    pantothenicAcid: 34
     selenium: 33
     vitE: 29
-    manganese: 21
     vitD: 20
-    potassium: 17
-    zinc: 14
-    phosphorus: 13
-    vitA: 12
-    vitB6: 12
-    thiamin: 11
-    vitK: 10
+    manganese: 20
+    potassium: 16
+    zinc: 13
+    phosphorus: 12
+    vitB6: 11
+    vitA: 10
   processing:
-    minimallyProcessedPct: 71.4
-    ultraProcessedPct: 28.6
+    minimallyProcessedPct: 72.1
+    ultraProcessedPct: 24.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
-      - "vegetable stock"
       - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.846
-    estimatedShare: 0.149
+    load: 10.109
+    estimatedShare: 0.089
     ratios:
-      oligos: 10.846
+      oligos: 10.109
       fructose: 0.348
       polyols: 6.262
       lactose: 0
     perServing:
-      fructan_g: 1.988
-      gos_g: 0.252
+      fructan_g: 1.846
+      gos_g: 0.246
       excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0.083
       mannitol_g: 1.252
-      total_g: 3.627
+      total_g: 3.48
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -44,9 +44,9 @@ ingredients:
     quantity: 300
     unit: ml
     item: vegetable broth
-    grams: 280.2
+    grams: 300
     milliliters: 300
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
   - raw: 3 cloves garlic
@@ -121,26 +121,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 346
-    energyKj: 1446
+    energyKcal: 345
+    energyKj: 1443
     protein_g: 16.6
-    fat_g: 17.3
-    satFat_g: 7.5
-    carbs_g: 33.2
-    fiber_g: 4.8
-    sugar_g: 7.2
-    sodium_mg: 646
-    availableCarb_g: 28.4
+    fat_g: 17.4
+    satFat_g: 7.6
+    carbs_g: 32.9
+    fiber_g: 5
+    sugar_g: 7
+    sodium_mg: 762
+    availableCarb_g: 27.9
   glycemic:
-    gi: 49
+    gi: 51
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 38
+    measuredGiPct: 39
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -152,14 +152,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.9
-    nr: 60.2
-    lim: 19.3
+    nrf: 38.9
+    nr: 59.9
+    lim: 21
     penalties:
-      satFat: 10.8
+      satFat: 11
       freeSugar: 0.3
-      sodium: 8.1
-    coverage: 1
+      sodium: 9.6
+    coverage: 0.99
     energySources:
       - name: "trappista cheese"
         pct: 38
@@ -172,53 +172,52 @@ nutrition:
   micronutrients:
     vitK: 100
     manganese: 59
-    copper: 35
+    copper: 34
     calcium: 33
     niacin: 27
-    vitA: 26
     vitB6: 26
     phosphorus: 26
+    vitA: 25
     folate: 25
-    vitC: 24
     iron: 24
+    vitC: 23
     vitE: 22
     selenium: 22
     magnesium: 20
     zinc: 20
-    riboflavin: 19
-    thiamin: 15
+    riboflavin: 18
+    thiamin: 14
     vitB12: 13
     potassium: 10
   processing:
-    minimallyProcessedPct: 47
-    ultraProcessedPct: 53
+    minimallyProcessedPct: 47.1
+    ultraProcessedPct: 52
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "trappista cheese"
       - "plant-based sour cream"
-      - "vegetable broth"
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.905
-    estimatedShare: 0.012
+    load: 46.663
+    estimatedShare: 0.007
     ratios:
-      oligos: 46.905
+      oligos: 46.663
       fructose: 4.197
       polyols: 0.011
       lactose: 0.09
     perServing:
-      fructan_g: 9.038
-      gos_g: 0.425
+      fructan_g: 8.991
+      gos_g: 0.423
       excessFructose_g: 0.629
       lactose_g: 0.09
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 10.184
+      total_g: 10.136
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

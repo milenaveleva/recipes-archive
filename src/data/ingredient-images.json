@@ -1198,6 +1198,15 @@
     "author": "User:Miguel Andrade",
     "licence": "Public domain"
   },
+  "169662": {
+    "item": "light corn syrup",
+    "image": "86001098.webp",
+    "file": "File:Maltose syrup.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Maltose_syrup.jpg",
+    "author": "FotoosVanRobin from Netherlands",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
   "169697": {
     "item": "whole-grain cornmeal",
     "image": "169697.webp",
@@ -5119,6 +5128,24 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
     "query": "Dried lemon peel"
   },
+  "9000187": {
+    "item": "vegetable stock cube",
+    "image": "82011041.webp",
+    "file": "File:Granulated chicken bouillon 1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Granulated_chicken_bouillon_1.jpg",
+    "author": "Anna Frodesiak",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "9000188": {
+    "item": "vegetable broth",
+    "image": "171583.webp",
+    "file": "File:Broth hg.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Broth_hg.jpg",
+    "author": "Hannes Grobe (talk)",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
   "81001079": {
     "item": "whole-wheat panko breadcrumbs",
     "image": "81001079.webp",
@@ -5199,6 +5226,15 @@
     "author": "Romain Behar",
     "licence": "Public domain"
   },
+  "81003007": {
+    "item": "coarse sugar",
+    "image": "170674.webp",
+    "file": "File:Sugar 1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sugar_1.jpg",
+    "author": "Gaurav Dhwaj Khadka",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
   "81004040": {
     "item": "aburaage",
     "image": "81004040.webp",
@@ -5223,6 +5259,15 @@
     "file": "File:Tempeh (8681605421).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Tempeh_(8681605421).jpg",
     "author": "Veganbaking.net from USA",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "81005010": {
+    "item": "peeled roasted chestnuts",
+    "image": "81005010.webp",
+    "file": "File:Roasted Chestnuts, peeled by avlxyz.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Roasted_Chestnuts,_peeled_by_avlxyz.jpg",
+    "author": "Alpha from Melbourne, Australia",
     "licence": "CC BY-SA 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
   },
@@ -5635,6 +5680,15 @@
     "author": "Herry Wibisono (herryway)",
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "82009231": {
+    "item": "popped popcorn",
+    "image": "82009231.webp",
+    "file": "File:Air-Popped Popcorn (45813595124).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Air-Popped_Popcorn_(45813595124).jpg",
+    "author": "Tony Webster from Minneapolis, Minnesota, United States",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   "82011004": {
     "item": "pickled gherkins",
@@ -6253,6 +6307,15 @@
     "file": "File:Almonds - in shell, shell cracked open, shelled, blanched.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Almonds_-_in_shell,_shell_cracked_open,_shelled,_blanched.jpg",
     "author": "Ivar Leidus",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "83170061": {
+    "item": "demerara sugar",
+    "image": "170674.webp",
+    "file": "File:Sugar 1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sugar_1.jpg",
+    "author": "Gaurav Dhwaj Khadka",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
@@ -7502,6 +7565,23 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
+  "89000001": {
+    "item": "sugar",
+    "image": "169655.webp",
+    "file": "File:Sugar 2xmacro.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sugar_2xmacro.jpg",
+    "author": "Lauri Andler (Phantom)",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "89000025": {
+    "item": "unflavoured gelatin",
+    "image": "82011007.webp",
+    "file": "File:Jell-O ice cream powder (Culinary Ephemera - Gelatin and Tapioca, c. 1912).png",
+    "source": "https://commons.wikimedia.org/wiki/File:Jell-O_ice_cream_powder_(Culinary_Ephemera_-_Gelatin_and_Tapioca,_c._1912).png",
+    "author": "Photographer not credited.",
+    "licence": "Public domain"
+  },
   "89000113": {
     "item": "whole-wheat semolina",
     "image": "89000113.webp",
@@ -7618,6 +7698,15 @@
     "author": "Sten Porse",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "89000471": {
+    "item": "canned pineapple",
+    "image": "169124.webp",
+    "file": "File:Pineapple fruit 2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pineapple_fruit_2.jpg",
+    "author": "Wilfredor",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
   "89000472": {
     "item": "apple purée",
@@ -7829,6 +7918,15 @@
     "file": "File:Hake fillet.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Hake_fillet.jpg",
     "author": "HemaLutchoomun",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "91001875": {
+    "item": "toffee bits",
+    "image": "91001875.webp",
+    "file": "File:Thorntonstoffee.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Thorntonstoffee.jpg",
+    "author": "Stratford490",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
@@ -8145,6 +8243,15 @@
     "author": "Acsenray",
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "94383025": {
+    "item": "sweetened cream of coconut",
+    "image": "94383025.webp",
+    "file": "File:Coconut milk from can01.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Coconut_milk_from_can01.JPG",
+    "author": "Meursault2004",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
   "94402918": {
     "item": "salt",
@@ -9029,6 +9136,16 @@
     "author": "Hanonimas",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "item:red gel food colouring": {
+    "item": "red gel food colouring",
+    "image": "item-red-gel-food-colouring.webp",
+    "file": "File:Rainbow of food natural food colors.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rainbow_of_food_natural_food_colors.jpg",
+    "author": "Skoot13",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "query": "food coloring"
   },
   "item:saffron threads": {
     "item": "saffron threads",

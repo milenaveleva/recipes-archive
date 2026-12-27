@@ -46,9 +46,9 @@ ingredients:
     quantity: 600
     unit: ml
     item: vegetable broth
-    grams: 560.5
+    grams: 600
     milliliters: 600
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 200 g plant-based sour cream
@@ -149,26 +149,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1172
+    energyKcal: 278
+    energyKj: 1165
     protein_g: 11.1
-    fat_g: 14.3
-    satFat_g: 2
-    carbs_g: 30.1
-    fiber_g: 6.6
-    sugar_g: 12.4
-    sodium_mg: 440
-    availableCarb_g: 23.5
+    fat_g: 14.5
+    satFat_g: 2.3
+    carbs_g: 29.4
+    fiber_g: 6.9
+    sugar_g: 11.9
+    sodium_mg: 671
+    availableCarb_g: 22.5
   glycemic:
-    gi: 53
+    gi: 55
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 82
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -180,14 +180,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69
-    nr: 79.7
-    lim: 10.7
+    nrf: 64.2
+    nr: 79
+    lim: 14.8
     penalties:
-      satFat: 3.6
+      satFat: 4.1
       freeSugar: 0.2
-      sodium: 6.8
-    coverage: 1
+      sodium: 10.5
+    coverage: 0.98
     energySources:
       - name: "pumpkin flesh"
         pct: 29
@@ -198,29 +198,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 74
+    vitK: 73
     manganese: 55
-    vitA: 52
-    copper: 47
+    vitA: 50
+    copper: 45
     vitC: 29
     magnesium: 29
     vitE: 25
-    niacin: 25
-    phosphorus: 22
+    niacin: 24
+    phosphorus: 21
     potassium: 21
-    thiamin: 20
-    riboflavin: 19
-    zinc: 16
+    thiamin: 18
+    riboflavin: 17
     iron: 15
-    vitB6: 14
-    pantothenicAcid: 11
+    zinc: 15
+    vitB6: 13
   processing:
-    minimallyProcessedPct: 89.9
-    ultraProcessedPct: 10.1
-    band: moderately-processed
+    minimallyProcessedPct: 90.4
+    ultraProcessedPct: 7.5
+    band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
@@ -230,18 +228,18 @@ nutrition:
     load: 14.211
     estimatedShare: 1
     ratios:
-      oligos: 11.986
+      oligos: 11.503
       fructose: 1.583
       polyols: 14.211
       lactose: 0.09
     perServing:
-      fructan_g: 2.166
-      gos_g: 0.363
+      fructan_g: 2.073
+      gos_g: 0.359
       excessFructose_g: 0.237
       lactose_g: 0.09
       sorbitol_g: 0.002
       mannitol_g: 2.842
-      total_g: 5.701
+      total_g: 5.604
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

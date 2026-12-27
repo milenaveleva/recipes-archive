@@ -53,9 +53,9 @@ ingredients:
     quantity: 150
     unit: ml
     item: vegetable broth
-    grams: 140.1
+    grams: 150
     milliliters: 150
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
   - raw: 60 g mozzarella cheese
@@ -103,23 +103,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 448
-    energyKj: 1873
+    energyKcal: 447
+    energyKj: 1872
     protein_g: 14.6
-    fat_g: 13.1
-    satFat_g: 4.6
-    carbs_g: 71.6
-    fiber_g: 7.4
-    sugar_g: 8.9
-    sodium_mg: 596
-    availableCarb_g: 64.2
+    fat_g: 13.2
+    satFat_g: 4.7
+    carbs_g: 71.4
+    fiber_g: 7.5
+    sugar_g: 8.7
+    sodium_mg: 654
+    availableCarb_g: 63.9
   glycemic:
     gi: 64
     gl: 40
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 99
   nutriScore:
     grade: B
     points: 1
@@ -127,20 +127,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.026
   balance:
     score: 7
     band: moderate
-    nrf: 62.1
-    nr: 73.1
-    lim: 11
+    nrf: 61.4
+    nr: 73
+    lim: 11.6
     penalties:
       satFat: 5.2
       freeSugar: 0
-      sodium: 5.8
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "gnocchi"
@@ -152,51 +152,50 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 121
+    vitA: 120
     vitC: 45
     vitE: 30
     niacin: 30
     manganese: 27
-    vitB6: 26
+    vitB6: 25
     magnesium: 24
-    copper: 23
+    copper: 22
     calcium: 20
     potassium: 20
-    thiamin: 18
-    pantothenicAcid: 18
+    thiamin: 17
+    pantothenicAcid: 17
     phosphorus: 15
     folate: 13
     iron: 12
     riboflavin: 11
-    zinc: 11
+    zinc: 10
   processing:
     minimallyProcessedPct: 31.2
-    ultraProcessedPct: 6.4
+    ultraProcessedPct: 6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.388
-    estimatedShare: 0.339
+    load: 14.267
+    estimatedShare: 0.333
     ratios:
-      oligos: 14.388
+      oligos: 14.267
       fructose: 0.134
       polyols: 12.875
       lactose: 0.121
     perServing:
-      fructan_g: 2.747
-      gos_g: 0.164
+      fructan_g: 2.723
+      gos_g: 0.163
       excessFructose_g: 0.02
       lactose_g: 0.121
       sorbitol_g: 0
       mannitol_g: 2.575
-      total_g: 5.626
+      total_g: 5.602
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

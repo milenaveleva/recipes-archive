@@ -5337,6 +5337,12 @@
  "9000186": {
   "missing": "custom record: label data carry no beta-carotene"
  },
+ "9000187": {
+  "missing": "custom record: label data carry no beta-carotene"
+ },
+ "9000188": {
+  "missing": "custom record: label data carry no beta-carotene"
+ },
  "81001002": {
   "betaCarotene_ug": 0,
   "source": "MEXT 2023 01002 (β-カロテン)"

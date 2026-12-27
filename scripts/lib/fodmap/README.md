@@ -46,6 +46,7 @@ The shares (g of ingredient as it goes in, per 100 g product as sold) come from 
 |---|---|---|---|
 | Broth, stock, bouillon made up to strength; soup | 3 g | 0.3 g | recipe: about 1 part mirepoix (half onion) to 12 parts water, strained; the water-soluble fructans stay in the liquid |
 | Bouillon cube, powder, paste | 4 g powder | 1 g powder | label: onion powder 2–5 % |
+| House stock cube (Alnatura, yeast-free); the broth made from it | 8.5 g dried (6.5 % onion + about 2 g fried onion) and 3 g dried leek; × 11/511 in the broth | 0.5 g powder; × 11/511 in the broth | label: onion 6.5 %, carrot 3.7 %, then leek, fried onion, herbs, garlic; one 11 g cube per 500 ml |
 | Thai curry paste | 12 g shallot | 8 g | recipe: chili, shallot, garlic, lemongrass, galangal |
 | Indian curry paste | 5 g | 5 g | recipe |
 | Indian curry and simmer sauces | 8 g | 1.5 g | recipe: onion-based gravy |

@@ -37,7 +37,7 @@ ingredients:
     item: vegetable broth
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp lemon juice
@@ -90,23 +90,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 448
-    energyKj: 1874
+    energyKcal: 447
+    energyKj: 1871
     protein_g: 35.6
-    fat_g: 31.4
+    fat_g: 31.5
     satFat_g: 5.4
-    carbs_g: 6.3
-    fiber_g: 1.2
-    sugar_g: 0.6
-    sodium_mg: 246
-    availableCarb_g: 5.1
+    carbs_g: 6
+    fiber_g: 1.3
+    sugar_g: 0.4
+    sodium_mg: 313
+    availableCarb_g: 4.7
   glycemic:
-    gi: 58
+    gi: 67
     gl: 2
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -1
@@ -121,13 +121,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38
-    nr: 46.5
-    lim: 8.5
+    nrf: 37.1
+    nr: 46.4
+    lim: 9.3
     penalties:
-      satFat: 6
+      satFat: 6.1
       freeSugar: 0.1
-      sodium: 2.4
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole trout, cleaned"
@@ -138,51 +138,49 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 242
-    vitK: 148
+    vitK: 147
     vitD: 114
     niacin: 102
     selenium: 81
-    pantothenicAcid: 51
+    pantothenicAcid: 50
     vitE: 46
     vitB6: 38
     phosphorus: 35
     vitC: 23
     choline: 22
-    vitA: 20
-    thiamin: 19
+    vitA: 19
+    thiamin: 18
     potassium: 17
     copper: 17
-    riboflavin: 15
     manganese: 15
+    riboflavin: 14
     magnesium: 14
     zinc: 10
   processing:
-    minimallyProcessedPct: 99.4
-    ultraProcessedPct: 0.6
+    minimallyProcessedPct: 99.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.975
-    estimatedShare: 0.065
+    load: 5.788
+    estimatedShare: 0.036
     ratios:
-      oligos: 5.975
+      oligos: 5.788
       fructose: 0.137
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.175
-      gos_g: 0.039
+      fructan_g: 1.139
+      gos_g: 0.038
       excessFructose_g: 0.02
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.234
+      total_g: 1.197
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -69,9 +69,9 @@ ingredients:
     unit: ml
     item: vegetable broth
     note: with a squeeze of lemon juice
-    grams: 140.1
+    grams: 150
     milliliters: 150
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: high
     cooking: fried
   - raw: 3 sprigs thyme
@@ -123,23 +123,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 751
-    energyKj: 3142
+    energyKcal: 750
+    energyKj: 3138
     protein_g: 35.2
-    fat_g: 34.4
-    satFat_g: 8.8
-    carbs_g: 82.5
-    fiber_g: 14.9
-    sugar_g: 4.8
-    sodium_mg: 437
-    availableCarb_g: 67.6
+    fat_g: 34.6
+    satFat_g: 8.9
+    carbs_g: 82.1
+    fiber_g: 15.1
+    sugar_g: 4.6
+    sodium_mg: 552
+    availableCarb_g: 67.1
   glycemic:
     gi: 47
     gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: B
     points: 1
@@ -154,13 +154,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.2
-    nr: 43.6
-    lim: 8.4
+    nrf: 34.2
+    nr: 43.4
+    lim: 9.2
     penalties:
       satFat: 5.9
       freeSugar: 0
-      sodium: 2.5
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -174,12 +174,12 @@ nutrition:
   micronutrients:
     vitD: 187
     manganese: 173
-    niacin: 118
+    niacin: 117
     copper: 103
-    vitK: 80
+    vitK: 79
     selenium: 78
-    thiamin: 52
-    riboflavin: 51
+    thiamin: 51
+    riboflavin: 50
     phosphorus: 48
     zinc: 48
     vitE: 44
@@ -188,40 +188,39 @@ nutrition:
     iron: 35
     pantothenicAcid: 33
     vitB6: 30
-    calcium: 28
-    vitA: 23
+    calcium: 27
+    vitA: 22
     folate: 22
     potassium: 19
     vitB12: 16
     vitC: 11
   processing:
-    minimallyProcessedPct: 73
-    ultraProcessedPct: 13.8
+    minimallyProcessedPct: 73.1
+    ultraProcessedPct: 13.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.891
-    estimatedShare: 0.037
+    load: 11.65
+    estimatedShare: 0.021
     ratios:
-      oligos: 11.891
+      oligos: 11.65
       fructose: 0.08
       polyols: 1.227
       lactose: 0.429
     perServing:
-      fructan_g: 2.248
-      gos_g: 0.726
+      fructan_g: 2.202
+      gos_g: 0.724
       excessFructose_g: 0.012
       lactose_g: 0.429
       sorbitol_g: 0.048
       mannitol_g: 0.245
-      total_g: 3.709
+      total_g: 3.66
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

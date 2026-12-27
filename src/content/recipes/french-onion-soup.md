@@ -62,9 +62,9 @@ ingredients:
     quantity: 1
     unit: liter
     item: vegetable broth
-    grams: 934.1
+    grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -190,23 +190,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 276
-    energyKj: 1157
+    energyKcal: 274
+    energyKj: 1146
     protein_g: 7.1
-    fat_g: 10.7
-    satFat_g: 1.6
-    carbs_g: 39.9
-    fiber_g: 3.8
-    sugar_g: 14.6
-    sodium_mg: 1119
-    availableCarb_g: 36
+    fat_g: 11
+    satFat_g: 2
+    carbs_g: 38.7
+    fiber_g: 4.4
+    sugar_g: 13.9
+    sodium_mg: 1504
+    availableCarb_g: 34.4
   glycemic:
-    gi: 48
+    gi: 50
     gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 65
   nutriScore:
     grade: C
     points: 4
@@ -214,70 +214,67 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 4
-    band: low
-    nrf: 7.8
-    nr: 32.7
-    lim: 24.9
+    score: 2
+    band: poor
+    nrf: -0.9
+    nr: 31.2
+    lim: 32.1
     penalties:
-      satFat: 2.9
+      satFat: 3.7
       freeSugar: 4.5
-      sodium: 17.6
-    coverage: 1
+      sodium: 23.9
+    coverage: 0.96
     energySources:
       - name: "raw cashews"
         pct: 37
       - name: "slices whole-grain gluten-free bread"
-        pct: 30
+        pct: 31
       - name: "white onions"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 56
-    manganese: 29
+    copper: 53
+    manganese: 28
     magnesium: 18
-    thiamin: 14
-    phosphorus: 14
-    niacin: 13
+    phosphorus: 13
     zinc: 13
     selenium: 13
-    riboflavin: 12
-    iron: 11
-    vitB6: 10
+    niacin: 11
+    thiamin: 10
+    iron: 10
   processing:
-    minimallyProcessedPct: 59.4
-    ultraProcessedPct: 34.8
+    minimallyProcessedPct: 60
+    ultraProcessedPct: 30.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "slices whole-grain gluten-free bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.618
-    estimatedShare: 0.203
+    load: 22.813
+    estimatedShare: 0.176
     ratios:
-      oligos: 23.618
+      oligos: 22.813
       fructose: 0.148
       polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 4.223
-      gos_g: 0.713
+      fructan_g: 4.068
+      gos_g: 0.707
       excessFructose_g: 0.022
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 4.959
+      total_g: 4.798
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:

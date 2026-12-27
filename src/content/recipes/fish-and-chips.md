@@ -68,7 +68,7 @@ ingredients:
     item: vegetable broth
     grams: 120
     milliliters: 120
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
   - raw: 50 g Greek yogurt
@@ -93,16 +93,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 698
-    energyKj: 2919
-    protein_g: 39.6
+    energyKcal: 697
+    energyKj: 2918
+    protein_g: 39.5
     fat_g: 20
     satFat_g: 2.8
-    carbs_g: 96.1
-    fiber_g: 12.4
-    sugar_g: 4.6
-    sodium_mg: 224
-    availableCarb_g: 83.7
+    carbs_g: 95.9
+    fiber_g: 12.5
+    sugar_g: 4.5
+    sodium_mg: 265
+    availableCarb_g: 83.4
   glycemic:
     gi: 70
     gl: 58
@@ -112,7 +112,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -123,13 +123,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.1
+    nrf: 43.8
     nr: 47.5
-    lim: 3.4
+    lim: 3.7
     penalties:
       satFat: 2
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -141,50 +141,48 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 124
-    niacin: 79
+    manganese: 123
+    niacin: 78
     copper: 67
-    vitB6: 54
+    vitB6: 53
     vitC: 44
     magnesium: 44
     vitE: 41
     selenium: 40
     potassium: 39
-    thiamin: 37
+    thiamin: 36
     phosphorus: 35
     iron: 29
     zinc: 29
-    pantothenicAcid: 25
+    pantothenicAcid: 24
     riboflavin: 19
     choline: 15
     folate: 13
   processing:
-    minimallyProcessedPct: 97
-    ultraProcessedPct: 0.2
+    minimallyProcessedPct: 97.1
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.533
-    estimatedShare: 0.046
+    load: 3.42
+    estimatedShare: 0.025
     ratios:
-      oligos: 3.533
+      oligos: 3.42
       fructose: 0
       polyols: 0
       lactose: 0.5
     perServing:
-      fructan_g: 0.782
-      gos_g: 0.254
+      fructan_g: 0.761
+      gos_g: 0.253
       excessFructose_g: 0
       lactose_g: 0.5
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.536
+      total_g: 1.514
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

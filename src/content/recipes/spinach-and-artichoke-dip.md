@@ -21,9 +21,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: vegetable broth
-    grams: 27.6
+    grams: 29.6
     milliliters: 29.5736
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
   - raw: ½ medium onion, finely diced
@@ -155,15 +155,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 178
+    energyKcal: 177
     energyKj: 743
     protein_g: 10.4
     fat_g: 8.7
-    satFat_g: 0.8
-    carbs_g: 18
+    satFat_g: 0.9
+    carbs_g: 17.9
     fiber_g: 7.1
     sugar_g: 3.1
-    sodium_mg: 356
+    sodium_mg: 365
     availableCarb_g: 10.8
   glycemic:
     gi: 42
@@ -186,13 +186,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.7
+    nrf: 76.4
     nr: 87.9
-    lim: 11.2
+    lim: 11.4
     penalties:
       satFat: 2.4
       freeSugar: 0.1
-      sodium: 8.7
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "hemp hearts"
@@ -214,38 +214,35 @@ nutrition:
     zinc: 22
     folate: 21
     iron: 17
-    vitA: 14
     potassium: 14
+    vitA: 13
     vitB6: 13
     vitC: 12
-    riboflavin: 10
   processing:
-    minimallyProcessedPct: 78.7
-    ultraProcessedPct: 0.2
+    minimallyProcessedPct: 78.8
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 36.973
+    load: 36.954
     estimatedShare: 0.672
     ratios:
-      oligos: 36.973
+      oligos: 36.954
       fructose: 0.257
       polyols: 0
       lactose: 0.011
     perServing:
-      fructan_g: 5.921
-      gos_g: 1.615
+      fructan_g: 5.918
+      gos_g: 1.614
       excessFructose_g: 0.039
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 7.586
+      total_g: 7.582
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

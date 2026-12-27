@@ -76,51 +76,52 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 186
-    energyKj: 777
+    energyKcal: 174
+    energyKj: 728
     protein_g: 8
     fat_g: 7.8
     satFat_g: 1.1
     carbs_g: 21.7
-    fiber_g: 1.6
+    fiber_g: 7.5
     sugar_g: 2.8
     sodium_mg: 24
-    availableCarb_g: 20.2
+    availableCarb_g: 14.2
   glycemic:
-    gi: 35
-    gl: 6
+    gi: 34
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 75
   nutriScore:
-    withheld: true
+    grade: A
+    points: -10
     category: general
     version: "2023"
-    coverage: 0.41
+    coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 37.3
-    nr: 41.5
-    lim: 4.1
+    nrf: 52
+    nr: 56.4
+    lim: 4.4
     penalties:
-      satFat: 3
-      freeSugar: 0.6
+      satFat: 3.2
+      freeSugar: 0.7
       sodium: 0.6
-    coverage: 0.54
+    coverage: 1
     energySources:
       - name: "tahini"
-        pct: 48
+        pct: 51
       - name: "sprouted chickpeas"
-        pct: 24
-      - name: "sprouted green peas"
         pct: 22
+      - name: "sprouted green peas"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

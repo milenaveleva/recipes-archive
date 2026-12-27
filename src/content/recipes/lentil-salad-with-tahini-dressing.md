@@ -165,8 +165,8 @@ ingredients:
     group: Main ingredients
     quantity: 2
     item: vegetable stock cubes
-    grams: 20
-    fdcId: 82011041
+    grams: 22
+    fdcId: 9000187
     matchConfidence: medium
     cooking: fried
   - raw: 1 tsp cumin seeds
@@ -181,23 +181,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 570
-    energyKj: 2386
-    protein_g: 25.6
-    fat_g: 19.2
-    satFat_g: 3.7
-    carbs_g: 80.9
-    fiber_g: 14.4
-    sugar_g: 16.9
-    sodium_mg: 1094
-    availableCarb_g: 66.5
+    energyKcal: 566
+    energyKj: 2368
+    protein_g: 25.7
+    fat_g: 18.9
+    satFat_g: 3.8
+    carbs_g: 80.6
+    fiber_g: 14.9
+    sugar_g: 16.7
+    sodium_mg: 1239
+    availableCarb_g: 65.7
   glycemic:
     gi: 32
     gl: 20
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: -1
@@ -212,14 +212,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.7
-    nr: 65.2
-    lim: 11.6
+    nrf: 52.6
+    nr: 65.6
+    lim: 13
     penalties:
-      satFat: 3.2
-      freeSugar: 0
-      sodium: 8.3
-    coverage: 1
+      satFat: 3.3
+      freeSugar: 0.2
+      sodium: 9.5
+    coverage: 0.98
     energySources:
       - name: "lentils"
         pct: 37
@@ -243,40 +243,38 @@ nutrition:
     phosphorus: 37
     zinc: 36
     riboflavin: 34
-    iron: 34
-    potassium: 30
-    magnesium: 29
+    iron: 33
+    potassium: 29
+    magnesium: 28
     choline: 19
     calcium: 18
-    vitE: 16
+    vitE: 15
     selenium: 10
   processing:
-    minimallyProcessedPct: 97.5
-    ultraProcessedPct: 2.5
+    minimallyProcessedPct: 98.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock cubes"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.379
-    estimatedShare: 0.237
+    load: 15.994
+    estimatedShare: 0.264
     ratios:
-      oligos: 15.379
+      oligos: 15.994
       fructose: 3.152
       polyols: 4.148
       lactose: 1.773
     perServing:
-      fructan_g: 2.71
-      gos_g: 0.652
+      fructan_g: 2.827
+      gos_g: 0.658
       excessFructose_g: 0.473
       lactose_g: 1.773
       sorbitol_g: 0.086
       mannitol_g: 0.83
-      total_g: 6.524
+      total_g: 6.647
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

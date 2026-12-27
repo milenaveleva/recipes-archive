@@ -98,9 +98,9 @@ ingredients:
     quantity: 8
     unit: tbsp
     item: vegetable broth
-    grams: 110.5
+    grams: 118.3
     milliliters: 118.2944
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
   - raw: 1 tbsp lemon juice
@@ -125,26 +125,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 623
-    energyKj: 2606
+    energyKcal: 622
+    energyKj: 2604
     protein_g: 36.7
-    fat_g: 45.7
+    fat_g: 45.8
     satFat_g: 8.1
-    carbs_g: 17.5
-    fiber_g: 2.5
-    sugar_g: 3.2
-    sodium_mg: 231
-    availableCarb_g: 14.5
+    carbs_g: 17.4
+    fiber_g: 2.6
+    sugar_g: 3.1
+    sodium_mg: 277
+    availableCarb_g: 14.3
   glycemic:
-    gi: 59
+    gi: 60
     gl: 8
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 80
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -156,13 +156,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35
-    nr: 43.2
-    lim: 8.1
+    nrf: 34.6
+    nr: 43.1
+    lim: 8.5
     penalties:
       satFat: 6.5
-      freeSugar: 0
-      sodium: 1.6
+      freeSugar: 0.1
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "salmon fillets"
@@ -182,10 +182,10 @@ nutrition:
     vitE: 75
     pantothenicAcid: 47
     phosphorus: 41
-    thiamin: 38
+    thiamin: 37
     vitA: 32
     vitK: 32
-    riboflavin: 27
+    riboflavin: 26
     choline: 26
     potassium: 26
     vitC: 23
@@ -195,31 +195,29 @@ nutrition:
     zinc: 10
   processing:
     minimallyProcessedPct: 99.8
-    ultraProcessedPct: 0.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.536
-    estimatedShare: 0.048
+    load: 4.441
+    estimatedShare: 0.028
     ratios:
-      oligos: 4.536
+      oligos: 4.441
       fructose: 0.391
       polyols: 4.046
       lactose: 0
     perServing:
-      fructan_g: 0.853
-      gos_g: 0.055
+      fructan_g: 0.834
+      gos_g: 0.054
       excessFructose_g: 0.059
       lactose_g: 0
       sorbitol_g: 0.057
       mannitol_g: 0.809
-      total_g: 1.832
+      total_g: 1.813
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

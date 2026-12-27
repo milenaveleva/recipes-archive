@@ -123,9 +123,9 @@ ingredients:
     quantity: 250
     unit: ml
     item: vegetable broth
-    grams: 233.5
+    grams: 250
     milliliters: 250
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -170,16 +170,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 613
-    energyKj: 2567
+    energyKcal: 612
+    energyKj: 2561
     protein_g: 27.8
-    fat_g: 15.7
-    satFat_g: 2.1
-    carbs_g: 97.4
-    fiber_g: 13.9
-    sugar_g: 11.5
-    sodium_mg: 468
-    availableCarb_g: 83.1
+    fat_g: 15.9
+    satFat_g: 2.3
+    carbs_g: 96.8
+    fiber_g: 14.2
+    sugar_g: 11.2
+    sodium_mg: 660
+    availableCarb_g: 82.2
   glycemic:
     gi: 53
     gl: 40
@@ -188,8 +188,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -201,14 +201,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 48.9
-    lim: 6.3
+    nrf: 40.7
+    nr: 48.5
+    lim: 7.9
     penalties:
-      satFat: 1.7
+      satFat: 1.9
       freeSugar: 1.3
-      sodium: 3.3
-    coverage: 1
+      sodium: 4.7
+    coverage: 0.99
     energySources:
       - name: "cornmeal"
         pct: 35
@@ -219,53 +219,51 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 107
-    copper: 96
-    thiamin: 71
+    manganese: 106
+    copper: 94
+    thiamin: 69
     folate: 50
-    vitK: 47
+    vitK: 46
     selenium: 46
     niacin: 45
     iron: 40
     magnesium: 39
     vitB6: 37
-    pantothenicAcid: 35
-    vitC: 34
+    vitC: 33
+    pantothenicAcid: 33
     phosphorus: 33
     zinc: 33
     calcium: 31
     potassium: 25
-    riboflavin: 21
+    riboflavin: 19
     choline: 15
     vitE: 13
-    vitA: 11
+    vitA: 10
   processing:
-    minimallyProcessedPct: 83.7
-    ultraProcessedPct: 1
+    minimallyProcessedPct: 83.9
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.375
-    estimatedShare: 0.056
+    load: 28.973
+    estimatedShare: 0.043
     ratios:
-      oligos: 29.375
+      oligos: 28.973
       fructose: 3.408
       polyols: 2
       lactose: 0
     perServing:
-      fructan_g: 5.579
-      gos_g: 0.57
+      fructan_g: 5.502
+      gos_g: 0.567
       excessFructose_g: 0.511
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0.4
-      total_g: 7.064
+      total_g: 6.984
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

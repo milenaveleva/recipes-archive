@@ -43,9 +43,9 @@ ingredients:
     quantity: 240
     unit: ml
     item: vegetable broth
-    grams: 224.2
+    grams: 240
     milliliters: 240
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -238,16 +238,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 461
-    energyKj: 1928
-    protein_g: 33.1
-    fat_g: 12.6
-    satFat_g: 1.8
-    carbs_g: 61
-    fiber_g: 14.3
-    sugar_g: 10.1
-    sodium_mg: 593
-    availableCarb_g: 46.7
+    energyKcal: 460
+    energyKj: 1925
+    protein_g: 33
+    fat_g: 12.7
+    satFat_g: 1.9
+    carbs_g: 60.7
+    fiber_g: 14.4
+    sugar_g: 9.9
+    sodium_mg: 686
+    availableCarb_g: 46.3
   glycemic:
     gi: 49
     gl: 20
@@ -262,21 +262,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.019
   balance:
     score: 7
     band: moderate
-    nrf: 67.1
-    nr: 74.7
-    lim: 7.6
+    nrf: 65.9
+    nr: 74.5
+    lim: 8.6
     penalties:
-      satFat: 2
+      satFat: 2.1
       freeSugar: 0.1
-      sodium: 5.6
-    coverage: 1
+      sodium: 6.5
+    coverage: 0.99
     energySources:
       - name: "super firm tofu"
         pct: 38
@@ -290,48 +290,46 @@ nutrition:
     manganese: 139
     copper: 96
     selenium: 95
-    vitK: 77
-    calcium: 69
+    vitK: 76
+    calcium: 68
     niacin: 66
-    thiamin: 63
+    thiamin: 62
     iron: 42
-    vitC: 39
     magnesium: 39
+    vitC: 38
     phosphorus: 38
     zinc: 38
     folate: 36
     vitB6: 31
-    riboflavin: 29
-    pantothenicAcid: 17
+    riboflavin: 28
     potassium: 17
-    vitA: 14
+    pantothenicAcid: 16
+    vitA: 13
   processing:
-    minimallyProcessedPct: 56.3
-    ultraProcessedPct: 0.6
+    minimallyProcessedPct: 56.4
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.934
-    estimatedShare: 0.075
+    load: 25.741
+    estimatedShare: 0.068
     ratios:
-      oligos: 25.934
+      oligos: 25.741
       fructose: 3.416
       polyols: 0.06
       lactose: 0
     perServing:
-      fructan_g: 4.917
-      gos_g: 0.383
+      fructan_g: 4.88
+      gos_g: 0.382
       excessFructose_g: 0.512
       lactose_g: 0
       sorbitol_g: 0.012
       mannitol_g: 0
-      total_g: 5.825
+      total_g: 5.786
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

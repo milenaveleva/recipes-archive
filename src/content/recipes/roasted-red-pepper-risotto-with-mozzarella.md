@@ -37,9 +37,9 @@ ingredients:
     quantity: 1
     unit: l
     item: vegetable stock
-    grams: 934.1
+    grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -47,9 +47,9 @@ ingredients:
     quantity: 100
     unit: ml
     item: vegetable stock
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -136,26 +136,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 527
-    energyKj: 2207
+    energyKcal: 525
+    energyKj: 2197
     protein_g: 17.4
-    fat_g: 18.5
-    satFat_g: 7
-    carbs_g: 75.7
-    fiber_g: 4.8
-    sugar_g: 8.2
-    sodium_mg: 882
-    availableCarb_g: 69.7
+    fat_g: 18.8
+    satFat_g: 7.4
+    carbs_g: 74.7
+    fiber_g: 5.2
+    sugar_g: 7.5
+    sodium_mg: 1220
+    availableCarb_g: 68.3
   glycemic:
-    gi: 63
+    gi: 65
     gl: 44
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -167,17 +167,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.1
-    nr: 68.2
-    lim: 14.1
+    nrf: 50.3
+    nr: 67.6
+    lim: 17.3
     penalties:
-      satFat: 6.6
+      satFat: 7
       freeSugar: 0.2
-      sodium: 7.3
-    coverage: 1
+      sodium: 10.1
+    coverage: 0.98
     energySources:
       - name: "brown arborio rice"
-        pct: 53
+        pct: 54
       - name: "mozzarella"
         pct: 12
       - name: "extra virgin olive oil"
@@ -185,53 +185,51 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 164
-    manganese: 145
-    vitB6: 50
-    niacin: 49
-    copper: 48
-    magnesium: 38
-    pantothenicAcid: 36
-    thiamin: 34
-    vitA: 33
+    vitC: 163
+    manganese: 144
+    vitB6: 49
+    niacin: 48
+    copper: 46
+    magnesium: 37
+    pantothenicAcid: 33
     phosphorus: 33
+    thiamin: 31
+    vitA: 30
     zinc: 30
-    riboflavin: 29
     vitE: 26
+    riboflavin: 26
     vitB12: 21
     calcium: 20
     folate: 17
-    iron: 14
-    potassium: 13
-    vitK: 12
+    iron: 13
+    potassium: 12
+    vitK: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 78
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 78.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.639
-    estimatedShare: 0.328
+    load: 6.93
+    estimatedShare: 0.263
     ratios:
-      oligos: 7.639
+      oligos: 6.93
       fructose: 1.789
       polyols: 0.213
       lactose: 0.179
     perServing:
-      fructan_g: 1.33
-      gos_g: 0.283
+      fructan_g: 1.193
+      gos_g: 0.278
       excessFructose_g: 0.268
       lactose_g: 0.179
       sorbitol_g: 0.043
       mannitol_g: 0
-      total_g: 2.102
+      total_g: 1.96
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

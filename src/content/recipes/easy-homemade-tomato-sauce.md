@@ -28,9 +28,9 @@ ingredients:
     quantity: 60
     unit: ml
     item: vegetable broth
-    grams: 60.9
+    grams: 60
     milliliters: 60
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp onion powder
@@ -118,15 +118,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 88
-    energyKj: 368
+    energyKj: 367
     protein_g: 4.3
     fat_g: 0.8
     satFat_g: 0.1
-    carbs_g: 18.1
+    carbs_g: 18
     fiber_g: 4.5
     sugar_g: 11.1
-    sodium_mg: 208
-    availableCarb_g: 13.6
+    sodium_mg: 228
+    availableCarb_g: 13.5
   glycemic:
     gi: 37
     gl: 5
@@ -148,14 +148,14 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 130.2
-    nr: 148.3
-    lim: 18.1
+    nrf: 129
+    nr: 148.2
+    lim: 19.2
     penalties:
-      satFat: 0.7
+      satFat: 0.9
       freeSugar: 7.1
-      sodium: 10.3
-    coverage: 1
+      sodium: 11.3
+    coverage: 0.99
     energySources:
       - name: "plum tomatoes"
         pct: 55
@@ -169,7 +169,7 @@ nutrition:
     thiamin: 46
     vitC: 41
     copper: 23
-    niacin: 20
+    niacin: 19
     vitB6: 19
     vitK: 17
     potassium: 17
@@ -179,12 +179,10 @@ nutrition:
     vitE: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 90
-    ultraProcessedPct: 0.9
+    minimallyProcessedPct: 90.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
@@ -193,18 +191,18 @@ nutrition:
     load: 3.103
     estimatedShare: 0.002
     ratios:
-      oligos: 2.969
+      oligos: 2.911
       fructose: 3.098
       polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 0.577
+      fructan_g: 0.566
       gos_g: 0.02
       excessFructose_g: 0.465
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 1.063
+      total_g: 1.051
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

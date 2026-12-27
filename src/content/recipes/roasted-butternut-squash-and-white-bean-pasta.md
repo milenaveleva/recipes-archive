@@ -22,9 +22,9 @@ ingredients:
     quantity: 80
     unit: ml
     item: vegetable broth
-    grams: 74.7
+    grams: 80
     milliliters: 80
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
   - raw: 1000 g butternut squash, halved and seeded
@@ -142,9 +142,9 @@ ingredients:
     quantity: 240
     unit: ml
     item: low-sodium vegetable broth
-    grams: 243.5
+    grams: 240
     milliliters: 240
-    fdcId: 9000130
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
   - raw: 2 tsp apple cider vinegar
@@ -182,21 +182,21 @@ nutrition:
   perServing:
     energyKcal: 579
     energyKj: 2422
-    protein_g: 25.5
-    fat_g: 3.4
-    satFat_g: 0.6
-    carbs_g: 121.6
-    fiber_g: 20.4
-    sugar_g: 13.7
-    sodium_mg: 180
-    availableCarb_g: 101.2
+    protein_g: 25.6
+    fat_g: 3.6
+    satFat_g: 0.7
+    carbs_g: 121.3
+    fiber_g: 20.6
+    sugar_g: 13.2
+    sodium_mg: 436
+    availableCarb_g: 100.7
   glycemic:
     gi: 47
     gl: 45
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: A
     points: -2
@@ -211,14 +211,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 88.9
+    nrf: 86.9
     nr: 90.9
-    lim: 2
+    lim: 3.9
     penalties:
-      satFat: 0.5
-      freeSugar: 0.2
-      sodium: 1.4
-    coverage: 1
+      satFat: 0.6
+      freeSugar: 0.1
+      sodium: 3.3
+    coverage: 0.99
     energySources:
       - name: "whole-wheat pasta"
         pct: 48
@@ -230,51 +230,48 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 169
-    vitA: 149
+    vitA: 148
     selenium: 124
     copper: 95
-    thiamin: 85
+    thiamin: 84
     niacin: 82
     vitC: 79
     magnesium: 54
-    vitB6: 53
+    vitB6: 52
     folate: 52
     pantothenicAcid: 44
     zinc: 41
     phosphorus: 40
     iron: 37
-    potassium: 36
+    potassium: 35
     vitE: 33
     riboflavin: 23
     calcium: 16
   processing:
-    minimallyProcessedPct: 98.5
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 98.4
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
-      - "low-sodium vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.967
-    estimatedShare: 0.188
+    load: 18.472
+    estimatedShare: 0.167
     ratios:
-      oligos: 18.967
+      oligos: 18.472
       fructose: 2.403
       polyols: 16.094
       lactose: 0
     perServing:
-      fructan_g: 3.57
-      gos_g: 0.463
+      fructan_g: 3.483
+      gos_g: 0.45
       excessFructose_g: 0.36
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 3.219
-      total_g: 7.614
+      total_g: 7.515
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

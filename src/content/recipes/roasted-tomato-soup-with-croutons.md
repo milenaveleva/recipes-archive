@@ -75,9 +75,9 @@ ingredients:
     quantity: 600
     unit: ml
     item: vegetable broth
-    grams: 560.5
+    grams: 600
     milliliters: 600
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -114,45 +114,45 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 296
-    energyKj: 1237
+    energyKcal: 294
+    energyKj: 1230
     protein_g: 6.3
-    fat_g: 15.4
-    satFat_g: 2.4
-    carbs_g: 35
-    fiber_g: 4.3
-    sugar_g: 10.4
-    sodium_mg: 622
-    availableCarb_g: 30.7
+    fat_g: 15.6
+    satFat_g: 2.6
+    carbs_g: 34.3
+    fiber_g: 4.6
+    sugar_g: 10
+    sodium_mg: 853
+    availableCarb_g: 29.7
   glycemic:
-    gi: 57
+    gi: 58
     gl: 16
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
     score: 5
     band: moderate
-    nrf: 29.9
-    nr: 45.4
-    lim: 15.4
+    nrf: 25.2
+    nr: 44.5
+    lim: 19.4
     penalties:
-      satFat: 4
+      satFat: 4.5
       freeSugar: 2.3
-      sodium: 9.1
-    coverage: 1
+      sodium: 12.6
+    coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
         pct: 41
@@ -164,46 +164,45 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 37
-    copper: 33
-    vitK: 31
-    niacin: 27
+    copper: 31
+    vitK: 30
+    niacin: 26
     selenium: 23
-    manganese: 21
-    thiamin: 20
+    manganese: 20
+    thiamin: 17
     folate: 17
-    iron: 17
     vitC: 16
-    riboflavin: 15
+    iron: 16
     potassium: 14
-    vitB6: 13
+    riboflavin: 13
+    vitB6: 12
   processing:
-    minimallyProcessedPct: 64.4
-    ultraProcessedPct: 35.6
+    minimallyProcessedPct: 64.8
+    ultraProcessedPct: 33.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "whole-wheat croutons"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.735
-    estimatedShare: 0.11
+    load: 9.252
+    estimatedShare: 0.065
     ratios:
-      oligos: 9.735
+      oligos: 9.252
       fructose: 1.014
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.855
-      gos_g: 0.15
+      fructan_g: 1.762
+      gos_g: 0.146
       excessFructose_g: 0.152
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.157
+      total_g: 2.06
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

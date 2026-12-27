@@ -122,9 +122,9 @@ ingredients:
     quantity: 1
     unit: l
     item: vegetable stock
-    grams: 1014
+    grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -206,26 +206,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 768
-    energyKj: 3214
-    protein_g: 27.1
-    fat_g: 30.3
-    satFat_g: 4.6
-    carbs_g: 101.2
-    fiber_g: 8.8
-    sugar_g: 25.5
-    sodium_mg: 2462
-    availableCarb_g: 92.4
+    energyKcal: 763
+    energyKj: 3193
+    protein_g: 26.9
+    fat_g: 30.8
+    satFat_g: 5.1
+    carbs_g: 99.4
+    fiber_g: 9.5
+    sugar_g: 24.3
+    sodium_mg: 2897
+    availableCarb_g: 89.9
   glycemic:
-    gi: 55
+    gi: 56
     gl: 50
-    giBand: low
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 80
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -235,19 +235,19 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 5
-    band: moderate
-    nrf: 19.4
-    nr: 40.6
-    lim: 21.2
+    score: 4
+    band: low
+    nrf: 15.7
+    nr: 39.9
+    lim: 24.2
     penalties:
-      satFat: 3
+      satFat: 3.4
       freeSugar: 4.3
-      sodium: 13.9
-    coverage: 1
+      sodium: 16.5
+    coverage: 0.98
     energySources:
       - name: "whole-grain brown rice ramen noodles"
-        pct: 33
+        pct: 34
       - name: "smooth peanut butter"
         pct: 19
       - name: "plain firm tofu"
@@ -255,33 +255,32 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 75
-    niacin: 62
-    copper: 60
-    vitA: 56
-    magnesium: 55
-    vitB6: 35
+    manganese: 73
+    niacin: 59
+    copper: 56
+    magnesium: 54
+    vitA: 51
+    vitB6: 33
     vitE: 29
-    thiamin: 28
-    iron: 27
-    phosphorus: 27
-    vitC: 25
-    zinc: 25
-    riboflavin: 24
+    iron: 26
+    phosphorus: 26
+    vitC: 24
     folate: 24
-    vitK: 23
-    pantothenicAcid: 18
-    calcium: 18
-    potassium: 18
+    zinc: 24
+    thiamin: 22
+    vitK: 21
+    riboflavin: 19
+    calcium: 17
+    potassium: 16
+    pantothenicAcid: 14
     selenium: 11
   processing:
-    minimallyProcessedPct: 78.6
-    ultraProcessedPct: 7.4
+    minimallyProcessedPct: 79.1
+    ultraProcessedPct: 5.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "gochujang"
-      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -290,18 +289,18 @@ nutrition:
     load: 9.832
     estimatedShare: 0.029
     ratios:
-      oligos: 7.482
+      oligos: 6.199
       fructose: 9.49
       polyols: 2.074
       lactose: 0
     perServing:
-      fructan_g: 1.418
-      gos_g: 0.223
+      fructan_g: 1.172
+      gos_g: 0.213
       excessFructose_g: 1.423
       lactose_g: 0
       sorbitol_g: 0.068
       mannitol_g: 0.415
-      total_g: 3.548
+      total_g: 3.291
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

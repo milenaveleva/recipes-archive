@@ -21,9 +21,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: vegetable broth
-    grams: 27.6
+    grams: 29.6
     milliliters: 29.5736
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
   - raw: 6 cloves garlic, minced
@@ -106,9 +106,9 @@ ingredients:
     quantity: 1000
     unit: ml
     item: vegetable broth
-    grams: 934.1
+    grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -164,26 +164,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1463
+    energyKcal: 348
+    energyKj: 1454
     protein_g: 19.5
-    fat_g: 2.9
-    satFat_g: 0.6
-    carbs_g: 69.1
-    fiber_g: 15.1
-    sugar_g: 7.6
-    sodium_mg: 758
-    availableCarb_g: 53.7
+    fat_g: 3.2
+    satFat_g: 0.9
+    carbs_g: 68.2
+    fiber_g: 15.5
+    sugar_g: 7
+    sodium_mg: 1076
+    availableCarb_g: 52.4
   glycemic:
-    gi: 32
+    gi: 33
     gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -195,17 +195,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.4
-    nr: 78.3
-    lim: 10.9
+    nrf: 62.1
+    nr: 77.6
+    lim: 15.4
     penalties:
-      satFat: 0.8
+      satFat: 1.3
       freeSugar: 0.7
-      sodium: 9.4
-    coverage: 1
+      sodium: 13.5
+    coverage: 0.98
     energySources:
       - name: "white beans"
-        pct: 60
+        pct: 61
       - name: "hulled barley"
         pct: 17
       - name: "tahini"
@@ -213,53 +213,51 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 83
-    copper: 76
-    vitC: 56
-    thiamin: 43
+    manganese: 82
+    copper: 74
+    vitC: 55
+    thiamin: 40
     folate: 40
-    niacin: 35
+    niacin: 34
     selenium: 32
-    zinc: 30
-    vitA: 29
+    zinc: 29
     magnesium: 28
-    vitB6: 27
-    iron: 25
-    phosphorus: 25
-    potassium: 24
-    riboflavin: 21
-    pantothenicAcid: 15
+    vitA: 27
+    vitB6: 26
+    iron: 24
+    phosphorus: 24
+    potassium: 23
+    riboflavin: 18
+    pantothenicAcid: 13
     calcium: 11
-    vitK: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 94.1
-    ultraProcessedPct: 3.9
+    minimallyProcessedPct: 94.7
+    ultraProcessedPct: 1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.849
-    estimatedShare: 0.113
+    load: 13.186
+    estimatedShare: 0.076
     ratios:
-      oligos: 13.849
+      oligos: 13.186
       fructose: 1.103
       polyols: 1.265
       lactose: 0
     perServing:
-      fructan_g: 2.617
-      gos_g: 0.643
+      fructan_g: 2.489
+      gos_g: 0.638
       excessFructose_g: 0.165
       lactose_g: 0
       sorbitol_g: 0.038
       mannitol_g: 0.253
-      total_g: 3.716
+      total_g: 3.584
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

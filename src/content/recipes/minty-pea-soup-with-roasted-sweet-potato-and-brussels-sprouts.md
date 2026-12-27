@@ -62,9 +62,9 @@ ingredients:
     quantity: 500
     unit: ml
     item: vegetable broth
-    grams: 467.1
+    grams: 500
     milliliters: 500
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -139,23 +139,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 304
-    energyKj: 1271
+    energyKcal: 303
+    energyKj: 1266
     protein_g: 12.1
-    fat_g: 11.2
-    satFat_g: 1.7
-    carbs_g: 44.6
-    fiber_g: 12
-    sugar_g: 12.5
-    sodium_mg: 376
-    availableCarb_g: 32.6
+    fat_g: 11.4
+    satFat_g: 1.9
+    carbs_g: 44.1
+    fiber_g: 12.2
+    sugar_g: 12.2
+    sodium_mg: 569
+    availableCarb_g: 31.8
   glycemic:
-    gi: 60
+    gi: 61
     gl: 19
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -1
@@ -170,14 +170,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 93.1
-    nr: 101.3
-    lim: 8.3
+    nrf: 89.5
+    nr: 100.9
+    lim: 11.4
     penalties:
-      satFat: 2.7
+      satFat: 3.1
       freeSugar: 0.2
-      sodium: 5.4
-    coverage: 1
+      sodium: 8.2
+    coverage: 0.98
     energySources:
       - name: "frozen green peas"
         pct: 24
@@ -188,51 +188,49 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 128
-    vitK: 120
-    copper: 56
-    manganese: 45
-    thiamin: 38
-    vitB6: 37
-    niacin: 35
-    vitA: 27
+    vitC: 127
+    vitK: 119
+    copper: 55
+    manganese: 44
+    thiamin: 36
+    vitB6: 36
+    niacin: 34
+    vitA: 26
     folate: 26
-    riboflavin: 22
     potassium: 22
     magnesium: 21
     phosphorus: 21
+    riboflavin: 20
     zinc: 20
     vitE: 18
-    pantothenicAcid: 18
     iron: 18
+    pantothenicAcid: 17
     choline: 10
   processing:
-    minimallyProcessedPct: 98
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 98.4
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.294
-    estimatedShare: 0.216
+    load: 12.892
+    estimatedShare: 0.192
     ratios:
-      oligos: 13.294
+      oligos: 12.892
       fructose: 1.854
       polyols: 0.5
       lactose: 0
     perServing:
-      fructan_g: 2.418
-      gos_g: 0.316
+      fructan_g: 2.341
+      gos_g: 0.313
       excessFructose_g: 0.278
       lactose_g: 0
       sorbitol_g: 0.1
       mannitol_g: 0
-      total_g: 3.113
+      total_g: 3.032
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

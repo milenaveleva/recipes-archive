@@ -31,9 +31,9 @@ ingredients:
     quantity: 500
     unit: ml
     item: vegetable stock
-    grams: 467.1
+    grams: 500
     milliliters: 500
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 81 g cannellini beans, dry
@@ -142,26 +142,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 671
-    energyKj: 2809
+    energyKcal: 670
+    energyKj: 2803
     protein_g: 24.8
-    fat_g: 24.4
-    satFat_g: 4.6
-    carbs_g: 95.4
-    fiber_g: 14.6
-    sugar_g: 15.6
-    sodium_mg: 537
-    availableCarb_g: 80.8
+    fat_g: 24.6
+    satFat_g: 4.8
+    carbs_g: 94.8
+    fiber_g: 14.8
+    sugar_g: 15.2
+    sodium_mg: 730
+    availableCarb_g: 80
   glycemic:
     gi: 41
     gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -173,51 +173,49 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
-    nr: 48.4
-    lim: 7
+    nrf: 39.6
+    nr: 48.1
+    lim: 8.5
     penalties:
-      satFat: 3.4
+      satFat: 3.6
       freeSugar: 0.2
-      sodium: 3.5
-    coverage: 1
+      sodium: 4.7
+    coverage: 0.99
     energySources:
       - name: "bulgur"
         pct: 41
       - name: "extra virgin olive oil"
         pct: 18
       - name: "sun-dried tomatoes"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 129
-    copper: 104
-    niacin: 73
+    copper: 102
+    niacin: 72
     vitK: 45
     magnesium: 45
-    zinc: 43
     phosphorus: 42
+    zinc: 42
     vitC: 40
     potassium: 37
     iron: 36
-    thiamin: 34
+    thiamin: 32
     vitE: 29
     folate: 28
-    pantothenicAcid: 26
+    pantothenicAcid: 24
     calcium: 22
-    riboflavin: 20
     selenium: 20
-    vitB6: 15
-    vitA: 13
+    riboflavin: 18
+    vitB6: 14
     choline: 13
+    vitA: 12
   processing:
-    minimallyProcessedPct: 92
-    ultraProcessedPct: 0.9
+    minimallyProcessedPct: 92.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -226,18 +224,18 @@ nutrition:
     load: 13.605
     estimatedShare: 0
     ratios:
-      oligos: 13.138
+      oligos: 12.735
       fructose: 13.605
       polyols: 0
       lactose: 0.014
     perServing:
-      fructan_g: 2.588
-      gos_g: 0.541
+      fructan_g: 2.51
+      gos_g: 0.538
       excessFructose_g: 2.041
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.183
+      total_g: 5.103
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

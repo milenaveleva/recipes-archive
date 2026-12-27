@@ -119,7 +119,7 @@ ingredients:
     item: vegetable stock
     grams: 500
     milliliters: 500
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -145,26 +145,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 392
-    energyKj: 1641
-    protein_g: 33.6
-    fat_g: 15.8
-    satFat_g: 2.7
-    carbs_g: 32.5
-    fiber_g: 7.3
-    sugar_g: 8.1
-    sodium_mg: 636
-    availableCarb_g: 25.2
+    energyKcal: 390
+    energyKj: 1633
+    protein_g: 33.5
+    fat_g: 16
+    satFat_g: 2.9
+    carbs_g: 31.9
+    fiber_g: 7.6
+    sugar_g: 7.7
+    sodium_mg: 804
+    availableCarb_g: 24.3
   glycemic:
-    gi: 33
+    gi: 34
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -176,14 +176,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.1
-    nr: 68.7
-    lim: 10.6
+    nrf: 55.5
+    nr: 68.3
+    lim: 12.8
     penalties:
-      satFat: 3.4
+      satFat: 3.7
       freeSugar: 0.1
-      sodium: 7
-    coverage: 1
+      sodium: 9
+    coverage: 0.99
     energySources:
       - name: "chickpeas"
         pct: 32
@@ -197,50 +197,48 @@ nutrition:
     vitK: 212
     manganese: 95
     folate: 46
-    niacin: 45
-    copper: 41
-    vitA: 34
+    niacin: 44
+    copper: 40
     vitE: 33
-    magnesium: 28
-    iron: 26
-    potassium: 26
-    riboflavin: 25
+    vitA: 32
+    magnesium: 27
     vitB6: 25
+    iron: 25
+    potassium: 25
+    riboflavin: 23
     choline: 21
-    vitC: 20
-    thiamin: 19
-    pantothenicAcid: 19
+    vitC: 19
+    thiamin: 17
+    pantothenicAcid: 17
     selenium: 17
-    zinc: 16
     phosphorus: 15
+    zinc: 15
     calcium: 10
   processing:
-    minimallyProcessedPct: 93.9
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 94.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.47
-    estimatedShare: 0.104
+    load: 10.002
+    estimatedShare: 0.066
     ratios:
-      oligos: 10.47
+      oligos: 10.002
       fructose: 1.299
       polyols: 0.011
       lactose: 0
     perServing:
-      fructan_g: 1.944
-      gos_g: 0.341
+      fructan_g: 1.854
+      gos_g: 0.338
       excessFructose_g: 0.195
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 2.482
+      total_g: 2.388
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

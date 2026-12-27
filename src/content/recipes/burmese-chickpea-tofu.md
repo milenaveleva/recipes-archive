@@ -56,9 +56,9 @@ ingredients:
     quantity: 480
     unit: ml
     item: low-sodium vegetable broth
-    grams: 486.9
+    grams: 480
     milliliters: 480
-    fdcId: 9000130
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
   - raw: 360 ml water
@@ -74,26 +74,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 115
-    energyKj: 482
-    protein_g: 7
-    fat_g: 2.1
-    satFat_g: 0.2
-    carbs_g: 18.9
-    fiber_g: 3.4
-    sugar_g: 4
-    sodium_mg: 64
-    availableCarb_g: 15.5
+    energyKcal: 116
+    energyKj: 484
+    protein_g: 7.1
+    fat_g: 2.2
+    satFat_g: 0.4
+    carbs_g: 18.6
+    fiber_g: 3.6
+    sugar_g: 3.5
+    sodium_mg: 364
+    availableCarb_g: 15
   glycemic:
-    gi: 58
+    gi: 60
     gl: 9
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 98
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -105,17 +105,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.8
-    nr: 49.3
-    lim: 4.5
+    nrf: 34
+    nr: 49.6
+    lim: 15.6
     penalties:
-      satFat: 0.9
-      freeSugar: 1.2
-      sodium: 2.4
-    coverage: 1
+      satFat: 1.6
+      freeSugar: 0.3
+      sodium: 13.7
+    coverage: 0.97
     energySources:
       - name: "chickpea flour"
-        pct: 96
+        pct: 95
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -123,35 +123,33 @@ nutrition:
     copper: 32
     manganese: 24
     thiamin: 13
-    magnesium: 13
+    magnesium: 12
     niacin: 11
   processing:
-    minimallyProcessedPct: 97.7
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 97.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "low-sodium vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.011
-    estimatedShare: 0.251
+    load: 2.437
+    estimatedShare: 0.109
     ratios:
-      oligos: 3.011
+      oligos: 2.437
       fructose: 0.017
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.365
-      gos_g: 0.357
+      fructan_g: 0.267
+      gos_g: 0.341
       excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.725
+      total_g: 0.61
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

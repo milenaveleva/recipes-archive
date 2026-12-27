@@ -98,9 +98,9 @@ ingredients:
     quantity: 4
     unit: cups
     item: vegetable broth
-    grams: 960
+    grams: 946.4
     milliliters: 946.352
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -190,23 +190,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1780
-    protein_g: 12.5
-    fat_g: 13.3
-    satFat_g: 7.8
-    carbs_g: 66.8
-    fiber_g: 5.5
-    sugar_g: 9.5
-    sodium_mg: 1087
-    availableCarb_g: 61.3
+    energyKcal: 422
+    energyKj: 1766
+    protein_g: 12.4
+    fat_g: 13.6
+    satFat_g: 8.2
+    carbs_g: 65.5
+    fiber_g: 6
+    sugar_g: 8.6
+    sodium_mg: 1395
+    availableCarb_g: 59.5
   glycemic:
-    gi: 48
+    gi: 49
     gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 89
   nutriScore:
     grade: C
     points: 3
@@ -219,58 +219,57 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 7.7
-    nr: 30.9
-    lim: 23.2
+    nrf: 2.8
+    nr: 29.8
+    lim: 27
     penalties:
-      satFat: 9.2
+      satFat: 9.7
       freeSugar: 2.9
-      sodium: 11.1
-    coverage: 1
+      sodium: 14.4
+    coverage: 0.98
     energySources:
       - name: "whole-grain millet ramen noodles"
-        pct: 61
+        pct: 62
       - name: "reduced-fat coconut milk"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 29
+    manganese: 28
     magnesium: 27
-    iron: 24
-    copper: 23
-    vitK: 20
-    niacin: 20
+    iron: 23
+    copper: 21
+    vitK: 18
+    niacin: 18
   processing:
-    minimallyProcessedPct: 73.3
-    ultraProcessedPct: 22.8
+    minimallyProcessedPct: 73.9
+    ultraProcessedPct: 20
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.042
-    estimatedShare: 0.478
+    load: 6.131
+    estimatedShare: 0.403
     ratios:
-      oligos: 7.042
+      oligos: 6.131
       fructose: 1.922
       polyols: 0.347
       lactose: 0
     perServing:
-      fructan_g: 1.304
-      gos_g: 0.161
+      fructan_g: 1.129
+      gos_g: 0.154
       excessFructose_g: 0.288
       lactose_g: 0
       sorbitol_g: 0.069
       mannitol_g: 0.011
-      total_g: 1.833
+      total_g: 1.651
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

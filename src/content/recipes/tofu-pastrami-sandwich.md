@@ -39,9 +39,9 @@ ingredients:
     quantity: 240
     unit: ml
     item: vegetable broth
-    grams: 224.2
+    grams: 240
     milliliters: 240
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
   - raw: 3 tbsp apple cider vinegar
@@ -152,26 +152,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 316
-    energyKj: 1320
+    energyKcal: 315
+    energyKj: 1317
     protein_g: 20.4
-    fat_g: 10.7
-    satFat_g: 1.9
-    carbs_g: 38.1
-    fiber_g: 7.3
-    sugar_g: 5.8
-    sodium_mg: 1034
-    availableCarb_g: 30.9
+    fat_g: 10.8
+    satFat_g: 2
+    carbs_g: 37.7
+    fiber_g: 7.4
+    sugar_g: 5.5
+    sodium_mg: 1157
+    availableCarb_g: 30.3
   glycemic:
-    gi: 62
+    gi: 63
     gl: 18
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 82
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -183,14 +183,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38
-    nr: 56.4
-    lim: 18.4
+    nrf: 35.6
+    nr: 56
+    lim: 20.4
     penalties:
-      satFat: 3
+      satFat: 3.2
       freeSugar: 1.2
-      sodium: 14.2
-    coverage: 1
+      sodium: 16
+    coverage: 0.99
     energySources:
       - name: "slices rye bread"
         pct: 40
@@ -204,48 +204,46 @@ nutrition:
     manganese: 70
     selenium: 64
     copper: 52
-    niacin: 39
+    niacin: 38
     calcium: 35
     iron: 31
-    pantothenicAcid: 30
-    thiamin: 29
+    pantothenicAcid: 29
     folate: 29
-    riboflavin: 23
+    thiamin: 27
+    riboflavin: 22
     zinc: 22
     magnesium: 21
     phosphorus: 21
     vitB6: 14
-    vitK: 10
     choline: 10
     potassium: 10
   processing:
     minimallyProcessedPct: 10.3
-    ultraProcessedPct: 41.5
+    ultraProcessedPct: 40.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "slices rye bread"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.151
-    estimatedShare: 0.128
+    load: 7.894
+    estimatedShare: 0.105
     ratios:
-      oligos: 8.151
+      oligos: 7.894
       fructose: 1.096
       polyols: 0.077
       lactose: 0.117
     perServing:
-      fructan_g: 1.645
-      gos_g: 0.335
+      fructan_g: 1.596
+      gos_g: 0.333
       excessFructose_g: 0.164
       lactose_g: 0.117
       sorbitol_g: 0.015
       mannitol_g: 0
-      total_g: 2.277
+      total_g: 2.225
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

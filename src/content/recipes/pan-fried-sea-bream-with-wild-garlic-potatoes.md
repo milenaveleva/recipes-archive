@@ -79,9 +79,9 @@ ingredients:
     quantity: 100
     unit: ml
     item: vegetable broth
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: ½ lemon, juiced
@@ -105,15 +105,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 557
-    energyKj: 2331
+    energyKj: 2329
     protein_g: 35
     fat_g: 26.6
     satFat_g: 5.4
-    carbs_g: 47.7
+    carbs_g: 47.5
     fiber_g: 6.6
     sugar_g: 2.5
-    sodium_mg: 223
-    availableCarb_g: 41.1
+    sodium_mg: 261
+    availableCarb_g: 40.9
   glycemic:
     gi: 71
     gl: 26
@@ -135,13 +135,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.8
+    nrf: 44.4
     nr: 51.4
-    lim: 6.6
+    lim: 7
     penalties:
-      satFat: 4.8
+      satFat: 4.9
       freeSugar: 0.1
-      sodium: 1.7
+      sodium: 2
     coverage: 1
     energySources:
       - name: "sea bream fillets"
@@ -173,31 +173,29 @@ nutrition:
     folate: 14
   processing:
     minimallyProcessedPct: 99.8
-    ultraProcessedPct: 0.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.358
-    estimatedShare: 0.041
+    load: 23.277
+    estimatedShare: 0.037
     ratios:
-      oligos: 23.358
+      oligos: 23.277
       fructose: 0.439
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 4.583
-      gos_g: 0.088
+      fructan_g: 4.568
+      gos_g: 0.087
       excessFructose_g: 0.066
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.737
+      total_g: 4.721
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

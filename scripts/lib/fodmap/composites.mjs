@@ -11,8 +11,8 @@
  * product as sold. `basis` says where the share comes from: a typical recipe or the ingredient
  * order of product labels. A strained broth keeps the onion's fructans, which are water-soluble.
  *
- * Ingredient keys: onion, garlic, shallot, spring-onion and leek (fresh), onion-powder and
- * garlic-powder (dried).
+ * Ingredient keys: onion, garlic, shallot, spring-onion and leek (fresh), onion-powder,
+ * garlic-powder and leek-dry (dried).
  */
 
 /** Ingredient key → [species id, water class]. */
@@ -24,6 +24,7 @@ export const INGREDIENTS = {
   'onion-powder': ['onion', 'dry'],
   'garlic-powder': ['garlic', 'dry'],
   leek: ['leek', 'fresh'],
+  'leek-dry': ['leek', 'dry'],
 };
 
 /** Names that say the product is made without alliums, or that are dishes rather than products. */
@@ -52,6 +53,12 @@ export const COMPOSITES = [
   ['shacha', /\bshacha\b/, { shallot: 10, garlic: 5 }, 'recipe: dried shrimp, fish, fried shallot and garlic in oil'],
   // Garlic sauces, before the broth one of them is made with
   ['aioli', /\b(aioli|aïoli|rouille|garlic sauce|garlic hot sauce)\b/, { garlic: 5 }, 'recipe: garlic mayonnaise or garlic-chili sauce, about 4 cloves per 250 g'],
+  // The house stock cube (scripts/build-alnatura-stock.mjs), from its label: onion 6.5 % as dried
+  // onion, plus its fried onion (after the leek, taken as 2 g dried onion); leek between the 3.7 %
+  // carrot and the fried onion (3 g dried); garlic after the dried herbs (0.5 g dried). The broth
+  // made from it is one 11 g cube in 500 g water, the same shares × 11 / 511.
+  ['alnatura-stock-broth', /^vegetable broth, prepared from alnatura\b/, { 'onion-powder': 8.5 * 11 / 511, 'leek-dry': 3 * 11 / 511, 'garlic-powder': 0.5 * 11 / 511 }, 'label: the house stock cube below, one 11 g cube per 500 g water'],
+  ['alnatura-stock-cube', /^stock cube, vegetable\b.*\balnatura\b/, { 'onion-powder': 8.5, 'leek-dry': 3, 'garlic-powder': 0.5 }, 'label: onion 6.5 % (dried) and fried onion about 2 g, leek about 3 g dried, garlic about 0.5 g dried'],
   // Bouillon and stock made up to strength, then dry (cubes, powders, pastes, granules)
   ['broth-prepared', /\b(bouillon|stock|broth)\b.*\b(reconstituted|prepared|dissolved|rte|ready)\b/, { onion: 3, garlic: 0.3 }, 'recipe: a bouillon or stock made up to drinking strength, as the liquid broths below'],
   ['bouillon-dry', /\b(bouillon|stock|broth)\b.*\b(cubes?|powder|granulated|dehydrated|paste|base|concentrated|gel)\b|\b(cubes?|powder|granulated|dehydrated)\b.*\b(bouillon|stock|broth)\b|\bstock (cubes?|gel)\b|\bbouillon (cube|powder)\b/, { 'onion-powder': 4, 'garlic-powder': 1 }, 'label: onion powder 2–5 % on bouillon cubes and powders, garlic powder less'],

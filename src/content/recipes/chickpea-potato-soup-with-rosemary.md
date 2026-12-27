@@ -32,9 +32,9 @@ ingredients:
     quantity: 720
     unit: ml
     item: low-sodium vegetable broth
-    grams: 730.4
+    grams: 720
     milliliters: 720
-    fdcId: 9000130
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -149,26 +149,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 262
-    energyKj: 1095
-    protein_g: 11.8
-    fat_g: 6.5
-    satFat_g: 0.9
-    carbs_g: 43.2
-    fiber_g: 8.4
-    sugar_g: 8.1
-    sodium_mg: 219
-    availableCarb_g: 34.8
+    energyKcal: 263
+    energyKj: 1099
+    protein_g: 12.2
+    fat_g: 6.9
+    satFat_g: 1.2
+    carbs_g: 42.4
+    fiber_g: 8.8
+    sugar_g: 7
+    sodium_mg: 896
+    availableCarb_g: 33.6
   glycemic:
-    gi: 45
+    gi: 47
     gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -178,16 +178,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 55.7
-    nr: 62.4
-    lim: 6.6
+    nrf: 45
+    nr: 62.6
+    lim: 17.6
     penalties:
-      satFat: 1.7
-      freeSugar: 1.3
-      sodium: 3.6
-    coverage: 1
+      satFat: 2.3
+      freeSugar: 0.4
+      sodium: 14.8
+    coverage: 0.97
     energySources:
       - name: "chickpeas"
         pct: 58
@@ -203,43 +203,41 @@ nutrition:
     folate: 32
     copper: 32
     vitB6: 23
-    niacin: 19
+    niacin: 20
     iron: 16
     vitK: 15
     thiamin: 15
     vitE: 13
-    magnesium: 13
     potassium: 13
+    magnesium: 12
     zinc: 12
     pantothenicAcid: 11
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 94.3
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 94
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "low-sodium vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.278
-    estimatedShare: 0.146
+    load: 12.986
+    estimatedShare: 0.068
     ratios:
-      oligos: 14.278
+      oligos: 12.986
       fructose: 1.644
       polyols: 0.551
       lactose: 0
     perServing:
-      fructan_g: 2.626
-      gos_g: 0.458
+      fructan_g: 2.404
+      gos_g: 0.421
       excessFructose_g: 0.247
       lactose_g: 0
       sorbitol_g: 0.11
       mannitol_g: 0
-      total_g: 3.441
+      total_g: 3.182
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

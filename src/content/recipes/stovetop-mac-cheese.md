@@ -91,9 +91,9 @@ ingredients:
     quantity: 80
     unit: ml
     item: vegetable broth
-    grams: 74.7
+    grams: 80
     milliliters: 80
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: raw
     proxyOk: true
@@ -129,22 +129,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 366
-    energyKj: 1533
+    energyKj: 1532
     protein_g: 8.1
     fat_g: 3.1
     satFat_g: 0.1
-    carbs_g: 78.6
-    fiber_g: 4.3
-    sugar_g: 1.8
-    sodium_mg: 78
-    availableCarb_g: 74.3
+    carbs_g: 78.5
+    fiber_g: 4.4
+    sugar_g: 1.7
+    sodium_mg: 108
+    availableCarb_g: 74.2
   glycemic:
     gi: 52
     gl: 38
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 99
   nutriScore:
     grade: A
     points: 0
@@ -159,13 +159,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33
-    nr: 34.1
-    lim: 1.1
+    nrf: 32.5
+    nr: 34
+    lim: 1.5
     penalties:
       satFat: 0.1
       freeSugar: 0.1
-      sodium: 0.9
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "brown rice elbow pasta"
@@ -179,39 +179,37 @@ nutrition:
     magnesium: 25
     vitC: 20
     vitB6: 18
-    vitA: 16
-    niacin: 16
+    vitA: 15
+    niacin: 15
     copper: 14
     iron: 12
     manganese: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 99.7
-    ultraProcessedPct: 0.3
+    minimallyProcessedPct: 99.8
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.94
-    estimatedShare: 0.029
+    load: 4.876
+    estimatedShare: 0.017
     ratios:
-      oligos: 4.94
+      oligos: 4.876
       fructose: 0.3
       polyols: 0.791
       lactose: 0
     perServing:
-      fructan_g: 0.915
-      gos_g: 0.09
+      fructan_g: 0.903
+      gos_g: 0.089
       excessFructose_g: 0.045
       lactose_g: 0
       sorbitol_g: 0.019
       mannitol_g: 0.158
-      total_g: 1.227
+      total_g: 1.214
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

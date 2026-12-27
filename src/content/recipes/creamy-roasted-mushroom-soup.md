@@ -84,7 +84,7 @@ ingredients:
     note: low-sodium
     grams: 720
     milliliters: 720
-    fdcId: 9000130
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -121,26 +121,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 456
-    energyKj: 1906
-    protein_g: 17
-    fat_g: 25.6
-    satFat_g: 4.1
-    carbs_g: 43.5
-    fiber_g: 8.3
-    sugar_g: 12.3
-    sodium_mg: 285
-    availableCarb_g: 35.2
+    energyKcal: 457
+    energyKj: 1911
+    protein_g: 17.4
+    fat_g: 25.9
+    satFat_g: 4.4
+    carbs_g: 42.8
+    fiber_g: 8.7
+    sugar_g: 11.1
+    sodium_mg: 962
+    availableCarb_g: 34.1
   glycemic:
-    gi: 37
+    gi: 38
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 48
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -150,19 +150,19 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 35.2
-    nr: 43.1
-    lim: 7.9
+    nrf: 29
+    nr: 43.3
+    lim: 14.2
     penalties:
-      satFat: 4.5
-      freeSugar: 0.7
-      sodium: 2.7
-    coverage: 1
+      satFat: 4.8
+      freeSugar: 0.2
+      sodium: 9.2
+    coverage: 0.98
     energySources:
       - name: "cashews"
-        pct: 34
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 26
       - name: "cremini mushrooms"
@@ -180,8 +180,8 @@ nutrition:
     phosphorus: 43
     vitB6: 39
     thiamin: 35
-    magnesium: 35
     potassium: 35
+    magnesium: 34
     iron: 27
     folate: 26
     vitE: 23
@@ -189,32 +189,30 @@ nutrition:
     choline: 14
     vitB12: 10
   processing:
-    minimallyProcessedPct: 95.6
-    ultraProcessedPct: 1.3
+    minimallyProcessedPct: 95.4
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "low-sodium vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.375
-    estimatedShare: 0.28
+    load: 33.113
+    estimatedShare: 0.255
     ratios:
-      oligos: 34.375
+      oligos: 33.113
       fructose: 0.912
       polyols: 20.173
       lactose: 0
     perServing:
-      fructan_g: 5.895
-      gos_g: 1.541
+      fructan_g: 5.678
+      gos_g: 1.505
       excessFructose_g: 0.137
       lactose_g: 0
       sorbitol_g: 0.207
       mannitol_g: 4.035
-      total_g: 11.814
+      total_g: 11.562
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

@@ -17513,6 +17513,43 @@
    "szaritott citromhej"
   ]
  },
+ "9000187": {
+  "any": [
+   "zoldsegleves kocka",
+   "zoldseg leveskocka",
+   "zoldsegleveskocka",
+   "zoldseg huslevesko",
+   "zoldseg alaple kocka",
+   "leveskocka"
+  ],
+  "not": [
+   "csirke",
+   "marha",
+   "hus "
+  ],
+  "units": {
+   "unitGrams": 11
+  }
+ },
+ "9000188": {
+  "any": [
+   "zoldsegleves kocka",
+   "zoldseg leveskocka",
+   "zoldsegleveskocka",
+   "zoldseg huslevesko",
+   "zoldseg alaple kocka",
+   "leveskocka"
+  ],
+  "not": [
+   "csirke",
+   "marha",
+   "hus "
+  ],
+  "units": {
+   "unitGrams": 11,
+   "madeGrams": 500
+  }
+ },
  "81001002": {
   "any": [
    "koles"

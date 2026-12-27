@@ -110,33 +110,33 @@ ingredients:
     quantity: 480
     unit: ml
     item: vegetable broth
-    grams: 448.4
+    grams: 480
     milliliters: 480
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 415
-    energyKj: 1736
+    energyKcal: 414
+    energyKj: 1731
     protein_g: 27.1
-    fat_g: 17.7
-    satFat_g: 2.5
-    carbs_g: 40.4
-    fiber_g: 7.4
-    sugar_g: 8.6
-    sodium_mg: 532
-    availableCarb_g: 33
+    fat_g: 17.9
+    satFat_g: 2.7
+    carbs_g: 39.8
+    fiber_g: 7.7
+    sugar_g: 8.2
+    sodium_mg: 716
+    availableCarb_g: 32.2
   glycemic:
-    gi: 51
+    gi: 52
     gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 81
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -148,14 +148,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.2
-    nr: 66.6
-    lim: 9.5
+    nrf: 54.5
+    nr: 66.2
+    lim: 11.7
     penalties:
-      satFat: 3.1
+      satFat: 3.3
       freeSugar: 0.8
-      sodium: 5.6
-    coverage: 1
+      sodium: 7.5
+    coverage: 0.99
     energySources:
       - name: "extra-firm tofu"
         pct: 42
@@ -167,50 +167,48 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 106
-    copper: 86
+    copper: 85
     calcium: 65
     selenium: 44
-    vitK: 43
-    niacin: 40
-    magnesium: 40
-    phosphorus: 36
-    thiamin: 31
-    zinc: 31
+    vitK: 42
+    niacin: 39
+    magnesium: 39
+    phosphorus: 35
     iron: 30
-    riboflavin: 26
+    zinc: 30
+    thiamin: 29
+    riboflavin: 25
     vitC: 23
-    vitB6: 23
     folate: 23
+    vitB6: 22
     potassium: 19
     vitE: 13
-    pantothenicAcid: 12
+    pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 46.9
-    ultraProcessedPct: 1.4
+    minimallyProcessedPct: 47
+    ultraProcessedPct: 0
     band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.209
-    estimatedShare: 0.2
+    load: 9.822
+    estimatedShare: 0.171
     ratios:
-      oligos: 10.209
+      oligos: 9.822
       fructose: 1.535
       polyols: 0.199
       lactose: 0
     perServing:
-      fructan_g: 1.792
-      gos_g: 0.393
+      fructan_g: 1.717
+      gos_g: 0.39
       excessFructose_g: 0.23
       lactose_g: 0
       sorbitol_g: 0.026
       mannitol_g: 0.04
-      total_g: 2.481
+      total_g: 2.404
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

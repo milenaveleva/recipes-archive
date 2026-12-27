@@ -82,9 +82,9 @@ ingredients:
     quantity: 1
     unit: l
     item: water or vegetable broth
-    grams: 934.1
+    grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -140,98 +140,96 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1329
+    energyKcal: 315
+    energyKj: 1318
     protein_g: 16
-    fat_g: 5.4
-    satFat_g: 1.1
-    carbs_g: 55.5
-    fiber_g: 8.6
-    sugar_g: 7
-    sodium_mg: 719
-    availableCarb_g: 46.9
+    fat_g: 5.8
+    satFat_g: 1.6
+    carbs_g: 54.3
+    fiber_g: 9.1
+    sugar_g: 6.3
+    sodium_mg: 1104
+    availableCarb_g: 45.2
   glycemic:
-    gi: 32
+    gi: 33
     gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 95
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
     score: 6
     band: moderate
-    nrf: 41.1
-    nr: 53.4
-    lim: 12.3
+    nrf: 33.8
+    nr: 52.2
+    lim: 18.4
     penalties:
-      satFat: 1.8
+      satFat: 2.5
       freeSugar: 0.7
-      sodium: 9.8
-    coverage: 1
+      sodium: 15.2
+    coverage: 0.97
     energySources:
       - name: "red lentils (rinsed)"
-        pct: 54
+        pct: 55
       - name: "potatoes"
         pct: 18
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 73
-    manganese: 50
-    niacin: 30
-    vitB6: 29
-    iron: 26
-    vitC: 25
-    vitK: 25
-    thiamin: 25
+    copper: 70
+    manganese: 49
+    niacin: 29
+    vitB6: 28
+    iron: 25
+    vitK: 24
+    vitC: 23
+    thiamin: 21
     zinc: 20
-    potassium: 19
     folate: 18
     phosphorus: 18
-    magnesium: 14
-    riboflavin: 13
+    potassium: 18
+    magnesium: 13
     vitE: 12
-    pantothenicAcid: 12
+    riboflavin: 10
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 96.1
-    ultraProcessedPct: 3.9
+    minimallyProcessedPct: 96.9
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "water or vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.275
-    estimatedShare: 0.433
+    load: 12.47
+    estimatedShare: 0.401
     ratios:
-      oligos: 13.275
+      oligos: 12.47
       fructose: 0.207
       polyols: 0.005
       lactose: 0.443
     perServing:
-      fructan_g: 2.278
-      gos_g: 0.682
+      fructan_g: 2.123
+      gos_g: 0.676
       excessFructose_g: 0.031
       lactose_g: 0.443
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 3.435
+      total_g: 3.274
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

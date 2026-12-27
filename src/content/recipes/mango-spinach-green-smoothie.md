@@ -176,7 +176,7 @@ nutrition:
     carbs_g: 34.8
     fiber_g: 6.5
     sugar_g: 23.7
-    sodium_mg: 38
+    sodium_mg: 17
     availableCarb_g: 28.3
   glycemic:
     gi: 49
@@ -199,13 +199,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.3
+    nrf: 66.7
     nr: 73.8
-    lim: 7.5
+    lim: 7.1
     penalties:
       satFat: 1.8
       freeSugar: 5
-      sodium: 0.7
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "almond butter"
@@ -236,7 +236,7 @@ nutrition:
     pantothenicAcid: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 89.5
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

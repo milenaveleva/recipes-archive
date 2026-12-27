@@ -75,9 +75,9 @@ ingredients:
     quantity: 1
     unit: litre
     item: vegetable broth
-    grams: 934.1
+    grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -139,26 +139,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1108
-    protein_g: 14
-    fat_g: 10.2
-    satFat_g: 4
-    carbs_g: 31.6
-    fiber_g: 4.6
-    sugar_g: 5.6
-    sodium_mg: 1048
-    availableCarb_g: 27
+    energyKcal: 262
+    energyKj: 1097
+    protein_g: 13.9
+    fat_g: 10.5
+    satFat_g: 4.4
+    carbs_g: 30.5
+    fiber_g: 5.1
+    sugar_g: 4.9
+    sodium_mg: 1433
+    availableCarb_g: 25.4
   glycemic:
-    gi: 43
+    gi: 45
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 86
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -168,72 +168,70 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 31.6
-    nr: 56.9
-    lim: 25.2
+    nrf: 22.8
+    nr: 55.4
+    lim: 32.7
     penalties:
-      satFat: 7.5
+      satFat: 8.4
       freeSugar: 0.5
-      sodium: 17.2
-    coverage: 1
+      sodium: 23.8
+    coverage: 0.96
     energySources:
       - name: "whole-wheat pasta"
-        pct: 40
+        pct: 41
       - name: "grated Parmesan cheese"
         pct: 31
       - name: "rapeseed or cooking oil"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 58
-    manganese: 53
+    vitK: 57
     selenium: 52
-    niacin: 34
-    copper: 29
-    phosphorus: 24
-    calcium: 23
-    vitC: 19
-    riboflavin: 19
-    magnesium: 18
-    thiamin: 17
+    manganese: 52
+    niacin: 33
+    copper: 26
+    phosphorus: 23
+    calcium: 22
+    vitC: 18
+    magnesium: 17
     zinc: 17
-    vitA: 16
-    vitB6: 16
-    pantothenicAcid: 13
+    riboflavin: 15
+    vitB6: 15
+    vitA: 13
+    thiamin: 13
     folate: 13
     vitB12: 12
-    iron: 12
-    potassium: 11
+    iron: 11
+    pantothenicAcid: 10
+    potassium: 10
   processing:
-    minimallyProcessedPct: 64.3
-    ultraProcessedPct: 4.7
+    minimallyProcessedPct: 64.9
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.897
-    estimatedShare: 0.218
+    load: 10.092
+    estimatedShare: 0.156
     ratios:
-      oligos: 10.897
+      oligos: 10.092
       fructose: 1.241
       polyols: 0
       lactose: 0.18
     perServing:
-      fructan_g: 2.102
-      gos_g: 0.12
+      fructan_g: 1.947
+      gos_g: 0.114
       excessFructose_g: 0.186
       lactose_g: 0.18
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.587
+      total_g: 2.426
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

@@ -8,6 +8,8 @@
     "9000126": { "fs": 1, "name": "Sweet chilli sauce", "reason": "sugar is the first ingredient on every label in the median; chilli and garlic carry under 5 % of the sugar" },
     "9000127": { "fs": 1, "name": "Balsamic glaze", "reason": "reduced balsamic vinegar of concentrated grape must, a fruit juice concentrate under WHO 2015" },
     "9000130": { "fs": 1, "name": "Vegetable broth", "reason": "a water extract of vegetables: the sugars are released from the cell structure, as in a vegetable juice" },
+    "9000187": { "fs": 1, "name": "Stock cube, vegetable (Alnatura)", "reason": "eaten only dissolved as a broth: its dried, ground onion, carrot and leek give up their sugars to the water, as the broth made from it (9000188) and a vegetable broth (9000130)" },
+    "9000188": { "fs": 1, "name": "Vegetable broth from the stock cube", "reason": "a water extract of vegetables: the sugars are released from the cell structure, as in a vegetable juice (as 9000130)" },
     "9000135": { "fs": 0.25, "name": "Thai red curry paste", "reason": "a paste of fresh chilli, lemongrass, galangal and shallot with no added sugar on the median labels: the purée fraction (pureeFreeSugarFraction)" },
     "9000137": { "fs": 1, "name": "Vegan fish sauce", "reason": "soy sauce sweetened with cane sugar on the median labels" },
     "9000170": { "fs": 0.88, "name": "Cranberry-orange sauce", "reason": "Wanselius 2019 step 5 on a fresh basis against raw cranberries (4.27 g sugar per 100 g): (27.1 − 4.27) / (1 − 0.0427) = 23.9 g free of 27.1 g" },

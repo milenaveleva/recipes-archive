@@ -46,7 +46,7 @@ ingredients:
     item: vegetable stock
     grams: 300
     milliliters: 300
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 100 g cherry tomatoes
@@ -119,26 +119,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 636
-    energyKj: 2662
-    protein_g: 42.9
-    fat_g: 46.4
-    satFat_g: 8.2
-    carbs_g: 13
-    fiber_g: 2.3
-    sugar_g: 6.5
-    sodium_mg: 594
-    availableCarb_g: 10.7
+    energyKcal: 634
+    energyKj: 2654
+    protein_g: 42.8
+    fat_g: 46.6
+    satFat_g: 8.5
+    carbs_g: 12.2
+    fiber_g: 2.6
+    sugar_g: 6
+    sodium_mg: 796
+    availableCarb_g: 9.7
   glycemic:
-    gi: 24
+    gi: 27
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 59
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -150,17 +150,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.6
-    nr: 46.3
-    lim: 10.7
+    nrf: 33.6
+    nr: 45.9
+    lim: 12.3
     penalties:
-      satFat: 6.5
+      satFat: 6.7
       freeSugar: 0.2
-      sodium: 4.1
-    coverage: 1
+      sodium: 5.5
+    coverage: 0.99
     energySources:
       - name: "salmon fillet"
-        pct: 62
+        pct: 63
       - name: "plant-based cooking cream"
         pct: 12
       - name: "rapeseed oil"
@@ -169,54 +169,53 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 202
-    niacin: 158
+    niacin: 157
     selenium: 90
     vitD: 88
-    vitK: 81
-    vitB6: 81
+    vitK: 80
+    vitB6: 80
     vitE: 75
-    pantothenicAcid: 56
+    pantothenicAcid: 55
     phosphorus: 45
-    thiamin: 38
+    thiamin: 36
     vitC: 32
-    riboflavin: 32
-    copper: 32
+    riboflavin: 30
     choline: 30
-    vitA: 29
-    potassium: 26
-    manganese: 23
+    copper: 30
+    vitA: 27
+    potassium: 25
     folate: 22
     magnesium: 22
+    manganese: 22
     zinc: 12
     iron: 11
   processing:
-    minimallyProcessedPct: 86.7
-    ultraProcessedPct: 13.3
+    minimallyProcessedPct: 87
+    ultraProcessedPct: 12.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.518
-    estimatedShare: 0.089
+    load: 12.957
+    estimatedShare: 0.051
     ratios:
-      oligos: 13.518
+      oligos: 12.957
       fructose: 1.174
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.431
-      gos_g: 0.367
+      fructan_g: 2.323
+      gos_g: 0.363
       excessFructose_g: 0.176
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.974
+      total_g: 2.862
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

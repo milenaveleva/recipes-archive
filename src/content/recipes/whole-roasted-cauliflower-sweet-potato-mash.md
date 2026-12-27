@@ -99,9 +99,9 @@ ingredients:
     quantity: 100
     unit: ml
     item: vegetable broth
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
   - raw: 800 g sweet potatoes
@@ -157,17 +157,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 676
-    energyKj: 2829
+    energyKj: 2827
     protein_g: 21.8
-    fat_g: 16.1
+    fat_g: 16.2
     satFat_g: 2.5
-    carbs_g: 126.2
-    fiber_g: 25.7
-    sugar_g: 33.3
-    sodium_mg: 338
-    availableCarb_g: 94.5
+    carbs_g: 126
+    fiber_g: 25.8
+    sugar_g: 33.1
+    sodium_mg: 415
+    availableCarb_g: 94.2
   glycemic:
-    gi: 38
+    gi: 39
     gl: 37
     giBand: low
     glBand: high
@@ -187,13 +187,13 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 113.8
-    nr: 117.9
-    lim: 4
+    nrf: 113.2
+    nr: 117.8
+    lim: 4.6
     penalties:
-      satFat: 1.8
+      satFat: 1.9
       freeSugar: 0
-      sodium: 2.2
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "sweet potatoes"
@@ -209,14 +209,14 @@ nutrition:
     vitA: 158
     vitK: 141
     pantothenicAcid: 120
-    vitB6: 120
+    vitB6: 119
     manganese: 111
-    copper: 110
-    thiamin: 103
+    copper: 109
+    thiamin: 102
     folate: 84
     niacin: 66
     potassium: 65
-    riboflavin: 60
+    riboflavin: 59
     choline: 50
     magnesium: 46
     vitE: 43
@@ -227,11 +227,9 @@ nutrition:
     selenium: 15
   processing:
     minimallyProcessedPct: 99.3
-    ultraProcessedPct: 0.4
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -240,18 +238,18 @@ nutrition:
     load: 60.176
     estimatedShare: 0.042
     ratios:
-      oligos: 25.247
+      oligos: 25.086
       fructose: 3.361
       polyols: 60.176
       lactose: 0
     perServing:
-      fructan_g: 4.866
-      gos_g: 0.186
+      fructan_g: 4.835
+      gos_g: 0.184
       excessFructose_g: 0.504
       lactose_g: 0
       sorbitol_g: 0.319
       mannitol_g: 12.035
-      total_g: 17.91
+      total_g: 17.878
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

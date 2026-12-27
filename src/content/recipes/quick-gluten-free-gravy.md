@@ -21,9 +21,9 @@ ingredients:
     quantity: 480
     unit: ml
     item: vegetable broth
-    grams: 448.4
+    grams: 480
     milliliters: 480
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp low-sodium soy sauce
@@ -106,81 +106,79 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 42
-    energyKj: 175
+    energyKcal: 41
+    energyKj: 172
     protein_g: 0.6
-    fat_g: 3
-    satFat_g: 0.5
-    carbs_g: 3.1
-    fiber_g: 0.3
-    sugar_g: 0.4
-    sodium_mg: 268
-    availableCarb_g: 2.9
+    fat_g: 3.1
+    satFat_g: 0.6
+    carbs_g: 2.8
+    fiber_g: 0.4
+    sugar_g: 0.2
+    sodium_mg: 374
+    availableCarb_g: 2.4
   glycemic:
-    gi: 54
+    gi: 63
     gl: 1
-    giBand: low
+    giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 4
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
     score: 1
     band: poor
-    nrf: -9.7
-    nr: 24.6
-    lim: 34.4
+    nrf: -26
+    nr: 21.6
+    lim: 47.6
     penalties:
-      satFat: 5.8
+      satFat: 7.3
       freeSugar: 0.7
-      sodium: 27.9
-    coverage: 1
+      sodium: 39.6
+    coverage: 0.93
     energySources:
       - name: "olive oil"
-        pct: 62
+        pct: 64
       - name: "tapioca flour"
         pct: 18
       - name: "vegetable broth"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 87.8
-    ultraProcessedPct: 8.1
+    minimallyProcessedPct: 89.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.756
-    estimatedShare: 0.661
+    load: 0.535
+    estimatedShare: 0.523
     ratios:
-      oligos: 0.756
+      oligos: 0.535
       fructose: 0.01
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.146
-      gos_g: 0.007
+      fructan_g: 0.103
+      gos_g: 0.006
       excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.155
+      total_g: 0.11
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

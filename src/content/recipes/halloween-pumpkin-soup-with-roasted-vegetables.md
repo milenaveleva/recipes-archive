@@ -105,9 +105,9 @@ ingredients:
     quantity: 2000
     unit: ml
     item: vegetable broth
-    grams: 1868.2
+    grams: 2000
     milliliters: 2000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -155,48 +155,48 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1178
+    energyKcal: 278
+    energyKj: 1163
     protein_g: 9.9
-    fat_g: 6.5
-    satFat_g: 1
-    carbs_g: 50.4
-    fiber_g: 8.8
-    sugar_g: 10
-    sodium_mg: 1034
-    availableCarb_g: 40.9
+    fat_g: 7
+    satFat_g: 1.6
+    carbs_g: 48.9
+    fiber_g: 9.5
+    sugar_g: 9
+    sodium_mg: 1547
+    availableCarb_g: 38.7
   glycemic:
-    gi: 55
+    gi: 57
     gl: 20
-    giBand: low
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 85
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.026
   balance:
-    score: 8
-    band: high
-    nrf: 79.9
-    nr: 98.2
-    lim: 18.3
+    score: 7
+    band: moderate
+    nrf: 69.4
+    nr: 97
+    lim: 27.6
     penalties:
-      satFat: 1.8
+      satFat: 2.9
       freeSugar: 0.5
-      sodium: 16
-    coverage: 1
+      sodium: 24.2
+    coverage: 0.95
     energySources:
       - name: "whole-wheat flour"
-        pct: 41
+        pct: 42
       - name: "extra virgin olive oil"
         pct: 14
       - name: "carrots"
@@ -204,52 +204,51 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 124
-    manganese: 81
-    copper: 46
-    niacin: 35
-    vitB6: 33
-    thiamin: 31
-    vitK: 29
-    riboflavin: 22
-    phosphorus: 22
-    pantothenicAcid: 21
-    potassium: 21
-    magnesium: 20
-    zinc: 20
+    vitA: 119
+    manganese: 80
+    copper: 43
+    niacin: 33
+    vitB6: 31
+    vitK: 28
+    thiamin: 26
+    phosphorus: 21
     selenium: 20
     vitE: 19
-    vitC: 18
-    iron: 16
+    magnesium: 19
+    potassium: 19
+    zinc: 19
+    riboflavin: 18
+    vitC: 17
+    pantothenicAcid: 17
+    iron: 15
     folate: 14
   processing:
-    minimallyProcessedPct: 91.7
-    ultraProcessedPct: 8.3
+    minimallyProcessedPct: 92.8
+    ultraProcessedPct: 2.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.123
-    estimatedShare: 0.124
+    load: 21.05
+    estimatedShare: 0.081
     ratios:
-      oligos: 22.123
+      oligos: 21.05
       fructose: 1.631
       polyols: 11.504
       lactose: 0.03
     perServing:
-      fructan_g: 4.309
-      gos_g: 0.288
+      fructan_g: 4.102
+      gos_g: 0.28
       excessFructose_g: 0.245
       lactose_g: 0.03
       sorbitol_g: 0.15
       mannitol_g: 2.301
-      total_g: 7.322
+      total_g: 7.107
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

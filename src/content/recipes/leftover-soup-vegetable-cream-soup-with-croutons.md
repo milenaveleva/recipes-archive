@@ -32,9 +32,9 @@ ingredients:
     quantity: 600
     unit: ml
     item: vegetable stock
-    grams: 560.5
+    grams: 600
     milliliters: 600
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -109,26 +109,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 262
-    energyKj: 1098
+    energyKcal: 261
+    energyKj: 1092
     protein_g: 7.9
-    fat_g: 12.3
-    satFat_g: 1.7
-    carbs_g: 33.3
-    fiber_g: 6.4
-    sugar_g: 10.1
-    sodium_mg: 684
-    availableCarb_g: 26.9
+    fat_g: 12.5
+    satFat_g: 1.9
+    carbs_g: 32.6
+    fiber_g: 6.7
+    sugar_g: 9.7
+    sodium_mg: 915
+    availableCarb_g: 25.9
   glycemic:
-    gi: 54
+    gi: 55
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -138,19 +138,19 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.011
   balance:
-    score: 8
-    band: high
-    nrf: 76.2
-    nr: 92
-    lim: 15.9
+    score: 7
+    band: moderate
+    nrf: 71.1
+    nr: 91.4
+    lim: 20.3
     penalties:
-      satFat: 3.2
+      satFat: 3.7
       freeSugar: 1.3
-      sodium: 11.3
-    coverage: 1
+      sodium: 15.3
+    coverage: 0.98
     energySources:
       - name: "whole-wheat bread"
-        pct: 34
+        pct: 35
       - name: "plant-based cooking cream"
         pct: 22
       - name: "mixed cooked soup vegetables"
@@ -158,32 +158,30 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 110
-    vitK: 73
-    manganese: 50
+    vitA: 109
+    vitK: 72
+    manganese: 49
     vitE: 31
-    niacin: 27
-    copper: 25
-    thiamin: 23
-    vitB6: 20
+    niacin: 26
+    copper: 23
+    thiamin: 21
+    vitB6: 19
     selenium: 18
-    pantothenicAcid: 15
     vitC: 14
-    riboflavin: 14
-    potassium: 14
+    pantothenicAcid: 13
     folate: 13
     magnesium: 13
     phosphorus: 13
+    potassium: 13
+    riboflavin: 11
     zinc: 11
-    calcium: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 40.9
-    ultraProcessedPct: 59.1
+    minimallyProcessedPct: 41.2
+    ultraProcessedPct: 56.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
       - "plant-based cooking cream"
       - "whole-wheat bread"
     method: NOVA (energy-weighted)
@@ -191,21 +189,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.903
-    estimatedShare: 0.105
+    load: 9.42
+    estimatedShare: 0.062
     ratios:
-      oligos: 9.903
+      oligos: 9.42
       fructose: 2.87
       polyols: 6.481
       lactose: 0.004
     perServing:
-      fructan_g: 1.756
-      gos_g: 0.351
+      fructan_g: 1.663
+      gos_g: 0.347
       excessFructose_g: 0.431
       lactose_g: 0.004
       sorbitol_g: 0.134
       mannitol_g: 1.296
-      total_g: 3.972
+      total_g: 3.875
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

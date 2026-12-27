@@ -30,9 +30,9 @@ ingredients:
     quantity: 60
     unit: ml
     item: vegetable broth
-    grams: 56
+    grams: 60
     milliliters: 60
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: steamed
   - raw: 1 tsp onion powder
@@ -119,15 +119,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 91
-    energyKj: 381
+    energyKj: 380
     protein_g: 3.6
     fat_g: 1.4
     satFat_g: 0.2
     carbs_g: 17.9
-    fiber_g: 3.8
+    fiber_g: 3.9
     sugar_g: 11
-    sodium_mg: 190
-    availableCarb_g: 14.1
+    sodium_mg: 213
+    availableCarb_g: 14
   glycemic:
     gi: 37
     gl: 5
@@ -149,14 +149,14 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 136.2
+    nrf: 134.9
     nr: 153.2
-    lim: 17
+    lim: 18.3
     penalties:
-      satFat: 1.1
-      freeSugar: 6.8
-      sodium: 9.1
-    coverage: 1
+      satFat: 1.3
+      freeSugar: 6.9
+      sodium: 10.2
+    coverage: 0.99
     energySources:
       - name: "Roma tomatoes"
         pct: 59
@@ -177,12 +177,10 @@ nutrition:
     manganese: 13
     folate: 11
   processing:
-    minimallyProcessedPct: 90.4
-    ultraProcessedPct: 0.8
+    minimallyProcessedPct: 90.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
@@ -191,18 +189,18 @@ nutrition:
     load: 4.471
     estimatedShare: 0.001
     ratios:
-      oligos: 2.959
+      oligos: 2.911
       fructose: 4.466
       polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 0.575
+      fructan_g: 0.566
       gos_g: 0.02
       excessFructose_g: 0.67
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 1.266
+      total_g: 1.256
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

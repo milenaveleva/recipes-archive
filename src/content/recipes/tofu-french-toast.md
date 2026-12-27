@@ -97,7 +97,7 @@ nutrition:
     carbs_g: 32.2
     fiber_g: 5.9
     sugar_g: 11.4
-    sodium_mg: 216
+    sodium_mg: 195
     availableCarb_g: 26.4
   glycemic:
     gi: 63
@@ -119,13 +119,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.3
+    nrf: 39.6
     nr: 52
-    lim: 12.7
+    lim: 12.4
     penalties:
       satFat: 4
       freeSugar: 5.8
-      sodium: 2.9
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "firm tofu"
@@ -152,7 +152,7 @@ nutrition:
     folate: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 30.6
+    minimallyProcessedPct: 37.7
     ultraProcessedPct: 29.3
     band: highly-processed
     containsUltraProcessed: true

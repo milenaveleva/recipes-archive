@@ -78,9 +78,9 @@ ingredients:
     quantity: 200
     unit: ml
     item: vegetable broth
-    grams: 202.9
+    grams: 200
     milliliters: 200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
   - raw: 1½ tbsp extra virgin olive oil
@@ -95,15 +95,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 149
-    energyKj: 625
+    energyKj: 624
     protein_g: 2.2
     fat_g: 2.9
-    satFat_g: 0.4
-    carbs_g: 31
+    satFat_g: 0.5
+    carbs_g: 30.8
     fiber_g: 4.7
-    sugar_g: 23.5
-    sodium_mg: 109
-    availableCarb_g: 26.3
+    sugar_g: 23.4
+    sodium_mg: 142
+    availableCarb_g: 26.1
   glycemic:
     gi: 48
     gl: 12
@@ -124,35 +124,33 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.9
-    nr: 75.5
-    lim: 18.6
+    nrf: 55.5
+    nr: 75.2
+    lim: 19.7
     penalties:
-      satFat: 1.4
+      satFat: 1.6
       freeSugar: 14
-      sodium: 3.2
-    coverage: 0.99
+      sodium: 4.1
+    coverage: 0.98
     energySources:
       - name: "honey"
         pct: 28
       - name: "red cabbage"
-        pct: 24
+        pct: 25
       - name: "Granny Smith apples"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 52
+    vitC: 51
     vitK: 41
-    vitB6: 16
     manganese: 16
+    vitB6: 15
   processing:
-    minimallyProcessedPct: 99.1
-    ultraProcessedPct: 0.9
+    minimallyProcessedPct: 99.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -161,18 +159,18 @@ nutrition:
     load: 27.095
     estimatedShare: 0
     ratios:
-      oligos: 5.356
+      oligos: 5.26
       fructose: 25.205
       polyols: 1.89
       lactose: 0
     perServing:
-      fructan_g: 0.996
+      fructan_g: 0.977
       gos_g: 0.075
       excessFructose_g: 3.781
       lactose_g: 0
       sorbitol_g: 0.378
       mannitol_g: 0
-      total_g: 5.23
+      total_g: 5.211
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

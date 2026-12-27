@@ -22,13 +22,17 @@ const PANEL = [
   'vitD_ug', 'vitE_mg', 'vitK_ug', 'thiamin_mg', 'riboflavin_mg', 'niacin_mg', 'vitB6_mg',
   'folate_ug', 'vitB12_ug', 'pantothenicAcid_mg', 'choline_mg',
 ];
-type Estimate = { fields?: string[]; source?: string; code?: string | number; zero?: string[] };
+type Estimate = { fields?: string[]; source?: string; code?: string | number; zero?: string[]; ref?: string; values?: Record<string, number>; upperBound?: string[] };
 const ESTIMATES = estimates as unknown as Record<string, Estimate | Estimate[]>;
 /** An estimate is allowed only from a relative (or a reviewed zero) that the food's own entry names, for a field it covers. */
 const isReviewedEstimate = (id: string | number, k: string, prov: string) =>
   ([] as Estimate[]).concat(ESTIMATES[String(id)] ?? []).some((e) =>
     e.zero
       ? e.zero.includes(k) && prov === 'ZERO:reviewed'
+      : e.values
+      ? k in e.values && prov === `ESTIMATED:literature:${e.ref}`
+      : e.upperBound
+      ? e.upperBound.includes(k) && prov === 'ESTIMATED:upper-bound:available-carbohydrate'
       : (!e.fields || e.fields.includes(k)) && new RegExp(`^ESTIMATED:(fat-scaled|solids-scaled|energy-scaled|as-is):${e.source}:${e.code}$`).test(prov));
 const PROVENANCE = /^(ANALYSED:USDA-FDC:\d+#[\d.+]+|CALCULATED:(kcal×4\.184|kJ÷4\.184)|ZERO:(?!reviewed$)[a-z-]+|BORROWED:(USDA-SR|USDA-FOUNDATION|FR-CIQUAL|JP-MEXT|DK-FRIDA|UK-COFID|AU-AFCD|CH-SWISS):[\w-]+)$/;
 

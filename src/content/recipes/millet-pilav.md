@@ -112,7 +112,7 @@ ingredients:
     item: vegetable broth
     grams: 600
     milliliters: 600
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
@@ -147,26 +147,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 906
-    protein_g: 7.8
-    fat_g: 1.8
-    satFat_g: 0.4
-    carbs_g: 44.4
-    fiber_g: 4.2
-    sugar_g: 4.7
-    sodium_mg: 469
-    availableCarb_g: 40
+    energyKcal: 214
+    energyKj: 897
+    protein_g: 7.7
+    fat_g: 2
+    satFat_g: 0.6
+    carbs_g: 43.6
+    fiber_g: 4.5
+    sugar_g: 4.2
+    sodium_mg: 670
+    availableCarb_g: 39
   glycemic:
-    gi: 73
+    gi: 75
     gl: 27
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -178,17 +178,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.5
-    nr: 48.2
-    lim: 10.7
+    nrf: 31.6
+    nr: 47
+    lim: 15.4
     penalties:
-      satFat: 0.9
+      satFat: 1.5
       freeSugar: 0.4
-      sodium: 9.4
-    coverage: 1
+      sodium: 13.6
+    coverage: 0.97
     energySources:
       - name: "millet"
-        pct: 77
+        pct: 78
       - name: "diced onion"
         pct: 7
       - name: "frozen peas"
@@ -196,48 +196,45 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 50
-    manganese: 49
-    vitK: 37
-    niacin: 29
-    thiamin: 19
-    vitA: 17
-    magnesium: 16
+    copper: 48
+    manganese: 48
+    vitK: 36
+    niacin: 28
+    thiamin: 17
     zinc: 16
+    vitA: 15
     vitC: 15
+    magnesium: 15
     vitB6: 14
     selenium: 14
     folate: 13
     iron: 13
-    phosphorus: 13
-    pantothenicAcid: 11
+    phosphorus: 12
   processing:
-    minimallyProcessedPct: 96.3
-    ultraProcessedPct: 3.7
+    minimallyProcessedPct: 97.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.837
-    estimatedShare: 0.217
+    load: 11.276
+    estimatedShare: 0.18
     ratios:
-      oligos: 11.837
+      oligos: 11.276
       fructose: 0.392
       polyols: 1.455
       lactose: 0
     perServing:
-      fructan_g: 2.347
-      gos_g: 0.118
+      fructan_g: 2.239
+      gos_g: 0.114
       excessFructose_g: 0.059
       lactose_g: 0
       sorbitol_g: 0.018
       mannitol_g: 0.291
-      total_g: 2.833
+      total_g: 2.72
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

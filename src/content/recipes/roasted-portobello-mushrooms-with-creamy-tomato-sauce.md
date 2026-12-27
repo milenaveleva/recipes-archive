@@ -113,9 +113,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: vegetable broth
-    grams: 30
+    grams: 29.6
     milliliters: 29.5736
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tsp lemon juice
@@ -161,15 +161,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 364
-    energyKj: 1523
+    energyKj: 1522
     protein_g: 5.6
     fat_g: 33.6
     satFat_g: 5
     carbs_g: 11
-    fiber_g: 2.3
-    sugar_g: 7.3
-    sodium_mg: 79
-    availableCarb_g: 8.7
+    fiber_g: 2.4
+    sugar_g: 7.2
+    sodium_mg: 88
+    availableCarb_g: 8.6
   glycemic:
     gi: 37
     gl: 3
@@ -191,13 +191,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.3
+    nrf: 21.1
     nr: 29.1
-    lim: 7.8
+    lim: 8
     penalties:
       satFat: 6.9
       freeSugar: 0
-      sodium: 0.9
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -223,13 +223,12 @@ nutrition:
     folate: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 76.2
-    ultraProcessedPct: 21.2
+    minimallyProcessedPct: 76.3
+    ultraProcessedPct: 21.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -238,18 +237,18 @@ nutrition:
     load: 8.169
     estimatedShare: 0.049
     ratios:
-      oligos: 7.216
+      oligos: 7.188
       fructose: 1.183
       polyols: 8.169
       lactose: 0.003
     perServing:
-      fructan_g: 1.247
+      fructan_g: 1.242
       gos_g: 0.296
       excessFructose_g: 0.178
       lactose_g: 0.003
       sorbitol_g: 0.084
       mannitol_g: 1.634
-      total_g: 3.441
+      total_g: 3.435
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

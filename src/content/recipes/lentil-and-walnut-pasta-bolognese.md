@@ -83,9 +83,9 @@ ingredients:
     quantity: 720
     unit: ml
     item: vegetable broth
-    grams: 672.6
+    grams: 720
     milliliters: 720
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
@@ -154,23 +154,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 557
-    energyKj: 2329
+    energyKcal: 555
+    energyKj: 2323
     protein_g: 17.1
-    fat_g: 16.6
-    satFat_g: 1.3
-    carbs_g: 89.2
-    fiber_g: 8.7
-    sugar_g: 7.2
-    sodium_mg: 443
-    availableCarb_g: 80.2
+    fat_g: 16.7
+    satFat_g: 1.5
+    carbs_g: 88.7
+    fiber_g: 8.9
+    sugar_g: 6.8
+    sodium_mg: 627
+    availableCarb_g: 79.4
   glycemic:
     gi: 43
     gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: 0
@@ -185,14 +185,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.8
-    nr: 34.6
-    lim: 4.8
+    nrf: 27.8
+    nr: 34.3
+    lim: 6.5
     penalties:
-      satFat: 1.2
+      satFat: 1.4
       freeSugar: 0.2
-      sodium: 3.5
-    coverage: 1
+      sodium: 4.9
+    coverage: 0.99
     energySources:
       - name: "brown rice penne"
         pct: 51
@@ -203,50 +203,48 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 70
+    copper: 69
     manganese: 54
-    magnesium: 34
-    niacin: 31
-    thiamin: 22
+    magnesium: 33
+    niacin: 30
     iron: 22
     folate: 21
-    vitA: 20
+    thiamin: 20
+    vitA: 19
     vitK: 19
     vitB6: 19
-    pantothenicAcid: 18
-    riboflavin: 17
+    pantothenicAcid: 17
     vitC: 16
-    phosphorus: 16
-    potassium: 16
     zinc: 16
+    riboflavin: 15
+    phosphorus: 15
+    potassium: 15
     vitE: 13
   processing:
-    minimallyProcessedPct: 97.1
-    ultraProcessedPct: 1.1
+    minimallyProcessedPct: 97.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.964
-    estimatedShare: 0.275
+    load: 11.578
+    estimatedShare: 0.253
     ratios:
-      oligos: 11.964
+      oligos: 11.578
       fructose: 0.551
       polyols: 3.114
       lactose: 0
     perServing:
-      fructan_g: 2.152
-      gos_g: 0.436
+      fructan_g: 2.077
+      gos_g: 0.434
       excessFructose_g: 0.083
       lactose_g: 0
       sorbitol_g: 0.039
       mannitol_g: 0.623
-      total_g: 3.333
+      total_g: 3.256
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -62,9 +62,9 @@ ingredients:
     unit: ml
     item: vegetable broth
     note: with a squeeze of lemon juice
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
   - raw: 3 tbsp whole-wheat flour
@@ -107,22 +107,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 337
-    energyKj: 1412
+    energyKj: 1411
     protein_g: 28.7
     fat_g: 14.7
-    satFat_g: 2.1
-    carbs_g: 24.4
-    fiber_g: 3.5
-    sugar_g: 14.4
-    sodium_mg: 359
-    availableCarb_g: 20.9
+    satFat_g: 2.2
+    carbs_g: 24.3
+    fiber_g: 3.6
+    sugar_g: 14.3
+    sodium_mg: 397
+    availableCarb_g: 20.7
   glycemic:
     gi: 52
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: -1
@@ -137,13 +137,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43
-    nr: 55.9
-    lim: 13
+    nrf: 42.3
+    nr: 55.8
+    lim: 13.5
     penalties:
       satFat: 3.2
       freeSugar: 5.2
-      sodium: 4.6
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -155,8 +155,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 115
-    niacin: 41
+    vitK: 114
+    niacin: 40
     vitE: 30
     copper: 28
     manganese: 25
@@ -167,32 +167,30 @@ nutrition:
     vitB6: 14
     thiamin: 11
   processing:
-    minimallyProcessedPct: 89.4
-    ultraProcessedPct: 0.4
+    minimallyProcessedPct: 89.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.871
-    estimatedShare: 0.023
+    load: 7.79
+    estimatedShare: 0.013
     ratios:
-      oligos: 7.871
+      oligos: 7.79
       fructose: 5.774
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.516
-      gos_g: 0.087
+      fructan_g: 1.5
+      gos_g: 0.086
       excessFructose_g: 0.866
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.469
+      total_g: 2.453
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

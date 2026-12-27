@@ -44,7 +44,7 @@ nutrition:
     carbs_g: 3.1
     fiber_g: 0
     sugar_g: 1.4
-    sodium_mg: 84
+    sodium_mg: 0
     availableCarb_g: 3.1
   glycemic:
     gi: 0
@@ -64,15 +64,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 47.3
+    nrf: 51.2
     nr: 55.3
-    lim: 7.9
+    lim: 4.1
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 3.9
+      sodium: 0
     coverage: 1
     energySources:
       - name: "soy milk"
@@ -90,9 +90,9 @@ nutrition:
     magnesium: 12
     vitK: 10
   processing:
-    minimallyProcessedPct: 0
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:

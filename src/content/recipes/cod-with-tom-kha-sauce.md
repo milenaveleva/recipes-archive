@@ -104,9 +104,9 @@ ingredients:
     quantity: 500
     unit: ml
     item: vegetable broth
-    grams: 467.1
+    grams: 500
     milliliters: 500
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 300 ml reduced-fat coconut milk
@@ -150,26 +150,26 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 548
-    energyKj: 2292
+    energyKcal: 545
+    energyKj: 2281
     protein_g: 33.5
-    fat_g: 39.1
-    satFat_g: 14.5
-    carbs_g: 16.4
-    fiber_g: 1.9
-    sugar_g: 7
-    sodium_mg: 2261
-    availableCarb_g: 14.6
+    fat_g: 39.4
+    satFat_g: 14.9
+    carbs_g: 15.3
+    fiber_g: 2.4
+    sugar_g: 6.3
+    sodium_mg: 2645
+    availableCarb_g: 12.9
   glycemic:
-    gi: 35
+    gi: 39
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 12
+    measuredGiPct: 14
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -178,63 +178,62 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 11.2
-    nr: 42.6
-    lim: 31.4
+    nrf: 6.8
+    nr: 41.8
+    lim: 35
     penalties:
-      satFat: 13.2
+      satFat: 13.7
       freeSugar: 0.2
-      sodium: 17.9
-    coverage: 1
+      sodium: 21.1
+    coverage: 0.98
     energySources:
       - name: "sunflower oil"
         pct: 33
-      - name: "skin-on cod fillet"
-        pct: 23
       - name: "reduced-fat coconut milk"
+        pct: 24
+      - name: "skin-on cod fillet"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 57
-    niacin: 44
-    manganese: 29
+    niacin: 42
     magnesium: 28
-    copper: 26
-    potassium: 22
-    vitC: 21
-    iron: 20
-    vitB6: 16
+    manganese: 27
+    copper: 24
+    potassium: 21
+    vitC: 20
+    iron: 19
+    vitB6: 14
   processing:
-    minimallyProcessedPct: 70.8
-    ultraProcessedPct: 25.7
+    minimallyProcessedPct: 71.1
+    ultraProcessedPct: 23.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.585
-    estimatedShare: 0.143
+    load: 15.78
+    estimatedShare: 0.1
     ratios:
-      oligos: 16.585
+      oligos: 15.78
       fructose: 0.795
       polyols: 0.02
       lactose: 0
     perServing:
-      fructan_g: 3.257
-      gos_g: 0.102
+      fructan_g: 3.102
+      gos_g: 0.096
       excessFructose_g: 0.119
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 3.482
+      total_g: 3.321
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

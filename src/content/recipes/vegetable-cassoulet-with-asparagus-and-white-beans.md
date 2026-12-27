@@ -91,7 +91,7 @@ ingredients:
     item: vegetable broth
     grams: 50
     milliliters: 50
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -173,10 +173,10 @@ nutrition:
     protein_g: 16.8
     fat_g: 28.3
     satFat_g: 6
-    carbs_g: 34.9
+    carbs_g: 34.8
     fiber_g: 9.3
     sugar_g: 5.3
-    sodium_mg: 347
+    sodium_mg: 364
     availableCarb_g: 25.4
   glycemic:
     gi: 44
@@ -199,13 +199,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.1
+    nrf: 34.9
     nr: 45.7
-    lim: 10.6
+    lim: 10.8
     penalties:
       satFat: 6.8
       freeSugar: 0.4
-      sodium: 3.4
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -217,8 +217,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 57
     vitK: 56
+    copper: 56
     manganese: 54
     niacin: 42
     vitE: 33
@@ -238,32 +238,31 @@ nutrition:
     choline: 11
   processing:
     minimallyProcessedPct: 78.1
-    ultraProcessedPct: 10.5
+    ultraProcessedPct: 10.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.649
-    estimatedShare: 0.387
+    load: 17.602
+    estimatedShare: 0.385
     ratios:
-      oligos: 17.649
+      oligos: 17.602
       fructose: 2.431
       polyols: 0.723
       lactose: 0.113
     perServing:
-      fructan_g: 3.42
+      fructan_g: 3.411
       gos_g: 0.27
       excessFructose_g: 0.365
       lactose_g: 0.113
       sorbitol_g: 0.015
       mannitol_g: 0.145
-      total_g: 4.327
+      total_g: 4.318
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

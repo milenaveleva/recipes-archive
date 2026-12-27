@@ -49,7 +49,7 @@ ingredients:
     item: vegetable broth
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -69,9 +69,9 @@ ingredients:
     quantity: 1000
     unit: ml
     item: vegetable stock
-    grams: 934.1
+    grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -118,26 +118,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 184
-    energyKj: 769
-    protein_g: 3.9
-    fat_g: 13.7
-    satFat_g: 2
-    carbs_g: 12.1
-    fiber_g: 1.8
-    sugar_g: 5.1
-    sodium_mg: 776
-    availableCarb_g: 10.3
+    energyKcal: 181
+    energyKj: 757
+    protein_g: 3.8
+    fat_g: 14.1
+    satFat_g: 2.5
+    carbs_g: 10.8
+    fiber_g: 2.4
+    sugar_g: 4.2
+    sodium_mg: 1195
+    availableCarb_g: 8.5
   glycemic:
-    gi: 28
+    gi: 34
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -147,68 +147,63 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.025
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 16.2
-    nr: 40.7
-    lim: 24.5
+    nrf: 1.9
+    nr: 38.1
+    lim: 36.3
     penalties:
-      satFat: 5.4
+      satFat: 6.8
       freeSugar: 0.7
-      sodium: 18.4
-    coverage: 1
+      sodium: 28.7
+    coverage: 0.94
     energySources:
       - name: "extra virgin olive oil"
-        pct: 65
+        pct: 66
       - name: "mixed wild mushrooms"
-        pct: 14
+        pct: 15
       - name: "shallots"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 64
-    copper: 63
+    vitK: 62
+    copper: 60
     selenium: 48
-    riboflavin: 41
-    pantothenicAcid: 32
-    niacin: 28
+    riboflavin: 37
+    pantothenicAcid: 29
+    niacin: 26
     vitE: 16
-    manganese: 16
-    vitB6: 14
-    thiamin: 13
-    potassium: 13
-    phosphorus: 12
+    manganese: 15
+    vitB6: 12
+    potassium: 12
     zinc: 12
-    vitC: 10
+    phosphorus: 11
   processing:
-    minimallyProcessedPct: 92.5
-    ultraProcessedPct: 7.5
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.738
-    estimatedShare: 0.139
+    load: 13.84
+    estimatedShare: 0.083
     ratios:
-      oligos: 14.738
+      oligos: 13.84
       fructose: 0.508
       polyols: 8.966
       lactose: 0
     perServing:
-      fructan_g: 2.875
-      gos_g: 0.073
+      fructan_g: 2.702
+      gos_g: 0.066
       excessFructose_g: 0.076
       lactose_g: 0
       sorbitol_g: 0.092
       mannitol_g: 1.793
-      total_g: 4.909
+      total_g: 4.729
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

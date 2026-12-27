@@ -152,9 +152,9 @@ ingredients:
     quantity: 1
     unit: cup
     item: vegetable broth
-    grams: 240
+    grams: 236.6
     milliliters: 236.588
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
@@ -192,16 +192,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 746
-    energyKj: 3121
+    energyKcal: 745
+    energyKj: 3117
     protein_g: 15.3
-    fat_g: 4.3
-    satFat_g: 0.8
-    carbs_g: 175.3
-    fiber_g: 27.2
-    sugar_g: 53.4
-    sodium_mg: 230
-    availableCarb_g: 147.7
+    fat_g: 4.4
+    satFat_g: 0.9
+    carbs_g: 175
+    fiber_g: 27.3
+    sugar_g: 53.2
+    sodium_mg: 307
+    availableCarb_g: 147.3
   glycemic:
     gi: 62
     gl: 88
@@ -223,13 +223,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 99.5
+    nrf: 98.9
     nr: 101.4
-    lim: 2
+    lim: 2.5
     penalties:
-      satFat: 0.5
+      satFat: 0.6
       freeSugar: 0.1
-      sodium: 1.3
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "kabocha squash"
@@ -239,19 +239,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 242
+    vitC: 241
     vitE: 133
-    vitA: 109
+    vitA: 108
     copper: 94
-    manganese: 79
+    manganese: 78
     potassium: 67
     vitB6: 48
     magnesium: 42
-    niacin: 36
-    riboflavin: 35
-    thiamin: 31
+    niacin: 35
+    riboflavin: 34
+    thiamin: 30
     folate: 28
-    pantothenicAcid: 27
+    pantothenicAcid: 26
     vitK: 23
     iron: 22
     selenium: 20
@@ -259,12 +259,10 @@ nutrition:
     calcium: 15
     zinc: 13
   processing:
-    minimallyProcessedPct: 99.6
-    ultraProcessedPct: 0.4
+    minimallyProcessedPct: 99.7
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -273,18 +271,18 @@ nutrition:
     load: 48.388
     estimatedShare: 0.884
     ratios:
-      oligos: 28.303
+      oligos: 28.075
       fructose: 0.303
       polyols: 48.388
       lactose: 0
     perServing:
-      fructan_g: 5.234
-      gos_g: 0.692
+      fructan_g: 5.19
+      gos_g: 0.69
       excessFructose_g: 0.045
       lactose_g: 0
       sorbitol_g: 0.033
       mannitol_g: 9.678
-      total_g: 15.681
+      total_g: 15.636
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

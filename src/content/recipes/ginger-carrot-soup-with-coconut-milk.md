@@ -59,9 +59,9 @@ ingredients:
     quantity: 600
     unit: ml
     item: vegetable broth
-    grams: 560.5
+    grams: 600
     milliliters: 600
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -87,26 +87,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 668
+    energyKcal: 158
+    energyKj: 661
     protein_g: 2.1
-    fat_g: 10.6
-    satFat_g: 4.3
-    carbs_g: 15.4
-    fiber_g: 3.2
-    sugar_g: 7.2
-    sodium_mg: 472
-    availableCarb_g: 12.2
+    fat_g: 10.9
+    satFat_g: 4.5
+    carbs_g: 14.8
+    fiber_g: 3.5
+    sugar_g: 6.7
+    sodium_mg: 703
+    availableCarb_g: 11.3
   glycemic:
-    gi: 30
+    gi: 32
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 54
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -116,16 +116,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 51.1
-    nr: 77.7
-    lim: 26.6
+    nrf: 42.4
+    nr: 76.4
+    lim: 34
     penalties:
-      satFat: 13.4
+      satFat: 14.3
       freeSugar: 0.4
-      sodium: 12.9
-    coverage: 1
+      sodium: 19.3
+    coverage: 0.96
     energySources:
       - name: "olive oil"
         pct: 38
@@ -136,40 +136,39 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 65
-    manganese: 15
-    copper: 14
-    vitK: 13
+    vitA: 63
+    manganese: 14
+    copper: 13
+    vitK: 12
     vitE: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 73.5
-    ultraProcessedPct: 26.5
+    minimallyProcessedPct: 74.3
+    ultraProcessedPct: 22
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.457
-    estimatedShare: 0.109
+    load: 10.974
+    estimatedShare: 0.069
     ratios:
-      oligos: 11.457
+      oligos: 10.974
       fructose: 0
       polyols: 3.889
       lactose: 0
     perServing:
-      fructan_g: 2.173
-      gos_g: 0.13
+      fructan_g: 2.08
+      gos_g: 0.127
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.081
       mannitol_g: 0.778
-      total_g: 3.161
+      total_g: 3.064
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

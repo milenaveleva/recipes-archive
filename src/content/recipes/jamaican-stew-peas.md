@@ -28,9 +28,9 @@ ingredients:
     quantity: 1.4
     unit: l
     item: vegetable broth
-    grams: 1420
+    grams: 1400
     milliliters: 1400
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
@@ -199,26 +199,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 657
-    energyKj: 2750
-    protein_g: 20.8
-    fat_g: 13.1
-    satFat_g: 7.7
-    carbs_g: 120.6
-    fiber_g: 13.3
-    sugar_g: 8
-    sodium_mg: 1093
-    availableCarb_g: 107.3
+    energyKcal: 652
+    energyKj: 2728
+    protein_g: 20.7
+    fat_g: 13.6
+    satFat_g: 8.3
+    carbs_g: 118.8
+    fiber_g: 14.1
+    sugar_g: 6.8
+    sodium_mg: 1548
+    availableCarb_g: 104.7
   glycemic:
-    gi: 63
+    gi: 64
     gl: 64
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 92
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -230,71 +230,70 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.2
-    nr: 40.5
-    lim: 13.3
+    nrf: 22.6
+    nr: 39.5
+    lim: 16.9
     penalties:
-      satFat: 5.8
+      satFat: 6.3
       freeSugar: 0.2
-      sodium: 7.2
-    coverage: 1
+      sodium: 10.3
+    coverage: 0.98
     energySources:
       - name: "brown rice, dry, to serve"
         pct: 41
       - name: "kidney beans"
-        pct: 21
+        pct: 22
       - name: "reduced-fat coconut milk"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 166
-    copper: 78
-    niacin: 72
-    thiamin: 59
-    vitB6: 50
-    magnesium: 48
-    phosphorus: 44
-    vitA: 34
-    iron: 34
+    manganese: 164
+    copper: 74
+    niacin: 69
+    thiamin: 53
+    vitB6: 48
+    magnesium: 47
+    phosphorus: 43
     zinc: 34
+    iron: 33
     folate: 31
-    pantothenicAcid: 30
+    vitA: 29
     selenium: 29
-    potassium: 25
-    riboflavin: 23
-    vitC: 15
+    pantothenicAcid: 26
+    potassium: 24
+    riboflavin: 17
     vitE: 14
-    vitK: 13
+    vitC: 13
+    vitK: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 85.6
-    ultraProcessedPct: 14.4
+    minimallyProcessedPct: 86.3
+    ultraProcessedPct: 11.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.762
-    estimatedShare: 0.172
+    load: 15.414
+    estimatedShare: 0.108
     ratios:
-      oligos: 16.762
+      oligos: 15.414
       fructose: 0.197
       polyols: 1.685
       lactose: 0
     perServing:
-      fructan_g: 3.062
-      gos_g: 0.7
+      fructan_g: 2.803
+      gos_g: 0.69
       excessFructose_g: 0.029
       lactose_g: 0
       sorbitol_g: 0.037
       mannitol_g: 0.337
-      total_g: 4.166
+      total_g: 3.896
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

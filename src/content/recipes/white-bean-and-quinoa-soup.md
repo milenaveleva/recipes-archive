@@ -21,9 +21,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: vegetable broth
-    grams: 27.6
+    grams: 29.6
     milliliters: 29.5736
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
   - raw: 1 medium yellow onion, chopped
@@ -115,9 +115,9 @@ ingredients:
     unit: ml
     item: vegetable broth
     note: low sodium
-    grams: 973.8
+    grams: 960
     milliliters: 960
-    fdcId: 9000130
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -196,26 +196,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 411
-    energyKj: 1718
-    protein_g: 19.6
-    fat_g: 5.6
-    satFat_g: 0.7
-    carbs_g: 80.5
-    fiber_g: 19.1
-    sugar_g: 21
-    sodium_mg: 650
-    availableCarb_g: 60.6
+    energyKcal: 412
+    energyKj: 1725
+    protein_g: 20.2
+    fat_g: 6.2
+    satFat_g: 1.3
+    carbs_g: 79
+    fiber_g: 19.7
+    sugar_g: 18.9
+    sodium_mg: 1868
+    availableCarb_g: 58.5
   glycemic:
-    gi: 38
+    gi: 40
     gl: 22
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 81
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -227,14 +227,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 89.4
-    nr: 98.5
-    lim: 9.1
+    nrf: 76.9
+    nr: 98.6
+    lim: 21.7
     penalties:
-      satFat: 0.8
-      freeSugar: 1.4
-      sodium: 6.9
-    coverage: 1
+      satFat: 1.6
+      freeSugar: 0.4
+      sodium: 19.7
+    coverage: 0.97
     energySources:
       - name: "quinoa"
         pct: 46
@@ -245,15 +245,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 106
+    manganese: 105
     copper: 86
     vitK: 66
     vitC: 64
     vitA: 61
     thiamin: 54
-    magnesium: 50
+    magnesium: 49
     folate: 46
-    potassium: 42
+    potassium: 41
     vitB6: 39
     phosphorus: 39
     niacin: 38
@@ -266,32 +266,30 @@ nutrition:
     selenium: 18
     choline: 14
   processing:
-    minimallyProcessedPct: 86.1
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 85.8
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.6
-    estimatedShare: 0.188
+    load: 18.272
+    estimatedShare: 0.091
     ratios:
-      oligos: 20.6
+      oligos: 18.272
       fructose: 1.472
       polyols: 7.095
       lactose: 0
     perServing:
-      fructan_g: 3.774
-      gos_g: 0.563
+      fructan_g: 3.375
+      gos_g: 0.497
       excessFructose_g: 0.221
       lactose_g: 0
       sorbitol_g: 0.097
       mannitol_g: 1.419
-      total_g: 6.075
+      total_g: 5.61
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -79,7 +79,7 @@ nutrition:
     carbs_g: 27.8
     fiber_g: 3.6
     sugar_g: 9.1
-    sodium_mg: 6
+    sodium_mg: 4
     availableCarb_g: 24.2
   glycemic:
     gi: 52
@@ -127,7 +127,7 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 78.2
+    minimallyProcessedPct: 79.4
     ultraProcessedPct: 20.6
     band: highly-processed
     containsUltraProcessed: true

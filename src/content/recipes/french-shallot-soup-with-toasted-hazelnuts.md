@@ -42,9 +42,9 @@ ingredients:
     quantity: 750
     unit: ml
     item: vegetable broth
-    grams: 700.6
+    grams: 750
     milliliters: 750
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -92,26 +92,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 330
-    energyKj: 1381
+    energyKcal: 328
+    energyKj: 1373
     protein_g: 6.7
-    fat_g: 23.4
-    satFat_g: 2.7
-    carbs_g: 25.9
-    fiber_g: 5.4
-    sugar_g: 11.9
-    sodium_mg: 543
-    availableCarb_g: 20.5
+    fat_g: 23.6
+    satFat_g: 3
+    carbs_g: 25
+    fiber_g: 5.8
+    sugar_g: 11.4
+    sodium_mg: 832
+    availableCarb_g: 19.3
   glycemic:
-    gi: 31
+    gi: 34
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -123,14 +123,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.3
-    nr: 40.7
-    lim: 11.4
+    nrf: 24
+    nr: 39.8
+    lim: 15.8
     penalties:
-      satFat: 4
+      satFat: 4.5
       freeSugar: 0.2
-      sodium: 7.2
-    coverage: 1
+      sodium: 11
+    coverage: 0.98
     energySources:
       - name: "shallots"
         pct: 27
@@ -142,47 +142,45 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 56
-    copper: 44
+    copper: 42
     vitE: 41
-    vitB6: 31
-    thiamin: 15
-    iron: 14
+    vitB6: 30
     folate: 13
+    iron: 13
     magnesium: 13
-    potassium: 13
-    pantothenicAcid: 12
-    vitK: 11
-    niacin: 11
-    phosphorus: 11
-    vitC: 10
+    thiamin: 12
+    potassium: 12
+    vitK: 10
+    niacin: 10
+    pantothenicAcid: 10
+    phosphorus: 10
   processing:
-    minimallyProcessedPct: 79.8
-    ultraProcessedPct: 20.2
-    band: highly-processed
+    minimallyProcessedPct: 80.2
+    ultraProcessedPct: 17.5
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 61.745
-    estimatedShare: 0.03
+    load: 61.141
+    estimatedShare: 0.02
     ratios:
-      oligos: 61.745
+      oligos: 61.141
       fructose: 2.5
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 11.974
-      gos_g: 0.481
+      fructan_g: 11.858
+      gos_g: 0.477
       excessFructose_g: 0.375
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 12.83
+      total_g: 12.71
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

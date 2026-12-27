@@ -67,9 +67,9 @@ ingredients:
     quantity: 1.5
     unit: l
     item: low-sodium vegetable stock
-    grams: 1521.7
+    grams: 1500
     milliliters: 1500
-    fdcId: 9000130
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -128,26 +128,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 651
-    energyKj: 2723
-    protein_g: 30.3
-    fat_g: 16.8
-    satFat_g: 2.4
-    carbs_g: 105.5
-    fiber_g: 20.8
-    sugar_g: 21.6
-    sodium_mg: 619
-    availableCarb_g: 83.8
+    energyKcal: 655
+    energyKj: 2741
+    protein_g: 31.8
+    fat_g: 18.3
+    satFat_g: 3.9
+    carbs_g: 102.3
+    fiber_g: 22.3
+    sugar_g: 16.8
+    sodium_mg: 3437
+    availableCarb_g: 79
   glycemic:
-    gi: 19
+    gi: 20
     gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 87
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -157,19 +157,19 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 63.5
-    nr: 71.6
-    lim: 8.1
+    nrf: 45.5
+    nr: 72
+    lim: 26.4
     penalties:
-      satFat: 1.9
-      freeSugar: 2.1
-      sodium: 4.1
-    coverage: 1
+      satFat: 3
+      freeSugar: 0.7
+      sodium: 22.8
+    coverage: 0.96
     energySources:
       - name: "red lentils"
-        pct: 58
+        pct: 57
       - name: "extra virgin olive oil"
         pct: 18
       - name: "carrots"
@@ -181,47 +181,45 @@ nutrition:
     copper: 128
     manganese: 116
     vitK: 56
-    niacin: 51
+    niacin: 53
     iron: 48
     thiamin: 41
     vitB6: 40
     folate: 40
     zinc: 39
-    potassium: 35
     phosphorus: 33
+    potassium: 33
     vitC: 29
     vitE: 27
-    magnesium: 25
+    magnesium: 23
     riboflavin: 20
     pantothenicAcid: 19
     calcium: 14
   processing:
-    minimallyProcessedPct: 96.1
-    ultraProcessedPct: 3.9
+    minimallyProcessedPct: 95.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "low-sodium vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.032
-    estimatedShare: 0.443
+    load: 28.65
+    estimatedShare: 0.348
     ratios:
-      oligos: 34.032
+      oligos: 28.65
       fructose: 0.26
       polyols: 13.833
       lactose: 0
     perServing:
-      fructan_g: 5.954
-      gos_g: 1.367
+      fructan_g: 5.031
+      gos_g: 1.213
       excessFructose_g: 0.039
       lactose_g: 0
       sorbitol_g: 0.193
       mannitol_g: 2.767
-      total_g: 10.32
+      total_g: 9.243
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

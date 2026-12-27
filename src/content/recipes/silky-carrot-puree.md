@@ -27,9 +27,9 @@ ingredients:
     quantity: 750
     unit: ml
     item: vegetable stock
-    grams: 700.6
+    grams: 750
     milliliters: 750
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 11 tbsp extra virgin olive oil
@@ -43,23 +43,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 408
-    energyKj: 1708
+    energyKcal: 406
+    energyKj: 1700
     protein_g: 2
-    fat_g: 37.6
-    satFat_g: 5.3
-    carbs_g: 18
-    fiber_g: 4.9
-    sugar_g: 9
-    sodium_mg: 641
-    availableCarb_g: 13.1
+    fat_g: 37.8
+    satFat_g: 5.6
+    carbs_g: 17.1
+    fiber_g: 5.3
+    sugar_g: 8.4
+    sodium_mg: 930
+    availableCarb_g: 11.8
   glycemic:
-    gi: 29
+    gi: 31
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 97
   nutriScore:
     grade: C
     points: 3
@@ -73,14 +73,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55
-    nr: 68.6
-    lim: 13.5
+    nrf: 50.9
+    nr: 67.9
+    lim: 17.1
     penalties:
-      satFat: 6.5
+      satFat: 6.9
       freeSugar: 0.2
-      sodium: 6.8
-    coverage: 1
+      sodium: 10
+    coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
         pct: 82
@@ -89,23 +89,19 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 159
+    vitA: 157
     vitE: 64
-    vitK: 40
-    vitB6: 16
-    niacin: 14
-    thiamin: 12
-    potassium: 12
-    copper: 12
-    riboflavin: 11
-    manganese: 11
+    vitK: 39
+    vitB6: 15
+    niacin: 13
+    potassium: 11
+    copper: 10
+    manganese: 10
   processing:
-    minimallyProcessedPct: 97.7
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 98.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -114,18 +110,18 @@ nutrition:
     load: 9.722
     estimatedShare: 1
     ratios:
-      oligos: 3.671
+      oligos: 3.067
       fructose: 0
       polyols: 9.722
       lactose: 0
     perServing:
-      fructan_g: 0.705
-      gos_g: 0.029
+      fructan_g: 0.589
+      gos_g: 0.024
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.201
       mannitol_g: 1.944
-      total_g: 2.88
+      total_g: 2.759
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -104,9 +104,9 @@ ingredients:
     quantity: 480
     unit: ml
     item: vegetable broth
-    grams: 448.4
+    grams: 480
     milliliters: 480
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
   - raw: black pepper to taste
@@ -135,26 +135,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1078
-    protein_g: 11.5
-    fat_g: 3.8
-    satFat_g: 0.5
-    carbs_g: 48.8
-    fiber_g: 8.8
-    sugar_g: 7.5
-    sodium_mg: 565
-    availableCarb_g: 40
+    energyKcal: 256
+    energyKj: 1073
+    protein_g: 11.4
+    fat_g: 4
+    satFat_g: 0.7
+    carbs_g: 48.3
+    fiber_g: 9
+    sugar_g: 7.1
+    sodium_mg: 750
+    availableCarb_g: 39.2
   glycemic:
     gi: 44
     gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 94
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -166,66 +166,63 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.2
-    nr: 66.1
-    lim: 10.9
+    nrf: 50.9
+    nr: 65.4
+    lim: 14.5
     penalties:
-      satFat: 1
+      satFat: 1.4
       freeSugar: 0.4
-      sodium: 9.5
-    coverage: 1
+      sodium: 12.7
+    coverage: 0.98
     energySources:
       - name: "quinoa"
         pct: 55
       - name: "black beans"
-        pct: 19
+        pct: 20
       - name: "canned sweet corn"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 52
-    copper: 49
+    copper: 48
     magnesium: 29
     folate: 25
-    phosphorus: 24
-    niacin: 22
+    phosphorus: 23
     iron: 22
     vitC: 21
-    thiamin: 21
+    niacin: 21
+    thiamin: 19
     zinc: 18
-    vitB6: 17
-    riboflavin: 16
+    vitB6: 16
     potassium: 16
+    riboflavin: 15
     vitE: 14
-    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 79
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 79.4
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.473
-    estimatedShare: 0.312
+    load: 3.086
+    estimatedShare: 0.242
     ratios:
-      oligos: 3.473
+      oligos: 3.086
       fructose: 0.188
       polyols: 0.832
       lactose: 0
     perServing:
-      fructan_g: 0.575
-      gos_g: 0.264
+      fructan_g: 0.501
+      gos_g: 0.261
       excessFructose_g: 0.028
       lactose_g: 0
       sorbitol_g: 0.166
       mannitol_g: 0.04
-      total_g: 1.074
+      total_g: 0.997
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

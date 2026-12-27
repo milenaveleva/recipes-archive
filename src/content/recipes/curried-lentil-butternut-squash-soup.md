@@ -21,9 +21,9 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: vegetable broth
-    grams: 13.8
+    grams: 14.8
     milliliters: 14.7868
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
   - raw: 1 medium yellow onion, diced
@@ -104,9 +104,9 @@ ingredients:
     quantity: 480
     unit: ml
     item: vegetable broth
-    grams: 448.4
+    grams: 480
     milliliters: 480
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -189,23 +189,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 430
-    energyKj: 1801
+    energyKcal: 429
+    energyKj: 1794
     protein_g: 23.5
-    fat_g: 9.2
-    satFat_g: 1
-    carbs_g: 70.8
-    fiber_g: 14.6
-    sugar_g: 11.4
-    sodium_mg: 642
-    availableCarb_g: 56.1
+    fat_g: 9.4
+    satFat_g: 1.3
+    carbs_g: 70
+    fiber_g: 15
+    sugar_g: 10.9
+    sodium_mg: 896
+    availableCarb_g: 55
   glycemic:
     gi: 28
     gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: -2
@@ -220,17 +220,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.9
-    nr: 91.8
-    lim: 7.9
+    nrf: 80.5
+    nr: 91.3
+    lim: 10.8
     penalties:
-      satFat: 1.2
+      satFat: 1.5
       freeSugar: 0.2
-      sodium: 6.5
-    coverage: 1
+      sodium: 9.1
+    coverage: 0.98
     energySources:
       - name: "red lentils"
-        pct: 51
+        pct: 52
       - name: "hemp seeds"
         pct: 18
       - name: "butternut squash"
@@ -238,51 +238,49 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 122
-    copper: 115
-    vitA: 84
-    vitC: 55
-    niacin: 48
+    manganese: 121
+    copper: 113
+    vitA: 82
+    vitC: 54
+    niacin: 47
     magnesium: 47
-    thiamin: 46
+    thiamin: 44
     iron: 43
-    phosphorus: 40
-    zinc: 37
-    vitB6: 31
+    phosphorus: 39
+    zinc: 36
+    vitB6: 30
     potassium: 30
     folate: 29
     vitE: 22
-    pantothenicAcid: 16
-    calcium: 14
-    riboflavin: 12
+    pantothenicAcid: 14
+    calcium: 13
     vitK: 11
+    riboflavin: 10
   processing:
-    minimallyProcessedPct: 92.6
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 93
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.331
-    estimatedShare: 0.398
+    load: 17.8
+    estimatedShare: 0.382
     ratios:
-      oligos: 18.331
+      oligos: 17.8
       fructose: 0.179
       polyols: 9.013
       lactose: 0.009
     perServing:
-      fructan_g: 3.117
-      gos_g: 1.012
+      fructan_g: 3.015
+      gos_g: 1.008
       excessFructose_g: 0.027
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 1.803
-      total_g: 5.968
+      total_g: 5.862
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

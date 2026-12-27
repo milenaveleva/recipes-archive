@@ -81,9 +81,9 @@ ingredients:
     quantity: 80
     unit: ml
     item: vegetable broth
-    grams: 74.7
+    grams: 80
     milliliters: 80
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: raw
   - raw: 30 g parsley, fresh, chopped
@@ -119,14 +119,14 @@ nutrition:
     energyKj: 681
     protein_g: 13.7
     fat_g: 9.6
-    satFat_g: 1.4
+    satFat_g: 1.5
     carbs_g: 6.8
     fiber_g: 2.9
     sugar_g: 1.5
-    sodium_mg: 190
-    availableCarb_g: 3.9
+    sodium_mg: 211
+    availableCarb_g: 3.8
   glycemic:
-    gi: 57
+    gi: 58
     gl: 2
     giBand: medium
     glBand: low
@@ -146,13 +146,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.6
-    nr: 76.3
-    lim: 9.7
+    nrf: 65.9
+    nr: 76.2
+    lim: 10.3
     penalties:
-      satFat: 4.4
+      satFat: 4.5
       freeSugar: 0.2
-      sodium: 5.1
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -178,32 +178,30 @@ nutrition:
     magnesium: 12
     vitC: 11
   processing:
-    minimallyProcessedPct: 29.3
-    ultraProcessedPct: 0.4
+    minimallyProcessedPct: 29.4
+    ultraProcessedPct: 0
     band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.185
-    estimatedShare: 0.394
+    load: 2.142
+    estimatedShare: 0.383
     ratios:
-      oligos: 2.185
+      oligos: 2.142
       fructose: 0.079
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.361
+      fructan_g: 0.353
       gos_g: 0.123
       excessFructose_g: 0.012
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.496
+      total_g: 0.488
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

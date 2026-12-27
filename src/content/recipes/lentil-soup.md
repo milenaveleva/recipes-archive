@@ -40,9 +40,9 @@ ingredients:
     quantity: 1.2
     unit: l
     item: vegetable stock
-    grams: 1120.9
+    grams: 1200
     milliliters: 1200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -86,26 +86,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 227
-    energyKj: 951
-    protein_g: 13.4
-    fat_g: 4.1
-    satFat_g: 0.6
-    carbs_g: 37.2
-    fiber_g: 5.9
-    sugar_g: 3.6
-    sodium_mg: 834
-    availableCarb_g: 31.2
+    energyKcal: 224
+    energyKj: 938
+    protein_g: 13.3
+    fat_g: 4.5
+    satFat_g: 1.1
+    carbs_g: 35.8
+    fiber_g: 6.5
+    sugar_g: 2.7
+    sodium_mg: 1296
+    availableCarb_g: 29.3
   glycemic:
-    gi: 16
+    gi: 17
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -115,65 +115,62 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
-    score: 5
-    band: moderate
-    nrf: 24.8
-    nr: 42.7
-    lim: 17.9
+    score: 4
+    band: low
+    nrf: 12.2
+    nr: 40.5
+    lim: 28.3
     penalties:
-      satFat: 1.4
-      freeSugar: 0.5
-      sodium: 16
-    coverage: 1
+      satFat: 2.6
+      freeSugar: 0.6
+      sodium: 25.1
+    coverage: 0.95
     energySources:
       - name: "brown lentils"
-        pct: 75
+        pct: 76
       - name: "extra virgin olive oil"
         pct: 13
       - name: "vegetable stock"
-        pct: 7
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 35
-    copper: 34
+    manganese: 33
     folate: 31
-    thiamin: 29
-    niacin: 22
-    pantothenicAcid: 20
-    vitK: 19
-    iron: 17
-    vitB6: 16
-    zinc: 15
-    phosphorus: 12
-    riboflavin: 11
+    copper: 31
+    thiamin: 25
+    niacin: 20
+    vitK: 18
+    pantothenicAcid: 17
+    iron: 16
+    vitB6: 14
+    zinc: 14
+    phosphorus: 11
   processing:
-    minimallyProcessedPct: 93.5
-    ultraProcessedPct: 6.5
+    minimallyProcessedPct: 94.8
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.824
-    estimatedShare: 0.548
+    load: 9.858
+    estimatedShare: 0.509
     ratios:
-      oligos: 10.824
+      oligos: 9.858
       fructose: 0.92
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.812
-      gos_g: 0.656
+      fructan_g: 1.626
+      gos_g: 0.649
       excessFructose_g: 0.138
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.606
+      total_g: 2.413
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

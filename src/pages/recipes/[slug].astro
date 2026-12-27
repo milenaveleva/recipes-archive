@@ -64,7 +64,7 @@ const panelIngredients = data.ingredients.map((ing) => {
   const pic = ingredientImage(ing);
   return { ...ing, pic: pic ? { src: pic.src, credit: `Photo: ${pic.credit.author}, ${pic.credit.licence}` } : null };
 });
-const basketLines = data.ingredients.map((ing) => ({ name: ing.item, fdcId: ing.fdcId ?? null, grams: ing.grams ?? null, milliliters: ing.milliliters ?? null }));
+const basketLines = data.ingredients.map((ing) => ({ name: ing.item, fdcId: ing.fdcId ?? null, grams: ing.grams ?? null, milliliters: ing.milliliters ?? null, ...(ing.yieldLine ? { skip: true } : {}) }));
 const kifliTerms = kifliTermsFor(data.ingredients.map((ing) => ing.fdcId));
 const lab = labDataFor({ ...data, ingredients: data.ingredients as unknown as Record<string, unknown>[] });
 ---

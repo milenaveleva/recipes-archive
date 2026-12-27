@@ -76,9 +76,9 @@ ingredients:
     unit: ml
     item: vegetable broth
     note: with a squeeze of lemon juice
-    grams: 74.7
+    grams: 80
     milliliters: 80
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: high
     cooking: baked
   - raw: 45 ml lemon juice
@@ -110,15 +110,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 302
-    energyKj: 1263
+    energyKj: 1262
     protein_g: 15
     fat_g: 16.6
-    satFat_g: 3
-    carbs_g: 25
+    satFat_g: 3.1
+    carbs_g: 24.9
     fiber_g: 3.8
     sugar_g: 4.4
-    sodium_mg: 131
-    availableCarb_g: 21.2
+    sodium_mg: 162
+    availableCarb_g: 21.1
   glycemic:
     gi: 74
     gl: 14
@@ -140,13 +140,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48
-    nr: 55.2
-    lim: 7.2
+    nrf: 47.4
+    nr: 55.1
+    lim: 7.7
     penalties:
       satFat: 5.1
       freeSugar: 0.2
-      sodium: 1.9
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -173,36 +173,34 @@ nutrition:
     riboflavin: 16
     pantothenicAcid: 16
     magnesium: 14
-    zinc: 14
     iron: 13
+    zinc: 13
     thiamin: 12
   processing:
     minimallyProcessedPct: 99.7
-    ultraProcessedPct: 0.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.536
-    estimatedShare: 0.02
+    load: 7.472
+    estimatedShare: 0.011
     ratios:
-      oligos: 7.536
+      oligos: 7.472
       fructose: 0.725
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.442
+      fructan_g: 1.43
       gos_g: 0.065
       excessFructose_g: 0.109
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.616
+      total_g: 1.603
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

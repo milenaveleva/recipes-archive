@@ -32,7 +32,7 @@ const EXPECTED: [raw: string, accepted: number[]][] = [
   ["1 tbsp olive oil", [84006177]], // Oil, olive, salad or cooking
   ["1 tsp ground cumin", [170923]], // Spices, cumin seed
   ["1 tsp baking powder", [172804]], // Leavening agents, baking powder, double-acting, 
-  ["100 ml vegetable broth", [171583]], // Soup, vegetable broth, ready to serve
+  ["100 ml vegetable broth", [9000188]], // the house broth from the stock cube
   ["30 ml lime juice", [168156]], // Lime juice, raw
   ["2 tbsp low-sodium soy sauce", [172473]], // Soy sauce made from soy and wheat (shoyu), low s
   ["290 g brown rice flour", [81001157]], // Rice flour, brown rice
@@ -73,7 +73,7 @@ const EXPECTED: [raw: string, accepted: number[]][] = [
   ["400 ml reduced-fat coconut milk", [9000104]], // Milk, coconut, canned, reduced fat
   ["240 ml almond milk, unsweetened", [9000101]], // Milk, almond, unsweetened, unfortified
   ["2 tbsp tomato paste", [170459]], // Tomato products, canned, paste, without salt add
-  ["600 ml vegetable stock", [171583]], // Soup, vegetable broth, ready to serve
+  ["600 ml vegetable stock", [9000188]], // the house broth from the stock cube
   ["1 tsp sweet paprika", [171329]], // Spices, paprika
   ["1 tbsp sesame seeds", [169412]], // Seeds, sesame seed kernels, dried (decorticated)
   ["1 pinch ground nutmeg", [171326]], // Spices, nutmeg, ground

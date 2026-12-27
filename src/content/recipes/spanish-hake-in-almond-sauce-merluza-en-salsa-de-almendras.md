@@ -55,9 +55,9 @@ ingredients:
     quantity: 100
     unit: ml
     item: vegetable broth
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp lemon juice
@@ -75,9 +75,9 @@ ingredients:
     quantity: 250
     unit: ml
     item: vegetable broth
-    grams: 233.5
+    grams: 250
     milliliters: 250
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 2 tbsp whole-wheat flour
@@ -122,26 +122,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1225
+    energyKcal: 292
+    energyKj: 1221
     protein_g: 23.1
-    fat_g: 18.3
-    satFat_g: 2.2
-    carbs_g: 10.5
-    fiber_g: 3
-    sugar_g: 2.4
-    sodium_mg: 345
-    availableCarb_g: 7.5
+    fat_g: 18.4
+    satFat_g: 2.3
+    carbs_g: 10.1
+    fiber_g: 3.2
+    sugar_g: 2.2
+    sodium_mg: 480
+    availableCarb_g: 6.9
   glycemic:
-    gi: 47
+    gi: 52
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 44
+    measuredGiPct: 48
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -153,14 +153,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.6
-    nr: 56.6
-    lim: 9
+    nrf: 44.9
+    nr: 56.2
+    lim: 11.3
     penalties:
-      satFat: 3.7
+      satFat: 4
       freeSugar: 0.2
-      sodium: 5.1
-    coverage: 1
+      sodium: 7.2
+    coverage: 0.99
     energySources:
       - name: "flaked almonds"
         pct: 31
@@ -171,42 +171,40 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 57
+    vitK: 56
     vitE: 41
-    niacin: 30
+    niacin: 29
     manganese: 24
-    copper: 23
+    copper: 22
     magnesium: 20
-    riboflavin: 15
+    riboflavin: 14
     potassium: 14
     iron: 10
   processing:
-    minimallyProcessedPct: 98.5
-    ultraProcessedPct: 1.5
+    minimallyProcessedPct: 98.8
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.877
-    estimatedShare: 0.145
+    load: 7.596
+    estimatedShare: 0.115
     ratios:
-      oligos: 7.877
+      oligos: 7.596
       fructose: 0.058
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.531
-      gos_g: 0.1
+      fructan_g: 1.477
+      gos_g: 0.097
       excessFructose_g: 0.009
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.639
+      total_g: 1.583
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

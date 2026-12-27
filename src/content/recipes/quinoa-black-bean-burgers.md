@@ -31,9 +31,9 @@ ingredients:
     quantity: 120
     unit: ml
     item: vegetable broth
-    grams: 112.1
+    grams: 120
     milliliters: 120
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 66 g black beans, dry
@@ -129,25 +129,25 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 169
-    energyKj: 708
+    energyKj: 707
     protein_g: 8.4
-    fat_g: 2.8
-    satFat_g: 0.4
-    carbs_g: 30.6
-    fiber_g: 6
-    sugar_g: 6
-    sodium_mg: 186
-    availableCarb_g: 24.6
+    fat_g: 2.9
+    satFat_g: 0.5
+    carbs_g: 30.5
+    fiber_g: 6.1
+    sugar_g: 5.9
+    sodium_mg: 232
+    availableCarb_g: 24.4
   glycemic:
     gi: 43
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -159,14 +159,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.5
-    nr: 74
-    lim: 7.5
+    nrf: 64.9
+    nr: 73.8
+    lim: 8.9
     penalties:
-      satFat: 1.3
+      satFat: 1.4
       freeSugar: 1.4
-      sodium: 4.8
-    coverage: 1
+      sodium: 6
+    coverage: 0.99
     energySources:
       - name: "black beans"
         pct: 30
@@ -179,11 +179,11 @@ nutrition:
   micronutrients:
     copper: 38
     manganese: 37
-    niacin: 22
+    niacin: 21
     thiamin: 18
     iron: 17
     magnesium: 17
-    vitC: 16
+    vitC: 15
     folate: 15
     phosphorus: 14
     potassium: 14
@@ -193,33 +193,32 @@ nutrition:
     selenium: 12
     zinc: 11
   processing:
-    minimallyProcessedPct: 67.1
-    ultraProcessedPct: 20.4
-    band: highly-processed
+    minimallyProcessedPct: 67.2
+    ultraProcessedPct: 19.6
+    band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.261
-    estimatedShare: 0.076
+    load: 3.165
+    estimatedShare: 0.053
     ratios:
-      oligos: 3.261
+      oligos: 3.165
       fructose: 1.36
       polyols: 0.05
       lactose: 0
     perServing:
-      fructan_g: 0.58
-      gos_g: 0.194
+      fructan_g: 0.561
+      gos_g: 0.193
       excessFructose_g: 0.204
       lactose_g: 0
       sorbitol_g: 0.006
       mannitol_g: 0.01
-      total_g: 0.994
+      total_g: 0.974
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

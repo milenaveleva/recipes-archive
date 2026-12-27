@@ -42,7 +42,7 @@ ingredients:
     item: vegetable stock
     grams: 800
     milliliters: 800
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -118,26 +118,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 782
-    energyKj: 3274
-    protein_g: 46.8
-    fat_g: 19.4
-    satFat_g: 2.9
-    carbs_g: 110.2
-    fiber_g: 16
-    sugar_g: 16.4
-    sodium_mg: 1969
-    availableCarb_g: 94.2
+    energyKcal: 777
+    energyKj: 3250
+    protein_g: 46.7
+    fat_g: 19.9
+    satFat_g: 3.5
+    carbs_g: 108.1
+    fiber_g: 16.9
+    sugar_g: 15
+    sodium_mg: 2507
+    availableCarb_g: 91.3
   glycemic:
-    gi: 53
+    gi: 54
     gl: 49
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 88
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -146,16 +146,16 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 33.3
-    nr: 48.5
-    lim: 15.2
+    nrf: 28.9
+    nr: 47.7
+    lim: 18.8
     penalties:
-      satFat: 1.8
+      satFat: 2.3
       freeSugar: 2.4
-      sodium: 10.9
-    coverage: 1
+      sodium: 14
+    coverage: 0.98
     energySources:
       - name: "whole-wheat udon noodles"
         pct: 55
@@ -166,50 +166,48 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 254
+    manganese: 252
     selenium: 226
-    copper: 136
-    niacin: 102
-    calcium: 84
-    magnesium: 60
-    zinc: 59
-    thiamin: 57
-    phosphorus: 57
-    iron: 48
-    riboflavin: 41
+    copper: 131
+    niacin: 99
+    calcium: 83
+    magnesium: 59
+    zinc: 58
+    phosphorus: 56
+    thiamin: 50
+    iron: 47
+    riboflavin: 34
     folate: 31
-    vitK: 30
-    pantothenicAcid: 30
-    vitB6: 30
+    vitK: 28
+    vitB6: 27
+    pantothenicAcid: 26
     vitB12: 24
-    potassium: 16
+    potassium: 14
   processing:
-    minimallyProcessedPct: 60.7
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 61.1
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.697
-    estimatedShare: 0.63
+    load: 6.201
+    estimatedShare: 0.555
     ratios:
-      oligos: 7.697
+      oligos: 6.201
       fructose: 2.244
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.392
-      gos_g: 0.363
+      fructan_g: 1.105
+      gos_g: 0.351
       excessFructose_g: 0.337
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.092
+      total_g: 1.793
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

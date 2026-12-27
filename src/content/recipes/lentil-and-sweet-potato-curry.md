@@ -42,9 +42,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: vegetable broth
-    grams: 27.6
+    grams: 29.6
     milliliters: 29.5736
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
   - raw: 1 small yellow onion, diced
@@ -123,9 +123,9 @@ ingredients:
     quantity: 240
     unit: ml
     item: vegetable broth
-    grams: 224.2
+    grams: 240
     milliliters: 240
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -239,26 +239,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 299
-    energyKj: 1250
+    energyKcal: 298
+    energyKj: 1247
     protein_g: 14.6
-    fat_g: 6.2
-    satFat_g: 0.7
-    carbs_g: 50.6
-    fiber_g: 8.9
-    sugar_g: 8.1
-    sodium_mg: 339
-    availableCarb_g: 41.7
+    fat_g: 6.3
+    satFat_g: 0.8
+    carbs_g: 50.3
+    fiber_g: 9
+    sugar_g: 7.9
+    sodium_mg: 443
+    availableCarb_g: 41.3
   glycemic:
     gi: 32
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -270,69 +270,67 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73
-    nr: 79.4
-    lim: 6.4
+    nrf: 71
+    nr: 79.1
+    lim: 8.1
     penalties:
-      satFat: 1.1
-      freeSugar: 0.3
-      sodium: 4.9
-    coverage: 1
+      satFat: 1.3
+      freeSugar: 0.4
+      sodium: 6.5
+    coverage: 0.99
     energySources:
       - name: "brown lentils"
         pct: 35
       - name: "sweet potato"
-        pct: 24
+        pct: 25
       - name: "hemp seeds"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 93
-    vitK: 70
-    copper: 67
-    vitA: 44
-    thiamin: 36
+    vitK: 69
+    copper: 66
+    vitA: 43
+    thiamin: 35
     niacin: 32
     magnesium: 32
     vitB6: 29
     folate: 29
-    iron: 29
     vitC: 28
+    iron: 28
     phosphorus: 27
-    pantothenicAcid: 24
-    zinc: 24
-    potassium: 23
-    riboflavin: 15
+    pantothenicAcid: 23
+    zinc: 23
+    potassium: 22
     vitE: 14
+    riboflavin: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 92.7
-    ultraProcessedPct: 1.1
+    minimallyProcessedPct: 92.9
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.519
-    estimatedShare: 0.231
+    load: 12.302
+    estimatedShare: 0.219
     ratios:
-      oligos: 12.519
+      oligos: 12.302
       fructose: 0.838
       polyols: 0.006
       lactose: 0.007
     perServing:
-      fructan_g: 2.244
-      gos_g: 0.46
+      fructan_g: 2.203
+      gos_g: 0.459
       excessFructose_g: 0.126
       lactose_g: 0.007
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 2.838
+      total_g: 2.795
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -100,7 +100,7 @@ nutrition:
     satFat_g: 3.5
     carbs_g: 13.7
     fiber_g: 2.2
-    sugar_g: 1.6
+    sugar_g: 1.8
     sodium_mg: 442
     availableCarb_g: 11.5
   glycemic:
@@ -131,7 +131,7 @@ nutrition:
       satFat: 8.8
       freeSugar: 0.1
       sodium: 9.6
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "sheets filo dough"
         pct: 24

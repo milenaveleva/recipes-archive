@@ -235,7 +235,7 @@ nutrition:
     satFat_g: 5.5
     carbs_g: 96.4
     fiber_g: 22.1
-    sugar_g: 17
+    sugar_g: 18.7
     sodium_mg: 598
     availableCarb_g: 74.4
   glycemic:
@@ -250,7 +250,7 @@ nutrition:
     points: -3
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
@@ -266,7 +266,7 @@ nutrition:
       satFat: 3.4
       freeSugar: 1
       sodium: 3.2
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "quinoa"
         pct: 34

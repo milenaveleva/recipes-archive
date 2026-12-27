@@ -98,9 +98,9 @@ ingredients:
     quantity: 100
     unit: ml
     item: vegetable broth
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -156,23 +156,23 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 1031
-    energyKj: 4312
+    energyKcal: 1030
+    energyKj: 4311
     protein_g: 36.4
     fat_g: 49.3
-    satFat_g: 33.4
-    carbs_g: 120.3
+    satFat_g: 33.5
+    carbs_g: 120.1
     fiber_g: 19.7
-    sugar_g: 12.1
-    sodium_mg: 419
-    availableCarb_g: 100.6
+    sugar_g: 12
+    sodium_mg: 457
+    availableCarb_g: 100.4
   glycemic:
-    gi: 36
+    gi: 37
     gl: 35
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: C
     points: 10
@@ -187,13 +187,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.4
-    nr: 31
-    lim: 18.5
+    nrf: 12.2
+    nr: 30.9
+    lim: 18.7
     penalties:
       satFat: 16.2
       freeSugar: 0.5
-      sodium: 1.8
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "coconut cream"
@@ -201,11 +201,11 @@ nutrition:
       - name: "red lentils"
         pct: 29
       - name: "whole-wheat naan breads"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 217
+    manganese: 216
     copper: 170
     selenium: 75
     iron: 71
@@ -220,36 +220,35 @@ nutrition:
     potassium: 25
     vitK: 24
     vitE: 23
-    riboflavin: 14
+    riboflavin: 13
     calcium: 12
   processing:
     minimallyProcessedPct: 76.4
-    ultraProcessedPct: 23.6
+    ultraProcessedPct: 23.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "whole-wheat naan breads"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.938
-    estimatedShare: 0.325
+    load: 25.857
+    estimatedShare: 0.324
     ratios:
-      oligos: 25.938
+      oligos: 25.857
       fructose: 3.376
       polyols: 0.014
       lactose: 0.012
     perServing:
-      fructan_g: 4.635
-      gos_g: 1.359
+      fructan_g: 4.619
+      gos_g: 1.358
       excessFructose_g: 0.506
       lactose_g: 0.012
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 6.514
+      total_g: 6.498
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

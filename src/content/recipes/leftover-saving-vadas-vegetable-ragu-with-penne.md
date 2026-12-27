@@ -67,9 +67,9 @@ ingredients:
     quantity: 300
     unit: ml
     item: vegetable broth
-    grams: 280.2
+    grams: 300
     milliliters: 300
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 150 g plant-based sour cream
@@ -149,16 +149,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 440
-    energyKj: 1841
+    energyKcal: 439
+    energyKj: 1838
     protein_g: 15.2
-    fat_g: 10.6
-    satFat_g: 1.2
-    carbs_g: 77.1
-    fiber_g: 11.7
-    sugar_g: 11.3
-    sodium_mg: 388
-    availableCarb_g: 64.7
+    fat_g: 10.7
+    satFat_g: 1.4
+    carbs_g: 76.7
+    fiber_g: 11.8
+    sugar_g: 11.1
+    sodium_mg: 503
+    availableCarb_g: 64.2
   glycemic:
     gi: 47
     gl: 30
@@ -180,14 +180,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.9
-    nr: 61.4
-    lim: 6.5
+    nrf: 53.4
+    nr: 61.1
+    lim: 7.8
     penalties:
-      satFat: 1.4
+      satFat: 1.6
       freeSugar: 1.2
-      sodium: 3.8
-    coverage: 1
+      sodium: 5
+    coverage: 0.99
     energySources:
       - name: "whole-wheat penne"
         pct: 63
@@ -198,52 +198,51 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 120
     selenium: 119
+    manganese: 119
     vitK: 72
     vitA: 65
-    copper: 54
-    niacin: 51
+    copper: 53
+    niacin: 50
     vitC: 33
     magnesium: 31
     vitE: 26
-    thiamin: 26
     phosphorus: 26
     zinc: 26
-    vitB6: 22
+    thiamin: 25
+    vitB6: 21
     iron: 20
-    pantothenicAcid: 19
-    riboflavin: 17
+    pantothenicAcid: 18
     folate: 17
+    riboflavin: 16
     potassium: 15
   processing:
-    minimallyProcessedPct: 94.6
-    ultraProcessedPct: 4.4
+    minimallyProcessedPct: 94.7
+    ultraProcessedPct: 3.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.041
-    estimatedShare: 0.169
+    load: 6.8
+    estimatedShare: 0.142
     ratios:
-      oligos: 7.041
+      oligos: 6.8
       fructose: 1.949
       polyols: 6.639
       lactose: 0.068
     perServing:
-      fructan_g: 1.308
-      gos_g: 0.186
+      fructan_g: 1.262
+      gos_g: 0.185
       excessFructose_g: 0.292
       lactose_g: 0.068
       sorbitol_g: 0.111
       mannitol_g: 1.328
-      total_g: 3.293
+      total_g: 3.245
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

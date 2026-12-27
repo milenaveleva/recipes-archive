@@ -46,9 +46,9 @@ ingredients:
     quantity: 100
     unit: ml
     item: vegetable broth
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -68,9 +68,9 @@ ingredients:
     quantity: 1
     unit: l
     item: vegetable broth
-    grams: 934.1
+    grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -148,26 +148,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 276
-    energyKj: 1154
+    energyKcal: 273
+    energyKj: 1142
     protein_g: 8.3
-    fat_g: 16.6
-    satFat_g: 2.6
-    carbs_g: 25.2
-    fiber_g: 3.7
-    sugar_g: 4.6
-    sodium_mg: 790
-    availableCarb_g: 21.5
+    fat_g: 17
+    satFat_g: 3.1
+    carbs_g: 23.9
+    fiber_g: 4.3
+    sugar_g: 3.8
+    sodium_mg: 1213
+    availableCarb_g: 19.7
   glycemic:
-    gi: 57
+    gi: 61
     gl: 11
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 67
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -177,71 +177,69 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.024
   balance:
-    score: 5
-    band: moderate
-    nrf: 24.3
-    nr: 42
-    lim: 17.7
+    score: 4
+    band: low
+    nrf: 14.9
+    nr: 40.3
+    lim: 25.5
     penalties:
-      satFat: 4.7
+      satFat: 5.7
       freeSugar: 0.5
-      sodium: 12.4
-    coverage: 1
+      sodium: 19.3
+    coverage: 0.96
     energySources:
       - name: "extra virgin olive oil"
-        pct: 47
+        pct: 48
       - name: "whole-wheat flour"
-        pct: 25
+        pct: 26
       - name: "chestnut mushrooms"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 78
-    copper: 74
+    vitK: 77
+    copper: 71
     selenium: 64
-    riboflavin: 47
-    manganese: 46
-    niacin: 39
-    pantothenicAcid: 37
+    manganese: 45
+    riboflavin: 43
+    niacin: 37
+    pantothenicAcid: 34
     vitE: 23
-    thiamin: 20
     phosphorus: 19
     zinc: 19
-    vitB6: 16
-    potassium: 15
-    vitC: 12
-    iron: 12
+    thiamin: 16
+    vitB6: 15
+    potassium: 14
+    vitC: 11
     choline: 11
+    iron: 11
     magnesium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 95.1
-    ultraProcessedPct: 4.9
+    minimallyProcessedPct: 96.1
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.114
-    estimatedShare: 0.161
+    load: 11.229
+    estimatedShare: 0.098
     ratios:
-      oligos: 12.114
+      oligos: 11.229
       fructose: 0.358
       polyols: 8.966
       lactose: 0
     perServing:
-      fructan_g: 2.39
-      gos_g: 0.128
+      fructan_g: 2.219
+      gos_g: 0.121
       excessFructose_g: 0.054
       lactose_g: 0
       sorbitol_g: 0.092
       mannitol_g: 1.793
-      total_g: 4.456
+      total_g: 4.279
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

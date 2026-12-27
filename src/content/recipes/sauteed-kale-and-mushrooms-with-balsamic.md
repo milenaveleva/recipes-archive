@@ -22,9 +22,9 @@ ingredients:
     unit: ml
     item: vegetable broth
     note: low-sodium
-    grams: 121.7
+    grams: 120
     milliliters: 120
-    fdcId: 9000130
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
   - raw: 150 g lacinato kale, stems removed, roughly chopped
@@ -112,25 +112,25 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 60
-    energyKj: 250
+    energyKj: 251
     protein_g: 4.7
-    fat_g: 2.2
-    satFat_g: 0.2
-    carbs_g: 7.5
-    fiber_g: 3.4
-    sugar_g: 3.6
-    sodium_mg: 48
-    availableCarb_g: 2.9
+    fat_g: 2.3
+    satFat_g: 0.3
+    carbs_g: 7.3
+    fiber_g: 3.5
+    sugar_g: 3.4
+    sodium_mg: 198
+    availableCarb_g: 2.7
   glycemic:
-    gi: 21
+    gi: 24
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 31
+    measuredGiPct: 35
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -142,14 +142,14 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 184.2
-    nr: 190.9
-    lim: 6.7
+    nrf: 173.3
+    nr: 190.6
+    lim: 17.4
     penalties:
-      satFat: 2.1
-      freeSugar: 1.1
-      sodium: 3.5
-    coverage: 1
+      satFat: 2.7
+      freeSugar: 0.3
+      sodium: 14.4
+    coverage: 0.97
     energySources:
       - name: "hemp seeds"
         pct: 33
@@ -176,12 +176,10 @@ nutrition:
     potassium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 97.8
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 97.4
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
@@ -190,18 +188,18 @@ nutrition:
     load: 4.99
     estimatedShare: 0.002
     ratios:
-      oligos: 2.466
+      oligos: 2.179
       fructose: 0.465
       polyols: 4.99
       lactose: 0.002
     perServing:
-      fructan_g: 0.457
-      gos_g: 0.055
+      fructan_g: 0.408
+      gos_g: 0.046
       excessFructose_g: 0.07
       lactose_g: 0.002
       sorbitol_g: 0.107
       mannitol_g: 0.998
-      total_g: 1.688
+      total_g: 1.631
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

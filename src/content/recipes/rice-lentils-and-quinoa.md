@@ -52,9 +52,9 @@ ingredients:
     unit: ml
     item: vegetable broth
     note: low-sodium
-    grams: 730.4
+    grams: 720
     milliliters: 720
-    fdcId: 9000130
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
   - raw: 21 g kale, chopped
@@ -126,26 +126,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1035
-    protein_g: 9.6
-    fat_g: 2.5
-    satFat_g: 0.4
-    carbs_g: 50.3
-    fiber_g: 7.4
-    sugar_g: 2.2
-    sodium_mg: 83
-    availableCarb_g: 42.9
+    energyKcal: 248
+    energyKj: 1038
+    protein_g: 9.9
+    fat_g: 2.8
+    satFat_g: 0.6
+    carbs_g: 49.7
+    fiber_g: 7.7
+    sugar_g: 1.3
+    sodium_mg: 624
+    availableCarb_g: 42
   glycemic:
-    gi: 56
+    gi: 57
     gl: 24
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 99
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -157,14 +157,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.2
-    nr: 42.4
-    lim: 3.2
+    nrf: 30.2
+    nr: 42.7
+    lim: 12.5
     penalties:
-      satFat: 0.7
-      freeSugar: 1
-      sodium: 1.5
-    coverage: 1
+      satFat: 1.3
+      freeSugar: 0.2
+      sodium: 10.9
+    coverage: 0.98
     energySources:
       - name: "brown rice"
         pct: 50
@@ -178,7 +178,7 @@ nutrition:
     manganese: 75
     copper: 38
     niacin: 29
-    magnesium: 23
+    magnesium: 22
     thiamin: 21
     phosphorus: 21
     zinc: 19
@@ -189,32 +189,30 @@ nutrition:
     pantothenicAcid: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 98.1
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 97.7
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.861
-    estimatedShare: 0.677
+    load: 2.828
+    estimatedShare: 0.579
     ratios:
-      oligos: 3.861
+      oligos: 2.828
       fructose: 0.089
       polyols: 0.08
       lactose: 0
     perServing:
-      fructan_g: 0.614
-      gos_g: 0.272
+      fructan_g: 0.437
+      gos_g: 0.243
       excessFructose_g: 0.013
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0.016
-      total_g: 0.927
+      total_g: 0.72
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -45,9 +45,9 @@ ingredients:
     quantity: 4
     unit: tbsp
     item: vegetable broth
-    grams: 55.3
+    grams: 59.1
     milliliters: 59.1472
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tsp lemon juice
@@ -92,15 +92,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 373
-    energyKj: 1560
+    energyKj: 1559
     protein_g: 2.1
     fat_g: 40.1
     satFat_g: 6.4
     carbs_g: 0.9
-    fiber_g: 0
-    sugar_g: 0.3
-    sodium_mg: 47
-    availableCarb_g: 0.9
+    fiber_g: 0.1
+    sugar_g: 0.2
+    sodium_mg: 70
+    availableCarb_g: 0.8
   glycemic:
     gi: 100
     gl: 0
@@ -110,7 +110,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -121,13 +121,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.7
-    nr: 19.9
-    lim: 9.2
+    nrf: 10.3
+    nr: 19.8
+    lim: 9.5
     penalties:
       satFat: 8.6
       freeSugar: 0.1
-      sodium: 0.6
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -143,31 +143,29 @@ nutrition:
     selenium: 13
   processing:
     minimallyProcessedPct: 99.8
-    ultraProcessedPct: 0.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.118
-    estimatedShare: 0.924
+    load: 0.07
+    estimatedShare: 0.873
     ratios:
-      oligos: 0.118
+      oligos: 0.07
       fructose: 0.037
       polyols: 0
       lactose: 0.009
     perServing:
-      fructan_g: 0.023
+      fructan_g: 0.013
       gos_g: 0.001
       excessFructose_g: 0.006
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.038
+      total_g: 0.029
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

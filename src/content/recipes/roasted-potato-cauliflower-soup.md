@@ -66,7 +66,7 @@ ingredients:
     item: vegetable broth
     grams: 720
     milliliters: 720
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
@@ -101,23 +101,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 287
-    energyKj: 1202
+    energyKcal: 285
+    energyKj: 1191
     protein_g: 9.7
-    fat_g: 2
-    satFat_g: 0.4
-    carbs_g: 64.3
-    fiber_g: 11.4
-    sugar_g: 12.8
-    sodium_mg: 635
-    availableCarb_g: 50.5
+    fat_g: 2.2
+    satFat_g: 0.7
+    carbs_g: 63.4
+    fiber_g: 11.8
+    sugar_g: 12.1
+    sodium_mg: 877
+    availableCarb_g: 49.1
   glycemic:
-    gi: 64
+    gi: 66
     gl: 32
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 67
   nutriScore:
     grade: B
     points: 1
@@ -130,69 +130,67 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 8
-    band: high
-    nrf: 78.3
-    nr: 88.9
-    lim: 10.6
+    score: 7
+    band: moderate
+    nrf: 73.3
+    nr: 88.3
+    lim: 14.9
     penalties:
-      satFat: 0.7
+      satFat: 1.2
       freeSugar: 0.3
-      sodium: 9.6
-    coverage: 1
+      sodium: 13.4
+    coverage: 0.98
     energySources:
       - name: "potatoes"
-        pct: 55
+        pct: 56
       - name: "cauliflower"
         pct: 30
       - name: "onion"
-        pct: 5
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 54
-    vitB6: 50
-    vitA: 47
-    copper: 47
-    manganese: 37
-    niacin: 36
-    thiamin: 30
+    vitC: 53
+    vitB6: 49
+    vitA: 45
+    copper: 45
+    manganese: 36
+    niacin: 35
     potassium: 28
-    magnesium: 23
-    riboflavin: 19
-    pantothenicAcid: 19
+    thiamin: 27
+    magnesium: 22
     iron: 19
-    phosphorus: 19
     folate: 18
+    phosphorus: 18
     vitE: 17
-    zinc: 14
+    pantothenicAcid: 17
+    riboflavin: 16
+    zinc: 13
   processing:
-    minimallyProcessedPct: 93.5
-    ultraProcessedPct: 3.3
+    minimallyProcessedPct: 94.4
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.324
-    estimatedShare: 0.104
+    load: 13.651
+    estimatedShare: 0.059
     ratios:
-      oligos: 14.324
+      oligos: 13.651
       fructose: 1.056
       polyols: 11.407
       lactose: 0
     perServing:
-      fructan_g: 2.741
-      gos_g: 0.132
+      fructan_g: 2.611
+      gos_g: 0.126
       excessFructose_g: 0.158
       lactose_g: 0
       sorbitol_g: 0.246
       mannitol_g: 2.281
-      total_g: 5.558
+      total_g: 5.423
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

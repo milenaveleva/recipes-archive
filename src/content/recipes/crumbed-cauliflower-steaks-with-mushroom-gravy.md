@@ -140,9 +140,9 @@ ingredients:
     quantity: 2
     unit: cups
     item: vegetable broth
-    grams: 480
+    grams: 473.2
     milliliters: 473.176
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
@@ -179,18 +179,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1878
+    energyKcal: 447
+    energyKj: 1871
     protein_g: 17.8
-    fat_g: 4.5
-    satFat_g: 0.6
-    carbs_g: 93.3
-    fiber_g: 14.9
-    sugar_g: 13.9
-    sodium_mg: 575
-    availableCarb_g: 74.7
+    fat_g: 4.6
+    satFat_g: 0.8
+    carbs_g: 92.7
+    fiber_g: 15.1
+    sugar_g: 13.4
+    sodium_mg: 729
+    availableCarb_g: 73.8
   glycemic:
-    gi: 51
+    gi: 52
     gl: 38
     giBand: low
     glBand: high
@@ -198,7 +198,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -210,14 +210,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.6
-    nr: 68.4
-    lim: 6.9
+    nrf: 59.5
+    nr: 68.1
+    lim: 8.6
     penalties:
-      satFat: 0.6
+      satFat: 0.9
       freeSugar: 0.7
-      sodium: 5.6
-    coverage: 1
+      sodium: 7.1
+    coverage: 0.99
     energySources:
       - name: "chickpeas"
         pct: 39
@@ -230,29 +230,27 @@ nutrition:
   micronutrients:
     manganese: 125
     vitC: 105
-    copper: 66
+    copper: 65
     folate: 64
     vitK: 62
-    pantothenicAcid: 49
-    niacin: 43
-    vitB6: 41
-    riboflavin: 39
-    potassium: 30
-    thiamin: 29
+    pantothenicAcid: 48
+    niacin: 42
+    vitB6: 40
+    riboflavin: 37
     choline: 29
-    magnesium: 28
-    iron: 26
+    potassium: 29
+    thiamin: 27
+    magnesium: 27
+    iron: 25
     phosphorus: 24
-    zinc: 24
-    calcium: 13
+    zinc: 23
+    calcium: 12
     selenium: 12
   processing:
-    minimallyProcessedPct: 95.1
-    ultraProcessedPct: 1.4
+    minimallyProcessedPct: 95.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -261,18 +259,18 @@ nutrition:
     load: 33.288
     estimatedShare: 0
     ratios:
-      oligos: 17.896
+      oligos: 17.441
       fructose: 1.34
       polyols: 33.288
       lactose: 0
     perServing:
-      fructan_g: 3.242
-      gos_g: 0.889
+      fructan_g: 3.154
+      gos_g: 0.885
       excessFructose_g: 0.201
       lactose_g: 0
       sorbitol_g: 0.048
       mannitol_g: 6.658
-      total_g: 11.038
+      total_g: 10.946
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

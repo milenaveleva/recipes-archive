@@ -30,9 +30,9 @@ ingredients:
     quantity: 1
     unit: l
     item: vegetable stock
-    grams: 934.1
+    grams: 1000
     milliliters: 1000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -137,23 +137,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1405
+    energyKcal: 333
+    energyKj: 1395
     protein_g: 15.8
-    fat_g: 12.9
-    satFat_g: 2.5
-    carbs_g: 42.4
-    fiber_g: 6.4
-    sugar_g: 6.2
-    sodium_mg: 1085
-    availableCarb_g: 36
+    fat_g: 13.2
+    satFat_g: 2.9
+    carbs_g: 41.2
+    fiber_g: 6.9
+    sugar_g: 5.4
+    sodium_mg: 1470
+    availableCarb_g: 34.3
   glycemic:
-    gi: 67
+    gi: 70
     gl: 23
-    giBand: medium
+    giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 91
   nutriScore:
     grade: C
     points: 3
@@ -168,14 +168,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.2
-    nr: 48.9
-    lim: 19.7
+    nrf: 22.2
+    nr: 47.7
+    lim: 25.5
     penalties:
-      satFat: 3.7
+      satFat: 4.3
       freeSugar: 2
-      sodium: 14
-    coverage: 1
+      sodium: 19.2
+    coverage: 0.97
     energySources:
       - name: "stale whole-grain sourdough bread"
         pct: 54
@@ -186,53 +186,51 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 86
-    vitK: 80
+    manganese: 85
+    vitK: 79
     selenium: 52
-    niacin: 41
-    copper: 33
-    thiamin: 32
+    niacin: 40
+    copper: 31
+    thiamin: 28
     vitE: 25
-    riboflavin: 24
-    pantothenicAcid: 21
     phosphorus: 21
-    vitB6: 19
-    iron: 19
+    riboflavin: 20
     magnesium: 19
     zinc: 19
+    pantothenicAcid: 18
+    iron: 18
+    vitB6: 17
     folate: 15
     choline: 15
-    vitC: 14
-    calcium: 13
-    vitA: 11
+    vitC: 13
+    calcium: 12
   processing:
-    minimallyProcessedPct: 38
-    ultraProcessedPct: 8.4
+    minimallyProcessedPct: 38.3
+    ultraProcessedPct: 4.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.866
-    estimatedShare: 0.229
+    load: 9.061
+    estimatedShare: 0.165
     ratios:
-      oligos: 9.866
+      oligos: 9.061
       fructose: 0.187
       polyols: 0.011
       lactose: 0.075
     perServing:
-      fructan_g: 1.783
-      gos_g: 0.323
+      fructan_g: 1.628
+      gos_g: 0.317
       excessFructose_g: 0.028
       lactose_g: 0.075
       sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 2.212
+      total_g: 2.051
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

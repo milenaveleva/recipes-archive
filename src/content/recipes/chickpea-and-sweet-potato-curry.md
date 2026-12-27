@@ -150,9 +150,9 @@ ingredients:
     quantity: 180
     unit: ml
     item: vegetable broth
-    grams: 168.1
+    grams: 180
     milliliters: 180
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -186,15 +186,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 331
-    energyKj: 1387
+    energyKj: 1385
     protein_g: 13.3
     fat_g: 14.2
-    satFat_g: 2.5
-    carbs_g: 41.9
+    satFat_g: 2.6
+    carbs_g: 41.7
     fiber_g: 8.4
-    sugar_g: 12.4
-    sodium_mg: 271
-    availableCarb_g: 33.3
+    sugar_g: 12.3
+    sodium_mg: 326
+    availableCarb_g: 33
   glycemic:
     gi: 34
     gl: 10
@@ -216,13 +216,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.8
-    nr: 63.2
-    lim: 7.4
+    nrf: 54.8
+    nr: 63
+    lim: 8.2
     penalties:
-      satFat: 3.8
+      satFat: 3.9
       freeSugar: 0.1
-      sodium: 3.6
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -239,46 +239,44 @@ nutrition:
     vitC: 49
     niacin: 39
     folate: 31
-    vitB6: 30
+    vitB6: 29
     vitE: 26
     pantothenicAcid: 21
     thiamin: 20
     iron: 20
     magnesium: 19
     vitA: 17
-    potassium: 16
     zinc: 16
     riboflavin: 15
     phosphorus: 15
+    potassium: 15
     vitK: 12
     choline: 11
   processing:
-    minimallyProcessedPct: 91.2
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 91.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.053
-    estimatedShare: 0.098
+    load: 7.937
+    estimatedShare: 0.086
     ratios:
-      oligos: 8.053
+      oligos: 7.937
       fructose: 2.191
       polyols: 0.056
       lactose: 0
     perServing:
-      fructan_g: 1.508
-      gos_g: 0.326
+      fructan_g: 1.486
+      gos_g: 0.325
       excessFructose_g: 0.329
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0
-      total_g: 2.174
+      total_g: 2.151
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

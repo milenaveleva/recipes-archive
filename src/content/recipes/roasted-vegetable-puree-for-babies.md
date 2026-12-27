@@ -76,33 +76,33 @@ ingredients:
     quantity: 100
     unit: ml
     item: soup broth
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1316
+    energyKcal: 314
+    energyKj: 1312
     protein_g: 4.4
-    fat_g: 14.1
-    satFat_g: 2.2
-    carbs_g: 45.7
-    fiber_g: 6.3
-    sugar_g: 14.3
-    sodium_mg: 376
-    availableCarb_g: 39.4
+    fat_g: 14.2
+    satFat_g: 2.4
+    carbs_g: 45.3
+    fiber_g: 6.5
+    sugar_g: 13.9
+    sodium_mg: 530
+    availableCarb_g: 38.8
   glycemic:
-    gi: 73
+    gi: 75
     gl: 27
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -114,14 +114,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80
-    nr: 88.8
-    lim: 8.8
+    nrf: 77.2
+    nr: 88.4
+    lim: 11.3
     penalties:
-      satFat: 3.5
+      satFat: 3.8
       freeSugar: 0.1
-      sodium: 5.2
-    coverage: 1
+      sodium: 7.3
+    coverage: 0.99
     energySources:
       - name: "sweet potato"
         pct: 41
@@ -132,48 +132,46 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 118
-    vitC: 59
-    vitK: 44
-    copper: 37
-    pantothenicAcid: 29
-    vitB6: 29
+    vitA: 117
+    vitC: 58
+    vitK: 43
+    copper: 36
     manganese: 29
+    pantothenicAcid: 28
+    vitB6: 28
     vitE: 26
-    potassium: 21
-    thiamin: 18
+    potassium: 20
+    thiamin: 16
     niacin: 16
-    riboflavin: 13
+    riboflavin: 12
     folate: 11
     magnesium: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 98.4
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 98.8
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "soup broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.319
-    estimatedShare: 0.089
+    load: 7.997
+    estimatedShare: 0.052
     ratios:
-      oligos: 8.319
+      oligos: 7.997
       fructose: 1.772
       polyols: 3.111
       lactose: 0
     perServing:
-      fructan_g: 1.611
-      gos_g: 0.053
+      fructan_g: 1.549
+      gos_g: 0.051
       excessFructose_g: 0.266
       lactose_g: 0
       sorbitol_g: 0.064
       mannitol_g: 0.622
-      total_g: 2.616
+      total_g: 2.552
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

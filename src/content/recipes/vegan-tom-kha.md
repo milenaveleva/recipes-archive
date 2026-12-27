@@ -29,9 +29,9 @@ ingredients:
     quantity: 600
     unit: ml
     item: vegetable broth
-    grams: 560.5
+    grams: 600
     milliliters: 600
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -194,23 +194,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 870
+    energyKcal: 207
+    energyKj: 865
     protein_g: 11.7
-    fat_g: 9.7
-    satFat_g: 5.9
-    carbs_g: 20.9
-    fiber_g: 4.3
-    sugar_g: 9.6
-    sodium_mg: 1102
-    availableCarb_g: 15.8
+    fat_g: 9.8
+    satFat_g: 6.1
+    carbs_g: 20.4
+    fiber_g: 4.5
+    sugar_g: 9.3
+    sodium_mg: 1256
+    availableCarb_g: 15.2
   glycemic:
-    gi: 36
+    gi: 37
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 44
   nutriScore:
     grade: B
     points: 2
@@ -225,19 +225,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73.7
-    nr: 112.8
-    lim: 39
+    nrf: 69.4
+    nr: 112.3
+    lim: 42.9
     penalties:
-      satFat: 14.3
+      satFat: 14.8
       freeSugar: 1.7
-      sodium: 23.1
-    coverage: 1
+      sodium: 26.4
+    coverage: 0.98
     energySources:
       - name: "marinated tofu"
         pct: 32
       - name: "reduced-fat coconut milk"
-        pct: 27
+        pct: 28
       - name: "parsley roots"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -245,52 +245,51 @@ nutrition:
   micronutrients:
     vitC: 100
     manganese: 42
-    copper: 39
+    copper: 38
     vitK: 24
-    niacin: 24
-    iron: 20
+    niacin: 23
     magnesium: 20
-    vitB6: 19
+    iron: 19
+    vitB6: 18
     selenium: 18
     calcium: 17
-    potassium: 17
     phosphorus: 16
-    riboflavin: 15
-    pantothenicAcid: 15
+    potassium: 16
     folate: 15
-    thiamin: 13
-    zinc: 13
-    vitA: 11
+    riboflavin: 14
+    pantothenicAcid: 13
+    zinc: 12
     vitE: 11
+    thiamin: 11
+    vitA: 10
   processing:
-    minimallyProcessedPct: 35.7
-    ultraProcessedPct: 32.2
+    minimallyProcessedPct: 35.9
+    ultraProcessedPct: 30
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "reduced-fat coconut milk"
-      - "vegetable broth"
       - "vegan fish sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.279
-    estimatedShare: 0.158
+    load: 8.957
+    estimatedShare: 0.129
     ratios:
-      oligos: 9.279
+      oligos: 8.957
       fructose: 1.98
       polyols: 0.405
       lactose: 0.035
     perServing:
-      fructan_g: 1.68
-      gos_g: 0.236
+      fructan_g: 1.618
+      gos_g: 0.233
       excessFructose_g: 0.297
       lactose_g: 0.035
       sorbitol_g: 0.081
       mannitol_g: 0.021
-      total_g: 2.349
+      total_g: 2.285
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

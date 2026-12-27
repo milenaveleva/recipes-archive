@@ -54,9 +54,9 @@ ingredients:
     quantity: 200
     unit: ml
     item: vegetable stock
-    grams: 186.8
+    grams: 200
     milliliters: 200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp sunflower oil
@@ -106,22 +106,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 398
-    energyKj: 1666
+    energyKj: 1664
     protein_g: 6
-    fat_g: 21
-    satFat_g: 2.2
-    carbs_g: 49.4
-    fiber_g: 6.2
-    sugar_g: 8.9
-    sodium_mg: 157
-    availableCarb_g: 43.1
+    fat_g: 21.1
+    satFat_g: 2.3
+    carbs_g: 49.1
+    fiber_g: 6.3
+    sugar_g: 8.7
+    sodium_mg: 234
+    availableCarb_g: 42.8
   glycemic:
     gi: 69
     gl: 29
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: B
     points: 1
@@ -136,14 +136,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.4
-    nr: 51.5
-    lim: 7.1
+    nrf: 43.2
+    nr: 51.3
+    lim: 8.1
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 2.6
-      sodium: 1.7
-    coverage: 0.99
+      sodium: 2.6
+    coverage: 0.98
     energySources:
       - name: "sunflower oil"
         pct: 47
@@ -157,42 +157,40 @@ nutrition:
     vitE: 57
     vitC: 49
     vitB6: 46
-    copper: 33
+    copper: 32
     potassium: 24
-    niacin: 23
-    manganese: 22
+    niacin: 22
+    manganese: 21
     magnesium: 16
-    thiamin: 15
+    thiamin: 14
     iron: 13
-    pantothenicAcid: 12
     phosphorus: 12
+    pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 99.4
-    ultraProcessedPct: 0.6
+    minimallyProcessedPct: 99.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.945
-    estimatedShare: 0.037
+    load: 9.784
+    estimatedShare: 0.021
     ratios:
-      oligos: 9.945
+      oligos: 9.784
       fructose: 2.862
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.927
-      gos_g: 0.062
+      fructan_g: 1.897
+      gos_g: 0.06
       excessFructose_g: 0.429
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.418
+      total_g: 2.386
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

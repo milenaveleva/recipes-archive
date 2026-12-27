@@ -32,9 +32,9 @@ ingredients:
     quantity: 750
     unit: ml
     item: vegetable broth
-    grams: 700.6
+    grams: 750
     milliliters: 750
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -115,23 +115,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 616
-    energyKj: 2578
+    energyKcal: 614
+    energyKj: 2570
     protein_g: 13.8
-    fat_g: 33
-    satFat_g: 7.9
-    carbs_g: 70.3
-    fiber_g: 6.5
-    sugar_g: 14.2
-    sodium_mg: 745
-    availableCarb_g: 61.2
+    fat_g: 33.3
+    satFat_g: 8.3
+    carbs_g: 69.4
+    fiber_g: 6.9
+    sugar_g: 13.6
+    sodium_mg: 1034
+    availableCarb_g: 59.9
   glycemic:
-    gi: 60
+    gi: 61
     gl: 36
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 97
   nutriScore:
     grade: C
     points: 4
@@ -145,48 +145,45 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.7
-    nr: 23
-    lim: 12.3
+    nrf: 7.8
+    nr: 22.4
+    lim: 14.6
     penalties:
-      satFat: 6.4
+      satFat: 6.7
       freeSugar: 0.6
-      sodium: 5.3
-    coverage: 1
+      sodium: 7.3
+    coverage: 0.99
     energySources:
       - name: "cornmeal or polenta"
         pct: 36
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 20
       - name: "walnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 44
-    vitK: 34
-    manganese: 34
-    niacin: 27
-    vitB6: 24
+    copper: 42
+    vitK: 33
+    manganese: 33
+    niacin: 26
+    vitB6: 23
     vitE: 18
     phosphorus: 18
-    riboflavin: 17
-    vitA: 16
-    thiamin: 16
     folate: 16
     magnesium: 16
     zinc: 16
-    pantothenicAcid: 15
+    riboflavin: 15
     calcium: 14
     selenium: 14
-    iron: 10
+    vitA: 13
+    thiamin: 13
+    pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 82.9
-    ultraProcessedPct: 1.5
+    minimallyProcessedPct: 83.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -195,18 +192,18 @@ nutrition:
     load: 32.283
     estimatedShare: 0
     ratios:
-      oligos: 1.755
+      oligos: 1.152
       fructose: 22.773
       polyols: 9.51
       lactose: 0
     perServing:
-      fructan_g: 0.318
-      gos_g: 0.058
+      fructan_g: 0.202
+      gos_g: 0.054
       excessFructose_g: 3.416
       lactose_g: 0
       sorbitol_g: 1.902
       mannitol_g: 0
-      total_g: 5.695
+      total_g: 5.574
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

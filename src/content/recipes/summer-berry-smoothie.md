@@ -79,7 +79,7 @@ nutrition:
     carbs_g: 11.4
     fiber_g: 0.9
     sugar_g: 7.2
-    sodium_mg: 59
+    sodium_mg: 33
     availableCarb_g: 10.5
   glycemic:
     gi: 41
@@ -101,13 +101,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.5
+    nrf: 34.6
     nr: 46
-    lim: 12.5
+    lim: 11.4
     penalties:
       satFat: 8.1
       freeSugar: 2
-      sodium: 2.5
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "lactose-free plain yoghurt"
@@ -126,7 +126,7 @@ nutrition:
     vitB12: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 71.4
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

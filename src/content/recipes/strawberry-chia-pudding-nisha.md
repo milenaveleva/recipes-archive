@@ -104,7 +104,7 @@ nutrition:
     carbs_g: 38.5
     fiber_g: 11.7
     sugar_g: 25.3
-    sodium_mg: 85
+    sodium_mg: 43
     availableCarb_g: 26.8
   glycemic:
     gi: 43
@@ -126,13 +126,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.2
+    nrf: 68.7
     nr: 74.5
-    lim: 6.4
+    lim: 5.9
     penalties:
       satFat: 5.4
       freeSugar: 0
-      sodium: 1
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "plain Greek yogurt"
@@ -162,7 +162,7 @@ nutrition:
     folate: 16
     thiamin: 15
   processing:
-    minimallyProcessedPct: 87
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

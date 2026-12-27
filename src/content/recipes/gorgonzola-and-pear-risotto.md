@@ -68,7 +68,7 @@ ingredients:
     item: vegetable broth
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -88,9 +88,9 @@ ingredients:
     quantity: 900
     unit: ml
     item: vegetable broth
-    grams: 840.7
+    grams: 900
     milliliters: 900
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -125,26 +125,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 756
-    energyKj: 3161
-    protein_g: 19.7
-    fat_g: 40.4
-    satFat_g: 11.5
-    carbs_g: 82.1
-    fiber_g: 5.7
-    sugar_g: 10.9
-    sodium_mg: 1137
-    availableCarb_g: 73.9
+    energyKcal: 753
+    energyKj: 3150
+    protein_g: 19.6
+    fat_g: 40.8
+    satFat_g: 11.9
+    carbs_g: 80.9
+    fiber_g: 6.3
+    sugar_g: 10.2
+    sodium_mg: 1517
+    availableCarb_g: 72.2
   glycemic:
-    gi: 63
+    gi: 64
     gl: 46
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -155,17 +155,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.2
-    nr: 25.5
-    lim: 14.3
+    nrf: 8
+    nr: 24.9
+    lim: 16.9
     penalties:
-      satFat: 7.6
+      satFat: 7.9
       freeSugar: 0.2
-      sodium: 6.5
-    coverage: 1
+      sodium: 8.8
+    coverage: 0.99
     energySources:
       - name: "short-grain brown rice"
-        pct: 38
+        pct: 39
       - name: "extra virgin olive oil"
         pct: 20
       - name: "gorgonzola"
@@ -173,30 +173,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    phosphorus: 39
+    phosphorus: 38
     magnesium: 37
-    copper: 34
-    niacin: 31
+    copper: 31
+    niacin: 29
     vitE: 24
-    calcium: 24
-    manganese: 24
-    riboflavin: 19
-    vitA: 18
+    calcium: 23
+    manganese: 23
     vitB12: 17
-    zinc: 16
-    vitK: 13
-    pantothenicAcid: 13
-    vitB6: 13
-    iron: 13
-    thiamin: 11
+    vitA: 15
+    riboflavin: 15
+    zinc: 15
+    vitK: 12
+    vitB6: 12
+    iron: 12
+    pantothenicAcid: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 77
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 77.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -205,18 +202,18 @@ nutrition:
     load: 29.651
     estimatedShare: 0
     ratios:
-      oligos: 9.358
+      oligos: 8.54
       fructose: 20.701
       polyols: 8.95
       lactose: 0.09
     perServing:
-      fructan_g: 1.794
-      gos_g: 0.116
+      fructan_g: 1.636
+      gos_g: 0.11
       excessFructose_g: 3.105
       lactose_g: 0.09
       sorbitol_g: 1.79
       mannitol_g: 0
-      total_g: 6.895
+      total_g: 6.731
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

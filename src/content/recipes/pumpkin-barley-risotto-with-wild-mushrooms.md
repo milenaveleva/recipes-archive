@@ -69,9 +69,9 @@ ingredients:
     quantity: 800
     unit: ml
     item: vegetable stock
-    grams: 747.3
+    grams: 800
     milliliters: 800
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -128,26 +128,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 546
-    energyKj: 2283
+    energyKcal: 543
+    energyKj: 2274
     protein_g: 17.4
-    fat_g: 21.7
-    satFat_g: 4.8
-    carbs_g: 76.8
-    fiber_g: 13.4
-    sugar_g: 6.9
-    sodium_mg: 705
-    availableCarb_g: 63.4
+    fat_g: 22
+    satFat_g: 5.1
+    carbs_g: 75.8
+    fiber_g: 13.8
+    sugar_g: 6.3
+    sodium_mg: 1013
+    availableCarb_g: 62.1
   glycemic:
     gi: 33
     gl: 19
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -159,14 +159,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.3
-    nr: 46.5
-    lim: 10.2
+    nrf: 32.9
+    nr: 45.9
+    lim: 13
     penalties:
-      satFat: 4.4
-      freeSugar: 0.1
-      sodium: 5.6
-    coverage: 1
+      satFat: 4.7
+      freeSugar: 0.2
+      sodium: 8.1
+    coverage: 0.99
     energySources:
       - name: "pearl barley"
         pct: 49
@@ -177,51 +177,49 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 78
-    niacin: 77
+    niacin: 76
+    copper: 76
     vitD: 71
-    manganese: 64
-    vitA: 50
+    manganese: 63
+    vitA: 48
     selenium: 34
     phosphorus: 32
     magnesium: 30
-    riboflavin: 26
     vitE: 25
-    zinc: 25
-    thiamin: 24
-    iron: 20
-    vitB6: 19
+    zinc: 24
+    riboflavin: 23
+    thiamin: 21
+    iron: 19
+    vitB6: 18
     potassium: 18
-    pantothenicAcid: 16
     calcium: 15
-    vitC: 12
+    pantothenicAcid: 14
+    vitC: 11
   processing:
-    minimallyProcessedPct: 89.5
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 89.8
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.863
-    estimatedShare: 0.144
+    load: 14.219
+    estimatedShare: 0.112
     ratios:
-      oligos: 14.863
+      oligos: 14.219
       fructose: 1.363
       polyols: 4.451
       lactose: 0.179
     perServing:
-      fructan_g: 3.436
-      gos_g: 0.21
+      fructan_g: 3.312
+      gos_g: 0.205
       excessFructose_g: 0.205
       lactose_g: 0.179
       sorbitol_g: 0.018
       mannitol_g: 0.89
-      total_g: 4.937
+      total_g: 4.809
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

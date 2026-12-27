@@ -71,9 +71,9 @@ ingredients:
     quantity: 150
     unit: ml
     item: vegetable broth
-    grams: 140.1
+    grams: 150
     milliliters: 150
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1½ tbsp lemon juice
@@ -138,17 +138,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 467
-    energyKj: 1955
+    energyKj: 1953
     protein_g: 42.5
-    fat_g: 24.7
+    fat_g: 24.8
     satFat_g: 4.1
-    carbs_g: 21.5
+    carbs_g: 21.4
     fiber_g: 5.2
-    sugar_g: 11.1
-    sodium_mg: 406
-    availableCarb_g: 15.8
+    sugar_g: 11
+    sodium_mg: 464
+    availableCarb_g: 15.5
   glycemic:
-    gi: 33
+    gi: 34
     gl: 4
     giBand: low
     glBand: low
@@ -168,13 +168,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.4
-    nr: 84.6
-    lim: 8.2
+    nrf: 75.7
+    nr: 84.5
+    lim: 8.8
     penalties:
       satFat: 4.4
       freeSugar: 0.1
-      sodium: 3.8
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "whole gilthead sea bream"
@@ -200,39 +200,37 @@ nutrition:
     vitD: 25
     riboflavin: 24
     manganese: 24
-    pantothenicAcid: 22
+    pantothenicAcid: 21
     iron: 17
     selenium: 16
-    vitA: 15
     folate: 15
+    vitA: 14
     zinc: 14
   processing:
-    minimallyProcessedPct: 92.2
-    ultraProcessedPct: 0.4
+    minimallyProcessedPct: 92.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.347
-    estimatedShare: 0.022
+    load: 12.227
+    estimatedShare: 0.013
     ratios:
-      oligos: 12.347
+      oligos: 12.227
       fructose: 3.178
       polyols: 0.198
       lactose: 0
     perServing:
-      fructan_g: 2.349
-      gos_g: 0.12
+      fructan_g: 2.326
+      gos_g: 0.119
       excessFructose_g: 0.477
       lactose_g: 0
       sorbitol_g: 0.04
       mannitol_g: 0
-      total_g: 2.986
+      total_g: 2.962
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

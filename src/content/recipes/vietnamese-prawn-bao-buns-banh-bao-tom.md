@@ -209,29 +209,29 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 469
-    energyKj: 1964
+    energyKcal: 468
+    energyKj: 1956
     protein_g: 33.1
     fat_g: 11.3
     satFat_g: 1.6
     carbs_g: 63.5
-    fiber_g: 9.2
-    sugar_g: 7.9
+    fiber_g: 10.2
+    sugar_g: 8.2
     sodium_mg: 781
-    availableCarb_g: 54.3
+    availableCarb_g: 53.4
   glycemic:
-    gi: 70
+    gi: 71
     gl: 37
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 95
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -240,13 +240,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.8
-    nr: 52.8
-    lim: 11
+    nrf: 42.7
+    nr: 53.7
+    lim: 11.1
     penalties:
       satFat: 1.7
       freeSugar: 2.1
-      sodium: 7.2
+      sodium: 7.3
     coverage: 0.99
     energySources:
       - name: "whole-wheat flour"

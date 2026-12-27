@@ -57,9 +57,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 40
-    energyKj: 168
+    energyKj: 169
     protein_g: 0.8
-    fat_g: 1.5
+    fat_g: 1.6
     satFat_g: 1.2
     carbs_g: 6.2
     fiber_g: 0.9
@@ -86,11 +86,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18
-    nr: 34.7
-    lim: 16.7
+    nrf: 17.9
+    nr: 34.5
+    lim: 16.6
     penalties:
-      satFat: 14.9
+      satFat: 14.8
       freeSugar: 1.6
       sodium: 0.1
     coverage: 1
@@ -98,7 +98,7 @@ nutrition:
       - name: "desiccated coconut"
         pct: 33
       - name: "plain unsweetened chestnut purée"
-        pct: 30
+        pct: 31
       - name: "rolled oats"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)

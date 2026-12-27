@@ -43,7 +43,7 @@ import type { FoodRecord } from './match';
 import type { Issue, ValidatableIngredient, ValidatableRecipe } from './validate';
 import { normalizeCourse } from './course';
 import { parseIngredientLine, estimateMetric } from './parse';
-import { canonicalUnit, classifyUnit, isSpoonUnit } from './units';
+import { canonicalUnit, classifyUnit, isSpoonUnit, volumeToMilliliters } from './units';
 import { BLACK_PEPPER_ID, isSaltLine, pepperOfSaltLine, saltFreeMethod, saltLinesToKeep } from './saltFree';
 
 export interface HouseIssue extends Issue {
@@ -678,7 +678,8 @@ export interface NormalizableLine {
   eatenFraction?: number | null;
   group?: string;
   /** The pulse was bought canned; set when the canned line becomes its dry equivalent. */
-  canned?: boolean;
+  canned?: boolean;  /** The recipe's own yield (a stock scored as what it makes); kept by every fix. */
+  yieldLine?: boolean;
 }
 
 export interface NormalizableRecipe {
@@ -708,7 +709,11 @@ export const HOUSE_FOODS = {
   plantCream: 82011214,
   plantSourCream: 82019693,
   greekYogurt: 171304,
-  vegetableBroth: 171583,
+  /** The house vegetable broth: the owner's stock cube (stockCube) made up at one per 500 ml. */
+  vegetableBroth: 9000188,
+  stockCube: 9000187,
+  /** A low-FODMAP (onion- and garlic-free) vegetable broth: the generic ready-to-serve record. */
+  lowFodmapVegetableBroth: 171583,
   honey: 169640,
   water: 174158,
   blackTea: 173227,
@@ -768,6 +773,9 @@ export const UNFORTIFIED_PLANT_MILK: Readonly<Record<number, number>> = {
   89030207: HOUSE_FOODS.soyMilk, // Soya drink, calcium
   89031246: HOUSE_FOODS.soyMilk, // Soya drink, vitamins
 };
+
+/** A stock, broth or bouillon line that names the low-FODMAP (onion- and garlic-free) kind. */
+export const LOW_FODMAP_STOCK = /\blow[- ]?fodmap\b|\bfodmap[- ]friendly\b|\b(onion|garlic)[- ](and[- ](onion|garlic)[- ])?free\b/i;
 
 /** A line that names an extra virgin olive oil. */
 const EXTRA_VIRGIN = /\bextra[\s-]*virgin\b|\bEVOO\b/i;
@@ -839,7 +847,11 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   170489: [{ to: 81006048, when: /\bkabocha\b/i }, { to: 168448, when: /\bpumpkin\b/i }], // Squash, winter, all varieties → kabocha, pumpkin
   172469: [{ to: 172470, unless: /\bchunk|\bcrunch/i }], // chunky → smooth peanut butter
   173474: [{ to: 173475, unless: /\bpeppermint\b/i }], // peppermint → spearmint, the plain mint
-  9000130: [{ to: 171583, unless: /\b(low|reduced)[- ](sodium|salt)\b|\bno[- ]salt\b|\bunsalted\b/i }], // → the house vegetable broth
+  // Vegetable broth and stock → the house broth made from the owner's stock cube, and stock
+  // cubes, powder and bouillon → the cube itself; a line naming the low-FODMAP kind keeps it.
+  171583: [{ to: HOUSE_FOODS.vegetableBroth, unless: LOW_FODMAP_STOCK }],
+  9000130: [{ to: HOUSE_FOODS.vegetableBroth, unless: LOW_FODMAP_STOCK }],
+  82011041: [{ to: HOUSE_FOODS.stockCube, unless: LOW_FODMAP_STOCK }],
   // A near-namesake the matcher picks for a plain line.
   87006298: [{ to: 169205, unless: /\bmarinated\b|\bjar(red)?\b/i }], // Artichoke, marinated → Artichokes, raw
   9000123: [{ to: 173756, unless: /\brice\b|\bpasta\b|\borzo\b/i }], // Chickpea rice → Chickpeas
@@ -891,7 +903,7 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   172197: [{ to: 95710049, when: /\bfresh\b/i }, { to: 87000098, unless: /\b(hard|aged|mature)\b/i }], // hard goat cheese → fresh / soft
   94741502: [{ to: HOUSE_FOODS.redWineVinegar, unless: /\bherb/i }], // herb vinegar → the house wine vinegar
   89000929: [{ to: HOUSE_FOODS.redWineVinegar }], // Vinegar, wine vinegar → the house wine vinegar
-  84008933: [{ to: 82011041, when: /\bvegetable\b/i }], // Stock, dry powder or cube → dehydrated vegetable broth
+  84008933: [{ to: HOUSE_FOODS.stockCube, when: /\bvegetable\b/i, unless: LOW_FODMAP_STOCK }, { to: 82011041, when: /\bvegetable\b/i }], // Stock, dry powder or cube → the house cube
   168546: [{ to: 82020275, when: /\broasted\b/i }], // canned red peppers → the roasted red pepper record
   170583: [{ to: 170582, when: /\bhazelnut butter\b/i }], // dry-roasted hazelnuts → the hazelnut-butter record
   2779261: [{ to: 81001157, when: /\bbrown rice flour\b/i }, { to: 84003990, when: /\bgluten[- ]free\b.*\bflour\b/i }],
@@ -914,8 +926,8 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   81006046: [{ to: 81006048, when: /\bkabocha\b/i }], // Japanese pumpkin (nihon kabocha) → kabocha (seiyo kabocha)
   89029499: [{ to: 168446, when: /\bpotato flour\b/i }], // gluten-free flour mixture → potato flour
   169884: [{ to: 81001115, when: /\brice\b/i }], // soy vermicelli → rice vermicelli
-  81017027: [{ to: 82011041, when: /\bvegetable\b/i }], // Bouillon cube → dehydrated vegetable broth
-  92010100: [{ to: 82011041, when: /\bvegetable\b/i }], // Bouillon powder → dehydrated vegetable broth
+  81017027: [{ to: HOUSE_FOODS.stockCube, when: /\bvegetable\b/i, unless: LOW_FODMAP_STOCK }, { to: 82011041, when: /\bvegetable\b/i }], // Bouillon cube → the house cube
+  92010100: [{ to: HOUSE_FOODS.stockCube, when: /\bvegetable\b/i, unless: LOW_FODMAP_STOCK }, { to: 82011041, when: /\bvegetable\b/i }], // Bouillon powder → the house cube
   95497299: [{ to: 82013131, when: /\bkalamata\b/i }], // Olives → black Greek olives in oil (kalamata)
   82001028: [{ to: 9000003, when: /\bfeta\b/i }], // cashew cheese → plant-based feta
   // A form of the food the line does not name: fresh peanuts, dried yam, cornstarch.
@@ -984,7 +996,7 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   82011083: 94402918, // Salt, grey sea → Salt, table
   82015044: 170184, // Pistachios, roasted → Nuts, pistachio nuts, raw
   82015054: 170162, // Cashews, roasted, unsalted → Nuts, cashew nuts, raw
-  82025948: 171583, // Broth, vegetable, from dehydrated, reconstitu → Soup, vegetable broth, ready to serve
+  82025948: HOUSE_FOODS.vegetableBroth, // Broth, vegetable, from dehydrated, reconstituted → the house broth from the cube
   88291462: 169279, // Sauerkraut, drained → Sauerkraut, canned, solids and liquids
   81006116: 169291, // Courgette, raw → Squash, summer, zucchini, includes skin, raw
   83140371: 168153, // Kiwi fruit, flesh only, raw → Kiwifruit (kiwi), green, peeled, raw
@@ -1453,6 +1465,11 @@ export function normalizeIngredient(
         set({ raw, grams: o.grams }, 'olive oil in spoons');
         p = parseIngredientLine(cur.raw);
       }
+    } else if (!(cur.grams != null && cur.grams > 0)) {
+      // A spoon line the matched record cannot weigh (no density) weighs at the house spoon.
+      const ml = estimateMetric(p).milliliters;
+      const tbsp = volumeToMilliliters(1, 'tbsp');
+      if (ml != null && ml > 0 && tbsp) set({ grams: round1((ml / tbsp) * OLIVE_OIL_G_PER_TBSP) }, 'olive oil spoon weight');
     }
   }
 
@@ -1618,7 +1635,7 @@ function swapForbidden(
     const kind = fold(`${p.item} ${p.note ?? ''}`);
     const wine = /\b(wines?|sherry|vermouth|marsala|madeira|port|prosecco|champagne|cava|shaoxing)\b/.test(kind);
     const red = /\bred\b|\bport\b|\bmarsala\b/.test(kind);
-    const base = sameAmount(c.lowFodmap ? 'low-FODMAP vegetable broth' : 'vegetable broth', HOUSE_FOODS.vegetableBroth, 1.0);
+    const base = c.lowFodmap ? sameAmount('low-FODMAP vegetable broth', HOUSE_FOODS.lowFodmapVegetableBroth, 1.0) : sameAmount('vegetable broth', HOUSE_FOODS.vegetableBroth, 1.0);
     if (!wine || ml == null) return base;
     const tbsp = Math.max(0.5, Math.round((ml / 100) * 2) / 2);
     const extra: NormalizableLine = red

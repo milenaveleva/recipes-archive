@@ -67,9 +67,9 @@ ingredients:
     quantity: 200
     unit: ml
     item: vegetable broth
-    grams: 186.8
+    grams: 200
     milliliters: 200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 10 g honey
@@ -115,22 +115,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 401
-    energyKj: 1678
+    energyKj: 1676
     protein_g: 16.4
-    fat_g: 9.4
+    fat_g: 9.5
     satFat_g: 2.5
-    carbs_g: 67.6
-    fiber_g: 9.9
-    sugar_g: 9.3
-    sodium_mg: 365
-    availableCarb_g: 57.7
+    carbs_g: 67.4
+    fiber_g: 10
+    sugar_g: 9.2
+    sodium_mg: 417
+    availableCarb_g: 57.5
   glycemic:
     gi: 48
     gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 99
   nutriScore:
     grade: B
     points: 1
@@ -145,13 +145,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.6
-    nr: 45.4
-    lim: 7.8
+    nrf: 36.8
+    nr: 45.2
+    lim: 8.4
     penalties:
-      satFat: 3.1
+      satFat: 3.2
       freeSugar: 0.7
-      sodium: 4
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -175,39 +175,37 @@ nutrition:
     vitC: 20
     pantothenicAcid: 19
     iron: 19
-    riboflavin: 17
     vitE: 16
+    riboflavin: 16
     folate: 15
     calcium: 12
-    potassium: 12
     vitK: 11
+    potassium: 11
   processing:
-    minimallyProcessedPct: 85.3
-    ultraProcessedPct: 0.4
+    minimallyProcessedPct: 85.4
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.859
-    estimatedShare: 0.154
+    load: 5.752
+    estimatedShare: 0.139
     ratios:
-      oligos: 5.859
+      oligos: 5.752
       fructose: 3.123
       polyols: 0
       lactose: 0.075
     perServing:
-      fructan_g: 1.177
+      fructan_g: 1.157
       gos_g: 0.05
       excessFructose_g: 0.469
       lactose_g: 0.075
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.771
+      total_g: 1.75
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

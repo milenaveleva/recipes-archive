@@ -60,7 +60,7 @@ ingredients:
     item: vegetable broth
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp lemon juice
@@ -78,9 +78,9 @@ ingredients:
     quantity: 200
     unit: ml
     item: vegetable stock
-    grams: 186.8
+    grams: 200
     milliliters: 200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 150 g frozen peas
@@ -114,26 +114,26 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 849
+    energyKcal: 202
+    energyKj: 846
     protein_g: 19.3
-    fat_g: 10.9
-    satFat_g: 1.6
-    carbs_g: 8.2
-    fiber_g: 2.5
-    sugar_g: 2.5
-    sodium_mg: 290
-    availableCarb_g: 5.8
+    fat_g: 11
+    satFat_g: 1.7
+    carbs_g: 7.9
+    fiber_g: 2.6
+    sugar_g: 2.2
+    sodium_mg: 401
+    availableCarb_g: 5.2
   glycemic:
-    gi: 40
+    gi: 46
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 97
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -143,63 +143,59 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 50.8
-    nr: 61.1
-    lim: 10.3
+    nrf: 47.5
+    nr: 60.6
+    lim: 13.1
     penalties:
-      satFat: 3.9
+      satFat: 4.2
       freeSugar: 0.2
-      sodium: 6.2
-    coverage: 1
+      sodium: 8.6
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 44
+        pct: 45
       - name: "cod fillet"
-        pct: 35
+        pct: 36
       - name: "frozen peas"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 74
+    vitK: 73
     niacin: 26
     vitC: 21
     vitE: 17
     manganese: 12
     magnesium: 11
     potassium: 11
-    copper: 11
-    thiamin: 10
+    copper: 10
   processing:
-    minimallyProcessedPct: 98.1
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 98.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.767
-    estimatedShare: 0.14
+    load: 4.513
+    estimatedShare: 0.092
     ratios:
-      oligos: 4.767
+      oligos: 4.513
       fructose: 0.743
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.919
-      gos_g: 0.043
+      fructan_g: 0.87
+      gos_g: 0.041
       excessFructose_g: 0.111
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.074
+      total_g: 1.023
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

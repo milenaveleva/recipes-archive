@@ -152,9 +152,9 @@ ingredients:
     quantity: 1.4
     unit: l
     item: vegetable broth
-    grams: 1440
+    grams: 1400
     milliliters: 1400
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
@@ -216,23 +216,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1317
-    protein_g: 9.7
-    fat_g: 3.2
-    satFat_g: 2.1
-    carbs_g: 67.3
-    fiber_g: 10.9
-    sugar_g: 14.2
-    sodium_mg: 1571
-    availableCarb_g: 56.1
+    energyKcal: 307
+    energyKj: 1287
+    protein_g: 9.5
+    fat_g: 3.8
+    satFat_g: 2.9
+    carbs_g: 64.8
+    fiber_g: 11.8
+    sugar_g: 12.5
+    sodium_mg: 2159
+    availableCarb_g: 52.6
   glycemic:
-    gi: 54
+    gi: 57
     gl: 27
-    giBand: low
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 83
   nutriScore:
     grade: B
     points: 2
@@ -240,21 +240,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.026
   balance:
-    score: 7
+    score: 6
     band: moderate
-    nrf: 60.1
-    nr: 85.9
-    lim: 25.9
+    nrf: 48.3
+    nr: 84.3
+    lim: 36
     penalties:
-      satFat: 3.3
+      satFat: 4.7
       freeSugar: 0.8
-      sodium: 21.7
-    coverage: 1
+      sodium: 30.5
+    coverage: 0.94
     energySources:
       - name: "potatoes"
         pct: 36
@@ -265,50 +265,49 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 65
-    vitC: 63
-    copper: 51
-    vitB6: 50
-    manganese: 43
-    vitK: 36
-    niacin: 35
-    thiamin: 34
-    potassium: 29
+    vitC: 61
+    vitA: 59
+    vitB6: 47
+    copper: 45
+    manganese: 41
+    vitK: 33
+    niacin: 31
+    potassium: 27
+    thiamin: 26
     folate: 26
-    riboflavin: 23
-    pantothenicAcid: 23
-    magnesium: 21
-    iron: 19
-    phosphorus: 19
-    zinc: 16
+    magnesium: 19
+    phosphorus: 18
+    pantothenicAcid: 17
+    iron: 17
+    riboflavin: 16
+    zinc: 15
   processing:
-    minimallyProcessedPct: 82.1
-    ultraProcessedPct: 17.9
+    minimallyProcessedPct: 84.1
+    ultraProcessedPct: 10
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "coconut milk beverage"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.526
-    estimatedShare: 0.174
+    load: 25.675
+    estimatedShare: 0.114
     ratios:
-      oligos: 27.526
+      oligos: 25.675
       fructose: 1.415
       polyols: 4.951
       lactose: 0
     perServing:
-      fructan_g: 5.272
-      gos_g: 0.254
+      fructan_g: 4.916
+      gos_g: 0.24
       excessFructose_g: 0.212
       lactose_g: 0
       sorbitol_g: 0.071
       mannitol_g: 0.99
-      total_g: 6.8
+      total_g: 6.43
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

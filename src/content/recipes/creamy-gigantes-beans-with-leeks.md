@@ -58,9 +58,9 @@ ingredients:
     quantity: 240
     unit: ml
     item: vegetable broth
-    grams: 224.2
+    grams: 240
     milliliters: 240
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 168 g large white beans, dry
@@ -166,22 +166,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 314
-    energyKj: 1316
+    energyKj: 1313
     protein_g: 18.1
-    fat_g: 11.2
-    satFat_g: 1.2
-    carbs_g: 39.9
-    fiber_g: 9.4
-    sugar_g: 4
-    sodium_mg: 288
-    availableCarb_g: 30.5
+    fat_g: 11.3
+    satFat_g: 1.3
+    carbs_g: 39.7
+    fiber_g: 9.5
+    sugar_g: 3.8
+    sodium_mg: 376
+    availableCarb_g: 30.1
   glycemic:
-    gi: 37
+    gi: 38
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -2
@@ -196,14 +196,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.5
-    nr: 67.5
-    lim: 6
+    nrf: 59.9
+    nr: 67.3
+    lim: 7.4
     penalties:
-      satFat: 1.9
+      satFat: 2
       freeSugar: 0.1
-      sodium: 4
-    coverage: 1
+      sodium: 5.2
+    coverage: 0.99
     energySources:
       - name: "large white beans"
         pct: 39
@@ -214,49 +214,47 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 122
+    manganese: 121
     copper: 80
-    vitK: 69
+    vitK: 68
     magnesium: 53
     phosphorus: 40
-    thiamin: 34
     niacin: 34
     zinc: 34
+    thiamin: 33
     folate: 32
     iron: 29
     vitB6: 24
     potassium: 19
     vitC: 15
-    riboflavin: 15
+    riboflavin: 14
     selenium: 13
     calcium: 10
   processing:
-    minimallyProcessedPct: 94.4
-    ultraProcessedPct: 0.9
+    minimallyProcessedPct: 96.5
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.125
-    estimatedShare: 0.06
+    load: 19.932
+    estimatedShare: 0.051
     ratios:
-      oligos: 20.125
+      oligos: 19.932
       fructose: 1.496
       polyols: 0.061
       lactose: 0.014
     perServing:
-      fructan_g: 3.726
-      gos_g: 0.658
+      fructan_g: 3.689
+      gos_g: 0.657
       excessFructose_g: 0.224
       lactose_g: 0.014
       sorbitol_g: 0.012
       mannitol_g: 0.005
-      total_g: 4.64
+      total_g: 4.601
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -22,7 +22,7 @@ ingredients:
     item: vegetable stock
     grams: 900
     milliliters: 900
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -197,26 +197,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 459
-    energyKj: 1921
+    energyKcal: 456
+    energyKj: 1908
     protein_g: 17.2
-    fat_g: 13.4
-    satFat_g: 2.7
-    carbs_g: 75.4
-    fiber_g: 15.2
-    sugar_g: 16.6
-    sodium_mg: 1040
-    availableCarb_g: 59
+    fat_g: 13.7
+    satFat_g: 3
+    carbs_g: 74.2
+    fiber_g: 15.7
+    sugar_g: 15.9
+    sodium_mg: 1343
+    availableCarb_g: 57.4
   glycemic:
-    gi: 43
+    gi: 44
     gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 86
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -228,51 +228,48 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.9
-    nr: 94.9
-    lim: 13.1
+    nrf: 78
+    nr: 94.4
+    lim: 16.4
     penalties:
-      satFat: 2.9
+      satFat: 3.3
       freeSugar: 0.3
-      sodium: 9.8
-    coverage: 1
+      sodium: 12.8
+    coverage: 0.98
     energySources:
+      - name: "whole-wheat conchiglie"
+        pct: 20
       - name: "extra virgin olive oil"
         pct: 20
-      - name: "whole-wheat conchiglie"
-        pct: 19
       - name: "red kidney beans"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 121
-    manganese: 83
-    copper: 77
-    vitK: 69
-    niacin: 60
-    vitC: 53
-    vitB6: 46
-    thiamin: 44
+    vitA: 118
+    manganese: 82
+    copper: 75
+    vitK: 68
+    niacin: 58
+    vitC: 52
+    vitB6: 45
     selenium: 44
     vitE: 41
+    thiamin: 40
     magnesium: 39
     iron: 36
-    potassium: 36
-    pantothenicAcid: 34
+    potassium: 35
     folate: 34
     phosphorus: 32
-    riboflavin: 28
-    zinc: 24
-    calcium: 21
-    choline: 10
+    pantothenicAcid: 31
+    riboflavin: 24
+    zinc: 23
+    calcium: 20
   processing:
-    minimallyProcessedPct: 85.4
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 86
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
@@ -281,18 +278,18 @@ nutrition:
     load: 16.394
     estimatedShare: 0.683
     ratios:
-      oligos: 12.138
+      oligos: 11.297
       fructose: 2.927
       polyols: 16.394
       lactose: 0.045
     perServing:
-      fructan_g: 2.276
-      gos_g: 0.308
+      fructan_g: 2.115
+      gos_g: 0.302
       excessFructose_g: 0.439
       lactose_g: 0.045
       sorbitol_g: 0.191
       mannitol_g: 3.279
-      total_g: 6.538
+      total_g: 6.37
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

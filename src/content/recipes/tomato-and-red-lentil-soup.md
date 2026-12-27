@@ -22,9 +22,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: vegetable broth
-    grams: 27.6
+    grams: 29.6
     milliliters: 29.5736
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
   - raw: 1 large yellow onion, chopped
@@ -137,9 +137,9 @@ ingredients:
     quantity: 1200
     unit: ml
     item: vegetable broth
-    grams: 1120.9
+    grams: 1200
     milliliters: 1200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -256,48 +256,48 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2187
+    energyKcal: 519
+    energyKj: 2173
     protein_g: 38.4
-    fat_g: 20.5
-    satFat_g: 2.8
-    carbs_g: 52
-    fiber_g: 11.9
-    sugar_g: 9.9
-    sodium_mg: 1189
-    availableCarb_g: 40.1
+    fat_g: 21
+    satFat_g: 3.4
+    carbs_g: 50.6
+    fiber_g: 12.5
+    sugar_g: 9
+    sodium_mg: 1662
+    availableCarb_g: 38.1
   glycemic:
-    gi: 21
+    gi: 22
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 83
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.038
   balance:
     score: 7
     band: moderate
-    nrf: 57.6
-    nr: 70.6
-    lim: 13.1
+    nrf: 52.2
+    nr: 69.8
+    lim: 17.6
     penalties:
-      satFat: 2.7
-      freeSugar: 0.4
-      sodium: 9.9
-    coverage: 1
+      satFat: 3.2
+      freeSugar: 0.5
+      sodium: 13.9
+    coverage: 0.98
     energySources:
       - name: "extra-firm tofu"
-        pct: 33
+        pct: 34
       - name: "red lentils"
         pct: 32
       - name: "hemp seeds"
@@ -305,53 +305,52 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 146
-    copper: 133
-    calcium: 66
-    thiamin: 63
-    niacin: 62
-    iron: 49
+    manganese: 145
+    copper: 130
+    calcium: 65
+    niacin: 60
+    thiamin: 59
+    iron: 48
     phosphorus: 48
-    zinc: 46
     magnesium: 45
+    zinc: 45
     selenium: 39
-    vitA: 38
-    vitB6: 31
+    vitA: 34
+    vitB6: 29
     folate: 29
-    riboflavin: 26
-    potassium: 25
-    pantothenicAcid: 15
-    vitC: 14
-    vitK: 14
+    potassium: 24
+    riboflavin: 22
+    vitC: 13
     vitE: 13
+    vitK: 12
+    pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 60.2
-    ultraProcessedPct: 3.2
+    minimallyProcessedPct: 60.6
+    ultraProcessedPct: 0.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.727
-    estimatedShare: 0.369
+    load: 18.737
+    estimatedShare: 0.339
     ratios:
-      oligos: 19.727
+      oligos: 18.737
       fructose: 0.936
       polyols: 1.867
       lactose: 0.007
     perServing:
-      fructan_g: 3.412
-      gos_g: 0.967
+      fructan_g: 3.221
+      gos_g: 0.96
       excessFructose_g: 0.14
       lactose_g: 0.007
       sorbitol_g: 0.042
       mannitol_g: 0.373
-      total_g: 4.942
+      total_g: 4.744
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

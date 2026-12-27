@@ -78,7 +78,7 @@ ingredients:
     item: vegetable broth
     grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp lemon juice
@@ -131,26 +131,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 617
-    energyKj: 2582
-    protein_g: 49.4
+    energyKcal: 616
+    energyKj: 2579
+    protein_g: 49.3
     fat_g: 38.4
     satFat_g: 5.7
-    carbs_g: 21.4
-    fiber_g: 5.6
-    sugar_g: 8.7
-    sodium_mg: 321
-    availableCarb_g: 15.8
+    carbs_g: 21.1
+    fiber_g: 5.7
+    sugar_g: 8.5
+    sodium_mg: 389
+    availableCarb_g: 15.4
   glycemic:
-    gi: 30
+    gi: 31
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 62
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -162,72 +162,70 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.2
-    nr: 62.1
-    lim: 6.9
+    nrf: 54.5
+    nr: 62
+    lim: 7.5
     penalties:
-      satFat: 4.6
+      satFat: 4.7
       freeSugar: 0.1
-      sodium: 2.3
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 54
       - name: "fresh tuna steaks"
-        pct: 31
+        pct: 32
       - name: "carrots"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 332
-    niacin: 292
+    niacin: 291
     vitK: 237
     vitB12: 156
     vitB6: 118
-    vitA: 93
+    vitA: 92
     vitE: 52
     phosphorus: 51
-    vitC: 36
+    vitC: 35
     potassium: 32
-    thiamin: 28
+    thiamin: 27
     riboflavin: 27
     choline: 27
-    copper: 26
     magnesium: 25
-    manganese: 25
-    pantothenicAcid: 19
+    copper: 25
+    manganese: 24
     iron: 19
+    pantothenicAcid: 18
     vitD: 15
     folate: 13
     zinc: 13
   processing:
-    minimallyProcessedPct: 99.6
-    ultraProcessedPct: 0.4
+    minimallyProcessedPct: 99.7
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.716
-    estimatedShare: 0.02
+    load: 19.529
+    estimatedShare: 0.011
     ratios:
-      oligos: 19.716
+      oligos: 19.529
       fructose: 0.449
       polyols: 5.185
       lactose: 0
     perServing:
-      fructan_g: 3.764
-      gos_g: 0.179
+      fructan_g: 3.728
+      gos_g: 0.178
       excessFructose_g: 0.067
       lactose_g: 0
       sorbitol_g: 0.112
       mannitol_g: 1.037
-      total_g: 5.16
+      total_g: 5.122
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

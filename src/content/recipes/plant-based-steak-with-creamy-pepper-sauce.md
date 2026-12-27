@@ -30,18 +30,18 @@ ingredients:
     quantity: 300
     unit: ml
     item: vegetable stock
-    grams: 304
+    grams: 300
     milliliters: 300
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 100 ml vegetable stock
     quantity: 100
     unit: ml
     item: vegetable stock
-    grams: 101
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp whole black peppercorns
@@ -126,23 +126,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 853
-    energyKj: 3567
+    energyKcal: 850
+    energyKj: 3555
     protein_g: 19.5
-    fat_g: 75.1
-    satFat_g: 9.4
-    carbs_g: 28.9
-    fiber_g: 8.4
-    sugar_g: 10.7
-    sodium_mg: 995
-    availableCarb_g: 20.5
+    fat_g: 75.4
+    satFat_g: 9.8
+    carbs_g: 27.8
+    fiber_g: 8.8
+    sugar_g: 10
+    sodium_mg: 1257
+    availableCarb_g: 19
   glycemic:
-    gi: 15
+    gi: 17
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 54
   nutriScore:
     grade: C
     points: 3
@@ -157,49 +157,47 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.1
-    nr: 35.8
-    lim: 10.8
+    nrf: 23.1
+    nr: 35.4
+    lim: 12.3
     penalties:
-      satFat: 5.5
+      satFat: 5.8
       freeSugar: 0.1
-      sodium: 5.1
-    coverage: 1
+      sodium: 6.4
+    coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
         pct: 39
       - name: "plant-based cooking cream"
-        pct: 22
+        pct: 23
       - name: "plant-based fillet steaks"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 129
-    copper: 82
-    manganese: 79
-    vitK: 38
-    niacin: 31
+    copper: 80
+    manganese: 78
+    vitK: 36
+    niacin: 30
     magnesium: 28
-    phosphorus: 26
-    iron: 23
+    phosphorus: 25
     potassium: 23
-    vitB6: 20
-    zinc: 20
-    pantothenicAcid: 19
+    iron: 22
+    vitB6: 19
+    zinc: 19
     folate: 18
-    thiamin: 14
-    vitA: 12
-    vitC: 11
-    calcium: 11
+    pantothenicAcid: 16
+    thiamin: 11
+    vitC: 10
+    calcium: 10
   processing:
-    minimallyProcessedPct: 56.5
-    ultraProcessedPct: 43.5
+    minimallyProcessedPct: 56.7
+    ultraProcessedPct: 42.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based fillet steaks"
-      - "vegetable stock"
       - "plant-based crème fraîche"
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
@@ -207,21 +205,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.391
-    estimatedShare: 0.065
+    load: 21.624
+    estimatedShare: 0.035
     ratios:
-      oligos: 22.391
+      oligos: 21.624
       fructose: 3.454
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.477
-      gos_g: 1.475
+      fructan_g: 3.33
+      gos_g: 1.469
       excessFructose_g: 0.518
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.47
+      total_g: 5.317
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -87,9 +87,9 @@ ingredients:
     quantity: 720
     unit: ml
     item: vegetable broth
-    grams: 672.6
+    grams: 720
     milliliters: 720
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -145,23 +145,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 395
-    energyKj: 1652
-    protein_g: 17.3
-    fat_g: 19.1
-    satFat_g: 3.3
-    carbs_g: 42.5
-    fiber_g: 8
-    sugar_g: 11.2
-    sodium_mg: 719
-    availableCarb_g: 34.5
+    energyKcal: 393
+    energyKj: 1644
+    protein_g: 17.2
+    fat_g: 19.3
+    satFat_g: 3.6
+    carbs_g: 41.7
+    fiber_g: 8.3
+    sugar_g: 10.7
+    sodium_mg: 996
+    availableCarb_g: 33.3
   glycemic:
-    gi: 37
+    gi: 38
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 49
   nutriScore:
     grade: A
     points: 0
@@ -176,69 +176,67 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.2
-    nr: 47.6
-    lim: 12.4
+    nrf: 30.9
+    nr: 46.8
+    lim: 15.9
     penalties:
-      satFat: 4.1
+      satFat: 4.6
       freeSugar: 0.3
-      sodium: 7.9
-    coverage: 1
+      sodium: 11
+    coverage: 0.98
     energySources:
       - name: "cashews"
         pct: 39
       - name: "cremini mushrooms"
-        pct: 15
+        pct: 16
       - name: "olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 211
+    copper: 209
     selenium: 123
-    riboflavin: 89
-    niacin: 75
-    pantothenicAcid: 74
+    riboflavin: 87
+    niacin: 74
+    pantothenicAcid: 72
     manganese: 60
     zinc: 44
     phosphorus: 43
-    vitB6: 38
-    thiamin: 37
-    magnesium: 35
-    potassium: 35
+    vitB6: 37
+    thiamin: 35
+    magnesium: 34
+    potassium: 34
     folate: 26
     iron: 26
-    vitK: 14
     choline: 14
+    vitK: 13
     vitE: 11
     vitB12: 10
   processing:
-    minimallyProcessedPct: 94.2
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 94.6
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 29.039
-    estimatedShare: 0.306
+    load: 28.459
+    estimatedShare: 0.293
     ratios:
-      oligos: 29.039
+      oligos: 28.459
       fructose: 0.819
       polyols: 20.33
       lactose: 0
     perServing:
-      fructan_g: 4.88
-      gos_g: 1.49
+      fructan_g: 4.768
+      gos_g: 1.486
       excessFructose_g: 0.123
       lactose_g: 0
       sorbitol_g: 0.208
       mannitol_g: 4.066
-      total_g: 10.767
+      total_g: 10.651
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -89,7 +89,7 @@ nutrition:
     points: 7
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
     score: 0
     band: neutral
@@ -102,9 +102,9 @@ nutrition:
     lim: 17.5
     penalties:
       satFat: 12
-      freeSugar: 1.8
+      freeSugar: 1.7
       sodium: 3.8
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "whole-wheat croissant"
         pct: 50

@@ -122,9 +122,9 @@ ingredients:
     quantity: 2
     unit: l
     item: vegetable broth
-    grams: 1900
+    grams: 2000
     milliliters: 2000
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
@@ -233,90 +233,87 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 88
-    energyKj: 366
-    protein_g: 2.7
-    fat_g: 0.7
-    satFat_g: 0.2
-    carbs_g: 18.9
-    fiber_g: 2.4
-    sugar_g: 13.9
-    sodium_mg: 1417
-    availableCarb_g: 16.4
+    energyKcal: 82
+    energyKj: 342
+    protein_g: 2.6
+    fat_g: 1.4
+    satFat_g: 1
+    carbs_g: 16.5
+    fiber_g: 3.5
+    sugar_g: 12.4
+    sodium_mg: 2163
+    availableCarb_g: 13
   glycemic:
-    gi: 39
+    gi: 48
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 60
+    measuredGiPct: 74
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -16.1
-    nr: 77.8
-    lim: 93.9
+    nrf: -75.2
+    nr: 70.1
+    lim: 145.3
     penalties:
-      satFat: 1
-      freeSugar: 22.5
-      sodium: 70.4
-    coverage: 0.99
+      satFat: 6.3
+      freeSugar: 24.1
+      sodium: 114.9
+    coverage: 0.76
     energySources:
       - name: "raw honey"
-        pct: 40
+        pct: 43
       - name: "vegetable broth"
-        pct: 29
+        pct: 24
       - name: "zucchini"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 23
-    pantothenicAcid: 19
-    riboflavin: 18
-    niacin: 17
-    copper: 17
-    vitB6: 14
-    vitK: 13
-    manganese: 13
-    thiamin: 11
+    vitC: 21
+    niacin: 13
+    pantothenicAcid: 13
+    vitB6: 12
+    copper: 12
+    riboflavin: 11
+    manganese: 11
+    vitK: 10
   processing:
-    minimallyProcessedPct: 71.2
-    ultraProcessedPct: 28.8
-    band: highly-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    minimallyProcessedPct: 76.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.869
-    estimatedShare: 0.225
+    load: 15.197
+    estimatedShare: 0.14
     ratios:
-      oligos: 16.869
+      oligos: 15.197
       fructose: 4.778
       polyols: 0.227
       lactose: 0
     perServing:
-      fructan_g: 3.21
-      gos_g: 0.164
+      fructan_g: 2.888
+      gos_g: 0.152
       excessFructose_g: 0.717
       lactose_g: 0
       sorbitol_g: 0.009
       mannitol_g: 0.045
-      total_g: 4.146
+      total_g: 3.811
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

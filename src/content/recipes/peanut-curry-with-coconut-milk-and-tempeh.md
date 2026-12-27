@@ -87,9 +87,9 @@ ingredients:
     quantity: 100
     unit: ml
     item: vegetable broth
-    grams: 93.4
+    grams: 100
     milliliters: 100
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -126,15 +126,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 794
-    energyKj: 3323
+    energyKj: 3321
     protein_g: 32.4
-    fat_g: 37.9
-    satFat_g: 13.4
-    carbs_g: 87.1
-    fiber_g: 12.5
-    sugar_g: 6.2
-    sodium_mg: 690
-    availableCarb_g: 74.6
+    fat_g: 38
+    satFat_g: 13.5
+    carbs_g: 86.8
+    fiber_g: 12.6
+    sugar_g: 6
+    sodium_mg: 767
+    availableCarb_g: 74.3
   glycemic:
     gi: 61
     gl: 44
@@ -154,15 +154,15 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.035
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 30.3
-    nr: 42.6
-    lim: 12.3
+    nrf: 29.7
+    nr: 42.5
+    lim: 12.8
     penalties:
-      satFat: 8.4
+      satFat: 8.5
       freeSugar: 0.1
-      sodium: 3.8
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -180,47 +180,46 @@ nutrition:
     niacin: 102
     magnesium: 65
     phosphorus: 52
-    iron: 48
-    riboflavin: 39
+    iron: 47
+    riboflavin: 38
     vitE: 36
-    thiamin: 35
+    thiamin: 34
     vitB6: 34
     folate: 34
     zinc: 34
     selenium: 28
-    pantothenicAcid: 27
     vitA: 26
+    pantothenicAcid: 26
     potassium: 24
     vitC: 16
-    calcium: 15
+    calcium: 14
   processing:
     minimallyProcessedPct: 83.8
-    ultraProcessedPct: 13.8
+    ultraProcessedPct: 13.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "reduced-fat coconut milk"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.419
-    estimatedShare: 0.289
+    load: 12.258
+    estimatedShare: 0.28
     ratios:
-      oligos: 12.419
+      oligos: 12.258
       fructose: 0.175
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.393
-      gos_g: 0.212
+      fructan_g: 2.362
+      gos_g: 0.21
       excessFructose_g: 0.026
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.631
+      total_g: 2.599
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

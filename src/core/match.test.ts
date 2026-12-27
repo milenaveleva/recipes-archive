@@ -255,7 +255,7 @@ describe('searchFoods on the bundled foods: flavours, stand-ins and forms the li
     expect(searchFoods('sugar-free wholemeal oat biscuits', usda)[0].food.description).toMatch(/digestive, with oats/i);
     expect(searchFoods('whole-wheat sponge base', usda)[0].food.description).toMatch(/sponge/i);
     expect(searchFoods('apricot fruit spread', usda)[0].food.description).toMatch(/^Fruit spread/);
-    expect(searchFoods('soup stock vegetable', usda)[0].food.description).toMatch(/^Broth/);
+    expect(searchFoods('soup stock vegetable', usda)[0].food.description).toMatch(/^Broth|^Vegetable broth, prepared from Alnatura/);
     for (const q of ['apricot jam', 'plum jam', 'lingonberry jam']) expect(searchFoods(q, usda)[0].confidence).not.toBe('low');
   });
   it('matches the first of two alternatives an item names', () => {

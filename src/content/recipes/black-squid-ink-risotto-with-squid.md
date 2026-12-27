@@ -49,9 +49,9 @@ ingredients:
     quantity: 200
     unit: ml
     item: vegetable broth
-    grams: 186.8
+    grams: 200
     milliliters: 200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -71,9 +71,9 @@ ingredients:
     quantity: 1.5
     unit: l
     item: vegetable broth
-    grams: 1401.2
+    grams: 1500
     milliliters: 1500
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -190,26 +190,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 834
-    energyKj: 3489
-    protein_g: 36.2
-    fat_g: 42.7
-    satFat_g: 9.8
-    carbs_g: 78.8
-    fiber_g: 5.3
-    sugar_g: 6.3
-    sodium_mg: 1783
-    availableCarb_g: 73.6
+    energyKcal: 829
+    energyKj: 3470
+    protein_g: 36.1
+    fat_g: 43.3
+    satFat_g: 10.5
+    carbs_g: 76.9
+    fiber_g: 6.1
+    sugar_g: 5
+    sodium_mg: 2437
+    availableCarb_g: 70.8
   glycemic:
-    gi: 66
+    gi: 68
     gl: 46
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 93
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -219,74 +219,72 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 5
-    band: moderate
-    nrf: 21.4
-    nr: 36.8
-    lim: 15.4
+    score: 4
+    band: low
+    nrf: 16.6
+    nr: 36
+    lim: 19.4
     penalties:
-      satFat: 5.9
-      freeSugar: 0.2
-      sodium: 9.3
-    coverage: 1
+      satFat: 6.3
+      freeSugar: 0.3
+      sodium: 12.8
+    coverage: 0.98
     energySources:
       - name: "brown arborio rice"
         pct: 34
       - name: "extra virgin olive oil"
-        pct: 33
+        pct: 34
       - name: "Parmesan"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 275
-    manganese: 144
+    copper: 271
+    manganese: 142
     selenium: 106
-    vitK: 90
-    niacin: 79
+    vitK: 88
+    niacin: 76
     vitB12: 67
     vitE: 60
-    phosphorus: 57
-    riboflavin: 52
-    magnesium: 44
-    pantothenicAcid: 43
-    zinc: 42
-    vitB6: 41
-    calcium: 35
-    thiamin: 34
-    vitC: 23
-    iron: 20
-    potassium: 17
-    vitA: 16
-    choline: 16
+    phosphorus: 56
+    riboflavin: 46
+    magnesium: 43
+    zinc: 41
+    vitB6: 39
+    pantothenicAcid: 38
+    calcium: 34
+    thiamin: 28
+    vitC: 22
+    iron: 19
+    choline: 15
+    potassium: 15
     folate: 12
+    vitA: 11
   processing:
-    minimallyProcessedPct: 82.9
-    ultraProcessedPct: 2.5
+    minimallyProcessedPct: 83.3
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.784
-    estimatedShare: 0.308
+    load: 32.415
+    estimatedShare: 0.279
     ratios:
-      oligos: 33.784
+      oligos: 32.415
       fructose: 0.855
       polyols: 0
       lactose: 0.033
     perServing:
-      fructan_g: 6.2
-      gos_g: 0.574
+      fructan_g: 5.936
+      gos_g: 0.564
       excessFructose_g: 0.128
       lactose_g: 0.033
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 6.935
+      total_g: 6.661
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

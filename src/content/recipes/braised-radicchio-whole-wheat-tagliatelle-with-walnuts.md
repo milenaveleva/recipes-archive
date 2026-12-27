@@ -43,9 +43,9 @@ ingredients:
     unit: ml
     item: vegetable broth
     note: plus 1½ tbsp red wine vinegar
-    grams: 140.1
+    grams: 150
     milliliters: 150
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: high
     cooking: fried
   - raw: 2 cloves garlic
@@ -96,15 +96,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 544
-    energyKj: 2276
+    energyKj: 2274
     protein_g: 17.8
-    fat_g: 27
+    fat_g: 27.1
     satFat_g: 4.8
-    carbs_g: 61.8
+    carbs_g: 61.7
     fiber_g: 8.9
-    sugar_g: 3.1
-    sodium_mg: 290
-    availableCarb_g: 53
+    sugar_g: 3
+    sodium_mg: 347
+    availableCarb_g: 52.7
   glycemic:
     gi: 49
     gl: 25
@@ -126,13 +126,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.4
-    nr: 31.2
-    lim: 6.7
+    nrf: 23.8
+    nr: 31.1
+    lim: 7.3
     penalties:
       satFat: 4.4
       freeSugar: 0
-      sodium: 2.3
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -153,40 +153,38 @@ nutrition:
     phosphorus: 30
     vitE: 28
     magnesium: 28
-    thiamin: 23
+    thiamin: 22
     folate: 20
-    pantothenicAcid: 19
-    vitB6: 19
-    iron: 17
+    pantothenicAcid: 18
+    vitB6: 18
     riboflavin: 16
+    iron: 16
     calcium: 13
   processing:
-    minimallyProcessedPct: 92.1
-    ultraProcessedPct: 0.3
+    minimallyProcessedPct: 92.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.455
-    estimatedShare: 0.498
+    load: 3.334
+    estimatedShare: 0.481
     ratios:
-      oligos: 3.455
+      oligos: 3.334
       fructose: 0.913
       polyols: 0
       lactose: 0.09
     perServing:
-      fructan_g: 0.659
-      gos_g: 0.109
+      fructan_g: 0.636
+      gos_g: 0.108
       excessFructose_g: 0.137
       lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.994
+      total_g: 0.97
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

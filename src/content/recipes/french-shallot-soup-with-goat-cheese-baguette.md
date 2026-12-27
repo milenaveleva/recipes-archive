@@ -31,7 +31,7 @@ ingredients:
     item: vegetable broth
     grams: 150
     milliliters: 150
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -51,9 +51,9 @@ ingredients:
     quantity: 800
     unit: ml
     item: vegetable stock
-    grams: 747.3
+    grams: 800
     milliliters: 800
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -140,26 +140,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 514
-    energyKj: 2150
-    protein_g: 15.2
-    fat_g: 26.6
-    satFat_g: 8.3
-    carbs_g: 56.9
-    fiber_g: 7
-    sugar_g: 12.5
-    sodium_mg: 1074
-    availableCarb_g: 50
+    energyKcal: 511
+    energyKj: 2139
+    protein_g: 15.1
+    fat_g: 26.9
+    satFat_g: 8.7
+    carbs_g: 55.8
+    fiber_g: 7.4
+    sugar_g: 11.7
+    sodium_mg: 1433
+    availableCarb_g: 48.4
   glycemic:
-    gi: 62
+    gi: 64
     gl: 26
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 73
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -171,14 +171,14 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.9
-    nr: 30.6
-    lim: 17.7
+    nrf: 8.5
+    nr: 29.7
+    lim: 21.2
     penalties:
-      satFat: 8.1
+      satFat: 8.5
       freeSugar: 0.5
-      sodium: 9.1
-    coverage: 1
+      sodium: 12.2
+    coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
         pct: 29
@@ -190,51 +190,47 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 46
-    thiamin: 37
-    niacin: 35
-    vitB6: 32
-    copper: 31
+    thiamin: 34
+    niacin: 33
+    vitB6: 31
     folate: 29
-    riboflavin: 23
+    copper: 29
     vitE: 22
-    phosphorus: 21
-    manganese: 21
-    magnesium: 17
-    vitA: 15
-    zinc: 14
-    vitC: 13
-    iron: 13
-    potassium: 13
-    vitK: 11
-    pantothenicAcid: 10
+    phosphorus: 20
+    manganese: 20
+    riboflavin: 19
+    magnesium: 16
+    zinc: 13
+    vitA: 12
+    vitC: 12
+    iron: 12
+    potassium: 12
+    vitK: 10
   processing:
-    minimallyProcessedPct: 48.8
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 49.1
+    ultraProcessedPct: 0
     band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 62.088
-    estimatedShare: 0.028
+    load: 61.304
+    estimatedShare: 0.016
     ratios:
-      oligos: 62.088
+      oligos: 61.304
       fructose: 2.81
       polyols: 0
       lactose: 0.578
     perServing:
-      fructan_g: 12.127
-      gos_g: 0.391
+      fructan_g: 11.976
+      gos_g: 0.385
       excessFructose_g: 0.422
       lactose_g: 0.578
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 13.517
+      total_g: 13.361
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

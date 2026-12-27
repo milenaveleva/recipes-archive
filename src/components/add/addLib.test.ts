@@ -451,6 +451,7 @@ describe('editing round-trip (formFromRecipe / rowsFromIngredients)', () => {
       liquid: 'drained',
       canned: true,
       infused: true,
+      yieldLine: true,
     } satisfies Required<CollectionEntry<'recipes'>['data']['ingredients'][number]>;
     // Load: the /recipe-data JSON projection; save: the draft serialized to markdown.
     const loaded = JSON.parse(JSON.stringify({ ...stored }));

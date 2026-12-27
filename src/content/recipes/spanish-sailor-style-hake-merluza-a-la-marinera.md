@@ -67,7 +67,7 @@ ingredients:
     item: vegetable broth
     grams: 120
     milliliters: 120
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp lemon juice
@@ -85,9 +85,9 @@ ingredients:
     quantity: 250
     unit: ml
     item: vegetable stock
-    grams: 233.5
+    grams: 250
     milliliters: 250
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 2 tsp smoked paprika
@@ -122,26 +122,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 233
-    energyKj: 974
-    protein_g: 25.3
-    fat_g: 11
-    satFat_g: 1.7
-    carbs_g: 9
-    fiber_g: 1.8
-    sugar_g: 1.9
-    sodium_mg: 377
-    availableCarb_g: 7.2
+    energyKcal: 232
+    energyKj: 969
+    protein_g: 25.2
+    fat_g: 11.2
+    satFat_g: 1.8
+    carbs_g: 8.5
+    fiber_g: 2
+    sugar_g: 1.6
+    sodium_mg: 514
+    availableCarb_g: 6.6
   glycemic:
-    gi: 51
+    gi: 57
     gl: 3
-    giBand: low
+    giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 63
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -153,58 +153,55 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.8
-    nr: 57.6
-    lim: 10.8
+    nrf: 43.3
+    nr: 57
+    lim: 13.8
     penalties:
-      satFat: 3.6
+      satFat: 3.9
       freeSugar: 0.2
-      sodium: 7
-    coverage: 1
+      sodium: 9.6
+    coverage: 0.98
     energySources:
       - name: "hake fillets"
         pct: 43
       - name: "extra virgin olive oil"
         pct: 39
       - name: "whole-wheat flour"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 58
-    niacin: 30
+    niacin: 29
     vitE: 18
-    manganese: 16
-    potassium: 15
+    manganese: 15
+    potassium: 14
     magnesium: 12
   processing:
-    minimallyProcessedPct: 98
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 98.4
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.617
-    estimatedShare: 0.09
+    load: 7.304
+    estimatedShare: 0.052
     ratios:
-      oligos: 7.617
+      oligos: 7.304
       fructose: 0.364
       polyols: 0.022
       lactose: 0
     perServing:
-      fructan_g: 1.462
-      gos_g: 0.086
+      fructan_g: 1.401
+      gos_g: 0.083
       excessFructose_g: 0.055
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0
-      total_g: 1.606
+      total_g: 1.544
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

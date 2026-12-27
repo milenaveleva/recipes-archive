@@ -72,9 +72,9 @@ ingredients:
     unit: ml
     item: vegetable broth
     note: low sodium
-    grams: 973.8
+    grams: 960
     milliliters: 960
-    fdcId: 9000130
+    fdcId: 9000188
     matchConfidence: high
     cooking: boiled
     liquid: kept
@@ -207,26 +207,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 740
-    energyKj: 3096
-    protein_g: 31.7
-    fat_g: 21.8
-    satFat_g: 2.4
-    carbs_g: 114.6
-    fiber_g: 20.4
-    sugar_g: 14.1
-    sodium_mg: 405
-    availableCarb_g: 94.1
+    energyKcal: 741
+    energyKj: 3100
+    protein_g: 32
+    fat_g: 22.1
+    satFat_g: 2.7
+    carbs_g: 113.9
+    fiber_g: 20.7
+    sugar_g: 13.1
+    sodium_mg: 1006
+    availableCarb_g: 93.1
   glycemic:
-    gi: 36
+    gi: 37
     gl: 33
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -238,14 +238,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.9
-    nr: 41.7
-    lim: 4.8
+    nrf: 33.5
+    nr: 41.8
+    lim: 8.3
     penalties:
-      satFat: 1.6
-      freeSugar: 0.8
-      sodium: 2.4
-    coverage: 1
+      satFat: 1.9
+      freeSugar: 0.5
+      sodium: 5.9
+    coverage: 0.99
     energySources:
       - name: "whole-wheat pasta"
         pct: 37
@@ -274,32 +274,30 @@ nutrition:
     pantothenicAcid: 23
     vitE: 14
   processing:
-    minimallyProcessedPct: 90.3
-    ultraProcessedPct: 0.7
+    minimallyProcessedPct: 90.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.572
-    estimatedShare: 0.495
+    load: 12.424
+    estimatedShare: 0.454
     ratios:
-      oligos: 13.572
+      oligos: 12.424
       fructose: 2.939
       polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 2.38
-      gos_g: 0.715
+      fructan_g: 2.183
+      gos_g: 0.682
       excessFructose_g: 0.441
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 3.536
+      total_g: 3.307
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

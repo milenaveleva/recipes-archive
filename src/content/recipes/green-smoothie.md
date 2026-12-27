@@ -87,7 +87,7 @@ nutrition:
     carbs_g: 26.5
     fiber_g: 5.8
     sugar_g: 16.7
-    sodium_mg: 97
+    sodium_mg: 69
     availableCarb_g: 20.7
   glycemic:
     gi: 68
@@ -109,13 +109,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.3
+    nrf: 80.8
     nr: 97.1
-    lim: 16.8
+    lim: 16.3
     penalties:
       satFat: 12
       freeSugar: 2.9
-      sodium: 1.9
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "pineapple"
@@ -147,7 +147,7 @@ nutrition:
     vitB12: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 85.8
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

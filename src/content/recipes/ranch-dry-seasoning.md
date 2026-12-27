@@ -140,7 +140,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.1
     band: neutral
@@ -148,14 +148,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.7
+    nrf: 50.9
     nr: 73.2
-    lim: 22.5
+    lim: 22.3
     penalties:
       satFat: 6.3
-      freeSugar: 4
+      freeSugar: 3.7
       sodium: 12.2
-    coverage: 0.94
+    coverage: 0.99
     energySources:
       - name: "buttermilk powder"
         pct: 78

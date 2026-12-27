@@ -62,9 +62,9 @@ ingredients:
     quantity: 300
     unit: ml
     item: vegetable stock
-    grams: 280.2
+    grams: 300
     milliliters: 300
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 300 g whole-wheat flour
@@ -169,17 +169,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 621
-    energyKj: 2599
+    energyKj: 2596
     protein_g: 27.1
-    fat_g: 24.6
-    satFat_g: 7.9
-    carbs_g: 81.2
-    fiber_g: 16.9
-    sugar_g: 17.4
-    sodium_mg: 1106
-    availableCarb_g: 64.3
+    fat_g: 24.7
+    satFat_g: 8
+    carbs_g: 80.9
+    fiber_g: 17.1
+    sugar_g: 17.1
+    sodium_mg: 1222
+    availableCarb_g: 63.8
   glycemic:
-    gi: 67
+    gi: 68
     gl: 41
     giBand: medium
     glBand: high
@@ -199,13 +199,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
-    nr: 56.5
-    lim: 14.1
+    nrf: 41.3
+    nr: 56.4
+    lim: 15.1
     penalties:
-      satFat: 6.3
+      satFat: 6.4
       freeSugar: 0
-      sodium: 7.7
+      sodium: 8.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -213,59 +213,58 @@ nutrition:
       - name: "sheep's curd cheese"
         pct: 16
       - name: "sunflower oil"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 159
     vitK: 78
-    copper: 72
-    niacin: 63
+    copper: 71
+    niacin: 62
     selenium: 61
     folate: 56
-    riboflavin: 52
+    riboflavin: 51
     vitC: 48
     phosphorus: 46
     zinc: 46
     magnesium: 43
     vitB6: 42
-    thiamin: 41
+    thiamin: 39
     iron: 37
     vitE: 36
     vitB12: 34
-    pantothenicAcid: 31
+    pantothenicAcid: 30
     potassium: 27
     vitA: 24
-    calcium: 21
-    choline: 20
+    calcium: 20
+    choline: 19
   processing:
-    minimallyProcessedPct: 80.5
-    ultraProcessedPct: 3.1
+    minimallyProcessedPct: 80.6
+    ultraProcessedPct: 2.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.57
-    estimatedShare: 0.024
+    load: 21.329
+    estimatedShare: 0.014
     ratios:
-      oligos: 21.57
+      oligos: 21.329
       fructose: 3.888
       polyols: 0.094
       lactose: 0.079
     perServing:
-      fructan_g: 4.083
-      gos_g: 0.617
+      fructan_g: 4.037
+      gos_g: 0.615
       excessFructose_g: 0.583
       lactose_g: 0.079
       sorbitol_g: 0.019
       mannitol_g: 0
-      total_g: 5.381
+      total_g: 5.332
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

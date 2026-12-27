@@ -88,7 +88,7 @@ nutrition:
     carbs_g: 72.3
     fiber_g: 8.8
     sugar_g: 49.6
-    sodium_mg: 34
+    sodium_mg: 23
     availableCarb_g: 63.6
   glycemic:
     gi: 46
@@ -110,13 +110,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.1
+    nrf: 30.2
     nr: 36.2
-    lim: 6.1
+    lim: 6
     penalties:
       satFat: 2.1
       freeSugar: 3.6
-      sodium: 0.3
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "plant-based Greek-style yogurt"
@@ -140,7 +140,7 @@ nutrition:
     calcium: 14
     vitB6: 13
   processing:
-    minimallyProcessedPct: 56.4
+    minimallyProcessedPct: 59.1
     ultraProcessedPct: 40.9
     band: highly-processed
     containsUltraProcessed: true

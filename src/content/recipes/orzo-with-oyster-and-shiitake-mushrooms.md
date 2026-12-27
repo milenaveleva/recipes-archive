@@ -72,9 +72,9 @@ ingredients:
     quantity: 600
     unit: ml
     item: vegetable broth
-    grams: 560.5
+    grams: 600
     milliliters: 600
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 200 g Parmesan cheese
@@ -105,26 +105,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 627
-    energyKj: 2622
-    protein_g: 34.7
-    fat_g: 23.3
-    satFat_g: 10.1
-    carbs_g: 75.7
-    fiber_g: 12
-    sugar_g: 8.3
-    sodium_mg: 1286
-    availableCarb_g: 63.6
+    energyKcal: 625
+    energyKj: 2615
+    protein_g: 34.6
+    fat_g: 23.5
+    satFat_g: 10.3
+    carbs_g: 75
+    fiber_g: 12.3
+    sugar_g: 7.8
+    sodium_mg: 1517
+    availableCarb_g: 62.6
   glycemic:
-    gi: 47
+    gi: 48
     gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -136,14 +136,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.2
-    nr: 45.3
-    lim: 17.1
+    nrf: 26
+    nr: 44.9
+    lim: 18.9
     penalties:
-      satFat: 8
+      satFat: 8.3
       freeSugar: 0.1
-      sodium: 8.9
-    coverage: 1
+      sodium: 10.6
+    coverage: 0.99
     energySources:
       - name: "whole-wheat orzo"
         pct: 46
@@ -155,50 +155,48 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 144
-    manganese: 122
-    niacin: 108
-    copper: 81
+    manganese: 121
+    niacin: 107
+    copper: 79
     phosphorus: 65
-    riboflavin: 55
+    riboflavin: 53
     calcium: 52
-    pantothenicAcid: 50
-    zinc: 48
-    magnesium: 38
-    vitB6: 37
-    thiamin: 35
+    pantothenicAcid: 48
+    zinc: 47
+    magnesium: 37
+    vitB6: 36
+    thiamin: 33
     iron: 29
-    potassium: 21
+    potassium: 20
     folate: 19
     vitB12: 16
-    vitA: 15
+    vitA: 13
     vitE: 11
   processing:
-    minimallyProcessedPct: 66
-    ultraProcessedPct: 1.2
+    minimallyProcessedPct: 66.2
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.489
-    estimatedShare: 0.1
+    load: 24.006
+    estimatedShare: 0.082
     ratios:
-      oligos: 24.489
+      oligos: 24.006
       fructose: 1.137
       polyols: 1.001
       lactose: 0.45
     perServing:
-      fructan_g: 4.851
-      gos_g: 0.158
+      fructan_g: 4.758
+      gos_g: 0.154
       excessFructose_g: 0.171
       lactose_g: 0.45
       sorbitol_g: 0.041
       mannitol_g: 0.2
-      total_g: 5.87
+      total_g: 5.774
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

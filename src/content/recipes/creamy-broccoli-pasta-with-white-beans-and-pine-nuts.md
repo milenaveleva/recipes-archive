@@ -100,9 +100,9 @@ ingredients:
     quantity: 200
     unit: ml
     item: vegetable broth
-    grams: 186.8
+    grams: 200
     milliliters: 200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 1 clove garlic
@@ -136,15 +136,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 657
-    energyKj: 2750
+    energyKj: 2748
     protein_g: 25.7
-    fat_g: 27.1
-    satFat_g: 3.2
-    carbs_g: 86.3
-    fiber_g: 16.9
-    sugar_g: 6.5
-    sodium_mg: 192
-    availableCarb_g: 69
+    fat_g: 27.2
+    satFat_g: 3.3
+    carbs_g: 86.1
+    fiber_g: 17
+    sugar_g: 6.4
+    sodium_mg: 269
+    availableCarb_g: 68.7
   glycemic:
     gi: 44
     gl: 29
@@ -166,13 +166,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.7
-    nr: 51.5
-    lim: 3.8
+    nrf: 47
+    nr: 51.4
+    lim: 4.4
     penalties:
-      satFat: 2.4
+      satFat: 2.5
       freeSugar: 0.1
-      sodium: 1.3
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-wheat pasta (e.g. shells or fusilli)"
@@ -185,50 +185,48 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 193
-    thiamin: 155
+    thiamin: 154
     selenium: 123
     vitK: 92
     copper: 91
     vitC: 84
     niacin: 78
     folate: 55
-    zinc: 51
+    zinc: 50
     phosphorus: 47
     magnesium: 46
-    pantothenicAcid: 38
-    riboflavin: 35
+    pantothenicAcid: 37
+    riboflavin: 34
     vitE: 33
     vitB6: 33
     iron: 30
     potassium: 21
     calcium: 10
   processing:
-    minimallyProcessedPct: 99.6
-    ultraProcessedPct: 0.4
+    minimallyProcessedPct: 99.7
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.565
-    estimatedShare: 0.215
+    load: 9.404
+    estimatedShare: 0.203
     ratios:
-      oligos: 9.565
+      oligos: 9.404
       fructose: 1.676
       polyols: 1.845
       lactose: 0.21
     perServing:
-      fructan_g: 1.695
-      gos_g: 0.418
+      fructan_g: 1.664
+      gos_g: 0.417
       excessFructose_g: 0.251
       lactose_g: 0.21
       sorbitol_g: 0.369
       mannitol_g: 0
-      total_g: 2.943
+      total_g: 2.911
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

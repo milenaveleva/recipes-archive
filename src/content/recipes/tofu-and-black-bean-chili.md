@@ -60,9 +60,9 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: vegetable broth
-    grams: 27.6
+    grams: 29.6
     milliliters: 29.5736
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: fried
   - raw: 5 tsp chili powder
@@ -175,9 +175,9 @@ ingredients:
     quantity: 120
     unit: ml
     item: vegetable broth
-    grams: 112.1
+    grams: 120
     milliliters: 120
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -210,23 +210,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 402
-    energyKj: 1682
+    energyKcal: 401
+    energyKj: 1679
     protein_g: 34
-    fat_g: 16
-    satFat_g: 2.3
-    carbs_g: 37.7
-    fiber_g: 14.6
-    sugar_g: 11.8
-    sodium_mg: 694
-    availableCarb_g: 23.1
+    fat_g: 16.1
+    satFat_g: 2.4
+    carbs_g: 37.5
+    fiber_g: 14.7
+    sugar_g: 11.7
+    sodium_mg: 771
+    availableCarb_g: 22.8
   glycemic:
     gi: 22
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 54
   nutriScore:
     grade: A
     points: -3
@@ -241,13 +241,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 96
-    nr: 106.7
-    lim: 10.7
+    nrf: 95
+    nr: 106.6
+    lim: 11.6
     penalties:
-      satFat: 2.9
+      satFat: 3
       freeSugar: 0.3
-      sodium: 7.5
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -259,53 +259,52 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 101
+    copper: 100
     manganese: 100
     calcium: 81
     vitC: 73
-    thiamin: 72
+    thiamin: 71
     niacin: 53
     selenium: 47
     iron: 46
-    phosphorus: 39
     magnesium: 38
+    phosphorus: 38
     folate: 33
     zinc: 32
-    potassium: 30
+    potassium: 29
     vitE: 27
     vitB6: 25
-    riboflavin: 24
-    pantothenicAcid: 18
-    vitA: 14
+    riboflavin: 23
+    pantothenicAcid: 17
+    vitA: 13
     vitK: 13
   processing:
     minimallyProcessedPct: 38.9
-    ultraProcessedPct: 3.3
+    ultraProcessedPct: 2.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable broth"
       - "canned tomato sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.565
-    estimatedShare: 0.119
+    load: 18.405
+    estimatedShare: 0.112
     ratios:
-      oligos: 18.565
+      oligos: 18.405
       fructose: 1.023
       polyols: 0.148
       lactose: 0
     perServing:
-      fructan_g: 3.368
-      gos_g: 0.561
+      fructan_g: 3.337
+      gos_g: 0.56
       excessFructose_g: 0.154
       lactose_g: 0
       sorbitol_g: 0.03
       mannitol_g: 0
-      total_g: 4.113
+      total_g: 4.08
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

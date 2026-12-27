@@ -69,9 +69,9 @@ ingredients:
     quantity: 600
     unit: ml
     item: vegetable stock
-    grams: 560.5
+    grams: 600
     milliliters: 600
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: baked
   - raw: 300 ml oat milk, unsweetened
@@ -135,26 +135,26 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 503
-    energyKj: 2106
+    energyKcal: 502
+    energyKj: 2100
     protein_g: 21.8
-    fat_g: 23.7
-    satFat_g: 8.4
-    carbs_g: 54.4
-    fiber_g: 7.2
-    sugar_g: 13.3
-    sodium_mg: 1007
-    availableCarb_g: 47.1
+    fat_g: 23.9
+    satFat_g: 8.6
+    carbs_g: 53.7
+    fiber_g: 7.5
+    sugar_g: 12.9
+    sodium_mg: 1238
+    availableCarb_g: 46.1
   glycemic:
-    gi: 67
+    gi: 68
     gl: 27
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -166,14 +166,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.6
-    nr: 40.9
-    lim: 18.3
+    nrf: 19.8
+    nr: 40.4
+    lim: 20.6
     penalties:
-      satFat: 8.3
+      satFat: 8.6
       freeSugar: 1.2
-      sodium: 8.7
-    coverage: 1
+      sodium: 10.7
+    coverage: 0.99
     energySources:
       - name: "whole-wheat sourdough bread"
         pct: 36
@@ -184,54 +184,52 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 87
+    manganese: 86
     selenium: 53
-    niacin: 46
-    thiamin: 37
+    niacin: 45
     calcium: 37
     phosphorus: 35
-    copper: 33
+    thiamin: 34
+    copper: 31
     zinc: 28
     vitE: 27
-    riboflavin: 26
-    vitB6: 25
-    pantothenicAcid: 22
+    vitB6: 24
+    riboflavin: 23
     magnesium: 21
+    pantothenicAcid: 20
     vitB12: 17
     folate: 16
     choline: 16
     iron: 16
-    vitA: 15
-    vitK: 15
-    potassium: 11
+    vitK: 14
+    vitA: 13
     vitC: 10
+    potassium: 10
   processing:
-    minimallyProcessedPct: 31.8
-    ultraProcessedPct: 1.5
+    minimallyProcessedPct: 31.9
+    ultraProcessedPct: 0
     band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable stock"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.881
-    estimatedShare: 0.056
+    load: 28.398
+    estimatedShare: 0.041
     ratios:
-      oligos: 28.881
+      oligos: 28.398
       fructose: 0.02
       polyols: 0
       lactose: 0.013
     perServing:
-      fructan_g: 5.405
-      gos_g: 0.473
+      fructan_g: 5.312
+      gos_g: 0.469
       excessFructose_g: 0.003
       lactose_g: 0.013
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.894
+      total_g: 5.797
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

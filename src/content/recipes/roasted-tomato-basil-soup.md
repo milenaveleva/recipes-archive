@@ -67,9 +67,9 @@ ingredients:
     quantity: 360
     unit: ml
     item: vegetable broth
-    grams: 336.3
+    grams: 360
     milliliters: 360
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -127,23 +127,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1109
+    energyKcal: 264
+    energyKj: 1105
     protein_g: 11.1
-    fat_g: 4.9
-    satFat_g: 0.8
-    carbs_g: 49.8
-    fiber_g: 11.4
-    sugar_g: 26.1
-    sodium_mg: 290
-    availableCarb_g: 38.4
+    fat_g: 5
+    satFat_g: 0.9
+    carbs_g: 49.4
+    fiber_g: 11.6
+    sugar_g: 25.8
+    sodium_mg: 429
+    availableCarb_g: 37.8
   glycemic:
     gi: 40
     gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -4
@@ -151,21 +151,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 8
     band: high
-    nrf: 86.7
-    nr: 99.8
-    lim: 13.1
+    nrf: 83.7
+    nr: 99.4
+    lim: 15.7
     penalties:
-      satFat: 1.4
+      satFat: 1.7
       freeSugar: 6.9
-      sodium: 4.8
-    coverage: 1
+      sodium: 7.1
+    coverage: 0.99
     energySources:
       - name: "vine tomatoes"
         pct: 32
@@ -177,50 +177,48 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 72
-    copper: 55
+    copper: 54
     manganese: 53
-    vitK: 47
-    thiamin: 43
+    vitK: 46
+    thiamin: 42
     vitB6: 36
-    niacin: 34
     potassium: 34
+    niacin: 33
     folate: 25
     vitE: 24
     magnesium: 24
-    vitA: 23
-    phosphorus: 20
-    iron: 18
+    vitA: 22
+    phosphorus: 19
+    iron: 17
     zinc: 16
-    pantothenicAcid: 15
-    riboflavin: 14
+    pantothenicAcid: 14
+    riboflavin: 13
     choline: 10
   processing:
-    minimallyProcessedPct: 95.7
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 96.1
+    ultraProcessedPct: 0
     band: minimally-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.714
-    estimatedShare: 0.209
+    load: 20.424
+    estimatedShare: 0.198
     ratios:
-      oligos: 20.714
+      oligos: 20.424
       fructose: 7.517
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.638
-      gos_g: 0.771
+      fructan_g: 3.582
+      gos_g: 0.769
       excessFructose_g: 1.127
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.536
+      total_g: 5.478
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

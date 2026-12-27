@@ -79,9 +79,9 @@ ingredients:
     quantity: 200
     unit: ml
     item: vegetable broth
-    grams: 186.8
+    grams: 200
     milliliters: 200
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: zucchini, optional
@@ -139,17 +139,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 717
-    energyKj: 3002
+    energyKj: 3000
     protein_g: 20.3
-    fat_g: 41.2
-    satFat_g: 7.3
-    carbs_g: 71.6
-    fiber_g: 10.2
-    sugar_g: 6.9
-    sodium_mg: 399
-    availableCarb_g: 61.1
+    fat_g: 41.3
+    satFat_g: 7.4
+    carbs_g: 71.3
+    fiber_g: 10.3
+    sugar_g: 6.7
+    sodium_mg: 476
+    availableCarb_g: 60.8
   glycemic:
-    gi: 47
+    gi: 48
     gl: 27
     giBand: low
     glBand: high
@@ -169,13 +169,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.8
-    nr: 43.3
-    lim: 7.6
+    nrf: 35.1
+    nr: 43.2
+    lim: 8.1
     penalties:
-      satFat: 5.1
+      satFat: 5.2
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat penne (or rigatoni or garganelli)"
@@ -189,51 +189,50 @@ nutrition:
   micronutrients:
     manganese: 129
     selenium: 122
-    vitK: 101
+    vitK: 100
     vitE: 70
     copper: 60
     vitC: 59
     niacin: 54
-    phosphorus: 34
-    magnesium: 33
+    phosphorus: 33
+    magnesium: 32
     zinc: 30
     vitB6: 29
     folate: 28
-    thiamin: 27
+    thiamin: 26
     iron: 25
-    riboflavin: 22
     pantothenicAcid: 22
+    riboflavin: 21
     calcium: 20
     vitA: 16
-    potassium: 11
+    potassium: 10
   processing:
-    minimallyProcessedPct: 81.8
-    ultraProcessedPct: 11
+    minimallyProcessedPct: 81.9
+    ultraProcessedPct: 10.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based cooking cream"
-      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.808
-    estimatedShare: 0.063
+    load: 23.647
+    estimatedShare: 0.057
     ratios:
-      oligos: 23.808
+      oligos: 23.647
       fructose: 3.112
       polyols: 1.153
       lactose: 0.244
     perServing:
-      fructan_g: 4.392
-      gos_g: 0.519
+      fructan_g: 4.361
+      gos_g: 0.518
       excessFructose_g: 0.467
       lactose_g: 0.244
       sorbitol_g: 0.231
       mannitol_g: 0
-      total_g: 5.853
+      total_g: 5.82
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

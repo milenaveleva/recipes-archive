@@ -52,7 +52,7 @@ ingredients:
     note: low-sodium
     grams: 950
     milliliters: 950
-    fdcId: 9000130
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -106,26 +106,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 170
-    energyKj: 710
-    protein_g: 14.9
-    fat_g: 6
-    satFat_g: 1
-    carbs_g: 17.4
-    fiber_g: 6.5
-    sugar_g: 9.1
-    sodium_mg: 743
-    availableCarb_g: 10.9
+    energyKcal: 173
+    energyKj: 722
+    protein_g: 15.9
+    fat_g: 6.9
+    satFat_g: 1.9
+    carbs_g: 15.4
+    fiber_g: 7.5
+    sugar_g: 6.1
+    sodium_mg: 2532
+    availableCarb_g: 7.9
   glycemic:
-    gi: 26
+    gi: 38
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -135,23 +135,23 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
-    score: 7
+    score: 5
     band: moderate
-    nrf: 62.6
-    nr: 89.3
-    lim: 26.6
+    nrf: 19.2
+    nr: 89.7
+    lim: 70.5
     penalties:
-      satFat: 2.9
-      freeSugar: 4.6
-      sodium: 19
-    coverage: 1
+      satFat: 5.6
+      freeSugar: 1.1
+      sodium: 63.8
+    coverage: 0.89
     energySources:
       - name: "extra-firm tofu"
-        pct: 53
+        pct: 52
       - name: "shiitake mushrooms"
         pct: 12
       - name: "low-sodium vegetable broth"
-        pct: 9
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -159,7 +159,7 @@ nutrition:
     pantothenicAcid: 50
     copper: 49
     vitK: 48
-    niacin: 46
+    niacin: 47
     selenium: 38
     vitB6: 36
     riboflavin: 28
@@ -168,37 +168,35 @@ nutrition:
     zinc: 24
     vitC: 18
     iron: 18
-    magnesium: 18
     folate: 17
-    potassium: 15
+    magnesium: 17
+    potassium: 14
     thiamin: 10
   processing:
-    minimallyProcessedPct: 28.7
-    ultraProcessedPct: 9.2
+    minimallyProcessedPct: 28.2
+    ultraProcessedPct: 0
     band: moderately-processed
-    containsUltraProcessed: true
-    ultraProcessedIngredients:
-      - "low-sodium vegetable broth"
+    containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.938
-    estimatedShare: 0.382
+    load: 11.606
+    estimatedShare: 0.209
     ratios:
-      oligos: 14.938
+      oligos: 11.606
       fructose: 0.219
       polyols: 0.706
       lactose: 0
     perServing:
-      fructan_g: 2.764
-      gos_g: 0.275
+      fructan_g: 2.194
+      gos_g: 0.179
       excessFructose_g: 0.033
       lactose_g: 0
       sorbitol_g: 0.049
       mannitol_g: 0.141
-      total_g: 3.262
+      total_g: 2.596
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

@@ -141,29 +141,29 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 653
-    energyKj: 2731
+    energyKcal: 649
+    energyKj: 2714
     protein_g: 47.2
     fat_g: 17.1
     satFat_g: 2
     carbs_g: 79.7
-    fiber_g: 4.7
-    sugar_g: 13.4
+    fiber_g: 6.6
+    sugar_g: 14
     sodium_mg: 1909
-    availableCarb_g: 75
+    availableCarb_g: 73.1
   glycemic:
-    gi: 65
+    gi: 66
     gl: 46
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 93
   nutriScore:
     grade: B
     points: 2
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -172,17 +172,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.1
-    nr: 45.1
+    nrf: 29.4
+    nr: 46.5
     lim: 17.1
     penalties:
       satFat: 1.6
       freeSugar: 2.8
-      sodium: 12.7
-    coverage: 0.98
+      sodium: 12.8
+    coverage: 0.99
     energySources:
       - name: "brown rice"
-        pct: 41
+        pct: 42
       - name: "raw prawns"
         pct: 25
       - name: "sunflower oil"

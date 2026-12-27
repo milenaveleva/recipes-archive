@@ -84,9 +84,9 @@ ingredients:
     quantity: 500
     unit: ml
     item: vegetable stock
-    grams: 507
+    grams: 500
     milliliters: 500
-    fdcId: 171583
+    fdcId: 9000188
     matchConfidence: medium
     cooking: boiled
   - raw: 30 g gochujang
@@ -142,18 +142,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 344
-    energyKj: 1438
-    protein_g: 8.5
-    fat_g: 8.4
-    satFat_g: 1.5
-    carbs_g: 59.5
-    fiber_g: 1.6
-    sugar_g: 5.5
-    sodium_mg: 802
-    availableCarb_g: 57.9
+    energyKcal: 342
+    energyKj: 1431
+    protein_g: 8.4
+    fat_g: 8.5
+    satFat_g: 1.7
+    carbs_g: 58.8
+    fiber_g: 1.9
+    sugar_g: 5
+    sodium_mg: 965
+    availableCarb_g: 56.9
   glycemic:
-    gi: 81
+    gi: 82
     gl: 45
     giBand: high
     glBand: high
@@ -161,7 +161,7 @@ nutrition:
     measuredGiPct: 4
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -173,14 +173,14 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.4
-    nr: 19
-    lim: 14.6
+    nrf: 1.2
+    nr: 18.2
+    lim: 17.1
     penalties:
-      satFat: 2.2
+      satFat: 2.5
       freeSugar: 2.3
-      sodium: 10.1
-    coverage: 1
+      sodium: 12.3
+    coverage: 0.99
     energySources:
       - name: "brown-rice cakes"
         pct: 64
@@ -191,41 +191,39 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 17
-    riboflavin: 17
+    vitK: 16
+    riboflavin: 15
     selenium: 14
     vitB12: 13
-    niacin: 11
-    pantothenicAcid: 10
+    niacin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 92.9
-    ultraProcessedPct: 6.5
+    minimallyProcessedPct: 93.4
+    ultraProcessedPct: 4.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
-      - "vegetable stock"
       - "gochujang"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.787
-    estimatedShare: 0.125
+    load: 8.306
+    estimatedShare: 0.075
     ratios:
-      oligos: 8.787
+      oligos: 8.306
       fructose: 1.286
       polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 1.689
-      gos_g: 0.085
+      fructan_g: 1.596
+      gos_g: 0.082
       excessFructose_g: 0.193
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 1.968
+      total_g: 1.872
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

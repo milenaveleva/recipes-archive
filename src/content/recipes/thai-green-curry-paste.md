@@ -119,52 +119,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 72
-    energyKj: 303
+    energyKcal: 68
+    energyKj: 283
     protein_g: 2.7
     fat_g: 0.6
     satFat_g: 0.1
     carbs_g: 15.3
-    fiber_g: 2.6
-    sugar_g: 3.6
+    fiber_g: 5
+    sugar_g: 4.4
     sodium_mg: 140
-    availableCarb_g: 12.7
+    availableCarb_g: 10.3
   glycemic:
-    gi: 36
+    gi: 48
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 4
+    measuredGiPct: 6
   nutriScore:
     grade: A
-    points: -3
+    points: -5
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 9
     band: high
-    nrf: 131.9
-    nr: 141
-    lim: 9
+    nrf: 154.1
+    nr: 163.8
+    lim: 9.7
     penalties:
-      satFat: 0.6
+      satFat: 0.7
       freeSugar: 0
-      sodium: 8.4
-    coverage: 0.81
+      sodium: 9
+    coverage: 0.86
     energySources:
       - name: "shallot"
-        pct: 20
-      - name: "lemongrass stalks"
-        pct: 19
+        pct: 21
       - name: "garlic cloves"
-        pct: 16
+        pct: 17
+      - name: "white miso"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -175,7 +175,7 @@ nutrition:
     vitB6: 16
     iron: 14
   processing:
-    minimallyProcessedPct: 84.3
+    minimallyProcessedPct: 83.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

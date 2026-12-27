@@ -135,7 +135,7 @@ nutrition:
     carbs_g: 50.6
     fiber_g: 9.1
     sugar_g: 19.8
-    sodium_mg: 215
+    sodium_mg: 179
     availableCarb_g: 41.1
   glycemic:
     gi: 49
@@ -146,7 +146,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -157,13 +157,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.6
+    nrf: 44.1
     nr: 48.3
-    lim: 4.7
+    lim: 4.2
     penalties:
       satFat: 2
       freeSugar: 0
-      sodium: 2.7
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "steel-cut oats"
@@ -190,7 +190,7 @@ nutrition:
     vitE: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 79.3
+    minimallyProcessedPct: 90.4
     ultraProcessedPct: 9.6
     band: minimally-processed
     containsUltraProcessed: true
