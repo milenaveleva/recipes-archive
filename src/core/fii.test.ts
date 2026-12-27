@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { describe, it, expect } from 'vitest';
 import {
   foodFII,
@@ -15,6 +16,7 @@ import {
 import { computeInflammationDetail } from './inflammation';
 import { cmlFor } from './dietaryAge';
 import ageData from '../data/dietary-age.json';
+import fiiParameters from '../data/fii-parameters.json';
 import classesData from '../data/fii-food-classes.json';
 import { nutrientsFor, bioactiveTable, type PolyphenolTable } from './recipeScore';
 import type { NutrientVector } from './types';
@@ -342,7 +344,7 @@ describe('food classes cover the recipes', () => {
 });
 
 describe('zero point', () => {
-  it('reads the average diet (Shivappa 2014 Table 2 global means) as neutral to mildly pro', () => {
+  it('reads the average diet (Shivappa 2014 Table 2 global means) as neutral, just on the pro side', () => {
     // A day's intake as one composition: 2,056 kcal with the table's global mean fibre,
     // vitamins C and E, magnesium, saturated and trans fat and n-3 (as ALA). Free sugar
     // and carotenoids are not in the table, so they are left unknown.
@@ -353,9 +355,27 @@ describe('zero point', () => {
     const s = scoreComposition([{ grams: 100, nutrients: day }])!;
     // The zero point holds protective nutrients at the average diet's density with NO limit
     // nutrients; the average diet exceeds the WHO saturated- and trans-fat limits (12.5 % and
-    // 1.4 % of energy), so it lands on the mildly pro side, not at zero.
-    expect(s.tag).toBeGreaterThan(PARAMS.bands.mildlyAntiMax);
-    expect(s.tag).toBeLessThanOrEqual(PARAMS.bands.mildlyProMax);
+    // 1.4 % of energy), so it lands just on the pro side of zero, inside the neutral band.
+    expect(s.raw).toBeCloseTo(0.1, 1);
+    expect(s.raw).toBeGreaterThan(0);
+    expect(s.tag).toBeLessThanOrEqual(PARAMS.bands.neutralMax);
+  });
+
+  it('states the table\'s own total weight and reference-dish score in its texts', () => {
+    const total = totalWeight();
+    const protective = PARAMS.parameters.filter((p) => p.scale === 'protective').reduce((s, p) => s + p.weight, 0);
+    const reference = (protective / total / PARAMS.rawScale).toFixed(2);
+    const doc = (fiiParameters as unknown as { _doc: string })._doc;
+    const readme = readFileSync(new URL('../data/README.md', import.meta.url), 'utf8');
+    expect(doc).toContain(`reads −${reference} (the protective terms' share of the table weight, ${protective} of ${total})`);
+    expect(readme).toContain(`fixed total weight (${total})`);
+  });
+
+  it('gives half weight to a nutrient whose trials moved one marker', () => {
+    const weight = (k: string) => PARAMS.parameters.find((p) => p.key === k)!.weight;
+    for (const k of ['fiber', 'vitC', 'vitE', 'magnesium']) expect(weight(k), k).toBe(0.5);
+    expect((PARAMS.parameters.find((p) => p.key === 'polyphenols')!.fields as Record<string, number>).flavanones_mg).toBe(0.5);
+    expect(weight('omega3')).toBe(1);
   });
 });
 

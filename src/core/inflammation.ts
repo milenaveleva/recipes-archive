@@ -9,8 +9,8 @@
  * The five bands are fixed edges on the score axis (fii-parameters.json `bands`), symmetric
  * about its zero point: protective nutrients at the average diet's density (Shivappa 2014
  * global means, approximated per kcal) and no free sugar, saturated or industrial trans fat.
- * The average diet itself reads mildly pro, because it exceeds the WHO saturated- and
- * trans-fat limits. Labels are relative — "anti-inflammatory" means a clearly better profile
+ * The average diet itself reads neutral, slightly on the pro side (about +0.1), because it
+ * exceeds the WHO saturated- and trans-fat limits. Labels are relative — "anti-inflammatory" means a clearly better profile
  * than that reference, never a clinical category. Diet-level inflammation scores explain at
  * most ~2 % of biomarker variance (Lécuyer 2023), so this is an estimate for comparing dishes,
  * not a prediction of anyone's CRP.
