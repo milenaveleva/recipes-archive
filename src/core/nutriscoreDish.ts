@@ -145,7 +145,21 @@ export function bakingYieldFor(course: string | null | undefined, title: string 
 /** A title that names a cold emulsified sauce (FAQ V11: not in the fats category). */
 const COLD_EMULSION_TITLE = /\b(vinaigrettes?|dressings?|mayo|mayonnaise|aioli|aïoli|allioli|remoulade|rémoulade)\b/i;
 /** A frozen dessert made mostly of cream is an ice cream, a general food, not a cream. */
-const FROZEN_DESSERT = /\b(ice[- ]cream|gelato|semifreddo|sorbet|granita|kulfi|parfait|frozen|iced dessert|frozen yog(?:h)?urt|nice cream|popsicles?|ice lollies|ice pops?|lollies)\b/i;
+const FROZEN_DESSERT = /\b(ice[- ]cream|gelato|semifreddo|sorbet|granita|kulfi|iced desserts?|nice cream|popsicles?|ice lollies|ice pops?|lollies)\b/i;
+/** "Frozen" names a frozen dessert only beside a dessert word (frozen herb-butter cubes are a fat). */
+const FROZEN = /\bfrozen\b/i;
+const DESSERT_WORD = /\b(desserts?|yog(?:h)?urts?|creams?|custards?|bananas?|cheesecakes?|mousses?|cakes?|b[uû]che|pies?|bonbons?|treats?|bark|bites|drops|dots|bars?|slush(?:ies)?|sweets?)\b/i;
+/** A parfait is a frozen dessert only when frozen (a chicken-liver or whipped-cream parfait is not). */
+const PARFAIT = /\bparfaits?\b/i;
+const FROZEN_CONTEXT = /\b(frozen|iced|glac[eé]e?|semifreddo)(?![a-z])/i;
+
+/** A title naming a frozen dessert. */
+export function isFrozenDessertTitle(title: string | null | undefined): boolean {
+  const t = title ?? '';
+  if (FROZEN_DESSERT.test(t)) return true;
+  if (FROZEN.test(t) && DESSERT_WORD.test(t)) return true;
+  return PARFAIT.test(t) && FROZEN_CONTEXT.test(t);
+}
 /** An acid or emulsifying line that makes an uncooked oil mixture a vinaigrette. */
 const EMULSION_ACID = /\b(vinegar|lemon juice|lime juice|juice of|juiced|mustard)\b/i;
 
@@ -291,7 +305,7 @@ export function dishNutriScore(lines: NutriLine[], options: NutriDishOptions = {
   if (options.nutriCategory) category = options.nutriCategory;
   else if (course === 'drink') category = 'beverage';
   else if (nut / mass > 0.5) category = 'fat-oil-nut-seed';
-  else if (oil / mass > 0.5 && !emulsifier && !isColdEmulsifiedSauce(lines, options.title) && !FROZEN_DESSERT.test(options.title ?? '')) category = 'fat-oil-nut-seed';
+  else if (oil / mass > 0.5 && !emulsifier && !isColdEmulsifiedSauce(lines, options.title) && !isFrozenDessertTitle(options.title)) category = 'fat-oil-nut-seed';
   else category = 'general';
 
   const fvlNumerator = fvlGrams + (category === 'fat-oil-nut-seed' ? oilFvlGrams : 0);

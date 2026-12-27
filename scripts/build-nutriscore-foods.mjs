@@ -248,7 +248,7 @@ export function classify(f) {
   }
   if (/\btamarind\b/i.test(d) && /\b(paste|concentrate)\b/i.test(d)) return { fvl: 2, group: `${code} ${label}, concentrated pulp`, rule: 'fvl:concentrate' };
   // Packing media and compound names that are not a processing step.
-  const dp = d.replace(/\b(?:packed |canned |preserved )?in (?:extra virgin )?(?:olive )?(?:oil|brine|water|its own juice|own juice|juice|vinegar)\b|\bw\/ ?(?:\w+ )?oils?\b|\bdrained(?: solids)?\b|\boil[- ]cured\b|\bbutter ?beans?\b|\bbutterhead\b|\bbuttercup\b|\bbutternut\b|\bwater ?melons?\b|\bwater ?cress\b|\bwater spinach\b/g, ' ');
+  const dp = d.replace(/\b(?:packed |canned |preserved )?in (?:extra virgin )?(?:olive )?(?:oil|brine|water|its own juice|own juice|juice|vinegar)\b|\bw\/ ?(?:\w+ )?oils?\b|\bdrained(?: solids)?\b|\boil[- ]cured\b|\bbutter ?beans?\b|\bbread[- ]and[- ]butter\b|\bbutterhead\b|\bbuttercup\b|\bbutternut\b|\bwater ?melons?\b|\bwater ?cress\b|\bwater spinach\b/g, ' ');
   if (PROCESSED_OUT.test(dp)) {
     // Tomato sauce / passata / purée is a minimally processed purée.
     if (/\btomato(?:es)?\b/i.test(d) && /\b(sauce|passata|pur[eé]e|crushed)\b/i.test(d) && !/\b(ketchup|catsup|soup|barbecue|bbq|chili sauce|pasta sauce with|meat|cheese|cream)\b/i.test(d)) {

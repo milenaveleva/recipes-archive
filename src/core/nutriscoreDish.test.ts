@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { parse as parseYaml } from 'yaml';
-import { bakingYieldFor, dishNutriScore, euEnergyKj, isColdEmulsifiedSauce, SIMMER_LOSS, BAKING_YIELD, type NutriLine, type NutriFood } from './nutriscoreDish';
+import { bakingYieldFor, dishNutriScore, euEnergyKj, isColdEmulsifiedSauce, isFrozenDessertTitle, SIMMER_LOSS, BAKING_YIELD, type NutriLine, type NutriFood } from './nutriscoreDish';
 import { computeNutriScore, fvlShare } from './nutriscore';
 import { computeScores } from './score';
 import type { NutrientVector } from './types';
@@ -186,6 +186,13 @@ describe('category', () => {
     expect(dishNutriScore([line(60, OLIVE_OIL, { class: 'oil' }, { cooking: 'fried' }), line(40, GARLIC, { fvl: 1 }, { cooking: 'fried' })], { course: 'Condiment' })!.category).toBe('fat-oil-nut-seed');
     // An ice cream is a general food, however much cream it holds.
     expect(dishNutriScore([line(270, CREAM, { class: 'oil', rule: 'cream' }), line(30, RAISINS)], { course: 'Dessert', title: 'No-churn vanilla ice cream' })!.category).toBe('general');
+    // Frozen desserts stay general; a frozen fat, an unfrozen parfait and a liver parfait stay fats.
+    const creamy = (title: string) => dishNutriScore([line(270, CREAM, { class: 'oil', rule: 'cream' }), line(30, RAISINS)], { course: 'Dessert', title })!.category;
+    for (const title of ['Frozen Peanut Butter Cheesecake', 'Frozen Yogurt Drops', 'Banana Frozen Yoghurt Bark', 'Frozen Raspberry Parfait', 'Parfait glacé', 'Iced dessert', 'Kulfi']) expect(creamy(title), title).toBe('general');
+    for (const title of ['Frozen herb-butter cubes', 'Whipped Cream Parfait', 'Chicken Liver Parfait', 'Frozen garlic butter']) expect(creamy(title), title).toBe('fat-oil-nut-seed');
+    expect(isFrozenDessertTitle('Frozen Chocolate Cherry Bonbons')).toBe(true);
+    expect(isFrozenDessertTitle('Baked Frozen Tofu')).toBe(false);
+    expect(isFrozenDessertTitle('Berry Parfait Cups')).toBe(false);
     // Exactly half is not more than half.
     expect(dishNutriScore([line(50, OLIVE_OIL, { class: 'oil' }, { cooking: 'baked' }), line(50, TOMATO, { fvl: 1 }, { cooking: 'baked' })], { course: 'Side Dish' })!.category).toBe('general');
   });

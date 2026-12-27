@@ -56,6 +56,14 @@ describe('Nutri-Score food classification', () => {
     expect(c('Beets, powder', { water_g: 5 }).fvl).toBeUndefined();
   });
 
+  it('counts bread-and-butter pickles as cucumber pickles, not as bread or butter', () => {
+    const sweet = c('Pickles, cucumber, sweet (includes bread and butter pickles)', { water_g: 79 });
+    expect(sweet.fvl).toBe(1);
+    expect(sweet.class).toBeUndefined();
+    expect(c('Pickles, cucumber, sweet, low sodium (includes bread and butter pickles)', { water_g: 79 }).fvl).toBe(1);
+    expect(c('Pickles, cucumber, dill or kosher dill', { water_g: 94 }).fvl).toBe(1);
+  });
+
   it('counts 100 % juice, not nectars, drinks or undiluted concentrate', () => {
     expect(c('Orange juice, raw').fvl).toBe(1);
     expect(c('Apricot nectar, canned').fvl).toBeUndefined();
