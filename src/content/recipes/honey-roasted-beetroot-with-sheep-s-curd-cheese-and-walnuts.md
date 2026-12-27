@@ -114,8 +114,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 407
-    energyKj: 1703
+    energyKcal: 410
+    energyKj: 1714
     protein_g: 12.2
     fat_g: 27.5
     satFat_g: 7.7
@@ -145,21 +145,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.1
-    nr: 37
-    lim: 23
+    nrf: 14
+    nr: 36.8
+    lim: 22.8
     penalties:
-      satFat: 9.5
+      satFat: 9.4
       freeSugar: 4.3
       sodium: 9.1
     coverage: 1
     energySources:
       - name: "sheep's curd cheese"
         pct: 25
-      - name: "walnuts"
-        pct: 22
       - name: "extra virgin olive oil"
         pct: 22
+      - name: "walnuts"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -183,8 +183,8 @@ nutrition:
     iron: 14
     thiamin: 13
   processing:
-    minimallyProcessedPct: 73.5
-    ultraProcessedPct: 1.5
+    minimallyProcessedPct: 73.6
+    ultraProcessedPct: 1.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

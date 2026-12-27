@@ -157,7 +157,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: white miso
-    grams: 17
+    grams: 17.2
     milliliters: 14.7868
     fdcId: 81017044
     matchConfidence: high
@@ -226,18 +226,18 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 604
-    energyKj: 2529
+    energyKcal: 606
+    energyKj: 2537
     protein_g: 38.6
     fat_g: 8.7
     satFat_g: 1.2
-    carbs_g: 102.6
+    carbs_g: 101.8
     fiber_g: 19.4
     sugar_g: 19.6
-    sodium_mg: 953
-    availableCarb_g: 83.2
+    sodium_mg: 954
+    availableCarb_g: 82.4
   glycemic:
-    gi: 23
+    gi: 22
     gl: 18
     giBand: low
     glBand: medium
@@ -257,13 +257,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.6
-    nr: 62.4
-    lim: 9.9
+    nrf: 52.4
+    nr: 62.2
+    lim: 9.8
     penalties:
       satFat: 1
       freeSugar: 2
-      sodium: 6.9
+      sodium: 6.8
     coverage: 0.99
     energySources:
       - name: "green lentil penne"
@@ -294,7 +294,7 @@ nutrition:
     choline: 21
     calcium: 11
   processing:
-    minimallyProcessedPct: 88.7
+    minimallyProcessedPct: 88.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

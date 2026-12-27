@@ -101,7 +101,7 @@ ingredients:
     quantity: 250
     unit: ml
     item: plant-based whipping cream
-    grams: 250
+    grams: 253.6
     milliliters: 250
     fdcId: 82011214
     matchConfidence: medium
@@ -140,7 +140,7 @@ ingredients:
     quantity: 100
     unit: ml
     item: plant-based cooking cream
-    grams: 100
+    grams: 101.4
     milliliters: 100
     fdcId: 82011214
     matchConfidence: high
@@ -156,11 +156,11 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 941
-    energyKj: 3937
+    energyKcal: 943
+    energyKj: 3946
     protein_g: 19.5
-    fat_g: 50.1
-    satFat_g: 7.8
+    fat_g: 50.3
+    satFat_g: 7.9
     carbs_g: 104.6
     fiber_g: 5.6
     sugar_g: 44.5
@@ -186,7 +186,7 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.5
+    nrf: 10.6
     nr: 23.5
     lim: 12.9
     penalties:
@@ -198,14 +198,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 27
       - name: "whole-wheat flour"
-        pct: 19
+        pct: 18
       - name: "honey"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 95
-    vitE: 83
+    vitE: 84
     selenium: 58
     copper: 48
     niacin: 37
@@ -224,8 +224,8 @@ nutrition:
     folate: 13
     potassium: 10
   processing:
-    minimallyProcessedPct: 79.7
-    ultraProcessedPct: 14.3
+    minimallyProcessedPct: 79.5
+    ultraProcessedPct: 14.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -239,18 +239,18 @@ nutrition:
     load: 15.918
     estimatedShare: 0
     ratios:
-      oligos: 4.318
+      oligos: 4.341
       fructose: 15.918
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.609
-      gos_g: 0.685
+      fructan_g: 0.61
+      gos_g: 0.692
       excessFructose_g: 2.388
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.682
+      total_g: 3.689
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

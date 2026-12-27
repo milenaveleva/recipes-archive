@@ -132,8 +132,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 998
+    energyKcal: 240
+    energyKj: 1004
     protein_g: 13.2
     fat_g: 8
     satFat_g: 1.4
@@ -143,12 +143,12 @@ nutrition:
     sodium_mg: 165
     availableCarb_g: 25.3
   glycemic:
-    gi: 48
+    gi: 49
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 100
   nutriScore:
     grade: A
     points: -5
@@ -163,9 +163,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73
-    nr: 80.8
-    lim: 7.9
+    nrf: 72.5
+    nr: 80.3
+    lim: 7.8
     penalties:
       satFat: 3
       freeSugar: 1.8
@@ -173,10 +173,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "spaghetti squash"
-        pct: 41
-      - name: "prawns"
-        pct: 22
+        pct: 40
       - name: "extra virgin olive oil"
+        pct: 21
+      - name: "prawns"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder

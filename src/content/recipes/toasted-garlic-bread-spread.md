@@ -94,16 +94,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 307
-    energyKj: 1286
+    energyKcal: 308
+    energyKj: 1287
     protein_g: 8.8
     fat_g: 18.5
     satFat_g: 2.7
-    carbs_g: 28.4
+    carbs_g: 28.3
     fiber_g: 4.2
     sugar_g: 3
     sodium_mg: 293
-    availableCarb_g: 24.2
+    availableCarb_g: 24.1
   glycemic:
     gi: 74
     gl: 17
@@ -127,11 +127,11 @@ nutrition:
     band: moderate
     nrf: 26.1
     nr: 36.3
-    lim: 10.2
+    lim: 10.1
     penalties:
       satFat: 4.5
       freeSugar: 1.5
-      sodium: 4.2
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "stale whole-wheat bread"
@@ -154,8 +154,8 @@ nutrition:
     zinc: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 48.5
-    ultraProcessedPct: 51.5
+    minimallyProcessedPct: 48.4
+    ultraProcessedPct: 51.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

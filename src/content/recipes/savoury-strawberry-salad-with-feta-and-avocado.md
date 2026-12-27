@@ -107,8 +107,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1924
+    energyKcal: 464
+    energyKj: 1943
     protein_g: 13.8
     fat_g: 37.2
     satFat_g: 10.8
@@ -131,19 +131,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 46.2
-    nr: 69
-    lim: 22.8
+    nrf: 45.8
+    nr: 68.4
+    lim: 22.6
     penalties:
-      satFat: 11.7
+      satFat: 11.6
       freeSugar: 1.3
-      sodium: 9.8
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "feta cheese"
@@ -176,7 +176,7 @@ nutrition:
     selenium: 16
     vitK: 15
   processing:
-    minimallyProcessedPct: 70.6
+    minimallyProcessedPct: 70.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -52,6 +52,8 @@ describe('energy (EU Annex XIV factors)', () => {
     expect(euEnergyKj({ protein_g: 10, fat_g: 10, carbs_g: 15, fiber_g: 5 })).toBe(750);
   });
   it('falls back to the stored kJ, then to kcal × 4.184', () => {
+    // Organic acids at 13 kJ/g (vinegar: 6 g acetic acid, no other macros → 78 kJ).
+    expect(euEnergyKj({ protein_g: 0, fat_g: 0, carbs_g: 0, organicAcids_g: 6 })).toBe(78);
     expect(euEnergyKj({ energyKj: 123 })).toBe(123);
     expect(euEnergyKj({ energyKcal: 100 })).toBeCloseTo(418.4, 5);
   });
@@ -176,8 +178,21 @@ describe('category', () => {
     expect(dishNutriScore([line(240, OLIVE_OIL, { class: 'oil', oilFvl: 1 }), line(12, GARLIC, { fvl: 1 })], { course: 'Condiment' })!.category).toBe('fat-oil-nut-seed');
   });
 
+  it('scores a dish more than half oil, butter or cream as a fat, by product type (FAQ V11)', () => {
+    const CREAM: NutrientVector = { energyKcal: 340, protein_g: 2, fat_g: 36, satFat_g: 23, carbs_g: 3, fiber_g: 0, sugar_g: 3, sodium_mg: 30 };
+    // Whipped cream with a little sugar: 90 % cream, far below 80 % fat, still a cream product.
+    expect(dishNutriScore([line(270, CREAM, { class: 'oil', rule: 'cream' }), line(30, RAISINS)], { course: 'Dessert', title: 'Whipped cream' })!.category).toBe('fat-oil-nut-seed');
+    // A garlic-infused oil and a herb butter, cooked or not.
+    expect(dishNutriScore([line(60, OLIVE_OIL, { class: 'oil' }, { cooking: 'fried' }), line(40, GARLIC, { fvl: 1 }, { cooking: 'fried' })], { course: 'Condiment' })!.category).toBe('fat-oil-nut-seed');
+    // An ice cream is a general food, however much cream it holds.
+    expect(dishNutriScore([line(270, CREAM, { class: 'oil', rule: 'cream' }), line(30, RAISINS)], { course: 'Dessert', title: 'No-churn vanilla ice cream' })!.category).toBe('general');
+    // Exactly half is not more than half.
+    expect(dishNutriScore([line(50, OLIVE_OIL, { class: 'oil' }, { cooking: 'baked' }), line(50, TOMATO, { fvl: 1 }, { cooking: 'baked' })], { course: 'Side Dish' })!.category).toBe('general');
+  });
+
   it('keeps a vinaigrette, a mayonnaise and a nut-light dish general', () => {
-    expect(dishNutriScore([line(60, OLIVE_OIL, { class: 'oil' }), line(40, VINEGAR)], { course: 'Sauce' })!.category).toBe('general');
+    expect(dishNutriScore([line(60, OLIVE_OIL, { class: 'oil' }, { raw: '60 g olive oil' }), line(40, VINEGAR, {}, { raw: '40 ml red wine vinegar' })], { course: 'Sauce' })!.category).toBe('general');
+    expect(dishNutriScore([line(70, OLIVE_OIL, { class: 'oil' }), line(30, TOMATO, { fvl: 1 })], { course: 'Sauce', title: 'Tomato dressing' })!.category).toBe('general');
     expect(dishNutriScore([line(85, OLIVE_OIL, { class: 'oil' }), line(15, EGG_YOLK, { class: 'egg' })], { course: 'Sauce' })!.category).toBe('general');
     expect(dishNutriScore([line(40, PEANUT_BUTTER, { class: 'nut' }), line(60, PASTA, { rule: 'out:cereal' })], { course: 'Main Course' })!.category).toBe('general');
   });

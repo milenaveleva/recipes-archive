@@ -98,7 +98,7 @@ ingredients:
     unit: tsp
     item: white miso
     note: dissolved in 2 tsp water
-    grams: 12
+    grams: 11.5
     milliliters: 9.85784
     fdcId: 81017044
     matchConfidence: medium
@@ -167,7 +167,7 @@ ingredients:
     quantity: 1.5
     unit: tsp
     item: white miso
-    grams: 9
+    grams: 8.6
     milliliters: 7.39338
     fdcId: 81017044
     matchConfidence: high
@@ -193,16 +193,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1806
+    energyKcal: 431
+    energyKj: 1802
     protein_g: 24.2
     fat_g: 13.8
     satFat_g: 1.9
-    carbs_g: 58.6
-    fiber_g: 12.3
+    carbs_g: 57.7
+    fiber_g: 12.2
     sugar_g: 5.1
-    sodium_mg: 831
-    availableCarb_g: 46.4
+    sodium_mg: 820
+    availableCarb_g: 45.5
   glycemic:
     gi: 45
     gl: 18
@@ -224,13 +224,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.1
+    nrf: 51.2
     nr: 62
-    lim: 10.9
+    lim: 10.8
     penalties:
       satFat: 2.2
       freeSugar: 0.3
-      sodium: 8.4
+      sodium: 8.3
     coverage: 0.99
     energySources:
       - name: "white beans"
@@ -247,7 +247,7 @@ nutrition:
     thiamin: 68
     magnesium: 68
     vitK: 57
-    phosphorus: 55
+    phosphorus: 54
     niacin: 46
     folate: 42
     zinc: 42
@@ -260,7 +260,7 @@ nutrition:
     pantothenicAcid: 17
     calcium: 14
   processing:
-    minimallyProcessedPct: 93.8
+    minimallyProcessedPct: 94
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

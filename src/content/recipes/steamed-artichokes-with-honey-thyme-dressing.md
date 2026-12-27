@@ -48,7 +48,7 @@ ingredients:
     quantity: 0.25
     unit: tsp
     item: mustard powder
-    grams: 0.6
+    grams: 0.5
     milliliters: 1.23223
     fdcId: 84005972
     matchConfidence: medium
@@ -76,16 +76,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 181
-    energyKj: 755
+    energyKcal: 180
+    energyKj: 751
     protein_g: 10.2
     fat_g: 0.6
     satFat_g: 0.1
-    carbs_g: 41.9
+    carbs_g: 40.6
     fiber_g: 16.5
     sugar_g: 12.1
     sodium_mg: 305
-    availableCarb_g: 25.3
+    availableCarb_g: 24.1
   glycemic:
     gi: 45
     gl: 5
@@ -107,13 +107,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 111.2
-    nr: 128.8
-    lim: 17.7
+    nrf: 111.7
+    nr: 129.5
+    lim: 17.8
     penalties:
       satFat: 0.3
       freeSugar: 10
-      sodium: 7.3
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "artichokes"

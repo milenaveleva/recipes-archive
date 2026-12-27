@@ -131,23 +131,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 616
-    energyKj: 2579
+    energyKcal: 622
+    energyKj: 2603
     protein_g: 49.3
     fat_g: 38.4
     satFat_g: 5.7
-    carbs_g: 21.1
+    carbs_g: 20.3
     fiber_g: 5.7
     sugar_g: 8.5
     sodium_mg: 389
-    availableCarb_g: 15.4
+    availableCarb_g: 14.7
   glycemic:
     gi: 31
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: -1
@@ -162,19 +162,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.5
-    nr: 62
-    lim: 7.5
+    nrf: 54
+    nr: 61.4
+    lim: 7.4
     penalties:
-      satFat: 4.7
+      satFat: 4.6
       freeSugar: 0.1
       sodium: 2.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 54
+        pct: 53
       - name: "fresh tuna steaks"
-        pct: 32
+        pct: 31
       - name: "carrots"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)

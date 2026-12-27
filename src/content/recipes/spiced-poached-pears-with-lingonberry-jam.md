@@ -89,16 +89,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 87
-    energyKj: 366
+    energyKcal: 88
+    energyKj: 370
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 23.4
+    carbs_g: 23.3
     fiber_g: 2.4
     sugar_g: 17.5
     sodium_mg: 4
-    availableCarb_g: 18.9
+    availableCarb_g: 18.7
   glycemic:
     gi: 49
     gl: 9
@@ -120,11 +120,11 @@ nutrition:
     score: 2
     band: poor
     nrf: 0.8
-    nr: 25.2
-    lim: 24.4
+    nr: 24.9
+    lim: 24.1
     penalties:
       satFat: 0.1
-      freeSugar: 24
+      freeSugar: 23.8
       sodium: 0.2
     coverage: 1
     energySources:
@@ -133,12 +133,12 @@ nutrition:
       - name: "honey"
         pct: 28
       - name: "lingonberry jam"
-        pct: 28
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 72.4
-    ultraProcessedPct: 27.6
+    minimallyProcessedPct: 72.7
+    ultraProcessedPct: 27.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

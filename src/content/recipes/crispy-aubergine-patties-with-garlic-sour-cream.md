@@ -142,8 +142,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 494
-    energyKj: 2066
+    energyKcal: 496
+    energyKj: 2077
     protein_g: 18.5
     fat_g: 33.3
     satFat_g: 8.7
@@ -151,7 +151,7 @@ nutrition:
     fiber_g: 10.1
     sugar_g: 11
     sodium_mg: 1006
-    availableCarb_g: 25
+    availableCarb_g: 24.9
   glycemic:
     gi: 57
     gl: 13
@@ -173,17 +173,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.7
-    nr: 47.9
-    lim: 18.3
+    nrf: 29.5
+    nr: 47.7
+    lim: 18.2
     penalties:
       satFat: 8.8
       freeSugar: 0.6
-      sodium: 8.9
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 36
+        pct: 35
       - name: "Trappista cheese"
         pct: 20
       - name: "whole-wheat breadcrumbs"

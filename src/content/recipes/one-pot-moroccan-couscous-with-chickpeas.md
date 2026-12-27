@@ -201,12 +201,12 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 622
-    energyKj: 2602
+    energyKcal: 625
+    energyKj: 2614
     protein_g: 19
     fat_g: 22
     satFat_g: 4
-    carbs_g: 95.1
+    carbs_g: 95
     fiber_g: 16.2
     sugar_g: 10.3
     sodium_mg: 429
@@ -232,14 +232,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48.2
-    nr: 54.6
+    nrf: 48
+    nr: 54.3
     lim: 6.4
     penalties:
       satFat: 3.2
       freeSugar: 0.2
       sodium: 3
-    coverage: 0.99
+    coverage: 0.98
     energySources:
       - name: "couscous"
         pct: 46

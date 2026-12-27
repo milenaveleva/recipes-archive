@@ -83,8 +83,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 615
-    energyKj: 2574
+    energyKcal: 619
+    energyKj: 2590
     protein_g: 30.8
     fat_g: 29.1
     satFat_g: 7.4
@@ -113,17 +113,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.5
-    nr: 58.2
-    lim: 12.7
+    nrf: 45.2
+    nr: 57.8
+    lim: 12.6
     penalties:
       satFat: 6
-      freeSugar: 5.7
+      freeSugar: 5.6
       sodium: 1
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 39
+        pct: 38
       - name: "basil seeds"
         pct: 30
       - name: "honey"
@@ -150,7 +150,7 @@ nutrition:
     iron: 17
     choline: 14
   processing:
-    minimallyProcessedPct: 91.1
+    minimallyProcessedPct: 91.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

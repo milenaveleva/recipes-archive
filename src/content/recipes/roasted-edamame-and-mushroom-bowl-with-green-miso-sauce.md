@@ -169,7 +169,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: white miso
-    grams: 26
+    grams: 25.8
     milliliters: 22.1802
     fdcId: 81017044
     matchConfidence: high
@@ -188,7 +188,7 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: mustard powder
-    grams: 1.3
+    grams: 1.1
     milliliters: 2.46446
     fdcId: 84005972
     matchConfidence: medium
@@ -248,17 +248,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 410
-    energyKj: 1715
+    energyKj: 1716
     protein_g: 17.9
     fat_g: 22.5
     satFat_g: 2.4
-    carbs_g: 39.5
+    carbs_g: 38.8
     fiber_g: 9.6
-    sugar_g: 16.2
-    sodium_mg: 577
-    availableCarb_g: 28.3
+    sugar_g: 16.1
+    sodium_mg: 576
+    availableCarb_g: 27.7
   glycemic:
-    gi: 44
+    gi: 42
     gl: 12
     giBand: low
     glBand: medium
@@ -308,7 +308,7 @@ nutrition:
     vitB6: 28
     phosphorus: 28
     selenium: 27
-    thiamin: 26
+    thiamin: 25
     zinc: 25
     potassium: 23
     iron: 22

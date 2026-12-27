@@ -106,7 +106,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 650
-    energyKj: 2718
+    energyKj: 2720
     protein_g: 37
     fat_g: 40.1
     satFat_g: 16.2
@@ -142,7 +142,7 @@ nutrition:
     penalties:
       satFat: 12.4
       freeSugar: 0.9
-      sodium: 12.8
+      sodium: 12.7
     coverage: 1
     energySources:
       - name: "sheep's curd cheese"
@@ -177,7 +177,7 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 36.6
-    ultraProcessedPct: 32.1
+    ultraProcessedPct: 32.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

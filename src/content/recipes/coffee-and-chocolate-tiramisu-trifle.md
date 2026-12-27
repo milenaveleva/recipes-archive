@@ -31,7 +31,7 @@ ingredients:
     quantity: 450
     unit: ml
     item: plant-based whipping cream
-    grams: 450
+    grams: 456.5
     milliliters: 450
     fdcId: 82011214
     matchConfidence: medium
@@ -167,9 +167,9 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1478
-    protein_g: 6.7
+    energyKcal: 354
+    energyKj: 1483
+    protein_g: 6.8
     fat_g: 21.3
     satFat_g: 5.6
     carbs_g: 34.6
@@ -197,19 +197,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.9
+    nrf: 5
     nr: 24.6
-    lim: 19.7
+    lim: 19.6
     penalties:
       satFat: 8
-      freeSugar: 10.6
+      freeSugar: 10.5
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "walnut roll"
         pct: 24
       - name: "plant-based whipping cream"
-        pct: 16
+        pct: 17
       - name: "honey"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -224,8 +224,8 @@ nutrition:
     niacin: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 43.8
-    ultraProcessedPct: 44.3
+    minimallyProcessedPct: 43.6
+    ultraProcessedPct: 44.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -242,18 +242,18 @@ nutrition:
     load: 6.055
     estimatedShare: 0
     ratios:
-      oligos: 1.229
+      oligos: 1.239
       fructose: 6.055
       polyols: 0
       lactose: 0.187
     perServing:
-      fructan_g: 0.114
-      gos_g: 0.253
+      fructan_g: 0.115
+      gos_g: 0.256
       excessFructose_g: 0.908
       lactose_g: 0.187
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.462
+      total_g: 1.465
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

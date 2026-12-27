@@ -79,11 +79,11 @@ nutrition:
     protein_g: 15.8
     fat_g: 11.1
     satFat_g: 6.1
-    carbs_g: 62.4
+    carbs_g: 62.2
     fiber_g: 6.1
     sugar_g: 26.8
     sodium_mg: 240
-    availableCarb_g: 56.2
+    availableCarb_g: 56.1
   glycemic:
     gi: 64
     gl: 36
@@ -128,8 +128,8 @@ nutrition:
     copper: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 59.7
-    ultraProcessedPct: 40.3
+    minimallyProcessedPct: 59.6
+    ultraProcessedPct: 40.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

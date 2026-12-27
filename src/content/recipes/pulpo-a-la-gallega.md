@@ -55,22 +55,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 429
-    energyKj: 1796
+    energyKj: 1794
     protein_g: 49.8
     fat_g: 11.4
     satFat_g: 2
-    carbs_g: 33.8
+    carbs_g: 33
     fiber_g: 3.5
     sugar_g: 1.3
     sodium_mg: 824
-    availableCarb_g: 30.3
+    availableCarb_g: 29.5
   glycemic:
     gi: 50
     gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 68
   nutriScore:
     grade: A
     points: -1
@@ -84,13 +84,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 89.3
-    nr: 100
+    nrf: 89.5
+    nr: 100.1
     lim: 10.6
     penalties:
       satFat: 2.3
       freeSugar: 0
-      sodium: 8.3
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "raw octopus"

@@ -159,15 +159,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 241
-    energyKj: 1007
+    energyKj: 1010
     protein_g: 5.6
     fat_g: 16.3
     satFat_g: 8.2
-    carbs_g: 18.5
+    carbs_g: 18.3
     fiber_g: 1.6
     sugar_g: 11.8
     sodium_mg: 191
-    availableCarb_g: 17
+    availableCarb_g: 16.8
   glycemic:
     gi: 51
     gl: 9
@@ -189,12 +189,12 @@ nutrition:
     score: 3
     band: low
     nrf: 7.3
-    nr: 34.8
-    lim: 27.5
+    nr: 34.7
+    lim: 27.4
     penalties:
       satFat: 17.1
       freeSugar: 6.9
-      sodium: 3.5
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "lactose-free cream cheese"
@@ -212,8 +212,8 @@ nutrition:
     manganese: 14
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 31.4
-    ultraProcessedPct: 56
+    minimallyProcessedPct: 31.6
+    ultraProcessedPct: 55.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

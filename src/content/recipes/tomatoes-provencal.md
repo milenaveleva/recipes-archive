@@ -70,16 +70,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 309
+    energyKcal: 75
+    energyKj: 315
     protein_g: 2.1
     fat_g: 3.9
     satFat_g: 0.6
-    carbs_g: 8.8
+    carbs_g: 8.7
     fiber_g: 2.4
     sugar_g: 4.9
     sodium_mg: 29
-    availableCarb_g: 6.4
+    availableCarb_g: 6.3
   glycemic:
     gi: 42
     gl: 3
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 101.5
-    nr: 107.7
-    lim: 6.2
+    nrf: 99.6
+    nr: 105.7
+    lim: 6.1
     penalties:
-      satFat: 4.1
+      satFat: 4
       freeSugar: 0.4
       sodium: 1.7
     coverage: 1
     energySources:
       - name: "small round tomatoes"
-        pct: 44
+        pct: 45
       - name: "garlic-infused olive oil"
-        pct: 41
+        pct: 40
       - name: "fresh whole-wheat breadcrumbs"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -126,8 +126,8 @@ nutrition:
     vitE: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 86.3
-    ultraProcessedPct: 13.7
+    minimallyProcessedPct: 86.6
+    ultraProcessedPct: 13.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

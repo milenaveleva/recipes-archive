@@ -152,16 +152,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 865
-    energyKj: 3618
+    energyKcal: 866
+    energyKj: 3625
     protein_g: 20.4
     fat_g: 52.5
     satFat_g: 18.6
-    carbs_g: 81.7
+    carbs_g: 81.2
     fiber_g: 8.4
     sugar_g: 12.9
     sodium_mg: 2797
-    availableCarb_g: 73.4
+    availableCarb_g: 72.8
   glycemic:
     gi: 66
     gl: 47
@@ -184,12 +184,12 @@ nutrition:
     score: 3
     band: low
     nrf: 3.8
-    nr: 29
+    nr: 28.9
     lim: 25.1
     penalties:
       satFat: 10.7
       freeSugar: 0.3
-      sodium: 14.1
+      sodium: 14
     coverage: 0.98
     energySources:
       - name: "brown arborio rice"

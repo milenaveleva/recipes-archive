@@ -53,7 +53,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 395
-    energyKj: 1652
+    energyKj: 1655
     protein_g: 11.2
     fat_g: 31.9
     satFat_g: 9.8
@@ -83,10 +83,10 @@ nutrition:
     score: 3
     band: low
     nrf: 5.8
-    nr: 24.5
+    nr: 24.4
     lim: 18.6
     penalties:
-      satFat: 12.5
+      satFat: 12.4
       freeSugar: 5.9
       sodium: 0.3
     coverage: 1
@@ -94,7 +94,7 @@ nutrition:
       - name: "chocolate-coated quark bars"
         pct: 49
       - name: "extra virgin olive oil"
-        pct: 48
+        pct: 47
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -103,8 +103,8 @@ nutrition:
     niacin: 12
     vitK: 11
   processing:
-    minimallyProcessedPct: 51.3
-    ultraProcessedPct: 48.7
+    minimallyProcessedPct: 51.4
+    ultraProcessedPct: 48.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

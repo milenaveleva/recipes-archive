@@ -30,7 +30,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: Dijon mustard
-    grams: 30
+    grams: 31.1
     milliliters: 29.5736
     fdcId: 82011013
     matchConfidence: high
@@ -84,15 +84,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 66
-    energyKj: 275
+    energyKcal: 69
+    energyKj: 288
     protein_g: 1.5
     fat_g: 2.7
     satFat_g: 0.3
     carbs_g: 9.5
     fiber_g: 1
     sugar_g: 7.1
-    sodium_mg: 180
+    sodium_mg: 187
     availableCarb_g: 8.5
   glycemic:
     gi: 52
@@ -114,19 +114,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11
-    nr: 34.3
-    lim: 23.3
+    nrf: 10.5
+    nr: 33.2
+    lim: 22.7
     penalties:
-      satFat: 2.6
-      freeSugar: 8.8
-      sodium: 11.9
+      satFat: 2.5
+      freeSugar: 8.4
+      sodium: 11.8
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 34
+        pct: 32
       - name: "balsamic vinegar"
-        pct: 20
+        pct: 22
       - name: "Dijon mustard"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -134,7 +134,7 @@ nutrition:
   micronutrients:
     vitB6: 20
   processing:
-    minimallyProcessedPct: 82.4
+    minimallyProcessedPct: 81.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

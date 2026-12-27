@@ -37,7 +37,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: white miso
-    grams: 17
+    grams: 17.2
     milliliters: 14.7868
     fdcId: 81017044
     matchConfidence: high
@@ -92,7 +92,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: rice vinegar
-    grams: 30
+    grams: 29.8
     milliliters: 29.5736
     fdcId: 81017016
     matchConfidence: high
@@ -147,26 +147,26 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 308
-    energyKj: 1287
+    energyKcal: 309
+    energyKj: 1293
     protein_g: 24.6
     fat_g: 6.2
     satFat_g: 1
-    carbs_g: 42.1
+    carbs_g: 42.2
     fiber_g: 7.5
     sugar_g: 16
-    sodium_mg: 1580
+    sodium_mg: 1581
     availableCarb_g: 34.7
   glycemic:
-    gi: 52
-    gl: 18
+    gi: 49
+    gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 83
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -178,13 +178,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.3
-    nr: 77.8
-    lim: 32.6
+    nrf: 45
+    nr: 77.4
+    lim: 32.4
     penalties:
       satFat: 1.6
       freeSugar: 8.6
-      sodium: 22.3
+      sodium: 22.2
     coverage: 0.98
     energySources:
       - name: "soy curls"
@@ -203,8 +203,8 @@ nutrition:
     magnesium: 16
     potassium: 10
   processing:
-    minimallyProcessedPct: 33.5
-    ultraProcessedPct: 35.3
+    minimallyProcessedPct: 33.8
+    ultraProcessedPct: 35.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

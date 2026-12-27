@@ -128,15 +128,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 427
-    energyKj: 1788
+    energyKj: 1787
     protein_g: 13
     fat_g: 4.6
     satFat_g: 0.2
-    carbs_g: 87.5
+    carbs_g: 87
     fiber_g: 7.9
     sugar_g: 10.3
     sodium_mg: 258
-    availableCarb_g: 79.5
+    availableCarb_g: 79.1
   glycemic:
     gi: 50
     gl: 39
@@ -158,7 +158,7 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.5
+    nrf: 50.6
     nr: 53.5
     lim: 2.9
     penalties:
@@ -172,7 +172,7 @@ nutrition:
       - name: "chickpea breadcrumbs"
         pct: 12
       - name: "crushed tomatoes"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -190,7 +190,7 @@ nutrition:
     thiamin: 12
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 89.3
+    minimallyProcessedPct: 89.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

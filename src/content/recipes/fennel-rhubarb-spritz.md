@@ -89,18 +89,18 @@ nutrition:
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 26.5
+    carbs_g: 26.1
     fiber_g: 0.7
     sugar_g: 25.1
     sodium_mg: 4
-    availableCarb_g: 25.7
+    availableCarb_g: 25.4
   glycemic:
-    gi: 65
-    gl: 17
+    gi: 66
+    gl: 16
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 100
   nutriScore:
     grade: E
     points: 17
@@ -114,9 +114,9 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -32.4
+    nrf: -32.5
     nr: 14.1
-    lim: 46.5
+    lim: 46.6
     penalties:
       satFat: 0.1
       freeSugar: 46.3
@@ -125,8 +125,6 @@ nutrition:
     energySources:
       - name: "sugar"
         pct: 92
-      - name: "rhubarb"
-        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

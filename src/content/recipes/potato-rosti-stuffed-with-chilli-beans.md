@@ -112,22 +112,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 660
-    energyKj: 2760
+    energyKj: 2763
     protein_g: 24.1
     fat_g: 32
     satFat_g: 8.5
-    carbs_g: 74.5
+    carbs_g: 73.3
     fiber_g: 11.7
     sugar_g: 5.4
     sodium_mg: 342
-    availableCarb_g: 62.8
+    availableCarb_g: 61.6
   glycemic:
     gi: 60
-    gl: 37
+    gl: 36
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
     grade: B
     points: 2
@@ -141,7 +141,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.9
+    nrf: 38.8
     nr: 47.7
     lim: 8.8
     penalties:
@@ -151,9 +151,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 27
+        pct: 26
       - name: "potatoes"
-        pct: 23
+        pct: 22
       - name: "trappista cheese"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -180,8 +180,8 @@ nutrition:
     calcium: 21
     vitA: 10
   processing:
-    minimallyProcessedPct: 79.3
-    ultraProcessedPct: 17.3
+    minimallyProcessedPct: 79
+    ultraProcessedPct: 17.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

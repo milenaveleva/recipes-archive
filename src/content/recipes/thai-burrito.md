@@ -212,23 +212,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 441
-    energyKj: 1844
+    energyKcal: 440
+    energyKj: 1842
     protein_g: 18.6
     fat_g: 3.6
     satFat_g: 0.7
-    carbs_g: 91.5
+    carbs_g: 91.1
     fiber_g: 15.9
     sugar_g: 18.8
     sodium_mg: 289
-    availableCarb_g: 75.5
+    availableCarb_g: 75
   glycemic:
     gi: 48
     gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: A
     points: -2
@@ -243,7 +243,7 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.2
+    nrf: 75.3
     nr: 80.2
     lim: 5
     penalties:
@@ -253,7 +253,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 34
+        pct: 35
       - name: "rolled oats"
         pct: 32
       - name: "ripe mango"

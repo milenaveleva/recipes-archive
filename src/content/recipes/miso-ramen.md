@@ -103,7 +103,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: sake
-    grams: 15
+    grams: 14.6
     milliliters: 14.7868
     fdcId: 81016001
     matchConfidence: high
@@ -210,7 +210,7 @@ nutrition:
     fiber_g: 16.1
     sugar_g: 13.1
     sodium_mg: 3423
-    availableCarb_g: 74.3
+    availableCarb_g: 74.2
   glycemic:
     gi: 50
     gl: 36
@@ -282,10 +282,10 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.541
+    load: 17.54
     estimatedShare: 0.169
     ratios:
-      oligos: 17.541
+      oligos: 17.54
       fructose: 12.446
       polyols: 3.726
       lactose: 0

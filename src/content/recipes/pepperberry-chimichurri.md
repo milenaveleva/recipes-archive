@@ -81,8 +81,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 106
-    energyKj: 443
+    energyKcal: 108
+    energyKj: 450
     protein_g: 0.6
     fat_g: 11
     satFat_g: 1.7
@@ -100,7 +100,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -112,17 +112,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.6
-    nr: 63.1
-    lim: 8.5
+    nrf: 53.7
+    nr: 62
+    lim: 8.4
     penalties:
-      satFat: 8.1
+      satFat: 7.9
       freeSugar: 0
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 92
+        pct: 90
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

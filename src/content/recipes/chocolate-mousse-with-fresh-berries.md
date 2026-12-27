@@ -64,7 +64,7 @@ ingredients:
     quantity: 360
     unit: ml
     item: plant-based whipping cream
-    grams: 360
+    grams: 365.2
     milliliters: 360
     fdcId: 82011214
     matchConfidence: medium
@@ -116,23 +116,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 246
-    energyKj: 1029
+    energyKcal: 249
+    energyKj: 1040
     protein_g: 4.9
-    fat_g: 14.6
+    fat_g: 14.7
     satFat_g: 3.7
-    carbs_g: 25.5
+    carbs_g: 25.2
     fiber_g: 3.5
     sugar_g: 15.5
-    sodium_mg: 44
-    availableCarb_g: 21.9
+    sodium_mg: 45
+    availableCarb_g: 21.6
   glycemic:
     gi: 49
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: C
     points: 4
@@ -140,25 +140,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 24.3
-    nr: 41.8
-    lim: 17.5
+    nrf: 24.2
+    nr: 41.6
+    lim: 17.3
     penalties:
       satFat: 7.4
-      freeSugar: 9.3
+      freeSugar: 9.2
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "plant-based whipping cream"
-        pct: 37
+        pct: 38
       - name: "dark chocolate"
-        pct: 20
+        pct: 19
       - name: "whole-wheat ladyfingers"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,13 +166,13 @@ nutrition:
   micronutrients:
     copper: 31
     manganese: 27
-    vitE: 25
+    vitE: 26
     vitC: 17
     iron: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 22.8
-    ultraProcessedPct: 71.7
+    minimallyProcessedPct: 23
+    ultraProcessedPct: 71.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -187,18 +187,18 @@ nutrition:
     load: 4.082
     estimatedShare: 0
     ratios:
-      oligos: 1.398
+      oligos: 1.415
       fructose: 4.082
       polyols: 0.175
       lactose: 0.002
     perServing:
       fructan_g: 0.064
-      gos_g: 0.356
+      gos_g: 0.36
       excessFructose_g: 0.612
       lactose_g: 0.002
       sorbitol_g: 0
       mannitol_g: 0.035
-      total_g: 1.069
+      total_g: 1.074
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

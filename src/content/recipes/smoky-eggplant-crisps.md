@@ -87,16 +87,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 98
-    energyKj: 409
+    energyKcal: 100
+    energyKj: 417
     protein_g: 2.7
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 24.3
+    carbs_g: 24
     fiber_g: 7.3
     sugar_g: 17.2
     sodium_mg: 8
-    availableCarb_g: 16.8
+    availableCarb_g: 16.5
   glycemic:
     gi: 51
     gl: 8
@@ -111,26 +111,26 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.012
   balance:
     score: 7
     band: moderate
-    nrf: 59
-    nr: 78.1
-    lim: 19.1
+    nrf: 57.8
+    nr: 76.5
+    lim: 18.7
     penalties:
       satFat: 0.5
-      freeSugar: 18.2
-      sodium: 0.4
+      freeSugar: 17.8
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "eggplant"
-        pct: 53
+        pct: 54
       - name: "raw honey"
-        pct: 36
+        pct: 35
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

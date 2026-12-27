@@ -48,7 +48,7 @@ ingredients:
     quantity: 300
     unit: ml
     item: plant-based whipping cream
-    grams: 300
+    grams: 304.3
     milliliters: 300
     fdcId: 82011214
     matchConfidence: medium
@@ -64,15 +64,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 350
-    energyKj: 1464
-    protein_g: 5.9
-    fat_g: 15.4
+    energyKcal: 352
+    energyKj: 1472
+    protein_g: 6
+    fat_g: 15.6
     satFat_g: 3.3
     carbs_g: 48
     fiber_g: 3.5
     sugar_g: 23
-    sodium_mg: 22
+    sodium_mg: 23
     availableCarb_g: 44.5
   glycemic:
     gi: 48
@@ -94,9 +94,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.7
+    nrf: 21.8
     nr: 36.8
-    lim: 15.1
+    lim: 15
     penalties:
       satFat: 4.8
       freeSugar: 10
@@ -108,7 +108,7 @@ nutrition:
       - name: "plant-based whipping cream"
         pct: 33
       - name: "honey"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -120,8 +120,8 @@ nutrition:
     magnesium: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 54.8
-    ultraProcessedPct: 45.2
+    minimallyProcessedPct: 54.5
+    ultraProcessedPct: 45.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -135,18 +135,18 @@ nutrition:
     load: 6.055
     estimatedShare: 0
     ratios:
-      oligos: 2.739
+      oligos: 2.759
       fructose: 6.055
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.224
-      gos_g: 0.598
+      gos_g: 0.603
       excessFructose_g: 0.908
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.73
+      total_g: 1.736
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -109,15 +109,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 143
-    energyKj: 597
+    energyKj: 598
     protein_g: 3.2
     fat_g: 8.7
     satFat_g: 1
-    carbs_g: 13.9
+    carbs_g: 13.8
     fiber_g: 2.2
     sugar_g: 5.1
     sodium_mg: 3
-    availableCarb_g: 11.7
+    availableCarb_g: 11.6
   glycemic:
     gi: 53
     gl: 6
@@ -138,8 +138,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.2
-    nr: 36.1
+    nrf: 26.1
+    nr: 36
     lim: 9.9
     penalties:
       satFat: 3.7
@@ -148,7 +148,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
-        pct: 30
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 27
       - name: "almond flour"

@@ -69,12 +69,12 @@ describe('usda-foods.json nutrient data', () => {
   });
 
   it('puts every food on the EU 1169/2011 energy factors', () => {
-    // protein 4, available carbohydrate 4, fat 9, fibre 2, polyols 2.4, alcohol 7 kcal/g; carbs_g holds the fibre and polyols.
+    // protein 4, available carbohydrate 4, fat 9, fibre 2, polyols 2.4, alcohol 7, organic acids 3 kcal/g; carbs_g holds the fibre and polyols, never the organic acids.
     const off = FOODS.filter((f) => f.n.protein_g != null && f.n.fat_g != null && f.n.carbs_g != null).filter((f) => {
       const n = f.n;
       const fibre = n.fiber_g ?? 0;
       const polyol = n.polyol_g ?? 0;
-      const eu = 4 * n.protein_g + 4 * Math.max(0, n.carbs_g - fibre - polyol) + 9 * n.fat_g + 2 * fibre + 2.4 * polyol + 7 * (n.alcohol_g ?? 0);
+      const eu = 4 * n.protein_g + 4 * Math.max(0, n.carbs_g - fibre - polyol) + 9 * n.fat_g + 2 * fibre + 2.4 * polyol + 7 * (n.alcohol_g ?? 0) + 3 * (n.organicAcids_g ?? 0);
       return Math.abs(n.energyKcal - eu) > 0.5 + 0.002 * eu;
     });
     expect(off.map((f) => `${f.fdcId} ${f.description}: ${f.n.energyKcal} kcal`)).toEqual([]);

@@ -62,15 +62,15 @@ ingredients:
     unit: tsp
     item: whole-wheat flour
     note: for dusting
-    grams: 3
+    grams: 2.5
     milliliters: 4.92892
     fdcId: 790085
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 137
-    energyKj: 572
+    energyKcal: 136
+    energyKj: 571
     protein_g: 5.1
     fat_g: 5.5
     satFat_g: 0.5
@@ -78,7 +78,7 @@ nutrition:
     fiber_g: 2.4
     sugar_g: 8.8
     sodium_mg: 23
-    availableCarb_g: 15.5
+    availableCarb_g: 15.4
   glycemic:
     gi: 64
     gl: 10
@@ -137,7 +137,7 @@ nutrition:
     load: 3.46
     estimatedShare: 0
     ratios:
-      oligos: 0.728
+      oligos: 0.725
       fructose: 3.46
       polyols: 0
       lactose: 0.009
@@ -148,7 +148,7 @@ nutrition:
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.747
+      total_g: 0.746
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

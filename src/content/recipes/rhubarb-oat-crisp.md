@@ -142,23 +142,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1344
+    energyKcal: 320
+    energyKj: 1337
     protein_g: 6.3
     fat_g: 15
     satFat_g: 1.8
-    carbs_g: 41.8
+    carbs_g: 40.2
     fiber_g: 4
     sugar_g: 26.7
     sodium_mg: 6
-    availableCarb_g: 37.8
+    availableCarb_g: 36.2
   glycemic:
-    gi: 63
-    gl: 24
+    gi: 62
+    gl: 22
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 89
   nutriScore:
     grade: C
     points: 4
@@ -174,20 +174,20 @@ nutrition:
     score: 4
     band: low
     nrf: 13.4
-    nr: 31.8
+    nr: 32
     lim: 18.5
     penalties:
-      satFat: 2.8
-      freeSugar: 15.5
+      satFat: 2.9
+      freeSugar: 15.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "cane sugar"
         pct: 31
+      - name: "hulled hemp seeds"
+        pct: 19
       - name: "extra virgin olive oil"
         pct: 19
-      - name: "hulled hemp seeds"
-        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -84,15 +84,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 52
-    energyKj: 219
+    energyKj: 217
     protein_g: 1.6
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 11
+    carbs_g: 10.5
     fiber_g: 0.5
     sugar_g: 8.3
     sodium_mg: 41
-    availableCarb_g: 10.2
+    availableCarb_g: 9.7
   glycemic:
     gi: 50
     gl: 5
@@ -113,19 +113,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 98.1
-    nr: 134.1
-    lim: 36
+    nrf: 98.9
+    nr: 135.2
+    lim: 36.3
     penalties:
       satFat: 0.7
-      freeSugar: 31.9
-      sodium: 3.4
-    coverage: 0.38
+      freeSugar: 32.2
+      sodium: 3.5
+    coverage: 0.37
     energySources:
       - name: "wild blueberries"
-        pct: 38
+        pct: 39
       - name: "orange, peeled"
-        pct: 38
+        pct: 37
       - name: "cabbage"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)

@@ -141,23 +141,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 303
-    energyKj: 1267
+    energyKcal: 301
+    energyKj: 1261
     protein_g: 20.5
     fat_g: 7.3
     satFat_g: 1.5
-    carbs_g: 46.8
+    carbs_g: 44.8
     fiber_g: 15.2
     sugar_g: 9.5
     sodium_mg: 1454
-    availableCarb_g: 30.8
+    availableCarb_g: 28.8
   glycemic:
     gi: 32
-    gl: 9
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 54
   nutriScore:
     grade: A
     points: 0
@@ -172,13 +172,13 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 115.4
-    nr: 139.4
-    lim: 23.9
+    nrf: 115.9
+    nr: 140
+    lim: 24
     penalties:
       satFat: 2.4
       freeSugar: 0.6
-      sodium: 20.9
+      sodium: 21
     coverage: 0.96
     energySources:
       - name: "white beans"

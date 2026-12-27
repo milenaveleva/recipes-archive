@@ -73,12 +73,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 231
-    energyKj: 967
+    energyKcal: 235
+    energyKj: 985
     protein_g: 4.8
     fat_g: 7.2
     satFat_g: 2.4
-    carbs_g: 38.5
+    carbs_g: 38.4
     fiber_g: 3.8
     sugar_g: 29.1
     sodium_mg: 47
@@ -103,17 +103,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.5
-    nr: 70.4
-    lim: 24.9
+    nrf: 44.7
+    nr: 69.1
+    lim: 24.4
     penalties:
-      satFat: 5.2
-      freeSugar: 18.8
+      satFat: 5.1
+      freeSugar: 18.4
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "maple syrup"
-        pct: 35
+        pct: 34
       - name: "granola"
         pct: 30
       - name: "lactose-free plain yogurt"
@@ -127,7 +127,7 @@ nutrition:
     magnesium: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 69.7
+    minimallyProcessedPct: 70.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

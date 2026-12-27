@@ -61,7 +61,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: rice vinegar
-    grams: 10
+    grams: 9.9
     milliliters: 9.85784
     fdcId: 81017016
     matchConfidence: high
@@ -160,7 +160,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: white miso
-    grams: 6
+    grams: 5.7
     milliliters: 4.92892
     fdcId: 81017044
     matchConfidence: high
@@ -195,16 +195,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 489
-    energyKj: 2048
+    energyKcal: 491
+    energyKj: 2054
     protein_g: 29.1
     fat_g: 10.9
     satFat_g: 2
     carbs_g: 77.6
-    fiber_g: 17.7
+    fiber_g: 17.6
     sugar_g: 10
-    sodium_mg: 1368
-    availableCarb_g: 60
+    sodium_mg: 1365
+    availableCarb_g: 59.9
   glycemic:
     gi: 45
     gl: 26
@@ -226,13 +226,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 48.7
-    nr: 63.2
+    nrf: 48.6
+    nr: 63
     lim: 14.4
     penalties:
       satFat: 2.1
       freeSugar: 0.2
-      sodium: 12.2
+      sodium: 12.1
     coverage: 0.98
     energySources:
       - name: "whole-wheat ramen noodles"
@@ -264,7 +264,7 @@ nutrition:
     calcium: 12
     vitE: 11
   processing:
-    minimallyProcessedPct: 81.2
+    minimallyProcessedPct: 81.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -103,7 +103,7 @@ ingredients:
     quantity: 200
     unit: ml
     item: plant-based cooking cream
-    grams: 200
+    grams: 202.9
     milliliters: 200
     fdcId: 82011214
     matchConfidence: high
@@ -160,16 +160,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 364
-    energyKj: 1522
+    energyKcal: 367
+    energyKj: 1534
     protein_g: 5.6
-    fat_g: 33.6
+    fat_g: 33.7
     satFat_g: 5
-    carbs_g: 11
+    carbs_g: 10.9
     fiber_g: 2.4
-    sugar_g: 7.2
-    sodium_mg: 88
-    availableCarb_g: 8.6
+    sugar_g: 7.3
+    sodium_mg: 89
+    availableCarb_g: 8.5
   glycemic:
     gi: 37
     gl: 3
@@ -192,8 +192,8 @@ nutrition:
     score: 5
     band: moderate
     nrf: 21.1
-    nr: 29.1
-    lim: 8
+    nr: 29
+    lim: 7.9
     penalties:
       satFat: 6.9
       freeSugar: 0
@@ -210,7 +210,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 47
-    vitE: 40
+    vitE: 41
     niacin: 35
     selenium: 35
     pantothenicAcid: 24
@@ -223,8 +223,8 @@ nutrition:
     folate: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 76.3
-    ultraProcessedPct: 21.1
+    minimallyProcessedPct: 76.1
+    ultraProcessedPct: 21.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -237,18 +237,18 @@ nutrition:
     load: 8.169
     estimatedShare: 0.049
     ratios:
-      oligos: 7.188
+      oligos: 7.202
       fructose: 1.183
       polyols: 8.169
       lactose: 0.003
     perServing:
       fructan_g: 1.242
-      gos_g: 0.296
+      gos_g: 0.3
       excessFructose_g: 0.178
       lactose_g: 0.003
       sorbitol_g: 0.084
       mannitol_g: 1.634
-      total_g: 3.435
+      total_g: 3.44
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

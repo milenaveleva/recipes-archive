@@ -140,16 +140,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 503
-    energyKj: 2104
+    energyKcal: 504
+    energyKj: 2107
     protein_g: 19.5
     fat_g: 33
     satFat_g: 8.5
-    carbs_g: 38.9
+    carbs_g: 38.1
     fiber_g: 13.9
     sugar_g: 8.9
     sodium_mg: 703
-    availableCarb_g: 25
+    availableCarb_g: 24.3
   glycemic:
     gi: 42
     gl: 9
@@ -164,15 +164,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.017
   balance:
     score: 6
     band: moderate
-    nrf: 34
-    nr: 48.6
+    nrf: 33.9
+    nr: 48.5
     lim: 14.6
     penalties:
       satFat: 8.4

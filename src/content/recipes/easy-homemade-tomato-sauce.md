@@ -117,16 +117,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 88
-    energyKj: 367
+    energyKcal: 90
+    energyKj: 378
     protein_g: 4.3
     fat_g: 0.8
     satFat_g: 0.1
-    carbs_g: 18
+    carbs_g: 17.9
     fiber_g: 4.5
     sugar_g: 11.1
     sodium_mg: 228
-    availableCarb_g: 13.5
+    availableCarb_g: 13.3
   glycemic:
     gi: 37
     gl: 5
@@ -148,17 +148,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 129
-    nr: 148.2
-    lim: 19.2
+    nrf: 125.3
+    nr: 144
+    lim: 18.7
     penalties:
-      satFat: 0.9
-      freeSugar: 7.1
-      sodium: 11.3
+      satFat: 0.8
+      freeSugar: 6.9
+      sodium: 11
     coverage: 0.99
     energySources:
       - name: "plum tomatoes"
-        pct: 55
+        pct: 56
       - name: "nutritional yeast"
         pct: 14
       - name: "coconut aminos"
@@ -179,7 +179,7 @@ nutrition:
     vitE: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 90.2
+    minimallyProcessedPct: 90.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

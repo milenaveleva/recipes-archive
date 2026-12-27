@@ -207,16 +207,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1504
+    energyKcal: 360
+    energyKj: 1506
     protein_g: 13.9
     fat_g: 21.7
     satFat_g: 3.9
-    carbs_g: 32.3
+    carbs_g: 32
     fiber_g: 10.1
     sugar_g: 9.3
     sodium_mg: 9
-    availableCarb_g: 22.2
+    availableCarb_g: 21.9
   glycemic:
     gi: 39
     gl: 8
@@ -238,9 +238,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.5
+    nrf: 45.4
     nr: 51
-    lim: 5.6
+    lim: 5.5
     penalties:
       satFat: 5.4
       freeSugar: 0.1
@@ -248,7 +248,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "avocados"
-        pct: 31
+        pct: 30
       - name: "ears sweet corn"
         pct: 20
       - name: "roasted pumpkin seeds"
@@ -273,7 +273,7 @@ nutrition:
     vitE: 17
     iron: 16
   processing:
-    minimallyProcessedPct: 89.1
+    minimallyProcessedPct: 89
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

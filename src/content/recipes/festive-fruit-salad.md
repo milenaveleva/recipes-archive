@@ -49,19 +49,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 389
-    energyKj: 1627
+    energyKcal: 384
+    energyKj: 1606
     protein_g: 5.9
     fat_g: 2.5
     satFat_g: 0.3
-    carbs_g: 92.7
+    carbs_g: 85.9
     fiber_g: 14.1
     sugar_g: 62.1
     sodium_mg: 12
-    availableCarb_g: 78.6
+    availableCarb_g: 71.8
   glycemic:
     gi: 53
-    gl: 42
+    gl: 38
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -79,8 +79,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 106.5
-    nr: 107.1
+    nrf: 107.9
+    nr: 108.4
     lim: 0.6
     penalties:
       satFat: 0.4
@@ -91,9 +91,9 @@ nutrition:
       - name: "mandarins"
         pct: 38
       - name: "banana"
-        pct: 28
+        pct: 29
       - name: "green kiwis"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

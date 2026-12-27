@@ -147,7 +147,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: white miso
-    grams: 12
+    grams: 11.5
     milliliters: 9.85784
     fdcId: 81017044
     matchConfidence: high
@@ -184,14 +184,14 @@ nutrition:
   perServing:
     energyKcal: 547
     energyKj: 2287
-    protein_g: 25.5
+    protein_g: 25.4
     fat_g: 13.2
     satFat_g: 2.4
-    carbs_g: 90.4
+    carbs_g: 89.5
     fiber_g: 17.9
     sugar_g: 10.6
-    sodium_mg: 173
-    availableCarb_g: 72.6
+    sodium_mg: 170
+    availableCarb_g: 71.6
   glycemic:
     gi: 32
     gl: 22
@@ -217,7 +217,7 @@ nutrition:
     nr: 56
     lim: 3.6
     penalties:
-      satFat: 2.2
+      satFat: 2.1
       freeSugar: 0.1
       sodium: 1.4
     coverage: 1
@@ -249,7 +249,7 @@ nutrition:
     pantothenicAcid: 19
     vitE: 13
   processing:
-    minimallyProcessedPct: 88.5
+    minimallyProcessedPct: 88.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

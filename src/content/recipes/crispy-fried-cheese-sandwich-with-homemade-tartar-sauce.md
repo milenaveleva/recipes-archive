@@ -103,8 +103,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 984
-    energyKj: 4116
+    energyKcal: 985
+    energyKj: 4121
     protein_g: 52.1
     fat_g: 56.2
     satFat_g: 26.2
@@ -134,12 +134,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 19.7
-    nr: 40.5
+    nr: 40.4
     lim: 20.8
     penalties:
       satFat: 13.3
       freeSugar: 1
-      sodium: 6.5
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -172,7 +172,7 @@ nutrition:
     potassium: 15
     vitK: 13
   processing:
-    minimallyProcessedPct: 26.8
+    minimallyProcessedPct: 26.9
     ultraProcessedPct: 53.6
     band: highly-processed
     containsUltraProcessed: true

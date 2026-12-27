@@ -122,7 +122,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: Dijon mustard
-    grams: 15
+    grams: 15.6
     milliliters: 14.7868
     fdcId: 82011013
     matchConfidence: high
@@ -155,18 +155,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 455
-    energyKj: 1905
+    energyKcal: 457
+    energyKj: 1912
     protein_g: 22.5
     fat_g: 21
     satFat_g: 2.5
-    carbs_g: 52.8
+    carbs_g: 52.3
     fiber_g: 17.4
     sugar_g: 16.6
-    sodium_mg: 302
-    availableCarb_g: 35.4
+    sodium_mg: 304
+    availableCarb_g: 34.9
   glycemic:
-    gi: 38
+    gi: 37
     gl: 12
     giBand: low
     glBand: medium
@@ -186,8 +186,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 130.4
-    nr: 138.7
+    nrf: 129.9
+    nr: 138.2
     lim: 8.3
     penalties:
       satFat: 2.8
@@ -196,7 +196,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "tahini"
-        pct: 35
+        pct: 34
       - name: "chickpeas"
         pct: 22
       - name: "broccoli florets"
@@ -224,7 +224,7 @@ nutrition:
     pantothenicAcid: 15
     selenium: 12
   processing:
-    minimallyProcessedPct: 98.4
+    minimallyProcessedPct: 98.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

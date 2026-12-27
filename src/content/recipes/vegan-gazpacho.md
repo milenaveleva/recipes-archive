@@ -119,23 +119,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 122
-    energyKj: 509
+    energyKcal: 126
+    energyKj: 528
     protein_g: 3.5
     fat_g: 5.1
     satFat_g: 0.8
-    carbs_g: 17.6
+    carbs_g: 17
     fiber_g: 4.2
     sugar_g: 10.4
     sodium_mg: 28
-    availableCarb_g: 13.1
+    availableCarb_g: 12.4
   glycemic:
     gi: 34
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 55
   nutriScore:
     grade: A
     points: -5
@@ -150,11 +150,11 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 137.7
-    nr: 142
-    lim: 4.4
+    nrf: 132.6
+    nr: 136.8
+    lim: 4.2
     penalties:
-      satFat: 3.1
+      satFat: 3
       freeSugar: 0.2
       sodium: 1
     coverage: 1
@@ -162,9 +162,9 @@ nutrition:
       - name: "ripe tomatoes"
         pct: 37
       - name: "extra virgin olive oil, to drizzle"
-        pct: 33
+        pct: 32
       - name: "cucumber"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

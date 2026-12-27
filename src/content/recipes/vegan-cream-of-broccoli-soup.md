@@ -114,23 +114,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 65
-    energyKj: 271
+    energyKcal: 64
+    energyKj: 268
     protein_g: 3.9
     fat_g: 1.8
     satFat_g: 0.4
-    carbs_g: 10.4
+    carbs_g: 9.8
     fiber_g: 3.9
     sugar_g: 3.2
     sodium_mg: 398
-    availableCarb_g: 6.1
+    availableCarb_g: 5.4
   glycemic:
-    gi: 29
+    gi: 28
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 20
+    measuredGiPct: 21
   nutriScore:
     grade: A
     points: 0
@@ -145,19 +145,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 180.8
-    nr: 211.4
-    lim: 30.6
+    nrf: 181.5
+    nr: 212.4
+    lim: 30.9
     penalties:
       satFat: 3.4
       freeSugar: 0.5
-      sodium: 26.8
+      sodium: 27
     coverage: 0.95
     energySources:
       - name: "frozen broccoli"
-        pct: 41
+        pct: 40
       - name: "extra virgin olive oil"
-        pct: 15
+        pct: 16
       - name: "nutritional yeast"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)

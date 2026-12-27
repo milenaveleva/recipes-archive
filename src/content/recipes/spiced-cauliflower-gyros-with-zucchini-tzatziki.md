@@ -247,16 +247,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 399
-    energyKj: 1669
+    energyKcal: 401
+    energyKj: 1676
     protein_g: 12.9
     fat_g: 6.4
     satFat_g: 1.1
-    carbs_g: 79.1
+    carbs_g: 78.2
     fiber_g: 11.6
     sugar_g: 29.5
     sodium_mg: 91
-    availableCarb_g: 65.3
+    availableCarb_g: 64.4
   glycemic:
     gi: 55
     gl: 35
@@ -278,21 +278,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.3
-    nr: 78.2
-    lim: 12.9
+    nrf: 65
+    nr: 77.8
+    lim: 12.8
     penalties:
       satFat: 1.4
-      freeSugar: 10.5
+      freeSugar: 10.4
       sodium: 1
     coverage: 1
     energySources:
       - name: "rolled oats"
         pct: 34
       - name: "raw honey"
-        pct: 21
+        pct: 20
       - name: "small cauliflower florets"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -125,16 +125,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 622
-    energyKj: 2604
+    energyKcal: 623
+    energyKj: 2607
     protein_g: 36.7
     fat_g: 45.8
     satFat_g: 8.1
-    carbs_g: 17.4
+    carbs_g: 17.1
     fiber_g: 2.6
     sugar_g: 3.1
     sodium_mg: 277
-    availableCarb_g: 14.3
+    availableCarb_g: 14
   glycemic:
     gi: 60
     gl: 8
@@ -156,8 +156,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.6
-    nr: 43.1
+    nrf: 34.5
+    nr: 43
     lim: 8.5
     penalties:
       satFat: 6.5
@@ -170,7 +170,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 39
       - name: "small new potatoes"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

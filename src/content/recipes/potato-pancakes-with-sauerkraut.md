@@ -87,15 +87,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 104
-    energyKj: 436
+    energyKj: 435
     protein_g: 3
     fat_g: 5.5
     satFat_g: 0.9
-    carbs_g: 11.9
+    carbs_g: 11.7
     fiber_g: 2.3
     sugar_g: 0.9
     sodium_mg: 207
-    availableCarb_g: 9.5
+    availableCarb_g: 9.3
   glycemic:
     gi: 66
     gl: 6
@@ -117,13 +117,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.7
-    nr: 49.8
+    nrf: 36.8
+    nr: 49.9
     lim: 13.1
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 8.6
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"

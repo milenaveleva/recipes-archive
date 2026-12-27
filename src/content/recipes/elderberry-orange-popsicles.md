@@ -35,15 +35,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 98
-    energyKj: 412
+    energyKj: 409
     protein_g: 0.5
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 23.9
+    carbs_g: 23.3
     fiber_g: 0.2
     sugar_g: 22.6
     sodium_mg: 1
-    availableCarb_g: 23.8
+    availableCarb_g: 23.1
   glycemic:
     gi: 57
     gl: 13
@@ -65,18 +65,18 @@ nutrition:
     score: 2
     band: poor
     nrf: -2
-    nr: 44.1
-    lim: 46.1
+    nr: 44.4
+    lim: 46.4
     penalties:
       satFat: 0.1
-      freeSugar: 46
+      freeSugar: 46.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 71
+        pct: 72
       - name: "fresh orange juice"
-        pct: 29
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

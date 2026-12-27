@@ -74,19 +74,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 71
-    energyKj: 298
+    energyKcal: 72
+    energyKj: 299
     protein_g: 0.7
     fat_g: 2.8
     satFat_g: 2.3
-    carbs_g: 11.5
+    carbs_g: 11
     fiber_g: 1.3
     sugar_g: 9.4
     sodium_mg: 2
-    availableCarb_g: 10.2
+    availableCarb_g: 9.7
   glycemic:
     gi: 55
-    gl: 6
+    gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -104,9 +104,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.2
-    nr: 63.6
-    lim: 29.5
+    nrf: 34
+    nr: 63.4
+    lim: 29.4
     penalties:
       satFat: 16.2
       freeSugar: 13.1
@@ -118,15 +118,15 @@ nutrition:
       - name: "plus 2 tsp sugar"
         pct: 26
       - name: "blueberries"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 29
     manganese: 13
   processing:
-    minimallyProcessedPct: 64
-    ultraProcessedPct: 36
+    minimallyProcessedPct: 64.1
+    ultraProcessedPct: 35.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

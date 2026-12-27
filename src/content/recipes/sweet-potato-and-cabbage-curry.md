@@ -136,16 +136,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 591
-    energyKj: 2474
+    energyKcal: 593
+    energyKj: 2482
     protein_g: 13.4
     fat_g: 29.1
     satFat_g: 4.2
-    carbs_g: 79.9
+    carbs_g: 79.5
     fiber_g: 18.6
     sugar_g: 25.8
     sodium_mg: 172
-    availableCarb_g: 57.2
+    availableCarb_g: 56.8
   glycemic:
     gi: 36
     gl: 20
@@ -167,21 +167,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 94
-    nr: 98.9
+    nrf: 93.7
+    nr: 98.6
     lim: 4.9
     penalties:
-      satFat: 3.6
+      satFat: 3.5
       freeSugar: 0.1
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 40
       - name: "sweet potato"
         pct: 26
       - name: "cauliflower rice"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

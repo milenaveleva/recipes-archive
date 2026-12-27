@@ -72,7 +72,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based cooking cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: high
@@ -110,16 +110,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1177
-    protein_g: 5.2
-    fat_g: 21.4
+    energyKcal: 282
+    energyKj: 1181
+    protein_g: 5.3
+    fat_g: 21.5
     satFat_g: 2.9
-    carbs_g: 19
+    carbs_g: 18.8
     fiber_g: 4.2
     sugar_g: 6.2
     sodium_mg: 959
-    availableCarb_g: 14.8
+    availableCarb_g: 14.6
   glycemic:
     gi: 33
     gl: 3
@@ -141,7 +141,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 23.9
-    nr: 44.3
+    nr: 44.2
     lim: 20.3
     penalties:
       satFat: 5.1
@@ -154,7 +154,7 @@ nutrition:
       - name: "walnuts"
         pct: 25
       - name: "plant-based cooking cream"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -171,8 +171,8 @@ nutrition:
     vitA: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 76.6
-    ultraProcessedPct: 20.5
+    minimallyProcessedPct: 76.3
+    ultraProcessedPct: 20.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -182,21 +182,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.914
+    load: 26.925
     estimatedShare: 0.047
     ratios:
-      oligos: 26.914
+      oligos: 26.925
       fructose: 2.361
       polyols: 0.158
       lactose: 0
     perServing:
       fructan_g: 5.067
-      gos_g: 0.403
+      gos_g: 0.406
       excessFructose_g: 0.354
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.032
-      total_g: 5.856
+      total_g: 5.859
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

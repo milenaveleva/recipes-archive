@@ -116,16 +116,16 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 577
-    energyKj: 2415
+    energyKcal: 578
+    energyKj: 2418
     protein_g: 12.3
     fat_g: 50.9
     satFat_g: 10.5
-    carbs_g: 21
+    carbs_g: 20.5
     fiber_g: 4.9
     sugar_g: 12.9
     sodium_mg: 346
-    availableCarb_g: 13.8
+    availableCarb_g: 13.3
   glycemic:
     gi: 39
     gl: 5
@@ -182,7 +182,7 @@ nutrition:
     vitB12: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 78.3
+    minimallyProcessedPct: 78.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

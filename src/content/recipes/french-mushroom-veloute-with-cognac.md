@@ -90,7 +90,7 @@ ingredients:
     quantity: 200
     unit: ml
     item: plant-based whipping cream
-    grams: 200
+    grams: 202.9
     milliliters: 200
     fdcId: 82011214
     matchConfidence: medium
@@ -139,16 +139,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 397
-    energyKj: 1662
+    energyKcal: 399
+    energyKj: 1667
     protein_g: 10.8
-    fat_g: 22
+    fat_g: 22.1
     satFat_g: 3.2
-    carbs_g: 41.4
+    carbs_g: 41.2
     fiber_g: 4.5
     sugar_g: 4.7
     sodium_mg: 1214
-    availableCarb_g: 36.9
+    availableCarb_g: 36.7
   glycemic:
     gi: 66
     gl: 23
@@ -170,9 +170,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 13.5
+    nrf: 13.6
     nr: 31.1
-    lim: 17.6
+    lim: 17.5
     penalties:
       satFat: 4
       freeSugar: 0.3
@@ -184,7 +184,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 30
       - name: "plant-based whipping cream"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -194,7 +194,7 @@ nutrition:
     niacin: 54
     thiamin: 38
     pantothenicAcid: 36
-    vitE: 34
+    vitE: 35
     folate: 29
     phosphorus: 23
     zinc: 22
@@ -204,8 +204,8 @@ nutrition:
     magnesium: 14
     vitK: 10
   processing:
-    minimallyProcessedPct: 42.2
-    ultraProcessedPct: 19.3
+    minimallyProcessedPct: 42.1
+    ultraProcessedPct: 19.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -215,21 +215,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.254
+    load: 11.267
     estimatedShare: 0.076
     ratios:
-      oligos: 11.254
+      oligos: 11.267
       fructose: 0.348
       polyols: 11.207
       lactose: 0
     perServing:
       fructan_g: 2.008
-      gos_g: 0.429
+      gos_g: 0.433
       excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0.115
       mannitol_g: 2.242
-      total_g: 4.846
+      total_g: 4.85
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

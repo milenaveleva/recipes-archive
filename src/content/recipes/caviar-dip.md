@@ -90,21 +90,21 @@ nutrition:
     protein_g: 4.6
     fat_g: 7.6
     satFat_g: 3.9
-    carbs_g: 1.4
+    carbs_g: 1.3
     fiber_g: 0.1
     sugar_g: 0.8
     sodium_mg: 137
-    availableCarb_g: 1.3
+    availableCarb_g: 1.2
   glycemic:
-    gi: 31
+    gi: 30
     gl: 0
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
     grade: D
-    points: 16
+    points: 17
     category: general
     version: "2023"
     coverage: 1
@@ -126,7 +126,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "lactose-free cream cheese"
-        pct: 71
+        pct: 70
       - name: "salmon roe"
         pct: 24
       - name: "plant-based sour cream"
@@ -135,7 +135,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 0.5
-    ultraProcessedPct: 75
+    ultraProcessedPct: 75.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

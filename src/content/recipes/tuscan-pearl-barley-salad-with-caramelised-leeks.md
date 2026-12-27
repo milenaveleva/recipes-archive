@@ -123,7 +123,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 608
-    energyKj: 2542
+    energyKj: 2545
     protein_g: 16.4
     fat_g: 30.4
     satFat_g: 5.8
@@ -153,7 +153,7 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.2
+    nrf: 24.1
     nr: 34.5
     lim: 10.4
     penalties:
@@ -189,7 +189,7 @@ nutrition:
     potassium: 12
     vitC: 11
   processing:
-    minimallyProcessedPct: 90.7
+    minimallyProcessedPct: 90.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

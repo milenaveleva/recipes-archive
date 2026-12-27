@@ -135,8 +135,8 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 584
-    energyKj: 2443
+    energyKcal: 586
+    energyKj: 2450
     protein_g: 42.8
     fat_g: 33.5
     satFat_g: 4.9
@@ -146,10 +146,10 @@ nutrition:
     sodium_mg: 331
     availableCarb_g: 23.9
   glycemic:
-    gi: 47
-    gl: 11
+    gi: 45
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 81
   nutriScore:
@@ -166,8 +166,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.9
-    nr: 63.6
+    nrf: 55.7
+    nr: 63.4
     lim: 7.7
     penalties:
       satFat: 4.2

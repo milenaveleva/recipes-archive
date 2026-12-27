@@ -147,23 +147,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 458
-    energyKj: 1918
+    energyKcal: 459
+    energyKj: 1919
     protein_g: 18.6
     fat_g: 3.6
     satFat_g: 0.6
-    carbs_g: 97.5
+    carbs_g: 91.4
     fiber_g: 18.5
     sugar_g: 62.9
     sodium_mg: 339
-    availableCarb_g: 78
+    availableCarb_g: 72
   glycemic:
     gi: 42
-    gl: 31
+    gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 78
   nutriScore:
     grade: A
     points: -4
@@ -178,8 +178,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 201.5
-    nr: 222.7
+    nrf: 201.3
+    nr: 222.5
     lim: 21.2
     penalties:
       satFat: 0.7
@@ -190,7 +190,7 @@ nutrition:
       - name: "orange juice"
         pct: 25
       - name: "tomatoes"
-        pct: 22
+        pct: 23
       - name: "raw honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)

@@ -129,15 +129,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 402
-    energyKj: 1684
+    energyKj: 1683
     protein_g: 22
     fat_g: 3.5
     satFat_g: 1.4
-    carbs_g: 77.7
+    carbs_g: 76.6
     fiber_g: 14
     sugar_g: 7.4
     sodium_mg: 2124
-    availableCarb_g: 63.7
+    availableCarb_g: 62.6
   glycemic:
     gi: 21
     gl: 13
@@ -161,11 +161,11 @@ nutrition:
     band: moderate
     nrf: 39.6
     nr: 65
-    lim: 25.4
+    lim: 25.5
     penalties:
       satFat: 1.7
       freeSugar: 0.8
-      sodium: 22.9
+      sodium: 23
     coverage: 0.95
     energySources:
       - name: "red lentils"

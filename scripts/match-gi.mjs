@@ -60,7 +60,8 @@ function polyolGiOf(food, fodmap) {
 
 log('Reading the reference, identity tables and food data…');
 const foods = read('src/data/usda-foods.json');
-const reference = read('src/data/gi-reference.json');
+// The Atkinson tables, then the reviewed literature rows (src/data/gi-literature.json).
+const reference = [...read('src/data/gi-reference.json'), ...read('src/data/gi-literature.json').rows];
 const identities = read('src/data/gi-identities.json');
 const foodIdentity = read('src/data/gi-food-identity.json');
 const overrides = read('src/data/gi-overrides.json');

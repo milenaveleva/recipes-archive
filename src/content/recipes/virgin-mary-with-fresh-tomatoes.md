@@ -85,16 +85,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 57
-    energyKj: 237
+    energyKcal: 59
+    energyKj: 246
     protein_g: 2.6
     fat_g: 0.6
     satFat_g: 0.1
-    carbs_g: 12.3
+    carbs_g: 11.5
     fiber_g: 3.7
     sugar_g: 7.7
     sodium_mg: 97
-    availableCarb_g: 8.2
+    availableCarb_g: 7.4
   glycemic:
     gi: 31
     gl: 2
@@ -116,17 +116,17 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 194.6
-    nr: 211
-    lim: 16.4
+    nrf: 188
+    nr: 203.8
+    lim: 15.8
     penalties:
       satFat: 0.8
-      freeSugar: 8.2
-      sodium: 7.4
+      freeSugar: 7.9
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "ripe tomatoes"
-        pct: 81
+        pct: 82
       - name: "lemon juice"
         pct: 8
       - name: "celery stalk"
@@ -145,8 +145,8 @@ nutrition:
     niacin: 13
     vitE: 10
   processing:
-    minimallyProcessedPct: 98.1
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 98.2
+    ultraProcessedPct: 1.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

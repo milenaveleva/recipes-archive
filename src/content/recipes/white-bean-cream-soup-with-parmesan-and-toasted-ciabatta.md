@@ -106,16 +106,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 415
-    energyKj: 1736
+    energyKcal: 417
+    energyKj: 1743
     protein_g: 12.7
     fat_g: 24.4
     satFat_g: 4.1
-    carbs_g: 40.1
+    carbs_g: 39.9
     fiber_g: 8
     sugar_g: 5.8
     sodium_mg: 239
-    availableCarb_g: 32.1
+    availableCarb_g: 32
   glycemic:
     gi: 53
     gl: 15
@@ -137,8 +137,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.2
-    nr: 36.3
+    nrf: 28.1
+    nr: 36.2
     lim: 8.1
     penalties:
       satFat: 4.9
@@ -173,8 +173,8 @@ nutrition:
     riboflavin: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 74.6
-    ultraProcessedPct: 21.7
+    minimallyProcessedPct: 74.7
+    ultraProcessedPct: 21.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -75,7 +75,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: white miso
-    grams: 11
+    grams: 11.5
     milliliters: 9.85784
     fdcId: 81017044
     matchConfidence: high
@@ -92,17 +92,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 84
-    energyKj: 350
+    energyKj: 352
     protein_g: 3.9
     fat_g: 5
     satFat_g: 0.9
     carbs_g: 6.2
     fiber_g: 0.8
     sugar_g: 1
-    sodium_mg: 37
-    availableCarb_g: 5.5
+    sodium_mg: 38
+    availableCarb_g: 5.4
   glycemic:
-    gi: 43
+    gi: 44
     gl: 2
     giBand: low
     glBand: low
@@ -122,30 +122,30 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33
-    nr: 40.2
+    nrf: 32.9
+    nr: 40.1
     lim: 7.2
     penalties:
       satFat: 5.1
       freeSugar: 0.1
-      sodium: 1.9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "cashews"
         pct: 61
       - name: "silken tofu"
-        pct: 15
+        pct: 16
       - name: "tapioca starch"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 29
+    copper: 30
     thiamin: 14
     magnesium: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 81.2
+    minimallyProcessedPct: 80.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

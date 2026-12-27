@@ -68,19 +68,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 406
-    energyKj: 1698
+    energyKcal: 407
+    energyKj: 1702
     protein_g: 4.1
     fat_g: 1.5
     satFat_g: 0.3
-    carbs_g: 104.8
+    carbs_g: 103.3
     fiber_g: 17.4
     sugar_g: 71
     sodium_mg: 11
-    availableCarb_g: 81.5
+    availableCarb_g: 80
   glycemic:
     gi: 47
-    gl: 40
+    gl: 39
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -98,8 +98,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.6
-    nr: 47.1
+    nrf: 46.5
+    nr: 47
     lim: 0.5
     penalties:
       satFat: 0.4
@@ -108,7 +108,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "apples"
-        pct: 46
+        pct: 47
       - name: "ripe banana"
         pct: 31
       - name: "raisins"

@@ -197,7 +197,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 488
-    energyKj: 2040
+    energyKj: 2041
     protein_g: 4.5
     fat_g: 27.8
     satFat_g: 6.1
@@ -251,8 +251,8 @@ nutrition:
     niacin: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 61.5
-    ultraProcessedPct: 38.5
+    minimallyProcessedPct: 61.4
+    ultraProcessedPct: 38.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

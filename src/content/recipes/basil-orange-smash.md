@@ -61,8 +61,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 51
-    energyKj: 215
+    energyKcal: 52
+    energyKj: 217
     protein_g: 0.3
     fat_g: 0
     satFat_g: 0
@@ -91,19 +91,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.2
-    nr: 55.3
-    lim: 36.1
+    nrf: 19
+    nr: 54.7
+    lim: 35.7
     penalties:
       satFat: 0
-      freeSugar: 35.8
+      freeSugar: 35.4
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 72
+        pct: 71
       - name: "navel orange segments"
-        pct: 27
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

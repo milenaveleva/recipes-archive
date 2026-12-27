@@ -161,7 +161,7 @@ ingredients:
     quantity: 240
     unit: ml
     item: plant-based whipping cream
-    grams: 240
+    grams: 243.5
     milliliters: 240
     fdcId: 82011214
     matchConfidence: medium
@@ -190,9 +190,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 157
-    energyKj: 655
+    energyKj: 656
     protein_g: 2.2
-    fat_g: 10.3
+    fat_g: 10.4
     satFat_g: 3.6
     carbs_g: 14.3
     fiber_g: 1.6
@@ -224,7 +224,7 @@ nutrition:
     lim: 22.9
     penalties:
       satFat: 11.4
-      freeSugar: 10.8
+      freeSugar: 10.7
       sodium: 0.8
     coverage: 1
     energySources:
@@ -240,7 +240,7 @@ nutrition:
     copper: 29
     manganese: 18
   processing:
-    minimallyProcessedPct: 46.5
+    minimallyProcessedPct: 46.4
     ultraProcessedPct: 52.8
     band: highly-processed
     containsUltraProcessed: true
@@ -252,21 +252,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.203
+    load: 0.206
     estimatedShare: 0.008
     ratios:
-      oligos: 0.203
+      oligos: 0.206
       fructose: 0.001
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.004
-      gos_g: 0.056
+      gos_g: 0.057
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.061
+      total_g: 0.062
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

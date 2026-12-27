@@ -68,7 +68,7 @@ ingredients:
     quantity: 1.333
     unit: cups
     item: cassava flour
-    grams: 170
+    grams: 173.5
     milliliters: 315.371804
     fdcId: 87006184
     matchConfidence: medium
@@ -179,23 +179,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 447
-    energyKj: 1871
+    energyKcal: 452
+    energyKj: 1891
     protein_g: 17.8
     fat_g: 4.6
     satFat_g: 0.8
-    carbs_g: 92.7
-    fiber_g: 15.1
+    carbs_g: 93.4
+    fiber_g: 15.2
     sugar_g: 13.4
     sodium_mg: 729
-    availableCarb_g: 73.8
+    availableCarb_g: 74.5
   glycemic:
     gi: 52
-    gl: 38
+    gl: 39
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -1
@@ -210,13 +210,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.5
-    nr: 68.1
-    lim: 8.6
+    nrf: 58.9
+    nr: 67.4
+    lim: 8.5
     penalties:
       satFat: 0.9
       freeSugar: 0.7
-      sodium: 7.1
+      sodium: 7
     coverage: 0.99
     energySources:
       - name: "chickpeas"
@@ -259,18 +259,18 @@ nutrition:
     load: 33.288
     estimatedShare: 0
     ratios:
-      oligos: 17.441
+      oligos: 17.501
       fructose: 1.34
       polyols: 33.288
       lactose: 0
     perServing:
-      fructan_g: 3.154
-      gos_g: 0.885
+      fructan_g: 3.166
+      gos_g: 0.886
       excessFructose_g: 0.201
       lactose_g: 0
       sorbitol_g: 0.048
       mannitol_g: 6.658
-      total_g: 10.946
+      total_g: 10.958
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

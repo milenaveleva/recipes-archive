@@ -45,7 +45,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: white miso
-    grams: 34
+    grams: 34.4
     milliliters: 29.5736
     fdcId: 81017044
     matchConfidence: high
@@ -117,14 +117,14 @@ nutrition:
   perServing:
     energyKcal: 163
     energyKj: 681
-    protein_g: 13.7
+    protein_g: 13.8
     fat_g: 9.6
     satFat_g: 1.5
-    carbs_g: 6.8
+    carbs_g: 6.6
     fiber_g: 2.9
     sugar_g: 1.5
-    sodium_mg: 211
-    availableCarb_g: 3.8
+    sodium_mg: 212
+    availableCarb_g: 3.6
   glycemic:
     gi: 58
     gl: 2
@@ -146,13 +146,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.9
+    nrf: 65.8
     nr: 76.2
     lim: 10.3
     penalties:
       satFat: 4.5
       freeSugar: 0.2
-      sodium: 5.6
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -178,7 +178,7 @@ nutrition:
     magnesium: 12
     vitC: 11
   processing:
-    minimallyProcessedPct: 29.4
+    minimallyProcessedPct: 29.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

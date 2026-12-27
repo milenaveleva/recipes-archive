@@ -50,7 +50,7 @@ ingredients:
     quantity: 50
     unit: ml
     item: plant-based cooking cream
-    grams: 50
+    grams: 50.7
     milliliters: 50
     fdcId: 82011214
     matchConfidence: high
@@ -70,7 +70,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: Dijon mustard
-    grams: 5
+    grams: 5.2
     milliliters: 4.92892
     fdcId: 82011013
     matchConfidence: medium
@@ -150,19 +150,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 842
-    energyKj: 3524
-    protein_g: 47.9
-    fat_g: 55.6
+    energyKcal: 843
+    energyKj: 3526
+    protein_g: 48
+    fat_g: 55.7
     satFat_g: 9.9
-    carbs_g: 40.1
+    carbs_g: 38.8
     fiber_g: 5
     sugar_g: 5
-    sodium_mg: 2407
-    availableCarb_g: 35.1
+    sodium_mg: 2412
+    availableCarb_g: 33.8
   glycemic:
     gi: 77
-    gl: 26
+    gl: 25
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -221,8 +221,8 @@ nutrition:
     vitK: 17
     zinc: 16
   processing:
-    minimallyProcessedPct: 89.2
-    ultraProcessedPct: 9.1
+    minimallyProcessedPct: 89
+    ultraProcessedPct: 9.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -232,21 +232,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.04
+    load: 1.053
     estimatedShare: 0
     ratios:
-      oligos: 1.04
+      oligos: 1.053
       fructose: 0.655
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.034
-      gos_g: 0.269
+      gos_g: 0.272
       excessFructose_g: 0.098
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.401
+      total_g: 0.405
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

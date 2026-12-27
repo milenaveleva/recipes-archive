@@ -82,7 +82,7 @@ ingredients:
     quantity: 2.5
     unit: tsp
     item: mustard powder
-    grams: 5
+    grams: 5.3
     milliliters: 12.322299999999998
     fdcId: 84005972
     matchConfidence: medium
@@ -121,11 +121,11 @@ nutrition:
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 14
+    carbs_g: 13.8
     fiber_g: 0.1
     sugar_g: 12.7
     sodium_mg: 110
-    availableCarb_g: 13.8
+    availableCarb_g: 13.6
   glycemic:
     gi: 66
     gl: 9
@@ -148,16 +148,16 @@ nutrition:
     score: 1
     band: poor
     nrf: -20.7
-    nr: 30.7
-    lim: 51.4
+    nr: 30.9
+    lim: 51.5
     penalties:
       satFat: 0.1
-      freeSugar: 43
+      freeSugar: 43.1
       sodium: 8.4
     coverage: 1
     energySources:
       - name: "light brown sugar"
-        pct: 61
+        pct: 62
       - name: "molasses"
         pct: 19
       - name: "ketchup"
@@ -165,8 +165,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 85.5
-    ultraProcessedPct: 1.3
+    minimallyProcessedPct: 85.8
+    ultraProcessedPct: 1.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

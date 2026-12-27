@@ -130,22 +130,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 546
-    energyKj: 2284
+    energyKj: 2286
     protein_g: 20.8
     fat_g: 17.1
     satFat_g: 5.3
-    carbs_g: 81.5
+    carbs_g: 81.4
     fiber_g: 8.5
     sugar_g: 9.4
     sodium_mg: 304
-    availableCarb_g: 73
+    availableCarb_g: 72.9
   glycemic:
     gi: 66
     gl: 46
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: A
     points: -1
@@ -160,7 +160,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.4
+    nrf: 35.3
     nr: 42.8
     lim: 7.4
     penalties:
@@ -172,7 +172,7 @@ nutrition:
       - name: "brown rice"
         pct: 52
       - name: "smoked tofu"
-        pct: 20
+        pct: 21
       - name: "Hokkaido pumpkin"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -197,7 +197,7 @@ nutrition:
     folate: 15
     vitA: 14
   processing:
-    minimallyProcessedPct: 73
+    minimallyProcessedPct: 72.9
     ultraProcessedPct: 6.2
     band: minimally-processed
     containsUltraProcessed: true

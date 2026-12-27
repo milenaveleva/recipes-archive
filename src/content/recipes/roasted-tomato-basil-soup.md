@@ -127,16 +127,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 264
-    energyKj: 1105
+    energyKcal: 268
+    energyKj: 1120
     protein_g: 11.1
     fat_g: 5
     satFat_g: 0.9
-    carbs_g: 49.4
+    carbs_g: 49.1
     fiber_g: 11.6
     sugar_g: 25.8
     sodium_mg: 429
-    availableCarb_g: 37.8
+    availableCarb_g: 37.5
   glycemic:
     gi: 40
     gl: 14
@@ -158,19 +158,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.7
-    nr: 99.4
-    lim: 15.7
+    nrf: 82.5
+    nr: 98
+    lim: 15.5
     penalties:
       satFat: 1.7
-      freeSugar: 6.9
-      sodium: 7.1
+      freeSugar: 6.8
+      sodium: 7
     coverage: 0.99
     energySources:
       - name: "vine tomatoes"
-        pct: 32
+        pct: 33
       - name: "butter beans"
-        pct: 23
+        pct: 22
       - name: "honey"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)

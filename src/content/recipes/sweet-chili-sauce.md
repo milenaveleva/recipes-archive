@@ -48,7 +48,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: rice vinegar
-    grams: 15
+    grams: 14.9
     milliliters: 14.7868
     fdcId: 81017016
     matchConfidence: high
@@ -65,7 +65,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 50
-    energyKj: 210
+    energyKj: 211
     protein_g: 0
     fat_g: 0
     satFat_g: 0
@@ -94,17 +94,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -47.6
-    nr: 3
-    lim: 50.6
+    nrf: -47.5
+    nr: 2.9
+    lim: 50.5
     penalties:
       satFat: 0
-      freeSugar: 49.4
+      freeSugar: 49.3
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 99
+        pct: 98
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

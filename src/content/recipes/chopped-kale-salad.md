@@ -104,22 +104,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 170
-    energyKj: 709
+    energyKj: 712
     protein_g: 7.7
     fat_g: 1.4
     satFat_g: 0.3
-    carbs_g: 36.8
+    carbs_g: 35.9
     fiber_g: 10.2
     sugar_g: 22.8
     sodium_mg: 97
-    availableCarb_g: 26
+    availableCarb_g: 25
   glycemic:
     gi: 41
     gl: 10
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 71
   nutriScore:
     grade: A
     points: -4
@@ -134,19 +134,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 190.9
-    nr: 198.9
-    lim: 8
+    nrf: 190.1
+    nr: 198
+    lim: 7.9
     penalties:
       satFat: 0.8
       freeSugar: 4.7
       sodium: 2.5
     coverage: 1
     energySources:
+      - name: "tomatoes"
+        pct: 21
       - name: "Medjool date, pitted and finely chopped"
         pct: 21
-      - name: "tomatoes"
-        pct: 20
       - name: "cucumber"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)

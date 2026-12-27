@@ -127,16 +127,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 65
-    energyKj: 272
+    energyKcal: 66
+    energyKj: 277
     protein_g: 1.8
     fat_g: 2.9
     satFat_g: 0.4
-    carbs_g: 9
+    carbs_g: 8.8
     fiber_g: 2.2
     sugar_g: 5.3
     sodium_mg: 17
-    availableCarb_g: 6.8
+    availableCarb_g: 6.6
   glycemic:
     gi: 37
     gl: 2
@@ -158,17 +158,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 114.8
-    nr: 123.9
-    lim: 9.2
+    nrf: 112.7
+    nr: 121.7
+    lim: 9
     penalties:
       satFat: 3.3
-      freeSugar: 4.7
-      sodium: 1.2
+      freeSugar: 4.6
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "tomatoes"
-        pct: 38
+        pct: 39
       - name: "olive oil"
         pct: 31
       - name: "honey"

@@ -83,22 +83,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 155
-    energyKj: 650
+    energyKj: 649
     protein_g: 6.8
     fat_g: 8.9
     satFat_g: 3.3
-    carbs_g: 12.6
+    carbs_g: 12.5
     fiber_g: 1.5
     sugar_g: 0.2
     sodium_mg: 140
-    availableCarb_g: 11.1
+    availableCarb_g: 11
   glycemic:
     gi: 60
     gl: 6
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 98
   nutriScore:
     grade: C
     points: 6
@@ -125,7 +125,7 @@ nutrition:
       - name: "whole-grain spelt flour"
         pct: 37
       - name: "cheddar"
-        pct: 23
+        pct: 22
       - name: "extra virgin olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -134,7 +134,7 @@ nutrition:
     calcium: 11
     selenium: 11
   processing:
-    minimallyProcessedPct: 62.4
+    minimallyProcessedPct: 62.5
     ultraProcessedPct: 22.5
     band: highly-processed
     containsUltraProcessed: true

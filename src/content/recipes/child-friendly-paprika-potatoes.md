@@ -114,16 +114,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 322
-    energyKj: 1346
+    energyKcal: 323
+    energyKj: 1350
     protein_g: 6.5
     fat_g: 14.7
     satFat_g: 1.2
-    carbs_g: 44.4
+    carbs_g: 43.4
     fiber_g: 7.3
     sugar_g: 6.1
     sodium_mg: 115
-    availableCarb_g: 37.1
+    availableCarb_g: 36.1
   glycemic:
     gi: 63
     gl: 22
@@ -145,9 +145,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.3
-    nr: 63.2
-    lim: 4
+    nrf: 59.1
+    nr: 63.1
+    lim: 3.9
     penalties:
       satFat: 1.8
       freeSugar: 0.6
@@ -159,7 +159,7 @@ nutrition:
       - name: "rapeseed oil"
         pct: 39
       - name: "tomato passata"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -180,7 +180,7 @@ nutrition:
     vitA: 11
     folate: 11
   processing:
-    minimallyProcessedPct: 92.8
+    minimallyProcessedPct: 92.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

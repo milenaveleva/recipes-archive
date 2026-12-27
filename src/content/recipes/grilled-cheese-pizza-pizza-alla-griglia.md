@@ -133,8 +133,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1221
-    energyKj: 5108
+    energyKcal: 1223
+    energyKj: 5116
     protein_g: 61.6
     fat_g: 57.7
     satFat_g: 28.9
@@ -165,12 +165,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 25.4
-    nr: 41.6
+    nr: 41.5
     lim: 16.1
     penalties:
-      satFat: 11.9
+      satFat: 11.8
       freeSugar: 0.3
-      sodium: 4
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -203,7 +203,7 @@ nutrition:
     potassium: 29
     choline: 13
   processing:
-    minimallyProcessedPct: 54.4
+    minimallyProcessedPct: 54.3
     ultraProcessedPct: 9.2
     band: minimally-processed
     containsUltraProcessed: true

@@ -46,7 +46,7 @@ ingredients:
     quantity: 1.25
     unit: tsp
     item: mustard powder
-    grams: 2.5
+    grams: 2.6
     milliliters: 6.161149999999999
     fdcId: 84005972
     matchConfidence: medium
@@ -81,23 +81,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 653
-    energyKj: 2730
+    energyKcal: 652
+    energyKj: 2728
     protein_g: 21.4
     fat_g: 30.8
     satFat_g: 9.6
-    carbs_g: 75.1
+    carbs_g: 74.6
     fiber_g: 5.3
     sugar_g: 5.1
     sodium_mg: 289
-    availableCarb_g: 69.8
+    availableCarb_g: 69.3
   glycemic:
     gi: 56
     gl: 39
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 99
   nutriScore:
     grade: B
     points: 2
@@ -142,7 +142,7 @@ nutrition:
     riboflavin: 14
   processing:
     minimallyProcessedPct: 68.4
-    ultraProcessedPct: 23.3
+    ultraProcessedPct: 23.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

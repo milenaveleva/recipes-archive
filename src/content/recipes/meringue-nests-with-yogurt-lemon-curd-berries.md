@@ -120,16 +120,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 135
-    energyKj: 565
+    energyKcal: 136
+    energyKj: 568
     protein_g: 2.3
     fat_g: 2.2
     satFat_g: 0.5
-    carbs_g: 27
+    carbs_g: 26.8
     fiber_g: 1.1
     sugar_g: 25.3
     sodium_mg: 27
-    availableCarb_g: 25.9
+    availableCarb_g: 25.6
   glycemic:
     gi: 64
     gl: 16
@@ -150,17 +150,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -13.1
-    nr: 23.7
-    lim: 36.8
+    nrf: -13
+    nr: 23.6
+    lim: 36.6
     penalties:
       satFat: 2
-      freeSugar: 33.9
+      freeSugar: 33.7
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "caster sugar"
-        pct: 59
+        pct: 58
       - name: "sugar"
         pct: 9
       - name: "olive oil"

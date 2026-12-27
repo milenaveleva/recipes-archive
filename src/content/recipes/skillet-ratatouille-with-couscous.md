@@ -136,8 +136,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1878
+    energyKcal: 451
+    energyKj: 1885
     protein_g: 12.9
     fat_g: 11.6
     satFat_g: 1.3
@@ -167,8 +167,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.2
-    nr: 50.8
+    nrf: 49
+    nr: 50.6
     lim: 1.6
     penalties:
       satFat: 1.4
@@ -179,7 +179,7 @@ nutrition:
       - name: "whole-wheat couscous"
         pct: 64
       - name: "sunflower oil"
-        pct: 21
+        pct: 20
       - name: "cherry tomatoes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)

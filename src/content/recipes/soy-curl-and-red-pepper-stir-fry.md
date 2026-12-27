@@ -94,7 +94,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: rice vinegar
-    grams: 45
+    grams: 44.6
     milliliters: 44.3604
     fdcId: 81017016
     matchConfidence: high
@@ -152,19 +152,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1366
+    energyKcal: 328
+    energyKj: 1372
     protein_g: 36.2
     fat_g: 6.5
     satFat_g: 0.7
-    carbs_g: 32.7
+    carbs_g: 32.6
     fiber_g: 4.7
     sugar_g: 18.3
     sodium_mg: 1362
     availableCarb_g: 27.3
   glycemic:
-    gi: 48
-    gl: 12
+    gi: 42
+    gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -183,17 +183,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.2
-    nr: 76.1
-    lim: 26.9
+    nrf: 49
+    nr: 75.8
+    lim: 26.8
     penalties:
       satFat: 1.1
-      freeSugar: 7.7
+      freeSugar: 7.6
       sodium: 18.1
     coverage: 1
     energySources:
       - name: "soy curls"
-        pct: 65
+        pct: 64
       - name: "canola oil"
         pct: 10
       - name: "red bell peppers"
@@ -210,8 +210,8 @@ nutrition:
     vitE: 11
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 29.2
-    ultraProcessedPct: 64.7
+    minimallyProcessedPct: 29.5
+    ultraProcessedPct: 64.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

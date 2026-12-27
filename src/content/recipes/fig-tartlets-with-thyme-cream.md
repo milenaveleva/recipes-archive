@@ -65,7 +65,7 @@ ingredients:
     quantity: 200
     unit: ml
     item: plant-based whipping cream
-    grams: 200
+    grams: 202.9
     milliliters: 200
     fdcId: 82011214
     matchConfidence: medium
@@ -112,7 +112,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 202
-    energyKj: 844
+    energyKj: 846
     protein_g: 3.4
     fat_g: 15
     satFat_g: 5.6
@@ -151,7 +151,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "mascarpone"
-        pct: 31
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 28
       - name: "whole-wheat flour"
@@ -162,8 +162,8 @@ nutrition:
     manganese: 20
     vitE: 16
   processing:
-    minimallyProcessedPct: 59.4
-    ultraProcessedPct: 10.1
+    minimallyProcessedPct: 59.3
+    ultraProcessedPct: 10.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -176,18 +176,18 @@ nutrition:
     load: 1.642
     estimatedShare: 0
     ratios:
-      oligos: 0.815
+      oligos: 0.819
       fructose: 1.642
       polyols: 0
       lactose: 0.499
     perServing:
       fructan_g: 0.13
-      gos_g: 0.113
+      gos_g: 0.114
       excessFructose_g: 0.246
       lactose_g: 0.499
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.989
+      total_g: 0.99
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

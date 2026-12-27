@@ -84,7 +84,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: white miso
-    grams: 17
+    grams: 17.2
     milliliters: 14.7868
     fdcId: 81017044
     matchConfidence: high
@@ -156,17 +156,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 177
-    energyKj: 743
+    energyKj: 742
     protein_g: 10.4
     fat_g: 8.7
     satFat_g: 0.9
-    carbs_g: 17.9
+    carbs_g: 17.8
     fiber_g: 7.1
     sugar_g: 3.1
-    sodium_mg: 365
-    availableCarb_g: 10.8
+    sodium_mg: 366
+    availableCarb_g: 10.6
   glycemic:
-    gi: 42
+    gi: 43
     gl: 4
     giBand: low
     glBand: low
@@ -186,13 +186,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.4
+    nrf: 76.5
     nr: 87.9
     lim: 11.4
     penalties:
       satFat: 2.4
       freeSugar: 0.1
-      sodium: 8.9
+      sodium: 9
     coverage: 1
     energySources:
       - name: "hemp hearts"
@@ -219,7 +219,7 @@ nutrition:
     vitB6: 13
     vitC: 12
   processing:
-    minimallyProcessedPct: 78.8
+    minimallyProcessedPct: 78.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

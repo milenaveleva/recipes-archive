@@ -170,16 +170,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 490
-    energyKj: 2051
+    energyKcal: 491
+    energyKj: 2056
     protein_g: 21.2
     fat_g: 11.5
     satFat_g: 1.9
-    carbs_g: 85.6
+    carbs_g: 85.4
     fiber_g: 18.4
     sugar_g: 10.3
     sodium_mg: 157
-    availableCarb_g: 65
+    availableCarb_g: 64.8
   glycemic:
     gi: 51
     gl: 32
@@ -201,8 +201,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73.9
-    nr: 77.2
+    nrf: 73.7
+    nr: 77
     lim: 3.4
     penalties:
       satFat: 1.9
@@ -215,7 +215,7 @@ nutrition:
       - name: "black beans"
         pct: 14
       - name: "avocado"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

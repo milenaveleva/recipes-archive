@@ -113,12 +113,12 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 415
-    energyKj: 1738
+    energyKcal: 416
+    energyKj: 1740
     protein_g: 15.4
     fat_g: 17.5
     satFat_g: 7.9
-    carbs_g: 56.3
+    carbs_g: 56.2
     fiber_g: 14.4
     sugar_g: 14.7
     sodium_mg: 252
@@ -144,7 +144,7 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.9
+    nrf: 57.8
     nr: 70
     lim: 12.1
     penalties:
@@ -158,7 +158,7 @@ nutrition:
       - name: "Trappista cheese"
         pct: 28
       - name: "brown rice"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -184,8 +184,8 @@ nutrition:
     vitB12: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 68.1
-    ultraProcessedPct: 31.9
+    minimallyProcessedPct: 68
+    ultraProcessedPct: 32
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

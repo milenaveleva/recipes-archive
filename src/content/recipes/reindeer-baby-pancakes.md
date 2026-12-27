@@ -90,11 +90,11 @@ nutrition:
     protein_g: 5.2
     fat_g: 6.6
     satFat_g: 2
-    carbs_g: 9.7
+    carbs_g: 9.6
     fiber_g: 1.1
     sugar_g: 4.9
     sodium_mg: 96
-    availableCarb_g: 8.6
+    availableCarb_g: 8.4
   glycemic:
     gi: 55
     gl: 4
@@ -138,8 +138,8 @@ nutrition:
     choline: 12
     vitB12: 10
   processing:
-    minimallyProcessedPct: 82.2
-    ultraProcessedPct: 17.8
+    minimallyProcessedPct: 82.3
+    ultraProcessedPct: 17.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

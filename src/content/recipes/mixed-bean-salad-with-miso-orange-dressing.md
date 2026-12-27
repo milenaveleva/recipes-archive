@@ -76,7 +76,7 @@ ingredients:
     quantity: 60
     unit: ml
     item: rice vinegar
-    grams: 60
+    grams: 60.4
     milliliters: 60
     fdcId: 81017016
     matchConfidence: high
@@ -86,7 +86,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: white miso
-    grams: 17
+    grams: 17.2
     milliliters: 14.7868
     fdcId: 81017044
     matchConfidence: high
@@ -142,19 +142,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 242
-    energyKj: 1013
+    energyKcal: 244
+    energyKj: 1021
     protein_g: 13.5
     fat_g: 4.2
     satFat_g: 0.5
-    carbs_g: 42.5
+    carbs_g: 42.4
     fiber_g: 9.6
     sugar_g: 10.8
-    sodium_mg: 122
-    availableCarb_g: 32.5
+    sodium_mg: 123
+    availableCarb_g: 32.3
   glycemic:
-    gi: 46
-    gl: 14
+    gi: 43
+    gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -173,9 +173,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 93.8
-    nr: 101.8
-    lim: 8
+    nrf: 93.1
+    nr: 101
+    lim: 7.9
     penalties:
       satFat: 1.1
       freeSugar: 4.7

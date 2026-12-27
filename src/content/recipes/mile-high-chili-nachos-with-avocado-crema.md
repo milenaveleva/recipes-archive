@@ -154,7 +154,7 @@ ingredients:
     quantity: 1.5
     unit: tsp
     item: fine cornmeal
-    grams: 4
+    grams: 4.7
     milliliters: 7.39338
     fdcId: 93000043
     matchConfidence: high
@@ -290,22 +290,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 555
-    energyKj: 2320
+    energyKj: 2321
     protein_g: 18.3
     fat_g: 33.6
     satFat_g: 9.9
-    carbs_g: 48.3
+    carbs_g: 47.7
     fiber_g: 7.2
     sugar_g: 2.9
     sodium_mg: 346
-    availableCarb_g: 41.1
+    availableCarb_g: 40.5
   glycemic:
-    gi: 40
+    gi: 39
     gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 96
   nutriScore:
     grade: B
     points: 2
@@ -321,7 +321,7 @@ nutrition:
     band: moderate
     nrf: 24.7
     nr: 36.3
-    lim: 11.7
+    lim: 11.6
     penalties:
       satFat: 8.9
       freeSugar: 0
@@ -354,8 +354,8 @@ nutrition:
     vitB12: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 15.3
-    ultraProcessedPct: 31.8
+    minimallyProcessedPct: 15.4
+    ultraProcessedPct: 31.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

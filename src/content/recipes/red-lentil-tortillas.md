@@ -60,7 +60,7 @@ nutrition:
     protein_g: 9.4
     fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 24.4
+    carbs_g: 24.3
     fiber_g: 4.3
     sugar_g: 0.5
     sodium_mg: 3

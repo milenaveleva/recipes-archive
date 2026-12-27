@@ -77,7 +77,7 @@ ingredients:
     quantity: 75
     unit: ml
     item: plant-based whipping cream
-    grams: 75
+    grams: 76.1
     milliliters: 75
     fdcId: 82011214
     matchConfidence: medium
@@ -134,7 +134,7 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 6
+    nrf: 6.1
     nr: 24
     lim: 18
     penalties:

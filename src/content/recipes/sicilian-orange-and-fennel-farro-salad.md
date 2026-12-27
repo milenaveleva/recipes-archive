@@ -102,12 +102,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 470
-    energyKj: 1967
+    energyKcal: 472
+    energyKj: 1976
     protein_g: 11.8
     fat_g: 18.3
     satFat_g: 2.7
-    carbs_g: 69.4
+    carbs_g: 69.3
     fiber_g: 9.7
     sugar_g: 13.7
     sodium_mg: 209
@@ -132,21 +132,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
-    nr: 48.2
+    nrf: 43.2
+    nr: 48
     lim: 4.8
     penalties:
-      satFat: 2.9
+      satFat: 2.8
       freeSugar: 0
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "farro"
-        pct: 57
+        pct: 56
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 25
       - name: "oranges"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

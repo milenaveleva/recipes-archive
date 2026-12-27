@@ -64,7 +64,7 @@ ingredients:
     quantity: 300
     unit: ml
     item: plant-based cooking cream
-    grams: 300
+    grams: 304.3
     milliliters: 300
     fdcId: 82011214
     matchConfidence: high
@@ -119,16 +119,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 234
-    energyKj: 979
+    energyKcal: 237
+    energyKj: 990
     protein_g: 3.2
-    fat_g: 8.2
-    satFat_g: 0.9
-    carbs_g: 37
+    fat_g: 8.3
+    satFat_g: 1
+    carbs_g: 36.7
     fiber_g: 0.8
     sugar_g: 32.5
     sodium_mg: 38
-    availableCarb_g: 36.2
+    availableCarb_g: 35.9
   glycemic:
     gi: 63
     gl: 23
@@ -149,12 +149,12 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 6.6
-    nr: 32.5
-    lim: 25.8
+    nrf: 6.7
+    nr: 32.3
+    lim: 25.6
     penalties:
       satFat: 2
-      freeSugar: 23.1
+      freeSugar: 22.9
       sodium: 0.7
     coverage: 1
     energySources:
@@ -163,7 +163,7 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 33
       - name: "oat milk"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -173,7 +173,7 @@ nutrition:
     copper: 11
   processing:
     minimallyProcessedPct: 53.6
-    ultraProcessedPct: 32.8
+    ultraProcessedPct: 33
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -183,21 +183,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.12
+    load: 1.133
     estimatedShare: 0
     ratios:
-      oligos: 1.12
+      oligos: 1.133
       fructose: 0.368
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.044
-      gos_g: 0.29
+      gos_g: 0.294
       excessFructose_g: 0.055
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.39
+      total_g: 0.394
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

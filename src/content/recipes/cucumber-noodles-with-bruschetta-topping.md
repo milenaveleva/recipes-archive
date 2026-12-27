@@ -88,23 +88,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 870
+    energyKcal: 213
+    energyKj: 889
     protein_g: 7
     fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 46.5
+    carbs_g: 44.8
     fiber_g: 7.2
     sugar_g: 27.5
     sodium_mg: 22
-    availableCarb_g: 39.3
+    availableCarb_g: 37.7
   glycemic:
-    gi: 39
+    gi: 38
     gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: -4
@@ -119,19 +119,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 139.5
-    nr: 146.5
-    lim: 6.9
+    nrf: 136.4
+    nr: 143.2
+    lim: 6.8
     penalties:
       satFat: 0.6
-      freeSugar: 5.9
+      freeSugar: 5.8
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "cherry tomatoes"
-        pct: 45
+        pct: 47
       - name: "English cucumber"
-        pct: 33
+        pct: 32
       - name: "raw honey"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)

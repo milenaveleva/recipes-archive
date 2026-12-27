@@ -71,7 +71,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: Dijon mustard
-    grams: 10
+    grams: 10.4
     milliliters: 9.85784
     fdcId: 82011013
     matchConfidence: high
@@ -99,18 +99,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 547
-    energyKj: 2290
+    energyKj: 2289
     protein_g: 23.2
     fat_g: 13.2
     satFat_g: 1.6
-    carbs_g: 93.3
-    fiber_g: 18.4
+    carbs_g: 92.4
+    fiber_g: 18.5
     sugar_g: 16.7
-    sodium_mg: 178
-    availableCarb_g: 74.8
+    sodium_mg: 183
+    availableCarb_g: 73.9
   glycemic:
-    gi: 44
-    gl: 32
+    gi: 45
+    gl: 31
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -135,7 +135,7 @@ nutrition:
     penalties:
       satFat: 1.4
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "white quinoa"
@@ -167,7 +167,7 @@ nutrition:
     calcium: 13
     selenium: 11
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

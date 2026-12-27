@@ -119,16 +119,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 496
-    energyKj: 2077
+    energyKcal: 498
+    energyKj: 2084
     protein_g: 15.5
     fat_g: 29.3
     satFat_g: 4.8
-    carbs_g: 47.7
+    carbs_g: 47.5
     fiber_g: 10.4
     sugar_g: 6.3
     sodium_mg: 206
-    availableCarb_g: 37.3
+    availableCarb_g: 37.1
   glycemic:
     gi: 46
     gl: 15
@@ -150,12 +150,12 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.5
-    nr: 37.6
-    lim: 7.1
+    nrf: 30.4
+    nr: 37.5
+    lim: 7
     penalties:
       satFat: 4.8
-      freeSugar: 0.5
+      freeSugar: 0.4
       sodium: 1.8
     coverage: 1
     energySources:
@@ -164,7 +164,7 @@ nutrition:
       - name: "white beans"
         pct: 25
       - name: "slices whole-wheat ciabatta"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

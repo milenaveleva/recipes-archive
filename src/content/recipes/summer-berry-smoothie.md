@@ -71,23 +71,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 104
-    energyKj: 434
+    energyKcal: 105
+    energyKj: 440
     protein_g: 5.5
     fat_g: 4.1
     satFat_g: 1.7
-    carbs_g: 11.4
+    carbs_g: 11.1
     fiber_g: 0.9
     sugar_g: 7.2
     sodium_mg: 33
-    availableCarb_g: 10.5
+    availableCarb_g: 10.2
   glycemic:
     gi: 41
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: B
     points: 0
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.6
-    nr: 46
-    lim: 11.4
+    nrf: 34.1
+    nr: 45.4
+    lim: 11.3
     penalties:
-      satFat: 8.1
-      freeSugar: 2
-      sodium: 1.4
+      satFat: 8
+      freeSugar: 1.9
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "lactose-free plain yoghurt"
-        pct: 42
+        pct: 43
       - name: "soy milk"
-        pct: 29
+        pct: 28
       - name: "ripe banana"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

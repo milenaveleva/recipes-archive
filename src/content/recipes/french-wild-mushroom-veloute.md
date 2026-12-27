@@ -89,7 +89,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based whipping cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: medium
@@ -129,16 +129,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 995
+    energyKcal: 239
+    energyKj: 999
     protein_g: 5.1
-    fat_g: 19.9
+    fat_g: 20
     satFat_g: 3
-    carbs_g: 11.7
+    carbs_g: 11.5
     fiber_g: 4.1
     sugar_g: 3.8
     sodium_mg: 984
-    availableCarb_g: 7.6
+    availableCarb_g: 7.4
   glycemic:
     gi: 23
     gl: 1
@@ -160,21 +160,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.1
-    nr: 42
+    nrf: 17.2
+    nr: 41.9
     lim: 24.8
     penalties:
       satFat: 6.4
       freeSugar: 0.5
-      sodium: 18
+      sodium: 17.9
     coverage: 0.96
     energySources:
       - name: "extra virgin olive oil"
         pct: 50
       - name: "plant-based whipping cream"
-        pct: 24
+        pct: 25
       - name: "wild mushrooms"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -192,8 +192,8 @@ nutrition:
     vitB6: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 72.1
-    ultraProcessedPct: 24.2
+    minimallyProcessedPct: 71.8
+    ultraProcessedPct: 24.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -203,21 +203,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.109
+    load: 10.119
     estimatedShare: 0.089
     ratios:
-      oligos: 10.109
+      oligos: 10.119
       fructose: 0.348
       polyols: 6.262
       lactose: 0
     perServing:
       fructan_g: 1.846
-      gos_g: 0.246
+      gos_g: 0.249
       excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0.083
       mannitol_g: 1.252
-      total_g: 3.48
+      total_g: 3.483
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

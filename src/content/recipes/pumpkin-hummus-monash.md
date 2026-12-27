@@ -70,16 +70,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 176
-    energyKj: 735
+    energyKcal: 177
+    energyKj: 741
     protein_g: 3.6
     fat_g: 8.3
     satFat_g: 1.3
-    carbs_g: 24
+    carbs_g: 23.9
     fiber_g: 4.5
     sugar_g: 7.9
     sodium_mg: 8
-    availableCarb_g: 19.5
+    availableCarb_g: 19.4
   glycemic:
     gi: 57
     gl: 11
@@ -100,8 +100,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.6
-    nr: 89.5
+    nrf: 84.9
+    nr: 88.8
     lim: 3.9
     penalties:
       satFat: 3.6
@@ -110,7 +110,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "kabocha squash"
-        pct: 51
+        pct: 52
       - name: "garlic-infused olive oil"
         pct: 23
       - name: "tahini"

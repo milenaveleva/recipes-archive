@@ -40,7 +40,7 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: Dijon mustard
-    grams: 2.5
+    grams: 2.6
     milliliters: 2.46446
     fdcId: 82011013
     matchConfidence: medium
@@ -69,8 +69,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 276
-    energyKj: 1156
+    energyKcal: 279
+    energyKj: 1166
     protein_g: 0.1
     fat_g: 23.4
     satFat_g: 3.3
@@ -100,16 +100,16 @@ nutrition:
     score: 2
     band: poor
     nrf: -2
-    nr: 13.7
-    lim: 15.7
+    nr: 13.6
+    lim: 15.6
     penalties:
-      satFat: 6
+      satFat: 5.9
       freeSugar: 9.4
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 76
+        pct: 75
       - name: "honey"
         pct: 19
       - name: "balsamic vinegar"

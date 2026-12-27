@@ -68,7 +68,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: white miso
-    grams: 17
+    grams: 17.2
     milliliters: 14.7868
     fdcId: 81017044
     matchConfidence: high
@@ -78,7 +78,7 @@ ingredients:
     quantity: 80
     unit: ml
     item: rice vinegar
-    grams: 80
+    grams: 80.5
     milliliters: 80
     fdcId: 81017016
     matchConfidence: high
@@ -215,7 +215,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: white miso
-    grams: 17
+    grams: 17.2
     milliliters: 14.7868
     fdcId: 81017044
     matchConfidence: high
@@ -244,20 +244,20 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1255
+    energyKcal: 302
+    energyKj: 1263
     protein_g: 5.9
     fat_g: 22.9
     satFat_g: 3.2
-    carbs_g: 19.1
+    carbs_g: 18.5
     fiber_g: 3.1
     sugar_g: 9.2
-    sodium_mg: 188
-    availableCarb_g: 16
+    sodium_mg: 190
+    availableCarb_g: 15.3
   glycemic:
-    gi: 56
-    gl: 8
-    giBand: medium
+    gi: 49
+    gl: 7
+    giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 70
@@ -275,11 +275,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.6
-    nr: 49
-    lim: 12.4
+    nrf: 36.4
+    nr: 48.7
+    lim: 12.3
     penalties:
-      satFat: 5.3
+      satFat: 5.2
       freeSugar: 4.4
       sodium: 2.7
     coverage: 1
@@ -287,7 +287,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 33
       - name: "cashews"
-        pct: 23
+        pct: 22
       - name: "sunflower seed kernels"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)

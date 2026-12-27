@@ -155,8 +155,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 321
-    energyKj: 1341
+    energyKcal: 322
+    energyKj: 1347
     protein_g: 9.9
     fat_g: 13.1
     satFat_g: 2.2
@@ -187,12 +187,12 @@ nutrition:
     score: 4
     band: low
     nrf: 15.1
-    nr: 37
-    lim: 21.9
+    nr: 36.9
+    lim: 21.8
     penalties:
       satFat: 3.4
       freeSugar: 0.5
-      sodium: 18
+      sodium: 17.9
     coverage: 0.97
     energySources:
       - name: "whole-wheat baguette"
@@ -222,7 +222,7 @@ nutrition:
     vitC: 12
     iron: 11
   processing:
-    minimallyProcessedPct: 52
+    minimallyProcessedPct: 52.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -153,7 +153,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: whole-wheat flour
-    grams: 24
+    grams: 22.5
     milliliters: 44.3604
     fdcId: 790085
     matchConfidence: high
@@ -170,19 +170,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 414
-    energyKj: 1734
+    energyKcal: 412
+    energyKj: 1722
     protein_g: 10.1
     fat_g: 10.2
     satFat_g: 1.7
-    carbs_g: 76.3
+    carbs_g: 74.2
     fiber_g: 11
     sugar_g: 10.8
     sodium_mg: 499
-    availableCarb_g: 64.6
+    availableCarb_g: 62.5
   glycemic:
     gi: 72
-    gl: 45
+    gl: 44
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -201,13 +201,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66
-    nr: 73.3
-    lim: 7.3
+    nrf: 66.3
+    nr: 73.7
+    lim: 7.4
     penalties:
       satFat: 2
       freeSugar: 0.1
-      sodium: 5.2
+      sodium: 5.3
     coverage: 0.99
     energySources:
       - name: "potatoes"
@@ -223,7 +223,7 @@ nutrition:
     vitB6: 66
     copper: 51
     vitA: 48
-    manganese: 45
+    manganese: 44
     potassium: 40
     niacin: 38
     vitK: 36
@@ -231,13 +231,13 @@ nutrition:
     thiamin: 26
     iron: 24
     vitE: 21
-    pantothenicAcid: 21
     phosphorus: 21
+    pantothenicAcid: 20
     folate: 16
     riboflavin: 14
     zinc: 14
   processing:
-    minimallyProcessedPct: 92.5
+    minimallyProcessedPct: 92.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -246,21 +246,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.171
+    load: 9.153
     estimatedShare: 0.04
     ratios:
-      oligos: 9.171
+      oligos: 9.153
       fructose: 0.3
       polyols: 5.111
       lactose: 0
     perServing:
-      fructan_g: 1.756
-      gos_g: 0.121
+      fructan_g: 1.752
+      gos_g: 0.119
       excessFructose_g: 0.045
       lactose_g: 0
       sorbitol_g: 0.064
       mannitol_g: 1.022
-      total_g: 3.008
+      total_g: 3.003
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

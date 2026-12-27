@@ -126,9 +126,9 @@ nutrition:
     fiber_g: 8.2
     sugar_g: 8.2
     sodium_mg: 2390
-    availableCarb_g: 8
+    availableCarb_g: 7.9
   glycemic:
-    gi: 39
+    gi: 27
     gl: 2
     giBand: low
     glBand: low

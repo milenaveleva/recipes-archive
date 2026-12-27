@@ -179,18 +179,18 @@ nutrition:
     protein_g: 5.1
     fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 40.5
+    carbs_g: 39
     fiber_g: 5.8
     sugar_g: 29.2
     sodium_mg: 27
-    availableCarb_g: 33.6
+    availableCarb_g: 32
   glycemic:
-    gi: 57
-    gl: 19
+    gi: 56
+    gl: 18
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: -3
@@ -215,10 +215,10 @@ nutrition:
     coverage: 1
     energySources:
       - name: "pineapple"
-        pct: 33
+        pct: 32
       - name: "raw honey"
         pct: 13
-      - name: "fresh orange juice"
+      - name: "cherry tomatoes"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder

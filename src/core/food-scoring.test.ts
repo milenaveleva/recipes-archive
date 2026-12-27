@@ -8,7 +8,7 @@ import borrow from '../data/flavonoid-borrow.json';
 import bcBorrow from '../../scripts/lib/fii/beta-carotene-borrow.json';
 import olivePhenolics from '../data/olive-phenolics.json';
 
-type Food = { fdcId?: number; description: string };
+type Food = { fdcId?: number; description: string; n?: Record<string, number> };
 type Scoring = { gi?: number; giConfidence?: string; fvl?: boolean };
 
 const FOODS = foods as Food[];
@@ -133,24 +133,105 @@ describe('flavonoid-borrow.json (same-species borrowing)', () => {
 });
 
 describe('phenol-crosswalk.json integrity', () => {
-  // The crosswalk (Phenol-Explorer name → fdcId) places the tyrosols and the rule-based zeros
-  // in polyphenols.json. Guard it so a typo or a USDA re-ingest that drops a food can't
-  // silently orphan a mapping.
-  // A name maps to one fdcId or a list of them (several USDA records of the same food);
-  // the `_absent` rule lists join the same pool, so every placed fdcId is checked once.
+  // The crosswalk (Phenol-Explorer name → fdcId) places the tyrosols and isoflavones, and its
+  // `_absent` rule lists the assumed zeros, in polyphenols.json. Guard it so a typo or a USDA
+  // re-ingest that drops a food can't silently orphan a mapping.
+  // A name maps to one fdcId or a list of them (several USDA records of the same food). A rule
+  // fills only the fields no measured route placed, so a rule may name a food the crosswalk maps;
+  // within the names, and within the rules, an fdcId appears once.
   const raw = crosswalk as Record<string, unknown>;
   const absent = (raw._absent ?? {}) as Record<string, unknown>;
-  const ids = [
-    ...Object.entries(raw).filter(([k]) => !k.startsWith('_')).map(([, v]) => v),
-    ...Object.entries(absent).filter(([k]) => !k.startsWith('_')).map(([, v]) => v),
-  ].flat() as number[];
+  const named = Object.entries(raw).filter(([k]) => !k.startsWith('_')).map(([, v]) => v).flat() as number[];
+  const ruled = Object.entries(absent).filter(([k]) => !k.startsWith('_')).map(([, v]) => v).flat() as number[];
+  const dupes = (ids: number[]) => [...new Set(ids.filter((id, i) => ids.indexOf(id) !== i))];
 
   it('maps every entry to a real food fdcId', () => {
     const real = new Set(FOODS.map((f) => String(f.fdcId)));
-    expect(ids.filter((id) => !real.has(String(id)))).toEqual([]);
+    expect([...named, ...ruled].filter((id) => !real.has(String(id)))).toEqual([]);
   });
 
-  it('has no duplicate fdcId targets (one food per entry)', () => {
-    expect([...new Set(ids.filter((id, i) => ids.indexOf(id) !== i))]).toEqual([]);
+  it('has no duplicate fdcId targets (one food per name, one rule per food)', () => {
+    expect(dupes(named)).toEqual([]);
+    expect(dupes(ruled)).toEqual([]);
+  });
+});
+
+describe('assumed (logical) zeros in polyphenols.json', () => {
+  const rules = (crosswalk as unknown as { _absent: Record<string, unknown> })._absent;
+  const P = polyphenols as unknown as Record<string, Record<string, unknown> & { assumed?: string[]; source?: string; borrowed?: boolean }>;
+  const desc = new Map(FOODS.map((f) => [String(f.fdcId), f.description]));
+  const ruleIds = (rule: string) => (rules[rule] as number[]).map(String);
+
+  it('flags every assumed field and names its rule in the source', () => {
+    for (const [id, e] of Object.entries(P)) {
+      if (id.startsWith('_') || !e.assumed) continue;
+      expect(e.assumed.length, id).toBeGreaterThan(0);
+      for (const f of e.assumed) expect(e[f], `${id}.${f}`).toBe(0);
+      expect(String(e.source), id).toMatch(/Assumed zero \(logical zero, not measured; Bhagwat 2015, Schakel 1997\): rule /);
+    }
+  });
+
+  it('never overwrites a measured or borrowed value', () => {
+    // An assumed field is one no other route placed: a measured R3.3 entry keeps its own values.
+    for (const [id, e] of Object.entries(P)) {
+      if (id.startsWith('_') || !e.assumed) continue;
+      expect(String(e.source).split('; ').some((s) => s.startsWith('USDA Flavonoid')) && e.assumed.some((f) => f.endsWith('_mg') && f !== 'tyrosols_mg' && f !== 'isoflavones_mg'), id).toBe(false);
+    }
+  });
+
+  it('keeps virgin oils, cold-pressed oils, brown and cane sugars, molasses, maple and honey off every rule', () => {
+    const listed = ['white-sugar', 'refined-oil', 'refined-oil-soy-or-blend'].flatMap(ruleIds);
+    const forbidden = /virgin|cold.?pressed|brown|demerara|turbinado|muscovado|mascavo|kokuto|golden|cane|molasses|maple|honey|jaggery|coconut sugar|palm oil, red|dend/i;
+    expect(listed.filter((id) => forbidden.test(desc.get(id) ?? ''))).toEqual([]);
+  });
+
+  it('zeroes carotenoids only for white sugar and refined oils, and never over a measured value', () => {
+    const carotenoidRules = new Set((rules._carotenoids as { rules: string[] }).rules);
+    expect([...carotenoidRules].sort()).toEqual(['refined-oil', 'refined-oil-soy-or-blend', 'white-sugar']);
+    const allowed = new Set([...carotenoidRules].flatMap(ruleIds));
+    const foodById = new Map(FOODS.map((f) => [String(f.fdcId), f]));
+    for (const [id, e] of Object.entries(P)) {
+      if (id.startsWith('_') || !e.assumed) continue;
+      const car = e.assumed.filter((f) => f.endsWith('_ug'));
+      if (!car.length) continue;
+      expect(allowed.has(id), id).toBe(true);
+      for (const f of car) {
+        if (f === 'betaCarotene_ug') expect(Number.isFinite((betaCarotene as Record<string, { betaCarotene_ug?: number }>)[id]?.betaCarotene_ug), id).toBe(false);
+        else expect(Number.isFinite((foodById.get(id)?.n as Record<string, number> | undefined)?.[f]), `${id}.${f}`).toBe(false);
+      }
+    }
+  });
+
+  it('leaves refined soybean oil and unspecified blends with unknown isoflavones', () => {
+    for (const id of ruleIds('refined-oil-soy-or-blend')) {
+      if (!P[id]) continue;
+      expect(P[id].assumed ?? [], id).not.toContain('isoflavones_mg');
+    }
+  });
+
+  it('covers eggs and plain dairy (sample foods)', () => {
+    for (const id of ['171287', '172183', '170851', '84001971', '81013025', '169655', '84006159']) {
+      expect(P[id]?.flavonols_mg, id).toBe(0);
+    }
+  });
+});
+
+describe('flavonoid links for pulses, nuts, chocolate and honey', () => {
+  const P = polyphenols as unknown as Record<string, Record<string, unknown>>;
+  it('carries the R3.3 values of the same food', () => {
+    expect(P['169640'].flavonols_mg).toBe(0.79); // honey ← R3.3 99035
+    expect(P['84008209'].flavonols_mg).toBe(30.72); // chia ← 99602
+    expect(P['89000161'].flavan3ols_mg).toBe(3.8); // buckwheat flour ← 20011
+    expect(P['173734'].anthocyanidins_mg).toBe(44.52); // black beans, raw ← 16014
+  });
+  it('gives every dark chocolate the mean of the two R3.3 dark chocolates', () => {
+    for (const id of ['170273', '94662726', '91006908', '170272', '170271', '95567626', '93000498']) {
+      expect(P[id].flavan3ols_mg, id).toBeCloseTo((108.6 + 53.49) / 2, 1);
+      expect(P[id].borrowed, id).toBe(true);
+    }
+  });
+  it('leaves blanched almond flour and quinoa unknown', () => {
+    expect(P['91006087']).toBeUndefined();
+    expect(P['81001167']).toBeUndefined();
   });
 });

@@ -145,11 +145,11 @@ nutrition:
     protein_g: 7.5
     fat_g: 10.5
     satFat_g: 1.9
-    carbs_g: 28.7
+    carbs_g: 27.9
     fiber_g: 7.9
     sugar_g: 10.6
     sodium_mg: 903
-    availableCarb_g: 20.8
+    availableCarb_g: 20
   glycemic:
     gi: 40
     gl: 7
@@ -207,8 +207,8 @@ nutrition:
     iron: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 89.9
-    ultraProcessedPct: 7
+    minimallyProcessedPct: 89.7
+    ultraProcessedPct: 7.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

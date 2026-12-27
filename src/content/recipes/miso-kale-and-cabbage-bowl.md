@@ -118,7 +118,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: white miso
-    grams: 26
+    grams: 25.8
     milliliters: 22.1802
     fdcId: 81017044
     matchConfidence: high
@@ -138,7 +138,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: rice vinegar
-    grams: 45
+    grams: 44.6
     milliliters: 44.3604
     fdcId: 81017016
     matchConfidence: high
@@ -186,20 +186,20 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 611
-    energyKj: 2558
+    energyKcal: 613
+    energyKj: 2563
     protein_g: 30.5
     fat_g: 19
     satFat_g: 2.6
-    carbs_g: 86.9
+    carbs_g: 86.7
     fiber_g: 14.4
     sugar_g: 12.7
-    sodium_mg: 655
-    availableCarb_g: 72.5
+    sodium_mg: 654
+    availableCarb_g: 72.3
   glycemic:
-    gi: 56
-    gl: 40
-    giBand: medium
+    gi: 55
+    gl: 39
+    giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 87
@@ -217,17 +217,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.4
-    nr: 63.7
+    nrf: 55.3
+    nr: 63.5
     lim: 8.2
     penalties:
       satFat: 2.2
       freeSugar: 1.4
-      sodium: 4.7
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "soba noodles"
-        pct: 45
+        pct: 44
       - name: "unsalted peanuts"
         pct: 18
       - name: "frozen shelled edamame"
@@ -255,7 +255,7 @@ nutrition:
     calcium: 19
     choline: 13
   processing:
-    minimallyProcessedPct: 52.9
+    minimallyProcessedPct: 53.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

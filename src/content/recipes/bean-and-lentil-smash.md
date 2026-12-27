@@ -67,7 +67,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: Dijon mustard
-    grams: 15
+    grams: 15.6
     milliliters: 14.7868
     fdcId: 82011013
     matchConfidence: high
@@ -142,16 +142,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 249
-    energyKj: 1043
+    energyKcal: 250
+    energyKj: 1047
     protein_g: 17.6
     fat_g: 2.8
     satFat_g: 0.6
-    carbs_g: 43.5
+    carbs_g: 43.2
     fiber_g: 10.1
     sugar_g: 3.4
-    sodium_mg: 390
-    availableCarb_g: 33.5
+    sodium_mg: 397
+    availableCarb_g: 33.1
   glycemic:
     gi: 20
     gl: 6
@@ -173,13 +173,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.9
-    nr: 69.1
-    lim: 8.2
+    nrf: 60.6
+    nr: 69
+    lim: 8.3
     penalties:
       satFat: 1.3
       freeSugar: 0.2
-      sodium: 6.8
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -209,7 +209,7 @@ nutrition:
     potassium: 13
     choline: 11
   processing:
-    minimallyProcessedPct: 94.3
+    minimallyProcessedPct: 94
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

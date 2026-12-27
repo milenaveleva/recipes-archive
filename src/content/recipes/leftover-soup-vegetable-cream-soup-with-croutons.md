@@ -43,7 +43,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based cooking cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: high
@@ -110,22 +110,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 261
-    energyKj: 1092
+    energyKj: 1094
     protein_g: 7.9
-    fat_g: 12.5
-    satFat_g: 1.9
-    carbs_g: 32.6
+    fat_g: 12.6
+    satFat_g: 2
+    carbs_g: 32.1
     fiber_g: 6.7
     sugar_g: 9.7
     sodium_mg: 915
-    availableCarb_g: 25.9
+    availableCarb_g: 25.4
   glycemic:
-    gi: 55
+    gi: 56
     gl: 13
-    giBand: low
+    giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: C
     points: 3
@@ -140,17 +140,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 71.1
-    nr: 91.4
+    nrf: 71
+    nr: 91.3
     lim: 20.3
     penalties:
       satFat: 3.7
       freeSugar: 1.3
-      sodium: 15.3
+      sodium: 15.2
     coverage: 0.98
     energySources:
       - name: "whole-wheat bread"
-        pct: 35
+        pct: 34
       - name: "plant-based cooking cream"
         pct: 22
       - name: "mixed cooked soup vegetables"
@@ -161,9 +161,9 @@ nutrition:
     vitA: 109
     vitK: 72
     manganese: 49
-    vitE: 31
+    vitE: 32
     niacin: 26
-    copper: 23
+    copper: 24
     thiamin: 21
     vitB6: 19
     selenium: 18
@@ -177,8 +177,8 @@ nutrition:
     zinc: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 41.2
-    ultraProcessedPct: 56.6
+    minimallyProcessedPct: 40.9
+    ultraProcessedPct: 56.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -189,21 +189,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.42
+    load: 9.43
     estimatedShare: 0.062
     ratios:
-      oligos: 9.42
+      oligos: 9.43
       fructose: 2.87
       polyols: 6.481
       lactose: 0.004
     perServing:
-      fructan_g: 1.663
-      gos_g: 0.347
+      fructan_g: 1.664
+      gos_g: 0.35
       excessFructose_g: 0.431
       lactose_g: 0.004
       sorbitol_g: 0.134
       mannitol_g: 1.296
-      total_g: 3.875
+      total_g: 3.879
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

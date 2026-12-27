@@ -37,22 +37,22 @@ ingredients:
     quantity: 4
     unit: tbsp
     item: Dijon mustard
-    grams: 60
+    grams: 62.3
     milliliters: 59.1472
     fdcId: 82011013
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 76
-    energyKj: 319
-    protein_g: 1.1
+    energyKcal: 77
+    energyKj: 323
+    protein_g: 1.2
     fat_g: 1.6
     satFat_g: 0.1
-    carbs_g: 14.6
+    carbs_g: 14.7
     fiber_g: 0.7
     sugar_g: 12.7
-    sodium_mg: 296
+    sodium_mg: 303
     availableCarb_g: 13.9
   glycemic:
     gi: 53
@@ -74,19 +74,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -26.2
-    nr: 23.7
-    lim: 49.9
+    nrf: -26
+    nr: 23.8
+    lim: 49.8
     penalties:
-      satFat: 0.8
-      freeSugar: 32.2
-      sodium: 16.9
+      satFat: 0.9
+      freeSugar: 31.8
+      sodium: 17.1
     coverage: 1
     energySources:
       - name: "maple syrup"
-        pct: 72
+        pct: 71
       - name: "Dijon mustard"
-        pct: 15
+        pct: 16
       - name: "wholegrain mustard"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -95,7 +95,7 @@ nutrition:
     manganese: 29
     riboflavin: 20
   processing:
-    minimallyProcessedPct: 71.6
+    minimallyProcessedPct: 70.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

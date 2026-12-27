@@ -134,16 +134,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 378
-    energyKj: 1580
+    energyKcal: 381
+    energyKj: 1594
     protein_g: 22.7
     fat_g: 7
     satFat_g: 4
-    carbs_g: 62
+    carbs_g: 61.8
     fiber_g: 11.5
     sugar_g: 9.8
     sodium_mg: 904
-    availableCarb_g: 49.8
+    availableCarb_g: 49.6
   glycemic:
     gi: 22
     gl: 11
@@ -165,13 +165,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.9
-    nr: 76
-    lim: 16.2
+    nrf: 59.4
+    nr: 75.4
+    lim: 16
     penalties:
-      satFat: 5.3
+      satFat: 5.2
       freeSugar: 0.5
-      sodium: 10.4
+      sodium: 10.3
     coverage: 0.99
     energySources:
       - name: "brown lentils"
@@ -179,7 +179,7 @@ nutrition:
       - name: "feta"
         pct: 18
       - name: "passata"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -204,7 +204,7 @@ nutrition:
     calcium: 15
     vitB12: 10
   processing:
-    minimallyProcessedPct: 69.9
+    minimallyProcessedPct: 69.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

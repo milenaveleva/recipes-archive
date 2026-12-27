@@ -42,7 +42,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: Dijon mustard
-    grams: 22
+    grams: 23.3
     milliliters: 22.1802
     fdcId: 82011013
     matchConfidence: high
@@ -212,7 +212,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: rice vinegar
-    grams: 10
+    grams: 9.9
     milliliters: 9.85784
     fdcId: 81017016
     matchConfidence: high
@@ -229,19 +229,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 457
-    energyKj: 1911
+    energyKcal: 458
+    energyKj: 1916
     protein_g: 23.5
     fat_g: 13
     satFat_g: 1.8
-    carbs_g: 66.8
+    carbs_g: 66.6
     fiber_g: 10.6
     sugar_g: 17.8
-    sodium_mg: 639
-    availableCarb_g: 56.2
+    sodium_mg: 644
+    availableCarb_g: 56
   glycemic:
-    gi: 69
-    gl: 38
+    gi: 68
+    gl: 37
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -260,8 +260,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.7
-    nr: 67.5
+    nrf: 56.6
+    nr: 67.4
     lim: 10.8
     penalties:
       satFat: 2
@@ -285,7 +285,7 @@ nutrition:
     vitA: 52
     niacin: 45
     calcium: 45
-    folate: 37
+    folate: 38
     vitC: 34
     pantothenicAcid: 34
     phosphorus: 33

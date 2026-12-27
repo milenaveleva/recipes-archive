@@ -55,7 +55,7 @@ ingredients:
     quantity: 1.5
     unit: tsp
     item: stone-ground mustard
-    grams: 8
+    grams: 7.8
     milliliters: 7.39338
     fdcId: 82011013
     matchConfidence: medium
@@ -103,7 +103,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: white miso
-    grams: 25
+    grams: 25.8
     milliliters: 22.1802
     fdcId: 81017044
     matchConfidence: high
@@ -175,18 +175,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1174
+    energyKcal: 283
+    energyKj: 1183
     protein_g: 19.3
     fat_g: 2.1
     satFat_g: 0.4
-    carbs_g: 54.3
+    carbs_g: 54
     fiber_g: 15.2
-    sugar_g: 6.4
-    sodium_mg: 466
-    availableCarb_g: 37.8
+    sugar_g: 6.5
+    sodium_mg: 471
+    availableCarb_g: 37.4
   glycemic:
-    gi: 35
+    gi: 36
     gl: 13
     giBand: low
     glBand: medium
@@ -206,8 +206,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.2
-    nr: 93.3
+    nrf: 84.6
+    nr: 92.7
     lim: 8.1
     penalties:
       satFat: 0.7
@@ -216,7 +216,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 64
+        pct: 63
       - name: "cauliflower florets"
         pct: 8
       - name: "oat milk"
@@ -243,7 +243,7 @@ nutrition:
     choline: 16
     calcium: 12
   processing:
-    minimallyProcessedPct: 81.2
+    minimallyProcessedPct: 80.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

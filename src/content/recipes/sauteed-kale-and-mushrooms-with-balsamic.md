@@ -40,7 +40,7 @@ ingredients:
     quantity: 1
     unit: pinch
     item: mustard powder
-    grams: 0.3
+    grams: 0.1
     milliliters: 0.3080575
     fdcId: 84005972
     matchConfidence: medium
@@ -111,10 +111,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 60
-    energyKj: 251
+    energyKcal: 61
+    energyKj: 254
     protein_g: 4.7
-    fat_g: 2.3
+    fat_g: 2.2
     satFat_g: 0.3
     carbs_g: 7.3
     fiber_g: 3.5
@@ -142,13 +142,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 173.3
-    nr: 190.6
-    lim: 17.4
+    nrf: 171
+    nr: 188.2
+    lim: 17.2
     penalties:
       satFat: 2.7
       freeSugar: 0.3
-      sodium: 14.4
+      sodium: 14.2
     coverage: 0.97
     energySources:
       - name: "hemp seeds"

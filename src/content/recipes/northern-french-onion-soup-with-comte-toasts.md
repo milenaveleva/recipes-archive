@@ -48,7 +48,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: whole-wheat flour
-    grams: 16
+    grams: 15
     milliliters: 29.5736
     fdcId: 790085
     matchConfidence: high
@@ -125,16 +125,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 511
-    energyKj: 2138
+    energyKcal: 509
+    energyKj: 2132
     protein_g: 19.2
     fat_g: 23.7
     satFat_g: 10.2
-    carbs_g: 59.4
+    carbs_g: 58.7
     fiber_g: 8.4
     sugar_g: 11.4
     sodium_mg: 1828
-    availableCarb_g: 51
+    availableCarb_g: 50.3
   glycemic:
     gi: 64
     gl: 27
@@ -156,13 +156,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.7
-    nr: 36.5
-    lim: 25.8
+    nrf: 10.6
+    nr: 36.6
+    lim: 25.9
     penalties:
       satFat: 10
       freeSugar: 0.3
-      sodium: 15.5
+      sodium: 15.6
     coverage: 0.97
     energySources:
       - name: "Comté cheese"
@@ -174,10 +174,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 54
+    copper: 53
     selenium: 45
-    niacin: 39
     thiamin: 38
+    niacin: 38
     phosphorus: 36
     calcium: 34
     folate: 30
@@ -194,7 +194,7 @@ nutrition:
     vitA: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 39.2
+    minimallyProcessedPct: 39
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -203,21 +203,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.196
+    load: 46.184
     estimatedShare: 0.03
     ratios:
-      oligos: 46.196
+      oligos: 46.184
       fructose: 0.02
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 8.714
-      gos_g: 0.636
+      fructan_g: 8.711
+      gos_g: 0.635
       excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 9.353
+      total_g: 9.35
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

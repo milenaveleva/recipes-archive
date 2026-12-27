@@ -43,7 +43,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: Dijon mustard
-    grams: 15
+    grams: 15.6
     milliliters: 14.7868
     fdcId: 82011013
     matchConfidence: medium
@@ -108,11 +108,11 @@ nutrition:
     protein_g: 8.1
     fat_g: 9.3
     satFat_g: 2.5
-    carbs_g: 17.9
+    carbs_g: 17.7
     fiber_g: 2.8
     sugar_g: 0.6
-    sodium_mg: 215
-    availableCarb_g: 15.1
+    sodium_mg: 216
+    availableCarb_g: 15
   glycemic:
     gi: 71
     gl: 10
@@ -139,7 +139,7 @@ nutrition:
     penalties:
       satFat: 7
       freeSugar: 0.1
-      sodium: 5.1
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"

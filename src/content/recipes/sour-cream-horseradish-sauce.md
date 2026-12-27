@@ -45,7 +45,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: Dijon mustard
-    grams: 5
+    grams: 5.2
     milliliters: 4.92892
     fdcId: 82011013
     matchConfidence: high
@@ -53,15 +53,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 22
-    energyKj: 90
+    energyKj: 92
     protein_g: 1.4
-    fat_g: 0.7
+    fat_g: 0.8
     satFat_g: 0.1
     carbs_g: 2.7
     fiber_g: 0.8
     sugar_g: 1.5
     sodium_mg: 88
-    availableCarb_g: 2
+    availableCarb_g: 1.9
   glycemic:
     gi: 0
     gl: 0
@@ -82,24 +82,26 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 71
-    nr: 91.2
-    lim: 20.1
+    nrf: 69.4
+    nr: 89.2
+    lim: 19.8
     penalties:
       satFat: 2
-      freeSugar: 0.5
-      sodium: 17.7
+      freeSugar: 0.4
+      sodium: 17.4
     coverage: 1
     energySources:
       - name: "plant-based sour cream"
-        pct: 58
+        pct: 59
       - name: "prepared horseradish"
         pct: 34
+      - name: "Dijon mustard"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 2.8
-    ultraProcessedPct: 92.8
+    minimallyProcessedPct: 2.7
+    ultraProcessedPct: 92.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

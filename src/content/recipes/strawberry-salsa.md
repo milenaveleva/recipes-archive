@@ -87,8 +87,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 871
+    energyKcal: 216
+    energyKj: 904
     protein_g: 3.7
     fat_g: 0.8
     satFat_g: 0
@@ -118,19 +118,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 131.7
-    nr: 149.4
-    lim: 17.7
+    nrf: 130.6
+    nr: 147.6
+    lim: 17
     penalties:
       satFat: 0.1
-      freeSugar: 17.1
+      freeSugar: 16.4
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "strawberries"
-        pct: 49
+        pct: 51
       - name: "raw honey"
-        pct: 33
+        pct: 32
       - name: "red onion"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)

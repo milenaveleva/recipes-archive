@@ -148,16 +148,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1923
+    energyKcal: 462
+    energyKj: 1932
     protein_g: 19.2
     fat_g: 29.1
     satFat_g: 11.5
-    carbs_g: 37.1
+    carbs_g: 37
     fiber_g: 12.1
     sugar_g: 7.8
     sodium_mg: 1237
-    availableCarb_g: 22.9
+    availableCarb_g: 22.8
   glycemic:
     gi: 32
     gl: 8
@@ -179,13 +179,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.9
-    nr: 67.5
-    lim: 24.6
+    nrf: 42.7
+    nr: 67.2
+    lim: 24.5
     penalties:
-      satFat: 12.5
+      satFat: 12.4
       freeSugar: 0.4
-      sodium: 11.7
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "feta"
@@ -219,7 +219,7 @@ nutrition:
     choline: 18
     iron: 17
   processing:
-    minimallyProcessedPct: 41.1
+    minimallyProcessedPct: 41.2
     ultraProcessedPct: 29.4
     band: highly-processed
     containsUltraProcessed: true

@@ -209,16 +209,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 401
-    energyKj: 1679
+    energyKcal: 403
+    energyKj: 1685
     protein_g: 18.2
     fat_g: 8.4
     satFat_g: 1.5
-    carbs_g: 68.8
+    carbs_g: 68.7
     fiber_g: 11.2
     sugar_g: 12
     sodium_mg: 736
-    availableCarb_g: 57.4
+    availableCarb_g: 57.3
   glycemic:
     gi: 36
     gl: 20
@@ -240,13 +240,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.1
-    nr: 45.7
+    nrf: 33
+    nr: 45.5
     lim: 12.6
     penalties:
       satFat: 1.8
       freeSugar: 2.8
-      sodium: 8
+      sodium: 7.9
     coverage: 0.99
     energySources:
       - name: "green lentils"
@@ -278,7 +278,7 @@ nutrition:
     vitE: 10
   processing:
     minimallyProcessedPct: 97.4
-    ultraProcessedPct: 1.2
+    ultraProcessedPct: 1.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

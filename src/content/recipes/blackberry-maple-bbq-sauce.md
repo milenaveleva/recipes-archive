@@ -75,7 +75,7 @@ ingredients:
     quantity: 2.5
     unit: tsp
     item: mustard powder
-    grams: 6
+    grams: 5.3
     milliliters: 12.322299999999998
     fdcId: 84005972
     matchConfidence: medium
@@ -110,15 +110,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 44
-    energyKj: 185
+    energyKj: 183
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 10.8
+    carbs_g: 10.6
     fiber_g: 0.3
     sugar_g: 9.1
     sodium_mg: 101
-    availableCarb_g: 10.3
+    availableCarb_g: 10.1
   glycemic:
     gi: 59
     gl: 6
@@ -140,13 +140,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -15.7
-    nr: 33.4
-    lim: 49.1
+    nrf: -16
+    nr: 33.5
+    lim: 49.4
     penalties:
       satFat: 0.1
-      freeSugar: 39.1
-      sodium: 9.9
+      freeSugar: 39.3
+      sodium: 10
     coverage: 1
     energySources:
       - name: "pure maple syrup"
@@ -154,13 +154,13 @@ nutrition:
       - name: "light brown sugar"
         pct: 37
       - name: "ketchup"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 11
   processing:
-    minimallyProcessedPct: 82.6
+    minimallyProcessedPct: 82.9
     ultraProcessedPct: 1.6
     band: minimally-processed
     containsUltraProcessed: true

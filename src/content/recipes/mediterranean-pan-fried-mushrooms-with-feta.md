@@ -88,8 +88,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 415
-    energyKj: 1738
+    energyKcal: 418
+    energyKj: 1749
     protein_g: 19.7
     fat_g: 31
     satFat_g: 13
@@ -119,13 +119,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.6
-    nr: 55.9
-    lim: 30.4
+    nrf: 25.4
+    nr: 55.6
+    lim: 30.2
     penalties:
-      satFat: 15.7
+      satFat: 15.6
       freeSugar: 0
-      sodium: 14.7
+      sodium: 14.6
     coverage: 1
     energySources:
       - name: "feta cheese"
@@ -158,7 +158,7 @@ nutrition:
     magnesium: 14
     iron: 12
   processing:
-    minimallyProcessedPct: 51.1
+    minimallyProcessedPct: 51.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

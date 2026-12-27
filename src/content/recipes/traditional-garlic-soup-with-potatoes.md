@@ -91,20 +91,20 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 126
-    energyKj: 528
+    energyKj: 526
     protein_g: 3.6
     fat_g: 4.3
     satFat_g: 1.1
-    carbs_g: 19.8
+    carbs_g: 19.3
     fiber_g: 3.1
     sugar_g: 1.7
     sodium_mg: 1331
-    availableCarb_g: 16.7
+    availableCarb_g: 16.2
   glycemic:
     gi: 70
-    gl: 11
+    gl: 10
     giBand: high
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 94
   nutriScore:
@@ -122,12 +122,12 @@ nutrition:
     score: 1
     band: poor
     nrf: -5.1
-    nr: 46.6
-    lim: 51.8
+    nr: 46.8
+    lim: 52
     penalties:
       satFat: 4.5
       freeSugar: 1.4
-      sodium: 45.8
+      sodium: 46
     coverage: 0.91
     energySources:
       - name: "waxy potatoes"
@@ -145,7 +145,7 @@ nutrition:
     copper: 14
     niacin: 11
   processing:
-    minimallyProcessedPct: 76.5
+    minimallyProcessedPct: 76.4
     ultraProcessedPct: 14.3
     band: moderately-processed
     containsUltraProcessed: true

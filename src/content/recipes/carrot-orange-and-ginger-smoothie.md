@@ -81,16 +81,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 560
+    energyKcal: 136
+    energyKj: 570
     protein_g: 3
     fat_g: 2.9
     satFat_g: 0.3
-    carbs_g: 26.9
+    carbs_g: 26.7
     fiber_g: 6.3
     sugar_g: 17.9
     sodium_mg: 234
-    availableCarb_g: 20.7
+    availableCarb_g: 20.5
   glycemic:
     gi: 37
     gl: 7
@@ -112,21 +112,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 150.8
-    nr: 165.3
-    lim: 14.6
+    nrf: 147.9
+    nr: 162.2
+    lim: 14.3
     penalties:
       satFat: 1.1
-      freeSugar: 5.9
-      sodium: 7.6
+      freeSugar: 5.8
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "orange"
-        pct: 46
+        pct: 47
       - name: "almond milk"
-        pct: 30
+        pct: 29
       - name: "carrot"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -142,7 +142,7 @@ nutrition:
     potassium: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 70
+    minimallyProcessedPct: 70.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

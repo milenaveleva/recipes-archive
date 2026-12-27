@@ -138,16 +138,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 210
-    energyKj: 880
+    energyKcal: 213
+    energyKj: 891
     protein_g: 5.5
     fat_g: 12.2
     satFat_g: 1.4
-    carbs_g: 24.8
+    carbs_g: 24.6
     fiber_g: 10.1
     sugar_g: 12.1
     sodium_mg: 867
-    availableCarb_g: 14.5
+    availableCarb_g: 14.3
   glycemic:
     gi: 32
     gl: 4
@@ -169,17 +169,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.6
-    nr: 100.1
-    lim: 21.5
+    nrf: 77.7
+    nr: 98.9
+    lim: 21.2
     penalties:
       satFat: 3.4
       freeSugar: 0.1
-      sodium: 17.9
+      sodium: 17.7
     coverage: 0.99
     energySources:
       - name: "sunflower oil"
-        pct: 44
+        pct: 43
       - name: "eggplant"
         pct: 20
       - name: "onions"
@@ -203,8 +203,8 @@ nutrition:
     thiamin: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 91.4
-    ultraProcessedPct: 7.5
+    minimallyProcessedPct: 91.2
+    ultraProcessedPct: 7.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

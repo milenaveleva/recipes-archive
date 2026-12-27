@@ -64,22 +64,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 121
-    energyKj: 506
+    energyKj: 508
     protein_g: 3.4
     fat_g: 5.1
     satFat_g: 1
-    carbs_g: 16.8
+    carbs_g: 16.5
     fiber_g: 3.1
     sugar_g: 7.8
     sodium_mg: 38
-    availableCarb_g: 13.7
+    availableCarb_g: 13.4
   glycemic:
-    gi: 52
+    gi: 53
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 92
   nutriScore:
     grade: C
     points: 5
@@ -93,8 +93,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.4
-    nr: 64.8
+    nrf: 57.2
+    nr: 64.6
     lim: 7.4
     penalties:
       satFat: 4
@@ -104,10 +104,10 @@ nutrition:
     energySources:
       - name: "peanut butter"
         pct: 42
-      - name: "oat milk"
-        pct: 23
       - name: "slightly underripe banana"
         pct: 23
+      - name: "oat milk"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -122,7 +122,7 @@ nutrition:
     vitA: 10
     vitE: 10
   processing:
-    minimallyProcessedPct: 77.5
+    minimallyProcessedPct: 77.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

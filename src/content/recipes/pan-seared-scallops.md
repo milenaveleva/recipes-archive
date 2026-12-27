@@ -61,8 +61,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1666
+    energyKcal: 401
+    energyKj: 1678
     protein_g: 40.2
     fat_g: 25.9
     satFat_g: 3.8
@@ -92,17 +92,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
-    nr: 49.4
-    lim: 8.8
+    nrf: 40.3
+    nr: 49
+    lim: 8.7
     penalties:
-      satFat: 4.8
+      satFat: 4.7
       freeSugar: 0
       sodium: 4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 53
+        pct: 52
       - name: "large sea scallops"
         pct: 45
     version: NRF9.3 (vitamin E, free sugars)

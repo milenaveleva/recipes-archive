@@ -101,16 +101,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 422
-    energyKj: 1766
+    energyKcal: 423
+    energyKj: 1771
     protein_g: 29.5
     fat_g: 25.4
     satFat_g: 4.1
-    carbs_g: 20.6
+    carbs_g: 19.7
     fiber_g: 3.6
     sugar_g: 14.9
     sodium_mg: 316
-    availableCarb_g: 17
+    availableCarb_g: 16.1
   glycemic:
     gi: 50
     gl: 7
@@ -132,21 +132,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.6
-    nr: 79.8
+    nrf: 68.4
+    nr: 79.5
     lim: 11.1
     penalties:
       satFat: 4.9
       freeSugar: 3
-      sodium: 3.3
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 50
       - name: "peeled raw prawns"
-        pct: 33
+        pct: 32
       - name: "zucchini"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

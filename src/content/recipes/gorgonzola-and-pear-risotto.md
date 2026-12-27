@@ -125,16 +125,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 753
-    energyKj: 3150
+    energyKcal: 754
+    energyKj: 3153
     protein_g: 19.6
     fat_g: 40.8
     satFat_g: 11.9
-    carbs_g: 80.9
+    carbs_g: 80.7
     fiber_g: 6.3
     sugar_g: 10.2
     sodium_mg: 1517
-    availableCarb_g: 72.2
+    availableCarb_g: 72
   glycemic:
     gi: 64
     gl: 46
@@ -156,8 +156,8 @@ nutrition:
     score: 4
     band: low
     nrf: 8
-    nr: 24.9
-    lim: 16.9
+    nr: 24.8
+    lim: 16.8
     penalties:
       satFat: 7.9
       freeSugar: 0.2
@@ -165,7 +165,7 @@ nutrition:
     coverage: 0.99
     energySources:
       - name: "short-grain brown rice"
-        pct: 39
+        pct: 38
       - name: "extra virgin olive oil"
         pct: 20
       - name: "gorgonzola"

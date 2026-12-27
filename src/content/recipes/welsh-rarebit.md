@@ -66,7 +66,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: mustard powder
-    grams: 2.5
+    grams: 2.1
     milliliters: 4.92892
     fdcId: 84005972
     matchConfidence: medium
@@ -108,22 +108,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 175
-    energyKj: 734
+    energyKj: 731
     protein_g: 8.6
     fat_g: 10
     satFat_g: 4.6
-    carbs_g: 13.4
+    carbs_g: 13.2
     fiber_g: 1.6
     sugar_g: 1.7
     sodium_mg: 306
-    availableCarb_g: 11.9
+    availableCarb_g: 11.6
   glycemic:
-    gi: 72
+    gi: 71
     gl: 8
     giBand: high
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 95
   nutriScore:
     grade: D
     points: 13
@@ -139,8 +139,8 @@ nutrition:
     score: 5
     band: moderate
     nrf: 16.8
-    nr: 38.8
-    lim: 22
+    nr: 38.9
+    lim: 22.1
     penalties:
       satFat: 13.2
       freeSugar: 1.2
@@ -165,7 +165,7 @@ nutrition:
     zinc: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 13.9
+    minimallyProcessedPct: 13.8
     ultraProcessedPct: 49.9
     band: highly-processed
     containsUltraProcessed: true

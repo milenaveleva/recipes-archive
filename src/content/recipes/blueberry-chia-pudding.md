@@ -62,23 +62,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 175
-    energyKj: 730
+    energyKcal: 174
+    energyKj: 728
     protein_g: 5.4
     fat_g: 9.1
     satFat_g: 0.8
-    carbs_g: 22.2
+    carbs_g: 21.3
     fiber_g: 9.9
     sugar_g: 10.5
     sodium_mg: 95
-    availableCarb_g: 12.3
+    availableCarb_g: 11.4
   glycemic:
     gi: 48
-    gl: 6
+    gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: -2
@@ -92,17 +92,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.1
-    nr: 62.2
-    lim: 8
+    nrf: 54.3
+    nr: 62.4
+    lim: 8.1
     penalties:
-      satFat: 2.3
-      freeSugar: 3.3
+      satFat: 2.4
+      freeSugar: 3.4
       sodium: 2.4
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 59
+        pct: 60
       - name: "blueberries"
         pct: 21
       - name: "almond milk"

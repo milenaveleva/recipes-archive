@@ -194,15 +194,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 187
-    energyKj: 784
+    energyKj: 782
     protein_g: 4.9
     fat_g: 0.7
     satFat_g: 0.2
-    carbs_g: 43.6
+    carbs_g: 42.9
     fiber_g: 5.6
     sugar_g: 31
     sodium_mg: 73
-    availableCarb_g: 36.8
+    availableCarb_g: 36.2
   glycemic:
     gi: 50
     gl: 17
@@ -224,12 +224,12 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 144.7
-    nr: 169.2
+    nrf: 145.1
+    nr: 169.7
     lim: 24.5
     penalties:
       satFat: 0.4
-      freeSugar: 22.3
+      freeSugar: 22.4
       sodium: 1.7
     coverage: 1
     energySources:
@@ -238,7 +238,7 @@ nutrition:
       - name: "pineapple juice"
         pct: 9
       - name: "broccoli"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

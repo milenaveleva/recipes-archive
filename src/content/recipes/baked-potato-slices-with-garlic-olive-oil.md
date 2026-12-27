@@ -46,19 +46,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 444
-    energyKj: 1857
+    energyKcal: 442
+    energyKj: 1851
     protein_g: 5.2
     fat_g: 28.6
     satFat_g: 4
-    carbs_g: 44.1
+    carbs_g: 42.7
     fiber_g: 5.3
     sugar_g: 2.1
     sodium_mg: 15
-    availableCarb_g: 38.8
+    availableCarb_g: 37.4
   glycemic:
     gi: 83
-    gl: 32
+    gl: 31
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -77,8 +77,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.8
-    nr: 37.5
+    nrf: 32.9
+    nr: 37.6
     lim: 4.7
     penalties:
       satFat: 4.6
@@ -87,7 +87,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 57
+        pct: 58
       - name: "all-purpose potatoes"
         pct: 42
     version: NRF9.3 (vitamin E, free sugars)

@@ -125,8 +125,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 615
-    energyKj: 2572
+    energyKcal: 616
+    energyKj: 2577
     protein_g: 21
     fat_g: 25.9
     satFat_g: 5.2
@@ -156,8 +156,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.2
-    nr: 46.4
+    nrf: 39.1
+    nr: 46.3
     lim: 7.1
     penalties:
       satFat: 4.2
@@ -168,7 +168,7 @@ nutrition:
       - name: "whole-wheat spaghetti"
         pct: 45
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 19
       - name: "pine nuts"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)

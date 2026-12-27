@@ -149,15 +149,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 265
-    energyKj: 1108
+    energyKj: 1109
     protein_g: 7.2
     fat_g: 9.3
     satFat_g: 1.5
-    carbs_g: 41.2
+    carbs_g: 40.7
     fiber_g: 6.2
     sugar_g: 7.7
     sodium_mg: 699
-    availableCarb_g: 34.9
+    availableCarb_g: 34.5
   glycemic:
     gi: 55
     gl: 14
@@ -179,7 +179,7 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.5
+    nrf: 53.4
     nr: 67.9
     lim: 14.5
     penalties:
@@ -189,7 +189,7 @@ nutrition:
     coverage: 0.98
     energySources:
       - name: "leeks"
-        pct: 32
+        pct: 31
       - name: "waxy potatoes"
         pct: 19
       - name: "extra virgin olive oil"
@@ -212,8 +212,8 @@ nutrition:
     thiamin: 14
     phosphorus: 12
   processing:
-    minimallyProcessedPct: 89.9
-    ultraProcessedPct: 7.9
+    minimallyProcessedPct: 89.6
+    ultraProcessedPct: 8.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -59,7 +59,7 @@ ingredients:
     quantity: 30
     unit: ml
     item: plant-based whipping cream
-    grams: 30
+    grams: 30.4
     milliliters: 30
     fdcId: 82011214
     matchConfidence: medium
@@ -103,16 +103,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 502
-    energyKj: 2102
+    energyKcal: 503
+    energyKj: 2105
     protein_g: 6.8
     fat_g: 18.7
     satFat_g: 4.9
-    carbs_g: 82.1
+    carbs_g: 81.6
     fiber_g: 9.7
     sugar_g: 60.3
     sodium_mg: 72
-    availableCarb_g: 71
+    availableCarb_g: 70.6
   glycemic:
     gi: 54
     gl: 38
@@ -134,7 +134,7 @@ nutrition:
     score: 3
     band: low
     nrf: 6.3
-    nr: 27.3
+    nr: 27.2
     lim: 21
     penalties:
       satFat: 4.8
@@ -177,7 +177,7 @@ nutrition:
     load: 61.625
     estimatedShare: 0
     ratios:
-      oligos: 0.718
+      oligos: 0.72
       fructose: 57.704
       polyols: 3.921
       lactose: 0
@@ -188,7 +188,7 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.784
       mannitol_g: 0
-      total_g: 9.655
+      total_g: 9.656
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -60,7 +60,7 @@ nutrition:
     protein_g: 2.8
     fat_g: 2.4
     satFat_g: 0.6
-    carbs_g: 8.5
+    carbs_g: 8.4
     fiber_g: 1.4
     sugar_g: 2.6
     sodium_mg: 19
@@ -85,7 +85,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.3
+    nrf: 40.4
     nr: 46
     lim: 5.6
     penalties:
@@ -95,7 +95,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 30
+        pct: 29
       - name: "egg"
         pct: 27
       - name: "ground rolled oats"

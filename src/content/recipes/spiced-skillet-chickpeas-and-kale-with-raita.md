@@ -122,7 +122,7 @@ ingredients:
     quantity: 1
     unit: pinch
     item: mustard powder
-    grams: 0.5
+    grams: 0.1
     milliliters: 0.3080575
     fdcId: 84005972
     matchConfidence: medium
@@ -168,23 +168,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 305
-    energyKj: 1276
+    energyKcal: 304
+    energyKj: 1273
     protein_g: 16.3
-    fat_g: 5.1
+    fat_g: 5
     satFat_g: 0.6
-    carbs_g: 54.5
+    carbs_g: 53.9
     fiber_g: 12.1
     sugar_g: 14.1
     sodium_mg: 67
-    availableCarb_g: 42.4
+    availableCarb_g: 41.8
   glycemic:
     gi: 36
     gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: A
     points: -5
@@ -232,11 +232,11 @@ nutrition:
     potassium: 18
     zinc: 18
     phosphorus: 16
-    calcium: 14
     vitA: 13
+    calcium: 13
     choline: 12
   processing:
-    minimallyProcessedPct: 88.6
+    minimallyProcessedPct: 88.5
     ultraProcessedPct: 11.4
     band: moderately-processed
     containsUltraProcessed: true

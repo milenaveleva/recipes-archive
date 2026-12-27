@@ -79,8 +79,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 446
-    energyKj: 1868
+    energyKcal: 447
+    energyKj: 1870
     protein_g: 9.7
     fat_g: 17.9
     satFat_g: 2.3
@@ -110,7 +110,7 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.8
+    nrf: 27.7
     nr: 31
     lim: 3.3
     penalties:
@@ -120,9 +120,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "gluten-free pasta"
-        pct: 62
+        pct: 61
       - name: "plant-based cooking cream"
-        pct: 21
+        pct: 22
       - name: "olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)

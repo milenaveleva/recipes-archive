@@ -92,16 +92,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 666
-    energyKj: 2788
+    energyKcal: 667
+    energyKj: 2791
     protein_g: 42.4
     fat_g: 51.2
     satFat_g: 9.6
-    carbs_g: 10.6
+    carbs_g: 9.9
     fiber_g: 3.2
     sugar_g: 6.8
     sodium_mg: 342
-    availableCarb_g: 7.4
+    availableCarb_g: 6.7
   glycemic:
     gi: 3
     gl: 0
@@ -124,7 +124,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 39.1
-    nr: 48.7
+    nr: 48.6
     lim: 9.6
     penalties:
       satFat: 7.2
@@ -133,7 +133,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 60
+        pct: 59
       - name: "extra virgin olive oil"
         pct: 32
       - name: "zucchini"

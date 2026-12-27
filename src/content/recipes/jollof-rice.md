@@ -181,15 +181,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 505
-    energyKj: 2113
+    energyKj: 2114
     protein_g: 11.7
     fat_g: 14.5
     satFat_g: 2.2
-    carbs_g: 87.6
+    carbs_g: 87.1
     fiber_g: 10.6
     sugar_g: 14.8
     sodium_mg: 1182
-    availableCarb_g: 76.2
+    availableCarb_g: 75.7
   glycemic:
     gi: 61
     gl: 46
@@ -212,7 +212,7 @@ nutrition:
     score: 7
     band: moderate
     nrf: 62.4
-    nr: 75.1
+    nr: 75
     lim: 12.6
     penalties:
       satFat: 2.2
@@ -221,7 +221,7 @@ nutrition:
     coverage: 0.98
     energySources:
       - name: "long-grain brown rice"
-        pct: 57
+        pct: 56
       - name: "sunflower oil"
         pct: 18
       - name: "canned chopped peeled tomatoes"

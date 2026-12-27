@@ -158,17 +158,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 345
-    energyKj: 1445
+    energyKj: 1444
     protein_g: 10.8
     fat_g: 17.6
     satFat_g: 6.3
-    carbs_g: 37.7
+    carbs_g: 37.4
     fiber_g: 3.4
     sugar_g: 3.8
     sodium_mg: 416
-    availableCarb_g: 34.3
+    availableCarb_g: 34
   glycemic:
-    gi: 71
+    gi: 72
     gl: 24
     giBand: high
     glBand: high
@@ -199,7 +199,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 39
       - name: "Fontina cheese"
-        pct: 23
+        pct: 24
       - name: "garlic-infused olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -221,7 +221,7 @@ nutrition:
     riboflavin: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 63.1
+    minimallyProcessedPct: 63.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -70,8 +70,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 722
+    energyKcal: 174
+    energyKj: 729
     protein_g: 0.8
     fat_g: 0.2
     satFat_g: 0
@@ -100,19 +100,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 16.4
-    nr: 57.2
-    lim: 40.8
+    nrf: 16.2
+    nr: 56.7
+    lim: 40.4
     penalties:
       satFat: 0
-      freeSugar: 40.6
+      freeSugar: 40.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "raw honey"
         pct: 80
       - name: "strawberries"
-        pct: 13
+        pct: 14
       - name: "fresh lime juice"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)

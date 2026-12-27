@@ -141,23 +141,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 577
-    energyKj: 2416
+    energyKcal: 579
+    energyKj: 2424
     protein_g: 15.5
     fat_g: 30.7
     satFat_g: 3.5
-    carbs_g: 67.7
+    carbs_g: 67.5
     fiber_g: 15.6
     sugar_g: 29.1
     sodium_mg: 639
-    availableCarb_g: 51.8
+    availableCarb_g: 51.7
   glycemic:
-    gi: 43
+    gi: 42
     gl: 20
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -5
@@ -172,17 +172,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.2
-    nr: 54.7
-    lim: 8.5
+    nrf: 46
+    nr: 54.5
+    lim: 8.4
     penalties:
-      satFat: 3.1
+      satFat: 3
       freeSugar: 0.6
       sodium: 4.8
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 37
+        pct: 36
       - name: "spaghetti squash"
         pct: 28
       - name: "extra virgin olive oil"
@@ -211,8 +211,8 @@ nutrition:
     choline: 20
     calcium: 19
   processing:
-    minimallyProcessedPct: 91
-    ultraProcessedPct: 7.6
+    minimallyProcessedPct: 91.1
+    ultraProcessedPct: 7.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

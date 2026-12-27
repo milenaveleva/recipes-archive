@@ -85,15 +85,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 182
-    energyKj: 760
+    energyKj: 761
     protein_g: 5.5
     fat_g: 5.5
     satFat_g: 0.6
-    carbs_g: 30
+    carbs_g: 29.8
     fiber_g: 4.8
     sugar_g: 9.7
     sodium_mg: 35
-    availableCarb_g: 25.2
+    availableCarb_g: 25
   glycemic:
     gi: 55
     gl: 13
@@ -115,7 +115,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 43.1
-    nr: 45.7
+    nr: 45.6
     lim: 2.6
     penalties:
       satFat: 1.7
@@ -126,7 +126,7 @@ nutrition:
       - name: "fine rolled oats"
         pct: 30
       - name: "banana"
-        pct: 21
+        pct: 20
       - name: "oat milk"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -141,8 +141,8 @@ nutrition:
     thiamin: 10
     niacin: 10
   processing:
-    minimallyProcessedPct: 76.2
-    ultraProcessedPct: 9.2
+    minimallyProcessedPct: 75.9
+    ultraProcessedPct: 9.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

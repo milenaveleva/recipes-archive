@@ -134,19 +134,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 345
-    energyKj: 1443
+    energyKcal: 344
+    energyKj: 1440
     protein_g: 4.4
     fat_g: 1.5
     satFat_g: 0.4
-    carbs_g: 85.7
+    carbs_g: 84.9
     fiber_g: 14.4
     sugar_g: 51.7
     sodium_mg: 26
-    availableCarb_g: 71.1
+    availableCarb_g: 70.3
   glycemic:
     gi: 51
-    gl: 36
+    gl: 35
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -164,8 +164,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.9
-    nr: 63.3
+    nrf: 55
+    nr: 63.4
     lim: 8.4
     penalties:
       satFat: 0.5
@@ -176,7 +176,7 @@ nutrition:
       - name: "bananas"
         pct: 32
       - name: "wild blueberries"
-        pct: 19
+        pct: 20
       - name: "mango"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)

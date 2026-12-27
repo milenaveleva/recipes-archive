@@ -55,19 +55,19 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 940
+    energyKcal: 223
+    energyKj: 934
     protein_g: 4
     fat_g: 1.2
     satFat_g: 0.1
-    carbs_g: 52.2
+    carbs_g: 50.9
     fiber_g: 5.5
     sugar_g: 44.6
     sodium_mg: 4
-    availableCarb_g: 46.7
+    availableCarb_g: 45.4
   glycemic:
     gi: 46
-    gl: 22
+    gl: 21
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -85,19 +85,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.9
-    nr: 101.5
-    lim: 17.7
+    nrf: 84.3
+    nr: 102.1
+    lim: 17.8
     penalties:
       satFat: 0.3
-      freeSugar: 17.3
+      freeSugar: 17.4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "pitted apricots"
         pct: 34
       - name: "freshly squeezed orange juice"
-        pct: 27
+        pct: 26
       - name: "diced frozen mango"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)

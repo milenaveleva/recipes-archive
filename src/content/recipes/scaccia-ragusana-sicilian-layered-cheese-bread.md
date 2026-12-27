@@ -124,8 +124,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 690
-    energyKj: 2887
+    energyKcal: 691
+    energyKj: 2892
     protein_g: 31.9
     fat_g: 32.2
     satFat_g: 14.6
@@ -159,7 +159,7 @@ nutrition:
     nr: 40.1
     lim: 14.1
     penalties:
-      satFat: 10.6
+      satFat: 10.5
       freeSugar: 0.5
       sodium: 3
     coverage: 1
@@ -193,7 +193,7 @@ nutrition:
     folate: 18
     potassium: 18
   processing:
-    minimallyProcessedPct: 58.9
+    minimallyProcessedPct: 58.8
     ultraProcessedPct: 13.5
     band: moderately-processed
     containsUltraProcessed: true

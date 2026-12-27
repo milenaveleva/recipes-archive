@@ -61,7 +61,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based cooking cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: high
@@ -100,15 +100,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 272
-    energyKj: 1138
+    energyKj: 1140
     protein_g: 5.5
-    fat_g: 13.7
+    fat_g: 13.8
     satFat_g: 2.1
-    carbs_g: 34.1
+    carbs_g: 33.4
     fiber_g: 4.8
     sugar_g: 6.8
     sodium_mg: 895
-    availableCarb_g: 29.3
+    availableCarb_g: 28.7
   glycemic:
     gi: 59
     gl: 14
@@ -141,18 +141,18 @@ nutrition:
       - name: "potatoes"
         pct: 27
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 24
       - name: "plant-based cooking cream"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 43
+    vitK: 44
     vitB6: 33
     copper: 30
     manganese: 29
     vitC: 28
-    vitE: 26
+    vitE: 27
     folate: 17
     iron: 16
     potassium: 15
@@ -163,8 +163,8 @@ nutrition:
     pantothenicAcid: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 76
-    ultraProcessedPct: 21.1
+    minimallyProcessedPct: 75.6
+    ultraProcessedPct: 21.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -174,21 +174,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.898
+    load: 35.909
     estimatedShare: 0.053
     ratios:
-      oligos: 35.898
+      oligos: 35.909
       fructose: 2.536
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 6.863
-      gos_g: 0.387
+      gos_g: 0.39
       excessFructose_g: 0.38
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 7.631
+      total_g: 7.634
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -73,22 +73,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 79
-    energyKj: 330
+    energyKj: 329
     protein_g: 1.3
     fat_g: 0.5
     satFat_g: 0.2
-    carbs_g: 18.7
+    carbs_g: 18.5
     fiber_g: 2.3
     sugar_g: 15.2
     sodium_mg: 129
-    availableCarb_g: 15.5
+    availableCarb_g: 15.3
   glycemic:
     gi: 47
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 76
   nutriScore:
     grade: C
     points: 6
@@ -103,7 +103,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 18.4
-    nr: 57.7
+    nr: 57.8
     lim: 39.4
     penalties:
       satFat: 1.5
@@ -112,7 +112,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 44
+        pct: 45
       - name: "coconut water"
         pct: 25
       - name: "pomegranate seeds"

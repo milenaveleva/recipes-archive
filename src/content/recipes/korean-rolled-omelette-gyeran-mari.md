@@ -80,18 +80,18 @@ nutrition:
     protein_g: 10.1
     fat_g: 14.3
     satFat_g: 2.9
-    carbs_g: 4.8
+    carbs_g: 4.7
     fiber_g: 1.2
     sugar_g: 2.4
     sodium_mg: 288
-    availableCarb_g: 3.6
+    availableCarb_g: 3.5
   glycemic:
     gi: 32
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: C
     points: 4

@@ -83,7 +83,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based cooking cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: high
@@ -132,16 +132,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 324
-    energyKj: 1356
+    energyKcal: 325
+    energyKj: 1360
     protein_g: 6.3
-    fat_g: 20
+    fat_g: 20.1
     satFat_g: 2.7
-    carbs_g: 32.2
+    carbs_g: 32
     fiber_g: 4.8
     sugar_g: 9.3
     sodium_mg: 1018
-    availableCarb_g: 27.3
+    availableCarb_g: 27.1
   glycemic:
     gi: 36
     gl: 5
@@ -163,13 +163,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.5
-    nr: 52.7
+    nrf: 34.4
+    nr: 52.6
     lim: 18.2
     penalties:
       satFat: 4.2
       freeSugar: 0.4
-      sodium: 13.7
+      sodium: 13.6
     coverage: 0.97
     energySources:
       - name: "leeks"
@@ -177,7 +177,7 @@ nutrition:
       - name: "walnuts"
         pct: 22
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -197,8 +197,8 @@ nutrition:
     phosphorus: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 79.5
-    ultraProcessedPct: 17.7
+    minimallyProcessedPct: 79.3
+    ultraProcessedPct: 18
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -208,21 +208,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 60.508
+    load: 60.518
     estimatedShare: 0.023
     ratios:
-      oligos: 60.508
+      oligos: 60.518
       fructose: 5.403
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 11.621
-      gos_g: 0.568
+      gos_g: 0.571
       excessFructose_g: 0.81
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 12.999
+      total_g: 13.002
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

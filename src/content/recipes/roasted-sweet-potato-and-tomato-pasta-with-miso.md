@@ -87,7 +87,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: white miso
-    grams: 34
+    grams: 34.4
     milliliters: 29.5736
     fdcId: 81017044
     matchConfidence: high
@@ -132,15 +132,15 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 470
-    energyKj: 1968
+    energyKcal: 475
+    energyKj: 1986
     protein_g: 19.9
     fat_g: 8.2
     satFat_g: 1.2
     carbs_g: 85.4
     fiber_g: 12.5
     sugar_g: 12.9
-    sodium_mg: 199
+    sodium_mg: 201
     availableCarb_g: 73
   glycemic:
     gi: 53
@@ -163,9 +163,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56
-    nr: 59.2
-    lim: 3.2
+    nrf: 55.5
+    nr: 58.7
+    lim: 3.1
     penalties:
       satFat: 1.3
       freeSugar: 0
@@ -173,7 +173,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
-        pct: 59
+        pct: 58
       - name: "sweet potato"
         pct: 10
       - name: "silken tofu"

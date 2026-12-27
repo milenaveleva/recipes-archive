@@ -91,7 +91,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: white miso
-    grams: 26
+    grams: 25.8
     milliliters: 22.1802
     fdcId: 81017044
     matchConfidence: high
@@ -178,19 +178,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 478
-    energyKj: 1999
+    energyKcal: 477
+    energyKj: 1995
     protein_g: 30.6
     fat_g: 11.6
     satFat_g: 1.7
-    carbs_g: 69.8
+    carbs_g: 68.5
     fiber_g: 13.7
     sugar_g: 12.6
-    sodium_mg: 455
-    availableCarb_g: 56
+    sodium_mg: 453
+    availableCarb_g: 54.7
   glycemic:
     gi: 60
-    gl: 33
+    gl: 32
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -209,8 +209,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 94.8
-    nr: 101.7
+    nrf: 95
+    nr: 101.9
     lim: 6.9
     penalties:
       satFat: 1.8
@@ -247,7 +247,7 @@ nutrition:
     vitA: 14
     vitE: 10
   processing:
-    minimallyProcessedPct: 58.6
+    minimallyProcessedPct: 58.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

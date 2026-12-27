@@ -55,7 +55,7 @@ ingredients:
     quantity: 1.5
     unit: cups
     item: oat flour
-    grams: 138
+    grams: 156
     milliliters: 354.882
     fdcId: 89030190
     matchConfidence: high
@@ -109,19 +109,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1175
-    protein_g: 2.8
-    fat_g: 1.3
+    energyKcal: 288
+    energyKj: 1205
+    protein_g: 3
+    fat_g: 1.4
     satFat_g: 0.3
-    carbs_g: 65.7
-    fiber_g: 2.7
+    carbs_g: 67
+    fiber_g: 2.9
     sugar_g: 47.4
     sodium_mg: 59
-    availableCarb_g: 63
+    availableCarb_g: 64.1
   glycemic:
-    gi: 61
-    gl: 38
+    gi: 60
+    gl: 39
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -139,29 +139,30 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.9
-    nr: 24.5
-    lim: 34.4
+    nrf: -8.8
+    nr: 24.8
+    lim: 33.6
     penalties:
       satFat: 0.5
-      freeSugar: 33
+      freeSugar: 32.2
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 66
+        pct: 65
       - name: "oat flour"
-        pct: 19
+        pct: 21
       - name: "brown rice flour"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 42
+    manganese: 44
     vitA: 21
     copper: 15
     phosphorus: 13
-    selenium: 11
+    selenium: 12
+    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -175,18 +176,18 @@ nutrition:
     load: 19.556
     estimatedShare: 0
     ratios:
-      oligos: 0.507
+      oligos: 0.546
       fructose: 19.555
       polyols: 1.164
       lactose: 0
     perServing:
-      fructan_g: 0.082
-      gos_g: 0.051
+      fructan_g: 0.088
+      gos_g: 0.057
       excessFructose_g: 2.933
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.233
-      total_g: 3.299
+      total_g: 3.311
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

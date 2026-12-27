@@ -80,11 +80,11 @@ nutrition:
     protein_g: 2.1
     fat_g: 3.1
     satFat_g: 0.3
-    carbs_g: 10.4
+    carbs_g: 10.3
     fiber_g: 1.9
     sugar_g: 3.1
     sodium_mg: 86
-    availableCarb_g: 8.3
+    availableCarb_g: 8.2
   glycemic:
     gi: 47
     gl: 4
@@ -119,7 +119,7 @@ nutrition:
       - name: "ground almonds"
         pct: 35
       - name: "banana"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

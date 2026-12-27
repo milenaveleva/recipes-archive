@@ -88,7 +88,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: Dijon mustard
-    grams: 15
+    grams: 15.6
     milliliters: 14.7868
     fdcId: 82011013
     matchConfidence: medium
@@ -105,15 +105,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 335
-    energyKj: 1400
+    energyKj: 1401
     protein_g: 24.3
     fat_g: 13.2
     satFat_g: 2.8
-    carbs_g: 31.9
+    carbs_g: 31.2
     fiber_g: 4.5
     sugar_g: 12.4
-    sodium_mg: 450
-    availableCarb_g: 27.5
+    sodium_mg: 457
+    availableCarb_g: 26.8
   glycemic:
     gi: 62
     gl: 17
@@ -135,13 +135,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.9
+    nrf: 43.8
     nr: 59.1
-    lim: 15.2
+    lim: 15.3
     penalties:
       satFat: 4.2
-      freeSugar: 5.2
-      sodium: 5.8
+      freeSugar: 5.1
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "eggs"
@@ -174,7 +174,7 @@ nutrition:
     folate: 15
     thiamin: 14
   processing:
-    minimallyProcessedPct: 78.5
+    minimallyProcessedPct: 78.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

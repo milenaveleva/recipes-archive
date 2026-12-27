@@ -104,16 +104,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 593
-    energyKj: 2482
+    energyKcal: 594
+    energyKj: 2483
     protein_g: 26.4
     fat_g: 18.2
     satFat_g: 7.8
-    carbs_g: 91.7
+    carbs_g: 90.5
     fiber_g: 21.6
     sugar_g: 20.5
     sodium_mg: 1207
-    availableCarb_g: 70.2
+    availableCarb_g: 69
   glycemic:
     gi: 41
     gl: 27
@@ -135,7 +135,7 @@ nutrition:
     score: 7
     band: moderate
     nrf: 54.5
-    nr: 70.6
+    nr: 70.5
     lim: 16.1
     penalties:
       satFat: 6.6
@@ -148,7 +148,7 @@ nutrition:
       - name: "red kidney beans"
         pct: 22
       - name: "canned chopped tomatoes"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -173,8 +173,8 @@ nutrition:
     pantothenicAcid: 24
     choline: 17
   processing:
-    minimallyProcessedPct: 41.9
-    ultraProcessedPct: 46.5
+    minimallyProcessedPct: 42.1
+    ultraProcessedPct: 46.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

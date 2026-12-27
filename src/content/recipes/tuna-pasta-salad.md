@@ -76,16 +76,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 410
-    energyKj: 1717
+    energyKcal: 411
+    energyKj: 1719
     protein_g: 26.9
     fat_g: 8
     satFat_g: 1.4
-    carbs_g: 62.1
+    carbs_g: 61.8
     fiber_g: 8.9
     sugar_g: 5
     sodium_mg: 326
-    availableCarb_g: 53.2
+    availableCarb_g: 53
   glycemic:
     gi: 49
     gl: 26

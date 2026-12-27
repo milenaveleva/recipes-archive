@@ -125,8 +125,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1446
-    energyKj: 6048
+    energyKcal: 1453
+    energyKj: 6077
     protein_g: 32.3
     fat_g: 106.7
     satFat_g: 47.5
@@ -156,11 +156,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.1
-    nr: 25
-    lim: 21
+    nrf: 4
+    nr: 24.9
+    lim: 20.9
     penalties:
-      satFat: 16.4
+      satFat: 16.3
       freeSugar: 1.8
       sodium: 2.7
     coverage: 1
@@ -169,6 +169,8 @@ nutrition:
         pct: 67
       - name: "camembert cheeses"
         pct: 20
+      - name: "red onions"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -190,8 +192,8 @@ nutrition:
     vitB6: 16
     folate: 16
   processing:
-    minimallyProcessedPct: 12.7
-    ultraProcessedPct: 67.3
+    minimallyProcessedPct: 13
+    ultraProcessedPct: 67
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

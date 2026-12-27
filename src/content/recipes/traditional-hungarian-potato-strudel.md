@@ -81,19 +81,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 477
-    energyKj: 1995
+    energyKcal: 476
+    energyKj: 1992
     protein_g: 12.1
     fat_g: 18.5
     satFat_g: 2.9
-    carbs_g: 69.1
+    carbs_g: 67.7
     fiber_g: 7.2
     sugar_g: 4.9
     sodium_mg: 275
-    availableCarb_g: 62
+    availableCarb_g: 60.6
   glycemic:
     gi: 66
-    gl: 40
+    gl: 39
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -113,7 +113,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 32.4
-    nr: 37.9
+    nr: 38
     lim: 5.6
     penalties:
       satFat: 3
@@ -122,7 +122,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 36
+        pct: 35
       - name: "extra virgin olive oil"
         pct: 28
       - name: "sheets whole-wheat filo pastry"
@@ -149,8 +149,8 @@ nutrition:
     choline: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 72.4
-    ultraProcessedPct: 27.6
+    minimallyProcessedPct: 72.2
+    ultraProcessedPct: 27.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

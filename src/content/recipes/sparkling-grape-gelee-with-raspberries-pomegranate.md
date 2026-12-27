@@ -68,23 +68,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 169
-    energyKj: 708
+    energyKcal: 170
+    energyKj: 711
     protein_g: 2.7
     fat_g: 0.4
     satFat_g: 0
-    carbs_g: 39.8
+    carbs_g: 39.4
     fiber_g: 2.3
     sugar_g: 35.6
     sodium_mg: 17
-    availableCarb_g: 37.4
+    availableCarb_g: 37.1
   glycemic:
     gi: 58
-    gl: 22
+    gl: 21
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: B
     points: 1
@@ -99,16 +99,16 @@ nutrition:
     score: 2
     band: poor
     nrf: -0.7
-    nr: 39.3
-    lim: 40
+    nr: 39.1
+    lim: 39.8
     penalties:
       satFat: 0.1
-      freeSugar: 39.4
+      freeSugar: 39.3
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 52
+        pct: 51
       - name: "sparkling white grape juice"
         pct: 32
       - name: "fresh raspberries"

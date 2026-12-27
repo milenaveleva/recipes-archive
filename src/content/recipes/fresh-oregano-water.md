@@ -51,11 +51,11 @@ nutrition:
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 3.2
+    carbs_g: 1.3
     fiber_g: 0.1
     sugar_g: 1.2
     sodium_mg: 19
-    availableCarb_g: 3.1
+    availableCarb_g: 1.2
   glycemic:
     gi: 48
     gl: 1
@@ -76,9 +76,9 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 184.1
-    nr: 207.2
-    lim: 23.1
+    nrf: 184.4
+    nr: 207.5
+    lim: 23.2
     penalties:
       satFat: 0.7
       freeSugar: 16.5

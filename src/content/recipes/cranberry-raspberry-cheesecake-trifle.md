@@ -146,7 +146,7 @@ ingredients:
     quantity: 420
     unit: ml
     item: plant-based cooking cream
-    grams: 420
+    grams: 426
     milliliters: 420
     fdcId: 82011214
     matchConfidence: high
@@ -182,23 +182,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 306
-    energyKj: 1282
+    energyKcal: 307
+    energyKj: 1284
     protein_g: 5.1
     fat_g: 12.1
     satFat_g: 5.9
-    carbs_g: 44.8
+    carbs_g: 44.3
     fiber_g: 1.5
     sugar_g: 37.8
     sodium_mg: 118
-    availableCarb_g: 43.3
+    availableCarb_g: 42.7
   glycemic:
-    gi: 64
+    gi: 65
     gl: 28
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: D
     points: 11
@@ -248,21 +248,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.341
+    load: 0.346
     estimatedShare: 0
     ratios:
-      oligos: 0.341
+      oligos: 0.346
       fructose: 0.308
       polyols: 0.047
       lactose: 0.011
     perServing:
       fructan_g: 0.006
-      gos_g: 0.097
+      gos_g: 0.098
       excessFructose_g: 0.046
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0.009
-      total_g: 0.168
+      total_g: 0.17
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -104,7 +104,7 @@ ingredients:
     unit: tbsp
     item: white miso
     note: dissolved in 2 tbsp water
-    grams: 27
+    grams: 25.8
     milliliters: 22.1802
     fdcId: 81017044
     matchConfidence: medium
@@ -121,16 +121,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 457
-    energyKj: 1911
-    protein_g: 17.4
+    energyKcal: 456
+    energyKj: 1908
+    protein_g: 17.3
     fat_g: 25.9
     satFat_g: 4.4
-    carbs_g: 42.8
+    carbs_g: 42.4
     fiber_g: 8.7
     sugar_g: 11.1
-    sodium_mg: 962
-    availableCarb_g: 34.1
+    sodium_mg: 955
+    availableCarb_g: 33.7
   glycemic:
     gi: 38
     gl: 10
@@ -152,13 +152,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29
+    nrf: 29.1
     nr: 43.3
     lim: 14.2
     penalties:
       satFat: 4.8
       freeSugar: 0.2
-      sodium: 9.2
+      sodium: 9.1
     coverage: 0.98
     energySources:
       - name: "cashews"
@@ -189,7 +189,7 @@ nutrition:
     choline: 14
     vitB12: 10
   processing:
-    minimallyProcessedPct: 95.4
+    minimallyProcessedPct: 95.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

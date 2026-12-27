@@ -38,7 +38,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: Dijon mustard
-    grams: 10
+    grams: 10.4
     milliliters: 9.85784
     fdcId: 82011013
     matchConfidence: high
@@ -115,16 +115,16 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 190
-    energyKj: 796
+    energyKcal: 191
+    energyKj: 801
     protein_g: 11.4
     fat_g: 5.4
     satFat_g: 2
-    carbs_g: 26.1
+    carbs_g: 25.4
     fiber_g: 4
     sugar_g: 14.6
-    sodium_mg: 179
-    availableCarb_g: 22.1
+    sodium_mg: 183
+    availableCarb_g: 21.4
   glycemic:
     gi: 46
     gl: 9
@@ -134,7 +134,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -146,13 +146,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.1
-    nr: 46.8
+    nrf: 30.8
+    nr: 46.6
     lim: 15.8
     penalties:
-      satFat: 5.2
+      satFat: 5.1
       freeSugar: 6.5
-      sodium: 4.1
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "Greek yogurt"
@@ -176,7 +176,7 @@ nutrition:
     pantothenicAcid: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 95.9
+    minimallyProcessedPct: 95.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

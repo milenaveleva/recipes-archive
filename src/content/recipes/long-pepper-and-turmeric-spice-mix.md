@@ -74,7 +74,7 @@ ingredients:
     quantity: 0.25
     unit: tsp
     item: ground mustard
-    grams: 0.6
+    grams: 0.5
     milliliters: 1.23223
     fdcId: 84005972
     matchConfidence: medium
@@ -100,15 +100,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 20
-    energyKj: 85
-    protein_g: 0.9
-    fat_g: 0.6
+    energyKj: 83
+    protein_g: 0.8
+    fat_g: 0.5
     satFat_g: 0.1
     carbs_g: 3.5
     fiber_g: 1
     sugar_g: 0.2
     sodium_mg: 3
-    availableCarb_g: 2.5
+    availableCarb_g: 2.4
   nutriScore:
     grade: A
     points: -6
@@ -123,19 +123,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 118.9
-    nr: 121.5
-    lim: 2.5
+    nrf: 121
+    nr: 123.6
+    lim: 2.6
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 0.6
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "garlic powder"
-        pct: 27
+        pct: 28
       - name: "ground mustard"
-        pct: 16
+        pct: 14
       - name: "ground black cumin seeds"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)

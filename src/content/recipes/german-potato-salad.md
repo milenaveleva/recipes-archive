@@ -56,7 +56,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: Dijon mustard
-    grams: 10
+    grams: 10.4
     milliliters: 9.85784
     fdcId: 82011013
     matchConfidence: high
@@ -107,15 +107,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 262
-    energyKj: 1094
+    energyKcal: 265
+    energyKj: 1108
     protein_g: 5.4
     fat_g: 11.3
     satFat_g: 1.6
     carbs_g: 37.2
     fiber_g: 5.3
     sugar_g: 4.7
-    sodium_mg: 90
+    sodium_mg: 92
     availableCarb_g: 31.9
   glycemic:
     gi: 70
@@ -138,8 +138,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.8
-    nr: 50.4
+    nrf: 45.2
+    nr: 49.8
     lim: 4.6
     penalties:
       satFat: 3.1
@@ -148,9 +148,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "red baby potatoes"
-        pct: 54
+        pct: 53
       - name: "extra-virgin olive oil"
-        pct: 37
+        pct: 36
       - name: "green beans"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -171,7 +171,7 @@ nutrition:
     folate: 12
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 98.8
+    minimallyProcessedPct: 98.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

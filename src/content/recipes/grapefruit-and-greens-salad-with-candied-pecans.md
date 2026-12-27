@@ -94,7 +94,7 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: Dijon mustard
-    grams: 3
+    grams: 2.6
     milliliters: 2.46446
     fdcId: 82011013
     matchConfidence: high
@@ -102,22 +102,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 91
-    energyKj: 380
+    energyKj: 381
     protein_g: 0.9
     fat_g: 6.9
     satFat_g: 0.8
-    carbs_g: 6.8
+    carbs_g: 6.7
     fiber_g: 1
     sugar_g: 5.7
-    sodium_mg: 16
+    sodium_mg: 15
     availableCarb_g: 5.7
   glycemic:
-    gi: 54
+    gi: 55
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: C
     points: 4
@@ -131,13 +131,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.6
-    nr: 46.6
-    lim: 11.9
+    nrf: 34.5
+    nr: 46.4
+    lim: 11.8
     penalties:
       satFat: 4.3
       freeSugar: 6.9
-      sodium: 0.8
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "pecan halves"

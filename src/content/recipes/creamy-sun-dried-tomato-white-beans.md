@@ -127,8 +127,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 231
-    energyKj: 964
+    energyKcal: 233
+    energyKj: 973
     protein_g: 10.6
     fat_g: 5.9
     satFat_g: 1.2
@@ -158,17 +158,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
-    nr: 61.6
-    lim: 21.2
+    nrf: 40
+    nr: 61.1
+    lim: 21
     penalties:
-      satFat: 2.6
+      satFat: 2.5
       freeSugar: 4.4
-      sodium: 14.3
+      sodium: 14.1
     coverage: 0.97
     energySources:
       - name: "cannellini beans"
-        pct: 52
+        pct: 51
       - name: "olive oil"
         pct: 13
       - name: "sun-dried tomatoes in oil"
@@ -190,7 +190,7 @@ nutrition:
     selenium: 12
     vitB6: 11
   processing:
-    minimallyProcessedPct: 84.9
+    minimallyProcessedPct: 85
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

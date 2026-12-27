@@ -86,22 +86,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 530
-    energyKj: 2219
+    energyKj: 2218
     protein_g: 19
     fat_g: 16.5
     satFat_g: 5
-    carbs_g: 81.3
+    carbs_g: 81
     fiber_g: 9.6
     sugar_g: 8.1
     sodium_mg: 187
-    availableCarb_g: 71.7
+    availableCarb_g: 71.4
   glycemic:
     gi: 48
     gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 98
   nutriScore:
     grade: B
     points: 1
@@ -128,7 +128,7 @@ nutrition:
         pct: 52
       - name: "sweet potato"
         pct: 18
-      - name: "cheddar"
+      - name: "plant-based cooking cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder

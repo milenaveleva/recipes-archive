@@ -126,8 +126,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 121
-    energyKj: 506
+    energyKcal: 122
+    energyKj: 510
     protein_g: 2.1
     fat_g: 3.1
     satFat_g: 0.3
@@ -156,19 +156,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.6
-    nr: 45.9
-    lim: 31.4
+    nrf: 14.4
+    nr: 45.6
+    lim: 31.1
     penalties:
       satFat: 1.4
-      freeSugar: 29.2
+      freeSugar: 29
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "caster sugar"
-        pct: 55
+        pct: 54
       - name: "plant-based whipping cream"
-        pct: 26
+        pct: 25
       - name: "strawberries"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -176,8 +176,8 @@ nutrition:
   micronutrients:
     vitC: 32
   processing:
-    minimallyProcessedPct: 74.5
-    ultraProcessedPct: 25.5
+    minimallyProcessedPct: 74.6
+    ultraProcessedPct: 25.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

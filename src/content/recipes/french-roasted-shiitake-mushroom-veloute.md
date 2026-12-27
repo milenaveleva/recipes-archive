@@ -79,7 +79,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based whipping cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: medium
@@ -128,16 +128,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1468
+    energyKcal: 352
+    energyKj: 1472
     protein_g: 9.2
     fat_g: 18.7
     satFat_g: 2.7
-    carbs_g: 40.2
+    carbs_g: 40
     fiber_g: 7.3
     sugar_g: 4.9
     sodium_mg: 1162
-    availableCarb_g: 32.9
+    availableCarb_g: 32.7
   glycemic:
     gi: 69
     gl: 21
@@ -173,7 +173,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 30
       - name: "plant-based whipping cream"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -185,15 +185,15 @@ nutrition:
     pantothenicAcid: 29
     vitE: 28
     vitB6: 27
-    folate: 25
+    folate: 26
     manganese: 21
     phosphorus: 20
     zinc: 18
     magnesium: 14
     potassium: 10
   processing:
-    minimallyProcessedPct: 40.2
-    ultraProcessedPct: 16.4
+    minimallyProcessedPct: 40
+    ultraProcessedPct: 16.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -203,21 +203,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.648
+    load: 11.659
     estimatedShare: 0.071
     ratios:
-      oligos: 11.648
+      oligos: 11.659
       fructose: 0.358
       polyols: 0.628
       lactose: 0
     perServing:
       fructan_g: 2.128
-      gos_g: 0.364
+      gos_g: 0.367
       excessFructose_g: 0.054
       lactose_g: 0
       sorbitol_g: 0.024
       mannitol_g: 0.126
-      total_g: 2.696
+      total_g: 2.699
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

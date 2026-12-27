@@ -114,8 +114,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 512
-    energyKj: 2141
+    energyKcal: 514
+    energyKj: 2150
     protein_g: 16.5
     fat_g: 23.4
     satFat_g: 4.9
@@ -138,16 +138,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.016
   balance:
     score: 5
     band: moderate
-    nrf: 22.6
-    nr: 32.7
-    lim: 10.1
+    nrf: 22.5
+    nr: 32.5
+    lim: 10
     penalties:
       satFat: 4.8
       freeSugar: 0.1

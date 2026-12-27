@@ -84,19 +84,19 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 905
-    energyKj: 3785
+    energyKcal: 903
+    energyKj: 3779
     protein_g: 9.1
     fat_g: 1.9
     satFat_g: 0.5
-    carbs_g: 223.8
+    carbs_g: 221.8
     fiber_g: 21.9
     sugar_g: 166.3
     sodium_mg: 20
-    availableCarb_g: 201.8
+    availableCarb_g: 199.8
   glycemic:
     gi: 54
-    gl: 107
+    gl: 106
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -119,14 +119,14 @@ nutrition:
     lim: 5.7
     penalties:
       satFat: 0.3
-      freeSugar: 5.3
+      freeSugar: 5.4
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "Medjool dates"
         pct: 47
       - name: "bananas"
-        pct: 37
+        pct: 36
       - name: "raisins"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)

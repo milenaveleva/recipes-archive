@@ -178,16 +178,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 830
-    energyKj: 3473
+    energyKcal: 831
+    energyKj: 3476
     protein_g: 42.9
     fat_g: 42.9
     satFat_g: 7.5
-    carbs_g: 74
+    carbs_g: 71.5
     fiber_g: 11.9
     sugar_g: 11.5
     sodium_mg: 451
-    availableCarb_g: 62
+    availableCarb_g: 59.5
   glycemic:
     gi: 48
     gl: 28

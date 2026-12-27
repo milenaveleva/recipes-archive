@@ -150,12 +150,12 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 194
-    energyKj: 812
+    energyKcal: 195
+    energyKj: 816
     protein_g: 4.9
     fat_g: 12.1
     satFat_g: 7.5
-    carbs_g: 19
+    carbs_g: 18.9
     fiber_g: 4.1
     sugar_g: 10
     sodium_mg: 637
@@ -181,13 +181,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.8
-    nr: 79.4
-    lim: 36.5
+    nrf: 42.6
+    nr: 79
+    lim: 36.4
     penalties:
-      satFat: 19.2
+      satFat: 19.1
       freeSugar: 3
-      sodium: 14.3
+      sodium: 14.2
     coverage: 0.99
     energySources:
       - name: "reduced-fat coconut milk"
@@ -195,7 +195,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 15
       - name: "cauliflower rice"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -214,8 +214,8 @@ nutrition:
     choline: 11
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 49.3
-    ultraProcessedPct: 39.1
+    minimallyProcessedPct: 49.5
+    ultraProcessedPct: 39
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

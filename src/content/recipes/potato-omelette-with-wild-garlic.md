@@ -109,11 +109,11 @@ nutrition:
     protein_g: 21.6
     fat_g: 19.5
     satFat_g: 5.6
-    carbs_g: 38.4
+    carbs_g: 37
     fiber_g: 5.9
     sugar_g: 4.3
     sodium_mg: 228
-    availableCarb_g: 32.5
+    availableCarb_g: 31.2
   glycemic:
     gi: 68
     gl: 21
@@ -136,7 +136,7 @@ nutrition:
     score: 7
     band: moderate
     nrf: 53.9
-    nr: 63.4
+    nr: 63.3
     lim: 9.5
     penalties:
       satFat: 6.9
@@ -144,10 +144,10 @@ nutrition:
       sodium: 2.5
     coverage: 1
     energySources:
-      - name: "potatoes"
-        pct: 34
       - name: "eggs"
         pct: 34
+      - name: "potatoes"
+        pct: 33
       - name: "sunflower oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -175,7 +175,7 @@ nutrition:
     calcium: 18
     thiamin: 16
   processing:
-    minimallyProcessedPct: 90.2
+    minimallyProcessedPct: 90.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

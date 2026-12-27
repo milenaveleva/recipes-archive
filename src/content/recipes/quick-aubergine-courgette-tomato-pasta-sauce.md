@@ -80,22 +80,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 130
-    energyKj: 543
+    energyKj: 545
     protein_g: 2.3
     fat_g: 9.5
     satFat_g: 1.5
-    carbs_g: 10.9
+    carbs_g: 10.6
     fiber_g: 4.1
     sugar_g: 6.8
     sodium_mg: 133
-    availableCarb_g: 6.8
+    availableCarb_g: 6.5
   glycemic:
     gi: 30
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 52
   nutriScore:
     grade: A
     points: -3
@@ -110,9 +110,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.2
-    nr: 61.4
-    lim: 10.2
+    nrf: 51.1
+    nr: 61.2
+    lim: 10.1
     penalties:
       satFat: 5.7
       freeSugar: 0
@@ -124,7 +124,7 @@ nutrition:
       - name: "canned diced tomatoes"
         pct: 18
       - name: "aubergine"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -137,7 +137,7 @@ nutrition:
     niacin: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 81.8
+    minimallyProcessedPct: 82.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

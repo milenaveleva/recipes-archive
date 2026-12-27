@@ -92,7 +92,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based cooking cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: high
@@ -138,8 +138,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 548
-    energyKj: 2293
+    energyKcal: 549
+    energyKj: 2297
     protein_g: 21.3
     fat_g: 38.3
     satFat_g: 10.4
@@ -147,7 +147,7 @@ nutrition:
     fiber_g: 6.6
     sugar_g: 3.5
     sodium_mg: 286
-    availableCarb_g: 26.3
+    availableCarb_g: 26.2
   glycemic:
     gi: 65
     gl: 16
@@ -170,7 +170,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 32.9
-    nr: 44.7
+    nr: 44.6
     lim: 11.8
     penalties:
       satFat: 9.5
@@ -203,14 +203,14 @@ nutrition:
     folate: 25
     pantothenicAcid: 24
     vitB12: 24
+    vitB6: 22
     magnesium: 22
-    vitB6: 21
     calcium: 21
     vitC: 13
     potassium: 12
   processing:
-    minimallyProcessedPct: 71.8
-    ultraProcessedPct: 28.2
+    minimallyProcessedPct: 71.6
+    ultraProcessedPct: 28.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -221,21 +221,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.596
+    load: 17.606
     estimatedShare: 0.496
     ratios:
-      oligos: 17.596
+      oligos: 17.606
       fructose: 2.407
       polyols: 0.464
       lactose: 0
     perServing:
       fructan_g: 3.391
-      gos_g: 0.365
+      gos_g: 0.367
       excessFructose_g: 0.361
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.093
-      total_g: 4.21
+      total_g: 4.213
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

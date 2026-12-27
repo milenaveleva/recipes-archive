@@ -39,8 +39,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 739
+    energyKcal: 179
+    energyKj: 748
     protein_g: 14.2
     fat_g: 7.7
     satFat_g: 3.6
@@ -69,19 +69,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73.6
-    nr: 86.6
-    lim: 13
+    nrf: 72.7
+    nr: 85.5
+    lim: 12.9
     penalties:
-      satFat: 10.2
-      freeSugar: 1.6
+      satFat: 10
+      freeSugar: 1.5
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "plain Greek yogurt"
-        pct: 82
+        pct: 81
       - name: "fruit"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

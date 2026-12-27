@@ -93,7 +93,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: white miso
-    grams: 17
+    grams: 17.2
     milliliters: 14.7868
     fdcId: 81017044
     matchConfidence: high
@@ -128,23 +128,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 630
-    energyKj: 2636
+    energyKcal: 631
+    energyKj: 2641
     protein_g: 39.4
     fat_g: 23.6
     satFat_g: 3.4
-    carbs_g: 72.7
+    carbs_g: 72.2
     fiber_g: 15.2
     sugar_g: 7.4
-    sodium_mg: 409
-    availableCarb_g: 57.5
+    sodium_mg: 410
+    availableCarb_g: 57.1
   glycemic:
-    gi: 48
+    gi: 49
     gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: -2
@@ -159,8 +159,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.2
-    nr: 64.4
+    nrf: 58
+    nr: 64.2
     lim: 6.2
     penalties:
       satFat: 2.7
@@ -197,7 +197,7 @@ nutrition:
     pantothenicAcid: 24
     potassium: 19
   processing:
-    minimallyProcessedPct: 63
+    minimallyProcessedPct: 62.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -86,8 +86,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 672
-    energyKj: 2812
+    energyKcal: 673
+    energyKj: 2814
     protein_g: 25.8
     fat_g: 34.3
     satFat_g: 14
@@ -123,7 +123,7 @@ nutrition:
     penalties:
       satFat: 10.4
       freeSugar: 6.1
-      sodium: 11.4
+      sodium: 11.3
     coverage: 1
     energySources:
       - name: "feta"
@@ -155,7 +155,7 @@ nutrition:
     vitA: 11
     potassium: 11
   processing:
-    minimallyProcessedPct: 41.2
+    minimallyProcessedPct: 41.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

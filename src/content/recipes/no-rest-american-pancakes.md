@@ -77,8 +77,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 360
-    energyKj: 1505
+    energyKcal: 361
+    energyKj: 1510
     protein_g: 14.6
     fat_g: 10.9
     satFat_g: 2.6
@@ -107,8 +107,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.4
-    nr: 37.6
+    nrf: 31.3
+    nr: 37.4
     lim: 6.1
     penalties:
       satFat: 3.6
@@ -117,7 +117,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 61
+        pct: 60
       - name: "oat milk"
         pct: 11
       - name: "eggs"

@@ -91,19 +91,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 448
-    energyKj: 1875
+    energyKcal: 447
+    energyKj: 1872
     protein_g: 10.4
     fat_g: 3.4
     satFat_g: 0.1
-    carbs_g: 97.8
+    carbs_g: 96.6
     fiber_g: 7.8
     sugar_g: 4.8
     sodium_mg: 63
-    availableCarb_g: 90.1
+    availableCarb_g: 88.8
   glycemic:
     gi: 52
-    gl: 46
+    gl: 45
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -122,8 +122,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 48.9
-    nr: 49.7
+    nrf: 49
+    nr: 49.8
     lim: 0.8
     penalties:
       satFat: 0.1
@@ -132,7 +132,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice elbow pasta"
-        pct: 63
+        pct: 64
       - name: "potato"
         pct: 24
       - name: "carrot"

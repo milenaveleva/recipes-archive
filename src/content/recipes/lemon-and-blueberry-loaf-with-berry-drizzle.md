@@ -66,7 +66,7 @@ ingredients:
     quantity: 400
     unit: ml
     item: plant-based cooking cream
-    grams: 400
+    grams: 405.8
     milliliters: 400
     fdcId: 82011214
     matchConfidence: high
@@ -119,7 +119,7 @@ ingredients:
     unit: tbsp
     item: whole-wheat flour
     note: for dusting the tin
-    grams: 8
+    grams: 7.5
     milliliters: 14.7868
     fdcId: 790085
     matchConfidence: high
@@ -160,18 +160,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 343
-    energyKj: 1433
+    energyKj: 1435
     protein_g: 8.4
     fat_g: 8.1
     satFat_g: 1.4
-    carbs_g: 60.9
+    carbs_g: 60.1
     fiber_g: 3.9
     sugar_g: 38
     sodium_mg: 120
-    availableCarb_g: 57
+    availableCarb_g: 56.2
   glycemic:
     gi: 63
-    gl: 36
+    gl: 35
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -190,7 +190,7 @@ nutrition:
     score: 3
     band: low
     nrf: 4.6
-    nr: 27.9
+    nr: 28
     lim: 23.4
     penalties:
       satFat: 2
@@ -221,8 +221,8 @@ nutrition:
     iron: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 85.1
-    ultraProcessedPct: 14.9
+    minimallyProcessedPct: 84.8
+    ultraProcessedPct: 15.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -235,18 +235,18 @@ nutrition:
     load: 14.445
     estimatedShare: 0
     ratios:
-      oligos: 1.977
+      oligos: 1.984
       fructose: 14.445
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.314
-      gos_g: 0.277
+      gos_g: 0.28
       excessFructose_g: 2.167
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.758
+      total_g: 2.76
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

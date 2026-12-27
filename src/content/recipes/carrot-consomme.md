@@ -99,15 +99,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 40
-    energyKj: 167
+    energyKj: 166
     protein_g: 1
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 9.9
+    carbs_g: 9.6
     fiber_g: 3
     sugar_g: 4.9
     sodium_mg: 75
-    availableCarb_g: 6.9
+    availableCarb_g: 6.6
   glycemic:
     gi: 32
     gl: 2
@@ -128,13 +128,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 186.1
-    nr: 194.6
-    lim: 8.5
+    nrf: 186.5
+    nr: 195.1
+    lim: 8.6
     penalties:
       satFat: 0.4
       freeSugar: 0
-      sodium: 8.1
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "carrots"

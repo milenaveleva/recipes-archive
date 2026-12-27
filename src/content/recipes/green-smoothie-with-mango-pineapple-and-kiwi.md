@@ -82,19 +82,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 148
-    energyKj: 619
+    energyKcal: 146
+    energyKj: 610
     protein_g: 2.9
     fat_g: 1
     satFat_g: 0.1
-    carbs_g: 34.7
+    carbs_g: 32.4
     fiber_g: 5.7
     sugar_g: 24.7
     sodium_mg: 25
-    availableCarb_g: 29
+    availableCarb_g: 26.8
   glycemic:
     gi: 61
-    gl: 18
+    gl: 16
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -113,17 +113,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 156.4
-    nr: 165.9
-    lim: 9.6
+    nrf: 157.2
+    nr: 166.9
+    lim: 9.7
     penalties:
       satFat: 0.5
-      freeSugar: 8.4
-      sodium: 0.7
+      freeSugar: 8.5
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "mango"
-        pct: 32
+        pct: 33
       - name: "kiwis"
         pct: 31
       - name: "pineapple"

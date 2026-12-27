@@ -82,7 +82,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: Dijon mustard
-    grams: 15
+    grams: 15.6
     milliliters: 14.7868
     fdcId: 82011013
     matchConfidence: high
@@ -119,11 +119,11 @@ nutrition:
     protein_g: 3.7
     fat_g: 1.8
     satFat_g: 0.7
-    carbs_g: 10
+    carbs_g: 9.8
     fiber_g: 1.3
     sugar_g: 1.2
-    sodium_mg: 48
-    availableCarb_g: 8.7
+    sodium_mg: 49
+    availableCarb_g: 8.4
   glycemic:
     gi: 68
     gl: 6
@@ -144,13 +144,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.2
-    nr: 62.1
+    nrf: 54.3
+    nr: 62.2
     lim: 7.9
     penalties:
       satFat: 4.8
       freeSugar: 0
-      sodium: 3
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "small waxy potatoes"
@@ -166,7 +166,7 @@ nutrition:
     vitB6: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 97.9
+    minimallyProcessedPct: 97.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

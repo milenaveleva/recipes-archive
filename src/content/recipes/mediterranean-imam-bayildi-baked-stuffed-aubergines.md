@@ -132,16 +132,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 432
-    energyKj: 1809
+    energyKcal: 436
+    energyKj: 1824
     protein_g: 6.8
     fat_g: 27.9
     satFat_g: 4
-    carbs_g: 45.9
+    carbs_g: 44.5
     fiber_g: 14.7
     sugar_g: 25.3
     sodium_mg: 1171
-    availableCarb_g: 30.9
+    availableCarb_g: 29.5
   glycemic:
     gi: 40
     gl: 9
@@ -163,21 +163,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.6
-    nr: 61.7
-    lim: 18
+    nrf: 43.3
+    nr: 61.1
+    lim: 17.9
     penalties:
       satFat: 4.6
       freeSugar: 1.6
-      sodium: 11.8
+      sodium: 11.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 56
+        pct: 55
       - name: "aubergines"
         pct: 16
       - name: "onions"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

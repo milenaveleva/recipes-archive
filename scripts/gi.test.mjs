@@ -11,7 +11,8 @@ import { formFor } from './lib/starch-forms.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
-const reference = read('src/data/gi-reference.json');
+// The Atkinson tables, then the reviewed literature rows (src/data/gi-literature.json).
+const reference = [...read('src/data/gi-reference.json'), ...read('src/data/gi-literature.json').rows];
 const identities = read('src/data/gi-identities.json');
 const foodIdentity = read('src/data/gi-food-identity.json');
 const overrides = read('src/data/gi-overrides.json');
@@ -184,9 +185,13 @@ describe('non-glycemic carbohydrate (gi-ngc.mjs)', () => {
     const bls = foods.find((f) => f.source === 'DE-BLS' && (fodmap[f.fdcId]?.v?.[0] ?? 0) > 1);
     expect(nonGlycemicCarbOf(bls, fodmap[bls.fdcId]).ngc).toBe(0);
   });
-  it('takes lemon and lime citric acid out (Penniston 2008)', () => {
-    expect(scoring['167747'].ngc).toBeGreaterThan(4);
+  it('takes lemon and lime citric acid out (Penniston 2008), unless the measured organic acids already are', () => {
+    // Lime juice (USDA, by difference, no organic-acid value): the Penniston citric acid.
     expect(scoring['168156'].ngc).toBeGreaterThan(4);
+    // Lemon juice carries its MEXT organic acids, already out of its carbohydrate (scripts/lib/organic-acids.mjs).
+    const lemon = foods.find((f) => f.fdcId === 167747);
+    expect(lemon.n.organicAcids_g).toBeGreaterThan(4);
+    expect(scoring['167747'].ngc ?? 0).toBe(0);
   });
   it('applies the cited overrides', () => {
     for (const id of Object.keys(overrides)) {
@@ -240,5 +245,29 @@ describe('starch forms marked on recipe lines (set-starch-forms.mjs)', () => {
     expect(formFor({ title: 'Oat cookies', method: '', raw: '100 g oat flour', forms, cooking: 'baked' })).toBe('biscuit');
     expect(formFor({ title: 'Buttermilk biscuits', method: '', raw: '100 g flour', forms, cooking: 'baked' })).toBeNull();
     expect(formFor({ title: 'Roast potatoes', method: 'Roast the potatoes with a potato masher nearby.', raw: '1 kg potatoes', forms, cooking: 'baked' })).toBeNull();
+  });
+});
+
+describe('reviewed literature GI rows (gi-literature.json)', () => {
+  const lit = read('src/data/gi-literature.json').rows;
+  it('records each study with its DOI and an ISO 26642 method', () => {
+    for (const r of lit) {
+      expect(r.t).toBe('lit');
+      expect(r.study).toMatch(/doi 10\./);
+      expect(r.method).toMatch(/ISO 26642: n = (\d+)/);
+      expect(Number(/n = (\d+)/.exec(r.method)[1])).toBeGreaterThanOrEqual(10);
+      expect(r.method).toMatch(/glucose|white bread/);
+      expect(r.method).toMatch(/(50|25) g available carbohydrate/);
+    }
+  });
+  it('gives chickpea pasta the mean of Banza and the 100 % chickpea fusilli served fresh', () => {
+    expect(identityGi(index, identities['pasta-chickpea'], 'pasta-chickpea')).toBe(Math.round((44 + 39) / 2));
+  });
+  it('treats soy sauce and rice vinegar as minor sources, miso and coconut aminos as carbohydrate sources', () => {
+    expect(scoring['172473'].gi).toBe(0);
+    expect(scoring['81017016'].gi).toBe(0);
+    expect(scoring['81017044'].gi).toBe(98);
+    expect(scoring['9000122'].giIdentity).toBe('coconut-aminos');
+    expect(scoring['9000122'].gi).toBe(54);
   });
 });

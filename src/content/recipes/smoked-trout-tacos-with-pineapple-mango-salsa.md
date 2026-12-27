@@ -126,17 +126,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 432
-    energyKj: 1808
+    energyKj: 1809
     protein_g: 21.6
     fat_g: 12.1
     satFat_g: 4.5
-    carbs_g: 64.9
+    carbs_g: 64.3
     fiber_g: 11.4
     sugar_g: 23.6
     sodium_mg: 1136
-    availableCarb_g: 53.5
+    availableCarb_g: 52.9
   glycemic:
-    gi: 55
+    gi: 54
     gl: 28
     giBand: low
     glBand: high
@@ -170,7 +170,7 @@ nutrition:
       - name: "sliced smoked salmon trout"
         pct: 20
       - name: "fresh pineapple"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -197,7 +197,7 @@ nutrition:
     vitA: 10
   processing:
     minimallyProcessedPct: 27.2
-    ultraProcessedPct: 52.9
+    ultraProcessedPct: 53
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

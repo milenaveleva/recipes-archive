@@ -81,23 +81,23 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 60
-    energyKj: 250
+    energyKcal: 59
+    energyKj: 246
     protein_g: 1.9
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 12.2
+    carbs_g: 11.4
     fiber_g: 0.5
     sugar_g: 7.9
     sodium_mg: 15
-    availableCarb_g: 11.8
+    availableCarb_g: 10.9
   glycemic:
     gi: 44
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 76
   nutriScore:
     grade: B
     points: 0
@@ -112,17 +112,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 151.9
-    nr: 179.8
-    lim: 27.9
+    nrf: 154.1
+    nr: 182.5
+    lim: 28.3
     penalties:
       satFat: 0.5
-      freeSugar: 26.3
+      freeSugar: 26.7
       sodium: 1.1
     coverage: 0.71
     energySources:
       - name: "orange"
-        pct: 66
+        pct: 65
       - name: "piece fresh turmeric"
         pct: 10
       - name: "green leaf lettuce"

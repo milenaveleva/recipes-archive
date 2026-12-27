@@ -69,19 +69,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 527
-    energyKj: 2207
+    energyKcal: 532
+    energyKj: 2227
     protein_g: 7.5
     fat_g: 1.9
     satFat_g: 0.2
-    carbs_g: 127.5
+    carbs_g: 125.3
     fiber_g: 14.2
     sugar_g: 106.9
     sodium_mg: 9
-    availableCarb_g: 112.4
+    availableCarb_g: 110.2
   glycemic:
     gi: 58
-    gl: 64
+    gl: 63
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -99,21 +99,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.3
-    nr: 92.4
-    lim: 7.1
+    nrf: 84.5
+    nr: 91.5
+    lim: 7
     penalties:
       satFat: 0.2
-      freeSugar: 6.8
+      freeSugar: 6.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "red grapes"
-        pct: 43
+        pct: 42
       - name: "peaches"
         pct: 24
       - name: "strawberries"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

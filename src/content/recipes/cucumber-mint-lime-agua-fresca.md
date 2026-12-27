@@ -71,18 +71,18 @@ nutrition:
     protein_g: 0.5
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 12.3
+    carbs_g: 12.2
     fiber_g: 0.2
     sugar_g: 9.4
     sodium_mg: 13
-    availableCarb_g: 12.1
+    availableCarb_g: 12
   glycemic:
     gi: 58
     gl: 6
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 75
   nutriScore:
     grade: C
     points: 3
@@ -96,9 +96,9 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 16
-    nr: 53.5
-    lim: 37.5
+    nrf: 16.1
+    nr: 53.6
+    lim: 37.6
     penalties:
       satFat: 0.2
       freeSugar: 36.2
@@ -110,7 +110,7 @@ nutrition:
       - name: "lime juice"
         pct: 21
       - name: "cucumbers"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -127,16 +127,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 663
-    energyKj: 2775
+    energyKcal: 664
+    energyKj: 2780
     protein_g: 28.8
     fat_g: 18
     satFat_g: 2.6
-    carbs_g: 106.8
+    carbs_g: 106.5
     fiber_g: 20.5
     sugar_g: 19.1
     sodium_mg: 90
-    availableCarb_g: 86.2
+    availableCarb_g: 85.9
   glycemic:
     gi: 39
     gl: 32
@@ -158,9 +158,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.4
-    nr: 61.6
-    lim: 3.2
+    nrf: 58.3
+    nr: 61.5
+    lim: 3.1
     penalties:
       satFat: 2
       freeSugar: 0.6
@@ -168,7 +168,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 42
+        pct: 41
       - name: "extra virgin olive oil"
         pct: 18
       - name: "red lentils"

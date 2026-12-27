@@ -93,8 +93,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 830
-    energyKj: 3471
+    energyKcal: 832
+    energyKj: 3481
     protein_g: 22.9
     fat_g: 33.4
     satFat_g: 7.3
@@ -125,12 +125,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 20.2
-    nr: 30.1
-    lim: 9.9
+    nr: 30
+    lim: 9.8
     penalties:
       satFat: 4.4
       freeSugar: 0
-      sodium: 5.5
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -162,7 +162,7 @@ nutrition:
     vitB12: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 30.7
+    minimallyProcessedPct: 30.8
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

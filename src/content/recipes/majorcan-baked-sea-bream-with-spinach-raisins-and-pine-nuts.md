@@ -148,19 +148,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 898
-    energyKj: 3757
+    energyKcal: 900
+    energyKj: 3767
     protein_g: 51
     fat_g: 48.8
     satFat_g: 6.9
-    carbs_g: 69.2
+    carbs_g: 67.4
     fiber_g: 11.2
     sugar_g: 20.2
     sodium_mg: 433
-    availableCarb_g: 58.1
+    availableCarb_g: 56.2
   glycemic:
     gi: 65
-    gl: 35
+    gl: 34
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -179,8 +179,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.4
-    nr: 66.3
+    nrf: 60.2
+    nr: 66.2
     lim: 6
     penalties:
       satFat: 3.8
@@ -193,7 +193,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 27
       - name: "potatoes"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -135,16 +135,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1810
+    energyKcal: 432
+    energyKj: 1809
     protein_g: 13.1
     fat_g: 13.4
     satFat_g: 2.7
-    carbs_g: 67.5
+    carbs_g: 67.4
     fiber_g: 5.3
     sugar_g: 4.6
     sodium_mg: 1039
-    availableCarb_g: 62.2
+    availableCarb_g: 62.1
   glycemic:
     gi: 66
     gl: 40
@@ -172,7 +172,7 @@ nutrition:
     penalties:
       satFat: 3.1
       freeSugar: 0
-      sodium: 10.4
+      sodium: 10.5
     coverage: 1
     energySources:
       - name: "brown jasmine rice"

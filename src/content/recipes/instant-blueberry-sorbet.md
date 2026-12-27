@@ -54,21 +54,21 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 98
-    energyKj: 410
+    energyKcal: 96
+    energyKj: 403
     protein_g: 0.9
     fat_g: 0.4
     satFat_g: 0
-    carbs_g: 24.1
+    carbs_g: 22.2
     fiber_g: 2.8
     sugar_g: 17.8
     sodium_mg: 2
-    availableCarb_g: 21.3
+    availableCarb_g: 19.4
   glycemic:
     gi: 53
-    gl: 11
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 99
   nutriScore:
@@ -84,19 +84,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.4
-    nr: 41.5
-    lim: 13
+    nrf: 28.9
+    nr: 42.2
+    lim: 13.3
     penalties:
       satFat: 0.2
-      freeSugar: 12.7
+      freeSugar: 13
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "frozen blueberries"
         pct: 70
       - name: "maple syrup"
-        pct: 27
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

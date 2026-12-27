@@ -91,7 +91,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: rice vinegar
-    grams: 30
+    grams: 29.8
     milliliters: 29.5736
     fdcId: 81017016
     matchConfidence: high
@@ -168,20 +168,20 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 649
-    energyKj: 2715
+    energyKcal: 650
+    energyKj: 2718
     protein_g: 25.8
     fat_g: 24.1
     satFat_g: 3.2
-    carbs_g: 85.9
+    carbs_g: 85.6
     fiber_g: 7.4
     sugar_g: 14.3
     sodium_mg: 393
-    availableCarb_g: 78.2
+    availableCarb_g: 77.8
   glycemic:
-    gi: 70
-    gl: 55
-    giBand: high
+    gi: 69
+    gl: 53
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 86

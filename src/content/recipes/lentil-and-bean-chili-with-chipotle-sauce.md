@@ -131,7 +131,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: white miso
-    grams: 12
+    grams: 11.5
     milliliters: 9.85784
     fdcId: 81017044
     matchConfidence: high
@@ -180,15 +180,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 404
-    energyKj: 1690
+    energyKj: 1689
     protein_g: 30.7
     fat_g: 3.4
     satFat_g: 0.6
-    carbs_g: 71.3
+    carbs_g: 71.2
     fiber_g: 17
     sugar_g: 8.8
-    sodium_mg: 1032
-    availableCarb_g: 54.3
+    sodium_mg: 1029
+    availableCarb_g: 54.2
   glycemic:
     gi: 28
     gl: 14
@@ -210,8 +210,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.6
-    nr: 69.7
+    nrf: 57.7
+    nr: 69.8
     lim: 12.1
     penalties:
       satFat: 0.8
@@ -222,7 +222,7 @@ nutrition:
       - name: "green lentils"
         pct: 40
       - name: "kidney beans"
-        pct: 32
+        pct: 33
       - name: "pea protein powder"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)

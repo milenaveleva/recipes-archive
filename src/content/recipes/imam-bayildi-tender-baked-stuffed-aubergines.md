@@ -132,16 +132,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1332
+    energyKcal: 322
+    energyKj: 1347
     protein_g: 5.5
     fat_g: 20.9
     satFat_g: 3
-    carbs_g: 33.3
+    carbs_g: 33
     fiber_g: 12.5
     sugar_g: 18.6
     sodium_mg: 595
-    availableCarb_g: 20.5
+    availableCarb_g: 20.2
   glycemic:
     gi: 37
     gl: 6
@@ -163,17 +163,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48.3
-    nr: 61.7
-    lim: 13.4
+    nrf: 47.8
+    nr: 61
+    lim: 13.3
     penalties:
       satFat: 4.7
-      freeSugar: 0.6
-      sodium: 8.1
+      freeSugar: 0.5
+      sodium: 8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 57
+        pct: 56
       - name: "aubergines"
         pct: 22
       - name: "onions"

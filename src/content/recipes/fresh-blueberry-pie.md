@@ -160,18 +160,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 127
-    energyKj: 533
+    energyKj: 530
     protein_g: 1.1
     fat_g: 5.1
     satFat_g: 1.2
-    carbs_g: 19.9
+    carbs_g: 19.4
     fiber_g: 1.2
     sugar_g: 11.3
     sodium_mg: 13
-    availableCarb_g: 18.7
+    availableCarb_g: 18.2
   glycemic:
-    gi: 68
-    gl: 13
+    gi: 69
+    gl: 12
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -190,18 +190,18 @@ nutrition:
     score: 3
     band: low
     nrf: 3.3
-    nr: 20.1
+    nr: 20.2
     lim: 16.8
     penalties:
       satFat: 4.6
-      freeSugar: 11.7
+      freeSugar: 11.8
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "sugar"
-        pct: 23
+        pct: 24
       - name: "brown rice flour"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
@@ -209,8 +209,8 @@ nutrition:
   micronutrients:
     manganese: 18
   processing:
-    minimallyProcessedPct: 91
-    ultraProcessedPct: 9
+    minimallyProcessedPct: 90.9
+    ultraProcessedPct: 9.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

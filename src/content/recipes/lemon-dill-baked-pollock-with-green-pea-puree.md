@@ -113,11 +113,11 @@ nutrition:
     protein_g: 24.2
     fat_g: 18.3
     satFat_g: 2.8
-    carbs_g: 17.2
+    carbs_g: 16.5
     fiber_g: 6.1
     sugar_g: 6.5
     sodium_mg: 515
-    availableCarb_g: 11.2
+    availableCarb_g: 10.4
   glycemic:
     gi: 33
     gl: 3
@@ -139,7 +139,7 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.3
+    nrf: 55.4
     nr: 67
     lim: 11.6
     penalties:
@@ -153,7 +153,7 @@ nutrition:
       - name: "pollock fillets"
         pct: 24
       - name: "green peas"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -176,8 +176,8 @@ nutrition:
     potassium: 13
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 88
-    ultraProcessedPct: 12
+    minimallyProcessedPct: 87.9
+    ultraProcessedPct: 12.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

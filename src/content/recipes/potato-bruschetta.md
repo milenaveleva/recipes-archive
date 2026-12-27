@@ -78,16 +78,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 172
-    energyKj: 718
+    energyKcal: 173
+    energyKj: 723
     protein_g: 4.7
     fat_g: 0.2
     satFat_g: 0.1
-    carbs_g: 39.3
+    carbs_g: 39.1
     fiber_g: 3.4
     sugar_g: 6.1
     sodium_mg: 12
-    availableCarb_g: 35.9
+    availableCarb_g: 35.6
   glycemic:
     gi: 76
     gl: 27
@@ -109,8 +109,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.1
-    nr: 68.4
+    nrf: 65.6
+    nr: 67.9
     lim: 2.3
     penalties:
       satFat: 0.2
@@ -119,7 +119,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "russet potatoes"
-        pct: 81
+        pct: 80
       - name: "cherry tomatoes"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)

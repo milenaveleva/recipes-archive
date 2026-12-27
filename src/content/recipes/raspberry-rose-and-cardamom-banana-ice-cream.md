@@ -65,22 +65,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 154
-    energyKj: 644
+    energyKj: 646
     protein_g: 1.9
     fat_g: 0.7
     satFat_g: 0.2
-    carbs_g: 38
+    carbs_g: 37.1
     fiber_g: 5.6
     sugar_g: 20.9
     sodium_mg: 2
-    availableCarb_g: 32.4
+    availableCarb_g: 31.5
   glycemic:
     gi: 52
-    gl: 17
+    gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: A
     points: -2
@@ -94,8 +94,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.9
-    nr: 49.2
+    nrf: 38.8
+    nr: 49.1
     lim: 10.3
     penalties:
       satFat: 0.5
@@ -104,9 +104,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 82
+        pct: 81
       - name: "frozen raspberries"
-        pct: 9
+        pct: 10
       - name: "maple syrup"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)

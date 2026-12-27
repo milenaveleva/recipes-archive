@@ -133,7 +133,7 @@ ingredients:
     quantity: 1.5
     unit: tsp
     item: rice vinegar
-    grams: 7
+    grams: 7.4
     milliliters: 7.39338
     fdcId: 81017016
     matchConfidence: high
@@ -151,18 +151,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 105
-    energyKj: 438
+    energyKj: 439
     protein_g: 3.8
     fat_g: 3.1
     satFat_g: 0.5
-    carbs_g: 18.1
+    carbs_g: 17.9
     fiber_g: 5
     sugar_g: 9.2
     sodium_mg: 272
-    availableCarb_g: 12.4
+    availableCarb_g: 12.3
   glycemic:
-    gi: 44
-    gl: 5
+    gi: 39
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -181,13 +181,13 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 162.3
-    nr: 179.8
+    nrf: 162.1
+    nr: 179.5
     lim: 17.5
     penalties:
       satFat: 2.5
       freeSugar: 3.7
-      sodium: 11.3
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "green cabbage"

@@ -1,0 +1,7 @@
+{
+ "_doc": "Hand-reviewed GI rows from peer-reviewed studies outside the Atkinson 2021 and 2008 tables, cited by an identity as \"lit#<no>\" exactly as a table row is. A study is admitted only when its full text shows the ISO 26642 method: at least 10 healthy subjects, glucose (or white bread converted to the glucose scale) as the reference food, and a portion holding 50 g (or 25 g) available carbohydrate. Each row names its study, the food as tested and how it was prepared.",
+ "rows": [
+  { "t": "lit", "no": 1, "cat": "PASTA AND NOODLES", "sub": "Pulse pasta", "food": "Chickpea fusilli, 100 % chickpea flour, boiled 15 min and served fresh (Bartolini, Poland)", "gi": 39, "study": "Bojarczuk 2024, Metabolites 14:585, doi 10.3390/metabo14110585", "method": "ISO 26642: n = 12 healthy adults, 50 g glucose reference tested twice, 93.5 g dry pasta holding 50 g available carbohydrate, capillary glucose over 120 min" },
+  { "t": "lit", "no": 2, "cat": "PASTA AND NOODLES", "sub": "Pulse pasta", "food": "Chickpea fusilli, 100 % chickpea flour, boiled, cooled 24 h at 4 °C and reheated (Bartolini, Poland)", "gi": 33, "study": "Bojarczuk 2024, Metabolites 14:585, doi 10.3390/metabo14110585", "method": "ISO 26642: n = 12 healthy adults, 50 g glucose reference tested twice, 93.5 g dry pasta holding 50 g available carbohydrate, capillary glucose over 120 min" }
+ ]
+}

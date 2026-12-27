@@ -55,7 +55,7 @@ ingredients:
     quantity: 0.5
     unit: tbsp
     item: white miso
-    grams: 9
+    grams: 8.6
     milliliters: 7.3934
     fdcId: 81017044
     matchConfidence: high
@@ -100,15 +100,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 121
-    energyKj: 507
+    energyKj: 506
     protein_g: 3.9
     fat_g: 8.4
     satFat_g: 1.2
-    carbs_g: 8.9
-    fiber_g: 2.5
+    carbs_g: 8.5
+    fiber_g: 2.4
     sugar_g: 2.7
-    sodium_mg: 85
-    availableCarb_g: 6.2
+    sodium_mg: 83
+    availableCarb_g: 5.9
   glycemic:
     gi: 37
     gl: 2
@@ -130,13 +130,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.8
-    nr: 71
+    nrf: 62.9
+    nr: 71.1
     lim: 8.2
     penalties:
       satFat: 4.9
       freeSugar: 0.3
-      sodium: 3.1
+      sodium: 3
     coverage: 1
     energySources:
       - name: "tahini"
@@ -154,7 +154,7 @@ nutrition:
     riboflavin: 11
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 83
+    minimallyProcessedPct: 83.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

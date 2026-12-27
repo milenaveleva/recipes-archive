@@ -109,23 +109,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1663
+    energyKcal: 399
+    energyKj: 1668
     protein_g: 22.4
     fat_g: 30
     satFat_g: 4.5
-    carbs_g: 10.8
+    carbs_g: 10.1
     fiber_g: 2.3
     sugar_g: 5.5
     sodium_mg: 395
-    availableCarb_g: 8.4
+    availableCarb_g: 7.8
   glycemic:
     gi: 32
-    gl: 3
+    gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 44
+    measuredGiPct: 45
   nutriScore:
     grade: A
     points: -1
@@ -140,9 +140,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.1
-    nr: 46.3
-    lim: 10.2
+    nrf: 36
+    nr: 46.2
+    lim: 10.1
     penalties:
       satFat: 5.7
       freeSugar: 0.2
@@ -152,7 +152,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 51
       - name: "canned tuna in oil (2 cans)"
-        pct: 34
+        pct: 33
       - name: "ripe tomatoes or cherry tomatoes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -177,7 +177,7 @@ nutrition:
     potassium: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 63
+    minimallyProcessedPct: 63.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

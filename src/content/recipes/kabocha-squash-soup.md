@@ -103,16 +103,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 299
-    energyKj: 1252
+    energyKcal: 302
+    energyKj: 1265
     protein_g: 7.5
     fat_g: 1.9
     satFat_g: 0.9
-    carbs_g: 69.5
+    carbs_g: 69.3
     fiber_g: 12.8
     sugar_g: 24.8
     sodium_mg: 1535
-    availableCarb_g: 56.7
+    availableCarb_g: 56.5
   glycemic:
     gi: 57
     gl: 30
@@ -134,19 +134,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 104.1
-    nr: 128.5
-    lim: 24.3
+    nrf: 103.1
+    nr: 127.2
+    lim: 24.1
     penalties:
-      satFat: 1.5
+      satFat: 1.4
       freeSugar: 0.6
-      sodium: 22.3
+      sodium: 22.1
     coverage: 0.95
     energySources:
       - name: "kabocha squash"
         pct: 80
       - name: "diced onion"
-        pct: 11
+        pct: 10
       - name: "vegetable broth"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)

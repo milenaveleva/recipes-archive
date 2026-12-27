@@ -138,15 +138,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 208
-    energyKj: 871
+    energyKj: 870
     protein_g: 6.9
     fat_g: 10.4
     satFat_g: 2.1
-    carbs_g: 25.5
+    carbs_g: 25.3
     fiber_g: 7.5
     sugar_g: 11.9
     sodium_mg: 632
-    availableCarb_g: 18
+    availableCarb_g: 17.8
   glycemic:
     gi: 30
     gl: 4
@@ -178,7 +178,7 @@ nutrition:
     coverage: 0.98
     energySources:
       - name: "peanut butter"
-        pct: 48
+        pct: 49
       - name: "onion"
         pct: 15
       - name: "almond milk"

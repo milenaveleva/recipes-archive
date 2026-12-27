@@ -97,23 +97,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 110
-    energyKj: 459
+    energyKcal: 113
+    energyKj: 472
     protein_g: 6
     fat_g: 1
     satFat_g: 0.2
-    carbs_g: 23.6
+    carbs_g: 23.2
     fiber_g: 7
     sugar_g: 13.9
     sodium_mg: 47
-    availableCarb_g: 14.4
+    availableCarb_g: 14
   glycemic:
     gi: 30
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 69
   nutriScore:
     grade: A
     points: -5
@@ -128,21 +128,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 197.7
-    nr: 208.5
-    lim: 10.8
+    nrf: 195.1
+    nr: 205.6
+    lim: 10.5
     penalties:
-      satFat: 0.8
-      freeSugar: 8.2
+      satFat: 0.7
+      freeSugar: 8
       sodium: 1.8
     coverage: 1
     energySources:
       - name: "tomatoes"
-        pct: 38
+        pct: 39
       - name: "cauliflower florets"
         pct: 34
       - name: "raw honey"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

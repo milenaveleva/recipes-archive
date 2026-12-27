@@ -102,15 +102,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 753
-    energyKj: 3150
+    energyKj: 3153
     protein_g: 42.2
     fat_g: 34.6
     satFat_g: 9.3
-    carbs_g: 70.6
+    carbs_g: 69.6
     fiber_g: 5
     sugar_g: 4.6
     sodium_mg: 2333
-    availableCarb_g: 65.7
+    availableCarb_g: 64.6
   glycemic:
     gi: 67
     gl: 42
@@ -132,9 +132,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.7
+    nrf: 18.6
     nr: 38.7
-    lim: 20.1
+    lim: 20
     penalties:
       satFat: 6.1
       freeSugar: 0.4
@@ -142,7 +142,7 @@ nutrition:
     coverage: 0.97
     energySources:
       - name: "salmon fillet"
-        pct: 40
+        pct: 39
       - name: "brown arborio rice"
         pct: 37
       - name: "Grana Padano"
@@ -172,7 +172,7 @@ nutrition:
     vitA: 16
     iron: 15
   processing:
-    minimallyProcessedPct: 89.5
+    minimallyProcessedPct: 89.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

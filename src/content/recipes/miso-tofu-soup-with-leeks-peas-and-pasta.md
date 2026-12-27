@@ -65,7 +65,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: white miso
-    grams: 34
+    grams: 34.4
     milliliters: 29.5736
     fdcId: 81017044
     matchConfidence: high
@@ -76,7 +76,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: Dijon mustard
-    grams: 10
+    grams: 10.4
     milliliters: 9.85784
     fdcId: 82011013
     matchConfidence: high
@@ -230,7 +230,7 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: mustard powder
-    grams: 1
+    grams: 1.1
     milliliters: 2.46446
     fdcId: 84005972
     matchConfidence: medium
@@ -238,16 +238,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1925
-    protein_g: 33
+    energyKcal: 461
+    energyKj: 1928
+    protein_g: 33.1
     fat_g: 12.7
     satFat_g: 1.9
-    carbs_g: 60.7
+    carbs_g: 60.6
     fiber_g: 14.4
     sugar_g: 9.9
-    sodium_mg: 686
-    availableCarb_g: 46.3
+    sodium_mg: 690
+    availableCarb_g: 46.2
   glycemic:
     gi: 49
     gl: 20
@@ -306,7 +306,7 @@ nutrition:
     pantothenicAcid: 16
     vitA: 13
   processing:
-    minimallyProcessedPct: 56.4
+    minimallyProcessedPct: 56.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

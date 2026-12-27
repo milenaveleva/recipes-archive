@@ -31,7 +31,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: rice vinegar
-    grams: 30
+    grams: 29.8
     milliliters: 29.5736
     fdcId: 81017016
     matchConfidence: high
@@ -170,8 +170,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 332
-    energyKj: 1389
+    energyKcal: 333
+    energyKj: 1393
     protein_g: 3.7
     fat_g: 17.6
     satFat_g: 1.6
@@ -181,8 +181,8 @@ nutrition:
     sodium_mg: 367
     availableCarb_g: 38.4
   glycemic:
-    gi: 80
-    gl: 31
+    gi: 78
+    gl: 30
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -202,7 +202,7 @@ nutrition:
     score: 4
     band: low
     nrf: 10.8
-    nr: 19.6
+    nr: 19.5
     lim: 8.8
     penalties:
       satFat: 2.5
@@ -213,7 +213,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 40
       - name: "vegetable oil"
-        pct: 39
+        pct: 38
       - name: "cornstarch"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)

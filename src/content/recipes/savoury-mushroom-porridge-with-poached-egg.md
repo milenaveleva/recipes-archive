@@ -143,15 +143,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 411
-    energyKj: 1721
+    energyKj: 1720
     protein_g: 20
     fat_g: 18.7
     satFat_g: 4.9
-    carbs_g: 44.3
+    carbs_g: 44
     fiber_g: 6.9
     sugar_g: 6.2
     sodium_mg: 225
-    availableCarb_g: 37.4
+    availableCarb_g: 37.1
   glycemic:
     gi: 48
     gl: 16
@@ -173,8 +173,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.1
-    nr: 52.4
+    nrf: 44.2
+    nr: 52.5
     lim: 8.3
     penalties:
       satFat: 5.9
@@ -183,7 +183,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quick rolled oats"
-        pct: 41
+        pct: 42
       - name: "eggs"
         pct: 17
       - name: "extra virgin olive oil"

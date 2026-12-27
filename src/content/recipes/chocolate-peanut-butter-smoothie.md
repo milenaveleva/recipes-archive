@@ -73,19 +73,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 388
-    energyKj: 1622
+    energyKcal: 389
+    energyKj: 1627
     protein_g: 12.2
     fat_g: 21.7
     satFat_g: 5.6
-    carbs_g: 37.5
+    carbs_g: 37.1
     fiber_g: 5.8
     sugar_g: 19.6
     sodium_mg: 138
-    availableCarb_g: 31.7
+    availableCarb_g: 31.3
   glycemic:
     gi: 38
-    gl: 12
+    gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -103,9 +103,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.5
-    nr: 37.9
-    lim: 10.4
+    nrf: 27.4
+    nr: 37.7
+    lim: 10.3
     penalties:
       satFat: 7.2
       freeSugar: 1.6
@@ -113,7 +113,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 53
+        pct: 52
       - name: "banana"
         pct: 24
       - name: "lactose-free plain yoghurt"

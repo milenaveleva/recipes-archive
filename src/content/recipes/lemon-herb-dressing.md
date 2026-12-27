@@ -20,7 +20,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: white miso
-    grams: 17
+    grams: 17.2
     milliliters: 14.7868
     fdcId: 81017044
     matchConfidence: high
@@ -47,7 +47,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: Dijon mustard
-    grams: 5
+    grams: 5.2
     milliliters: 4.92892
     fdcId: 82011013
     matchConfidence: high
@@ -92,17 +92,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 29
-    energyKj: 121
+    energyKj: 122
     protein_g: 1
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 5.6
+    carbs_g: 5.2
     fiber_g: 0.7
-    sugar_g: 2.6
-    sodium_mg: 177
-    availableCarb_g: 4.9
+    sugar_g: 2.7
+    sodium_mg: 181
+    availableCarb_g: 4.5
   glycemic:
-    gi: 76
+    gi: 77
     gl: 3
     giBand: high
     glBand: low
@@ -122,13 +122,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57
-    nr: 100
+    nrf: 56.3
+    nr: 99.3
     lim: 43
     penalties:
       satFat: 1
-      freeSugar: 15.2
-      sodium: 26.7
+      freeSugar: 15.1
+      sodium: 26.9
     coverage: 1
     energySources:
       - name: "white miso"
@@ -143,9 +143,9 @@ nutrition:
     vitK: 76
     vitC: 12
   processing:
-    minimallyProcessedPct: 50.6
+    minimallyProcessedPct: 50
     ultraProcessedPct: 0
-    band: minimally-processed
+    band: moderately-processed
     containsUltraProcessed: false
     method: NOVA (energy-weighted)
   fodmap:

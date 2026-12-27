@@ -100,15 +100,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 315
-    energyKj: 1318
+    energyKj: 1316
     protein_g: 5.5
     fat_g: 15.5
     satFat_g: 2.3
-    carbs_g: 42
+    carbs_g: 41.2
     fiber_g: 6.6
     sugar_g: 9.7
     sodium_mg: 12
-    availableCarb_g: 34.7
+    availableCarb_g: 33.8
   glycemic:
     gi: 67
     gl: 23
@@ -130,9 +130,9 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 114.4
-    nr: 118.2
-    lim: 3.7
+    nrf: 114.6
+    nr: 118.4
+    lim: 3.8
     penalties:
       satFat: 3.6
       freeSugar: 0
@@ -142,7 +142,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 43
       - name: "potatoes"
-        pct: 36
+        pct: 35
       - name: "red bell peppers"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)

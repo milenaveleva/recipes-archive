@@ -106,8 +106,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 447
-    energyKj: 1871
+    energyKcal: 448
+    energyKj: 1875
     protein_g: 7.2
     fat_g: 3.6
     satFat_g: 0.6
@@ -138,10 +138,10 @@ nutrition:
     band: low
     nrf: 7.5
     nr: 21.8
-    lim: 14.4
+    lim: 14.3
     penalties:
       satFat: 0.7
-      freeSugar: 13.6
+      freeSugar: 13.5
       sodium: 0.1
     coverage: 1
     energySources:

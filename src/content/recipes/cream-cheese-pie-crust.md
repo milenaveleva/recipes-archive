@@ -85,11 +85,11 @@ nutrition:
     protein_g: 2.5
     fat_g: 14.5
     satFat_g: 3.6
-    carbs_g: 20
+    carbs_g: 19.9
     fiber_g: 1
     sugar_g: 0.4
     sodium_mg: 40
-    availableCarb_g: 19
+    availableCarb_g: 18.9
   glycemic:
     gi: 78
     gl: 15
@@ -120,7 +120,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 43
+        pct: 44
       - name: "brown rice flour"
         pct: 41
       - name: "cream cheese"

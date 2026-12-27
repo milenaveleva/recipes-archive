@@ -69,7 +69,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based cooking cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: high
@@ -116,16 +116,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2236
+    energyKcal: 535
+    energyKj: 2240
     protein_g: 20.7
-    fat_g: 23.5
+    fat_g: 23.6
     satFat_g: 4.9
-    carbs_g: 65.2
+    carbs_g: 65
     fiber_g: 10.2
     sugar_g: 4.1
     sodium_mg: 354
-    availableCarb_g: 54.8
+    availableCarb_g: 54.7
   glycemic:
     gi: 48
     gl: 26
@@ -157,7 +157,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pappardelle"
-        pct: 52
+        pct: 51
       - name: "extra virgin olive oil"
         pct: 20
       - name: "plant-based cooking cream"
@@ -184,8 +184,8 @@ nutrition:
     potassium: 14
     vitC: 13
   processing:
-    minimallyProcessedPct: 79.4
-    ultraProcessedPct: 10.8
+    minimallyProcessedPct: 79.3
+    ultraProcessedPct: 10.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -195,21 +195,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.064
+    load: 4.074
     estimatedShare: 0.171
     ratios:
-      oligos: 4.064
+      oligos: 4.074
       fructose: 0.388
       polyols: 1
       lactose: 0.113
     perServing:
       fructan_g: 0.7
-      gos_g: 0.24
+      gos_g: 0.242
       excessFructose_g: 0.058
       lactose_g: 0.113
       sorbitol_g: 0.041
       mannitol_g: 0.2
-      total_g: 1.351
+      total_g: 1.354
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

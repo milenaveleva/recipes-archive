@@ -61,7 +61,7 @@ ingredients:
     quantity: 2
     unit: cups
     item: oat flour
-    grams: 180
+    grams: 208
     milliliters: 473.176
     fdcId: 89030190
     matchConfidence: high
@@ -139,19 +139,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 772
-    energyKj: 3228
-    protein_g: 8.3
-    fat_g: 25.1
+    energyKcal: 791
+    energyKj: 3308
+    protein_g: 8.9
+    fat_g: 25.4
     satFat_g: 5.3
-    carbs_g: 132.7
-    fiber_g: 9.3
+    carbs_g: 136.1
+    fiber_g: 9.7
     sugar_g: 78.2
     sodium_mg: 6
-    availableCarb_g: 120.4
+    availableCarb_g: 123.4
   glycemic:
     gi: 62
-    gl: 75
+    gl: 76
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -169,40 +169,40 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 3.2
-    nr: 20.4
-    lim: 17.1
+    nrf: 4
+    nr: 20.7
+    lim: 16.7
     penalties:
       satFat: 3.4
-      freeSugar: 13.6
+      freeSugar: 13.3
       sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 20
+      - name: "oat flour"
+        pct: 17
       - name: "raw honey"
         pct: 16
-      - name: "oat flour"
-        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 92
-    copper: 43
+    manganese: 98
+    copper: 45
     vitE: 31
-    magnesium: 26
-    selenium: 24
-    thiamin: 23
-    niacin: 22
-    phosphorus: 20
-    iron: 19
+    magnesium: 28
+    selenium: 27
+    thiamin: 24
+    niacin: 23
+    phosphorus: 21
+    iron: 20
+    zinc: 18
     vitB6: 17
-    zinc: 16
     pantothenicAcid: 14
     potassium: 14
     vitC: 12
     vitK: 12
-    riboflavin: 11
+    riboflavin: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -216,18 +216,18 @@ nutrition:
     load: 40.867
     estimatedShare: 0.411
     ratios:
-      oligos: 3.665
+      oligos: 3.766
       fructose: 26.83
       polyols: 14.037
       lactose: 0
     perServing:
-      fructan_g: 0.704
-      gos_g: 0.135
+      fructan_g: 0.72
+      gos_g: 0.149
       excessFructose_g: 4.024
       lactose_g: 0
       sorbitol_g: 2.807
       mannitol_g: 0
-      total_g: 7.671
+      total_g: 7.702
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

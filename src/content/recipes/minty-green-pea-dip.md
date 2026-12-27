@@ -105,16 +105,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 112
-    energyKj: 469
+    energyKcal: 113
+    energyKj: 472
     protein_g: 6.5
     fat_g: 3.5
     satFat_g: 1
-    carbs_g: 16.6
+    carbs_g: 16.4
     fiber_g: 5.7
     sugar_g: 6.9
     sodium_mg: 22
-    availableCarb_g: 10.9
+    availableCarb_g: 10.7
   glycemic:
     gi: 34
     gl: 3
@@ -136,8 +136,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 102.2
-    nr: 107.7
+    nrf: 101.5
+    nr: 107
     lim: 5.5
     penalties:
       satFat: 4.5
@@ -146,7 +146,7 @@ nutrition:
     coverage: 0.99
     energySources:
       - name: "frozen green peas"
-        pct: 58
+        pct: 57
       - name: "plain yogurt"
         pct: 19
       - name: "extra virgin olive oil"

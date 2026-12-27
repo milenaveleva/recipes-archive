@@ -97,7 +97,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: Dijon mustard
-    grams: 30
+    grams: 31.1
     milliliters: 29.5736
     fdcId: 82011013
     matchConfidence: high
@@ -122,16 +122,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 635
-    energyKj: 2659
+    energyKcal: 636
+    energyKj: 2662
     protein_g: 19.6
     fat_g: 29.4
     satFat_g: 3.5
-    carbs_g: 79.1
+    carbs_g: 78.5
     fiber_g: 11.9
     sugar_g: 14.7
-    sodium_mg: 195
-    availableCarb_g: 67.2
+    sodium_mg: 202
+    availableCarb_g: 66.6
   glycemic:
     gi: 48
     gl: 32
@@ -159,7 +159,7 @@ nutrition:
     penalties:
       satFat: 2.8
       freeSugar: 0.8
-      sodium: 1.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -192,7 +192,7 @@ nutrition:
     vitA: 14
     calcium: 13
   processing:
-    minimallyProcessedPct: 98.2
+    minimallyProcessedPct: 98
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -101,7 +101,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: Dijon mustard
-    grams: 5
+    grams: 5.2
     milliliters: 4.92892
     fdcId: 82011013
     matchConfidence: high
@@ -156,19 +156,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 530
-    energyKj: 2216
-    protein_g: 21.6
+    energyKcal: 533
+    energyKj: 2229
+    protein_g: 21.7
     fat_g: 15.9
     satFat_g: 2.5
-    carbs_g: 80.8
+    carbs_g: 79.5
     fiber_g: 11.5
     sugar_g: 7.5
-    sodium_mg: 428
-    availableCarb_g: 69.3
+    sodium_mg: 430
+    availableCarb_g: 68
   glycemic:
-    gi: 50
-    gl: 33
+    gi: 49
+    gl: 32
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -186,8 +186,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
-    nr: 46.5
+    nrf: 40.4
+    nr: 46.2
     lim: 5.9
     penalties:
       satFat: 2.4
@@ -196,7 +196,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "red lentils"
-        pct: 33
+        pct: 32
       - name: "floury potatoes"
         pct: 32
       - name: "rapeseed or sunflower oil"
@@ -223,8 +223,8 @@ nutrition:
     vitB12: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 93.2
-    ultraProcessedPct: 1.1
+    minimallyProcessedPct: 92.6
+    ultraProcessedPct: 1.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -90,7 +90,7 @@ ingredients:
     quantity: 68
     unit: ml
     item: rice vinegar
-    grams: 68
+    grams: 68.4
     milliliters: 68
     fdcId: 81017016
     matchConfidence: high
@@ -120,7 +120,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: white miso
-    grams: 26
+    grams: 25.8
     milliliters: 22.1802
     fdcId: 81017044
     matchConfidence: high
@@ -156,23 +156,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 418
-    energyKj: 1750
+    energyKcal: 419
+    energyKj: 1754
     protein_g: 22.1
     fat_g: 17.7
     satFat_g: 2.7
-    carbs_g: 47.5
+    carbs_g: 46.7
     fiber_g: 9.4
     sugar_g: 18.1
-    sodium_mg: 467
-    availableCarb_g: 37.4
+    sodium_mg: 466
+    availableCarb_g: 36.6
   glycemic:
-    gi: 67
-    gl: 25
+    gi: 65
+    gl: 24
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 66
   nutriScore:
     grade: A
     points: 0
@@ -187,13 +187,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 98.6
-    nr: 109.6
-    lim: 11
+    nrf: 98.4
+    nr: 109.3
+    lim: 10.9
     penalties:
       satFat: 3.2
-      freeSugar: 2.9
-      sodium: 4.9
+      freeSugar: 2.8
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "tofu"
@@ -207,7 +207,7 @@ nutrition:
   micronutrients:
     vitC: 161
     vitK: 89
-    copper: 81
+    copper: 80
     manganese: 78
     vitA: 71
     calcium: 52
@@ -225,7 +225,7 @@ nutrition:
     iron: 24
     vitE: 18
   processing:
-    minimallyProcessedPct: 65.7
+    minimallyProcessedPct: 65.8
     ultraProcessedPct: 1.7
     band: minimally-processed
     containsUltraProcessed: true

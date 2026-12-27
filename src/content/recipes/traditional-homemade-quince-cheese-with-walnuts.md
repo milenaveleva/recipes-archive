@@ -64,16 +64,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 523
-    energyKj: 2189
+    energyKcal: 528
+    energyKj: 2211
     protein_g: 3.5
     fat_g: 12.8
     satFat_g: 1.2
-    carbs_g: 103
+    carbs_g: 102.8
     fiber_g: 9.3
     sugar_g: 91.7
     sodium_mg: 6
-    availableCarb_g: 93.7
+    availableCarb_g: 93.6
   glycemic:
     gi: 58
     gl: 54
@@ -94,12 +94,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10.5
-    nr: 21.5
-    lim: 32
+    nrf: -10.4
+    nr: 21.3
+    lim: 31.7
     penalties:
       satFat: 1.1
-      freeSugar: 30.8
+      freeSugar: 30.5
       sodium: 0
     coverage: 1
     energySources:
@@ -108,7 +108,7 @@ nutrition:
       - name: "walnuts"
         pct: 25
       - name: "quinces"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

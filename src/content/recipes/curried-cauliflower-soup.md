@@ -166,8 +166,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1257
+    energyKcal: 303
+    energyKj: 1269
     protein_g: 10.4
     fat_g: 20.7
     satFat_g: 8.2
@@ -197,17 +197,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.7
-    nr: 79.9
-    lim: 14.2
+    nrf: 65.1
+    nr: 79.1
+    lim: 14.1
     penalties:
-      satFat: 13.7
+      satFat: 13.6
       freeSugar: 0
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "sesame oil"
-        pct: 31
+        pct: 30
       - name: "reduced-fat coconut milk"
         pct: 23
       - name: "cauliflower"
@@ -232,8 +232,8 @@ nutrition:
     zinc: 18
     riboflavin: 16
   processing:
-    minimallyProcessedPct: 77.2
-    ultraProcessedPct: 22.8
+    minimallyProcessedPct: 77.4
+    ultraProcessedPct: 22.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

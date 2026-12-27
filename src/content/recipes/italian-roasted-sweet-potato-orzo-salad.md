@@ -130,16 +130,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 700
-    energyKj: 2929
+    energyKcal: 701
+    energyKj: 2932
     protein_g: 21.7
     fat_g: 29.6
     satFat_g: 8
-    carbs_g: 92.4
+    carbs_g: 92.3
     fiber_g: 11.4
     sugar_g: 14.1
     sodium_mg: 760
-    availableCarb_g: 81
+    availableCarb_g: 80.9
   glycemic:
     gi: 61
     gl: 48
@@ -161,8 +161,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.1
-    nr: 44.4
+    nrf: 33
+    nr: 44.3
     lim: 11.3
     penalties:
       satFat: 5.7
@@ -174,7 +174,7 @@ nutrition:
         pct: 39
       - name: "sweet potatoes"
         pct: 15
-      - name: "feta"
+      - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder

@@ -66,7 +66,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 102
-    energyKj: 426
+    energyKj: 429
     protein_g: 2.6
     fat_g: 1.5
     satFat_g: 0.3
@@ -96,8 +96,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 201.1
-    nr: 202.7
+    nrf: 199.7
+    nr: 201.3
     lim: 1.7
     penalties:
       satFat: 1.3
@@ -108,7 +108,9 @@ nutrition:
       - name: "butternut squash"
         pct: 78
       - name: "pumpkin seeds"
-        pct: 16
+        pct: 15
+      - name: "balsamic vinegar"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

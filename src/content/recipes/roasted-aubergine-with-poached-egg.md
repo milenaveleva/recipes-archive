@@ -86,16 +86,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 282
-    energyKj: 1178
+    energyKcal: 284
+    energyKj: 1189
     protein_g: 9.3
     fat_g: 21.5
     satFat_g: 3.8
-    carbs_g: 16.1
+    carbs_g: 16
     fiber_g: 6.9
     sugar_g: 10
     sodium_mg: 83
-    availableCarb_g: 9.1
+    availableCarb_g: 9
   glycemic:
     gi: 33
     gl: 3
@@ -116,11 +116,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53
-    nr: 61
-    lim: 8
+    nrf: 52.5
+    nr: 60.4
+    lim: 7.9
     penalties:
-      satFat: 6.7
+      satFat: 6.6
       freeSugar: 0
       sodium: 1.3
     coverage: 1
@@ -128,9 +128,9 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 37
       - name: "eggs"
-        pct: 25
-      - name: "sunflower oil"
-        pct: 15
+        pct: 24
+      - name: "aubergines"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

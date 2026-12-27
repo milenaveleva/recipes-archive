@@ -56,8 +56,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 30
-    energyKj: 128
+    energyKcal: 31
+    energyKj: 130
     protein_g: 0.6
     fat_g: 0.9
     satFat_g: 0.1
@@ -86,21 +86,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.2
-    nr: 81.5
-    lim: 21.3
+    nrf: 59.3
+    nr: 80.3
+    lim: 21
     penalties:
-      satFat: 1.4
-      freeSugar: 19.8
+      satFat: 1.3
+      freeSugar: 19.5
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "pure maple syrup"
-        pct: 44
+        pct: 43
       - name: "chia seeds"
         pct: 40
       - name: "strawberries"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

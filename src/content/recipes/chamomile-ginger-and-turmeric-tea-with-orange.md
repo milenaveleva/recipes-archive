@@ -62,19 +62,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 84
-    energyKj: 351
+    energyKcal: 83
+    energyKj: 346
     protein_g: 0.9
     fat_g: 0.3
     satFat_g: 0
-    carbs_g: 19.7
+    carbs_g: 18.4
     fiber_g: 0.3
     sugar_g: 16.4
     sodium_mg: 5
-    availableCarb_g: 19.4
+    availableCarb_g: 18.1
   glycemic:
     gi: 50
-    gl: 10
+    gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -92,17 +92,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.6
-    nr: 107.1
-    lim: 39.6
+    nrf: 68.6
+    nr: 108.8
+    lim: 40.2
     penalties:
       satFat: 0.2
-      freeSugar: 39.1
+      freeSugar: 39.7
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "fresh orange juice"
-        pct: 69
+        pct: 68
       - name: "raw honey"
         pct: 28
     version: NRF9.3 (vitamin E, free sugars)

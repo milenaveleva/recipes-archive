@@ -111,11 +111,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 24
-    energyKj: 101
+    energyKj: 100
     protein_g: 0.9
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 5.5
+    carbs_g: 5.4
     fiber_g: 1.4
     sugar_g: 2.5
     sodium_mg: 209
@@ -141,13 +141,13 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 164.2
-    nr: 203
-    lim: 38.8
+    nrf: 164.4
+    nr: 203.3
+    lim: 38.9
     penalties:
       satFat: 0.4
       freeSugar: 0.6
-      sodium: 37.8
+      sodium: 37.9
     coverage: 1
     energySources:
       - name: "red cabbage"

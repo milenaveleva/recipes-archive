@@ -121,8 +121,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 849
-    energyKj: 3551
+    energyKcal: 854
+    energyKj: 3573
     protein_g: 25.4
     fat_g: 48.7
     satFat_g: 9
@@ -152,9 +152,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.4
-    nr: 40.4
-    lim: 7
+    nrf: 33.2
+    nr: 40.1
+    lim: 6.9
     penalties:
       satFat: 5.3
       freeSugar: 0
@@ -166,7 +166,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 28
       - name: "walnuts"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -192,7 +192,7 @@ nutrition:
     vitB12: 13
     choline: 10
   processing:
-    minimallyProcessedPct: 88.8
+    minimallyProcessedPct: 88.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

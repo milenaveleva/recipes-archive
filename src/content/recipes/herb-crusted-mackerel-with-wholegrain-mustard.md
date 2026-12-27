@@ -112,19 +112,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 501
-    energyKj: 2097
+    energyKcal: 500
+    energyKj: 2094
     protein_g: 23.9
     fat_g: 29.6
     satFat_g: 5.3
-    carbs_g: 37.6
+    carbs_g: 36.5
     fiber_g: 5.6
     sugar_g: 3.7
     sodium_mg: 432
-    availableCarb_g: 31.9
+    availableCarb_g: 30.9
   glycemic:
     gi: 71
-    gl: 21
+    gl: 20
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -144,12 +144,12 @@ nutrition:
     score: 6
     band: moderate
     nrf: 44.8
-    nr: 54.1
+    nr: 54.2
     lim: 9.3
     penalties:
       satFat: 5.3
       freeSugar: 0.2
-      sodium: 3.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "mackerel fillets"

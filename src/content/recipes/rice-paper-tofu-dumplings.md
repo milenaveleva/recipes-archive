@@ -68,7 +68,7 @@ ingredients:
     quantity: 60
     unit: ml
     item: rice vinegar
-    grams: 60
+    grams: 60.4
     milliliters: 60
     fdcId: 81017016
     matchConfidence: high
@@ -154,20 +154,20 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 385
-    energyKj: 1613
+    energyKcal: 387
+    energyKj: 1620
     protein_g: 16.8
     fat_g: 10.4
     satFat_g: 1.5
-    carbs_g: 59.9
+    carbs_g: 59.8
     fiber_g: 7.5
     sugar_g: 17.2
     sodium_mg: 1377
-    availableCarb_g: 52.5
+    availableCarb_g: 52.3
   glycemic:
-    gi: 56
-    gl: 29
-    giBand: medium
+    gi: 52
+    gl: 27
+    giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 21
@@ -185,9 +185,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.8
-    nr: 81.9
-    lim: 21.1
+    nrf: 60.5
+    nr: 81.5
+    lim: 21
     penalties:
       satFat: 2
       freeSugar: 3.6
@@ -221,7 +221,7 @@ nutrition:
     vitE: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 38.5
+    minimallyProcessedPct: 38.8
     ultraProcessedPct: 0.7
     band: moderately-processed
     containsUltraProcessed: true

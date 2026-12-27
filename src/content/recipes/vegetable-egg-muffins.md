@@ -84,18 +84,18 @@ nutrition:
     protein_g: 6.6
     fat_g: 5.8
     satFat_g: 2.2
-    carbs_g: 3
+    carbs_g: 2.9
     fiber_g: 0.6
     sugar_g: 1.8
     sodium_mg: 88
-    availableCarb_g: 2.2
+    availableCarb_g: 2.1
   glycemic:
-    gi: 29
+    gi: 28
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 22
   nutriScore:
     grade: A
     points: 0
@@ -109,8 +109,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.3
-    nr: 100.7
+    nrf: 84.2
+    nr: 100.6
     lim: 16.4
     penalties:
       satFat: 12.1
@@ -135,8 +135,8 @@ nutrition:
     vitB12: 13
     pantothenicAcid: 12
   processing:
-    minimallyProcessedPct: 81.3
-    ultraProcessedPct: 18.7
+    minimallyProcessedPct: 81.4
+    ultraProcessedPct: 18.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

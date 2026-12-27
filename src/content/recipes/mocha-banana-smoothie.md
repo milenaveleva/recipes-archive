@@ -79,13 +79,13 @@ nutrition:
     protein_g: 3.9
     fat_g: 7.3
     satFat_g: 1.4
-    carbs_g: 10.4
+    carbs_g: 10.3
     fiber_g: 3.6
     sugar_g: 3.9
     sodium_mg: 52
-    availableCarb_g: 6.7
+    availableCarb_g: 6.6
   glycemic:
-    gi: 35
+    gi: 34
     gl: 2
     giBand: low
     glBand: low
@@ -98,7 +98,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
   balance:

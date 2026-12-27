@@ -131,18 +131,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 561
-    energyKj: 2347
+    energyKcal: 560
+    energyKj: 2345
     protein_g: 26.1
     fat_g: 17.4
     satFat_g: 3.6
-    carbs_g: 77.7
+    carbs_g: 77.2
     fiber_g: 5.4
     sugar_g: 7.5
     sodium_mg: 503
-    availableCarb_g: 72.3
+    availableCarb_g: 71.8
   glycemic:
-    gi: 65
+    gi: 66
     gl: 47
     giBand: medium
     glBand: high

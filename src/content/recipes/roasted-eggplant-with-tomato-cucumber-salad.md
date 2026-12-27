@@ -144,16 +144,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1363
+    energyKcal: 332
+    energyKj: 1387
     protein_g: 12.4
     fat_g: 12.7
     satFat_g: 1.8
-    carbs_g: 50.9
+    carbs_g: 49.4
     fiber_g: 20.6
     sugar_g: 25.7
     sodium_mg: 51
-    availableCarb_g: 29.8
+    availableCarb_g: 28.3
   glycemic:
     gi: 35
     gl: 10
@@ -175,8 +175,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 101.8
-    nr: 105.8
+    nrf: 100
+    nr: 103.9
     lim: 3.9
     penalties:
       satFat: 2.8
@@ -185,7 +185,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "tahini, to serve"
-        pct: 41
+        pct: 40
       - name: "eggplants"
         pct: 32
       - name: "tomatoes"

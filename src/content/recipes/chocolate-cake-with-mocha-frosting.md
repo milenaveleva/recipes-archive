@@ -187,7 +187,7 @@ nutrition:
     score: 1
     band: poor
     nrf: -5.9
-    nr: 18.5
+    nr: 18.4
     lim: 24.4
     penalties:
       satFat: 5.6
@@ -212,8 +212,8 @@ nutrition:
     niacin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 94
-    ultraProcessedPct: 6
+    minimallyProcessedPct: 93.9
+    ultraProcessedPct: 6.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

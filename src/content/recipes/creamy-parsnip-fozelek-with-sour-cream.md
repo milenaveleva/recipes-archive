@@ -110,16 +110,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 221
-    energyKj: 926
+    energyKcal: 224
+    energyKj: 939
     protein_g: 6.9
     fat_g: 7.3
     satFat_g: 1.2
-    carbs_g: 37
+    carbs_g: 36.8
     fiber_g: 10
     sugar_g: 12
     sodium_mg: 700
-    availableCarb_g: 27
+    availableCarb_g: 26.8
   glycemic:
     gi: 52
     gl: 13
@@ -141,17 +141,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.5
-    nr: 68.2
-    lim: 16.8
+    nrf: 50.7
+    nr: 67.3
+    lim: 16.5
     penalties:
-      satFat: 2.7
+      satFat: 2.6
       freeSugar: 0.3
-      sodium: 13.8
+      sodium: 13.6
     coverage: 0.97
     energySources:
       - name: "parsnips"
-        pct: 48
+        pct: 49
       - name: "extra virgin olive oil"
         pct: 20
       - name: "whole-wheat flour"
@@ -175,8 +175,8 @@ nutrition:
     pantothenicAcid: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 87.9
-    ultraProcessedPct: 9.5
+    minimallyProcessedPct: 87.7
+    ultraProcessedPct: 9.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

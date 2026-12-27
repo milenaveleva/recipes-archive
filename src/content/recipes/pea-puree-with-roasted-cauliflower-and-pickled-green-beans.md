@@ -59,7 +59,7 @@ ingredients:
     quantity: 50
     unit: ml
     item: plant-based cooking cream
-    grams: 50
+    grams: 50.7
     milliliters: 50
     fdcId: 82011214
     matchConfidence: high
@@ -164,16 +164,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 606
-    energyKj: 2535
+    energyKcal: 617
+    energyKj: 2583
     protein_g: 11.1
     fat_g: 42.3
     satFat_g: 6
-    carbs_g: 51.6
+    carbs_g: 51.2
     fiber_g: 11
     sugar_g: 31.9
     sodium_mg: 267
-    availableCarb_g: 38.5
+    availableCarb_g: 38.1
   glycemic:
     gi: 46
     gl: 17
@@ -195,21 +195,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.3
-    nr: 52
-    lim: 12.6
+    nrf: 38.6
+    nr: 51.1
+    lim: 12.4
     penalties:
-      satFat: 4.9
-      freeSugar: 5.8
+      satFat: 4.8
+      freeSugar: 5.7
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 55
+        pct: 54
       - name: "honey"
-        pct: 12
-      - name: "frozen green peas"
         pct: 11
+      - name: "frozen green peas"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -231,7 +231,7 @@ nutrition:
     zinc: 19
     choline: 18
   processing:
-    minimallyProcessedPct: 89.6
+    minimallyProcessedPct: 89.7
     ultraProcessedPct: 6.3
     band: minimally-processed
     containsUltraProcessed: true
@@ -245,18 +245,18 @@ nutrition:
     load: 21.382
     estimatedShare: 0.029
     ratios:
-      oligos: 19.588
+      oligos: 19.595
       fructose: 10.644
       polyols: 21.382
       lactose: 0
     perServing:
       fructan_g: 3.687
-      gos_g: 0.29
+      gos_g: 0.291
       excessFructose_g: 1.597
       lactose_g: 0
       sorbitol_g: 0.077
       mannitol_g: 4.276
-      total_g: 9.926
+      total_g: 9.928
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

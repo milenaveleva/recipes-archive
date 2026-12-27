@@ -46,15 +46,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 71
-    energyKj: 297
+    energyKj: 296
     protein_g: 1.1
     fat_g: 2.8
     satFat_g: 0.4
-    carbs_g: 12
+    carbs_g: 11.7
     fiber_g: 3.2
     sugar_g: 6.5
     sodium_mg: 78
-    availableCarb_g: 8.9
+    availableCarb_g: 8.5
   glycemic:
     gi: 37
     gl: 3
@@ -75,11 +75,11 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 150.6
-    nr: 161.4
+    nrf: 150.9
+    nr: 161.7
     lim: 10.8
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 3.2
       sodium: 4.8
     coverage: 1
@@ -89,7 +89,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 32
       - name: "sugar"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

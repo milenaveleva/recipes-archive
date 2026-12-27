@@ -87,18 +87,18 @@ nutrition:
     protein_g: 14
     fat_g: 13
     satFat_g: 1.9
-    carbs_g: 6.6
+    carbs_g: 6.5
     fiber_g: 2.6
     sugar_g: 2.8
     sodium_mg: 213
-    availableCarb_g: 3.9
+    availableCarb_g: 3.8
   glycemic:
     gi: 24
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: 0
@@ -127,7 +127,7 @@ nutrition:
       - name: "olive oil"
         pct: 21
       - name: "carrot"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

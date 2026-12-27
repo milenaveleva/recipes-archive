@@ -78,8 +78,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 430
-    energyKj: 1799
+    energyKcal: 433
+    energyKj: 1810
     protein_g: 35.9
     fat_g: 26.5
     satFat_g: 6.6
@@ -109,20 +109,20 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.3
-    nr: 43.2
-    lim: 18.9
+    nrf: 24.2
+    nr: 42.9
+    lim: 18.8
     penalties:
-      satFat: 7.7
-      freeSugar: 0.5
-      sodium: 10.8
+      satFat: 7.6
+      freeSugar: 0.4
+      sodium: 10.7
     coverage: 1
     energySources:
       - name: "flounder fillets"
-        pct: 34
+        pct: 33
       - name: "olive oil"
         pct: 21
-      - name: "whole-wheat bread"
+      - name: "Parmesan"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -147,8 +147,8 @@ nutrition:
     vitC: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 70.5
-    ultraProcessedPct: 14.5
+    minimallyProcessedPct: 70.7
+    ultraProcessedPct: 14.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

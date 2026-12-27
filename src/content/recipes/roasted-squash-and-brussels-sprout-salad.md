@@ -87,23 +87,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 283
-    energyKj: 1184
+    energyKcal: 282
+    energyKj: 1181
     protein_g: 8.6
     fat_g: 1
     satFat_g: 0.2
-    carbs_g: 66.6
+    carbs_g: 65.5
     fiber_g: 13.4
     sugar_g: 35.3
     sodium_mg: 23
-    availableCarb_g: 53.2
+    availableCarb_g: 52
   glycemic:
     gi: 57
-    gl: 30
+    gl: 29
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: -3
@@ -117,19 +117,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 172.6
-    nr: 190.2
+    nrf: 173.1
+    nr: 190.7
     lim: 17.6
     penalties:
       satFat: 0.3
-      freeSugar: 16.9
+      freeSugar: 17
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "butternut squash"
         pct: 35
       - name: "Brussels sprouts"
-        pct: 22
+        pct: 21
       - name: "raw honey"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -154,7 +154,7 @@ nutrition:
     calcium: 13
     zinc: 10
   processing:
-    minimallyProcessedPct: 81
+    minimallyProcessedPct: 80.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

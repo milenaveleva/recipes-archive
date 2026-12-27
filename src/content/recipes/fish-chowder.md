@@ -126,7 +126,7 @@ ingredients:
     quantity: 240
     unit: ml
     item: plant-based cooking cream
-    grams: 240
+    grams: 243.5
     milliliters: 240
     fdcId: 82011214
     matchConfidence: high
@@ -161,12 +161,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1172
+    energyKcal: 281
+    energyKj: 1178
     protein_g: 21.3
-    fat_g: 9.1
+    fat_g: 9.2
     satFat_g: 1.1
-    carbs_g: 30.1
+    carbs_g: 30
     fiber_g: 3.4
     sugar_g: 6.7
     sodium_mg: 429
@@ -177,7 +177,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: A
     points: -1
@@ -192,13 +192,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.7
-    nr: 56.3
-    lim: 10.6
+    nrf: 45.6
+    nr: 56.1
+    lim: 10.5
     penalties:
       satFat: 2
       freeSugar: 1.9
-      sodium: 6.7
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "haddock fillets"
@@ -224,8 +224,8 @@ nutrition:
     pantothenicAcid: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 64.3
-    ultraProcessedPct: 35.7
+    minimallyProcessedPct: 64.1
+    ultraProcessedPct: 35.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -239,18 +239,18 @@ nutrition:
     load: 2.732
     estimatedShare: 0.11
     ratios:
-      oligos: 2.511
+      oligos: 2.522
       fructose: 2.623
       polyols: 1.588
       lactose: 0
     perServing:
       fructan_g: 0.352
-      gos_g: 0.225
+      gos_g: 0.229
       excessFructose_g: 0.393
       lactose_g: 0
       sorbitol_g: 0.022
       mannitol_g: 0.318
-      total_g: 1.31
+      total_g: 1.314
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

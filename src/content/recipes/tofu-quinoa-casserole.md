@@ -185,7 +185,7 @@ nutrition:
     vitE: 13
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 47
+    minimallyProcessedPct: 47.1
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

@@ -97,16 +97,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 294
+    energyKcal: 293
     energyKj: 1228
     protein_g: 9.7
     fat_g: 8.7
     satFat_g: 1.2
-    carbs_g: 47.3
+    carbs_g: 47.2
     fiber_g: 6.4
     sugar_g: 3.9
     sodium_mg: 58
-    availableCarb_g: 40.9
+    availableCarb_g: 40.8
   glycemic:
     gi: 58
     gl: 23
@@ -128,7 +128,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.9
+    nrf: 34
     nr: 36.9
     lim: 3
     penalties:
@@ -138,7 +138,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
-        pct: 65
+        pct: 66
       - name: "extra virgin olive oil"
         pct: 20
       - name: "onions"

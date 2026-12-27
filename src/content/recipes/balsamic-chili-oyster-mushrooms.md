@@ -64,8 +64,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 137
-    energyKj: 572
+    energyKcal: 140
+    energyKj: 584
     protein_g: 3.9
     fat_g: 5
     satFat_g: 0.8
@@ -94,21 +94,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.4
-    nr: 42.9
-    lim: 20.6
+    nrf: 21.9
+    nr: 42.1
+    lim: 20.1
     penalties:
       satFat: 2.8
-      freeSugar: 13.2
-      sodium: 4.5
+      freeSugar: 12.9
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "oyster mushrooms"
         pct: 30
       - name: "olive oil"
-        pct: 30
+        pct: 29
       - name: "honey"
-        pct: 26
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

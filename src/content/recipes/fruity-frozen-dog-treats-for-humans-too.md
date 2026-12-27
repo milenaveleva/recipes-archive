@@ -62,11 +62,11 @@ nutrition:
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 3.5
+    carbs_g: 3.4
     fiber_g: 0.5
     sugar_g: 2.1
     sodium_mg: 0
-    availableCarb_g: 3
+    availableCarb_g: 2.8
   glycemic:
     gi: 50
     gl: 1
@@ -87,8 +87,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
-    nr: 42.1
+    nrf: 41.8
+    nr: 42.3
     lim: 0.5
     penalties:
       satFat: 0.5
@@ -99,7 +99,7 @@ nutrition:
       - name: "banana"
         pct: 61
       - name: "apple"
-        pct: 22
+        pct: 23
       - name: "blueberries"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)

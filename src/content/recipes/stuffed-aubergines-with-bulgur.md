@@ -172,16 +172,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 437
-    energyKj: 1828
+    energyKcal: 441
+    energyKj: 1847
     protein_g: 11.4
     fat_g: 23.5
     satFat_g: 4.4
-    carbs_g: 53.6
+    carbs_g: 53.4
     fiber_g: 16.8
     sugar_g: 19.2
     sodium_mg: 331
-    availableCarb_g: 36.4
+    availableCarb_g: 36.2
   glycemic:
     gi: 44
     gl: 15
@@ -203,11 +203,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.2
-    nr: 53.7
-    lim: 8.5
+    nrf: 44.8
+    nr: 53.2
+    lim: 8.4
     penalties:
-      satFat: 5.1
+      satFat: 5
       freeSugar: 0.1
       sodium: 3.3
     coverage: 1
@@ -215,9 +215,9 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 27
       - name: "aubergines"
-        pct: 21
+        pct: 22
       - name: "bulgur"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -240,7 +240,7 @@ nutrition:
     calcium: 12
     selenium: 10
   processing:
-    minimallyProcessedPct: 91.3
+    minimallyProcessedPct: 91.4
     ultraProcessedPct: 2.9
     band: minimally-processed
     containsUltraProcessed: true

@@ -102,7 +102,7 @@ ingredients:
     unit: ml
     item: plant-based whipping cream
     note: 650 ml for the coffee cream, 300 ml for the quark cream
-    grams: 950
+    grams: 963.7
     milliliters: 950
     fdcId: 82011214
     matchConfidence: medium
@@ -221,16 +221,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 778
-    energyKj: 3254
+    energyKcal: 780
+    energyKj: 3263
     protein_g: 15.1
-    fat_g: 44.9
+    fat_g: 45
     satFat_g: 15.1
-    carbs_g: 81.8
+    carbs_g: 81.5
     fiber_g: 7.1
     sugar_g: 57
     sodium_mg: 316
-    availableCarb_g: 74.6
+    availableCarb_g: 74.4
   glycemic:
     gi: 56
     gl: 41
@@ -251,7 +251,7 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 5.5
+    nrf: 5.6
     nr: 30.2
     lim: 24.7
     penalties:
@@ -288,8 +288,8 @@ nutrition:
     vitC: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 62.7
-    ultraProcessedPct: 37.3
+    minimallyProcessedPct: 62.5
+    ultraProcessedPct: 37.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -305,18 +305,18 @@ nutrition:
     load: 19.458
     estimatedShare: 0
     ratios:
-      oligos: 2.484
+      oligos: 2.505
       fructose: 19.458
       polyols: 0
       lactose: 2.305
     perServing:
       fructan_g: 0.248
-      gos_g: 0.497
+      gos_g: 0.503
       excessFructose_g: 2.919
       lactose_g: 2.305
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.969
+      total_g: 5.975
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

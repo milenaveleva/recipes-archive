@@ -45,7 +45,7 @@ ingredients:
     quantity: 60
     unit: ml
     item: rice vinegar
-    grams: 60
+    grams: 60.4
     milliliters: 60
     fdcId: 81017016
     matchConfidence: high
@@ -54,7 +54,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: white miso
-    grams: 34
+    grams: 34.4
     milliliters: 29.5736
     fdcId: 81017044
     matchConfidence: high
@@ -112,23 +112,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 113
-    energyKj: 473
+    energyKcal: 114
+    energyKj: 478
     protein_g: 4.9
     fat_g: 6.7
     satFat_g: 0.6
     carbs_g: 8.9
     fiber_g: 1.3
     sugar_g: 4.7
-    sodium_mg: 104
+    sodium_mg: 105
     availableCarb_g: 7.6
   glycemic:
-    gi: 65
+    gi: 57
     gl: 4
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 61
+    measuredGiPct: 60
   nutriScore:
     grade: C
     points: 4
@@ -143,17 +143,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 50.8
+    nrf: 43.3
+    nr: 50.3
     lim: 7.1
     penalties:
-      satFat: 2.9
+      satFat: 2.8
       freeSugar: 0.2
       sodium: 4
     coverage: 1
     energySources:
       - name: "hemp seeds"
-        pct: 70
+        pct: 69
       - name: "Medjool dates"
         pct: 16
       - name: "white miso"
@@ -169,7 +169,7 @@ nutrition:
     niacin: 14
     zinc: 13
   processing:
-    minimallyProcessedPct: 92.3
+    minimallyProcessedPct: 92.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

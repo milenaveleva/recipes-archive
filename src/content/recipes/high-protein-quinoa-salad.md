@@ -125,19 +125,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 696
-    energyKj: 2910
+    energyKcal: 697
+    energyKj: 2917
     protein_g: 18.9
     fat_g: 43
     satFat_g: 4.6
-    carbs_g: 64
+    carbs_g: 63.4
     fiber_g: 11.6
     sugar_g: 8.7
     sodium_mg: 502
-    availableCarb_g: 52.4
+    availableCarb_g: 51.8
   glycemic:
-    gi: 50
-    gl: 26
+    gi: 49
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -156,7 +156,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.9
+    nrf: 35.8
     nr: 42.4
     lim: 6.6
     penalties:
@@ -168,7 +168,7 @@ nutrition:
       - name: "quinoa"
         pct: 38
       - name: "pecans"
-        pct: 35
+        pct: 34
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)

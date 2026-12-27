@@ -41,7 +41,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: Dijon mustard
-    grams: 15
+    grams: 15.6
     milliliters: 14.7868
     fdcId: 82011013
     matchConfidence: high
@@ -125,16 +125,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 241
-    energyKj: 1009
+    energyKcal: 242
+    energyKj: 1011
     protein_g: 7.9
     fat_g: 18.1
     satFat_g: 5.4
-    carbs_g: 13.3
+    carbs_g: 13
     fiber_g: 3.4
     sugar_g: 4.4
-    sodium_mg: 571
-    availableCarb_g: 9.9
+    sodium_mg: 572
+    availableCarb_g: 9.6
   glycemic:
     gi: 50
     gl: 5
@@ -157,8 +157,8 @@ nutrition:
     score: 5
     band: moderate
     nrf: 20.9
-    nr: 43.1
-    lim: 22.2
+    nr: 43
+    lim: 22.1
     penalties:
       satFat: 11.2
       freeSugar: 0.6
@@ -166,7 +166,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "feta"
-        pct: 32
+        pct: 31
       - name: "pecan halves"
         pct: 24
       - name: "extra virgin olive oil"

@@ -52,7 +52,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: mustard powder
-    grams: 2.5
+    grams: 2.1
     milliliters: 4.92892
     fdcId: 84005972
     matchConfidence: medium
@@ -121,10 +121,10 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 281
-    energyKj: 1175
-    protein_g: 15.4
-    fat_g: 5.3
+    energyKcal: 280
+    energyKj: 1173
+    protein_g: 15.3
+    fat_g: 5.2
     satFat_g: 0.8
     carbs_g: 46.6
     fiber_g: 7.3

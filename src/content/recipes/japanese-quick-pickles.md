@@ -62,7 +62,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: caster sugar
-    grams: 12.6
+    grams: 12.5
     milliliters: 14.7868
     fdcId: 92009002
     matchConfidence: high
@@ -112,15 +112,15 @@ ingredients:
     quantity: 120
     unit: ml
     item: rice vinegar
-    grams: 120
+    grams: 120.7
     milliliters: 120
     fdcId: 81017016
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 26
-    energyKj: 108
+    energyKcal: 28
+    energyKj: 119
     protein_g: 0.4
     fat_g: 0.2
     satFat_g: 0
@@ -130,9 +130,9 @@ nutrition:
     sodium_mg: 391
     availableCarb_g: 5.3
   glycemic:
-    gi: 66
-    gl: 3
-    giBand: medium
+    gi: 37
+    gl: 2
+    giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 42
@@ -143,27 +143,27 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -18.7
-    nr: 64.3
-    lim: 83
+    nrf: -16.9
+    nr: 58.5
+    lim: 75.4
     penalties:
       satFat: 0.4
-      freeSugar: 16.9
-      sodium: 65.7
+      freeSugar: 15.3
+      sodium: 59.7
     coverage: 1
     energySources:
-      - name: "caster sugar"
-        pct: 32
       - name: "rice vinegar"
-        pct: 24
+        pct: 31
+      - name: "caster sugar"
+        pct: 29
       - name: "cucumber"
-        pct: 17
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

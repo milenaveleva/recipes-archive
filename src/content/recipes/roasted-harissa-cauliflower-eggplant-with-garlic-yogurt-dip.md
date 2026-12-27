@@ -159,16 +159,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 456
-    energyKj: 1908
+    energyKcal: 462
+    energyKj: 1932
     protein_g: 25
     fat_g: 14.5
     satFat_g: 2.1
-    carbs_g: 67.8
+    carbs_g: 66.8
     fiber_g: 19.9
     sugar_g: 16.2
     sodium_mg: 162
-    availableCarb_g: 44.1
+    availableCarb_g: 43.1
   glycemic:
     gi: 24
     gl: 10
@@ -190,17 +190,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 88.2
-    nr: 92.3
-    lim: 4.2
+    nrf: 87.1
+    nr: 91.2
+    lim: 4.1
     penalties:
-      satFat: 2.3
+      satFat: 2.2
       freeSugar: 0.4
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "black lentils"
-        pct: 29
+        pct: 28
       - name: "extra virgin olive oil"
         pct: 13
       - name: "cauliflower"
@@ -228,8 +228,8 @@ nutrition:
     selenium: 15
     calcium: 13
   processing:
-    minimallyProcessedPct: 87.5
-    ultraProcessedPct: 11.3
+    minimallyProcessedPct: 87.3
+    ultraProcessedPct: 11.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

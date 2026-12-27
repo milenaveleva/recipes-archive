@@ -154,15 +154,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 118
-    energyKj: 495
+    energyKj: 494
     protein_g: 3.8
     fat_g: 2.5
     satFat_g: 1.4
-    carbs_g: 23.2
+    carbs_g: 23.1
     fiber_g: 5.4
     sugar_g: 10.6
     sodium_mg: 522
-    availableCarb_g: 17.3
+    availableCarb_g: 17.2
   glycemic:
     gi: 48
     gl: 8
@@ -184,9 +184,9 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 143.8
-    nr: 174
-    lim: 30.2
+    nrf: 143.9
+    nr: 174.2
+    lim: 30.3
     penalties:
       satFat: 5.8
       freeSugar: 5.2
@@ -217,7 +217,7 @@ nutrition:
     selenium: 11
     folate: 10
   processing:
-    minimallyProcessedPct: 78.5
+    minimallyProcessedPct: 78.4
     ultraProcessedPct: 9.5
     band: minimally-processed
     containsUltraProcessed: true

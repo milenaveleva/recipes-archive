@@ -121,7 +121,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 108
-    energyKj: 452
+    energyKj: 454
     protein_g: 6.6
     fat_g: 7.1
     satFat_g: 2.1
@@ -129,7 +129,7 @@ nutrition:
     fiber_g: 1.6
     sugar_g: 2.9
     sodium_mg: 162
-    availableCarb_g: 3
+    availableCarb_g: 2.9
   glycemic:
     gi: 21
     gl: 1
@@ -151,11 +151,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.6
-    nr: 62.8
-    lim: 16.2
+    nrf: 46.4
+    nr: 62.6
+    lim: 16.1
     penalties:
-      satFat: 9.7
+      satFat: 9.6
       freeSugar: 0
       sodium: 6.5
     coverage: 1
@@ -165,7 +165,7 @@ nutrition:
       - name: "rapeseed oil"
         pct: 23
       - name: "mushrooms"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -178,7 +178,7 @@ nutrition:
     vitA: 13
     phosphorus: 13
   processing:
-    minimallyProcessedPct: 70.1
+    minimallyProcessedPct: 70.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

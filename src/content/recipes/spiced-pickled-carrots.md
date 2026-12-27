@@ -118,7 +118,7 @@ nutrition:
     fiber_g: 0.8
     sugar_g: 2.5
     sodium_mg: 17
-    availableCarb_g: 3.3
+    availableCarb_g: 3.2
   glycemic:
     gi: 42
     gl: 1
@@ -140,9 +140,9 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 172.3
-    nr: 190.7
-    lim: 18.4
+    nrf: 172.6
+    nr: 191.1
+    lim: 18.5
     penalties:
       satFat: 0.6
       freeSugar: 13.5

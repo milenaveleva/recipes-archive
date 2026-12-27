@@ -69,23 +69,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 77
-    energyKj: 321
+    energyKcal: 78
+    energyKj: 325
     protein_g: 0.6
     fat_g: 0.3
     satFat_g: 0
-    carbs_g: 19.2
+    carbs_g: 17.7
     fiber_g: 2.8
     sugar_g: 14.1
     sodium_mg: 6
-    availableCarb_g: 16.3
+    availableCarb_g: 14.8
   glycemic:
     gi: 55
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 78
   nutriScore:
     grade: C
     points: 3
@@ -99,19 +99,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.6
-    nr: 65.2
-    lim: 32.6
+    nrf: 32.1
+    nr: 64.2
+    lim: 32.1
     penalties:
       satFat: 0.2
-      freeSugar: 32.1
+      freeSugar: 31.6
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 61
+        pct: 60
       - name: "raspberries"
-        pct: 25
+        pct: 26
       - name: "lemon juice"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)

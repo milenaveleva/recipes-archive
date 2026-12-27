@@ -83,7 +83,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: rice vinegar
-    grams: 10
+    grams: 9.9
     milliliters: 9.85784
     fdcId: 81017016
     matchConfidence: high
@@ -131,7 +131,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: rice vinegar
-    grams: 10
+    grams: 9.9
     milliliters: 9.85784
     fdcId: 81017016
     matchConfidence: high
@@ -191,8 +191,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 767
-    energyKj: 3211
+    energyKcal: 768
+    energyKj: 3215
     protein_g: 47.4
     fat_g: 29.5
     satFat_g: 5.1
@@ -202,7 +202,7 @@ nutrition:
     sodium_mg: 1066
     availableCarb_g: 72.3
   glycemic:
-    gi: 53
+    gi: 52
     gl: 37
     giBand: low
     glBand: high
@@ -222,8 +222,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.9
-    nr: 55.1
+    nrf: 43.8
+    nr: 55
     lim: 11.2
     penalties:
       satFat: 3.3

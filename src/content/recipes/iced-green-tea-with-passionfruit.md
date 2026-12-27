@@ -50,18 +50,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 10
-    energyKj: 42
+    energyKj: 43
     protein_g: 0.7
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 2.1
+    carbs_g: 1.9
     fiber_g: 0.9
     sugar_g: 1
     sodium_mg: 6
-    availableCarb_g: 1.2
+    availableCarb_g: 1
   glycemic:
     gi: 46
-    gl: 1
+    gl: 0
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -79,13 +79,13 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 122.3
-    nr: 125.2
+    nrf: 120
+    nr: 122.9
     lim: 2.9
     penalties:
       satFat: 0.3
       freeSugar: 0
-      sodium: 2.7
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "ripe passionfruit"

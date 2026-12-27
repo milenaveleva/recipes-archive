@@ -101,15 +101,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 82
-    energyKj: 344
+    energyKj: 345
     protein_g: 2.9
     fat_g: 5.9
     satFat_g: 0.8
-    carbs_g: 5.3
+    carbs_g: 5.1
     fiber_g: 2.1
     sugar_g: 0.5
     sodium_mg: 111
-    availableCarb_g: 3.3
+    availableCarb_g: 3
   glycemic:
     gi: 21
     gl: 1
@@ -132,7 +132,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 29.7
-    nr: 41
+    nr: 40.9
     lim: 11.3
     penalties:
       satFat: 5
@@ -151,7 +151,7 @@ nutrition:
     thiamin: 21
     manganese: 11
   processing:
-    minimallyProcessedPct: 93.3
+    minimallyProcessedPct: 93
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

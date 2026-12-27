@@ -141,22 +141,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 406
-    energyKj: 1699
+    energyKj: 1698
     protein_g: 20.1
     fat_g: 21.2
     satFat_g: 10
-    carbs_g: 37.5
+    carbs_g: 36.8
     fiber_g: 6.7
     sugar_g: 5.8
     sodium_mg: 500
-    availableCarb_g: 29.7
+    availableCarb_g: 29
   glycemic:
     gi: 62
-    gl: 19
+    gl: 18
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 4
@@ -171,13 +171,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.9
+    nrf: 52
     nr: 69.7
-    lim: 17.7
+    lim: 17.8
     penalties:
       satFat: 12.3
       freeSugar: 0.1
-      sodium: 5.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -211,8 +211,8 @@ nutrition:
     thiamin: 18
     folate: 16
   processing:
-    minimallyProcessedPct: 55.8
-    ultraProcessedPct: 44.2
+    minimallyProcessedPct: 55.6
+    ultraProcessedPct: 44.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

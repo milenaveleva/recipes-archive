@@ -64,8 +64,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.6
-    nr: 108.1
+    nrf: 83.5
+    nr: 108
     lim: 24.5
     penalties:
       satFat: 0

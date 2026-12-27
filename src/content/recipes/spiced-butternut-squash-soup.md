@@ -127,15 +127,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 250
-    energyKj: 1048
+    energyKj: 1047
     protein_g: 6.1
     fat_g: 1.5
     satFat_g: 0.6
-    carbs_g: 58.4
+    carbs_g: 58.3
     fiber_g: 10.6
     sugar_g: 12
     sodium_mg: 1056
-    availableCarb_g: 47.8
+    availableCarb_g: 47.7
   glycemic:
     gi: 57
     gl: 25
@@ -157,13 +157,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 196.4
-    nr: 216.5
+    nrf: 196.5
+    nr: 216.6
     lim: 20.1
     penalties:
       satFat: 1.3
       freeSugar: 0.5
-      sodium: 18.3
+      sodium: 18.4
     coverage: 0.96
     energySources:
       - name: "butternut squash"

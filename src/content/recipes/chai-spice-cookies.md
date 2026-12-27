@@ -65,7 +65,7 @@ ingredients:
     quantity: 0.333
     unit: cup
     item: oat flour
-    grams: 30
+    grams: 34.6
     milliliters: 78.783804
     fdcId: 89030190
     matchConfidence: high
@@ -138,16 +138,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 138
-    energyKj: 578
-    protein_g: 2.1
+    energyKcal: 139
+    energyKj: 583
+    protein_g: 2.2
     fat_g: 7.3
     satFat_g: 0.8
-    carbs_g: 16.6
+    carbs_g: 16.8
     fiber_g: 1.2
     sugar_g: 11.2
     sodium_mg: 26
-    availableCarb_g: 15.4
+    availableCarb_g: 15.6
   glycemic:
     gi: 56
     gl: 9
@@ -169,17 +169,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 10.1
-    nr: 29.5
-    lim: 19.5
+    nrf: 10.3
+    nr: 29.6
+    lim: 19.3
     penalties:
       satFat: 2.9
-      freeSugar: 15.7
+      freeSugar: 15.6
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "raw honey"
-        pct: 32
+        pct: 31
       - name: "almond flour"
         pct: 31
       - name: "extra virgin olive oil"
@@ -187,7 +187,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 19
+    manganese: 20
     vitE: 17
     copper: 10
   processing:
@@ -203,18 +203,18 @@ nutrition:
     load: 4.586
     estimatedShare: 0
     ratios:
-      oligos: 0.218
+      oligos: 0.224
       fructose: 4.586
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.049
+      fructan_g: 0.05
       gos_g: 0.017
       excessFructose_g: 0.688
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.753
+      total_g: 0.755
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -79,16 +79,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 297
-    energyKj: 1242
+    energyKcal: 296
+    energyKj: 1240
     protein_g: 16.9
     fat_g: 17
     satFat_g: 6.5
-    carbs_g: 21.8
+    carbs_g: 21.2
     fiber_g: 5.3
     sugar_g: 11.2
     sodium_mg: 443
-    availableCarb_g: 16.4
+    availableCarb_g: 15.9
   glycemic:
     gi: 31
     gl: 5
@@ -110,8 +110,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 90.1
-    nr: 107.6
+    nrf: 90.3
+    nr: 107.8
     lim: 17.5
     penalties:
       satFat: 11
@@ -120,7 +120,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "Parmesan or Grana Padano cheese"
-        pct: 31
+        pct: 32
       - name: "carrots"
         pct: 23
       - name: "plain creamy or Greek yogurt"

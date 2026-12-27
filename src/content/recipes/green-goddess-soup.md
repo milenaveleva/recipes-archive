@@ -129,18 +129,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 685
+    energyKcal: 163
+    energyKj: 683
     protein_g: 5.9
     fat_g: 11.1
     satFat_g: 4.3
-    carbs_g: 12.7
+    carbs_g: 12.1
     fiber_g: 4.8
     sugar_g: 4.6
     sodium_mg: 827
-    availableCarb_g: 7.6
+    availableCarb_g: 7
   glycemic:
-    gi: 20
+    gi: 18
     gl: 1
     giBand: low
     glBand: low
@@ -158,11 +158,11 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.01
   balance:
-    score: 7
-    band: moderate
-    nrf: 74.9
-    nr: 110.6
-    lim: 35.7
+    score: 8
+    band: high
+    nrf: 75.2
+    nr: 111
+    lim: 35.8
     penalties:
       satFat: 13.3
       freeSugar: 0.5
@@ -174,7 +174,7 @@ nutrition:
       - name: "reduced-fat coconut milk"
         pct: 20
       - name: "broccoli florets"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -196,8 +196,8 @@ nutrition:
     iron: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 76.2
-    ultraProcessedPct: 19.5
+    minimallyProcessedPct: 76.1
+    ultraProcessedPct: 19.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

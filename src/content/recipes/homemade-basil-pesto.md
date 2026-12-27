@@ -116,7 +116,7 @@ nutrition:
     niacin: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 68.8
+    minimallyProcessedPct: 68.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

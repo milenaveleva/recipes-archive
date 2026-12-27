@@ -80,7 +80,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: plant-based cooking cream
-    grams: 14.8
+    grams: 15
     milliliters: 14.7868
     fdcId: 82011214
     matchConfidence: high
@@ -122,15 +122,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 635
-    energyKj: 2657
+    energyKcal: 641
+    energyKj: 2680
     protein_g: 20.1
-    fat_g: 50.6
+    fat_g: 50.7
     satFat_g: 12
     carbs_g: 29.7
     fiber_g: 9.7
     sugar_g: 20.2
-    sodium_mg: 502
+    sodium_mg: 503
     availableCarb_g: 19.7
   glycemic:
     gi: 44
@@ -153,17 +153,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.5
-    nr: 34.4
-    lim: 12.9
+    nrf: 21.3
+    nr: 34.1
+    lim: 12.8
     penalties:
-      satFat: 9.4
+      satFat: 9.3
       freeSugar: 0
       sodium: 3.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 38
+        pct: 37
       - name: "fresh goat cheese"
         pct: 14
       - name: "vegetable oil"
@@ -192,7 +192,7 @@ nutrition:
     calcium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 74
+    minimallyProcessedPct: 74.1
     ultraProcessedPct: 3.6
     band: minimally-processed
     containsUltraProcessed: true
@@ -206,18 +206,18 @@ nutrition:
     load: 2.857
     estimatedShare: 0
     ratios:
-      oligos: 0.376
+      oligos: 0.38
       fructose: 2.857
       polyols: 0
       lactose: 1.94
     perServing:
       fructan_g: 0.018
-      gos_g: 0.085
+      gos_g: 0.086
       excessFructose_g: 0.428
       lactose_g: 1.94
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.471
+      total_g: 2.472
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

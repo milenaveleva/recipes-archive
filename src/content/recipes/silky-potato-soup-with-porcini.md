@@ -74,7 +74,7 @@ ingredients:
     quantity: 200
     unit: ml
     item: plant-based cooking cream
-    grams: 200
+    grams: 202.9
     milliliters: 200
     fdcId: 82011214
     matchConfidence: high
@@ -101,23 +101,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 329
-    energyKj: 1377
+    energyKcal: 330
+    energyKj: 1380
     protein_g: 5.3
-    fat_g: 24.8
+    fat_g: 24.9
     satFat_g: 3.7
-    carbs_g: 23
+    carbs_g: 22.4
     fiber_g: 3.6
     sugar_g: 3.6
     sodium_mg: 1101
-    availableCarb_g: 19.3
+    availableCarb_g: 18.7
   glycemic:
     gi: 63
-    gl: 12
+    gl: 11
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: B
     points: 2
@@ -131,7 +131,7 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15.2
+    nrf: 15.3
     nr: 35.8
     lim: 20.5
     penalties:
@@ -142,9 +142,9 @@ nutrition:
     energySources:
       - name: "extra virgin olive oil"
         pct: 46
-      - name: "potatoes"
-        pct: 23
       - name: "plant-based cooking cream"
+        pct: 24
+      - name: "potatoes"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -161,8 +161,8 @@ nutrition:
     thiamin: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 73.7
-    ultraProcessedPct: 23.3
+    minimallyProcessedPct: 73.4
+    ultraProcessedPct: 23.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -172,21 +172,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.936
-    estimatedShare: 0.237
+    load: 6.949
+    estimatedShare: 0.236
     ratios:
-      oligos: 6.936
+      oligos: 6.949
       fructose: 0.024
       polyols: 0.238
       lactose: 0
     perServing:
       fructan_g: 1.154
-      gos_g: 0.327
+      gos_g: 0.331
       excessFructose_g: 0.004
       lactose_g: 0
       sorbitol_g: 0.009
       mannitol_g: 0.048
-      total_g: 1.542
+      total_g: 1.546
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

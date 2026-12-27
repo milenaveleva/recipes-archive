@@ -45,7 +45,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: English mustard
-    grams: 10
+    grams: 10.4
     milliliters: 9.85784
     fdcId: 83170364
     matchConfidence: medium
@@ -85,15 +85,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 44
-    energyKj: 185
+    energyKcal: 45
+    energyKj: 186
     protein_g: 4.1
     fat_g: 2.8
     satFat_g: 0.9
     carbs_g: 0.7
     fiber_g: 0.1
     sugar_g: 0.4
-    sodium_mg: 188
+    sodium_mg: 189
     availableCarb_g: 0.6
   glycemic:
     gi: 17
@@ -101,7 +101,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 21
+    measuredGiPct: 20
   nutriScore:
     grade: C
     points: 4
@@ -115,13 +115,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47
-    nr: 75.7
-    lim: 28.7
+    nrf: 46.6
+    nr: 75.1
+    lim: 28.5
     penalties:
-      satFat: 10.2
+      satFat: 10.1
       freeSugar: 0
-      sodium: 18.5
+      sodium: 18.4
     coverage: 1
     energySources:
       - name: "eggs"
@@ -136,8 +136,8 @@ nutrition:
     selenium: 14
     choline: 11
   processing:
-    minimallyProcessedPct: 84.2
-    ultraProcessedPct: 11.3
+    minimallyProcessedPct: 83.5
+    ultraProcessedPct: 11.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

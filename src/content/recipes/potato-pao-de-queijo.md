@@ -81,16 +81,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 95
-    energyKj: 396
+    energyKcal: 94
+    energyKj: 395
     protein_g: 0.4
     fat_g: 3.4
     satFat_g: 0.5
-    carbs_g: 15.7
+    carbs_g: 15.6
     fiber_g: 0.3
     sugar_g: 0.2
     sodium_mg: 7
-    availableCarb_g: 15.4
+    availableCarb_g: 15.3
   glycemic:
     gi: 71
     gl: 11
@@ -126,7 +126,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 32
       - name: "potato"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

@@ -98,16 +98,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 535
-    energyKj: 2237
+    energyKcal: 537
+    energyKj: 2246
     protein_g: 44.6
     fat_g: 24.3
     satFat_g: 3.9
-    carbs_g: 35.8
+    carbs_g: 35.2
     fiber_g: 2.8
     sugar_g: 1.9
     sodium_mg: 117
-    availableCarb_g: 33
+    availableCarb_g: 32.4
   glycemic:
     gi: 83
     gl: 27
@@ -128,13 +128,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.3
-    nr: 49
+    nrf: 44.1
+    nr: 48.8
     lim: 4.7
     penalties:
-      satFat: 3.7
+      satFat: 3.6
       freeSugar: 0.1
-      sodium: 1
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole gilthead sea bream"

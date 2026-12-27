@@ -92,7 +92,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: rice vinegar
-    grams: 15
+    grams: 14.9
     milliliters: 14.7868
     fdcId: 81017016
     matchConfidence: high
@@ -168,17 +168,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 322
-    energyKj: 1346
+    energyKj: 1348
     protein_g: 13.4
     fat_g: 19.8
     satFat_g: 2.1
-    carbs_g: 27.1
+    carbs_g: 26.9
     fiber_g: 9.4
     sugar_g: 6.6
     sodium_mg: 231
-    availableCarb_g: 17.6
+    availableCarb_g: 17.5
   glycemic:
-    gi: 38
+    gi: 35
     gl: 6
     giBand: low
     glBand: low
@@ -198,8 +198,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.9
-    nr: 64.9
+    nrf: 56.8
+    nr: 64.8
     lim: 8
     penalties:
       satFat: 3.3
@@ -208,7 +208,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "almonds"
-        pct: 43
+        pct: 42
       - name: "cannellini beans"
         pct: 18
       - name: "sesame oil"

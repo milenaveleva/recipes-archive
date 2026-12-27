@@ -113,22 +113,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 242
-    energyKj: 1012
+    energyKj: 1011
     protein_g: 13.8
     fat_g: 17.5
     satFat_g: 6.5
-    carbs_g: 8
+    carbs_g: 7.8
     fiber_g: 1.3
     sugar_g: 1.9
     sodium_mg: 231
-    availableCarb_g: 6.7
+    availableCarb_g: 6.4
   glycemic:
-    gi: 49
+    gi: 47
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 63
   nutriScore:
     grade: C
     points: 4
@@ -149,7 +149,7 @@ nutrition:
     penalties:
       satFat: 13.4
       freeSugar: 0
-      sodium: 4.1
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "eggs"
@@ -180,8 +180,8 @@ nutrition:
     iron: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 68.3
-    ultraProcessedPct: 31.7
+    minimallyProcessedPct: 68.4
+    ultraProcessedPct: 31.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

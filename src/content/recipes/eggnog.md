@@ -20,7 +20,7 @@ ingredients:
     quantity: 480
     unit: ml
     item: plant-based cooking cream
-    grams: 480
+    grams: 486.9
     milliliters: 480
     fdcId: 82011214
     matchConfidence: high
@@ -68,16 +68,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 135
-    energyKj: 564
-    protein_g: 4.3
-    fat_g: 9.4
+    energyKcal: 136
+    energyKj: 569
+    protein_g: 4.4
+    fat_g: 9.5
     satFat_g: 1.6
     carbs_g: 7.9
     fiber_g: 0
     sugar_g: 7.5
-    sodium_mg: 41
-    availableCarb_g: 7.8
+    sodium_mg: 42
+    availableCarb_g: 7.9
   glycemic:
     gi: 56
     gl: 4
@@ -98,21 +98,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 16.2
+    nrf: 16.3
     nr: 33.2
-    lim: 17
+    lim: 16.9
     penalties:
       satFat: 5.9
-      freeSugar: 9.8
+      freeSugar: 9.7
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
         pct: 55
       - name: "eggs"
-        pct: 21
-      - name: "sugar"
         pct: 20
+      - name: "sugar"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -120,8 +120,8 @@ nutrition:
     selenium: 13
     choline: 11
   processing:
-    minimallyProcessedPct: 45.3
-    ultraProcessedPct: 54.7
+    minimallyProcessedPct: 44.9
+    ultraProcessedPct: 55.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -131,21 +131,21 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.905
+    load: 0.918
     estimatedShare: 0
     ratios:
-      oligos: 0.905
+      oligos: 0.918
       fructose: 0
       polyols: 0
       lactose: 0.001
     perServing:
       fructan_g: 0.015
-      gos_g: 0.257
+      gos_g: 0.26
       excessFructose_g: 0
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.273
+      total_g: 0.277
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

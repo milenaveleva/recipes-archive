@@ -76,7 +76,7 @@ ingredients:
     quantity: 1.5
     unit: tsp
     item: white miso
-    grams: 9
+    grams: 8.6
     milliliters: 7.39338
     fdcId: 81017044
     matchConfidence: high
@@ -230,15 +230,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 644
-    energyKj: 2696
+    energyKj: 2693
     protein_g: 31
     fat_g: 34.5
     satFat_g: 5.3
-    carbs_g: 61.3
+    carbs_g: 60.8
     fiber_g: 17.6
     sugar_g: 14
-    sodium_mg: 642
-    availableCarb_g: 43.7
+    sodium_mg: 640
+    availableCarb_g: 43.2
   glycemic:
     gi: 50
     gl: 21
@@ -260,8 +260,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 59.3
-    nr: 68.8
+    nrf: 59.4
+    nr: 68.9
     lim: 9.5
     penalties:
       satFat: 4.1
@@ -278,7 +278,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    copper: 142
+    copper: 141
     manganese: 132
     vitK: 93
     thiamin: 82

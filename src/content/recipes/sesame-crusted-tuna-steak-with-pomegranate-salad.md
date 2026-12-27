@@ -127,7 +127,7 @@ ingredients:
     quantity: 30
     unit: ml
     item: rice vinegar
-    grams: 30
+    grams: 30.2
     milliliters: 30
     fdcId: 81017016
     matchConfidence: high
@@ -175,20 +175,20 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 412
-    energyKj: 1724
+    energyKcal: 413
+    energyKj: 1728
     protein_g: 51.1
     fat_g: 16
     satFat_g: 2.5
-    carbs_g: 17.8
+    carbs_g: 17.1
     fiber_g: 3.4
     sugar_g: 12.2
     sodium_mg: 358
-    availableCarb_g: 14.3
+    availableCarb_g: 13.7
   glycemic:
-    gi: 57
-    gl: 8
-    giBand: medium
+    gi: 51
+    gl: 7
+    giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 87
@@ -206,8 +206,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.8
-    nr: 58.6
+    nrf: 47.7
+    nr: 58.5
     lim: 10.9
     penalties:
       satFat: 3.1

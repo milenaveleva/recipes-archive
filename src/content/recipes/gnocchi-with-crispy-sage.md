@@ -126,7 +126,7 @@ nutrition:
     vitK: 15
     magnesium: 12
   processing:
-    minimallyProcessedPct: 28.5
+    minimallyProcessedPct: 28.6
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

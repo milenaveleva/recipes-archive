@@ -95,16 +95,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 352
-    energyKj: 1474
+    energyKcal: 355
+    energyKj: 1484
     protein_g: 6.7
     fat_g: 15.2
     satFat_g: 4.2
-    carbs_g: 51.2
+    carbs_g: 51
     fiber_g: 7.8
     sugar_g: 41.9
     sodium_mg: 3
-    availableCarb_g: 43.4
+    availableCarb_g: 43.2
   glycemic:
     gi: 52
     gl: 22
@@ -125,12 +125,12 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.2
-    nr: 54.1
-    lim: 11
+    nrf: 42.9
+    nr: 53.7
+    lim: 10.9
     penalties:
-      satFat: 6
-      freeSugar: 5
+      satFat: 5.9
+      freeSugar: 4.9
       sodium: 0
     coverage: 1
     energySources:
@@ -138,8 +138,8 @@ nutrition:
         pct: 39
       - name: "Medjool dates"
         pct: 31
-      - name: "shredded coconut"
-        pct: 10
+      - name: "strawberries"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -83,7 +83,7 @@ ingredients:
     quantity: 300
     unit: ml
     item: soy cooking cream
-    grams: 300
+    grams: 304.3
     milliliters: 300
     fdcId: 82011214
     matchConfidence: high
@@ -99,16 +99,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 566
-    energyKj: 2368
-    protein_g: 15.6
-    fat_g: 21.7
+    energyKcal: 567
+    energyKj: 2374
+    protein_g: 15.7
+    fat_g: 21.8
     satFat_g: 2.8
-    carbs_g: 81
+    carbs_g: 80.6
     fiber_g: 7.8
     sugar_g: 9.8
     sodium_mg: 214
-    availableCarb_g: 73.2
+    availableCarb_g: 72.8
   glycemic:
     gi: 64
     gl: 46
@@ -141,14 +141,14 @@ nutrition:
       - name: "brown basmati rice"
         pct: 47
       - name: "soy cooking cream"
-        pct: 20
+        pct: 21
       - name: "chickpeas"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 109
-    copper: 75
+    copper: 76
     niacin: 61
     vitE: 49
     magnesium: 35
@@ -164,8 +164,8 @@ nutrition:
     vitK: 14
     vitC: 13
   processing:
-    minimallyProcessedPct: 73.6
-    ultraProcessedPct: 20.3
+    minimallyProcessedPct: 73.4
+    ultraProcessedPct: 20.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -175,21 +175,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.169
+    load: 6.189
     estimatedShare: 0
     ratios:
-      oligos: 6.169
+      oligos: 6.189
       fructose: 2.287
       polyols: 0.016
       lactose: 0
     perServing:
       fructan_g: 0.856
-      gos_g: 0.65
+      gos_g: 0.656
       excessFructose_g: 0.343
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 1.852
+      total_g: 1.859
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

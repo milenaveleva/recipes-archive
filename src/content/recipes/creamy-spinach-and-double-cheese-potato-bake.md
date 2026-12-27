@@ -113,19 +113,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 590
-    energyKj: 2468
+    energyKcal: 589
+    energyKj: 2466
     protein_g: 27.4
     fat_g: 32.8
     satFat_g: 17.4
-    carbs_g: 50.2
+    carbs_g: 48.5
     fiber_g: 7.8
     sugar_g: 3.1
     sodium_mg: 684
-    availableCarb_g: 42.3
+    availableCarb_g: 40.7
   glycemic:
     gi: 77
-    gl: 32
+    gl: 31
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -144,8 +144,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.9
-    nr: 63.7
+    nrf: 44
+    nr: 63.8
     lim: 19.8
     penalties:
       satFat: 14.8
@@ -154,7 +154,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "waxy potatoes"
-        pct: 32
+        pct: 31
       - name: "Trappist cheese"
         pct: 25
       - name: "Gouda cheese"
@@ -184,8 +184,8 @@ nutrition:
     pantothenicAcid: 19
     choline: 10
   processing:
-    minimallyProcessedPct: 44.3
-    ultraProcessedPct: 55.7
+    minimallyProcessedPct: 44.1
+    ultraProcessedPct: 55.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

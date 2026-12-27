@@ -145,18 +145,18 @@ nutrition:
     protein_g: 27.3
     fat_g: 29.4
     satFat_g: 11.4
-    carbs_g: 47.1
+    carbs_g: 46.2
     fiber_g: 8
     sugar_g: 6.3
     sodium_mg: 744
-    availableCarb_g: 34.6
+    availableCarb_g: 33.8
   glycemic:
     gi: 54
     gl: 20
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 50
   nutriScore:
     grade: B
     points: 1
@@ -211,8 +211,8 @@ nutrition:
     thiamin: 19
     folate: 19
   processing:
-    minimallyProcessedPct: 60.8
-    ultraProcessedPct: 39.2
+    minimallyProcessedPct: 60.6
+    ultraProcessedPct: 39.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

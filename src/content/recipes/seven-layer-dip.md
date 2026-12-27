@@ -370,16 +370,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 508
-    energyKj: 2127
+    energyKcal: 509
+    energyKj: 2130
     protein_g: 19.3
     fat_g: 22.9
     satFat_g: 4.2
-    carbs_g: 65.7
+    carbs_g: 65.4
     fiber_g: 18.4
     sugar_g: 10
     sodium_mg: 111
-    availableCarb_g: 47
+    availableCarb_g: 46.6
   glycemic:
     gi: 30
     gl: 13
@@ -401,13 +401,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 71.3
-    nr: 76.6
+    nrf: 71.2
+    nr: 76.5
     lim: 5.3
     penalties:
       satFat: 4.1
       freeSugar: 0.2
-      sodium: 1
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "black beans"

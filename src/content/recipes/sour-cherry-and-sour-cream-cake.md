@@ -103,7 +103,7 @@ ingredients:
     quantity: 400
     unit: ml
     item: plant-based whipping cream
-    grams: 400
+    grams: 405.8
     milliliters: 400
     fdcId: 82011214
     matchConfidence: medium
@@ -131,10 +131,10 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 209
-    energyKj: 875
+    energyKcal: 211
+    energyKj: 884
     protein_g: 6.7
-    fat_g: 10.7
+    fat_g: 10.8
     satFat_g: 1.4
     carbs_g: 22.1
     fiber_g: 1.7
@@ -161,17 +161,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.3
-    nr: 38.4
-    lim: 15.1
+    nrf: 23.2
+    nr: 38.2
+    lim: 15
     penalties:
       satFat: 3.4
-      freeSugar: 10.4
+      freeSugar: 10.3
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "plant-based whipping cream"
-        pct: 29
+        pct: 30
       - name: "honey"
         pct: 21
       - name: "plant-based sour cream"
@@ -186,8 +186,8 @@ nutrition:
     niacin: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 56.6
-    ultraProcessedPct: 43.4
+    minimallyProcessedPct: 56.1
+    ultraProcessedPct: 43.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,18 +201,18 @@ nutrition:
     load: 5.78
     estimatedShare: 0.262
     ratios:
-      oligos: 1.928
+      oligos: 1.939
       fructose: 4.567
       polyols: 1.213
       lactose: 0.126
     perServing:
       fructan_g: 0.152
-      gos_g: 0.404
+      gos_g: 0.407
       excessFructose_g: 0.685
       lactose_g: 0.126
       sorbitol_g: 0.243
       mannitol_g: 0
-      total_g: 1.61
+      total_g: 1.613
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

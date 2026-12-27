@@ -173,15 +173,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 286
-    energyKj: 1198
+    energyKj: 1196
     protein_g: 15.1
     fat_g: 5.6
     satFat_g: 2.3
-    carbs_g: 50.3
+    carbs_g: 49.9
     fiber_g: 12.3
     sugar_g: 14.4
     sodium_mg: 4264
-    availableCarb_g: 37.5
+    availableCarb_g: 37.1
   glycemic:
     gi: 49
     gl: 16
@@ -204,12 +204,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 18.9
-    nr: 89
-    lim: 70.2
+    nr: 89.2
+    lim: 70.3
     penalties:
       satFat: 4
       freeSugar: 1.4
-      sodium: 64.8
+      sodium: 64.9
     coverage: 0.87
     energySources:
       - name: "chickpea flour"
@@ -240,7 +240,7 @@ nutrition:
     calcium: 12
     selenium: 10
   processing:
-    minimallyProcessedPct: 87.1
+    minimallyProcessedPct: 87
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

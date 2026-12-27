@@ -143,18 +143,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 403
-    energyKj: 1687
+    energyKj: 1684
     protein_g: 12.9
     fat_g: 13.6
     satFat_g: 2.3
-    carbs_g: 62
+    carbs_g: 61.4
     fiber_g: 9.3
     sugar_g: 4.6
     sodium_mg: 1453
-    availableCarb_g: 52.5
+    availableCarb_g: 51.9
   glycemic:
-    gi: 69
-    gl: 35
+    gi: 68
+    gl: 34
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -173,8 +173,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.4
-    nr: 45.2
+    nrf: 26.5
+    nr: 45.3
     lim: 18.8
     penalties:
       satFat: 2.9
@@ -187,7 +187,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "potatoes"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -210,7 +210,7 @@ nutrition:
     manganese: 18
     choline: 15
   processing:
-    minimallyProcessedPct: 61.6
+    minimallyProcessedPct: 61.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

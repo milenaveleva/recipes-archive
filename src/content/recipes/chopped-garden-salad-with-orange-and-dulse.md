@@ -104,23 +104,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 463
-    energyKj: 1939
+    energyKcal: 465
+    energyKj: 1947
     protein_g: 11.6
     fat_g: 12.2
     satFat_g: 2.3
-    carbs_g: 86
+    carbs_g: 84.6
     fiber_g: 18.3
     sugar_g: 57.8
     sodium_mg: 132
-    availableCarb_g: 67.7
+    availableCarb_g: 66.4
   glycemic:
     gi: 45
-    gl: 30
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: -4
@@ -134,21 +134,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 142.6
-    nr: 148
+    nrf: 142
+    nr: 147.4
     lim: 5.4
     penalties:
-      satFat: 2.5
+      satFat: 2.4
       freeSugar: 1.7
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "Medjool dates, finely chopped"
-        pct: 31
+        pct: 30
       - name: "avocado"
         pct: 25
       - name: "tomatoes"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

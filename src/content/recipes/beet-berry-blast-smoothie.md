@@ -63,23 +63,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 476
-    energyKj: 1990
+    energyKcal: 474
+    energyKj: 1981
     protein_g: 8
     fat_g: 3.4
     satFat_g: 0.4
-    carbs_g: 112.2
+    carbs_g: 109.9
     fiber_g: 17.9
     sugar_g: 72.9
     sodium_mg: 35
-    availableCarb_g: 94.3
+    availableCarb_g: 92
   glycemic:
     gi: 51
-    gl: 48
+    gl: 47
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 74
   nutriScore:
     grade: D
     points: 7
@@ -93,9 +93,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 60.4
-    nr: 75.7
-    lim: 15.3
+    nrf: 60.7
+    nr: 76.1
+    lim: 15.4
     penalties:
       satFat: 0.4
       freeSugar: 14.6

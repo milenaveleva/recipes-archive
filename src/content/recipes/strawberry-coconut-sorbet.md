@@ -63,16 +63,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 822
+    energyKcal: 198
+    energyKj: 827
     protein_g: 1.8
     fat_g: 14
     satFat_g: 12.3
-    carbs_g: 15.9
+    carbs_g: 15.8
     fiber_g: 1.9
     sugar_g: 13.1
     sodium_mg: 3
-    availableCarb_g: 14
+    availableCarb_g: 13.9
   glycemic:
     gi: 50
     gl: 7
@@ -94,10 +94,10 @@ nutrition:
     score: 2
     band: poor
     nrf: -1.4
-    nr: 38.4
-    lim: 39.8
+    nr: 38.1
+    lim: 39.6
     penalties:
-      satFat: 31.3
+      satFat: 31.1
       freeSugar: 8.4
       sodium: 0.1
     coverage: 1
@@ -105,7 +105,7 @@ nutrition:
       - name: "coconut cream"
         pct: 71
       - name: "maple syrup"
-        pct: 19
+        pct: 18
       - name: "strawberries"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)

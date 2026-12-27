@@ -79,7 +79,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 193
-    energyKj: 807
+    energyKj: 806
     protein_g: 10.8
     fat_g: 10
     satFat_g: 5.8
@@ -142,7 +142,7 @@ nutrition:
     vitA: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 37.5
+    minimallyProcessedPct: 37.4
     ultraProcessedPct: 39.1
     band: highly-processed
     containsUltraProcessed: true

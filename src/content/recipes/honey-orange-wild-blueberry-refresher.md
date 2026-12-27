@@ -55,19 +55,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 364
-    energyKj: 1522
+    energyKcal: 361
+    energyKj: 1512
     protein_g: 2.6
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 87.6
+    carbs_g: 85
     fiber_g: 0.6
     sugar_g: 76.4
     sodium_mg: 15
-    availableCarb_g: 87
+    availableCarb_g: 84.5
   glycemic:
-    gi: 54
-    gl: 47
+    gi: 55
+    gl: 46
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -86,18 +86,18 @@ nutrition:
     score: 4
     band: low
     nrf: 12.2
-    nr: 54.4
-    lim: 42.2
+    nr: 54.8
+    lim: 42.5
     penalties:
       satFat: 0.1
-      freeSugar: 42
+      freeSugar: 42.3
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "raw honey"
         pct: 39
       - name: "orange juice"
-        pct: 32
+        pct: 31
       - name: "wild blueberry juice"
         pct: 30
     version: NRF9.3 (vitamin E, free sugars)

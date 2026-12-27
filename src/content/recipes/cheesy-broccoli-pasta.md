@@ -79,7 +79,7 @@ ingredients:
     quantity: 300
     unit: ml
     item: plant-based cooking cream
-    grams: 300
+    grams: 304.3
     milliliters: 300
     fdcId: 82011214
     matchConfidence: high
@@ -122,23 +122,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 638
-    energyKj: 2671
-    protein_g: 25.1
-    fat_g: 30.1
-    satFat_g: 9.5
-    carbs_g: 72
+    energyKcal: 640
+    energyKj: 2677
+    protein_g: 25.2
+    fat_g: 30.3
+    satFat_g: 9.6
+    carbs_g: 70.9
     fiber_g: 10.3
     sugar_g: 7
-    sodium_mg: 840
-    availableCarb_g: 61.5
+    sodium_mg: 841
+    availableCarb_g: 60.4
   glycemic:
-    gi: 48
-    gl: 29
+    gi: 47
+    gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: C
     points: 3
@@ -153,8 +153,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.4
-    nr: 48.8
+    nrf: 35.5
+    nr: 48.7
     lim: 13.3
     penalties:
       satFat: 7.5
@@ -178,8 +178,8 @@ nutrition:
     copper: 64
     vitC: 62
     phosphorus: 45
+    vitE: 40
     zinc: 40
-    vitE: 39
     magnesium: 35
     riboflavin: 32
     thiamin: 29
@@ -191,8 +191,8 @@ nutrition:
     vitA: 21
     potassium: 17
   processing:
-    minimallyProcessedPct: 55.7
-    ultraProcessedPct: 41.8
+    minimallyProcessedPct: 55.5
+    ultraProcessedPct: 41.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -203,21 +203,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.987
-    estimatedShare: 0.187
+    load: 12.007
+    estimatedShare: 0.186
     ratios:
-      oligos: 11.987
+      oligos: 12.007
       fructose: 1.338
       polyols: 1.384
       lactose: 0.203
     perServing:
       fructan_g: 2
-      gos_g: 0.656
+      gos_g: 0.662
       excessFructose_g: 0.201
       lactose_g: 0.203
       sorbitol_g: 0.277
       mannitol_g: 0
-      total_g: 3.336
+      total_g: 3.342
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

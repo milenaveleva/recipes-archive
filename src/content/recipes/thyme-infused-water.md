@@ -51,11 +51,11 @@ nutrition:
     protein_g: 0
     fat_g: 0
     satFat_g: 0
-    carbs_g: 0.3
+    carbs_g: 0.1
     fiber_g: 0
     sugar_g: 0.1
     sodium_mg: 5
-    availableCarb_g: 0.2
+    availableCarb_g: 0.1
   nutriScore:
     grade: B
     points: 0
@@ -69,13 +69,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 282.4
+    nrf: 282.3
     nr: 317.7
-    lim: 35.3
+    lim: 35.4
     penalties:
       satFat: 0.7
       freeSugar: 16.5
-      sodium: 18.1
+      sodium: 18.2
     coverage: 1
     energySources:
       - name: "fresh lemon juice"

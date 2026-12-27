@@ -205,23 +205,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 613
-    energyKj: 2565
+    energyKcal: 610
+    energyKj: 2552
     protein_g: 20.1
     fat_g: 2.6
     satFat_g: 0.4
-    carbs_g: 136.7
+    carbs_g: 133.1
     fiber_g: 19.1
     sugar_g: 12.9
     sodium_mg: 458
-    availableCarb_g: 117.7
+    availableCarb_g: 114.1
   glycemic:
-    gi: 74
-    gl: 84
+    gi: 73
+    gl: 81
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: 0
@@ -236,13 +236,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.3
-    nr: 66.8
+    nrf: 62.6
+    nr: 67.2
     lim: 4.5
     penalties:
       satFat: 0.3
-      freeSugar: 0.9
-      sodium: 3.2
+      freeSugar: 1
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "russet potatoes"

@@ -113,8 +113,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 360
-    energyKj: 1507
+    energyKcal: 366
+    energyKj: 1532
     protein_g: 17.7
     fat_g: 6.5
     satFat_g: 3.1
@@ -124,8 +124,8 @@ nutrition:
     sodium_mg: 1293
     availableCarb_g: 49.9
   glycemic:
-    gi: 52
-    gl: 27
+    gi: 50
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -144,17 +144,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 62.6
-    nr: 93.3
-    lim: 30.7
+    nrf: 61.6
+    nr: 91.8
+    lim: 30.2
     penalties:
-      satFat: 4.4
-      freeSugar: 10.8
-      sodium: 15.6
+      satFat: 4.3
+      freeSugar: 10.6
+      sodium: 15.3
     coverage: 1
     energySources:
       - name: "plain yogurt"
-        pct: 24
+        pct: 25
       - name: "whole-wheat flour"
         pct: 24
       - name: "cauliflower"
@@ -183,8 +183,8 @@ nutrition:
     vitB12: 15
     vitA: 12
   processing:
-    minimallyProcessedPct: 81.8
-    ultraProcessedPct: 13.7
+    minimallyProcessedPct: 82.1
+    ultraProcessedPct: 13.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

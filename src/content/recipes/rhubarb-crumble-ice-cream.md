@@ -65,7 +65,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: light brown sugar
-    grams: 12.6
+    grams: 13.8
     milliliters: 14.7868
     fdcId: 81003004
     matchConfidence: high
@@ -84,7 +84,7 @@ ingredients:
     unit: ml
     item: plant-based whipping cream
     note: chilled
-    grams: 540
+    grams: 547.8
     milliliters: 540
     fdcId: 82011214
     matchConfidence: medium
@@ -110,23 +110,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1235
+    energyKcal: 297
+    energyKj: 1244
     protein_g: 3.3
-    fat_g: 11.8
+    fat_g: 11.9
     satFat_g: 1.4
-    carbs_g: 44.2
+    carbs_g: 43.9
     fiber_g: 1.1
-    sugar_g: 38.9
-    sodium_mg: 27
-    availableCarb_g: 43.1
+    sugar_g: 39.1
+    sodium_mg: 28
+    availableCarb_g: 42.8
   glycemic:
     gi: 63
     gl: 27
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: C
     points: 8
@@ -140,12 +140,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.3
+    nrf: -6.1
     nr: 21.3
     lim: 27.5
     penalties:
       satFat: 2.4
-      freeSugar: 24.7
+      freeSugar: 24.6
       sodium: 0.4
     coverage: 1
     energySources:
@@ -163,8 +163,8 @@ nutrition:
     manganese: 16
     copper: 12
   processing:
-    minimallyProcessedPct: 61.5
-    ultraProcessedPct: 35.1
+    minimallyProcessedPct: 61.2
+    ultraProcessedPct: 35.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -174,21 +174,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.446
+    load: 1.464
     estimatedShare: 0.011
     ratios:
-      oligos: 1.446
+      oligos: 1.464
       fructose: 0.309
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.05
-      gos_g: 0.381
+      fructan_g: 0.051
+      gos_g: 0.386
       excessFructose_g: 0.046
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.478
+      total_g: 0.483
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

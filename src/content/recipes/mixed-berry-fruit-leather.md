@@ -61,22 +61,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 35
-    energyKj: 145
+    energyKj: 147
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 8.7
+    carbs_g: 8.4
     fiber_g: 1.1
     sugar_g: 7.3
     sodium_mg: 0
-    availableCarb_g: 7.6
+    availableCarb_g: 7.4
   glycemic:
     gi: 57
     gl: 4
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: C
     points: 4
@@ -90,21 +90,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 22.5
-    nr: 54.6
-    lim: 32.1
+    nrf: 22.2
+    nr: 53.9
+    lim: 31.7
     penalties:
       satFat: 0.1
-      freeSugar: 31.9
+      freeSugar: 31.6
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "plus 1 tbsp raw honey"
-        pct: 64
+        pct: 63
       - name: "raspberries"
-        pct: 13
+        pct: 14
       - name: "blueberries"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

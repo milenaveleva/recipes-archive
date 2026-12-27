@@ -121,14 +121,14 @@ nutrition:
     fiber_g: 3.1
     sugar_g: 3
     sodium_mg: 1874
-    availableCarb_g: 31.6
+    availableCarb_g: 31.5
   glycemic:
-    gi: 51
-    gl: 16
+    gi: 50
+    gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: C
     points: 3

@@ -135,16 +135,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 895
-    energyKj: 3747
+    energyKcal: 894
+    energyKj: 3742
     protein_g: 44.2
     fat_g: 62
     satFat_g: 17
-    carbs_g: 49.3
+    carbs_g: 47.2
     fiber_g: 18.2
     sugar_g: 22.5
     sodium_mg: 1417
-    availableCarb_g: 31.1
+    availableCarb_g: 29
   glycemic:
     gi: 37
     gl: 10
@@ -167,7 +167,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 38
-    nr: 54.5
+    nr: 54.6
     lim: 16.5
     penalties:
       satFat: 9.5
@@ -177,9 +177,9 @@ nutrition:
     energySources:
       - name: "frozen shelled edamame"
         pct: 26
-      - name: "feta"
-        pct: 23
       - name: "extra virgin olive oil"
+        pct: 24
+      - name: "feta"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder

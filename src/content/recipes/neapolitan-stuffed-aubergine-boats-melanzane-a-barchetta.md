@@ -129,8 +129,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 383
-    energyKj: 1602
+    energyKcal: 387
+    energyKj: 1618
     protein_g: 16.4
     fat_g: 24.2
     satFat_g: 8.9
@@ -160,19 +160,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.5
-    nr: 62
-    lim: 19.6
+    nrf: 42
+    nr: 61.4
+    lim: 19.4
     penalties:
-      satFat: 11.6
+      satFat: 11.5
       freeSugar: 0.3
-      sodium: 7.7
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "mozzarella"
         pct: 25
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 23
       - name: "aubergines"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -199,8 +199,8 @@ nutrition:
     selenium: 18
     iron: 17
   processing:
-    minimallyProcessedPct: 47.7
-    ultraProcessedPct: 9.6
+    minimallyProcessedPct: 48.3
+    ultraProcessedPct: 9.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

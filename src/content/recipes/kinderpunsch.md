@@ -105,16 +105,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 66
-    energyKj: 276
+    energyKcal: 65
+    energyKj: 273
     protein_g: 0.4
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 15.8
+    carbs_g: 14.5
     fiber_g: 0.3
     sugar_g: 13.3
     sodium_mg: 8
-    availableCarb_g: 15.5
+    availableCarb_g: 14.2
   glycemic:
     gi: 50
     gl: 7
@@ -135,13 +135,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.5
-    nr: 64.6
-    lim: 41
+    nrf: 23.8
+    nr: 65.4
+    lim: 41.6
     penalties:
       satFat: 0.2
-      freeSugar: 40.3
-      sodium: 0.5
+      freeSugar: 40.8
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "apple juice"

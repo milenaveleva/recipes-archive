@@ -97,8 +97,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1261
+    energyKcal: 302
+    energyKj: 1262
     protein_g: 9.4
     fat_g: 8
     satFat_g: 3.4
@@ -129,11 +129,11 @@ nutrition:
     band: moderate
     nrf: 18.1
     nr: 32.2
-    lim: 14.2
+    lim: 14.1
     penalties:
       satFat: 5.6
       freeSugar: 7.7
-      sodium: 0.9
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "quick-cooking rolled oats"

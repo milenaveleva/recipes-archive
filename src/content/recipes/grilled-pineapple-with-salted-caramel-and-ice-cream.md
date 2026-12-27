@@ -50,7 +50,7 @@ ingredients:
     quantity: 120
     unit: ml
     item: plant-based cream
-    grams: 120
+    grams: 121.7
     milliliters: 120
     fdcId: 82011214
     matchConfidence: high
@@ -67,19 +67,19 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 536
-    energyKj: 2241
-    protein_g: 3.7
-    fat_g: 29.8
+    energyKcal: 535
+    energyKj: 2240
+    protein_g: 3.8
+    fat_g: 29.9
     satFat_g: 8.3
-    carbs_g: 64.2
+    carbs_g: 63.1
     fiber_g: 2.2
     sugar_g: 58.8
     sodium_mg: 35
-    availableCarb_g: 62
+    availableCarb_g: 60.9
   glycemic:
-    gi: 65
-    gl: 40
+    gi: 64
+    gl: 39
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -97,9 +97,9 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 5.3
+    nrf: 5.4
     nr: 28.7
-    lim: 23.3
+    lim: 23.4
     penalties:
       satFat: 7.7
       freeSugar: 15.3
@@ -126,8 +126,8 @@ nutrition:
     thiamin: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 91.4
-    ultraProcessedPct: 8.6
+    minimallyProcessedPct: 91.3
+    ultraProcessedPct: 8.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -140,18 +140,18 @@ nutrition:
     load: 21.2
     estimatedShare: 0
     ratios:
-      oligos: 0.566
+      oligos: 0.574
       fructose: 21.2
       polyols: 0
       lactose: 2.469
     perServing:
       fructan_g: 0.009
-      gos_g: 0.16
+      gos_g: 0.163
       excessFructose_g: 3.18
       lactose_g: 2.469
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.819
+      total_g: 5.821
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

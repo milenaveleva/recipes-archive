@@ -114,8 +114,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 233
-    energyKj: 976
+    energyKcal: 234
+    energyKj: 979
     protein_g: 6.1
     fat_g: 15.1
     satFat_g: 7.2
@@ -147,11 +147,11 @@ nutrition:
     band: low
     nrf: 9.8
     nr: 30.7
-    lim: 20.9
+    lim: 20.8
     penalties:
-      satFat: 15.4
+      satFat: 15.3
       freeSugar: 2.5
-      sodium: 3.1
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
@@ -166,8 +166,8 @@ nutrition:
     vitA: 13
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 27.8
-    ultraProcessedPct: 43.5
+    minimallyProcessedPct: 27.9
+    ultraProcessedPct: 43.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

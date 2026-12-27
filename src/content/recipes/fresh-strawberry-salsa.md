@@ -89,8 +89,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 17
-    energyKj: 70
+    energyKcal: 18
+    energyKj: 74
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
@@ -113,24 +113,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 10
     band: excellent
-    nrf: 171.1
-    nr: 175.5
-    lim: 4.4
+    nrf: 167.2
+    nr: 171.3
+    lim: 4.1
     penalties:
       satFat: 0.2
-      freeSugar: 3.8
+      freeSugar: 3.6
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "fresh strawberries"
-        pct: 80
+        pct: 81
       - name: "sugar"
         pct: 7
       - name: "spring onion greens"

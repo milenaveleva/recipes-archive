@@ -70,8 +70,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 463
-    energyKj: 1936
+    energyKcal: 464
+    energyKj: 1942
     protein_g: 16.7
     fat_g: 16.9
     satFat_g: 2.5
@@ -101,17 +101,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.3
-    nr: 44.4
-    lim: 4.1
+    nrf: 40.2
+    nr: 44.2
+    lim: 4
     penalties:
-      satFat: 2.7
+      satFat: 2.6
       freeSugar: 0
       sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 60
+        pct: 59
       - name: "extra virgin olive oil"
         pct: 26
       - name: "black mussels"

@@ -82,22 +82,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 47
-    energyKj: 198
+    energyKj: 197
     protein_g: 3.7
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 9.4
+    carbs_g: 8.7
     fiber_g: 4.8
     sugar_g: 3.7
     sodium_mg: 34
-    availableCarb_g: 4.4
+    availableCarb_g: 3.7
   glycemic:
     gi: 36
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 31
+    measuredGiPct: 34
   nutriScore:
     grade: B
     points: -7
@@ -111,8 +111,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 271.4
-    nr: 276.7
+    nrf: 272.2
+    nr: 277.5
     lim: 5.3
     penalties:
       satFat: 0.9
@@ -121,7 +121,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "Brussels sprouts"
-        pct: 38
+        pct: 37
       - name: "asparagus spears"
         pct: 14
       - name: "kale"

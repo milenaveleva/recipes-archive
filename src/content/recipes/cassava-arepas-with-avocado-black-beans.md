@@ -20,7 +20,7 @@ ingredients:
     quantity: 1
     unit: cup
     item: cassava flour
-    grams: 130
+    grams: 130.1
     milliliters: 236.588
     fdcId: 87006184
     matchConfidence: medium
@@ -121,7 +121,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 390
-    energyKj: 1631
+    energyKj: 1632
     protein_g: 5.7
     fat_g: 23.6
     satFat_g: 3.8
@@ -194,10 +194,10 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.989
+    load: 3.991
     estimatedShare: 0.108
     ratios:
-      oligos: 3.989
+      oligos: 3.991
       fructose: 0.172
       polyols: 0
       lactose: 0

@@ -49,7 +49,7 @@ ingredients:
     unit: ml
     item: plant-based whipping cream
     note: whipped
-    grams: 30
+    grams: 30.4
     milliliters: 30
     fdcId: 82011214
     matchConfidence: medium
@@ -66,8 +66,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 439
-    energyKj: 1839
+    energyKcal: 440
+    energyKj: 1842
     protein_g: 6.6
     fat_g: 28.1
     satFat_g: 13.1
@@ -85,7 +85,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: E
-    points: 16
+    points: 15
     category: beverage
     version: "2023"
     coverage: 1
@@ -110,7 +110,7 @@ nutrition:
       - name: "oat milk"
         pct: 21
       - name: "plant-based whipping cream"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -118,9 +118,9 @@ nutrition:
     manganese: 58
     iron: 35
     magnesium: 31
+    vitE: 18
     phosphorus: 18
     zinc: 18
-    vitE: 17
     niacin: 12
     potassium: 10
   processing:
@@ -136,21 +136,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.032
+    load: 1.04
     estimatedShare: 0
     ratios:
-      oligos: 1.032
+      oligos: 1.04
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.083
-      gos_g: 0.226
+      gos_g: 0.228
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.31
+      total_g: 0.312
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

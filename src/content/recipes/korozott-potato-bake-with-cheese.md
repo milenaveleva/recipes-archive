@@ -137,22 +137,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 604
-    energyKj: 2528
+    energyKj: 2529
     protein_g: 29
     fat_g: 34.8
     satFat_g: 18.1
-    carbs_g: 47.1
+    carbs_g: 45.8
     fiber_g: 7
     sugar_g: 5.5
     sodium_mg: 928
-    availableCarb_g: 40.2
+    availableCarb_g: 38.9
   glycemic:
     gi: 67
-    gl: 27
+    gl: 26
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: C
     points: 4
@@ -181,7 +181,7 @@ nutrition:
       - name: "Trappist cheese"
         pct: 24
       - name: "quark"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -206,8 +206,8 @@ nutrition:
     vitE: 17
     folate: 16
   processing:
-    minimallyProcessedPct: 57.7
-    ultraProcessedPct: 28.5
+    minimallyProcessedPct: 57.6
+    ultraProcessedPct: 28.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -76,14 +76,14 @@ nutrition:
     protein_g: 0.9
     fat_g: 4.7
     satFat_g: 4
-    carbs_g: 14.1
+    carbs_g: 13.6
     fiber_g: 2.1
     sugar_g: 11
     sodium_mg: 13
-    availableCarb_g: 12
+    availableCarb_g: 11.5
   glycemic:
     gi: 66
-    gl: 8
+    gl: 7
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -115,7 +115,7 @@ nutrition:
       - name: "simple syrup"
         pct: 22
       - name: "fresh pineapple"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

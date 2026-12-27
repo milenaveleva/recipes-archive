@@ -110,15 +110,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 124
-    energyKj: 521
+    energyKj: 520
     protein_g: 2.5
     fat_g: 6
     satFat_g: 1
-    carbs_g: 16.1
+    carbs_g: 16
     fiber_g: 2
     sugar_g: 6.2
     sodium_mg: 38
-    availableCarb_g: 14.1
+    availableCarb_g: 14
   glycemic:
     gi: 62
     gl: 9
@@ -161,7 +161,7 @@ nutrition:
     vitE: 14
     copper: 14
   processing:
-    minimallyProcessedPct: 94
+    minimallyProcessedPct: 93.9
     ultraProcessedPct: 3.9
     band: minimally-processed
     containsUltraProcessed: true

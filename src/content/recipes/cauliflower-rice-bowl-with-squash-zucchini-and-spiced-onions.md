@@ -276,16 +276,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1331
+    energyKcal: 322
+    energyKj: 1349
     protein_g: 13.7
     fat_g: 2.5
     satFat_g: 0.5
-    carbs_g: 70.4
+    carbs_g: 69.6
     fiber_g: 17.1
     sugar_g: 28.2
     sodium_mg: 48
-    availableCarb_g: 49.1
+    availableCarb_g: 48.3
   glycemic:
     gi: 41
     gl: 19
@@ -307,13 +307,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 178.6
-    nr: 181.1
-    lim: 2.6
+    nrf: 176.2
+    nr: 178.8
+    lim: 2.5
     penalties:
       satFat: 0.8
       freeSugar: 1.1
-      sodium: 0.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "kabocha squash"

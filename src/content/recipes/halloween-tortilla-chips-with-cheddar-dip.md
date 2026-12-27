@@ -81,7 +81,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: whole-wheat flour
-    grams: 16
+    grams: 15
     milliliters: 29.5736
     fdcId: 790085
     matchConfidence: high
@@ -117,23 +117,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1503
-    protein_g: 13.3
+    energyKcal: 358
+    energyKj: 1498
+    protein_g: 13.2
     fat_g: 22.1
     satFat_g: 9.6
-    carbs_g: 29.4
+    carbs_g: 28.9
     fiber_g: 5.3
     sugar_g: 3
     sodium_mg: 541
-    availableCarb_g: 24.1
+    availableCarb_g: 23.6
   glycemic:
-    gi: 54
-    gl: 13
+    gi: 53
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 97
   nutriScore:
     grade: D
     points: 13
@@ -154,11 +154,11 @@ nutrition:
     penalties:
       satFat: 13.4
       freeSugar: 0.5
-      sodium: 6.5
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 40
+        pct: 41
       - name: "cheddar cheese"
         pct: 38
       - name: "extra virgin olive oil"
@@ -180,8 +180,8 @@ nutrition:
     vitE: 13
     vitB6: 11
   processing:
-    minimallyProcessedPct: 16.8
-    ultraProcessedPct: 78.1
+    minimallyProcessedPct: 16.7
+    ultraProcessedPct: 78.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -192,21 +192,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.075
+    load: 1.067
     estimatedShare: 0
     ratios:
-      oligos: 1.075
+      oligos: 1.067
       fructose: 0.192
       polyols: 0.005
       lactose: 0.04
     perServing:
-      fructan_g: 0.192
+      fructan_g: 0.19
       gos_g: 0.13
       excessFructose_g: 0.029
       lactose_g: 0.04
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.392
+      total_g: 0.39
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

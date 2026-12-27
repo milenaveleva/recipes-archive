@@ -133,13 +133,13 @@ nutrition:
     protein_g: 14.4
     fat_g: 11.2
     satFat_g: 2.2
-    carbs_g: 9.2
+    carbs_g: 9
     fiber_g: 4.8
     sugar_g: 3
     sodium_mg: 1417
-    availableCarb_g: 4.4
+    availableCarb_g: 4.3
   glycemic:
-    gi: 25
+    gi: 15
     gl: 1
     giBand: low
     glBand: low
@@ -160,12 +160,12 @@ nutrition:
     score: 7
     band: moderate
     nrf: 59.3
-    nr: 99
+    nr: 99.1
     lim: 39.7
     penalties:
       satFat: 5.9
       freeSugar: 0.6
-      sodium: 33.2
+      sodium: 33.3
     coverage: 0.95
     energySources:
       - name: "tofu"

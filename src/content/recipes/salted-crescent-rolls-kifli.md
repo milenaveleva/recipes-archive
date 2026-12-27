@@ -77,7 +77,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 278
-    energyKj: 1161
+    energyKj: 1162
     protein_g: 10.2
     fat_g: 7.7
     satFat_g: 1.1
@@ -95,7 +95,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -135,8 +135,8 @@ nutrition:
     vitB6: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 99.2
-    ultraProcessedPct: 0.8
+    minimallyProcessedPct: 99.1
+    ultraProcessedPct: 0.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

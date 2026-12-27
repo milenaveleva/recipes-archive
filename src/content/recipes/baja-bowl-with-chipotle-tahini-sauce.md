@@ -200,12 +200,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 535
-    energyKj: 2238
+    energyKcal: 537
+    energyKj: 2247
     protein_g: 16.3
     fat_g: 22.8
     satFat_g: 3.8
-    carbs_g: 73.3
+    carbs_g: 73.2
     fiber_g: 14.3
     sugar_g: 14.9
     sodium_mg: 251
@@ -231,19 +231,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.1
-    nr: 44
-    lim: 7.9
+    nrf: 36
+    nr: 43.8
+    lim: 7.8
     penalties:
       satFat: 3.6
-      freeSugar: 2.3
+      freeSugar: 2.2
       sodium: 2
     coverage: 1
     energySources:
       - name: "tahini"
         pct: 22
       - name: "avocado"
-        pct: 21
+        pct: 20
       - name: "frozen sweet corn"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)

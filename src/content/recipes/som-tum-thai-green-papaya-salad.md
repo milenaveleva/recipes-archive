@@ -113,18 +113,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 334
-    energyKj: 1398
+    energyKcal: 335
+    energyKj: 1400
     protein_g: 12.4
     fat_g: 19
     satFat_g: 2.5
-    carbs_g: 31.9
+    carbs_g: 31.7
     fiber_g: 7
     sugar_g: 20.1
     sodium_mg: 1081
-    availableCarb_g: 24.9
+    availableCarb_g: 24.7
   glycemic:
-    gi: 40
+    gi: 39
     gl: 9
     giBand: low
     glBand: low
@@ -144,19 +144,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63.9
-    nr: 84.4
-    lim: 20.5
+    nrf: 63.8
+    nr: 84.3
+    lim: 20.4
     penalties:
       satFat: 3.7
       freeSugar: 2.7
-      sodium: 14.1
+      sodium: 14
     coverage: 1
     energySources:
       - name: "roasted unsalted peanuts"
         pct: 67
       - name: "green papaya"
-        pct: 17
+        pct: 16
       - name: "cherry tomatoes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)

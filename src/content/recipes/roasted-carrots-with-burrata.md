@@ -58,7 +58,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: basil pesto
-    grams: 30
+    grams: 31.5
     milliliters: 29.5736
     fdcId: 86001958
     matchConfidence: high
@@ -115,16 +115,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 965
-    energyKj: 4036
-    protein_g: 41
-    fat_g: 50.1
+    energyKcal: 967
+    energyKj: 4046
+    protein_g: 41.1
+    fat_g: 50.4
     satFat_g: 16.6
-    carbs_g: 96.3
+    carbs_g: 95.5
     fiber_g: 17.6
     sugar_g: 25.7
-    sodium_mg: 1383
-    availableCarb_g: 78.7
+    sodium_mg: 1390
+    availableCarb_g: 78
   glycemic:
     gi: 47
     gl: 36
@@ -152,7 +152,7 @@ nutrition:
     penalties:
       satFat: 8.6
       freeSugar: 1.2
-      sodium: 6.2
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
@@ -164,13 +164,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitK: 251
+    vitK: 252
     vitA: 244
     manganese: 110
     selenium: 105
     niacin: 82
-    copper: 79
-    vitE: 72
+    copper: 80
+    vitE: 73
     riboflavin: 66
     thiamin: 48
     vitB12: 47
@@ -178,16 +178,16 @@ nutrition:
     vitC: 44
     vitB6: 43
     calcium: 43
+    magnesium: 43
     pantothenicAcid: 42
-    magnesium: 42
     iron: 34
     zinc: 34
     potassium: 32
     folate: 29
     choline: 15
   processing:
-    minimallyProcessedPct: 42.5
-    ultraProcessedPct: 26.8
+    minimallyProcessedPct: 42.3
+    ultraProcessedPct: 26.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -200,18 +200,18 @@ nutrition:
     load: 12.962
     estimatedShare: 1
     ratios:
-      oligos: 6.41
-      fructose: 4.119
+      oligos: 6.427
+      fructose: 4.124
       polyols: 12.962
-      lactose: 7.117
+      lactose: 7.126
     perServing:
-      fructan_g: 1.227
+      fructan_g: 1.231
       gos_g: 0.255
-      excessFructose_g: 0.618
-      lactose_g: 7.117
+      excessFructose_g: 0.619
+      lactose_g: 7.126
       sorbitol_g: 0.268
       mannitol_g: 2.593
-      total_g: 12.079
+      total_g: 12.092
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

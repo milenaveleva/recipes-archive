@@ -94,7 +94,7 @@ ingredients:
     quantity: 0.5
     unit: tbsp
     item: white miso
-    grams: 9
+    grams: 8.6
     milliliters: 7.3934
     fdcId: 81017044
     matchConfidence: high
@@ -124,16 +124,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 508
-    energyKj: 2127
+    energyKcal: 510
+    energyKj: 2135
     protein_g: 21.3
     fat_g: 14.8
     satFat_g: 2
-    carbs_g: 80.3
+    carbs_g: 79.9
     fiber_g: 15.3
     sugar_g: 11
-    sodium_mg: 69
-    availableCarb_g: 64.9
+    sodium_mg: 66
+    availableCarb_g: 64.6
   glycemic:
     gi: 48
     gl: 29
@@ -148,15 +148,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
     score: 6
     band: moderate
-    nrf: 48.3
-    nr: 51.1
+    nrf: 48.2
+    nr: 50.9
     lim: 2.7
     penalties:
       satFat: 2
@@ -175,7 +175,7 @@ nutrition:
   micronutrients:
     manganese: 165
     selenium: 118
-    copper: 86
+    copper: 85
     niacin: 70
     thiamin: 60
     vitC: 49

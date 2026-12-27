@@ -121,8 +121,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 742
-    energyKj: 3104
+    energyKcal: 746
+    energyKj: 3121
     protein_g: 22.4
     fat_g: 40.2
     satFat_g: 8.8
@@ -152,8 +152,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
-    nr: 46.9
+    nrf: 40.2
+    nr: 46.7
     lim: 6.5
     penalties:
       satFat: 5.9
@@ -162,7 +162,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "farro (whole spelt grains)"
-        pct: 35
+        pct: 34
       - name: "extra virgin olive oil"
         pct: 24
       - name: "ricotta"
@@ -191,8 +191,8 @@ nutrition:
     vitA: 23
     calcium: 20
   processing:
-    minimallyProcessedPct: 84.7
-    ultraProcessedPct: 15.3
+    minimallyProcessedPct: 84.8
+    ultraProcessedPct: 15.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

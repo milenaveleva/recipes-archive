@@ -112,8 +112,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 695
-    energyKj: 2907
+    energyKcal: 700
+    energyKj: 2928
     protein_g: 46.1
     fat_g: 40.8
     satFat_g: 6.4
@@ -143,19 +143,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.5
-    nr: 62.9
+    nrf: 57.1
+    nr: 62.5
     lim: 5.4
     penalties:
-      satFat: 4.6
+      satFat: 4.5
       freeSugar: 0
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "gilthead sea bream fillets"
-        pct: 40
+        pct: 39
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 34
       - name: "new potatoes"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)

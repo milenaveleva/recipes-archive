@@ -29,7 +29,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: cassava flour
-    grams: 8
+    grams: 8.1
     milliliters: 14.7868
     fdcId: 87006184
     matchConfidence: medium
@@ -104,22 +104,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 195
-    energyKj: 816
+    energyKj: 818
     protein_g: 4.7
     fat_g: 4
     satFat_g: 0.8
-    carbs_g: 37.2
+    carbs_g: 37
     fiber_g: 4.6
     sugar_g: 2.5
     sodium_mg: 19
-    availableCarb_g: 32.6
+    availableCarb_g: 32.4
   glycemic:
     gi: 79
     gl: 25
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 99
   nutriScore:
     grade: B
     points: 1
@@ -134,8 +134,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.4
-    nr: 58.9
+    nrf: 56.3
+    nr: 58.8
     lim: 2.5
     penalties:
       satFat: 2
@@ -176,12 +176,12 @@ nutrition:
     load: 0.555
     estimatedShare: 0
     ratios:
-      oligos: 0.194
+      oligos: 0.196
       fructose: 0.555
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.037
+      fructan_g: 0.038
       gos_g: 0.001
       excessFructose_g: 0.083
       lactose_g: 0

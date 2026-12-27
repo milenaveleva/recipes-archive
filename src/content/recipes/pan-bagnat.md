@@ -41,7 +41,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: Dijon mustard
-    grams: 15
+    grams: 15.6
     milliliters: 14.7868
     fdcId: 82011013
     matchConfidence: high
@@ -166,15 +166,15 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 454
-    energyKj: 1900
+    energyKcal: 457
+    energyKj: 1912
     protein_g: 24.3
     fat_g: 29.6
     satFat_g: 4.9
     carbs_g: 24.6
     fiber_g: 3.9
     sugar_g: 1.5
-    sodium_mg: 1193
+    sodium_mg: 1198
     availableCarb_g: 20.7
   glycemic:
     gi: 72
@@ -197,9 +197,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.3
-    nr: 40.2
-    lim: 16.9
+    nrf: 23.2
+    nr: 40
+    lim: 16.8
     penalties:
       satFat: 5.4
       freeSugar: 0
@@ -207,7 +207,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 36
+        pct: 35
       - name: "tuna canned in oil"
         pct: 24
       - name: "piece crusty whole-wheat baguette"
@@ -235,7 +235,7 @@ nutrition:
     choline: 12
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 43.5
+    minimallyProcessedPct: 43.8
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

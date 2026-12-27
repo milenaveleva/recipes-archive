@@ -106,15 +106,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 514
-    energyKj: 2150
+    energyKj: 2152
     protein_g: 11.5
     fat_g: 22.1
     satFat_g: 3.1
-    carbs_g: 71.7
+    carbs_g: 71.3
     fiber_g: 9.3
     sugar_g: 28.1
     sodium_mg: 136
-    availableCarb_g: 61.3
+    availableCarb_g: 60.9
   glycemic:
     gi: 63
     gl: 38
@@ -137,11 +137,11 @@ nutrition:
     band: moderate
     nrf: 22.6
     nr: 30.7
-    lim: 8.2
+    lim: 8.1
     penalties:
       satFat: 3
       freeSugar: 4
-      sodium: 1.2
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"

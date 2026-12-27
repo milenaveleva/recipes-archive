@@ -85,16 +85,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 186
-    energyKj: 778
+    energyKcal: 187
+    energyKj: 782
     protein_g: 4.6
     fat_g: 11.7
     satFat_g: 3.5
-    carbs_g: 19.1
+    carbs_g: 19
     fiber_g: 4.7
     sugar_g: 13
     sodium_mg: 4
-    availableCarb_g: 11.6
+    availableCarb_g: 11.5
   glycemic:
     gi: 41
     gl: 5
@@ -116,8 +116,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46
-    nr: 55.7
+    nrf: 45.7
+    nr: 55.4
     lim: 9.7
     penalties:
       satFat: 9.4
@@ -128,7 +128,7 @@ nutrition:
       - name: "almonds"
         pct: 53
       - name: "dried apricots"
-        pct: 27
+        pct: 28
       - name: "coconut flakes"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)

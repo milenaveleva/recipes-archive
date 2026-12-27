@@ -69,18 +69,18 @@ nutrition:
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 20.7
+    carbs_g: 20.3
     fiber_g: 0.5
     sugar_g: 19.6
     sodium_mg: 4
-    availableCarb_g: 20.2
+    availableCarb_g: 19.8
   glycemic:
     gi: 64
     gl: 13
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 98
   nutriScore:
     grade: E
     points: 13
@@ -99,14 +99,14 @@ nutrition:
     lim: 46.3
     penalties:
       satFat: 0.1
-      freeSugar: 45.9
+      freeSugar: 46
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "caster sugar"
         pct: 89
       - name: "rhubarb"
-        pct: 7
+        pct: 6
       - name: "orange juice"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)

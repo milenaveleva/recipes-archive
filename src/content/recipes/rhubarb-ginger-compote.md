@@ -52,23 +52,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 93
-    energyKj: 388
+    energyKcal: 92
+    energyKj: 386
     protein_g: 1
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 21.8
+    carbs_g: 20.5
     fiber_g: 1.7
     sugar_g: 17.9
     sodium_mg: 5
-    availableCarb_g: 20.1
+    availableCarb_g: 18.8
   glycemic:
-    gi: 61
-    gl: 12
+    gi: 60
+    gl: 11
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -1
@@ -84,18 +84,18 @@ nutrition:
     score: 3
     band: low
     nrf: 3.3
-    nr: 40
-    lim: 36.7
+    nr: 40.2
+    lim: 36.8
     penalties:
       satFat: 0.4
-      freeSugar: 36.1
+      freeSugar: 36.2
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "cane sugar"
-        pct: 72
+        pct: 73
       - name: "rhubarb"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

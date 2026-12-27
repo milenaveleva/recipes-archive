@@ -105,7 +105,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 123
-    energyKj: 515
+    energyKj: 516
     protein_g: 3.7
     fat_g: 6.4
     satFat_g: 0.9
@@ -135,12 +135,12 @@ nutrition:
     score: 1
     band: poor
     nrf: -7.4
-    nr: 45.1
-    lim: 52.5
+    nr: 45
+    lim: 52.4
     penalties:
       satFat: 3.6
       freeSugar: 1.5
-      sodium: 47.4
+      sodium: 47.3
     coverage: 1
     energySources:
       - name: "canola oil"

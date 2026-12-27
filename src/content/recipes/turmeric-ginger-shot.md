@@ -60,11 +60,11 @@ nutrition:
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 1.9
+    carbs_g: 1.5
     fiber_g: 0.2
     sugar_g: 0.4
     sodium_mg: 3
-    availableCarb_g: 1.8
+    availableCarb_g: 1.3
   glycemic:
     gi: 34
     gl: 0
@@ -86,8 +86,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 111
-    nr: 121.6
+    nrf: 111.1
+    nr: 121.7
     lim: 10.6
     penalties:
       satFat: 1.4
@@ -98,7 +98,7 @@ nutrition:
       - name: "fresh ginger"
         pct: 48
       - name: "lemon juice"
-        pct: 36
+        pct: 35
       - name: "ground turmeric"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)

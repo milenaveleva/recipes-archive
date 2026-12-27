@@ -77,7 +77,7 @@ ingredients:
     quantity: 1.5
     unit: tsp
     item: white miso
-    grams: 9
+    grams: 8.6
     milliliters: 7.39338
     fdcId: 81017044
     matchConfidence: high
@@ -123,19 +123,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 907
+    energyKcal: 216
+    energyKj: 905
     protein_g: 15.8
     fat_g: 11.6
     satFat_g: 2.6
     carbs_g: 16.1
     fiber_g: 7.9
     sugar_g: 7
-    sodium_mg: 2555
-    availableCarb_g: 8.2
+    sodium_mg: 2551
+    availableCarb_g: 8.1
   glycemic:
-    gi: 44
-    gl: 3
+    gi: 36
+    gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -165,10 +165,10 @@ nutrition:
     energySources:
       - name: "super-firm tofu"
         pct: 42
+      - name: "shiitake mushrooms"
+        pct: 10
       - name: "chili crisp"
         pct: 10
-      - name: "olive oil"
-        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -187,9 +187,8 @@ nutrition:
     iron: 18
     magnesium: 18
     potassium: 14
-    folate: 10
   processing:
-    minimallyProcessedPct: 32.4
+    minimallyProcessedPct: 32.5
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

@@ -83,19 +83,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 359
-    energyKj: 1501
+    energyKcal: 357
+    energyKj: 1495
     protein_g: 6.3
     fat_g: 10.5
     satFat_g: 1.6
-    carbs_g: 64.5
+    carbs_g: 62.7
     fiber_g: 9
     sugar_g: 15.2
     sodium_mg: 19
-    availableCarb_g: 54.7
+    availableCarb_g: 52.9
   glycemic:
     gi: 72
-    gl: 37
+    gl: 36
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -114,8 +114,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.4
-    nr: 48.8
+    nrf: 46.6
+    nr: 49
     lim: 2.4
     penalties:
       satFat: 2.2
@@ -128,7 +128,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 25
       - name: "apples"
-        pct: 14
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

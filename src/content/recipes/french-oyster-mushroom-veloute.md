@@ -79,7 +79,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based cooking cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: high
@@ -128,16 +128,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 343
-    energyKj: 1435
+    energyKcal: 344
+    energyKj: 1439
     protein_g: 11.2
-    fat_g: 15.4
+    fat_g: 15.5
     satFat_g: 2.2
-    carbs_g: 43.2
+    carbs_g: 43
     fiber_g: 6.5
-    sugar_g: 3.6
+    sugar_g: 3.7
     sodium_mg: 1022
-    availableCarb_g: 36.4
+    availableCarb_g: 36.3
   glycemic:
     gi: 66
     gl: 23
@@ -159,13 +159,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.4
+    nrf: 20.5
     nr: 36.9
-    lim: 16.5
+    lim: 16.4
     penalties:
       satFat: 3.2
       freeSugar: 0.3
-      sodium: 13
+      sodium: 12.9
     coverage: 0.98
     energySources:
       - name: "whole-wheat baguette"
@@ -194,8 +194,8 @@ nutrition:
     manganese: 13
     choline: 12
   processing:
-    minimallyProcessedPct: 39.2
-    ultraProcessedPct: 16.8
+    minimallyProcessedPct: 39.1
+    ultraProcessedPct: 17
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -205,21 +205,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.821
+    load: 10.831
     estimatedShare: 0.062
     ratios:
-      oligos: 10.821
+      oligos: 10.831
       fructose: 0.348
       polyols: 1.25
       lactose: 0
     perServing:
       fructan_g: 1.967
-      gos_g: 0.36
+      gos_g: 0.363
       excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0.052
       mannitol_g: 0.25
-      total_g: 2.681
+      total_g: 2.684
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

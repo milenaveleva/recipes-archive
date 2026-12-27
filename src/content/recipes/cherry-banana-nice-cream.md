@@ -65,15 +65,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 294
-    energyKj: 1231
+    energyKj: 1232
     protein_g: 3.2
     fat_g: 0.8
     satFat_g: 0.2
-    carbs_g: 72.6
+    carbs_g: 71.7
     fiber_g: 6.4
     sugar_g: 54.4
     sodium_mg: 2
-    availableCarb_g: 63.6
+    availableCarb_g: 62.7
   glycemic:
     gi: 57
     gl: 36
@@ -96,7 +96,7 @@ nutrition:
     band: moderate
     nrf: 21.5
     nr: 38
-    lim: 16.5
+    lim: 16.4
     penalties:
       satFat: 0.3
       freeSugar: 16.1
@@ -104,9 +104,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "frozen bananas"
-        pct: 38
+        pct: 37
       - name: "frozen pitted sweet cherries"
-        pct: 33
+        pct: 34
       - name: "raw honey"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)

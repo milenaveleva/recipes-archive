@@ -72,8 +72,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 390
-    energyKj: 1633
+    energyKcal: 392
+    energyKj: 1641
     protein_g: 21.1
     fat_g: 20.9
     satFat_g: 7.6
@@ -102,17 +102,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.3
-    nr: 47
-    lim: 14.8
+    nrf: 32.1
+    nr: 46.8
+    lim: 14.7
     penalties:
-      satFat: 9.8
+      satFat: 9.7
       freeSugar: 4.2
       sodium: 0.7
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 45
+        pct: 44
       - name: "pistachios"
         pct: 23
       - name: "dark chocolate"
@@ -138,8 +138,8 @@ nutrition:
     folate: 12
     iron: 11
   processing:
-    minimallyProcessedPct: 85.2
-    ultraProcessedPct: 14.8
+    minimallyProcessedPct: 85.3
+    ultraProcessedPct: 14.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

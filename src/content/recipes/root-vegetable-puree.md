@@ -60,16 +60,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 101
-    energyKj: 421
+    energyKcal: 102
+    energyKj: 425
     protein_g: 2.6
     fat_g: 0.7
     satFat_g: 0
-    carbs_g: 24.6
+    carbs_g: 24.2
     fiber_g: 7.1
     sugar_g: 10.8
     sodium_mg: 101
-    availableCarb_g: 17.5
+    availableCarb_g: 17.2
   glycemic:
     gi: 43
     gl: 7
@@ -90,13 +90,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 182.8
-    nr: 187.3
-    lim: 4.6
+    nrf: 182
+    nr: 186.5
+    lim: 4.5
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 4.4
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "parsnip"

@@ -116,11 +116,11 @@ nutrition:
     availableCarb_g: 59.3
   glycemic:
     gi: 69
-    gl: 40
+    gl: 39
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: A
     points: 0

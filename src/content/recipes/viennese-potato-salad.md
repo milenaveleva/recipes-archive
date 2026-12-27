@@ -88,18 +88,18 @@ nutrition:
     protein_g: 5.6
     fat_g: 9.9
     satFat_g: 0.9
-    carbs_g: 42.8
+    carbs_g: 41.5
     fiber_g: 5.6
     sugar_g: 3.5
     sodium_mg: 287
-    availableCarb_g: 37.2
+    availableCarb_g: 35.9
   glycemic:
     gi: 71
-    gl: 26
+    gl: 25
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: A
     points: 0
@@ -123,7 +123,7 @@ nutrition:
     coverage: 0.99
     energySources:
       - name: "waxy potatoes"
-        pct: 63
+        pct: 62
       - name: "vegetable oil"
         pct: 31
     version: NRF9.3 (vitamin E, free sugars)

@@ -140,23 +140,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 580
-    energyKj: 2426
+    energyKcal: 583
+    energyKj: 2438
     protein_g: 27.5
     fat_g: 29.6
     satFat_g: 11.2
-    carbs_g: 57.3
+    carbs_g: 56.5
     fiber_g: 12.7
     sugar_g: 14.3
     sodium_mg: 578
-    availableCarb_g: 44.6
+    availableCarb_g: 43.8
   glycemic:
-    gi: 63
-    gl: 27
+    gi: 62
+    gl: 26
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: B
     points: 1
@@ -171,11 +171,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43
-    nr: 57
-    lim: 14
+    nrf: 42.8
+    nr: 56.8
+    lim: 13.9
     penalties:
-      satFat: 9.7
+      satFat: 9.6
       freeSugar: 0
       sodium: 4.3
     coverage: 1
@@ -183,7 +183,7 @@ nutrition:
       - name: "grated Trappist cheese"
         pct: 30
       - name: "parsnips"
-        pct: 20
+        pct: 21
       - name: "potatoes"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)

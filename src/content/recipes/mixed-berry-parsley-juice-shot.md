@@ -65,23 +65,23 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 25
-    energyKj: 104
+    energyKcal: 26
+    energyKj: 109
     protein_g: 1
     fat_g: 0.4
     satFat_g: 0
-    carbs_g: 4.9
+    carbs_g: 4.7
     fiber_g: 0.5
     sugar_g: 4
     sodium_mg: 6
-    availableCarb_g: 3.4
+    availableCarb_g: 3.2
   glycemic:
     gi: 35
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 51
   nutriScore:
     grade: B
     points: -2
@@ -93,21 +93,21 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 10
-    band: excellent
-    nrf: 166.7
-    nr: 200.2
-    lim: 33.4
+    score: 9
+    band: high
+    nrf: 163.6
+    nr: 195.4
+    lim: 31.9
     penalties:
       satFat: 0.4
-      freeSugar: 31.9
-      sodium: 1.1
+      freeSugar: 30.4
+      sodium: 1
     coverage: 0
     energySources:
       - name: "strawberries"
-        pct: 29
+        pct: 30
       - name: "raspberries"
-        pct: 27
+        pct: 28
       - name: "blackberries"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)

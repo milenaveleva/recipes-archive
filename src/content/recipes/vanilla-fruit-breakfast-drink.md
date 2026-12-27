@@ -76,23 +76,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 318
-    energyKj: 1329
+    energyKcal: 320
+    energyKj: 1338
     protein_g: 20.1
     fat_g: 6.3
     satFat_g: 0.5
-    carbs_g: 47.1
+    carbs_g: 46.6
     fiber_g: 7.9
     sugar_g: 29.2
     sodium_mg: 579
-    availableCarb_g: 39.2
+    availableCarb_g: 38.7
   glycemic:
     gi: 41
-    gl: 16
+    gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 1
@@ -106,9 +106,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 87.9
-    nr: 100.5
-    lim: 12.7
+    nrf: 87.2
+    nr: 99.8
+    lim: 12.6
     penalties:
       satFat: 0.8
       freeSugar: 3.9
@@ -120,7 +120,7 @@ nutrition:
       - name: "protein powder"
         pct: 24
       - name: "almond milk"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -140,8 +140,8 @@ nutrition:
     riboflavin: 15
     calcium: 10
   processing:
-    minimallyProcessedPct: 53.2
-    ultraProcessedPct: 24.2
+    minimallyProcessedPct: 53.6
+    ultraProcessedPct: 24
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -29,7 +29,7 @@ ingredients:
     quantity: 360
     unit: ml
     item: plant-based cream
-    grams: 360
+    grams: 365.2
     milliliters: 360
     fdcId: 82011214
     matchConfidence: high
@@ -57,7 +57,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 182
-    energyKj: 760
+    energyKj: 761
     protein_g: 2.9
     fat_g: 9.8
     satFat_g: 4.1
@@ -91,16 +91,16 @@ nutrition:
     lim: 16.9
     penalties:
       satFat: 11.3
-      freeSugar: 4
+      freeSugar: 3.9
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "dark chocolate"
-        pct: 48
+        pct: 47
       - name: "oat milk"
         pct: 44
       - name: "plant-based cream"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -110,7 +110,7 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 0.4
-    ultraProcessedPct: 55.9
+    ultraProcessedPct: 56
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -121,21 +121,21 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.596
+    load: 0.599
     estimatedShare: 0
     ratios:
-      oligos: 0.596
+      oligos: 0.599
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.068
-      gos_g: 0.111
+      gos_g: 0.112
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.179
+      total_g: 0.18
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

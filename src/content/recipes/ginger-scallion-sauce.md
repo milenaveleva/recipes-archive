@@ -57,7 +57,7 @@ ingredients:
     quantity: 0.75
     unit: tsp
     item: rice vinegar
-    grams: 4
+    grams: 3.7
     milliliters: 3.69669
     fdcId: 81017016
     matchConfidence: high
@@ -65,7 +65,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 133
-    energyKj: 554
+    energyKj: 555
     protein_g: 0.5
     fat_g: 13.7
     satFat_g: 1.3

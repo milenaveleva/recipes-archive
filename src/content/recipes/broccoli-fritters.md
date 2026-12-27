@@ -38,7 +38,7 @@ ingredients:
     quantity: 100
     unit: ml
     item: plant-based cooking cream
-    grams: 100
+    grams: 101.4
     milliliters: 100
     fdcId: 82011214
     matchConfidence: high
@@ -108,23 +108,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 299
+    energyKcal: 300
     energyKj: 1253
     protein_g: 14.2
-    fat_g: 16.3
+    fat_g: 16.4
     satFat_g: 2.9
-    carbs_g: 27.2
+    carbs_g: 26.3
     fiber_g: 6.1
     sugar_g: 2.7
-    sodium_mg: 117
-    availableCarb_g: 20.7
+    sodium_mg: 118
+    availableCarb_g: 19.8
   glycemic:
-    gi: 63
-    gl: 13
+    gi: 64
+    gl: 12
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -1
@@ -139,7 +139,7 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78
+    nrf: 78.1
     nr: 84.6
     lim: 6.6
     penalties:
@@ -161,7 +161,7 @@ nutrition:
     vitC: 99
     manganese: 55
     selenium: 44
-    vitE: 34
+    vitE: 35
     riboflavin: 30
     niacin: 28
     choline: 28
@@ -178,8 +178,8 @@ nutrition:
     vitA: 14
     potassium: 12
   processing:
-    minimallyProcessedPct: 87.2
-    ultraProcessedPct: 12.8
+    minimallyProcessedPct: 87
+    ultraProcessedPct: 13
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -189,21 +189,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.984
+    load: 3.991
     estimatedShare: 0.194
     ratios:
-      oligos: 3.984
+      oligos: 3.991
       fructose: 1.603
       polyols: 2.306
       lactose: 0.263
     perServing:
       fructan_g: 0.549
-      gos_g: 0.414
+      gos_g: 0.416
       excessFructose_g: 0.241
       lactose_g: 0.263
       sorbitol_g: 0.461
       mannitol_g: 0
-      total_g: 1.927
+      total_g: 1.929
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

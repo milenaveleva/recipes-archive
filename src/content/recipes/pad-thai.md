@@ -172,15 +172,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 679
-    energyKj: 2842
+    energyKj: 2841
     protein_g: 33
     fat_g: 26.3
     satFat_g: 5.1
-    carbs_g: 80.6
+    carbs_g: 80.3
     fiber_g: 5.5
     sugar_g: 15.1
     sodium_mg: 2152
-    availableCarb_g: 75
+    availableCarb_g: 74.8
   glycemic:
     gi: 68
     gl: 51
@@ -215,7 +215,7 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 18
       - name: "large prawns"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -241,7 +241,7 @@ nutrition:
     calcium: 15
     vitA: 12
   processing:
-    minimallyProcessedPct: 97.6
+    minimallyProcessedPct: 97.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

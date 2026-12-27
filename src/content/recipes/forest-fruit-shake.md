@@ -39,7 +39,7 @@ ingredients:
     quantity: 200
     unit: ml
     item: plant-based cooking cream
-    grams: 200
+    grams: 202.9
     milliliters: 200
     fdcId: 82011214
     matchConfidence: high
@@ -55,23 +55,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1071
-    energyKj: 4483
-    protein_g: 36.3
-    fat_g: 59.8
+    energyKcal: 1077
+    energyKj: 4505
+    protein_g: 36.4
+    fat_g: 60.2
     satFat_g: 19.2
-    carbs_g: 101.4
+    carbs_g: 101.5
     fiber_g: 9
-    sugar_g: 66.7
-    sodium_mg: 279
-    availableCarb_g: 92.4
+    sugar_g: 66.8
+    sodium_mg: 280
+    availableCarb_g: 92.5
   glycemic:
     gi: 54
     gl: 50
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 72
   nutriScore:
     grade: D
     points: 9
@@ -85,12 +85,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 16.8
+    nrf: 16.9
     nr: 32.6
-    lim: 15.8
+    lim: 15.7
     penalties:
       satFat: 8.9
-      freeSugar: 5.7
+      freeSugar: 5.6
       sodium: 1.1
     coverage: 1
     energySources:
@@ -104,25 +104,25 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 132
-    vitE: 102
-    copper: 56
+    vitE: 103
+    copper: 57
     vitC: 48
     niacin: 46
     folate: 26
-    magnesium: 25
+    magnesium: 26
+    phosphorus: 25
     thiamin: 24
-    phosphorus: 24
     pantothenicAcid: 22
     vitA: 21
     potassium: 20
+    vitK: 18
     iron: 18
-    vitK: 17
     zinc: 14
     vitB6: 12
     calcium: 11
   processing:
     minimallyProcessedPct: 11
-    ultraProcessedPct: 67.8
+    ultraProcessedPct: 67.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -133,21 +133,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.195
+    load: 5.249
     estimatedShare: 0.033
     ratios:
-      oligos: 5.195
+      oligos: 5.249
       fructose: 5
       polyols: 0
       lactose: 2.155
     perServing:
-      fructan_g: 0.298
-      gos_g: 1.234
+      fructan_g: 0.299
+      gos_g: 1.25
       excessFructose_g: 0.75
       lactose_g: 2.155
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.437
+      total_g: 4.454
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

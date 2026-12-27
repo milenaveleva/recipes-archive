@@ -66,16 +66,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 81
-    energyKj: 340
+    energyKcal: 82
+    energyKj: 342
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 20.1
+    carbs_g: 18.8
     fiber_g: 0.5
     sugar_g: 18.3
     sodium_mg: 3
-    availableCarb_g: 19.6
+    availableCarb_g: 18.3
   glycemic:
     gi: 64
     gl: 12
@@ -97,11 +97,11 @@ nutrition:
     score: 3
     band: low
     nrf: 2.1
-    nr: 45.4
-    lim: 43.3
+    nr: 45.2
+    lim: 43.1
     penalties:
       satFat: 0.1
-      freeSugar: 43.1
+      freeSugar: 42.8
       sodium: 0.2
     coverage: 1
     energySources:
@@ -110,7 +110,7 @@ nutrition:
       - name: "lemon juice"
         pct: 12
       - name: "strawberries"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

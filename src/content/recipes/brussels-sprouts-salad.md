@@ -91,7 +91,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: Dijon mustard
-    grams: 10
+    grams: 10.4
     milliliters: 9.85784
     fdcId: 82011013
     matchConfidence: high
@@ -129,22 +129,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 138
-    energyKj: 579
+    energyKj: 578
     protein_g: 4.5
     fat_g: 10.4
     satFat_g: 1.5
-    carbs_g: 8.4
+    carbs_g: 7.9
     fiber_g: 3.4
     sugar_g: 3.8
-    sodium_mg: 64
-    availableCarb_g: 5
+    sodium_mg: 65
+    availableCarb_g: 4.5
   glycemic:
     gi: 42
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 52
   nutriScore:
     grade: A
     points: -1
@@ -159,8 +159,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.8
-    nr: 91.4
+    nrf: 82.9
+    nr: 91.5
     lim: 8.6
     penalties:
       satFat: 5.5
@@ -173,7 +173,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 33
       - name: "Brussels sprouts"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -186,7 +186,7 @@ nutrition:
     riboflavin: 13
     vitA: 12
   processing:
-    minimallyProcessedPct: 54.6
+    minimallyProcessedPct: 54.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

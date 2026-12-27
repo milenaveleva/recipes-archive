@@ -149,18 +149,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 706
-    energyKj: 2954
+    energyKcal: 707
+    energyKj: 2956
     protein_g: 22.1
     fat_g: 23.1
     satFat_g: 7.3
-    carbs_g: 109.4
+    carbs_g: 109
     fiber_g: 14
     sugar_g: 9.3
     sodium_mg: 658
-    availableCarb_g: 95.2
+    availableCarb_g: 94.9
   glycemic:
-    gi: 66
+    gi: 67
     gl: 62
     giBand: medium
     glBand: high
@@ -180,12 +180,12 @@ nutrition:
     score: 6
     band: moderate
     nrf: 35
-    nr: 44.3
+    nr: 44.2
     lim: 9.2
     penalties:
       satFat: 5.1
       freeSugar: 0
-      sodium: 4.1
+      sodium: 4
     coverage: 1
     energySources:
       - name: "brown jasmine rice"

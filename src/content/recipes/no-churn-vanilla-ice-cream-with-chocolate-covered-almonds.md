@@ -20,7 +20,7 @@ ingredients:
     unit: ml
     item: plant-based whipping cream
     note: chilled
-    grams: 480
+    grams: 486.9
     milliliters: 480
     fdcId: 82011214
     matchConfidence: medium
@@ -52,10 +52,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 698
+    energyKcal: 168
+    energyKj: 703
     protein_g: 3.5
-    fat_g: 11.5
+    fat_g: 11.7
     satFat_g: 1.1
     carbs_g: 12.8
     fiber_g: 1.1
@@ -83,16 +83,16 @@ nutrition:
     score: 5
     band: moderate
     nrf: 22
-    nr: 37.6
-    lim: 15.6
+    nr: 37.5
+    lim: 15.5
     penalties:
       satFat: 3.4
-      freeSugar: 11.9
+      freeSugar: 11.8
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "plant-based whipping cream"
-        pct: 44
+        pct: 45
       - name: "dark chocolate-covered almonds"
         pct: 32
       - name: "caster sugar"
@@ -100,12 +100,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 32
+    vitE: 33
     copper: 16
     manganese: 12
   processing:
-    minimallyProcessedPct: 55.9
-    ultraProcessedPct: 44.1
+    minimallyProcessedPct: 55.4
+    ultraProcessedPct: 44.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -115,21 +115,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.121
-    estimatedShare: 0.193
+    load: 1.134
+    estimatedShare: 0.19
     ratios:
-      oligos: 1.121
+      oligos: 1.134
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.069
-      gos_g: 0.267
+      gos_g: 0.271
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.336
+      total_g: 0.34
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

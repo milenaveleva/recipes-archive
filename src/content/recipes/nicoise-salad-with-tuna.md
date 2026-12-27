@@ -111,19 +111,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 450
-    energyKj: 1882
+    energyKcal: 452
+    energyKj: 1892
     protein_g: 35.7
     fat_g: 18.9
     satFat_g: 3.7
-    carbs_g: 37.8
+    carbs_g: 37
     fiber_g: 7.2
     sugar_g: 5.9
     sodium_mg: 901
-    availableCarb_g: 30.6
+    availableCarb_g: 29.8
   glycemic:
-    gi: 61
-    gl: 18
+    gi: 57
+    gl: 16
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -142,9 +142,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.5
-    nr: 64.3
-    lim: 12.8
+    nrf: 51.3
+    nr: 64
+    lim: 12.7
     penalties:
       satFat: 4.1
       freeSugar: 0
@@ -152,9 +152,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "canned tuna in oil"
-        pct: 43
+        pct: 42
       - name: "potato"
-        pct: 23
+        pct: 22
       - name: "egg"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -183,7 +183,7 @@ nutrition:
     vitD: 15
     calcium: 10
   processing:
-    minimallyProcessedPct: 48.2
+    minimallyProcessedPct: 48.4
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

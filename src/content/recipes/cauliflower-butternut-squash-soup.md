@@ -106,7 +106,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: white miso
-    grams: 25
+    grams: 25.8
     milliliters: 22.1802
     fdcId: 81017044
     matchConfidence: high
@@ -154,18 +154,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 342
-    energyKj: 1433
-    protein_g: 10.2
+    energyKcal: 344
+    energyKj: 1440
+    protein_g: 10.3
     fat_g: 10
     satFat_g: 2
     carbs_g: 58.8
     fiber_g: 10.3
     sugar_g: 16.3
-    sodium_mg: 1296
+    sodium_mg: 1302
     availableCarb_g: 46.2
   glycemic:
-    gi: 57
+    gi: 56
     gl: 26
     giBand: medium
     glBand: high
@@ -185,13 +185,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 100.3
-    nr: 119.9
+    nrf: 99.8
+    nr: 119.3
     lim: 19.6
     penalties:
-      satFat: 2.9
+      satFat: 2.8
       freeSugar: 0.3
-      sodium: 16.5
+      sodium: 16.4
     coverage: 0.98
     energySources:
       - name: "butternut squash"

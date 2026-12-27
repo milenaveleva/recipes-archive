@@ -123,7 +123,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 482
-    energyKj: 2017
+    energyKj: 2018
     protein_g: 18.3
     fat_g: 10.2
     satFat_g: 3
@@ -186,8 +186,8 @@ nutrition:
     vitE: 11
     choline: 10
   processing:
-    minimallyProcessedPct: 74.7
-    ultraProcessedPct: 13.6
+    minimallyProcessedPct: 74.6
+    ultraProcessedPct: 13.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

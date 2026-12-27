@@ -106,19 +106,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 300
-    energyKj: 1257
+    energyKcal: 301
+    energyKj: 1260
     protein_g: 5.9
     fat_g: 11.7
     satFat_g: 1.8
-    carbs_g: 47.8
+    carbs_g: 47
     fiber_g: 9.9
     sugar_g: 13.2
     sodium_mg: 619
-    availableCarb_g: 37.9
+    availableCarb_g: 37
   glycemic:
     gi: 57
-    gl: 21
+    gl: 20
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -137,13 +137,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.9
-    nr: 74
+    nrf: 61.8
+    nr: 73.9
     lim: 12.1
     penalties:
       satFat: 2.9
       freeSugar: 0.2
-      sodium: 9
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"

@@ -67,16 +67,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 961
+    energyKcal: 229
+    energyKj: 959
     protein_g: 4.1
     fat_g: 3.5
     satFat_g: 0.6
-    carbs_g: 46.1
+    carbs_g: 45.7
     fiber_g: 1.6
     sugar_g: 15
     sodium_mg: 90
-    availableCarb_g: 44.5
+    availableCarb_g: 44.1
   glycemic:
     gi: 68
     gl: 30
@@ -107,7 +107,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 49
+        pct: 50
       - name: "brown rice"
         pct: 38
       - name: "blueberries"

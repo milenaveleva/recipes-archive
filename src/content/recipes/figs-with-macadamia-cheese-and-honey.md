@@ -87,16 +87,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 560
-    energyKj: 2343
+    energyKcal: 561
+    energyKj: 2348
     protein_g: 4.9
     fat_g: 26.6
     satFat_g: 4.1
-    carbs_g: 80.9
+    carbs_g: 80.5
     fiber_g: 11.3
     sugar_g: 61.9
     sodium_mg: 10
-    availableCarb_g: 69.6
+    availableCarb_g: 69.2
   glycemic:
     gi: 58
     gl: 40
@@ -118,7 +118,7 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.8
+    nrf: 17.7
     nr: 25.7
     lim: 7.9
     penalties:
@@ -130,7 +130,7 @@ nutrition:
       - name: "fresh figs"
         pct: 46
       - name: "raw macadamia nuts"
-        pct: 44
+        pct: 43
       - name: "raw honey"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)

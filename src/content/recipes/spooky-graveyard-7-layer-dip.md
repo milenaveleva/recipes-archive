@@ -96,22 +96,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 99
-    energyKj: 414
+    energyKj: 416
     protein_g: 4.5
     fat_g: 6.1
     satFat_g: 2
-    carbs_g: 7.6
+    carbs_g: 7.5
     fiber_g: 2.3
     sugar_g: 2.1
     sodium_mg: 430
-    availableCarb_g: 5.3
+    availableCarb_g: 5.2
   glycemic:
-    gi: 34
+    gi: 33
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 62
   nutriScore:
     grade: C
     points: 5
@@ -119,19 +119,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 5
     band: moderate
-    nrf: 26.7
-    nr: 57.5
-    lim: 30.9
+    nrf: 26.6
+    nr: 57.3
+    lim: 30.7
     penalties:
       satFat: 10
       freeSugar: 2
-      sodium: 18.9
+      sodium: 18.8
     coverage: 1
     energySources:
       - name: "guacamole"
@@ -144,7 +144,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 1.8
-    ultraProcessedPct: 64.3
+    ultraProcessedPct: 64.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

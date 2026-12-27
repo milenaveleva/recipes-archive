@@ -96,23 +96,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 696
+    energyKcal: 170
+    energyKj: 710
     protein_g: 5.8
     fat_g: 1.2
     satFat_g: 0.2
-    carbs_g: 36.5
+    carbs_g: 35
     fiber_g: 7.2
     sugar_g: 24.8
     sodium_mg: 32
-    availableCarb_g: 29.3
+    availableCarb_g: 27.7
   glycemic:
     gi: 42
     gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -4
@@ -127,17 +127,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 135.1
-    nr: 147.7
-    lim: 12.6
+    nrf: 132.3
+    nr: 144.7
+    lim: 12.4
     penalties:
       satFat: 0.6
-      freeSugar: 11.2
+      freeSugar: 10.9
       sodium: 0.8
     coverage: 1
     energySources:
       - name: "heirloom tomatoes"
-        pct: 50
+        pct: 51
       - name: "raw honey"
         pct: 21
       - name: "English cucumber"

@@ -43,7 +43,7 @@ ingredients:
     quantity: 45
     unit: ml
     item: cranberry juice
-    grams: 46
+    grams: 48.1
     milliliters: 45
     fdcId: 2003594
     matchConfidence: medium
@@ -52,7 +52,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: light brown sugar
-    grams: 25.1
+    grams: 27.5
     milliliters: 29.5736
     fdcId: 81003004
     matchConfidence: high
@@ -86,16 +86,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1187
+    energyKcal: 285
+    energyKj: 1192
     protein_g: 5
     fat_g: 16.4
     satFat_g: 1.5
-    carbs_g: 31.3
+    carbs_g: 31.6
     fiber_g: 4.2
-    sugar_g: 22
+    sugar_g: 22.3
     sodium_mg: 11
-    availableCarb_g: 27
+    availableCarb_g: 27.4
   glycemic:
     gi: 51
     gl: 14
@@ -116,17 +116,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.3
-    nr: 23.4
-    lim: 5.1
+    nrf: 18
+    nr: 23.3
+    lim: 5.3
     penalties:
       satFat: 2.6
-      freeSugar: 2.3
+      freeSugar: 2.5
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "toasted walnut halves"
-        pct: 60
+        pct: 59
       - name: "raisins"
         pct: 24
       - name: "jicama"

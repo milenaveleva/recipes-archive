@@ -114,19 +114,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 638
-    energyKj: 2671
+    energyKcal: 633
+    energyKj: 2649
     protein_g: 19.2
     fat_g: 1.2
     satFat_g: 0.3
-    carbs_g: 147.7
+    carbs_g: 142.4
     fiber_g: 19.6
     sugar_g: 8.4
     sodium_mg: 82
-    availableCarb_g: 127.8
+    availableCarb_g: 122.5
   glycemic:
     gi: 80
-    gl: 101
+    gl: 97
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -145,8 +145,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.6
-    nr: 81.4
+    nrf: 81.3
+    nr: 82.1
     lim: 0.8
     penalties:
       satFat: 0.3

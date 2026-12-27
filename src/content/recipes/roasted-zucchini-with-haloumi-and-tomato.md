@@ -89,15 +89,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 152
-    energyKj: 635
+    energyKj: 637
     protein_g: 8.9
     fat_g: 10.7
     satFat_g: 6.7
-    carbs_g: 5.7
+    carbs_g: 5.5
     fiber_g: 1.4
     sugar_g: 4.1
     sodium_mg: 422
-    availableCarb_g: 4.3
+    availableCarb_g: 4.1
   glycemic:
     gi: 11
     gl: 0
@@ -119,13 +119,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.5
-    nr: 69.8
-    lim: 34.3
+    nrf: 35.4
+    nr: 69.6
+    lim: 34.2
     penalties:
-      satFat: 22.1
+      satFat: 22
       freeSugar: 0.1
-      sodium: 12.1
+      sodium: 12
     coverage: 1
     energySources:
       - name: "haloumi"
@@ -148,7 +148,7 @@ nutrition:
     manganese: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 25.1
+    minimallyProcessedPct: 25.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

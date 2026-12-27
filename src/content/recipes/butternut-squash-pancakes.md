@@ -48,7 +48,7 @@ ingredients:
     quantity: 0.25
     unit: cup
     item: cassava flour
-    grams: 32
+    grams: 32.5
     milliliters: 59.147
     fdcId: 87006184
     matchConfidence: medium
@@ -91,16 +91,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 392
-    energyKj: 1640
+    energyKcal: 394
+    energyKj: 1648
     protein_g: 2.2
     fat_g: 0.4
     satFat_g: 0.1
-    carbs_g: 97.9
-    fiber_g: 5.9
+    carbs_g: 98.3
+    fiber_g: 6
     sugar_g: 38.5
     sodium_mg: 375
-    availableCarb_g: 91.9
+    availableCarb_g: 92.4
   glycemic:
     gi: 63
     gl: 58
@@ -121,21 +121,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.9
-    nr: 59
+    nrf: 36.8
+    nr: 58.8
     lim: 22
     penalties:
       satFat: 0.1
-      freeSugar: 17.8
-      sodium: 4.2
+      freeSugar: 17.7
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "raw honey"
         pct: 36
       - name: "cassava flour"
-        pct: 28
-      - name: "arrowroot flour"
-        pct: 17
+        pct: 29
+      - name: "butternut squash"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -167,18 +167,18 @@ nutrition:
     load: 15.297
     estimatedShare: 0
     ratios:
-      oligos: 3.419
+      oligos: 3.453
       fructose: 15.296
       polyols: 9.013
       lactose: 0
     perServing:
-      fructan_g: 0.651
-      gos_g: 0.059
+      fructan_g: 0.658
+      gos_g: 0.06
       excessFructose_g: 2.294
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 1.803
-      total_g: 4.808
+      total_g: 4.814
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

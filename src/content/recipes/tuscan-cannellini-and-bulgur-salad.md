@@ -143,17 +143,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 670
-    energyKj: 2803
+    energyKj: 2804
     protein_g: 24.8
     fat_g: 24.6
     satFat_g: 4.8
-    carbs_g: 94.8
+    carbs_g: 93.5
     fiber_g: 14.8
     sugar_g: 15.2
     sodium_mg: 730
-    availableCarb_g: 80
+    availableCarb_g: 78.7
   glycemic:
-    gi: 41
+    gi: 42
     gl: 32
     giBand: low
     glBand: high
@@ -187,7 +187,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 18
       - name: "sun-dried tomatoes"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

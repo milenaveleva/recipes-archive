@@ -101,23 +101,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 263
-    energyKj: 1102
+    energyKcal: 265
+    energyKj: 1110
     protein_g: 11.2
     fat_g: 10.2
     satFat_g: 2.5
-    carbs_g: 33.4
+    carbs_g: 33.1
     fiber_g: 3.2
     sugar_g: 5.9
     sodium_mg: 605
-    availableCarb_g: 30.2
+    availableCarb_g: 29.9
   glycemic:
     gi: 64
     gl: 19
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: A
     points: 0
@@ -132,13 +132,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.2
-    nr: 52.9
-    lim: 14.8
+    nrf: 37.9
+    nr: 52.6
+    lim: 14.7
     penalties:
       satFat: 4.7
       freeSugar: 0.1
-      sodium: 10
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "new potatoes"

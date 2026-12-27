@@ -102,16 +102,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1567
+    energyKcal: 375
+    energyKj: 1568
     protein_g: 20
     fat_g: 25.4
     satFat_g: 6.6
-    carbs_g: 17.7
+    carbs_g: 17.3
     fiber_g: 2.5
     sugar_g: 2.5
     sodium_mg: 323
-    availableCarb_g: 15.2
+    availableCarb_g: 14.8
   glycemic:
     gi: 72
     gl: 10
@@ -133,13 +133,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.9
+    nrf: 28.8
     nr: 42.4
     lim: 13.5
     penalties:
       satFat: 8.8
       freeSugar: 1
-      sodium: 3.8
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "eggs"

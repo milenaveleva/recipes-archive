@@ -163,7 +163,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: white miso
-    grams: 26
+    grams: 25.8
     milliliters: 22.1802
     fdcId: 81017044
     matchConfidence: high
@@ -198,19 +198,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 434
-    energyKj: 1815
+    energyKcal: 433
+    energyKj: 1814
     protein_g: 25.9
     fat_g: 4.1
     satFat_g: 0.7
-    carbs_g: 82.1
+    carbs_g: 81.5
     fiber_g: 17.5
     sugar_g: 14.3
-    sodium_mg: 525
-    availableCarb_g: 64.6
+    sodium_mg: 523
+    availableCarb_g: 64.1
   glycemic:
-    gi: 31
-    gl: 19
+    gi: 30
+    gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -229,13 +229,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.3
-    nr: 89.5
+    nrf: 83.4
+    nr: 89.6
     lim: 6.2
     penalties:
       satFat: 0.8
       freeSugar: 0.2
-      sodium: 5.3
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "brown lentils"

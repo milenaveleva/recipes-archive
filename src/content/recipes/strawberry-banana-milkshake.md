@@ -62,19 +62,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 435
-    energyKj: 1819
+    energyKcal: 441
+    energyKj: 1845
     protein_g: 6.5
     fat_g: 1.9
     satFat_g: 0.7
-    carbs_g: 103.8
+    carbs_g: 102.8
     fiber_g: 15.2
     sugar_g: 69.5
     sodium_mg: 259
-    availableCarb_g: 87
+    availableCarb_g: 86
   glycemic:
     gi: 47
-    gl: 42
+    gl: 41
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -92,19 +92,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 87.1
-    nr: 106.6
-    lim: 19.5
+    nrf: 85.9
+    nr: 105.1
+    lim: 19.2
     penalties:
       satFat: 0.8
-      freeSugar: 16.1
+      freeSugar: 15.8
       sodium: 2.6
     coverage: 1
     energySources:
       - name: "frozen bananas"
-        pct: 51
+        pct: 50
       - name: "strawberries"
-        pct: 22
+        pct: 23
       - name: "raw honey"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)

@@ -221,16 +221,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 469
-    energyKj: 1962
+    energyKcal: 470
+    energyKj: 1965
     protein_g: 10.1
     fat_g: 22.7
     satFat_g: 4.4
-    carbs_g: 61.1
+    carbs_g: 60.7
     fiber_g: 10
     sugar_g: 7.8
     sodium_mg: 72
-    availableCarb_g: 51.1
+    availableCarb_g: 50.7
   glycemic:
     gi: 60
     gl: 30
@@ -252,11 +252,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.2
-    nr: 51.6
+    nrf: 46.1
+    nr: 51.5
     lim: 5.4
     penalties:
-      satFat: 4.7
+      satFat: 4.6
       freeSugar: 0.1
       sodium: 0.7
     coverage: 1
@@ -264,7 +264,7 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 26
       - name: "corn tortillas"
-        pct: 25
+        pct: 24
       - name: "avocado flesh"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)

@@ -61,7 +61,7 @@ ingredients:
     quantity: 100
     unit: ml
     item: plant-based cooking cream
-    grams: 100
+    grams: 101.4
     milliliters: 100
     fdcId: 82011214
     matchConfidence: high
@@ -119,16 +119,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 634
-    energyKj: 2654
+    energyKcal: 636
+    energyKj: 2662
     protein_g: 42.8
-    fat_g: 46.6
+    fat_g: 46.7
     satFat_g: 8.5
-    carbs_g: 12.2
+    carbs_g: 12.1
     fiber_g: 2.6
     sugar_g: 6
     sodium_mg: 796
-    availableCarb_g: 9.7
+    availableCarb_g: 9.5
   glycemic:
     gi: 27
     gl: 2
@@ -150,17 +150,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.6
-    nr: 45.9
+    nrf: 33.5
+    nr: 45.8
     lim: 12.3
     penalties:
       satFat: 6.7
       freeSugar: 0.2
-      sodium: 5.5
+      sodium: 5.4
     coverage: 0.99
     energySources:
       - name: "salmon fillet"
-        pct: 63
+        pct: 62
       - name: "plant-based cooking cream"
         pct: 12
       - name: "rapeseed oil"
@@ -190,8 +190,8 @@ nutrition:
     zinc: 12
     iron: 11
   processing:
-    minimallyProcessedPct: 87
-    ultraProcessedPct: 12.1
+    minimallyProcessedPct: 86.8
+    ultraProcessedPct: 12.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,21 +201,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.957
+    load: 12.971
     estimatedShare: 0.051
     ratios:
-      oligos: 12.957
+      oligos: 12.971
       fructose: 1.174
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 2.323
-      gos_g: 0.363
+      gos_g: 0.367
       excessFructose_g: 0.176
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.862
+      total_g: 2.866
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

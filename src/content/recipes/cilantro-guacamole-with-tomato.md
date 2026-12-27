@@ -80,7 +80,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 291
-    energyKj: 1218
+    energyKj: 1219
     protein_g: 3.6
     fat_g: 26
     satFat_g: 4.9
@@ -88,7 +88,7 @@ nutrition:
     fiber_g: 11.3
     sugar_g: 2.2
     sodium_mg: 7
-    availableCarb_g: 5.1
+    availableCarb_g: 5
   glycemic:
     gi: 12
     gl: 1
@@ -111,7 +111,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 40
-    nr: 48.6
+    nr: 48.5
     lim: 8.6
     penalties:
       satFat: 8.4
@@ -120,7 +120,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "avocados"
-        pct: 96
+        pct: 95
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

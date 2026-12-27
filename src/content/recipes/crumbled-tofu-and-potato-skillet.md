@@ -124,19 +124,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 500
-    energyKj: 2091
+    energyKcal: 499
+    energyKj: 2088
     protein_g: 34.9
     fat_g: 28.9
     satFat_g: 3.8
-    carbs_g: 29.1
+    carbs_g: 28.3
     fiber_g: 8.4
     sugar_g: 4
     sodium_mg: 567
-    availableCarb_g: 20.7
+    availableCarb_g: 19.9
   glycemic:
-    gi: 61
-    gl: 12
+    gi: 58
+    gl: 11
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -155,8 +155,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.1
-    nr: 84.8
+    nrf: 76.2
+    nr: 85
     lim: 8.8
     penalties:
       satFat: 3.8
@@ -165,7 +165,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 52
+        pct: 53
       - name: "avocado oil"
         pct: 24
       - name: "Yukon Gold potato"
@@ -193,7 +193,7 @@ nutrition:
     riboflavin: 27
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 46
+    minimallyProcessedPct: 45.9
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

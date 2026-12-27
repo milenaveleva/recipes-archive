@@ -103,23 +103,23 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 403
-    energyKj: 1686
+    energyKcal: 412
+    energyKj: 1722
     protein_g: 7.3
     fat_g: 3.1
     satFat_g: 1.3
-    carbs_g: 93.8
+    carbs_g: 91.9
     fiber_g: 13.7
     sugar_g: 76.7
     sodium_mg: 86
-    availableCarb_g: 79.1
+    availableCarb_g: 77.2
   glycemic:
     gi: 36
     gl: 28
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: 0
@@ -133,9 +133,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.1
-    nr: 39.1
-    lim: 3.1
+    nrf: 35.3
+    nr: 38.3
+    lim: 3
     penalties:
       satFat: 1.6
       freeSugar: 0.5
@@ -143,7 +143,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "tart apples"
-        pct: 77
+        pct: 78
       - name: "Greek yogurt"
         pct: 12
       - name: "cucumber"

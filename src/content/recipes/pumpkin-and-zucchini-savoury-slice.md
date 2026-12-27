@@ -131,8 +131,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 221
-    energyKj: 927
+    energyKcal: 223
+    energyKj: 932
     protein_g: 12.3
     fat_g: 9.2
     satFat_g: 3.6
@@ -161,13 +161,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63.5
-    nr: 76.7
-    lim: 13.2
+    nrf: 63.1
+    nr: 76.2
+    lim: 13.1
     penalties:
       satFat: 8.1
       freeSugar: 1.9
-      sodium: 3.2
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "eggs"
@@ -198,8 +198,8 @@ nutrition:
     magnesium: 11
     copper: 11
   processing:
-    minimallyProcessedPct: 74.3
-    ultraProcessedPct: 25.7
+    minimallyProcessedPct: 74.5
+    ultraProcessedPct: 25.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

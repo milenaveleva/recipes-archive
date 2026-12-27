@@ -94,7 +94,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 13
-    energyKj: 54
+    energyKj: 56
     protein_g: 0.4
     fat_g: 0.2
     satFat_g: 0
@@ -124,25 +124,25 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 141.7
-    nr: 159.3
-    lim: 17.6
+    nrf: 136.6
+    nr: 153.6
+    lim: 17
     penalties:
-      satFat: 1.1
-      freeSugar: 7.4
-      sodium: 9.2
+      satFat: 1
+      freeSugar: 7.1
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "canned tomato purée"
-        pct: 55
+        pct: 57
       - name: "dried chipotle chillies"
-        pct: 30
+        pct: 29
       - name: "sugar"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 44.8
+    minimallyProcessedPct: 43.2
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

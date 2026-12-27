@@ -123,15 +123,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 194
-    energyKj: 812
+    energyKj: 813
     protein_g: 3.9
     fat_g: 9.9
     satFat_g: 4.1
-    carbs_g: 22.5
+    carbs_g: 22.2
     fiber_g: 1
     sugar_g: 12.3
     sodium_mg: 177
-    availableCarb_g: 21.5
+    availableCarb_g: 21.2
   glycemic:
     gi: 50
     gl: 11
@@ -157,7 +157,7 @@ nutrition:
     lim: 24.1
     penalties:
       satFat: 10.5
-      freeSugar: 9.7
+      freeSugar: 9.6
       sodium: 4
     coverage: 1
     energySources:
@@ -170,8 +170,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 37.8
-    ultraProcessedPct: 62.2
+    minimallyProcessedPct: 37.9
+    ultraProcessedPct: 62.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -111,15 +111,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 187
-    energyKj: 783
+    energyKj: 784
     protein_g: 7.3
     fat_g: 8.2
     satFat_g: 1.4
-    carbs_g: 24.8
+    carbs_g: 24.2
     fiber_g: 7.1
     sugar_g: 9.4
     sodium_mg: 626
-    availableCarb_g: 17.4
+    availableCarb_g: 16.8
   glycemic:
     gi: 42
     gl: 7
@@ -141,8 +141,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 117
-    nr: 135.4
+    nrf: 116.9
+    nr: 135.3
     lim: 18.4
     penalties:
       satFat: 3.6
@@ -153,7 +153,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 32
       - name: "kohlrabi"
-        pct: 29
+        pct: 28
       - name: "whole-wheat flour"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -173,8 +173,8 @@ nutrition:
     folate: 12
     phosphorus: 12
   processing:
-    minimallyProcessedPct: 89
-    ultraProcessedPct: 8.4
+    minimallyProcessedPct: 88.7
+    ultraProcessedPct: 8.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

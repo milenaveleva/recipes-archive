@@ -111,7 +111,7 @@ ingredients:
     quantity: 300
     unit: ml
     item: plant-based whipping cream
-    grams: 300
+    grams: 304.3
     milliliters: 300
     fdcId: 82011214
     matchConfidence: medium
@@ -128,19 +128,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1402
+    energyKcal: 336
+    energyKj: 1406
     protein_g: 6.5
-    fat_g: 9.8
+    fat_g: 9.9
     satFat_g: 1.1
-    carbs_g: 57.2
+    carbs_g: 54.7
     fiber_g: 3.6
     sugar_g: 48.5
-    sodium_mg: 57
-    availableCarb_g: 53.5
+    sodium_mg: 58
+    availableCarb_g: 51.1
   glycemic:
     gi: 59
-    gl: 32
+    gl: 30
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -158,7 +158,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.3
+    nrf: 30.4
     nr: 56.6
     lim: 26.2
     penalties:
@@ -188,8 +188,8 @@ nutrition:
     magnesium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 77.1
-    ultraProcessedPct: 22.9
+    minimallyProcessedPct: 76.8
+    ultraProcessedPct: 23.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -202,18 +202,18 @@ nutrition:
     load: 18.066
     estimatedShare: 0
     ratios:
-      oligos: 1.5
+      oligos: 1.514
       fructose: 18.063
       polyols: 0.004
       lactose: 0.016
     perServing:
       fructan_g: 0.037
-      gos_g: 0.413
+      gos_g: 0.417
       excessFructose_g: 2.709
       lactose_g: 0.016
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 3.176
+      total_g: 3.18
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

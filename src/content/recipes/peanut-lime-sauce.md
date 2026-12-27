@@ -81,7 +81,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: light brown sugar
-    grams: 25.1
+    grams: 27.5
     milliliters: 29.5736
     fdcId: 81003004
     matchConfidence: high
@@ -97,26 +97,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 314
-    energyKj: 1312
+    energyKcal: 315
+    energyKj: 1317
     protein_g: 5
     fat_g: 29
     satFat_g: 4.8
-    carbs_g: 8.7
+    carbs_g: 9
     fiber_g: 1
-    sugar_g: 5.2
+    sugar_g: 5.5
     sodium_mg: 497
-    availableCarb_g: 7.7
+    availableCarb_g: 8
   glycemic:
-    gi: 43
+    gi: 36
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 83
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 1
@@ -128,12 +128,12 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 2.6
-    nr: 19.3
-    lim: 16.6
+    nrf: 2.4
+    nr: 19.2
+    lim: 16.7
     penalties:
-      satFat: 7.7
-      freeSugar: 2.1
+      satFat: 7.6
+      freeSugar: 2.2
       sodium: 6.9
     coverage: 1
     energySources:
@@ -142,7 +142,7 @@ nutrition:
       - name: "smooth peanut butter"
         pct: 34
       - name: "toasted sesame oil"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

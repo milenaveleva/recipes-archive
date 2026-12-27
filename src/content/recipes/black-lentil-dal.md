@@ -157,7 +157,7 @@ ingredients:
     quantity: 240
     unit: ml
     item: plant-based cooking cream
-    grams: 240
+    grams: 243.5
     milliliters: 240
     fdcId: 82011214
     matchConfidence: high
@@ -205,12 +205,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 537
-    energyKj: 2248
+    energyKcal: 539
+    energyKj: 2257
     protein_g: 31.9
-    fat_g: 15.5
+    fat_g: 15.7
     satFat_g: 2.2
-    carbs_g: 82.5
+    carbs_g: 82.4
     fiber_g: 29.9
     sugar_g: 11.8
     sodium_mg: 1111
@@ -236,8 +236,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.8
-    nr: 78.5
+    nrf: 66.7
+    nr: 78.3
     lim: 11.6
     penalties:
       satFat: 2
@@ -246,7 +246,7 @@ nutrition:
     coverage: 0.98
     energySources:
       - name: "black lentils"
-        pct: 54
+        pct: 53
       - name: "plant-based cooking cream"
         pct: 23
       - name: "sweet potato"
@@ -257,25 +257,25 @@ nutrition:
     selenium: 115
     copper: 105
     manganese: 104
+    vitK: 100
     riboflavin: 100
-    vitK: 99
     niacin: 54
     vitE: 50
     iron: 49
     vitC: 41
     vitB6: 38
     zinc: 38
+    vitA: 34
     thiamin: 34
     pantothenicAcid: 34
     magnesium: 34
     phosphorus: 34
-    vitA: 33
     potassium: 32
-    folate: 29
+    folate: 30
     calcium: 13
   processing:
-    minimallyProcessedPct: 69.5
-    ultraProcessedPct: 28.8
+    minimallyProcessedPct: 69.2
+    ultraProcessedPct: 29.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -286,21 +286,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.413
+    load: 16.435
     estimatedShare: 0.336
     ratios:
-      oligos: 16.413
+      oligos: 16.435
       fructose: 0.16
       polyols: 0.11
       lactose: 0
     perServing:
-      fructan_g: 2.627
-      gos_g: 1.089
+      fructan_g: 2.628
+      gos_g: 1.095
       excessFructose_g: 0.024
       lactose_g: 0
       sorbitol_g: 0.022
       mannitol_g: 0
-      total_g: 3.762
+      total_g: 3.769
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

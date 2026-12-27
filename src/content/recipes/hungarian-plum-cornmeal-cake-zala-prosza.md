@@ -120,8 +120,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 443
-    energyKj: 1853
+    energyKcal: 445
+    energyKj: 1862
     protein_g: 12.1
     fat_g: 13
     satFat_g: 3.2
@@ -150,13 +150,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.6
-    nr: 30.3
-    lim: 11.8
+    nrf: 18.5
+    nr: 30.2
+    lim: 11.7
     penalties:
       satFat: 3.6
       freeSugar: 7.5
-      sodium: 0.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"

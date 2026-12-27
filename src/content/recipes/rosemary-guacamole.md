@@ -79,8 +79,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 265
-    energyKj: 1110
+    energyKcal: 266
+    energyKj: 1111
     protein_g: 3.3
     fat_g: 23
     satFat_g: 4.3
@@ -88,7 +88,7 @@ nutrition:
     fiber_g: 10.2
     sugar_g: 2.9
     sodium_mg: 8
-    availableCarb_g: 6.2
+    availableCarb_g: 6.1
   glycemic:
     gi: 18
     gl: 1
@@ -120,7 +120,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "ripe avocados"
-        pct: 93
+        pct: 92
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

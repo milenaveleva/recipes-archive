@@ -117,7 +117,7 @@ ingredients:
     quantity: 200
     unit: ml
     item: plant-based cooking cream
-    grams: 200
+    grams: 202.9
     milliliters: 200
     fdcId: 82011214
     matchConfidence: high
@@ -178,23 +178,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1025
+    energyKcal: 246
+    energyKj: 1029
     protein_g: 20.7
-    fat_g: 13.7
+    fat_g: 13.8
     satFat_g: 2.3
-    carbs_g: 10.9
+    carbs_g: 10.4
     fiber_g: 2.4
     sugar_g: 5.8
-    sodium_mg: 1225
-    availableCarb_g: 8.4
+    sodium_mg: 1226
+    availableCarb_g: 7.9
   glycemic:
     gi: 42
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 54
   nutriScore:
     grade: B
     points: 2
@@ -209,17 +209,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.2
-    nr: 68.4
-    lim: 28.2
+    nrf: 40.1
+    nr: 68.2
+    lim: 28.1
     penalties:
       satFat: 4.7
       freeSugar: 1.8
-      sodium: 21.8
+      sodium: 21.7
     coverage: 0.96
     energySources:
       - name: "plant-based cooking cream"
-        pct: 31
+        pct: 32
       - name: "cod fillet"
         pct: 19
       - name: "extra virgin olive oil"
@@ -236,8 +236,8 @@ nutrition:
     copper: 11
     manganese: 11
   processing:
-    minimallyProcessedPct: 64.7
-    ultraProcessedPct: 31.3
+    minimallyProcessedPct: 64.3
+    ultraProcessedPct: 31.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -247,21 +247,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.819
+    load: 8.833
     estimatedShare: 0.112
     ratios:
-      oligos: 8.819
+      oligos: 8.833
       fructose: 0.261
       polyols: 2.056
       lactose: 0
     perServing:
       fructan_g: 1.516
-      gos_g: 0.342
+      gos_g: 0.346
       excessFructose_g: 0.039
       lactose_g: 0
       sorbitol_g: 0.035
       mannitol_g: 0.411
-      total_g: 2.343
+      total_g: 2.347
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

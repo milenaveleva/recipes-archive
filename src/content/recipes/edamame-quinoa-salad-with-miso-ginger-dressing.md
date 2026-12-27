@@ -22,7 +22,7 @@ ingredients:
     quantity: 120
     unit: ml
     item: rice vinegar
-    grams: 120
+    grams: 120.7
     milliliters: 120
     fdcId: 81017016
     matchConfidence: high
@@ -52,7 +52,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: white miso
-    grams: 26
+    grams: 25.8
     milliliters: 22.1802
     fdcId: 81017044
     matchConfidence: high
@@ -149,19 +149,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 621
-    energyKj: 2598
+    energyKcal: 626
+    energyKj: 2619
     protein_g: 28.4
-    fat_g: 21.8
+    fat_g: 21.7
     satFat_g: 2.9
-    carbs_g: 85.7
+    carbs_g: 85.4
     fiber_g: 15.6
     sugar_g: 17.3
-    sodium_mg: 542
-    availableCarb_g: 70.2
+    sodium_mg: 540
+    availableCarb_g: 69.9
   glycemic:
-    gi: 53
-    gl: 36
+    gi: 48
+    gl: 33
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -173,16 +173,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
     score: 7
     band: moderate
-    nrf: 58.1
-    nr: 66.1
-    lim: 8
+    nrf: 57.7
+    nr: 65.6
+    lim: 7.9
     penalties:
       satFat: 2.3
       freeSugar: 1.9
@@ -190,7 +190,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 43
+        pct: 42
       - name: "tahini"
         pct: 14
       - name: "frozen shelled edamame"

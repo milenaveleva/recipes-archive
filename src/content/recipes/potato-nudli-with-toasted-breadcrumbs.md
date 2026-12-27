@@ -72,18 +72,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 384
-    energyKj: 1608
+    energyKj: 1605
     protein_g: 16.4
     fat_g: 5.4
     satFat_g: 1.2
-    carbs_g: 72.4
+    carbs_g: 71.6
     fiber_g: 10
     sugar_g: 3.1
     sodium_mg: 209
-    availableCarb_g: 62.5
+    availableCarb_g: 61.6
   glycemic:
     gi: 75
-    gl: 46
+    gl: 45
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -102,7 +102,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 44.9
-    nr: 49.5
+    nr: 49.6
     lim: 4.7
     penalties:
       satFat: 1.5
@@ -111,7 +111,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 36
+        pct: 37
       - name: "floury potatoes"
         pct: 29
       - name: "whole-wheat breadcrumbs"
@@ -137,8 +137,8 @@ nutrition:
     folate: 14
     vitE: 11
   processing:
-    minimallyProcessedPct: 76.1
-    ultraProcessedPct: 23.9
+    minimallyProcessedPct: 76
+    ultraProcessedPct: 24
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

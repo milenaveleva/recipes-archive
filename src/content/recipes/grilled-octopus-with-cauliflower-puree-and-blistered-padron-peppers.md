@@ -97,7 +97,7 @@ ingredients:
     quantity: 100
     unit: ml
     item: plant-based cooking cream
-    grams: 100
+    grams: 101.4
     milliliters: 100
     fdcId: 82011214
     matchConfidence: high
@@ -139,16 +139,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 547
-    energyKj: 2289
+    energyKcal: 549
+    energyKj: 2296
     protein_g: 25.3
-    fat_g: 44.6
+    fat_g: 44.7
     satFat_g: 6.5
-    carbs_g: 14.6
+    carbs_g: 14.2
     fiber_g: 5.3
     sugar_g: 7
     sodium_mg: 497
-    availableCarb_g: 7.4
+    availableCarb_g: 7
   glycemic:
     gi: 15
     gl: 1
@@ -169,13 +169,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.8
-    nr: 63.7
+    nrf: 53.6
+    nr: 63.5
     lim: 9.9
     penalties:
       satFat: 5.9
       freeSugar: 0.1
-      sodium: 4
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -203,8 +203,8 @@ nutrition:
     choline: 14
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 93
-    ultraProcessedPct: 7
+    minimallyProcessedPct: 92.9
+    ultraProcessedPct: 7.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -217,18 +217,18 @@ nutrition:
     load: 21.128
     estimatedShare: 0.003
     ratios:
-      oligos: 2.187
+      oligos: 2.194
       fructose: 1.395
       polyols: 21.128
       lactose: 0
     perServing:
       fructan_g: 0.317
-      gos_g: 0.168
+      gos_g: 0.17
       excessFructose_g: 0.209
       lactose_g: 0
       sorbitol_g: 0.013
       mannitol_g: 4.226
-      total_g: 4.933
+      total_g: 4.935
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -48,7 +48,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: whole-wheat flour
-    grams: 8
+    grams: 7.5
     milliliters: 14.7868
     fdcId: 790085
     matchConfidence: medium
@@ -127,16 +127,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 458
-    energyKj: 1916
+    energyKcal: 457
+    energyKj: 1913
     protein_g: 15
     fat_g: 22
     satFat_g: 8.9
-    carbs_g: 53.5
+    carbs_g: 52.5
     fiber_g: 7
     sugar_g: 9.4
     sodium_mg: 1640
-    availableCarb_g: 46.4
+    availableCarb_g: 45.5
   glycemic:
     gi: 66
     gl: 25
@@ -168,7 +168,7 @@ nutrition:
     coverage: 0.98
     energySources:
       - name: "whole-wheat baguette"
-        pct: 31
+        pct: 32
       - name: "Camembert"
         pct: 26
       - name: "extra virgin olive oil"
@@ -179,7 +179,7 @@ nutrition:
     selenium: 49
     thiamin: 36
     niacin: 35
-    folate: 33
+    folate: 32
     riboflavin: 31
     vitB6: 25
     copper: 25
@@ -196,7 +196,7 @@ nutrition:
     vitK: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 39.8
+    minimallyProcessedPct: 39.6
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false
@@ -205,21 +205,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 38.082
+    load: 38.076
     estimatedShare: 0.03
     ratios:
-      oligos: 38.082
+      oligos: 38.076
       fructose: 0.114
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 7.186
+      fructan_g: 7.184
       gos_g: 0.532
       excessFructose_g: 0.017
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 7.735
+      total_g: 7.733
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -97,8 +97,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 444
-    energyKj: 1857
+    energyKcal: 449
+    energyKj: 1880
     protein_g: 11.1
     fat_g: 25.9
     satFat_g: 3.8
@@ -106,7 +106,7 @@ nutrition:
     fiber_g: 7.9
     sugar_g: 15.8
     sodium_mg: 424
-    availableCarb_g: 37.7
+    availableCarb_g: 37.6
   glycemic:
     gi: 58
     gl: 21
@@ -128,17 +128,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.4
-    nr: 63.8
-    lim: 9.4
+    nrf: 53.7
+    nr: 63
+    lim: 9.3
     penalties:
       satFat: 4.2
       freeSugar: 1
-      sodium: 4.2
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 40
       - name: "slices whole-wheat bread"
         pct: 32
       - name: "sun-dried tomatoes in oil"
@@ -166,8 +166,8 @@ nutrition:
     zinc: 16
     calcium: 12
   processing:
-    minimallyProcessedPct: 54.7
-    ultraProcessedPct: 32.5
+    minimallyProcessedPct: 55.2
+    ultraProcessedPct: 32.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

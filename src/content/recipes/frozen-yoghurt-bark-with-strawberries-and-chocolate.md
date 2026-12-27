@@ -52,8 +52,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 141
-    energyKj: 588
+    energyKcal: 144
+    energyKj: 602
     protein_g: 5.9
     fat_g: 8.8
     satFat_g: 4.2
@@ -82,19 +82,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35
-    nr: 53.7
-    lim: 18.7
+    nrf: 34.2
+    nr: 52.4
+    lim: 18.2
     penalties:
-      satFat: 15
+      satFat: 14.6
       freeSugar: 2
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "lactose-free plain yoghurt"
-        pct: 52
+        pct: 53
       - name: "dark chocolate"
-        pct: 25
+        pct: 24
       - name: "pumpkin seeds"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -111,8 +111,8 @@ nutrition:
     zinc: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 75.4
-    ultraProcessedPct: 24.6
+    minimallyProcessedPct: 76
+    ultraProcessedPct: 24
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -70,7 +70,7 @@ ingredients:
     quantity: 200
     unit: ml
     item: plant-based cooking cream
-    grams: 200
+    grams: 202.9
     milliliters: 200
     fdcId: 82011214
     matchConfidence: high
@@ -103,7 +103,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: Dijon mustard
-    grams: 5
+    grams: 5.2
     milliliters: 4.92892
     fdcId: 82011013
     matchConfidence: high
@@ -119,16 +119,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 980
-    energyKj: 4101
+    energyKcal: 983
+    energyKj: 4113
     protein_g: 56.5
-    fat_g: 51.8
-    satFat_g: 9.2
-    carbs_g: 76
+    fat_g: 52
+    satFat_g: 9.3
+    carbs_g: 75.7
     fiber_g: 7.9
-    sugar_g: 6.9
-    sodium_mg: 608
-    availableCarb_g: 68.1
+    sugar_g: 7
+    sodium_mg: 611
+    availableCarb_g: 67.7
   glycemic:
     gi: 65
     gl: 43
@@ -150,7 +150,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.7
+    nrf: 33.6
     nr: 41.1
     lim: 7.5
     penalties:
@@ -174,11 +174,11 @@ nutrition:
     selenium: 124
     vitB6: 107
     vitD: 97
-    vitE: 95
+    vitE: 96
     thiamin: 83
     pantothenicAcid: 75
     phosphorus: 73
-    copper: 67
+    copper: 68
     magnesium: 48
     vitC: 42
     riboflavin: 41
@@ -190,8 +190,8 @@ nutrition:
     vitA: 22
     iron: 21
   processing:
-    minimallyProcessedPct: 83.6
-    ultraProcessedPct: 15.7
+    minimallyProcessedPct: 83.3
+    ultraProcessedPct: 15.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -201,21 +201,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.987
+    load: 7.014
     estimatedShare: 0.074
     ratios:
-      oligos: 6.987
+      oligos: 7.014
       fructose: 1.484
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.951
-      gos_g: 0.652
+      fructan_g: 0.952
+      gos_g: 0.659
       excessFructose_g: 0.223
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.826
+      total_g: 1.834
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

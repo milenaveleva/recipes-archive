@@ -119,13 +119,18 @@ export function nonGlycemicShare(scoring: FoodScoring | undefined, food: FoodRec
 }
 
 /** One food's polyphenol subclass contents (src/data/polyphenols.json) and β-carotene (src/data/beta-carotene.json). */
-export type PolyphenolEntry = Partial<Record<(typeof BIOACTIVE_FIELDS)[number], number>> & { source?: string };
+export type PolyphenolEntry = Partial<Record<(typeof BIOACTIVE_FIELDS)[number] | (typeof FILL_ONLY_FIELDS)[number], number>> & { source?: string };
 /** The polyphenol subclass fields merged into a food's nutrient vector. */
 export const POLYPHENOL_FIELDS = [
   'anthocyanidins_mg', 'flavan3ols_mg', 'flavanones_mg', 'flavones_mg', 'flavonols_mg', 'tyrosols_mg', 'isoflavones_mg',
 ] as const;
 /** Every side-table field merged into a food's nutrient vector: the polyphenol subclasses and β-carotene. */
 export const BIOACTIVE_FIELDS = [...POLYPHENOL_FIELDS, 'betaCarotene_ug'] as const;
+/**
+ * Carotenoids the food's own record carries; a side-table value (an assumed zero, polyphenols.json)
+ * only fills a field the record leaves unreported, never replaces a measured one.
+ */
+export const FILL_ONLY_FIELDS = ['betaCryptoxanthin_ug', 'luteinZeaxanthin_ug', 'lycopene_ug'] as const;
 /** Per-fdcId side-table values (bioactiveTable of polyphenols.json and beta-carotene.json). */
 export type PolyphenolTable = Record<string, PolyphenolEntry | string>;
 
@@ -153,6 +158,7 @@ export function nutrientsFor(food: FoodRecord | undefined, polyphenols: Polyphen
   if (!poly || typeof poly !== 'object') return food.n;
   const extra: Partial<NutrientVector> = {};
   for (const f of BIOACTIVE_FIELDS) if (Number.isFinite(poly[f])) extra[f] = poly[f];
+  for (const f of FILL_ONLY_FIELDS) if (Number.isFinite(poly[f]) && !Number.isFinite(food.n[f])) extra[f] = poly[f];
   return { ...food.n, ...extra };
 }
 

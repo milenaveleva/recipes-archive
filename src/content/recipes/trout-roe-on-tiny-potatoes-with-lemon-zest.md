@@ -81,18 +81,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1260
+    energyKcal: 302
+    energyKj: 1262
     protein_g: 10.6
     fat_g: 17.1
     satFat_g: 2.5
-    carbs_g: 27.9
+    carbs_g: 27.1
     fiber_g: 3.5
     sugar_g: 1.7
     sodium_mg: 194
-    availableCarb_g: 24.4
+    availableCarb_g: 23.5
   glycemic:
-    gi: 81
+    gi: 80
     gl: 19
     giBand: high
     glBand: medium
@@ -112,8 +112,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 50.5
+    nrf: 43.4
+    nr: 50.4
     lim: 7
     penalties:
       satFat: 4.1
@@ -124,7 +124,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 40
       - name: "fingerling potatoes"
-        pct: 38
+        pct: 37
       - name: "trout roe"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -141,8 +141,8 @@ nutrition:
     manganese: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 78.5
-    ultraProcessedPct: 4.2
+    minimallyProcessedPct: 78.4
+    ultraProcessedPct: 4.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

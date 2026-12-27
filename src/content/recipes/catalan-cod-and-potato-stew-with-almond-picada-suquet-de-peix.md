@@ -147,16 +147,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 400
-    energyKj: 1675
+    energyKcal: 399
+    energyKj: 1671
     protein_g: 33.5
     fat_g: 15.3
     satFat_g: 2.2
-    carbs_g: 35.5
+    carbs_g: 34.2
     fiber_g: 6.7
     sugar_g: 7.4
     sodium_mg: 814
-    availableCarb_g: 28.8
+    availableCarb_g: 27.5
   glycemic:
     gi: 61
     gl: 16
@@ -178,13 +178,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 53.9
-    nr: 65.6
+    nrf: 54
+    nr: 65.8
     lim: 11.8
     penalties:
       satFat: 2.7
       freeSugar: 0.2
-      sodium: 8.8
+      sodium: 8.9
     coverage: 0.99
     energySources:
       - name: "cod fillet"
@@ -192,7 +192,7 @@ nutrition:
       - name: "potatoes"
         pct: 23
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

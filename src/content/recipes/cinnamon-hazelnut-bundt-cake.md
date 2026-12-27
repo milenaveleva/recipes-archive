@@ -100,7 +100,7 @@ ingredients:
     unit: tbsp
     item: whole-wheat flour
     note: for the tin
-    grams: 8
+    grams: 7.5
     milliliters: 14.7868
     fdcId: 790085
     matchConfidence: medium
@@ -119,11 +119,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 270
-    energyKj: 1129
+    energyKj: 1128
     protein_g: 4.5
     fat_g: 19.8
     satFat_g: 2.2
-    carbs_g: 19.6
+    carbs_g: 19.5
     fiber_g: 2.2
     sugar_g: 9.4
     sodium_mg: 105
@@ -153,7 +153,7 @@ nutrition:
     lim: 12
     penalties:
       satFat: 4.1
-      freeSugar: 6.1
+      freeSugar: 6.2
       sodium: 1.7
     coverage: 1
     energySources:
@@ -183,18 +183,18 @@ nutrition:
     load: 3.501
     estimatedShare: 0
     ratios:
-      oligos: 0.742
+      oligos: 0.74
       fructose: 3.5
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.17
-      gos_g: 0.053
+      fructan_g: 0.169
+      gos_g: 0.052
       excessFructose_g: 0.525
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.748
+      total_g: 0.747
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

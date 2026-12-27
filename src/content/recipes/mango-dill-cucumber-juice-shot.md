@@ -81,7 +81,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: D
     points: 8
@@ -96,8 +96,8 @@ nutrition:
     score: 7
     band: moderate
     nrf: 54.5
-    nr: 97.8
-    lim: 43.3
+    nr: 97.9
+    lim: 43.4
     penalties:
       satFat: 0.7
       freeSugar: 42.4

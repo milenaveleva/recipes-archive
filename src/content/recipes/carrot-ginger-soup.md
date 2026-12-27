@@ -103,18 +103,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 77
-    energyKj: 324
+    energyKj: 322
     protein_g: 2.3
     fat_g: 1.1
     satFat_g: 0.2
-    carbs_g: 16
+    carbs_g: 15.6
     fiber_g: 2.6
     sugar_g: 4.7
     sodium_mg: 525
-    availableCarb_g: 13.4
+    availableCarb_g: 13
   glycemic:
     gi: 50
-    gl: 7
+    gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -133,13 +133,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.1
-    nr: 114.8
-    lim: 31.6
+    nrf: 83.5
+    nr: 115.4
+    lim: 31.8
     penalties:
       satFat: 1.3
       freeSugar: 0.9
-      sodium: 29.5
+      sodium: 29.6
     coverage: 1
     energySources:
       - name: "yellow potatoes"
@@ -157,8 +157,8 @@ nutrition:
     vitK: 11
     copper: 11
   processing:
-    minimallyProcessedPct: 74.6
-    ultraProcessedPct: 25.4
+    minimallyProcessedPct: 74.5
+    ultraProcessedPct: 25.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

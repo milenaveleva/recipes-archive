@@ -206,19 +206,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 358
-    energyKj: 1497
+    energyKcal: 356
+    energyKj: 1491
     protein_g: 11.1
     fat_g: 0.9
     satFat_g: 0.2
-    carbs_g: 82.1
+    carbs_g: 80.3
     fiber_g: 11.2
     sugar_g: 22.4
     sodium_mg: 66
-    availableCarb_g: 70.5
+    availableCarb_g: 68.7
   glycemic:
     gi: 70
-    gl: 48
+    gl: 47
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -237,8 +237,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.1
-    nr: 90.1
+    nrf: 83.4
+    nr: 90.5
     lim: 7.1
     penalties:
       satFat: 0.3
@@ -247,7 +247,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "gold potatoes"
-        pct: 63
+        pct: 62
       - name: "tomato paste"
         pct: 16
       - name: "raw honey"

@@ -20,7 +20,7 @@ ingredients:
     quantity: 240
     unit: ml
     item: plant-based cooking cream
-    grams: 240
+    grams: 243.5
     milliliters: 240
     fdcId: 82011214
     matchConfidence: high
@@ -29,7 +29,7 @@ ingredients:
     quantity: 240
     unit: ml
     item: plant-based cooking cream
-    grams: 240
+    grams: 243.5
     milliliters: 240
     fdcId: 82011214
     matchConfidence: high
@@ -79,9 +79,9 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 111
-    energyKj: 463
+    energyKj: 466
     protein_g: 1.8
-    fat_g: 6.8
+    fat_g: 6.9
     satFat_g: 1.6
     carbs_g: 10.6
     fiber_g: 0.3
@@ -108,19 +108,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -0.2
+    nrf: 0
     nr: 23.8
-    lim: 23.9
+    lim: 23.8
     penalties:
       satFat: 7.4
-      freeSugar: 16.2
+      freeSugar: 16.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
         pct: 37
       - name: "semisweet chocolate"
-        pct: 31
+        pct: 30
       - name: "sugar"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -128,8 +128,8 @@ nutrition:
   micronutrients:
     vitE: 10
   processing:
-    minimallyProcessedPct: 32.5
-    ultraProcessedPct: 67.5
+    minimallyProcessedPct: 32.3
+    ultraProcessedPct: 67.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -140,21 +140,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.503
+    load: 0.51
     estimatedShare: 0
     ratios:
-      oligos: 0.503
+      oligos: 0.51
       fructose: 0
       polyols: 0
       lactose: 0.003
     perServing:
       fructan_g: 0.008
-      gos_g: 0.143
+      gos_g: 0.145
       excessFructose_g: 0
       lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.154
+      total_g: 0.156
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

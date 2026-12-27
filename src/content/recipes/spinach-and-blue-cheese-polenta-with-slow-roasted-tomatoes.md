@@ -98,18 +98,18 @@ nutrition:
     protein_g: 6.4
     fat_g: 9.6
     satFat_g: 3.5
-    carbs_g: 14.4
+    carbs_g: 14.3
     fiber_g: 2.3
     sugar_g: 1.6
     sodium_mg: 459
-    availableCarb_g: 12.1
+    availableCarb_g: 12
   glycemic:
-    gi: 58
+    gi: 59
     gl: 7
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: C
     points: 4
@@ -123,9 +123,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.8
+    nrf: 45.7
     nr: 68.6
-    lim: 22.9
+    lim: 22.8
     penalties:
       satFat: 10.5
       freeSugar: 0.2
@@ -133,7 +133,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "polenta"
-        pct: 30
+        pct: 29
       - name: "blue cheese"
         pct: 21
       - name: "garlic-infused olive oil"

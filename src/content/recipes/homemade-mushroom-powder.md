@@ -45,7 +45,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 47
-    energyKj: 196
+    energyKj: 197
     protein_g: 5.2
     fat_g: 0.7
     satFat_g: 0.1
@@ -74,8 +74,8 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 121.8
-    nr: 124.7
+    nrf: 121.1
+    nr: 124
     lim: 2.9
     penalties:
       satFat: 1.2
@@ -86,9 +86,9 @@ nutrition:
       - name: "porcini mushrooms"
         pct: 43
       - name: "button mushrooms"
-        pct: 29
+        pct: 30
       - name: "shiitake mushrooms"
-        pct: 28
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

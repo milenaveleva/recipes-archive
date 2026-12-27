@@ -158,7 +158,7 @@ ingredients:
     unit: ml
     item: plant-based whipping cream
     note: chilled
-    grams: 360
+    grams: 365.2
     milliliters: 360
     fdcId: 82011214
     matchConfidence: medium
@@ -175,16 +175,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 224
-    energyKj: 938
+    energyKcal: 225
+    energyKj: 943
     protein_g: 7
     fat_g: 5.3
     satFat_g: 1.2
-    carbs_g: 37.4
+    carbs_g: 37.2
     fiber_g: 1.1
     sugar_g: 30
     sodium_mg: 56
-    availableCarb_g: 36.3
+    availableCarb_g: 36.1
   glycemic:
     gi: 64
     gl: 23
@@ -205,19 +205,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 2.2
+    nrf: 2.3
     nr: 28.6
-    lim: 26.4
+    lim: 26.3
     penalties:
       satFat: 2.6
-      freeSugar: 22.7
+      freeSugar: 22.6
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "superfine sugar"
         pct: 33
       - name: "plant-based whipping cream"
-        pct: 15
+        pct: 16
       - name: "lactose-free plain Greek yogurt"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -231,8 +231,8 @@ nutrition:
     vitB12: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 84.6
-    ultraProcessedPct: 15.4
+    minimallyProcessedPct: 84.4
+    ultraProcessedPct: 15.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -242,21 +242,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.442
+    load: 0.448
     estimatedShare: 0
     ratios:
-      oligos: 0.442
+      oligos: 0.448
       fructose: 0.302
       polyols: 0
       lactose: 0.016
     perServing:
       fructan_g: 0.007
-      gos_g: 0.125
+      gos_g: 0.127
       excessFructose_g: 0.045
       lactose_g: 0.016
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.194
+      total_g: 0.196
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

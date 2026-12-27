@@ -108,19 +108,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 313
-    energyKj: 1309
+    energyKcal: 311
+    energyKj: 1302
     protein_g: 6.4
     fat_g: 13.9
     satFat_g: 2.5
-    carbs_g: 47.7
+    carbs_g: 45.2
     fiber_g: 13.5
     sugar_g: 24.7
     sodium_mg: 89
-    availableCarb_g: 33.2
+    availableCarb_g: 30.6
   glycemic:
-    gi: 48
-    gl: 16
+    gi: 47
+    gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -138,12 +138,12 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.1
-    nr: 92.4
-    lim: 9.2
+    nrf: 83.6
+    nr: 92.9
+    lim: 9.3
     penalties:
       satFat: 4
-      freeSugar: 4
+      freeSugar: 4.1
       sodium: 1.2
     coverage: 1
     energySources:
@@ -151,7 +151,7 @@ nutrition:
         pct: 39
       - name: "banana"
         pct: 18
-      - name: "kiwis"
+      - name: "apple"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder

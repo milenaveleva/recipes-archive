@@ -70,7 +70,7 @@ ingredients:
     quantity: 200
     unit: ml
     item: plant-based cooking cream
-    grams: 200
+    grams: 202.9
     milliliters: 200
     fdcId: 82011214
     matchConfidence: high
@@ -118,19 +118,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1951
+    energyKcal: 467
+    energyKj: 1954
     protein_g: 12
-    fat_g: 22
+    fat_g: 22.1
     satFat_g: 3.1
-    carbs_g: 58.3
+    carbs_g: 57.7
     fiber_g: 6.2
     sugar_g: 15.7
     sodium_mg: 911
-    availableCarb_g: 52.1
+    availableCarb_g: 51.5
   glycemic:
     gi: 60
-    gl: 29
+    gl: 28
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -154,7 +154,7 @@ nutrition:
     lim: 15.1
     penalties:
       satFat: 3.3
-      freeSugar: 3.4
+      freeSugar: 3.3
       sodium: 8.5
     coverage: 0.99
     energySources:
@@ -163,7 +163,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 26
       - name: "plant-based cooking cream"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -184,8 +184,8 @@ nutrition:
     iron: 13
     vitK: 10
   processing:
-    minimallyProcessedPct: 51.4
-    ultraProcessedPct: 16.4
+    minimallyProcessedPct: 51.2
+    ultraProcessedPct: 16.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -195,21 +195,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 34.823
+    load: 34.836
     estimatedShare: 0.017
     ratios:
-      oligos: 34.823
+      oligos: 34.836
       fructose: 17.41
       polyols: 11.207
       lactose: 0
     perServing:
       fructan_g: 6.624
-      gos_g: 0.527
+      gos_g: 0.53
       excessFructose_g: 2.612
       lactose_g: 0
       sorbitol_g: 0.344
       mannitol_g: 2.242
-      total_g: 12.348
+      total_g: 12.352
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

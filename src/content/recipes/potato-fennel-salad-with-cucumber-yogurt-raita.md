@@ -106,22 +106,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 118
-    energyKj: 492
+    energyKj: 495
     protein_g: 3.4
     fat_g: 5
     satFat_g: 1.4
-    carbs_g: 15.8
+    carbs_g: 15.2
     fiber_g: 2.4
     sugar_g: 3.7
     sodium_mg: 32
-    availableCarb_g: 13.5
+    availableCarb_g: 12.9
   glycemic:
     gi: 66
-    gl: 9
+    gl: 8
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 82
   nutriScore:
     grade: A
     points: -1
@@ -136,9 +136,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.1
-    nr: 56.5
-    lim: 7.5
+    nrf: 48.8
+    nr: 56.2
+    lim: 7.4
     penalties:
       satFat: 6.1
       freeSugar: 0.2
@@ -150,7 +150,7 @@ nutrition:
       - name: "olive oil"
         pct: 26
       - name: "lactose-free plain yogurt"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

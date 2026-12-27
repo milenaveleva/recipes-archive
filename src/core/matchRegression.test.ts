@@ -174,7 +174,7 @@ const EXPECTED: [raw: string, accepted: number[]][] = [
   ["160 g brown jasmine rice, dry", [169703, 169706, 84007648]], // Rice, brown, long-grain, raw | Rice, brown, medium-grain, raw | Rice, brown, uncooked
   ["1 mango", [169910]], // Mangos, raw
   ["225 g cream cheese", [173418]], // Cheese, cream
-  ["½ cup applesauce, unsweetened", [171695]], // Applesauce, canned, unsweetened, without added a
+  ["½ cup applesauce, unsweetened", [171695, 89000472]], // Applesauce, canned, unsweetened, without added a; Fineli Applesauce, unsweetened (weighed by its own decilitre)
   ["320 g whole-wheat spaghetti, dry", [169738]], // Pasta, whole-wheat, dry
   ["80 g sun-dried tomatoes", [168567]], // Tomatoes, sun-dried
   ["1 tbsp coconut aminos", [9000122]], // Coconut aminos (coconut sap seasoning sauce)

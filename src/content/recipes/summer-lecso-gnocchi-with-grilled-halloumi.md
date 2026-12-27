@@ -108,16 +108,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2235
+    energyKcal: 535
+    energyKj: 2238
     protein_g: 19
     fat_g: 26.4
     satFat_g: 11.6
-    carbs_g: 58.1
+    carbs_g: 58
     fiber_g: 6
     sugar_g: 11.2
     sodium_mg: 920
-    availableCarb_g: 52.1
+    availableCarb_g: 52
   glycemic:
     gi: 62
     gl: 31
@@ -139,8 +139,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.8
-    nr: 50.1
+    nrf: 31.7
+    nr: 50
     lim: 18.3
     penalties:
       satFat: 10.8
@@ -149,7 +149,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 40
+        pct: 39
       - name: "halloumi"
         pct: 32
       - name: "extra virgin olive oil"
@@ -176,7 +176,7 @@ nutrition:
     thiamin: 10
     vitB12: 10
   processing:
-    minimallyProcessedPct: 28.6
+    minimallyProcessedPct: 28.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

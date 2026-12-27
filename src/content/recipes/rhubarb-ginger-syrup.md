@@ -57,22 +57,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 157
-    energyKj: 658
+    energyKj: 657
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 39
+    carbs_g: 38.4
     fiber_g: 0.8
     sugar_g: 37.5
     sodium_mg: 3
-    availableCarb_g: 38.3
+    availableCarb_g: 37.7
   glycemic:
     gi: 65
-    gl: 25
+    gl: 24
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 99
   nutriScore:
     grade: C
     points: 9
@@ -88,17 +88,17 @@ nutrition:
     band: poor
     nrf: -36.5
     nr: 10.8
-    lim: 47.3
+    lim: 47.4
     penalties:
       satFat: 0.1
-      freeSugar: 47.1
+      freeSugar: 47.2
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 94
+        pct: 95
       - name: "fresh rhubarb stalks"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

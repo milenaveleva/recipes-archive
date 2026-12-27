@@ -82,15 +82,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 85
-    energyKj: 355
+    energyKj: 357
     protein_g: 1
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 20.7
+    carbs_g: 20
     fiber_g: 1.2
     sugar_g: 18.8
     sodium_mg: 11
-    availableCarb_g: 19.5
+    availableCarb_g: 18.8
   glycemic:
     gi: 59
     gl: 11
@@ -111,17 +111,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 5.3
-    nr: 47.8
-    lim: 42.5
+    nrf: 5.2
+    nr: 47.5
+    lim: 42.3
     penalties:
       satFat: 0
-      freeSugar: 41.9
+      freeSugar: 41.7
       sodium: 0.5
     coverage: 0.95
     energySources:
       - name: "raw honey"
-        pct: 83
+        pct: 82
       - name: "strawberries"
         pct: 7
       - name: "fresh lemon juice"

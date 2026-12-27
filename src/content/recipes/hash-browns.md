@@ -44,7 +44,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: whole-wheat flour
-    grams: 16
+    grams: 15
     milliliters: 29.5736
     fdcId: 790085
     matchConfidence: high
@@ -69,19 +69,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 422
-    energyKj: 1765
+    energyKcal: 419
+    energyKj: 1752
     protein_g: 9.1
     fat_g: 23.3
     satFat_g: 2.9
-    carbs_g: 46.9
-    fiber_g: 5.9
+    carbs_g: 45.2
+    fiber_g: 5.8
     sugar_g: 2.7
     sodium_mg: 50
-    availableCarb_g: 41
+    availableCarb_g: 39.4
   glycemic:
     gi: 67
-    gl: 27
+    gl: 26
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -93,15 +93,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
-    nr: 43.8
+    nrf: 40
+    nr: 44
     lim: 4
     penalties:
       satFat: 3.5
@@ -122,7 +122,7 @@ nutrition:
     vitB6: 42
     vitC: 40
     copper: 34
-    manganese: 29
+    manganese: 28
     niacin: 26
     potassium: 22
     pantothenicAcid: 19
@@ -131,8 +131,8 @@ nutrition:
     phosphorus: 17
     thiamin: 16
     magnesium: 16
-    iron: 15
     riboflavin: 14
+    iron: 14
     zinc: 12
     folate: 10
   processing:
@@ -145,21 +145,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.344
+    load: 3.32
     estimatedShare: 0
     ratios:
-      oligos: 3.344
+      oligos: 3.32
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.645
-      gos_g: 0.062
+      fructan_g: 0.639
+      gos_g: 0.06
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.707
+      total_g: 0.7
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

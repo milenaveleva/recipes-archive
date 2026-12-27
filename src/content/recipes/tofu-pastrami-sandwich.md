@@ -57,7 +57,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: white miso
-    grams: 34
+    grams: 34.4
     milliliters: 29.5736
     fdcId: 81017044
     matchConfidence: high
@@ -66,7 +66,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: Dijon mustard
-    grams: 10
+    grams: 10.4
     milliliters: 9.85784
     fdcId: 82011013
     matchConfidence: high
@@ -152,16 +152,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1317
+    energyKcal: 316
+    energyKj: 1320
     protein_g: 20.4
     fat_g: 10.8
     satFat_g: 2
-    carbs_g: 37.7
+    carbs_g: 37.8
     fiber_g: 7.4
     sugar_g: 5.5
-    sodium_mg: 1157
-    availableCarb_g: 30.3
+    sodium_mg: 1163
+    availableCarb_g: 30.4
   glycemic:
     gi: 63
     gl: 18
@@ -183,7 +183,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.6
+    nrf: 35.5
     nr: 56
     lim: 20.4
     penalties:
@@ -219,7 +219,7 @@ nutrition:
     potassium: 10
   processing:
     minimallyProcessedPct: 10.3
-    ultraProcessedPct: 40.3
+    ultraProcessedPct: 40.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -234,14 +234,14 @@ nutrition:
     ratios:
       oligos: 7.894
       fructose: 1.096
-      polyols: 0.077
+      polyols: 0.078
       lactose: 0.117
     perServing:
       fructan_g: 1.596
       gos_g: 0.333
       excessFructose_g: 0.164
       lactose_g: 0.117
-      sorbitol_g: 0.015
+      sorbitol_g: 0.016
       mannitol_g: 0
       total_g: 2.225
     method: FODMAP v2 (Varney 2017 cut-offs)

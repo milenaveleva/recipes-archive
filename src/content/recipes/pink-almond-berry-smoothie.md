@@ -68,19 +68,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 92
-    energyKj: 383
+    energyKcal: 93
+    energyKj: 389
     protein_g: 2.1
     fat_g: 2.6
     satFat_g: 0.2
-    carbs_g: 17.4
+    carbs_g: 16.4
     fiber_g: 5.1
     sugar_g: 10.3
     sodium_mg: 161
-    availableCarb_g: 12.3
+    availableCarb_g: 11.3
   glycemic:
-    gi: 39
-    gl: 5
+    gi: 38
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -98,21 +98,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 105.1
-    nr: 118.5
-    lim: 13.3
+    nrf: 103.6
+    nr: 116.7
+    lim: 13.1
     penalties:
       satFat: 1.1
-      freeSugar: 4.6
-      sodium: 7.6
+      freeSugar: 4.5
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "almond milk"
-        pct: 37
+        pct: 36
       - name: "blueberries"
-        pct: 29
+        pct: 28
       - name: "raspberries"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -122,7 +122,7 @@ nutrition:
     copper: 15
     vitE: 12
   processing:
-    minimallyProcessedPct: 63.5
+    minimallyProcessedPct: 64
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

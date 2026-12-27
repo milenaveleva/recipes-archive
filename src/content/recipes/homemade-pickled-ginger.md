@@ -37,7 +37,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: rice vinegar
-    grams: 150
+    grams: 150.9
     milliliters: 150
     fdcId: 81017016
     matchConfidence: high
@@ -45,8 +45,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 130
-    energyKj: 545
+    energyKcal: 131
+    energyKj: 548
     protein_g: 2.1
     fat_g: 0.8
     satFat_g: 0.2
@@ -56,8 +56,8 @@ nutrition:
     sodium_mg: 17
     availableCarb_g: 27.4
   glycemic:
-    gi: 47
-    gl: 13
+    gi: 45
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -76,19 +76,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 21.1
-    nr: 36.7
-    lim: 15.6
+    nrf: 21
+    nr: 36.5
+    lim: 15.5
     penalties:
       satFat: 0.9
-      freeSugar: 14.2
-      sodium: 0.6
+      freeSugar: 14.1
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "fresh ginger"
         pct: 70
       - name: "honey"
-        pct: 29
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

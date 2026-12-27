@@ -55,26 +55,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1157
+    energyKcal: 280
+    energyKj: 1172
     protein_g: 4.6
     fat_g: 1.1
     satFat_g: 0.4
-    carbs_g: 67.8
+    carbs_g: 67
     fiber_g: 10.6
     sugar_g: 43
     sodium_mg: 128
-    availableCarb_g: 56.3
+    availableCarb_g: 55.6
   glycemic:
     gi: 47
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 94
   nutriScore:
     grade: D
-    points: 7
+    points: 8
     category: beverage
     version: "2023"
     coverage: 1
@@ -85,19 +85,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.6
-    nr: 91.9
-    lim: 12.3
+    nrf: 78.6
+    nr: 90.8
+    lim: 12.1
     penalties:
       satFat: 0.8
-      freeSugar: 9.5
+      freeSugar: 9.4
       sodium: 2
     coverage: 1
     energySources:
       - name: "frozen bananas"
-        pct: 40
+        pct: 39
       - name: "oranges"
-        pct: 33
+        pct: 34
       - name: "banana"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)

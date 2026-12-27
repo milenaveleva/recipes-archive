@@ -75,15 +75,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 103
-    energyKj: 433
+    energyKj: 432
     protein_g: 3
     fat_g: 3.7
     satFat_g: 0.3
-    carbs_g: 17
+    carbs_g: 16.6
     fiber_g: 4.3
     sugar_g: 10.7
     sodium_mg: 4
-    availableCarb_g: 12.2
+    availableCarb_g: 11.8
   glycemic:
     gi: 50
     gl: 6
@@ -104,19 +104,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.1
-    nr: 73.1
+    nrf: 66.2
+    nr: 73.3
     lim: 7.1
     penalties:
       satFat: 1.6
-      freeSugar: 5.2
+      freeSugar: 5.3
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "seedless watermelon"
         pct: 54
       - name: "chia seeds"
-        pct: 44
+        pct: 45
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

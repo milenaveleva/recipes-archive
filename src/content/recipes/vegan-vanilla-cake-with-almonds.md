@@ -103,7 +103,7 @@ nutrition:
     fiber_g: 2.1
     sugar_g: 10
     sodium_mg: 3
-    availableCarb_g: 41.9
+    availableCarb_g: 41.8
   glycemic:
     gi: 74
     gl: 31

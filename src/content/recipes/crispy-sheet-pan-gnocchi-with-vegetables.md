@@ -93,8 +93,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 576
-    energyKj: 2409
+    energyKcal: 578
+    energyKj: 2420
     protein_g: 25.5
     fat_g: 25.6
     satFat_g: 12.1
@@ -124,19 +124,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.2
-    nr: 62.8
-    lim: 16.6
+    nrf: 46
+    nr: 62.5
+    lim: 16.5
     penalties:
       satFat: 10.5
       freeSugar: 0
-      sodium: 6.1
+      sodium: 6
     coverage: 1
     energySources:
       - name: "potato gnocchi"
-        pct: 37
+        pct: 36
       - name: "mozzarella cheese"
-        pct: 28
+        pct: 27
       - name: "canola oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -163,7 +163,7 @@ nutrition:
     vitK: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 25.3
+    minimallyProcessedPct: 25.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

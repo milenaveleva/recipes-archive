@@ -85,7 +85,7 @@ ingredients:
     quantity: 50
     unit: ml
     item: plant-based cooking cream
-    grams: 50
+    grams: 50.7
     milliliters: 50
     fdcId: 82011214
     matchConfidence: high
@@ -134,11 +134,11 @@ nutrition:
     protein_g: 4.8
     fat_g: 10.8
     satFat_g: 1.6
-    carbs_g: 32.3
+    carbs_g: 31.9
     fiber_g: 2.9
     sugar_g: 19.2
     sodium_mg: 9
-    availableCarb_g: 29.4
+    availableCarb_g: 29
   glycemic:
     gi: 63
     gl: 18
@@ -178,13 +178,13 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 33
-    vitE: 20
+    vitE: 21
     copper: 17
     niacin: 12
     selenium: 11
   processing:
-    minimallyProcessedPct: 95.1
-    ultraProcessedPct: 4.9
+    minimallyProcessedPct: 95
+    ultraProcessedPct: 5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -198,7 +198,7 @@ nutrition:
     load: 6.637
     estimatedShare: 0
     ratios:
-      oligos: 1.005
+      oligos: 1.006
       fructose: 6.637
       polyols: 0
       lactose: 0.025
@@ -209,7 +209,7 @@ nutrition:
       lactose_g: 0.025
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.321
+      total_g: 1.322
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

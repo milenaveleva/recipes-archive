@@ -41,7 +41,7 @@ ingredients:
     quantity: 1
     unit: pinch
     item: mustard powder
-    grams: 0.5
+    grams: 0.1
     milliliters: 0.3080575
     fdcId: 84005972
     matchConfidence: medium
@@ -61,7 +61,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: white miso
-    grams: 17
+    grams: 17.2
     milliliters: 14.7868
     fdcId: 81017044
     matchConfidence: high
@@ -161,16 +161,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 107
-    energyKj: 446
+    energyKcal: 106
+    energyKj: 444
     protein_g: 5.8
     fat_g: 5.2
     satFat_g: 0.7
-    carbs_g: 11.1
+    carbs_g: 10.9
     fiber_g: 3.9
     sugar_g: 5.6
-    sodium_mg: 222
-    availableCarb_g: 7.2
+    sodium_mg: 223
+    availableCarb_g: 7
   glycemic:
     gi: 63
     gl: 4
@@ -192,9 +192,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 108.6
-    nr: 129.3
-    lim: 20.7
+    nrf: 108.8
+    nr: 129.6
+    lim: 20.8
     penalties:
       satFat: 3.3
       freeSugar: 8.4
@@ -206,7 +206,7 @@ nutrition:
       - name: "pumpkin seeds"
         pct: 22
       - name: "kale"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -225,7 +225,7 @@ nutrition:
     calcium: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 89
+    minimallyProcessedPct: 88.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

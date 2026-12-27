@@ -95,7 +95,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 327
-    energyKj: 1368
+    energyKj: 1370
     protein_g: 6.5
     fat_g: 31.2
     satFat_g: 5.1
@@ -126,7 +126,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 30.2
-    nr: 41.9
+    nr: 41.8
     lim: 11.6
     penalties:
       satFat: 7.7
@@ -152,7 +152,7 @@ nutrition:
     niacin: 12
     calcium: 12
   processing:
-    minimallyProcessedPct: 62.6
+    minimallyProcessedPct: 62.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

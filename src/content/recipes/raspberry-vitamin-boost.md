@@ -96,23 +96,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 357
-    energyKj: 1492
+    energyKcal: 359
+    energyKj: 1502
     protein_g: 5.5
     fat_g: 18.9
     satFat_g: 5.7
-    carbs_g: 47.4
+    carbs_g: 45.2
     fiber_g: 12.5
     sugar_g: 20.4
     sodium_mg: 147
-    availableCarb_g: 34.8
+    availableCarb_g: 32.5
   glycemic:
-    gi: 39
-    gl: 13
+    gi: 38
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 35
+    measuredGiPct: 37
   nutriScore:
     grade: C
     points: 3
@@ -126,8 +126,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.5
-    nr: 68.7
+    nrf: 56.1
+    nr: 68.3
     lim: 12.2
     penalties:
       satFat: 7.9
@@ -136,11 +136,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 33
+      - name: "raspberries"
+        pct: 17
       - name: "coconut milk drink"
         pct: 17
-      - name: "raspberries"
-        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -163,8 +163,8 @@ nutrition:
     zinc: 13
     calcium: 11
   processing:
-    minimallyProcessedPct: 82.7
-    ultraProcessedPct: 17.3
+    minimallyProcessedPct: 82.8
+    ultraProcessedPct: 17.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -155,15 +155,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 259
-    energyKj: 1086
+    energyKj: 1084
     protein_g: 12.9
     fat_g: 1.7
     satFat_g: 0.4
-    carbs_g: 55.5
+    carbs_g: 53.1
     fiber_g: 13.4
     sugar_g: 34.2
     sodium_mg: 214
-    availableCarb_g: 40.5
+    availableCarb_g: 38.1
   glycemic:
     gi: 42
     gl: 16
@@ -185,12 +185,12 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 268.3
-    nr: 286.6
+    nrf: 268.5
+    nr: 286.9
     lim: 18.3
     penalties:
       satFat: 0.7
-      freeSugar: 14
+      freeSugar: 14.1
       sodium: 3.6
     coverage: 1
     energySources:
@@ -199,7 +199,7 @@ nutrition:
       - name: "asparagus"
         pct: 16
       - name: "spinach"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

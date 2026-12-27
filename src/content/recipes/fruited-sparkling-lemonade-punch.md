@@ -115,11 +115,11 @@ nutrition:
     protein_g: 0
     fat_g: 0
     satFat_g: 0
-    carbs_g: 6
+    carbs_g: 5.7
     fiber_g: 0
     sugar_g: 5.7
     sodium_mg: 3
-    availableCarb_g: 6
+    availableCarb_g: 5.7
   glycemic:
     gi: 65
     gl: 4

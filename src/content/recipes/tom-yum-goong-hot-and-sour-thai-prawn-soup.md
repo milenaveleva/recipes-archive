@@ -118,7 +118,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 77
-    energyKj: 322
+    energyKj: 323
     protein_g: 9.2
     fat_g: 1.2
     satFat_g: 0.7
@@ -147,13 +147,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -39
-    nr: 98.9
-    lim: 137.9
+    nrf: -38.8
+    nr: 98.3
+    lim: 137.1
     penalties:
       satFat: 4.6
       freeSugar: 2.2
-      sodium: 131.1
+      sodium: 130.3
     coverage: 0.85
     energySources:
       - name: "tiger prawns"
@@ -176,7 +176,7 @@ nutrition:
     phosphorus: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 70.5
+    minimallyProcessedPct: 70.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

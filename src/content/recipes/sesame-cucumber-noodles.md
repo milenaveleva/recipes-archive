@@ -104,23 +104,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 210
-    energyKj: 880
+    energyKcal: 209
+    energyKj: 876
     protein_g: 4.7
     fat_g: 3.5
     satFat_g: 0.6
-    carbs_g: 42.4
+    carbs_g: 40.1
     fiber_g: 4.8
     sugar_g: 28.3
     sodium_mg: 55
-    availableCarb_g: 37.6
+    availableCarb_g: 35.3
   glycemic:
     gi: 49
-    gl: 18
+    gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 61
   nutriScore:
     grade: A
     points: -4
@@ -135,17 +135,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.7
-    nr: 85.2
-    lim: 19.6
+    nrf: 66
+    nr: 85.7
+    lim: 19.7
     penalties:
       satFat: 1.5
-      freeSugar: 16.9
-      sodium: 1.1
+      freeSugar: 17
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "cucumbers"
-        pct: 37
+        pct: 36
       - name: "raw honey"
         pct: 33
       - name: "sesame seeds"

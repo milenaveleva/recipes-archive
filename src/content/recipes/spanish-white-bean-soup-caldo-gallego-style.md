@@ -78,19 +78,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 305
-    energyKj: 1276
+    energyKcal: 304
+    energyKj: 1274
     protein_g: 17.3
     fat_g: 1.4
     satFat_g: 0.7
-    carbs_g: 63
+    carbs_g: 62.3
     fiber_g: 14.3
     sugar_g: 4.3
     sodium_mg: 1054
-    availableCarb_g: 48.7
+    availableCarb_g: 48
   glycemic:
-    gi: 45
-    gl: 21
+    gi: 44
+    gl: 20
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -108,19 +108,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.8
-    nr: 83.3
-    lim: 16.4
+    nrf: 67
+    nr: 83.4
+    lim: 16.5
     penalties:
       satFat: 1.1
       freeSugar: 0.3
-      sodium: 15
+      sodium: 15.1
     coverage: 0.97
     energySources:
       - name: "white beans (cannellini)"
         pct: 66
       - name: "potatoes"
-        pct: 25
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

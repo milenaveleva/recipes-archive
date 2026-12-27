@@ -80,8 +80,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 183
-    energyKj: 764
+    energyKcal: 184
+    energyKj: 771
     protein_g: 3.2
     fat_g: 7.7
     satFat_g: 0.8
@@ -110,12 +110,12 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.5
-    nr: 56
-    lim: 24.5
+    nrf: 31.2
+    nr: 55.5
+    lim: 24.2
     penalties:
       satFat: 2.3
-      freeSugar: 21.5
+      freeSugar: 21.3
       sodium: 0.7
     coverage: 1
     energySources:
@@ -124,7 +124,7 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 43
       - name: "fresh strawberries"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -133,8 +133,8 @@ nutrition:
     manganese: 15
     copper: 10
   processing:
-    minimallyProcessedPct: 56.8
-    ultraProcessedPct: 43.2
+    minimallyProcessedPct: 57.1
+    ultraProcessedPct: 42.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

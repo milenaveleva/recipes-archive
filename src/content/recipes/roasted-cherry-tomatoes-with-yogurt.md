@@ -134,23 +134,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 341
-    energyKj: 1427
+    energyKcal: 345
+    energyKj: 1442
     protein_g: 13.5
     fat_g: 20.9
     satFat_g: 3.1
-    carbs_g: 27.1
+    carbs_g: 26.2
     fiber_g: 4.7
     sugar_g: 16.1
     sodium_mg: 46
-    availableCarb_g: 22.4
+    availableCarb_g: 21.5
   glycemic:
     gi: 34
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: -1
@@ -165,19 +165,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67
-    nr: 74.1
-    lim: 7.1
+    nrf: 66.4
+    nr: 73.4
+    lim: 7
     penalties:
-      satFat: 4.5
+      satFat: 4.4
       freeSugar: 2
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 53
+        pct: 52
       - name: "cherry tomatoes"
-        pct: 18
+        pct: 19
       - name: "nonfat Greek yogurt"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)

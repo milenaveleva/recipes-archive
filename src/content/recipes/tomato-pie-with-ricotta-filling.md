@@ -141,22 +141,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 383
-    energyKj: 1600
+    energyKj: 1602
     protein_g: 13.8
     fat_g: 25.5
     satFat_g: 8.3
-    carbs_g: 26.4
+    carbs_g: 26.2
     fiber_g: 3.9
     sugar_g: 2.4
     sodium_mg: 170
-    availableCarb_g: 22.5
+    availableCarb_g: 22.3
   glycemic:
     gi: 63
     gl: 14
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 98
   nutriScore:
     grade: C
     points: 5
@@ -181,7 +181,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 31
+        pct: 30
       - name: "whole-wheat flour"
         pct: 24
       - name: "ricotta"
@@ -210,8 +210,8 @@ nutrition:
     iron: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 67.4
-    ultraProcessedPct: 32.6
+    minimallyProcessedPct: 67.5
+    ultraProcessedPct: 32.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

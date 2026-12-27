@@ -78,8 +78,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 407
-    energyKj: 1704
+    energyKcal: 409
+    energyKj: 1711
     protein_g: 11.3
     fat_g: 19.2
     satFat_g: 6.5
@@ -108,8 +108,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.7
-    nr: 45.1
+    nrf: 23.6
+    nr: 44.9
     lim: 21.4
     penalties:
       satFat: 8
@@ -120,7 +120,7 @@ nutrition:
       - name: "ricotta"
         pct: 28
       - name: "slices whole-grain sourdough bread"
-        pct: 24
+        pct: 23
       - name: "extra virgin olive oil"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -145,8 +145,8 @@ nutrition:
     vitA: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 44.7
-    ultraProcessedPct: 31.7
+    minimallyProcessedPct: 44.9
+    ultraProcessedPct: 31.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

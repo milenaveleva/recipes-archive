@@ -139,23 +139,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 722
+    energyKcal: 172
+    energyKj: 721
     protein_g: 5
     fat_g: 7.8
     satFat_g: 5.3
-    carbs_g: 22
+    carbs_g: 21.7
     fiber_g: 3
     sugar_g: 8.9
     sodium_mg: 526
-    availableCarb_g: 19
+    availableCarb_g: 18.6
   glycemic:
     gi: 53
-    gl: 9
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: B
     points: 1
@@ -170,13 +170,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 103.6
-    nr: 132.5
+    nrf: 103.8
+    nr: 132.8
     lim: 29
     penalties:
-      satFat: 15.4
+      satFat: 15.5
       freeSugar: 0.3
-      sodium: 13.2
+      sodium: 13.3
     coverage: 0.97
     energySources:
       - name: "pumpkin"

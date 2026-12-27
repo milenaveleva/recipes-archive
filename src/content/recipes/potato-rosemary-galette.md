@@ -62,19 +62,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 983
+    energyKcal: 233
+    energyKj: 976
     protein_g: 5.8
     fat_g: 2.8
     satFat_g: 0.4
-    carbs_g: 49.7
+    carbs_g: 48.1
     fiber_g: 6.1
     sugar_g: 2.3
     sodium_mg: 17
-    availableCarb_g: 43.6
+    availableCarb_g: 42
   glycemic:
     gi: 83
-    gl: 36
+    gl: 35
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -93,8 +93,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61
-    nr: 62.2
+    nrf: 61.4
+    nr: 62.7
     lim: 1.2
     penalties:
       satFat: 0.9
@@ -105,7 +105,7 @@ nutrition:
       - name: "gold potatoes"
         pct: 90
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

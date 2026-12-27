@@ -61,7 +61,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: Dijon mustard
-    grams: 15
+    grams: 15.6
     milliliters: 14.7868
     fdcId: 82011013
     matchConfidence: high
@@ -136,16 +136,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 272
-    energyKj: 1139
+    energyKcal: 273
+    energyKj: 1143
     protein_g: 15
     fat_g: 18.6
     satFat_g: 4.5
-    carbs_g: 13.2
+    carbs_g: 12.3
     fiber_g: 4
     sugar_g: 3
-    sodium_mg: 427
-    availableCarb_g: 9.2
+    sodium_mg: 431
+    availableCarb_g: 8.3
   glycemic:
     gi: 48
     gl: 4
@@ -154,8 +154,8 @@ nutrition:
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 64
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -167,13 +167,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.1
-    nr: 73.4
+    nrf: 56.9
+    nr: 73.2
     lim: 16.3
     penalties:
       satFat: 8.3
       freeSugar: 1.2
-      sodium: 6.8
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
@@ -191,7 +191,7 @@ nutrition:
     vitC: 49
     magnesium: 43
     copper: 42
-    niacin: 31
+    niacin: 32
     phosphorus: 30
     zinc: 23
     riboflavin: 21
@@ -204,7 +204,7 @@ nutrition:
     pantothenicAcid: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 53.6
+    minimallyProcessedPct: 53.5
     ultraProcessedPct: 16.9
     band: moderately-processed
     containsUltraProcessed: true

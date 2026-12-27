@@ -105,16 +105,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 478
-    energyKj: 2002
+    energyKcal: 479
+    energyKj: 2006
     protein_g: 18.1
     fat_g: 19.6
     satFat_g: 4.5
-    carbs_g: 62.5
+    carbs_g: 62
     fiber_g: 10
     sugar_g: 3.3
     sodium_mg: 413
-    availableCarb_g: 52.5
+    availableCarb_g: 52
   glycemic:
     gi: 48
     gl: 25
@@ -137,16 +137,16 @@ nutrition:
     score: 5
     band: moderate
     nrf: 29.9
-    nr: 38.5
+    nr: 38.4
     lim: 8.5
     penalties:
       satFat: 4.7
       freeSugar: 0.1
-      sodium: 3.8
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 58
+        pct: 57
       - name: "extra virgin olive oil"
         pct: 25
       - name: "Parmesan"
@@ -172,7 +172,7 @@ nutrition:
     iron: 16
     vitB6: 15
   processing:
-    minimallyProcessedPct: 84.3
+    minimallyProcessedPct: 84.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

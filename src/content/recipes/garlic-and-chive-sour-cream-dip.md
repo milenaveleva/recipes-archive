@@ -44,8 +44,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 38
-    energyKj: 158
+    energyKcal: 39
+    energyKj: 163
     protein_g: 3.2
     fat_g: 1.4
     satFat_g: 0.2
@@ -75,26 +75,26 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.1
-    nr: 69.3
-    lim: 5.2
+    nrf: 62.4
+    nr: 67.5
+    lim: 5.1
     penalties:
-      satFat: 2.3
+      satFat: 2.2
       freeSugar: 0
-      sodium: 3
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "plant-based sour cream"
-        pct: 83
+        pct: 84
       - name: "garlic"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 11
   processing:
-    minimallyProcessedPct: 17
-    ultraProcessedPct: 83
+    minimallyProcessedPct: 16.5
+    ultraProcessedPct: 83.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

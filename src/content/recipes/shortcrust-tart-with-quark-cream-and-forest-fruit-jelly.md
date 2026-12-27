@@ -113,7 +113,7 @@ ingredients:
     quantity: 300
     unit: ml
     item: plant-based whipping cream
-    grams: 300
+    grams: 304.3
     milliliters: 300
     fdcId: 82011214
     matchConfidence: medium
@@ -185,16 +185,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 255
-    energyKj: 1067
+    energyKcal: 256
+    energyKj: 1071
     protein_g: 8.4
     fat_g: 14.9
     satFat_g: 3.9
-    carbs_g: 23.1
+    carbs_g: 23
     fiber_g: 3.2
     sugar_g: 11.9
     sodium_mg: 25
-    availableCarb_g: 19.9
+    availableCarb_g: 19.8
   glycemic:
     gi: 60
     gl: 12
@@ -216,8 +216,8 @@ nutrition:
     score: 5
     band: moderate
     nrf: 20.6
-    nr: 34.5
-    lim: 13.9
+    nr: 34.4
+    lim: 13.8
     penalties:
       satFat: 7.6
       freeSugar: 5.8
@@ -225,7 +225,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 23
       - name: "quark"
         pct: 21
       - name: "whole-wheat flour"
@@ -240,8 +240,8 @@ nutrition:
     vitK: 11
     vitC: 10
   processing:
-    minimallyProcessedPct: 85
-    ultraProcessedPct: 15
+    minimallyProcessedPct: 84.8
+    ultraProcessedPct: 15.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -255,18 +255,18 @@ nutrition:
     load: 10.746
     estimatedShare: 0.745
     ratios:
-      oligos: 1.118
+      oligos: 1.124
       fructose: 3.366
       polyols: 7.38
       lactose: 1.095
     perServing:
       fructan_g: 0.146
-      gos_g: 0.189
+      gos_g: 0.191
       excessFructose_g: 0.505
       lactose_g: 1.095
       sorbitol_g: 1.476
       mannitol_g: 0.004
-      total_g: 3.415
+      total_g: 3.417
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

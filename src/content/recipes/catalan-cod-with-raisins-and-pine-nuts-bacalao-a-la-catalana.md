@@ -102,7 +102,7 @@ ingredients:
     unit: tbsp
     item: whole-wheat flour
     note: for dusting
-    grams: 24
+    grams: 22.5
     milliliters: 44.3604
     fdcId: 790085
     matchConfidence: medium
@@ -140,23 +140,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 385
-    energyKj: 1610
+    energyKcal: 384
+    energyKj: 1606
     protein_g: 29.7
     fat_g: 19.8
     satFat_g: 2.5
-    carbs_g: 24.1
+    carbs_g: 23.4
     fiber_g: 4.1
     sugar_g: 13.8
     sodium_mg: 397
-    availableCarb_g: 19.8
+    availableCarb_g: 19.1
   glycemic:
     gi: 46
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: -1
@@ -172,7 +172,7 @@ nutrition:
     score: 7
     band: moderate
     nrf: 56
-    nr: 63.8
+    nr: 63.9
     lim: 7.9
     penalties:
       satFat: 3.3
@@ -205,7 +205,7 @@ nutrition:
     phosphorus: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 90.8
+    minimallyProcessedPct: 90.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -214,21 +214,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.285
-    estimatedShare: 0.049
+    load: 7.276
+    estimatedShare: 0.05
     ratios:
-      oligos: 7.285
+      oligos: 7.276
       fructose: 6.028
       polyols: 0.053
       lactose: 0
     perServing:
-      fructan_g: 1.4
-      gos_g: 0.09
+      fructan_g: 1.398
+      gos_g: 0.089
       excessFructose_g: 0.904
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0
-      total_g: 2.405
+      total_g: 2.402
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

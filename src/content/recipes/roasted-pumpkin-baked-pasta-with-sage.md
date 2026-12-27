@@ -112,8 +112,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 567
-    energyKj: 2373
+    energyKcal: 568
+    energyKj: 2376
     protein_g: 26
     fat_g: 19.4
     satFat_g: 7.9
@@ -143,7 +143,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44
+    nrf: 43.9
     nr: 54.6
     lim: 10.7
     penalties:
@@ -153,7 +153,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
-        pct: 49
+        pct: 48
       - name: "fresh mozzarella"
         pct: 19
       - name: "kabocha squash"

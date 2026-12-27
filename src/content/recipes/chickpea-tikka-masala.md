@@ -163,16 +163,16 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 244
-    energyKj: 1021
+    energyKcal: 245
+    energyKj: 1024
     protein_g: 10.6
     fat_g: 9.4
     satFat_g: 6.2
-    carbs_g: 34.6
+    carbs_g: 34.5
     fiber_g: 9.5
     sugar_g: 11.3
     sodium_mg: 408
-    availableCarb_g: 23.7
+    availableCarb_g: 23.6
   glycemic:
     gi: 27
     gl: 6
@@ -194,9 +194,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65
-    nr: 85.2
-    lim: 20.2
+    nrf: 64.8
+    nr: 84.9
+    lim: 20.1
     penalties:
       satFat: 12.7
       freeSugar: 0.2
@@ -229,8 +229,8 @@ nutrition:
     zinc: 14
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 65.6
-    ultraProcessedPct: 26.3
+    minimallyProcessedPct: 65.7
+    ultraProcessedPct: 26.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

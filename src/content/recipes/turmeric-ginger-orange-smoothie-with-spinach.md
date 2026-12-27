@@ -91,16 +91,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 165
-    energyKj: 690
+    energyKcal: 167
+    energyKj: 700
     protein_g: 3.2
     fat_g: 5.7
     satFat_g: 4.7
-    carbs_g: 27.9
+    carbs_g: 27.6
     fiber_g: 5.1
     sugar_g: 17.9
     sodium_mg: 33
-    availableCarb_g: 22.7
+    availableCarb_g: 22.5
   glycemic:
     gi: 46
     gl: 10
@@ -122,21 +122,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 95.5
-    nr: 115.9
-    lim: 20.4
+    nrf: 94.1
+    nr: 114.2
+    lim: 20.1
     penalties:
-      satFat: 14.3
+      satFat: 14.1
       freeSugar: 5.2
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "orange"
-        pct: 37
+        pct: 38
       - name: "reduced-fat coconut milk"
         pct: 31
       - name: "frozen banana"
-        pct: 23
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -155,8 +155,8 @@ nutrition:
     pantothenicAcid: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 68.8
-    ultraProcessedPct: 31.2
+    minimallyProcessedPct: 69.3
+    ultraProcessedPct: 30.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

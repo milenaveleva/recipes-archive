@@ -72,8 +72,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1364
+    energyKcal: 329
+    energyKj: 1377
     protein_g: 9.5
     fat_g: 14.8
     satFat_g: 3.8
@@ -103,17 +103,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
-    nr: 51.6
-    lim: 9.2
+    nrf: 42
+    nr: 51.1
+    lim: 9.1
     penalties:
-      satFat: 5.8
+      satFat: 5.7
       freeSugar: 0
       sodium: 3.4
     coverage: 1
     energySources:
       - name: "parsnips"
-        pct: 45
+        pct: 46
       - name: "olive oil"
         pct: 28
       - name: "parmesan"
@@ -138,7 +138,7 @@ nutrition:
     thiamin: 13
     zinc: 11
   processing:
-    minimallyProcessedPct: 84.5
+    minimallyProcessedPct: 84.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

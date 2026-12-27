@@ -69,8 +69,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 107
-    energyKj: 449
+    energyKcal: 112
+    energyKj: 467
     protein_g: 0.1
     fat_g: 0.3
     satFat_g: 0.1
@@ -99,19 +99,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -23.8
-    nr: 22.8
-    lim: 46.6
+    nrf: -22.9
+    nr: 22
+    lim: 44.8
     penalties:
       satFat: 0.3
-      freeSugar: 46
+      freeSugar: 44.3
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 92
+        pct: 89
       - name: "lemons"
-        pct: 8
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -140,8 +140,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 179
-    energyKj: 748
+    energyKcal: 181
+    energyKj: 756
     protein_g: 1.8
     fat_g: 6.2
     satFat_g: 0.9
@@ -170,17 +170,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.6
-    nr: 62.6
-    lim: 17
+    nrf: 45.1
+    nr: 61.9
+    lim: 16.9
     penalties:
       satFat: 2.6
-      freeSugar: 14.3
+      freeSugar: 14.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "sugar"
-        pct: 29
+        pct: 28
       - name: "extra virgin olive oil"
         pct: 27
       - name: "brown rice flour"

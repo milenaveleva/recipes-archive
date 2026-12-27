@@ -105,15 +105,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 524
-    energyKj: 2194
+    energyKj: 2193
     protein_g: 18.9
     fat_g: 24.7
     satFat_g: 4.8
-    carbs_g: 61.2
+    carbs_g: 60.9
     fiber_g: 9.2
     sugar_g: 2.9
     sodium_mg: 264
-    availableCarb_g: 52
+    availableCarb_g: 51.6
   glycemic:
     gi: 49
     gl: 25
@@ -145,7 +145,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 52
+        pct: 53
       - name: "extra virgin olive oil"
         pct: 23
       - name: "pine nuts"

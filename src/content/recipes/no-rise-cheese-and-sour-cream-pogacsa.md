@@ -149,7 +149,7 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 76.3
-    ultraProcessedPct: 14.9
+    ultraProcessedPct: 15
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

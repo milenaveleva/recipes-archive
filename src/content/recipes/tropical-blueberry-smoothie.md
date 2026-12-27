@@ -65,23 +65,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 197
-    energyKj: 824
+    energyKcal: 195
+    energyKj: 814
     protein_g: 5
     fat_g: 1.4
     satFat_g: 0.7
-    carbs_g: 46.7
+    carbs_g: 44
     fiber_g: 9.4
     sugar_g: 32.3
     sodium_mg: 404
-    availableCarb_g: 34.8
+    availableCarb_g: 32.1
   glycemic:
     gi: 47
-    gl: 18
+    gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 73
   nutriScore:
     grade: C
     points: 4
@@ -95,17 +95,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 91.2
-    nr: 117.2
-    lim: 26.1
+    nrf: 92.3
+    nr: 118.7
+    lim: 26.4
     penalties:
       satFat: 1.8
-      freeSugar: 15.4
-      sodium: 8.9
+      freeSugar: 15.6
+      sodium: 9
     coverage: 1
     energySources:
       - name: "blueberries"
-        pct: 45
+        pct: 44
       - name: "coconut water"
         pct: 30
       - name: "pineapple"

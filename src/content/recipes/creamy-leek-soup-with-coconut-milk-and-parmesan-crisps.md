@@ -148,23 +148,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 945
+    energyKcal: 225
+    energyKj: 943
     protein_g: 4.9
     fat_g: 13.1
     satFat_g: 6.9
-    carbs_g: 23.7
+    carbs_g: 23.4
     fiber_g: 3.4
     sugar_g: 5
     sodium_mg: 931
-    availableCarb_g: 20.4
+    availableCarb_g: 20
   glycemic:
     gi: 55
-    gl: 9
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 57
   nutriScore:
     grade: C
     points: 3
@@ -179,13 +179,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.1
-    nr: 47.8
+    nrf: 14.2
+    nr: 47.9
     lim: 33.7
     penalties:
       satFat: 15.4
       freeSugar: 0.4
-      sodium: 17.9
+      sodium: 18
     coverage: 0.97
     energySources:
       - name: "reduced-fat coconut milk"

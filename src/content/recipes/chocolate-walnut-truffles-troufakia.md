@@ -28,7 +28,7 @@ ingredients:
     quantity: 120
     unit: ml
     item: plant-based cream
-    grams: 120
+    grams: 121.7
     milliliters: 120
     fdcId: 82011214
     matchConfidence: high
@@ -98,11 +98,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 131
-    energyKj: 548
+    energyKj: 549
     protein_g: 2
     fat_g: 8.5
     satFat_g: 3.5
-    carbs_g: 12.5
+    carbs_g: 12.4
     fiber_g: 1.8
     sugar_g: 5.6
     sodium_mg: 52
@@ -165,7 +165,7 @@ nutrition:
     load: 0.856
     estimatedShare: 0
     ratios:
-      oligos: 0.412
+      oligos: 0.414
       fructose: 0.856
       polyols: 0
       lactose: 0

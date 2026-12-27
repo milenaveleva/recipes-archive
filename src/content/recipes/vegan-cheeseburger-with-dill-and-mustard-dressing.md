@@ -101,7 +101,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: Dijon mustard
-    grams: 30
+    grams: 31.1
     milliliters: 29.5736
     fdcId: 82011013
     matchConfidence: high
@@ -158,16 +158,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 522
-    energyKj: 2183
+    energyKcal: 527
+    energyKj: 2206
     protein_g: 21
     fat_g: 23.5
     satFat_g: 5.9
-    carbs_g: 62.6
+    carbs_g: 62.3
     fiber_g: 12
     sugar_g: 17.2
-    sodium_mg: 1403
-    availableCarb_g: 50.6
+    sodium_mg: 1410
+    availableCarb_g: 50.4
   glycemic:
     gi: 61
     gl: 31
@@ -188,21 +188,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.2
-    nr: 51.9
-    lim: 20.7
+    nrf: 30.9
+    nr: 51.4
+    lim: 20.6
     penalties:
-      satFat: 5.7
-      freeSugar: 3.4
-      sodium: 11.7
+      satFat: 5.6
+      freeSugar: 3.3
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "whole-wheat hamburger buns"
-        pct: 34
+        pct: 33
       - name: "vegan burger patties"
         pct: 30
       - name: "extra virgin olive oil"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -223,7 +223,7 @@ nutrition:
     thiamin: 11
     vitB6: 11
   processing:
-    minimallyProcessedPct: 18.3
+    minimallyProcessedPct: 18.4
     ultraProcessedPct: 74
     band: highly-processed
     containsUltraProcessed: true

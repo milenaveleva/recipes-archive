@@ -121,13 +121,13 @@ nutrition:
     protein_g: 18.9
     fat_g: 11.5
     satFat_g: 2
-    carbs_g: 11.6
+    carbs_g: 11.5
     fiber_g: 5.3
     sugar_g: 4
     sodium_mg: 385
     availableCarb_g: 6.2
   glycemic:
-    gi: 31
+    gi: 22
     gl: 1
     giBand: low
     glBand: low
@@ -147,7 +147,7 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.4
+    nrf: 76.3
     nr: 88.7
     lim: 12.4
     penalties:
@@ -161,7 +161,7 @@ nutrition:
       - name: "olive oil"
         pct: 13
       - name: "green cabbage leaves"
-        pct: 7
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

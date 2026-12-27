@@ -96,23 +96,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 103
-    energyKj: 430
+    energyKcal: 105
+    energyKj: 438
     protein_g: 4.4
     fat_g: 3.9
     satFat_g: 0.5
-    carbs_g: 13.3
+    carbs_g: 12.8
     fiber_g: 1.3
     sugar_g: 8.8
     sodium_mg: 35
-    availableCarb_g: 12
+    availableCarb_g: 11.5
   glycemic:
     gi: 44
     gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 53
   nutriScore:
     grade: A
     points: 0
@@ -127,20 +127,20 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
-    nr: 56.6
-    lim: 15.3
+    nrf: 40.5
+    nr: 55.6
+    lim: 15.1
     penalties:
       satFat: 2.3
-      freeSugar: 11.6
-      sodium: 1.5
+      freeSugar: 11.4
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "plant-based sour cream"
         pct: 33
-      - name: "honey"
-        pct: 23
       - name: "plant-based cooking cream"
+        pct: 22
+      - name: "honey"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -150,8 +150,8 @@ nutrition:
     vitC: 14
     manganese: 14
   processing:
-    minimallyProcessedPct: 45
-    ultraProcessedPct: 55
+    minimallyProcessedPct: 44.9
+    ultraProcessedPct: 55.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

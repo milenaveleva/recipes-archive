@@ -37,7 +37,7 @@ ingredients:
     quantity: 400
     unit: ml
     item: plant-based whipping cream
-    grams: 400
+    grams: 405.8
     milliliters: 400
     fdcId: 82011214
     matchConfidence: medium
@@ -83,23 +83,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 209
-    energyKj: 874
+    energyKcal: 212
+    energyKj: 885
     protein_g: 2.6
-    fat_g: 7.9
+    fat_g: 8
     satFat_g: 0.9
-    carbs_g: 33.2
+    carbs_g: 32.9
     fiber_g: 2.8
     sugar_g: 28.5
     sodium_mg: 23
-    availableCarb_g: 30.4
+    availableCarb_g: 30
   glycemic:
     gi: 56
     gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: C
     points: 4
@@ -113,21 +113,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.1
-    nr: 47.4
-    lim: 24.3
+    nrf: 23
+    nr: 47
+    lim: 24.1
     penalties:
       satFat: 2.1
-      freeSugar: 21.8
+      freeSugar: 21.5
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 43
+        pct: 42
       - name: "plant-based whipping cream"
         pct: 37
       - name: "fresh strawberries"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -137,7 +137,7 @@ nutrition:
     copper: 14
   processing:
     minimallyProcessedPct: 57.8
-    ultraProcessedPct: 36.7
+    ultraProcessedPct: 36.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -150,18 +150,18 @@ nutrition:
     load: 10.509
     estimatedShare: 0
     ratios:
-      oligos: 1.001
+      oligos: 1.015
       fructose: 10.509
       polyols: 0.125
       lactose: 0
     perServing:
       fructan_g: 0.025
-      gos_g: 0.276
+      gos_g: 0.28
       excessFructose_g: 1.576
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.025
-      total_g: 1.902
+      total_g: 1.906
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

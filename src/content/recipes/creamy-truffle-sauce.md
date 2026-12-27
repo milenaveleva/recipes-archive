@@ -69,7 +69,7 @@ ingredients:
     quantity: 250
     unit: ml
     item: plant-based cooking cream
-    grams: 250
+    grams: 253.6
     milliliters: 250
     fdcId: 82011214
     matchConfidence: high
@@ -86,15 +86,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1261
-    protein_g: 6.4
-    fat_g: 25.6
+    energyKcal: 305
+    energyKj: 1275
+    protein_g: 6.5
+    fat_g: 25.9
     satFat_g: 3.3
     carbs_g: 12.2
     fiber_g: 1.8
     sugar_g: 2.5
-    sodium_mg: 570
+    sodium_mg: 571
     availableCarb_g: 10.3
   glycemic:
     gi: 50
@@ -102,7 +102,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 67
   nutriScore:
     grade: C
     points: 4
@@ -119,11 +119,11 @@ nutrition:
     band: moderate
     nrf: 20.6
     nr: 34.4
-    lim: 13.9
+    lim: 13.8
     penalties:
       satFat: 5.5
       freeSugar: 0.2
-      sodium: 8.2
+      sodium: 8.1
     coverage: 0.98
     energySources:
       - name: "plant-based cooking cream"
@@ -135,7 +135,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 52
+    vitE: 53
     manganese: 34
     copper: 25
     vitK: 11
@@ -144,8 +144,8 @@ nutrition:
     magnesium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 34.8
-    ultraProcessedPct: 63.6
+    minimallyProcessedPct: 34.4
+    ultraProcessedPct: 64
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -155,21 +155,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.622
+    load: 9.656
     estimatedShare: 0.047
     ratios:
-      oligos: 9.622
+      oligos: 9.656
       fructose: 0.094
       polyols: 0.33
       lactose: 0
     perServing:
       fructan_g: 1.474
-      gos_g: 0.734
+      gos_g: 0.743
       excessFructose_g: 0.014
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0.066
-      total_g: 2.292
+      total_g: 2.302
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

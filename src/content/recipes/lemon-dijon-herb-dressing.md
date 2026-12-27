@@ -38,7 +38,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: Dijon mustard
-    grams: 30
+    grams: 31.1
     milliliters: 29.5736
     fdcId: 82011013
     matchConfidence: high
@@ -73,18 +73,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 34
-    energyKj: 143
+    energyKcal: 35
+    energyKj: 147
     protein_g: 1.4
     fat_g: 1
     satFat_g: 0.1
-    carbs_g: 5.4
+    carbs_g: 5
     fiber_g: 0.9
     sugar_g: 3.4
-    sodium_mg: 176
-    availableCarb_g: 4.5
+    sodium_mg: 182
+    availableCarb_g: 4
   glycemic:
-    gi: 48
+    gi: 47
     gl: 2
     giBand: low
     glBand: low
@@ -104,27 +104,27 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.3
-    nr: 61.7
-    lim: 42.4
+    nrf: 18.8
+    nr: 61
+    lim: 42.2
     penalties:
       satFat: 1.5
-      freeSugar: 18.6
-      sodium: 22.3
+      freeSugar: 18.2
+      sodium: 22.5
     coverage: 1
     energySources:
       - name: "Dijon mustard"
-        pct: 34
+        pct: 36
       - name: "honey"
-        pct: 34
+        pct: 33
       - name: "nutritional yeast"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     thiamin: 20
   processing:
-    minimallyProcessedPct: 66.1
+    minimallyProcessedPct: 64.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

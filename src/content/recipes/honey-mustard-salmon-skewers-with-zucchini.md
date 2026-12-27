@@ -35,7 +35,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: Dijon mustard
-    grams: 30
+    grams: 31.1
     milliliters: 29.5736
     fdcId: 82011013
     matchConfidence: medium
@@ -86,16 +86,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 554
-    energyKj: 2319
-    protein_g: 41.2
+    energyKcal: 559
+    energyKj: 2339
+    protein_g: 41.3
     fat_g: 37.1
     satFat_g: 7.1
-    carbs_g: 14.9
+    carbs_g: 14.6
     fiber_g: 2
-    sugar_g: 12.3
-    sodium_mg: 472
-    availableCarb_g: 12.9
+    sugar_g: 12.4
+    sodium_mg: 485
+    availableCarb_g: 12.6
   glycemic:
     gi: 46
     gl: 6
@@ -117,19 +117,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.5
-    nr: 46.8
+    nrf: 33.2
+    nr: 46.5
     lim: 13.3
     penalties:
-      satFat: 6.4
+      satFat: 6.3
       freeSugar: 3.2
-      sodium: 3.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 63
+        pct: 62
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 21
       - name: "honey"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -137,11 +137,11 @@ nutrition:
   micronutrients:
     vitB12: 202
     niacin: 155
-    selenium: 89
+    selenium: 90
     vitD: 88
     vitB6: 78
     vitE: 61
-    pantothenicAcid: 55
+    pantothenicAcid: 56
     phosphorus: 43
     vitC: 39
     thiamin: 39
@@ -156,7 +156,7 @@ nutrition:
     vitK: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 95.8
+    minimallyProcessedPct: 95.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

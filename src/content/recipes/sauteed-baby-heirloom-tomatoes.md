@@ -55,8 +55,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 48
-    energyKj: 201
+    energyKcal: 49
+    energyKj: 206
     protein_g: 0.7
     fat_g: 3.1
     satFat_g: 0.5
@@ -86,19 +86,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 94.7
-    nr: 99.9
-    lim: 5.2
+    nrf: 92.4
+    nr: 97.5
+    lim: 5.1
     penalties:
-      satFat: 5
+      satFat: 4.9
       freeSugar: 0
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 56
+        pct: 55
       - name: "baby heirloom or cherry tomatoes"
-        pct: 43
+        pct: 44
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

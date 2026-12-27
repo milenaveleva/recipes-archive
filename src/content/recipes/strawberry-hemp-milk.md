@@ -61,8 +61,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 175
-    energyKj: 731
+    energyKcal: 176
+    energyKj: 738
     protein_g: 6.8
     fat_g: 9.9
     satFat_g: 0.9
@@ -91,21 +91,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 74.1
-    nr: 85
-    lim: 10.9
+    nrf: 73.4
+    nr: 84.1
+    lim: 10.8
     penalties:
       satFat: 2.6
-      freeSugar: 8.1
+      freeSugar: 8
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
-        pct: 68
+        pct: 67
       - name: "maple syrup"
         pct: 15
       - name: "ripe strawberries"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

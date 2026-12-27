@@ -100,15 +100,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 226
-    energyKj: 944
+    energyKj: 948
     protein_g: 12.7
     fat_g: 10.3
     satFat_g: 5.8
-    carbs_g: 21.4
+    carbs_g: 21.3
     fiber_g: 2.5
     sugar_g: 12.3
     sodium_mg: 79
-    availableCarb_g: 18.9
+    availableCarb_g: 18.8
   glycemic:
     gi: 56
     gl: 11
@@ -129,9 +129,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.3
-    nr: 39.3
-    lim: 16
+    nrf: 23.2
+    nr: 39.1
+    lim: 15.9
     penalties:
       satFat: 12.8
       freeSugar: 1.6
@@ -139,7 +139,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 42
+        pct: 41
       - name: "eggs"
         pct: 15
       - name: "plain yogurt"

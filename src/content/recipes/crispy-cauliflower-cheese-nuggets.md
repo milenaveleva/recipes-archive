@@ -63,8 +63,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 472
-    energyKj: 1975
+    energyKcal: 473
+    energyKj: 1981
     protein_g: 29.3
     fat_g: 24.7
     satFat_g: 14.1
@@ -94,13 +94,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.3
-    nr: 61.9
-    lim: 21.6
+    nrf: 40.2
+    nr: 61.7
+    lim: 21.5
     penalties:
       satFat: 14.9
       freeSugar: 0
-      sodium: 6.7
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "edam"
@@ -133,8 +133,8 @@ nutrition:
     iron: 15
     potassium: 15
   processing:
-    minimallyProcessedPct: 44.6
-    ultraProcessedPct: 55.4
+    minimallyProcessedPct: 44.7
+    ultraProcessedPct: 55.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

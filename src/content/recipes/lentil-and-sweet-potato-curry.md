@@ -239,16 +239,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1247
+    energyKcal: 299
+    energyKj: 1251
     protein_g: 14.6
     fat_g: 6.3
     satFat_g: 0.8
-    carbs_g: 50.3
+    carbs_g: 50.2
     fiber_g: 9
     sugar_g: 7.9
     sodium_mg: 443
-    availableCarb_g: 41.3
+    availableCarb_g: 41.2
   glycemic:
     gi: 32
     gl: 13
@@ -270,19 +270,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 71
-    nr: 79.1
+    nrf: 70.8
+    nr: 78.9
     lim: 8.1
     penalties:
       satFat: 1.3
       freeSugar: 0.4
-      sodium: 6.5
+      sodium: 6.4
     coverage: 0.99
     energySources:
       - name: "brown lentils"
         pct: 35
       - name: "sweet potato"
-        pct: 25
+        pct: 24
       - name: "hemp seeds"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -307,7 +307,7 @@ nutrition:
     riboflavin: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 92.9
+    minimallyProcessedPct: 92.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

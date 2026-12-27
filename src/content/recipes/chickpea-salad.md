@@ -75,7 +75,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: Dijon mustard
-    grams: 5
+    grams: 5.2
     milliliters: 4.92892
     fdcId: 82011013
     matchConfidence: high
@@ -111,21 +111,21 @@ nutrition:
   perServing:
     energyKcal: 84
     energyKj: 350
-    protein_g: 4.8
+    protein_g: 4.9
     fat_g: 1.7
     satFat_g: 0.3
-    carbs_g: 13.7
+    carbs_g: 13.6
     fiber_g: 2.8
     sugar_g: 3
-    sodium_mg: 27
-    availableCarb_g: 10.9
+    sodium_mg: 28
+    availableCarb_g: 10.8
   glycemic:
     gi: 37
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: A
     points: -6
@@ -141,12 +141,12 @@ nutrition:
     score: 7
     band: moderate
     nrf: 52.5
-    nr: 55.8
+    nr: 55.9
     lim: 3.3
     penalties:
       satFat: 1.8
       freeSugar: 0
-      sodium: 1.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "chickpeas"

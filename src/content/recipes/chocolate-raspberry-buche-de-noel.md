@@ -21,7 +21,7 @@ ingredients:
     quantity: 720
     unit: ml
     item: plant-based cooking cream
-    grams: 720
+    grams: 730.4
     milliliters: 720
     fdcId: 82011214
     matchConfidence: high
@@ -142,7 +142,7 @@ ingredients:
     quantity: 360
     unit: ml
     item: plant-based cooking cream
-    grams: 360
+    grams: 365.2
     milliliters: 360
     fdcId: 82011214
     matchConfidence: high
@@ -159,16 +159,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 397
-    energyKj: 1660
+    energyKcal: 398
+    energyKj: 1666
     protein_g: 6
-    fat_g: 29.2
+    fat_g: 29.3
     satFat_g: 9.9
     carbs_g: 29.4
     fiber_g: 4.4
     sugar_g: 15.3
     sodium_mg: 56
-    availableCarb_g: 25.1
+    availableCarb_g: 25
   glycemic:
     gi: 49
     gl: 12
@@ -191,7 +191,7 @@ nutrition:
     band: low
     nrf: 10.7
     nr: 30.9
-    lim: 20.3
+    lim: 20.2
     penalties:
       satFat: 12.5
       freeSugar: 7.1
@@ -201,7 +201,7 @@ nutrition:
       - name: "dark chocolate (about 66 %)"
         pct: 48
       - name: "plant-based cooking cream"
-        pct: 17
+        pct: 18
       - name: "canola oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -217,8 +217,8 @@ nutrition:
     niacin: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 34.5
-    ultraProcessedPct: 65.5
+    minimallyProcessedPct: 34.4
+    ultraProcessedPct: 65.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -229,21 +229,21 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.865
+    load: 0.877
     estimatedShare: 0
     ratios:
-      oligos: 0.865
+      oligos: 0.877
       fructose: 0.231
       polyols: 0.035
       lactose: 0
     perServing:
       fructan_g: 0.014
-      gos_g: 0.245
+      gos_g: 0.249
       excessFructose_g: 0.035
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.007
-      total_g: 0.301
+      total_g: 0.305
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

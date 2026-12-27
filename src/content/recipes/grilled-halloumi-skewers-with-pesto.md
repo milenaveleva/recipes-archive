@@ -83,16 +83,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 637
-    energyKj: 2664
+    energyKcal: 638
+    energyKj: 2670
     protein_g: 27.3
     fat_g: 53.4
     satFat_g: 24.5
-    carbs_g: 13
+    carbs_g: 12.3
     fiber_g: 2.7
     sugar_g: 8.3
     sodium_mg: 1611
-    availableCarb_g: 10.3
+    availableCarb_g: 9.6
   glycemic:
     gi: 22
     gl: 2
@@ -114,9 +114,9 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20
-    nr: 50.3
-    lim: 30.4
+    nrf: 19.9
+    nr: 50.2
+    lim: 30.3
     penalties:
       satFat: 19.2
       freeSugar: 0.1
@@ -124,7 +124,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "halloumi"
-        pct: 60
+        pct: 59
       - name: "extra virgin olive oil"
         pct: 19
       - name: "basil pesto"
@@ -150,7 +150,7 @@ nutrition:
     potassium: 13
     folate: 11
   processing:
-    minimallyProcessedPct: 26.2
+    minimallyProcessedPct: 26.3
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

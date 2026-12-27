@@ -120,7 +120,7 @@ ingredients:
     quantity: 400
     unit: ml
     item: plant-based cooking cream
-    grams: 400
+    grams: 405.8
     milliliters: 400
     fdcId: 82011214
     matchConfidence: high
@@ -153,18 +153,18 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 559
-    energyKj: 2337
+    energyKcal: 560
+    energyKj: 2344
     protein_g: 16.2
-    fat_g: 13.6
+    fat_g: 13.7
     satFat_g: 1.8
-    carbs_g: 98.3
+    carbs_g: 97.6
     fiber_g: 10.9
     sugar_g: 13.4
     sodium_mg: 319
-    availableCarb_g: 87.4
+    availableCarb_g: 86.7
   glycemic:
-    gi: 56
+    gi: 57
     gl: 48
     giBand: medium
     glBand: high
@@ -185,7 +185,7 @@ nutrition:
     score: 7
     band: moderate
     nrf: 52
-    nr: 56.1
+    nr: 56
     lim: 4.1
     penalties:
       satFat: 1.6
@@ -196,7 +196,7 @@ nutrition:
       - name: "brown basmati rice"
         pct: 51
       - name: "plant-based cooking cream"
-        pct: 18
+        pct: 19
       - name: "red lentils"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -208,7 +208,7 @@ nutrition:
     vitA: 64
     thiamin: 51
     vitB6: 51
-    vitE: 45
+    vitE: 46
     magnesium: 39
     phosphorus: 34
     pantothenicAcid: 33
@@ -221,8 +221,8 @@ nutrition:
     folate: 20
     riboflavin: 17
   processing:
-    minimallyProcessedPct: 73.5
-    ultraProcessedPct: 18.3
+    minimallyProcessedPct: 73.3
+    ultraProcessedPct: 18.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -232,21 +232,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.34
-    estimatedShare: 0.179
+    load: 7.358
+    estimatedShare: 0.178
     ratios:
-      oligos: 7.34
+      oligos: 7.358
       fructose: 3.301
       polyols: 2.593
       lactose: 0
     perServing:
-      fructan_g: 1.065
-      gos_g: 0.647
+      fructan_g: 1.066
+      gos_g: 0.652
       excessFructose_g: 0.495
       lactose_g: 0
       sorbitol_g: 0.055
       mannitol_g: 0.519
-      total_g: 2.781
+      total_g: 2.786
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

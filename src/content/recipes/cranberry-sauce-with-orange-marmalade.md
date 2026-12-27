@@ -57,18 +57,18 @@ nutrition:
     protein_g: 0.2
     fat_g: 0
     satFat_g: 0
-    carbs_g: 15.7
+    carbs_g: 15.5
     fiber_g: 0.6
     sugar_g: 10.7
     sodium_mg: 7
-    availableCarb_g: 15.1
+    availableCarb_g: 14.9
   glycemic:
     gi: 60
     gl: 9
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: C
     points: 7
@@ -84,10 +84,10 @@ nutrition:
     band: poor
     nrf: -10.4
     nr: 22.6
-    lim: 32.9
+    lim: 33
     penalties:
       satFat: 0
-      freeSugar: 32.4
+      freeSugar: 32.5
       sodium: 0.5
     coverage: 1
     energySources:
@@ -98,8 +98,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 12.3
-    ultraProcessedPct: 87.7
+    minimallyProcessedPct: 12.2
+    ultraProcessedPct: 87.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

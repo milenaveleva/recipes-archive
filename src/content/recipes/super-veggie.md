@@ -122,22 +122,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 548
-    energyKj: 2293
+    energyKj: 2294
     protein_g: 26.2
     fat_g: 25.7
     satFat_g: 5.3
-    carbs_g: 63.3
+    carbs_g: 61.6
     fiber_g: 17.9
     sugar_g: 11.9
     sodium_mg: 106
-    availableCarb_g: 42.5
+    availableCarb_g: 40.8
   glycemic:
-    gi: 20
-    gl: 8
+    gi: 19
+    gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 64
   nutriScore:
     grade: A
     points: -6
@@ -152,8 +152,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 104.4
-    nr: 111.1
+    nrf: 104.3
+    nr: 111
     lim: 6.7
     penalties:
       satFat: 4.8
@@ -166,7 +166,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 22
       - name: "broccoli"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

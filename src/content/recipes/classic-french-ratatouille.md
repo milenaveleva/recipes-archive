@@ -107,23 +107,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 288
-    energyKj: 1204
+    energyKcal: 289
+    energyKj: 1211
     protein_g: 3.5
     fat_g: 23.4
     satFat_g: 3.4
-    carbs_g: 19
+    carbs_g: 18.8
     fiber_g: 5.9
     sugar_g: 11.3
     sodium_mg: 14
-    availableCarb_g: 12.6
+    availableCarb_g: 12.5
   glycemic:
     gi: 31
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 25
+    measuredGiPct: 24
   nutriScore:
     grade: A
     points: -4
@@ -138,8 +138,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.1
-    nr: 90.2
+    nrf: 83.7
+    nr: 89.7
     lim: 6
     penalties:
       satFat: 5.8

@@ -155,7 +155,7 @@ nutrition:
       - name: "sweet potato"
         pct: 19
       - name: "tahini"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

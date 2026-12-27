@@ -108,23 +108,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1383
+    energyKcal: 330
+    energyKj: 1379
     protein_g: 22.7
     fat_g: 18.8
     satFat_g: 3.3
-    carbs_g: 22.7
+    carbs_g: 21.8
     fiber_g: 9.8
     sugar_g: 8.6
     sodium_mg: 2385
-    availableCarb_g: 12.5
+    availableCarb_g: 11.6
   glycemic:
-    gi: 33
-    gl: 4
+    gi: 25
+    gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 30
+    measuredGiPct: 31
   nutriScore:
     grade: B
     points: 2
@@ -139,13 +139,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 72.2
-    nr: 109
-    lim: 36.8
+    nrf: 72.4
+    nr: 109.3
+    lim: 36.9
     penalties:
       satFat: 4.9
       freeSugar: 0.5
-      sodium: 31.4
+      sodium: 31.5
     coverage: 0.95
     energySources:
       - name: "tofu"
@@ -153,7 +153,7 @@ nutrition:
       - name: "sunflower oil"
         pct: 25
       - name: "broccoli florets"
-        pct: 11
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -178,7 +178,7 @@ nutrition:
     thiamin: 18
     choline: 15
   processing:
-    minimallyProcessedPct: 51.5
+    minimallyProcessedPct: 51.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

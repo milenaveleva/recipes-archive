@@ -34,7 +34,7 @@ ingredients:
     quantity: 200
     unit: ml
     item: plant-based cooking cream
-    grams: 200
+    grams: 202.9
     milliliters: 200
     fdcId: 82011214
     matchConfidence: high
@@ -137,16 +137,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 683
-    energyKj: 2859
-    protein_g: 25.1
-    fat_g: 35.6
+    energyKcal: 685
+    energyKj: 2866
+    protein_g: 25.2
+    fat_g: 35.7
     satFat_g: 7.8
-    carbs_g: 70.8
+    carbs_g: 70.7
     fiber_g: 10.1
     sugar_g: 9.5
     sodium_mg: 355
-    availableCarb_g: 60.7
+    availableCarb_g: 60.6
   glycemic:
     gi: 46
     gl: 27
@@ -170,7 +170,7 @@ nutrition:
     band: moderate
     nrf: 31.2
     nr: 39.5
-    lim: 8.3
+    lim: 8.2
     penalties:
       satFat: 5.7
       freeSugar: 0.3
@@ -207,8 +207,8 @@ nutrition:
     vitC: 13
     vitB12: 13
   processing:
-    minimallyProcessedPct: 70.2
-    ultraProcessedPct: 15
+    minimallyProcessedPct: 70
+    ultraProcessedPct: 15.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -218,21 +218,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.696
+    load: 12.714
     estimatedShare: 0.051
     ratios:
-      oligos: 12.696
+      oligos: 12.714
       fructose: 0.777
       polyols: 0.024
       lactose: 0.029
     perServing:
       fructan_g: 2.231
-      gos_g: 0.49
+      gos_g: 0.495
       excessFructose_g: 0.117
       lactose_g: 0.029
       sorbitol_g: 0.005
       mannitol_g: 0
-      total_g: 2.871
+      total_g: 2.877
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:

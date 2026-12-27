@@ -58,7 +58,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based cooking cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: high
@@ -114,16 +114,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 652
-    energyKj: 2728
+    energyKcal: 653
+    energyKj: 2732
     protein_g: 26
-    fat_g: 35.9
+    fat_g: 36
     satFat_g: 10.6
-    carbs_g: 60.7
+    carbs_g: 60.6
     fiber_g: 9.1
     sugar_g: 3.3
-    sodium_mg: 477
-    availableCarb_g: 51.6
+    sodium_mg: 478
+    availableCarb_g: 51.5
   glycemic:
     gi: 48
     gl: 25
@@ -159,7 +159,7 @@ nutrition:
       - name: "gorgonzola or other blue cheese"
         pct: 18
       - name: "walnuts"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -184,8 +184,8 @@ nutrition:
     vitC: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 66.7
-    ultraProcessedPct: 8.8
+    minimallyProcessedPct: 66.6
+    ultraProcessedPct: 9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -195,21 +195,21 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.961
-    estimatedShare: 0.313
+    load: 2.971
+    estimatedShare: 0.311
     ratios:
-      oligos: 2.961
+      oligos: 2.971
       fructose: 0.44
       polyols: 0
       lactose: 0.09
     perServing:
       fructan_g: 0.49
-      gos_g: 0.249
+      gos_g: 0.252
       excessFructose_g: 0.066
       lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.895
+      total_g: 0.899
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

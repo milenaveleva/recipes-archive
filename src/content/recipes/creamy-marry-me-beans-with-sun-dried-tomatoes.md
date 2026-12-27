@@ -93,7 +93,7 @@ ingredients:
     quantity: 40
     unit: ml
     item: plant-based cooking cream
-    grams: 40
+    grams: 40.6
     milliliters: 40
     fdcId: 82011214
     matchConfidence: high
@@ -127,16 +127,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 479
-    energyKj: 2004
+    energyKcal: 482
+    energyKj: 2015
     protein_g: 20.4
     fat_g: 23.9
     satFat_g: 4
-    carbs_g: 52.4
+    carbs_g: 52.2
     fiber_g: 13.4
     sugar_g: 12.1
     sodium_mg: 806
-    availableCarb_g: 38.9
+    availableCarb_g: 38.8
   glycemic:
     gi: 31
     gl: 11
@@ -158,9 +158,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.3
-    nr: 64.2
-    lim: 11.9
+    nrf: 52
+    nr: 63.8
+    lim: 11.8
     penalties:
       satFat: 4.1
       freeSugar: 0.4
@@ -172,7 +172,7 @@ nutrition:
       - name: "rapeseed oil"
         pct: 26
       - name: "sun-dried tomatoes in oil"
-        pct: 10
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -196,8 +196,8 @@ nutrition:
     pantothenicAcid: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 67.7
-    ultraProcessedPct: 6.4
+    minimallyProcessedPct: 67.3
+    ultraProcessedPct: 6.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -207,21 +207,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.063
+    load: 20.069
     estimatedShare: 0.022
     ratios:
-      oligos: 20.063
+      oligos: 20.069
       fructose: 2.406
       polyols: 0
       lactose: 0.09
     perServing:
       fructan_g: 3.693
-      gos_g: 0.62
+      gos_g: 0.622
       excessFructose_g: 0.361
       lactose_g: 0.09
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.764
+      total_g: 4.766
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -152,15 +152,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 393
-    energyKj: 1643
+    energyKj: 1646
     protein_g: 23.3
     fat_g: 9.1
     satFat_g: 1.6
-    carbs_g: 60.2
+    carbs_g: 60.1
     fiber_g: 11.7
     sugar_g: 5.9
     sodium_mg: 780
-    availableCarb_g: 48.5
+    availableCarb_g: 48.4
   glycemic:
     gi: 22
     gl: 10
@@ -182,7 +182,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.9
+    nrf: 44.8
     nr: 55.7
     lim: 10.8
     penalties:
@@ -192,7 +192,7 @@ nutrition:
     coverage: 0.98
     energySources:
       - name: "brown lentils"
-        pct: 63
+        pct: 62
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -217,8 +217,8 @@ nutrition:
     vitE: 15
     magnesium: 14
   processing:
-    minimallyProcessedPct: 94.3
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 4.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

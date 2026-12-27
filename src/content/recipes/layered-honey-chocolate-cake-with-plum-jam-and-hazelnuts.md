@@ -153,17 +153,17 @@ ingredients:
     quantity: 200
     unit: ml
     item: plant-based cooking cream
-    grams: 200
+    grams: 202.9
     milliliters: 200
     fdcId: 82011214
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 807
-    energyKj: 3378
+    energyKcal: 808
+    energyKj: 3380
     protein_g: 11.3
-    fat_g: 49.5
+    fat_g: 49.6
     satFat_g: 9.2
     carbs_g: 82.9
     fiber_g: 7.6
@@ -196,7 +196,7 @@ nutrition:
     penalties:
       satFat: 5.7
       freeSugar: 10.4
-      sodium: 1.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -239,18 +239,18 @@ nutrition:
     load: 12.035
     estimatedShare: 0
     ratios:
-      oligos: 2.516
+      oligos: 2.521
       fructose: 12.035
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.506
-      gos_g: 0.248
+      gos_g: 0.249
       excessFructose_g: 1.805
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.559
+      total_g: 2.561
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

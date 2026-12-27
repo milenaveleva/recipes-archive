@@ -104,19 +104,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1780
+    energyKcal: 428
+    energyKj: 1790
     protein_g: 8.5
     fat_g: 15
     satFat_g: 2.3
-    carbs_g: 70.9
+    carbs_g: 69.3
     fiber_g: 13.6
     sugar_g: 16.6
     sodium_mg: 39
-    availableCarb_g: 57.3
+    availableCarb_g: 55.8
   glycemic:
     gi: 71
-    gl: 39
+    gl: 38
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -135,8 +135,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.5
-    nr: 57.6
+    nrf: 54.2
+    nr: 57.3
     lim: 3.1
     penalties:
       satFat: 2.7
@@ -145,11 +145,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 44
+        pct: 43
       - name: "olive oil"
-        pct: 29
+        pct: 28
       - name: "quince"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -169,8 +169,8 @@ nutrition:
     zinc: 16
     folate: 15
   processing:
-    minimallyProcessedPct: 95.1
-    ultraProcessedPct: 4.9
+    minimallyProcessedPct: 94.9
+    ultraProcessedPct: 5.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

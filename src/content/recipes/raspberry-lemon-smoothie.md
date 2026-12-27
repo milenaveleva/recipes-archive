@@ -75,23 +75,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 493
-    energyKj: 2064
+    energyKcal: 498
+    energyKj: 2082
     protein_g: 7.5
     fat_g: 2.6
     satFat_g: 0.7
-    carbs_g: 122.9
+    carbs_g: 119.4
     fiber_g: 24.5
     sugar_g: 75.9
     sodium_mg: 257
-    availableCarb_g: 96.6
+    availableCarb_g: 93
   glycemic:
     gi: 49
-    gl: 47
+    gl: 46
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: E
     points: 10
@@ -105,21 +105,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.8
-    nr: 67.6
-    lim: 12.8
+    nrf: 54.3
+    nr: 67
+    lim: 12.7
     penalties:
       satFat: 0.7
-      freeSugar: 9.8
-      sodium: 2.3
+      freeSugar: 9.7
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "bananas"
-        pct: 45
+        pct: 44
       - name: "Medjool dates, pitted"
-        pct: 29
+        pct: 28
       - name: "raspberries"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

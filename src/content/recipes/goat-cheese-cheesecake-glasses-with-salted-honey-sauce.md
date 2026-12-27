@@ -68,7 +68,7 @@ ingredients:
     unit: ml
     item: plant-based whipping cream
     note: 100 ml for the topping, 90 ml for the sauce
-    grams: 190
+    grams: 192.7
     milliliters: 190
     fdcId: 82011214
     matchConfidence: medium
@@ -84,16 +84,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 949
-    energyKj: 3971
-    protein_g: 16.5
-    fat_g: 73.2
+    energyKcal: 951
+    energyKj: 3980
+    protein_g: 16.6
+    fat_g: 73.4
     satFat_g: 22.2
-    carbs_g: 58.6
+    carbs_g: 58.4
     fiber_g: 5.1
     sugar_g: 42
     sodium_mg: 340
-    availableCarb_g: 53.5
+    availableCarb_g: 53.3
   glycemic:
     gi: 54
     gl: 29
@@ -114,12 +114,12 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 1.4
+    nrf: 1.5
     nr: 22.7
     lim: 21.2
     penalties:
       satFat: 11.7
-      freeSugar: 8
+      freeSugar: 7.9
       sodium: 1.6
     coverage: 1
     energySources:
@@ -132,7 +132,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 70
+    vitE: 71
     vitA: 29
     magnesium: 23
     niacin: 18
@@ -146,7 +146,7 @@ nutrition:
     selenium: 10
   processing:
     minimallyProcessedPct: 32
-    ultraProcessedPct: 38.2
+    ultraProcessedPct: 38.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -160,18 +160,18 @@ nutrition:
     load: 12.975
     estimatedShare: 0
     ratios:
-      oligos: 2.214
+      oligos: 2.239
       fructose: 12.975
       polyols: 0
       lactose: 2.648
     perServing:
-      fructan_g: 0.096
-      gos_g: 0.568
+      fructan_g: 0.097
+      gos_g: 0.575
       excessFructose_g: 1.946
       lactose_g: 2.648
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.258
+      total_g: 5.265
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

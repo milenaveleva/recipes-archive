@@ -62,7 +62,7 @@ ingredients:
     quantity: 75
     unit: ml
     item: plant-based cooking cream
-    grams: 75
+    grams: 76.1
     milliliters: 75
     fdcId: 82011214
     matchConfidence: high
@@ -108,22 +108,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 553
-    energyKj: 2312
+    energyKj: 2313
     protein_g: 21
     fat_g: 34.7
     satFat_g: 10.8
-    carbs_g: 43.3
+    carbs_g: 42.8
     fiber_g: 8.3
     sugar_g: 19.9
     sodium_mg: 736
-    availableCarb_g: 35
+    availableCarb_g: 34.5
   glycemic:
     gi: 50
-    gl: 18
+    gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 94
   nutriScore:
     grade: A
     points: -1
@@ -139,7 +139,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 39.3
-    nr: 61.1
+    nr: 61.2
     lim: 21.9
     penalties:
       satFat: 9.8
@@ -156,10 +156,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 72
+    vitE: 73
     copper: 67
     manganese: 66
-    niacin: 44
+    niacin: 45
     selenium: 43
     vitK: 40
     vitA: 38
@@ -177,7 +177,7 @@ nutrition:
     vitB12: 14
   processing:
     minimallyProcessedPct: 29.9
-    ultraProcessedPct: 53.2
+    ultraProcessedPct: 53.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -192,18 +192,18 @@ nutrition:
     load: 10.983
     estimatedShare: 0
     ratios:
-      oligos: 1.668
+      oligos: 1.675
       fructose: 10.983
       polyols: 0
       lactose: 0.797
     perServing:
       fructan_g: 0.214
-      gos_g: 0.23
+      gos_g: 0.232
       excessFructose_g: 1.647
       lactose_g: 0.797
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.889
+      total_g: 2.891
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -102,7 +102,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: white miso
-    grams: 17
+    grams: 17.2
     milliliters: 14.7868
     fdcId: 81017044
     matchConfidence: high
@@ -146,7 +146,7 @@ ingredients:
     quantity: 1
     unit: pinch
     item: mustard powder
-    grams: 0.2
+    grams: 0.1
     milliliters: 0.3080575
     fdcId: 84005972
     matchConfidence: medium
@@ -161,7 +161,7 @@ nutrition:
     carbs_g: 26.9
     fiber_g: 7.6
     sugar_g: 3.6
-    sodium_mg: 153
+    sodium_mg: 155
     availableCarb_g: 19.3
   glycemic:
     gi: 38
@@ -186,11 +186,11 @@ nutrition:
     band: high
     nrf: 75.5
     nr: 81.1
-    lim: 5.6
+    lim: 5.7
     penalties:
       satFat: 2.3
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "cannellini beans"

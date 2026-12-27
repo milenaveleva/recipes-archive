@@ -111,7 +111,7 @@ ingredients:
     quantity: 0.25
     unit: tsp
     item: mustard powder
-    grams: 0.6
+    grams: 0.5
     milliliters: 1.23223
     fdcId: 84005972
     matchConfidence: medium
@@ -148,17 +148,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.9
-    nr: 73.2
-    lim: 22.3
+    nrf: 51
+    nr: 73.3
+    lim: 22.4
     penalties:
-      satFat: 6.3
+      satFat: 6.4
       freeSugar: 3.7
-      sodium: 12.2
+      sodium: 12.3
     coverage: 0.99
     energySources:
       - name: "buttermilk powder"
-        pct: 78
+        pct: 79
       - name: "sugar"
         pct: 7
       - name: "dried dill weed"
@@ -166,8 +166,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 21.8
-    ultraProcessedPct: 78.2
+    minimallyProcessedPct: 21.4
+    ultraProcessedPct: 78.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

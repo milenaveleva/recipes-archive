@@ -103,7 +103,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: Dijon mustard
-    grams: 15
+    grams: 15.6
     milliliters: 14.7868
     fdcId: 82011013
     matchConfidence: medium
@@ -130,19 +130,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1364
+    energyKcal: 329
+    energyKj: 1377
     protein_g: 18.5
     fat_g: 20.4
     satFat_g: 3.5
-    carbs_g: 19.6
+    carbs_g: 19.2
     fiber_g: 5
     sugar_g: 4.1
-    sodium_mg: 372
-    availableCarb_g: 14.6
+    sodium_mg: 375
+    availableCarb_g: 14.1
   glycemic:
-    gi: 60
-    gl: 9
+    gi: 59
+    gl: 8
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -154,16 +154,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
     score: 7
     band: moderate
-    nrf: 54.9
-    nr: 65.2
-    lim: 10.4
+    nrf: 54.4
+    nr: 64.7
+    lim: 10.3
     penalties:
       satFat: 5.4
       freeSugar: 0
@@ -171,11 +171,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 37
-      - name: "baby potatoes"
-        pct: 16
+        pct: 36
       - name: "eggs"
         pct: 16
+      - name: "baby potatoes"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -200,7 +200,7 @@ nutrition:
     magnesium: 14
     zinc: 13
   processing:
-    minimallyProcessedPct: 77.7
+    minimallyProcessedPct: 77.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

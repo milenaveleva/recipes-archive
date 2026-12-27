@@ -50,7 +50,7 @@ ingredients:
     quantity: 250
     unit: ml
     item: plant-based cooking cream
-    grams: 250
+    grams: 253.6
     milliliters: 250
     fdcId: 82011214
     matchConfidence: high
@@ -127,16 +127,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 338
-    energyKj: 1415
+    energyKcal: 340
+    energyKj: 1422
     protein_g: 5.7
-    fat_g: 17.8
+    fat_g: 18
     satFat_g: 2.6
     carbs_g: 42
     fiber_g: 6.5
     sugar_g: 7.6
     sodium_mg: 560
-    availableCarb_g: 35.5
+    availableCarb_g: 35.6
   glycemic:
     gi: 44
     gl: 15
@@ -158,8 +158,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.6
-    nr: 48.8
+    nrf: 37.5
+    nr: 48.7
     lim: 11.2
     penalties:
       satFat: 3.9
@@ -170,16 +170,16 @@ nutrition:
       - name: "cooked chestnuts"
         pct: 42
       - name: "plant-based cooking cream"
-        pct: 28
+        pct: 29
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 40
-    vitE: 34
+    vitE: 35
     vitB6: 27
-    niacin: 25
+    niacin: 26
     pantothenicAcid: 23
     folate: 23
     vitK: 21
@@ -191,8 +191,8 @@ nutrition:
     potassium: 13
     phosphorus: 12
   processing:
-    minimallyProcessedPct: 27.9
-    ultraProcessedPct: 28.3
+    minimallyProcessedPct: 27.8
+    ultraProcessedPct: 28.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -202,21 +202,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.253
+    load: 15.27
     estimatedShare: 0.168
     ratios:
-      oligos: 15.253
+      oligos: 15.27
       fructose: 1.02
       polyols: 0.251
       lactose: 0
     perServing:
       fructan_g: 2.684
-      gos_g: 0.639
+      gos_g: 0.643
       excessFructose_g: 0.153
       lactose_g: 0
       sorbitol_g: 0.013
       mannitol_g: 0.05
-      total_g: 3.539
+      total_g: 3.544
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

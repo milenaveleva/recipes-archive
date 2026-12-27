@@ -73,23 +73,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 352
-    energyKj: 1474
+    energyKcal: 351
+    energyKj: 1470
     protein_g: 11.8
     fat_g: 0.8
     satFat_g: 0.2
-    carbs_g: 81.3
+    carbs_g: 79
     fiber_g: 11.9
     sugar_g: 6.2
     sodium_mg: 37
-    availableCarb_g: 67.6
+    availableCarb_g: 65.3
   glycemic:
     gi: 74
-    gl: 50
+    gl: 48
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: 0
@@ -104,8 +104,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 86.1
-    nr: 86.8
+    nrf: 86.3
+    nr: 87
     lim: 0.7
     penalties:
       satFat: 0.3
@@ -114,9 +114,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 86
+        pct: 85
       - name: "head cauliflower"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

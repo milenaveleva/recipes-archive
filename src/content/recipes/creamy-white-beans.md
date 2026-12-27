@@ -122,7 +122,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: white miso
-    grams: 17
+    grams: 17.2
     milliliters: 14.7868
     fdcId: 81017044
     matchConfidence: high
@@ -136,15 +136,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 430
-    energyKj: 1800
+    energyKcal: 431
+    energyKj: 1802
     protein_g: 31.4
     fat_g: 8.6
     satFat_g: 1.4
-    carbs_g: 64.7
+    carbs_g: 64.6
     fiber_g: 15.7
     sugar_g: 5.9
-    sodium_mg: 523
+    sodium_mg: 525
     availableCarb_g: 49
   glycemic:
     gi: 41
@@ -191,7 +191,7 @@ nutrition:
     folate: 49
     calcium: 46
     niacin: 44
-    magnesium: 43
+    magnesium: 44
     selenium: 41
     zinc: 40
     phosphorus: 39

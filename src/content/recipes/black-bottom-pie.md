@@ -90,7 +90,7 @@ ingredients:
     quantity: 180
     unit: ml
     item: plant-based cooking cream
-    grams: 180
+    grams: 182.6
     milliliters: 180
     fdcId: 82011214
     matchConfidence: high
@@ -141,7 +141,7 @@ ingredients:
     unit: ml
     item: plant-based cooking cream
     note: chilled
-    grams: 315
+    grams: 319.5
     milliliters: 315
     fdcId: 82011214
     matchConfidence: high
@@ -158,10 +158,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 345
-    energyKj: 1442
+    energyKcal: 346
+    energyKj: 1446
     protein_g: 4.5
-    fat_g: 18.4
+    fat_g: 18.5
     satFat_g: 5.1
     carbs_g: 40.6
     fiber_g: 1.8
@@ -188,17 +188,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: -3.1
-    nr: 18.4
-    lim: 21.6
+    nrf: -3
+    nr: 18.5
+    lim: 21.5
     penalties:
       satFat: 7.4
-      freeSugar: 12.1
+      freeSugar: 12
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "crunchy chocolate chip cookies"
-        pct: 35
+        pct: 34
       - name: "semisweet chocolate"
         pct: 19
       - name: "plant-based cooking cream"
@@ -208,8 +208,8 @@ nutrition:
   micronutrients:
     vitE: 21
   processing:
-    minimallyProcessedPct: 27.2
-    ultraProcessedPct: 68.9
+    minimallyProcessedPct: 27.1
+    ultraProcessedPct: 69
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -221,21 +221,21 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.347
-    estimatedShare: 0.453
+    load: 1.356
+    estimatedShare: 0.449
     ratios:
-      oligos: 1.347
+      oligos: 1.356
       fructose: 0
       polyols: 0
       lactose: 0.003
     perServing:
       fructan_g: 0.128
-      gos_g: 0.276
+      gos_g: 0.278
       excessFructose_g: 0
       lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.407
+      total_g: 0.41
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

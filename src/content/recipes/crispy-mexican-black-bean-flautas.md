@@ -136,16 +136,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 309
-    energyKj: 1294
+    energyKcal: 310
+    energyKj: 1295
     protein_g: 14
     fat_g: 9.8
     satFat_g: 3.6
-    carbs_g: 45.3
+    carbs_g: 45.2
     fiber_g: 8.1
     sugar_g: 2.7
     sodium_mg: 393
-    availableCarb_g: 37.3
+    availableCarb_g: 37.2
   glycemic:
     gi: 39
     gl: 13
@@ -167,9 +167,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.4
-    nr: 47.9
-    lim: 11.5
+    nrf: 36.3
+    nr: 47.8
+    lim: 11.4
     penalties:
       satFat: 5.7
       freeSugar: 0.2
@@ -181,7 +181,7 @@ nutrition:
       - name: "black beans"
         pct: 27
       - name: "feta cheese"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -203,8 +203,8 @@ nutrition:
     vitE: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 41.6
-    ultraProcessedPct: 40.9
+    minimallyProcessedPct: 41.5
+    ultraProcessedPct: 41
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -71,7 +71,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: whole-wheat flour
-    grams: 24
+    grams: 22.5
     milliliters: 44.3604
     fdcId: 790085
     matchConfidence: high
@@ -106,16 +106,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1411
+    energyKcal: 335
+    energyKj: 1404
     protein_g: 28.7
     fat_g: 14.7
     satFat_g: 2.2
-    carbs_g: 24.3
-    fiber_g: 3.6
+    carbs_g: 23.6
+    fiber_g: 3.5
     sugar_g: 14.3
     sodium_mg: 397
-    availableCarb_g: 20.7
+    availableCarb_g: 20.1
   glycemic:
     gi: 52
     gl: 10
@@ -137,9 +137,9 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.3
-    nr: 55.8
-    lim: 13.5
+    nrf: 42.4
+    nr: 56
+    lim: 13.6
     penalties:
       satFat: 3.2
       freeSugar: 5.2
@@ -158,14 +158,14 @@ nutrition:
     vitK: 114
     niacin: 40
     vitE: 30
-    copper: 28
-    manganese: 25
+    copper: 27
+    manganese: 24
     vitC: 23
     potassium: 20
     magnesium: 18
     iron: 15
     vitB6: 14
-    thiamin: 11
+    thiamin: 10
   processing:
     minimallyProcessedPct: 89.5
     ultraProcessedPct: 0
@@ -176,21 +176,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.79
+    load: 7.772
     estimatedShare: 0.013
     ratios:
-      oligos: 7.79
+      oligos: 7.772
       fructose: 5.774
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.5
-      gos_g: 0.086
+      fructan_g: 1.496
+      gos_g: 0.085
       excessFructose_g: 0.866
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.453
+      total_g: 2.447
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

@@ -141,23 +141,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 369
-    energyKj: 1545
+    energyKcal: 373
+    energyKj: 1559
     protein_g: 6.7
     fat_g: 24.5
     satFat_g: 3.2
-    carbs_g: 37.1
+    carbs_g: 36.8
     fiber_g: 13.1
     sugar_g: 20.4
     sodium_mg: 592
-    availableCarb_g: 23.6
+    availableCarb_g: 23.3
   glycemic:
     gi: 38
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 25
+    measuredGiPct: 24
   nutriScore:
     grade: A
     points: -3
@@ -172,21 +172,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.2
-    nr: 58.2
-    lim: 12
+    nrf: 45.8
+    nr: 57.7
+    lim: 11.9
     penalties:
-      satFat: 4.3
+      satFat: 4.2
       freeSugar: 0.8
-      sodium: 7
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 45
+        pct: 44
       - name: "aubergines"
         pct: 19
       - name: "pine nuts"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

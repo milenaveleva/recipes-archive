@@ -35,7 +35,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based whipping cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: medium
@@ -89,23 +89,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 391
-    energyKj: 1637
+    energyKcal: 393
+    energyKj: 1646
     protein_g: 10
-    fat_g: 25.2
+    fat_g: 25.3
     satFat_g: 10.1
-    carbs_g: 32.9
+    carbs_g: 32.4
     fiber_g: 3.4
     sugar_g: 24.2
-    sodium_mg: 101
-    availableCarb_g: 29.4
+    sodium_mg: 102
+    availableCarb_g: 29
   glycemic:
     gi: 43
-    gl: 13
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: C
     points: 8
@@ -119,11 +119,11 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.7
-    nr: 29.5
-    lim: 24.7
+    nrf: 4.8
+    nr: 29.4
+    lim: 24.6
     penalties:
-      satFat: 12.9
+      satFat: 12.8
       freeSugar: 10.7
       sodium: 1.1
     coverage: 1
@@ -154,8 +154,8 @@ nutrition:
     zinc: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 26.1
-    ultraProcessedPct: 73.9
+    minimallyProcessedPct: 26.3
+    ultraProcessedPct: 73.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -170,18 +170,18 @@ nutrition:
     load: 3.994
     estimatedShare: 0
     ratios:
-      oligos: 2.37
+      oligos: 2.38
       fructose: 3.983
       polyols: 0.188
       lactose: 2.681
     perServing:
       fructan_g: 0.073
-      gos_g: 0.637
+      gos_g: 0.64
       excessFructose_g: 0.597
       lactose_g: 2.681
       sorbitol_g: 0.002
       mannitol_g: 0.038
-      total_g: 4.029
+      total_g: 4.032
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

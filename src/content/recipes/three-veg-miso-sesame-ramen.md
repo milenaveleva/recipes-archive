@@ -87,7 +87,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: white miso
-    grams: 34
+    grams: 34.4
     milliliters: 29.5736
     fdcId: 81017044
     matchConfidence: medium
@@ -185,15 +185,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 465
-    energyKj: 1947
+    energyKcal: 467
+    energyKj: 1953
     protein_g: 17.2
     fat_g: 13.3
     satFat_g: 2
-    carbs_g: 77.2
+    carbs_g: 77.3
     fiber_g: 15.9
     sugar_g: 16.8
-    sodium_mg: 818
+    sodium_mg: 823
     availableCarb_g: 61.2
   glycemic:
     gi: 50
@@ -216,13 +216,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.1
-    nr: 75.1
+    nrf: 63.9
+    nr: 74.9
     lim: 11.1
     penalties:
       satFat: 2.1
       freeSugar: 1.3
-      sodium: 7.6
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "whole-wheat noodle nests"
@@ -254,7 +254,7 @@ nutrition:
     vitE: 20
     calcium: 14
   processing:
-    minimallyProcessedPct: 89
+    minimallyProcessedPct: 88.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

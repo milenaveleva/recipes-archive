@@ -92,19 +92,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2232
+    energyKcal: 535
+    energyKj: 2240
     protein_g: 13.5
     fat_g: 37
     satFat_g: 23.5
-    carbs_g: 38.8
+    carbs_g: 38.4
     fiber_g: 4.8
     sugar_g: 25.6
     sodium_mg: 117
-    availableCarb_g: 34
+    availableCarb_g: 33.6
   glycemic:
     gi: 52
-    gl: 18
+    gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -123,8 +123,8 @@ nutrition:
     score: 2
     band: poor
     nrf: 0.6
-    nr: 30.8
-    lim: 30.2
+    nr: 30.7
+    lim: 30.1
     penalties:
       satFat: 22
       freeSugar: 7.2
@@ -134,7 +134,7 @@ nutrition:
       - name: "mascarpone"
         pct: 58
       - name: "whole-wheat ladyfingers"
-        pct: 14
+        pct: 13
       - name: "eggs"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -157,7 +157,7 @@ nutrition:
     iron: 12
     copper: 11
   processing:
-    minimallyProcessedPct: 28.8
+    minimallyProcessedPct: 29
     ultraProcessedPct: 13.5
     band: moderately-processed
     containsUltraProcessed: true

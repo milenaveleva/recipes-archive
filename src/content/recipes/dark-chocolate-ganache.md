@@ -20,7 +20,7 @@ ingredients:
     quantity: 300
     unit: ml
     item: plant-based cooking cream
-    grams: 300
+    grams: 304.3
     milliliters: 300
     fdcId: 82011214
     matchConfidence: high
@@ -37,7 +37,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 113
-    energyKj: 472
+    energyKj: 473
     protein_g: 1.3
     fat_g: 7.3
     satFat_g: 2.5
@@ -60,25 +60,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -3.9
-    nr: 21.7
-    lim: 25.6
+    nrf: -3.8
+    nr: 21.8
+    lim: 25.5
     penalties:
-      satFat: 11
+      satFat: 10.9
       freeSugar: 14.4
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "semisweet chocolate"
-        pct: 80
+        pct: 79
       - name: "plant-based cooking cream"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
@@ -94,21 +94,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.283
+    load: 0.287
     estimatedShare: 0
     ratios:
-      oligos: 0.283
+      oligos: 0.287
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.005
-      gos_g: 0.08
+      gos_g: 0.081
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.085
+      total_g: 0.086
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

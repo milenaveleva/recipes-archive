@@ -75,16 +75,16 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 42
-    energyKj: 175
+    energyKcal: 44
+    energyKj: 186
     protein_g: 1.7
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 10.2
+    carbs_g: 10.1
     fiber_g: 4.5
     sugar_g: 2.8
     sodium_mg: 73
-    availableCarb_g: 5.1
+    availableCarb_g: 4.9
   glycemic:
     gi: 38
     gl: 2
@@ -106,21 +106,21 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 301.5
-    nr: 313.3
-    lim: 11.8
+    nrf: 290.3
+    nr: 301.4
+    lim: 11.1
     penalties:
-      satFat: 0.9
-      freeSugar: 3.3
-      sodium: 7.6
+      satFat: 0.8
+      freeSugar: 3.1
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "lemon"
-        pct: 32
+        pct: 36
       - name: "cucumber"
-        pct: 24
+        pct: 23
       - name: "celery stalks"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

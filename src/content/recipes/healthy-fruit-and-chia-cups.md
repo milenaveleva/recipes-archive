@@ -105,16 +105,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 522
-    energyKj: 2185
+    energyKcal: 528
+    energyKj: 2207
     protein_g: 16.3
     fat_g: 31
     satFat_g: 16
-    carbs_g: 51.9
+    carbs_g: 51.5
     fiber_g: 14.9
     sugar_g: 28.5
     sodium_mg: 129
-    availableCarb_g: 37
+    availableCarb_g: 36.6
   glycemic:
     gi: 47
     gl: 17
@@ -135,21 +135,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29.3
-    nr: 49.9
-    lim: 20.6
+    nrf: 29
+    nr: 49.4
+    lim: 20.4
     penalties:
-      satFat: 15.3
+      satFat: 15.2
       freeSugar: 4.2
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "chia seeds"
         pct: 26
-      - name: "reduced-fat coconut milk"
-        pct: 22
       - name: "plain yogurt"
-        pct: 22
+        pct: 23
+      - name: "reduced-fat coconut milk"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -170,8 +170,8 @@ nutrition:
     selenium: 16
     folate: 13
   processing:
-    minimallyProcessedPct: 69.7
-    ultraProcessedPct: 21.5
+    minimallyProcessedPct: 70
+    ultraProcessedPct: 21.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

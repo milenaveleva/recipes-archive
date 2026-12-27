@@ -60,11 +60,11 @@ nutrition:
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 2.8
+    carbs_g: 2.7
     fiber_g: 0.6
     sugar_g: 2
     sodium_mg: 137
-    availableCarb_g: 2.1
+    availableCarb_g: 2
   glycemic:
     gi: 53
     gl: 1
@@ -86,18 +86,18 @@ nutrition:
     score: 4
     band: low
     nrf: 15.9
-    nr: 67.2
-    lim: 51.3
+    nr: 67.5
+    lim: 51.5
     penalties:
       satFat: 0.6
       freeSugar: 0
-      sodium: 50.7
+      sodium: 50.9
     coverage: 1
     energySources:
       - name: "pomegranate seeds"
-        pct: 78
+        pct: 77
       - name: "fresh pear"
-        pct: 22
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:

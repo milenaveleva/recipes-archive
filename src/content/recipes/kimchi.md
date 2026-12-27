@@ -171,7 +171,7 @@ nutrition:
     score: 10
     band: excellent
     nrf: 171.2
-    nr: 248.7
+    nr: 248.8
     lim: 77.5
     penalties:
       satFat: 1.3

@@ -121,18 +121,18 @@ nutrition:
     protein_g: 5.3
     fat_g: 7.2
     satFat_g: 2
-    carbs_g: 33.2
+    carbs_g: 33.1
     fiber_g: 1.7
     sugar_g: 5.7
     sodium_mg: 141
-    availableCarb_g: 31.5
+    availableCarb_g: 31.4
   glycemic:
     gi: 73
     gl: 23
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 98
   nutriScore:
     grade: C
     points: 6
@@ -159,8 +159,8 @@ nutrition:
         pct: 52
       - name: "extra-virgin olive oil"
         pct: 14
-      - name: "cheddar cheese"
-        pct: 9
+      - name: "eggs"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

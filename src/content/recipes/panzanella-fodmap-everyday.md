@@ -119,19 +119,19 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: Dijon mustard
-    grams: 2.5
+    grams: 2.6
     milliliters: 2.46446
     fdcId: 82011013
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1167
+    energyKcal: 280
+    energyKj: 1170
     protein_g: 10.9
     fat_g: 19.6
     satFat_g: 7.1
-    carbs_g: 17.1
+    carbs_g: 17
     fiber_g: 4.9
     sugar_g: 5.9
     sodium_mg: 289
@@ -157,11 +157,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.1
-    nr: 50.8
-    lim: 17.7
+    nrf: 33
+    nr: 50.7
+    lim: 17.6
     penalties:
-      satFat: 12.7
+      satFat: 12.6
       freeSugar: 0.5
       sodium: 4.5
     coverage: 1
@@ -169,9 +169,9 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 36
       - name: "fresh mozzarella"
-        pct: 35
+        pct: 34
       - name: "whole-wheat sourdough bread"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -189,7 +189,7 @@ nutrition:
     phosphorus: 12
     magnesium: 10
   processing:
-    minimallyProcessedPct: 48.5
+    minimallyProcessedPct: 48.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

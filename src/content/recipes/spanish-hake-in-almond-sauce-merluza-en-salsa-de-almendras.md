@@ -85,7 +85,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: whole-wheat flour
-    grams: 16
+    grams: 15
     milliliters: 29.5736
     fdcId: 790085
     matchConfidence: high
@@ -122,23 +122,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 292
-    energyKj: 1221
-    protein_g: 23.1
+    energyKcal: 291
+    energyKj: 1217
+    protein_g: 23
     fat_g: 18.4
     satFat_g: 2.3
-    carbs_g: 10.1
+    carbs_g: 9.7
     fiber_g: 3.2
     sugar_g: 2.2
     sodium_mg: 480
-    availableCarb_g: 6.9
+    availableCarb_g: 6.5
   glycemic:
-    gi: 52
-    gl: 3
+    gi: 51
+    gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 47
   nutriScore:
     grade: A
     points: 0
@@ -190,21 +190,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.596
+    load: 7.584
     estimatedShare: 0.115
     ratios:
-      oligos: 7.596
+      oligos: 7.584
       fructose: 0.058
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.477
+      fructan_g: 1.474
       gos_g: 0.097
       excessFructose_g: 0.009
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.583
+      total_g: 1.579
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -47,22 +47,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 30
-    energyKj: 127
+    energyKj: 124
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 6.9
+    carbs_g: 6.3
     fiber_g: 0.1
     sugar_g: 5.3
     sodium_mg: 2
-    availableCarb_g: 6.8
+    availableCarb_g: 6.1
   glycemic:
     gi: 45
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: C
     points: 3
@@ -76,13 +76,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 96.2
-    nr: 131.7
-    lim: 35.6
+    nrf: 96.1
+    nr: 132.4
+    lim: 36.3
     penalties:
       satFat: 0.3
-      freeSugar: 34.9
-      sodium: 0.3
+      freeSugar: 35.7
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "orange juice"

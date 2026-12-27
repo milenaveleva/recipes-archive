@@ -91,7 +91,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based whipping cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: medium
@@ -140,16 +140,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1777
+    energyKcal: 426
+    energyKj: 1780
     protein_g: 14.2
-    fat_g: 21.6
+    fat_g: 21.7
     satFat_g: 4.6
-    carbs_g: 46.1
+    carbs_g: 45.8
     fiber_g: 5.4
     sugar_g: 2.9
     sodium_mg: 1364
-    availableCarb_g: 40.6
+    availableCarb_g: 40.3
   glycemic:
     gi: 69
     gl: 22
@@ -173,11 +173,11 @@ nutrition:
     band: low
     nrf: 12.3
     nr: 32
-    lim: 19.7
+    lim: 19.6
     penalties:
       satFat: 5.4
       freeSugar: 0.3
-      sodium: 14
+      sodium: 13.9
     coverage: 0.98
     energySources:
       - name: "whole-wheat baguette"
@@ -203,8 +203,8 @@ nutrition:
     calcium: 15
     magnesium: 14
   processing:
-    minimallyProcessedPct: 39.4
-    ultraProcessedPct: 13.5
+    minimallyProcessedPct: 39.3
+    ultraProcessedPct: 13.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -214,21 +214,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 45.518
+    load: 45.529
     estimatedShare: 0.02
     ratios:
-      oligos: 45.518
+      oligos: 45.529
       fructose: 0.864
       polyols: 0
       lactose: 0.014
     perServing:
       fructan_g: 8.771
-      gos_g: 0.495
+      gos_g: 0.498
       excessFructose_g: 0.13
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 9.41
+      total_g: 9.413
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

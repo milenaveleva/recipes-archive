@@ -116,8 +116,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 66
-    energyKj: 278
+    energyKcal: 67
+    energyKj: 282
     protein_g: 5
     fat_g: 0.8
     satFat_g: 0.1
@@ -127,7 +127,7 @@ nutrition:
     sodium_mg: 20
     availableCarb_g: 5.6
   glycemic:
-    gi: 12
+    gi: 11
     gl: 1
     giBand: low
     glBand: low
@@ -147,8 +147,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 214
-    nr: 216.3
+    nrf: 212
+    nr: 214.3
     lim: 2.3
     penalties:
       satFat: 1
@@ -157,7 +157,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "head cauliflower"
-        pct: 49
+        pct: 50
       - name: "green peas"
         pct: 28
       - name: "curry powder"

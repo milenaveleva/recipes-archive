@@ -68,7 +68,7 @@ ingredients:
     quantity: 250
     unit: ml
     item: plant-based cooking cream
-    grams: 250
+    grams: 253.6
     milliliters: 250
     fdcId: 82011214
     matchConfidence: high
@@ -124,22 +124,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 429
-    energyKj: 1794
+    energyKj: 1796
     protein_g: 10.8
-    fat_g: 22.4
+    fat_g: 22.5
     satFat_g: 4.1
-    carbs_g: 52.4
+    carbs_g: 51.3
     fiber_g: 8.4
     sugar_g: 9.6
     sodium_mg: 1893
-    availableCarb_g: 38.5
+    availableCarb_g: 37.4
   glycemic:
-    gi: 49
-    gl: 21
+    gi: 48
+    gl: 20
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 48
   nutriScore:
     grade: B
     points: 2
@@ -163,11 +163,11 @@ nutrition:
       sodium: 19.2
     coverage: 0.97
     energySources:
+      - name: "plant-based cooking cream"
+        pct: 23
       - name: "celeriac"
         pct: 22
       - name: "potatoes"
-        pct: 22
-      - name: "plant-based cooking cream"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -176,13 +176,13 @@ nutrition:
     vitB6: 50
     copper: 45
     vitC: 42
-    vitE: 40
+    vitE: 41
     phosphorus: 35
     manganese: 33
     niacin: 30
     potassium: 30
     pantothenicAcid: 29
-    magnesium: 22
+    magnesium: 23
     thiamin: 19
     iron: 19
     riboflavin: 18
@@ -192,8 +192,8 @@ nutrition:
     selenium: 13
     calcium: 12
   processing:
-    minimallyProcessedPct: 74.2
-    ultraProcessedPct: 22.4
+    minimallyProcessedPct: 73.9
+    ultraProcessedPct: 22.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -206,18 +206,18 @@ nutrition:
     load: 27.5
     estimatedShare: 0.052
     ratios:
-      oligos: 7.648
+      oligos: 7.665
       fructose: 4.027
       polyols: 27.5
       lactose: 0.006
     perServing:
       fructan_g: 1.194
-      gos_g: 0.453
+      gos_g: 0.458
       excessFructose_g: 0.604
       lactose_g: 0.006
       sorbitol_g: 0.302
       mannitol_g: 5.5
-      total_g: 8.06
+      total_g: 8.065
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

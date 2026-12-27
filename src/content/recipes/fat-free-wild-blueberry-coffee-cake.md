@@ -109,15 +109,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 532
-    energyKj: 2226
+    energyKj: 2225
     protein_g: 8.8
     fat_g: 5.1
     satFat_g: 0.9
-    carbs_g: 115.5
+    carbs_g: 115.1
     fiber_g: 6.6
     sugar_g: 70.7
     sodium_mg: 105
-    availableCarb_g: 108.9
+    availableCarb_g: 108.5
   glycemic:
     gi: 57
     gl: 61
@@ -143,7 +143,7 @@ nutrition:
     lim: 23.6
     penalties:
       satFat: 0.9
-      freeSugar: 21.8
+      freeSugar: 21.9
       sodium: 0.9
     coverage: 1
     energySources:
@@ -152,7 +152,7 @@ nutrition:
       - name: "gluten-free oat flour"
         pct: 38
       - name: "ripe bananas"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

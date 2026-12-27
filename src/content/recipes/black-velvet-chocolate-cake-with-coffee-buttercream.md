@@ -208,7 +208,7 @@ nutrition:
     copper: 19
     vitE: 12
   processing:
-    minimallyProcessedPct: 98.5
+    minimallyProcessedPct: 98.4
     ultraProcessedPct: 1.4
     band: minimally-processed
     containsUltraProcessed: true

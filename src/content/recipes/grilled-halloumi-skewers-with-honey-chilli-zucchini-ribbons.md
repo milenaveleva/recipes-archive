@@ -99,8 +99,8 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 709
-    energyKj: 2965
+    energyKcal: 711
+    energyKj: 2973
     protein_g: 28.4
     fat_g: 51.7
     satFat_g: 24.5
@@ -130,11 +130,11 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.1
-    nr: 49.9
+    nrf: 19
+    nr: 49.8
     lim: 30.8
     penalties:
-      satFat: 17.3
+      satFat: 17.2
       freeSugar: 5
       sodium: 8.6
     coverage: 1
@@ -169,7 +169,7 @@ nutrition:
     thiamin: 13
     iron: 13
   processing:
-    minimallyProcessedPct: 46.5
+    minimallyProcessedPct: 46.6
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

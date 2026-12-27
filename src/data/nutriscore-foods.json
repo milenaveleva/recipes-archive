@@ -3622,7 +3622,7 @@
   "88364065": {"group":"7.10 pulses, processed form (excluded)","rule":"out:processed"},
   "88368667": {"group":"not fruit, vegetable or legume","rule":"none"},
   "88369557": {"group":"spice (excluded)","rule":"out:spice"},
-  "88370007": {"class":"oil","group":"fats and oils (cream, cooking cream)","rule":"cream"},
+  "88370007": {"group":"maize product (excluded)","rule":"out:maize"},
   "88370241": {"group":"spice (excluded)","rule":"out:spice"},
   "88371437": {"class":"oil","group":"fats and oils","rule":"oil"},
   "88373566": {"fvl":1,"group":"8.50 edible fungi","rule":"fvl:whole"},

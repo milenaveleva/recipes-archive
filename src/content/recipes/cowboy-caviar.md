@@ -104,7 +104,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: Dijon mustard
-    grams: 10
+    grams: 10.4
     milliliters: 9.85784
     fdcId: 82011013
     matchConfidence: high
@@ -180,15 +180,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1233
+    energyKcal: 298
+    energyKj: 1246
     protein_g: 10.5
     fat_g: 11.7
     satFat_g: 2.2
     carbs_g: 42.8
     fiber_g: 12.1
     sugar_g: 11.3
-    sodium_mg: 80
+    sodium_mg: 82
     availableCarb_g: 30.7
   glycemic:
     gi: 34
@@ -211,11 +211,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.9
-    nr: 63.2
-    lim: 6.3
+    nrf: 56.3
+    nr: 62.6
+    lim: 6.2
     penalties:
-      satFat: 3.8
+      satFat: 3.7
       freeSugar: 1.3
       sodium: 1.2
     coverage: 1
@@ -223,7 +223,7 @@ nutrition:
       - name: "avocados"
         pct: 37
       - name: "black beans"
-        pct: 34
+        pct: 33
       - name: "frozen sweet corn"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -246,7 +246,7 @@ nutrition:
     vitE: 14
     zinc: 13
   processing:
-    minimallyProcessedPct: 98.8
+    minimallyProcessedPct: 98.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -83,7 +83,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: rice vinegar
-    grams: 30
+    grams: 29.8
     milliliters: 29.5736
     fdcId: 81017016
     matchConfidence: high
@@ -150,8 +150,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 493
-    energyKj: 2064
+    energyKcal: 496
+    energyKj: 2073
     protein_g: 33.6
     fat_g: 27.1
     satFat_g: 4.5
@@ -161,8 +161,8 @@ nutrition:
     sodium_mg: 1108
     availableCarb_g: 24.4
   glycemic:
-    gi: 36
-    gl: 8
+    gi: 31
+    gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -181,13 +181,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.8
-    nr: 72.7
-    lim: 19.9
+    nrf: 52.6
+    nr: 72.4
+    lim: 19.8
     penalties:
       satFat: 4.6
       freeSugar: 5.5
-      sodium: 9.8
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "soy curls"
@@ -195,7 +195,7 @@ nutrition:
       - name: "smooth peanut butter"
         pct: 27
       - name: "sesame oil"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -209,8 +209,8 @@ nutrition:
     copper: 13
     vitB6: 11
   processing:
-    minimallyProcessedPct: 67.5
-    ultraProcessedPct: 29.5
+    minimallyProcessedPct: 67.6
+    ultraProcessedPct: 29.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -120,12 +120,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 275
-    energyKj: 1151
+    energyKcal: 276
+    energyKj: 1157
     protein_g: 11.2
     fat_g: 16.8
     satFat_g: 4.5
-    carbs_g: 23.3
+    carbs_g: 23.2
     fiber_g: 7
     sugar_g: 8.7
     sodium_mg: 335
@@ -151,8 +151,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.2
-    nr: 54
+    nrf: 40
+    nr: 53.7
     lim: 13.8
     penalties:
       satFat: 8.1
@@ -164,7 +164,7 @@ nutrition:
         pct: 38
       - name: "Parmesan"
         pct: 22
-      - name: "whole-wheat breadcrumbs"
+      - name: "aubergines"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -187,8 +187,8 @@ nutrition:
     magnesium: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 64.6
-    ultraProcessedPct: 13.4
+    minimallyProcessedPct: 64.8
+    ultraProcessedPct: 13.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

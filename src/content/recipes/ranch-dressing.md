@@ -121,7 +121,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 33.1
-    nr: 45.3
+    nr: 45.4
     lim: 12.3
     penalties:
       satFat: 10.9

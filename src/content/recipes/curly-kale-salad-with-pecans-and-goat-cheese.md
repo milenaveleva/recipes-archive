@@ -94,7 +94,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: Dijon mustard
-    grams: 5
+    grams: 5.2
     milliliters: 4.92892
     fdcId: 82011013
     matchConfidence: medium
@@ -121,16 +121,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 360
-    energyKj: 1507
+    energyKcal: 362
+    energyKj: 1516
     protein_g: 10.7
     fat_g: 23.4
     satFat_g: 6
-    carbs_g: 31.1
+    carbs_g: 30.7
     fiber_g: 8.6
     sugar_g: 22.3
-    sodium_mg: 246
-    availableCarb_g: 22.2
+    sodium_mg: 247
+    availableCarb_g: 21.7
   glycemic:
     gi: 50
     gl: 11
@@ -151,11 +151,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.2
-    nr: 62.1
-    lim: 16.9
+    nrf: 45
+    nr: 61.7
+    lim: 16.8
     penalties:
-      satFat: 8.3
+      satFat: 8.2
       freeSugar: 5.6
       sodium: 3
     coverage: 1
@@ -163,7 +163,7 @@ nutrition:
       - name: "pecans"
         pct: 35
       - name: "goat cheese"
-        pct: 23
+        pct: 22
       - name: "honey"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -187,7 +187,7 @@ nutrition:
     zinc: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 76.9
+    minimallyProcessedPct: 77
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -178,15 +178,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 184
-    energyKj: 768
+    energyKj: 769
     protein_g: 2.3
     fat_g: 4.6
     satFat_g: 3.8
-    carbs_g: 34.5
+    carbs_g: 34.4
     fiber_g: 2.3
     sugar_g: 25
     sodium_mg: 2878
-    availableCarb_g: 32
+    availableCarb_g: 31.9
   glycemic:
     gi: 51
     gl: 15
@@ -208,12 +208,12 @@ nutrition:
     score: 1
     band: poor
     nrf: -61.7
-    nr: 40.7
-    lim: 102.4
+    nr: 40.6
+    lim: 102.3
     penalties:
-      satFat: 10.4
-      freeSugar: 23.9
-      sodium: 68.2
+      satFat: 10.3
+      freeSugar: 23.8
+      sodium: 68.1
     coverage: 0.92
     energySources:
       - name: "coconut aminos"

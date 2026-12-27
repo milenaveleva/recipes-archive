@@ -109,7 +109,7 @@ ingredients:
     quantity: 0.25
     unit: tsp
     item: mustard powder
-    grams: 0.6
+    grams: 0.5
     milliliters: 1.23223
     fdcId: 84005972
     matchConfidence: medium
@@ -164,23 +164,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1320
+    energyKcal: 314
+    energyKj: 1315
     protein_g: 6.8
     fat_g: 15.2
     satFat_g: 5.3
-    carbs_g: 41.6
+    carbs_g: 40.6
     fiber_g: 7.3
     sugar_g: 9.4
     sodium_mg: 740
-    availableCarb_g: 34.3
+    availableCarb_g: 33.3
   glycemic:
     gi: 54
-    gl: 18
+    gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 77
   nutriScore:
     grade: B
     points: 1
@@ -195,8 +195,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.2
-    nr: 75
+    nrf: 56.3
+    nr: 75.3
     lim: 18.9
     penalties:
       satFat: 8.4
@@ -205,7 +205,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "yellow potatoes"
-        pct: 36
+        pct: 35
       - name: "garlic-infused olive oil"
         pct: 29
       - name: "reduced-fat coconut milk"
@@ -231,8 +231,8 @@ nutrition:
     riboflavin: 14
     zinc: 12
   processing:
-    minimallyProcessedPct: 83.9
-    ultraProcessedPct: 16.1
+    minimallyProcessedPct: 83.8
+    ultraProcessedPct: 16.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

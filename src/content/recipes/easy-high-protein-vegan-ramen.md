@@ -59,7 +59,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: rice vinegar
-    grams: 10
+    grams: 9.9
     milliliters: 9.85784
     fdcId: 81017016
     matchConfidence: high
@@ -191,8 +191,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 337
-    energyKj: 1410
+    energyKcal: 339
+    energyKj: 1418
     protein_g: 23.3
     fat_g: 9.7
     satFat_g: 1.8
@@ -202,7 +202,7 @@ nutrition:
     sodium_mg: 1403
     availableCarb_g: 32.3
   glycemic:
-    gi: 40
+    gi: 39
     gl: 12
     giBand: low
     glBand: medium
@@ -222,13 +222,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.7
-    nr: 77.8
-    lim: 21.1
+    nrf: 56.4
+    nr: 77.4
+    lim: 21
     penalties:
       satFat: 2.7
       freeSugar: 0.3
-      sodium: 18.1
+      sodium: 18
     coverage: 0.97
     energySources:
       - name: "whole-wheat ramen noodles"
@@ -259,7 +259,7 @@ nutrition:
     vitA: 21
     calcium: 11
   processing:
-    minimallyProcessedPct: 72.9
+    minimallyProcessedPct: 72.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

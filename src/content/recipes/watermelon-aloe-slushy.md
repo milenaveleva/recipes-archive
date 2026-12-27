@@ -56,19 +56,19 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 128
-    energyKj: 536
+    energyKcal: 129
+    energyKj: 540
     protein_g: 2.4
     fat_g: 0.6
     satFat_g: 0
-    carbs_g: 29.9
+    carbs_g: 29.2
     fiber_g: 3
     sugar_g: 23
     sodium_mg: 6
-    availableCarb_g: 26.2
+    availableCarb_g: 25.5
   glycemic:
     gi: 48
-    gl: 12
+    gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -86,19 +86,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 110.3
-    nr: 119.9
-    lim: 9.7
+    nrf: 109.3
+    nr: 118.9
+    lim: 9.6
     penalties:
       satFat: 0.2
-      freeSugar: 9.3
+      freeSugar: 9.2
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "seedless watermelon"
-        pct: 77
+        pct: 76
       - name: "strawberries"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

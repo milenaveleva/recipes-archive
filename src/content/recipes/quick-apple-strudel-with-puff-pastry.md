@@ -95,15 +95,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 326
-    energyKj: 1363
+    energyKj: 1365
     protein_g: 3.7
     fat_g: 10.5
     satFat_g: 5
-    carbs_g: 56.9
+    carbs_g: 56.5
     fiber_g: 4.7
     sugar_g: 32.5
     sodium_mg: 217
-    availableCarb_g: 51.1
+    availableCarb_g: 50.7
   glycemic:
     gi: 51
     gl: 26
@@ -128,7 +128,7 @@ nutrition:
     nr: 17.1
     lim: 19.2
     penalties:
-      satFat: 7.7
+      satFat: 7.6
       freeSugar: 8.6
       sodium: 2.9
     coverage: 1
@@ -136,7 +136,7 @@ nutrition:
       - name: "sheets puff pastry"
         pct: 54
       - name: "apples"
-        pct: 23
+        pct: 24
       - name: "honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)

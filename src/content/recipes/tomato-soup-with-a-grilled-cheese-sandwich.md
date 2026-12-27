@@ -82,7 +82,7 @@ ingredients:
     quantity: 200
     unit: ml
     item: plant-based cooking cream
-    grams: 200
+    grams: 202.9
     milliliters: 200
     fdcId: 82011214
     matchConfidence: high
@@ -153,26 +153,26 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2158
+    energyKcal: 522
+    energyKj: 2184
     protein_g: 18.4
-    fat_g: 27
+    fat_g: 27.1
     satFat_g: 6.7
-    carbs_g: 55.4
+    carbs_g: 55
     fiber_g: 11.2
-    sugar_g: 16.2
-    sodium_mg: 1458
-    availableCarb_g: 44
+    sugar_g: 16.3
+    sodium_mg: 1459
+    availableCarb_g: 43.5
   glycemic:
-    gi: 38
-    gl: 16
+    gi: 37
+    gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -184,20 +184,20 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.8
-    nr: 71
-    lim: 20.2
+    nrf: 50.3
+    nr: 70.2
+    lim: 19.9
     penalties:
-      satFat: 6.5
+      satFat: 6.4
       freeSugar: 1.4
-      sodium: 12.3
-    coverage: 0.98
+      sodium: 12.2
+    coverage: 0.99
     energySources:
-      - name: "slices cheddar cheese"
-        pct: 16
       - name: "passata"
-        pct: 15
+        pct: 16
       - name: "plant-based cooking cream"
+        pct: 15
+      - name: "slices cheddar cheese"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -223,8 +223,8 @@ nutrition:
     pantothenicAcid: 21
     choline: 13
   processing:
-    minimallyProcessedPct: 43.6
-    ultraProcessedPct: 30.4
+    minimallyProcessedPct: 43.1
+    ultraProcessedPct: 30.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -235,21 +235,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.074
+    load: 11.088
     estimatedShare: 0.08
     ratios:
-      oligos: 11.074
+      oligos: 11.088
       fructose: 0.274
       polyols: 3.333
       lactose: 0.026
     perServing:
       fructan_g: 1.904
-      gos_g: 0.532
+      gos_g: 0.536
       excessFructose_g: 0.041
       lactose_g: 0.026
       sorbitol_g: 0.048
       mannitol_g: 0.667
-      total_g: 3.218
+      total_g: 3.222
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

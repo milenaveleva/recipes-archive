@@ -101,7 +101,7 @@ ingredients:
     quantity: 60
     unit: ml
     item: rice vinegar
-    grams: 60
+    grams: 60.4
     milliliters: 60
     fdcId: 81017016
     matchConfidence: high
@@ -157,19 +157,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 757
-    energyKj: 3167
+    energyKcal: 761
+    energyKj: 3183
     protein_g: 39.3
     fat_g: 42.8
     satFat_g: 8.2
-    carbs_g: 61.3
+    carbs_g: 61
     fiber_g: 15.2
     sugar_g: 35.2
     sodium_mg: 376
-    availableCarb_g: 46.1
+    availableCarb_g: 45.8
   glycemic:
-    gi: 35
-    gl: 15
+    gi: 29
+    gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -188,13 +188,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.9
-    nr: 66.6
-    lim: 7.7
+    nrf: 58.6
+    nr: 66.2
+    lim: 7.6
     penalties:
       satFat: 5.4
       freeSugar: 0.1
-      sodium: 2.2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -227,7 +227,7 @@ nutrition:
     selenium: 34
     choline: 28
   processing:
-    minimallyProcessedPct: 85.9
+    minimallyProcessedPct: 86
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true

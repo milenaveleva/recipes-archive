@@ -37,7 +37,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: rice vinegar
-    grams: 30
+    grams: 29.8
     milliliters: 29.5736
     fdcId: 81017016
     matchConfidence: high
@@ -89,8 +89,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 193
-    energyKj: 809
+    energyKcal: 197
+    energyKj: 824
     protein_g: 11.3
     fat_g: 10.5
     satFat_g: 1.6
@@ -100,8 +100,8 @@ nutrition:
     sodium_mg: 590
     availableCarb_g: 12.2
   glycemic:
-    gi: 46
-    gl: 5
+    gi: 31
+    gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -119,13 +119,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.5
-    nr: 60.2
-    lim: 23.7
+    nrf: 35.8
+    nr: 59.1
+    lim: 23.3
     penalties:
-      satFat: 4.2
-      freeSugar: 6.2
-      sodium: 13.3
+      satFat: 4.1
+      freeSugar: 6.1
+      sodium: 13
     coverage: 1
     energySources:
       - name: "silken tofu"
@@ -150,7 +150,7 @@ nutrition:
     iron: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 41.3
+    minimallyProcessedPct: 41.6
     ultraProcessedPct: 1
     band: moderately-processed
     containsUltraProcessed: true

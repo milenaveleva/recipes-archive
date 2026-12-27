@@ -74,7 +74,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: Dijon mustard
-    grams: 10
+    grams: 10.4
     milliliters: 9.85784
     fdcId: 82011013
     matchConfidence: high
@@ -101,15 +101,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 990
+    energyKcal: 239
+    energyKj: 1002
     protein_g: 9
     fat_g: 9.3
     satFat_g: 1.7
     carbs_g: 31.2
     fiber_g: 3.9
     sugar_g: 4.1
-    sodium_mg: 994
+    sodium_mg: 996
     availableCarb_g: 27.3
   glycemic:
     gi: 65
@@ -131,13 +131,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.5
-    nr: 56.4
-    lim: 21.8
+    nrf: 34.1
+    nr: 55.8
+    lim: 21.6
     penalties:
-      satFat: 3.6
+      satFat: 3.5
       freeSugar: 0
-      sodium: 18.3
+      sodium: 18.1
     coverage: 1
     energySources:
       - name: "new potatoes"
@@ -163,8 +163,8 @@ nutrition:
     riboflavin: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 88.6
-    ultraProcessedPct: 6.6
+    minimallyProcessedPct: 88.4
+    ultraProcessedPct: 6.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

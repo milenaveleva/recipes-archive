@@ -45,7 +45,7 @@ ingredients:
     unit: ml
     item: plant-based whipping cream
     note: whipped, to decorate
-    grams: 20
+    grams: 20.3
     milliliters: 20
     fdcId: 82011214
     matchConfidence: medium
@@ -63,14 +63,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 283
-    energyKj: 1182
+    energyKj: 1185
     protein_g: 2.9
-    fat_g: 5.7
+    fat_g: 5.8
     satFat_g: 0.8
     carbs_g: 55
     fiber_g: 0.2
     sugar_g: 43.6
-    sodium_mg: 93
+    sodium_mg: 94
     availableCarb_g: 54.8
   glycemic:
     gi: 63
@@ -92,7 +92,7 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -15.2
+    nrf: -15.1
     nr: 12.1
     lim: 27.2
     penalties:
@@ -104,7 +104,7 @@ nutrition:
       - name: "honey"
         pct: 49
       - name: "oat milk"
-        pct: 39
+        pct: 38
       - name: "plant-based whipping cream"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -116,8 +116,8 @@ nutrition:
     copper: 13
     niacin: 10
   processing:
-    minimallyProcessedPct: 50.6
-    ultraProcessedPct: 10.9
+    minimallyProcessedPct: 50.5
+    ultraProcessedPct: 11
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -130,18 +130,18 @@ nutrition:
     load: 14.533
     estimatedShare: 0
     ratios:
-      oligos: 0.969
+      oligos: 0.974
       fructose: 14.533
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.1
-      gos_g: 0.187
+      gos_g: 0.189
       excessFructose_g: 2.18
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.467
+      total_g: 2.469
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

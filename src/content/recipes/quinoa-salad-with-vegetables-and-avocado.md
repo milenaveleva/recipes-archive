@@ -113,23 +113,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 462
-    energyKj: 1932
+    energyKcal: 463
+    energyKj: 1939
     protein_g: 10.2
     fat_g: 28.1
     satFat_g: 4.6
-    carbs_g: 47.4
+    carbs_g: 46.8
     fiber_g: 10.7
     sugar_g: 7.7
     sodium_mg: 14
-    availableCarb_g: 36.7
+    availableCarb_g: 36.1
   glycemic:
     gi: 48
     gl: 17
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -1
@@ -144,8 +144,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.1
-    nr: 49.3
+    nrf: 43.9
+    nr: 49.2
     lim: 5.2
     penalties:
       satFat: 5
@@ -156,7 +156,7 @@ nutrition:
       - name: "quinoa"
         pct: 36
       - name: "avocados"
-        pct: 27
+        pct: 26
       - name: "olive oil"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)

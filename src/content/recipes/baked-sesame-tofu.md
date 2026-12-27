@@ -32,7 +32,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: rice vinegar
-    grams: 30
+    grams: 29.8
     milliliters: 29.5736
     fdcId: 81017016
     matchConfidence: high
@@ -139,7 +139,7 @@ ingredients:
     quantity: 60
     unit: ml
     item: rice vinegar
-    grams: 60
+    grams: 60.4
     milliliters: 60
     fdcId: 81017016
     matchConfidence: high
@@ -196,8 +196,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 366
-    energyKj: 1531
+    energyKcal: 369
+    energyKj: 1544
     protein_g: 23.3
     fat_g: 20.8
     satFat_g: 3
@@ -207,12 +207,12 @@ nutrition:
     sodium_mg: 965
     availableCarb_g: 19.1
   glycemic:
-    gi: 79
-    gl: 15
-    giBand: high
+    gi: 64
+    gl: 12
+    giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 44
+    measuredGiPct: 43
   nutriScore:
     grade: C
     points: 5
@@ -227,13 +227,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32
-    nr: 51.3
-    lim: 19.3
+    nrf: 31.7
+    nr: 50.8
+    lim: 19.1
     penalties:
       satFat: 4.1
       freeSugar: 3.7
-      sodium: 11.5
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -259,7 +259,7 @@ nutrition:
     folate: 14
     vitB6: 13
   processing:
-    minimallyProcessedPct: 50.4
+    minimallyProcessedPct: 50.8
     ultraProcessedPct: 2.7
     band: minimally-processed
     containsUltraProcessed: true

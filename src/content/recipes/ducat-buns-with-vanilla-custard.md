@@ -101,22 +101,22 @@ ingredients:
     quantity: 500
     unit: ml
     item: plant-based cooking cream
-    grams: 500
+    grams: 507.2
     milliliters: 500
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 1895
-    energyKj: 7929
-    protein_g: 46.3
-    fat_g: 116.4
+    energyKcal: 1902
+    energyKj: 7957
+    protein_g: 46.4
+    fat_g: 116.9
     satFat_g: 19.1
-    carbs_g: 174.1
+    carbs_g: 174.2
     fiber_g: 18.2
     sugar_g: 49.4
-    sodium_mg: 164
+    sodium_mg: 165
     availableCarb_g: 156
   glycemic:
     gi: 68
@@ -152,18 +152,18 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 27
       - name: "plant-based cooking cream"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 284
-    vitE: 195
+    vitE: 197
     selenium: 143
-    copper: 126
+    copper: 127
     niacin: 106
     choline: 86
     phosphorus: 84
-    thiamin: 80
+    thiamin: 81
     zinc: 80
     magnesium: 68
     pantothenicAcid: 63
@@ -171,15 +171,15 @@ nutrition:
     folate: 54
     riboflavin: 53
     vitB6: 47
+    vitK: 45
     vitB12: 45
     vitA: 44
-    vitK: 44
     potassium: 24
     vitD: 16
     calcium: 15
   processing:
-    minimallyProcessedPct: 77.7
-    ultraProcessedPct: 20.2
+    minimallyProcessedPct: 77.5
+    ultraProcessedPct: 20.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -192,18 +192,18 @@ nutrition:
     load: 17.3
     estimatedShare: 0
     ratios:
-      oligos: 12.728
+      oligos: 12.796
       fructose: 17.3
       polyols: 0
       lactose: 0.039
     perServing:
-      fructan_g: 1.872
-      gos_g: 1.946
+      fructan_g: 1.873
+      gos_g: 1.965
       excessFructose_g: 2.595
       lactose_g: 0.039
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 6.452
+      total_g: 6.472
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

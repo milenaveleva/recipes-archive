@@ -94,8 +94,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 166
-    energyKj: 694
+    energyKcal: 167
+    energyKj: 698
     protein_g: 0.4
     fat_g: 17.5
     satFat_g: 2.5
@@ -125,17 +125,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20
-    nr: 27.6
+    nrf: 19.9
+    nr: 27.4
     lim: 7.5
     penalties:
-      satFat: 7.5
+      satFat: 7.4
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 95
+        pct: 94
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

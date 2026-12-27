@@ -83,23 +83,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 410
-    energyKj: 1715
+    energyKcal: 411
+    energyKj: 1721
     protein_g: 25.1
     fat_g: 27.2
     satFat_g: 3.9
-    carbs_g: 17.9
+    carbs_g: 17.6
     fiber_g: 3.4
     sugar_g: 7.7
     sodium_mg: 35
-    availableCarb_g: 14.4
+    availableCarb_g: 14.2
   glycemic:
-    gi: 24
+    gi: 23
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 39
+    measuredGiPct: 40
   nutriScore:
     grade: A
     points: -3
@@ -114,8 +114,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 89.6
-    nr: 94.9
+    nrf: 89.3
+    nr: 94.6
     lim: 5.3
     penalties:
       satFat: 4.8
@@ -128,7 +128,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 29
       - name: "cherry tomatoes"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -153,7 +153,7 @@ nutrition:
     vitB6: 15
     pantothenicAcid: 14
   processing:
-    minimallyProcessedPct: 43.3
+    minimallyProcessedPct: 43.4
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

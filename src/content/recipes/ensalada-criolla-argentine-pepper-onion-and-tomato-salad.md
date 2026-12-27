@@ -91,16 +91,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 573
-    energyKj: 2398
+    energyKcal: 583
+    energyKj: 2439
     protein_g: 3.5
     fat_g: 53.9
     satFat_g: 7.7
-    carbs_g: 21.5
+    carbs_g: 21.3
     fiber_g: 4.5
     sugar_g: 12.3
     sodium_mg: 11
-    availableCarb_g: 15.4
+    availableCarb_g: 15.2
   glycemic:
     gi: 34
     gl: 5
@@ -120,19 +120,19 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.022
   balance:
-    score: 8
-    band: high
-    nrf: 75.5
-    nr: 82.2
-    lim: 6.8
+    score: 7
+    band: moderate
+    nrf: 74.2
+    nr: 80.9
+    lim: 6.7
     penalties:
-      satFat: 6.7
+      satFat: 6.6
       freeSugar: 0
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 84
+        pct: 82
       - name: "red bell pepper"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)

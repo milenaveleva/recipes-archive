@@ -62,7 +62,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: Dijon mustard
-    grams: 15
+    grams: 15.6
     milliliters: 14.7868
     fdcId: 82011013
     matchConfidence: high
@@ -108,16 +108,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 388
-    energyKj: 1624
+    energyKcal: 389
+    energyKj: 1626
     protein_g: 31.3
-    fat_g: 26.7
+    fat_g: 26.8
     satFat_g: 5.6
-    carbs_g: 6.1
+    carbs_g: 6
     fiber_g: 1
     sugar_g: 0.8
-    sodium_mg: 239
-    availableCarb_g: 5.1
+    sodium_mg: 241
+    availableCarb_g: 5
   glycemic:
     gi: 73
     gl: 3
@@ -139,7 +139,7 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 29
+    nrf: 28.9
     nr: 39.2
     lim: 10.2
     penalties:
@@ -149,7 +149,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "salmon fillet"
-        pct: 78
+        pct: 77
       - name: "garlic-infused olive oil"
         pct: 13
       - name: "fresh whole-wheat breadcrumbs"
@@ -158,7 +158,7 @@ nutrition:
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 153
-    niacin: 118
+    niacin: 119
     selenium: 72
     vitD: 67
     vitB6: 53
@@ -174,7 +174,7 @@ nutrition:
     copper: 13
     folate: 11
   processing:
-    minimallyProcessedPct: 91
+    minimallyProcessedPct: 90.9
     ultraProcessedPct: 7.9
     band: minimally-processed
     containsUltraProcessed: true

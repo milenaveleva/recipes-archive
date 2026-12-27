@@ -101,7 +101,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: taco seasoning
-    grams: 3
+    grams: 2.8
     milliliters: 4.92892
     fdcId: 84009072
     matchConfidence: medium
@@ -157,16 +157,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 597
-    energyKj: 2496
+    energyKcal: 596
+    energyKj: 2495
     protein_g: 29.1
     fat_g: 29.9
     satFat_g: 11.3
-    carbs_g: 61
+    carbs_g: 60.9
     fiber_g: 16.6
-    sugar_g: 5.5
-    sodium_mg: 960
-    availableCarb_g: 44.4
+    sugar_g: 5.4
+    sodium_mg: 957
+    availableCarb_g: 44.3
   glycemic:
     gi: 44
     gl: 19
@@ -240,21 +240,21 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.646
-    estimatedShare: 0.302
+    load: 3.63
+    estimatedShare: 0.299
     ratios:
-      oligos: 3.646
-      fructose: 1.133
-      polyols: 0.067
-      lactose: 0.076
+      oligos: 3.63
+      fructose: 1.128
+      polyols: 0.065
+      lactose: 0.071
     perServing:
-      fructan_g: 0.563
+      fructan_g: 0.56
       gos_g: 0.452
-      excessFructose_g: 0.17
-      lactose_g: 0.076
+      excessFructose_g: 0.169
+      lactose_g: 0.071
       sorbitol_g: 0.013
       mannitol_g: 0
-      total_g: 1.274
+      total_g: 1.265
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

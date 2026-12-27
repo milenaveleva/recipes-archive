@@ -119,7 +119,7 @@ ingredients:
     unit: ml
     item: plant-based cooking cream
     note: chilled
-    grams: 120
+    grams: 121.7
     milliliters: 120
     fdcId: 82011214
     matchConfidence: high
@@ -156,8 +156,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 399
-    energyKj: 1671
+    energyKcal: 400
+    energyKj: 1672
     protein_g: 4.6
     fat_g: 24.6
     satFat_g: 10
@@ -210,8 +210,8 @@ nutrition:
     copper: 14
     choline: 13
   processing:
-    minimallyProcessedPct: 84
-    ultraProcessedPct: 16
+    minimallyProcessedPct: 83.9
+    ultraProcessedPct: 16.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -222,21 +222,21 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.69
-    estimatedShare: 0.554
+    load: 0.694
+    estimatedShare: 0.552
     ratios:
-      oligos: 0.69
+      oligos: 0.694
       fructose: 0.382
       polyols: 0
       lactose: 0.004
     perServing:
       fructan_g: 0.117
-      gos_g: 0.086
+      gos_g: 0.087
       excessFructose_g: 0.057
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.264
+      total_g: 0.265
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

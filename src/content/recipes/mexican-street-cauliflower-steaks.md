@@ -120,8 +120,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 269
-    energyKj: 1124
+    energyKcal: 272
+    energyKj: 1137
     protein_g: 10.2
     fat_g: 12.6
     satFat_g: 2.4
@@ -151,19 +151,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 124
-    nr: 136.1
-    lim: 12.1
+    nrf: 122.5
+    nr: 134.5
+    lim: 12
     penalties:
       satFat: 4.4
-      freeSugar: 6.7
+      freeSugar: 6.6
       sodium: 1
     coverage: 1
     energySources:
       - name: "avocados"
-        pct: 46
+        pct: 45
       - name: "cauliflowers"
-        pct: 35
+        pct: 36
       - name: "raw honey"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)

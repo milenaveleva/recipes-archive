@@ -39,7 +39,7 @@ ingredients:
     quantity: 0.5
     unit: tsp
     item: Dijon mustard
-    grams: 2.5
+    grams: 2.6
     milliliters: 2.46446
     fdcId: 82011013
     matchConfidence: high
@@ -117,7 +117,7 @@ nutrition:
     sodium_mg: 374
     availableCarb_g: 2.4
   glycemic:
-    gi: 63
+    gi: 59
     gl: 1
     giBand: medium
     glBand: low
@@ -155,7 +155,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 89.3
+    minimallyProcessedPct: 89.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

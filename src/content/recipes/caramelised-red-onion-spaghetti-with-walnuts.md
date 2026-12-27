@@ -113,8 +113,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 603
-    energyKj: 2523
+    energyKcal: 605
+    energyKj: 2533
     protein_g: 19.8
     fat_g: 29.4
     satFat_g: 5.4
@@ -144,8 +144,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 24.5
-    nr: 30.5
+    nrf: 24.4
+    nr: 30.4
     lim: 6
     penalties:
       satFat: 4.4
@@ -154,11 +154,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 20
       - name: "walnuts"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

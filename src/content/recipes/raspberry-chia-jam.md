@@ -65,16 +65,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 25
-    energyKj: 106
+    energyKcal: 27
+    energyKj: 111
     protein_g: 0.9
     fat_g: 1.1
     satFat_g: 0.1
-    carbs_g: 4.3
+    carbs_g: 3.9
     fiber_g: 2.6
     sugar_g: 1.2
     sodium_mg: 0
-    availableCarb_g: 1.6
+    availableCarb_g: 1.2
   glycemic:
     gi: 47
     gl: 1
@@ -95,21 +95,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 118.5
-    nr: 121.1
-    lim: 2.6
+    nrf: 113.6
+    nr: 116.1
+    lim: 2.5
     penalties:
-      satFat: 1.8
-      freeSugar: 0.8
+      satFat: 1.7
+      freeSugar: 0.7
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "chia seeds"
-        pct: 48
       - name: "frozen raspberries"
-        pct: 47
-      - name: "lemon juice"
-        pct: 5
+        pct: 49
+      - name: "chia seeds"
+        pct: 46
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -181,16 +181,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1455
+    energyKcal: 349
+    energyKj: 1461
     protein_g: 14.3
     fat_g: 9.1
     satFat_g: 1.5
-    carbs_g: 57.8
+    carbs_g: 56.6
     fiber_g: 11.2
     sugar_g: 27.5
     sodium_mg: 36
-    availableCarb_g: 46.5
+    availableCarb_g: 45.3
   glycemic:
     gi: 40
     gl: 17
@@ -212,9 +212,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.2
-    nr: 92.6
-    lim: 10.5
+    nrf: 81.8
+    nr: 92.2
+    lim: 10.4
     penalties:
       satFat: 2.1
       freeSugar: 7.9
@@ -224,7 +224,7 @@ nutrition:
       - name: "chickpeas, dry, soaked and cooked"
         pct: 33
       - name: "cashews"
-        pct: 23
+        pct: 22
       - name: "raw honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)

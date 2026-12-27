@@ -116,15 +116,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 260
-    energyKj: 1087
+    energyKj: 1088
     protein_g: 10.3
     fat_g: 8.5
     satFat_g: 1.1
-    carbs_g: 40.4
+    carbs_g: 40
     fiber_g: 9.4
     sugar_g: 8.3
     sodium_mg: 491
-    availableCarb_g: 30.8
+    availableCarb_g: 30.4
   glycemic:
     gi: 32
     gl: 9
@@ -146,21 +146,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.6
-    nr: 96.1
+    nrf: 85.5
+    nr: 96
     lim: 10.5
     penalties:
       satFat: 2.1
       freeSugar: 0.2
       sodium: 8.2
-    coverage: 0.98
+    coverage: 0.99
     energySources:
       - name: "pearl barley"
         pct: 36
       - name: "sunflower oil"
         pct: 24
       - name: "kohlrabi"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -182,8 +182,8 @@ nutrition:
     iron: 13
     zinc: 12
   processing:
-    minimallyProcessedPct: 92.5
-    ultraProcessedPct: 6
+    minimallyProcessedPct: 92.3
+    ultraProcessedPct: 6.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

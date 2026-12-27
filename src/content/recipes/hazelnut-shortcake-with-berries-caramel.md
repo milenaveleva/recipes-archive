@@ -143,16 +143,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 332
-    energyKj: 1391
+    energyKcal: 333
+    energyKj: 1395
     protein_g: 5
     fat_g: 12.4
     satFat_g: 1.3
-    carbs_g: 52.5
+    carbs_g: 52.1
     fiber_g: 4.2
     sugar_g: 24
     sodium_mg: 148
-    availableCarb_g: 48
+    availableCarb_g: 47.6
   glycemic:
     gi: 68
     gl: 33
@@ -173,8 +173,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.1
-    nr: 40.1
+    nrf: 25
+    nr: 39.9
     lim: 14.9
     penalties:
       satFat: 2
@@ -187,7 +187,7 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 17
       - name: "skinned toasted hazelnuts"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

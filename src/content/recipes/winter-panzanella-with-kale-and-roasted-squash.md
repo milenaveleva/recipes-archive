@@ -126,7 +126,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: Dijon mustard
-    grams: 30
+    grams: 31.1
     milliliters: 29.5736
     fdcId: 82011013
     matchConfidence: high
@@ -153,16 +153,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 496
-    energyKj: 2073
-    protein_g: 7.1
+    energyKcal: 497
+    energyKj: 2081
+    protein_g: 7.2
     fat_g: 35.9
     satFat_g: 5.1
-    carbs_g: 40.1
+    carbs_g: 39.4
     fiber_g: 8.1
     sugar_g: 13.3
-    sodium_mg: 332
-    availableCarb_g: 32
+    sodium_mg: 339
+    availableCarb_g: 31.3
   glycemic:
     gi: 61
     gl: 19
@@ -184,19 +184,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.7
-    nr: 46.6
+    nrf: 36.6
+    nr: 46.5
     lim: 9.9
     penalties:
       satFat: 5.1
       freeSugar: 1.8
-      sodium: 2.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 61
+        pct: 60
       - name: "whole-wheat bread"
-        pct: 15
+        pct: 14
       - name: "delicata squash"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -206,7 +206,7 @@ nutrition:
     manganese: 68
     vitE: 62
     vitC: 51
-    vitB6: 28
+    vitB6: 29
     copper: 27
     riboflavin: 26
     niacin: 23
@@ -222,7 +222,7 @@ nutrition:
     phosphorus: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 83.1
+    minimallyProcessedPct: 83
     ultraProcessedPct: 14.5
     band: moderately-processed
     containsUltraProcessed: true

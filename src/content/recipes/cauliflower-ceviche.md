@@ -96,23 +96,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 171
-    energyKj: 714
+    energyKcal: 174
+    energyKj: 728
     protein_g: 9.1
     fat_g: 1.4
     satFat_g: 0.2
-    carbs_g: 37.3
+    carbs_g: 37.2
     fiber_g: 11.4
     sugar_g: 19.4
     sodium_mg: 51
-    availableCarb_g: 22.8
+    availableCarb_g: 22.7
   glycemic:
     gi: 30
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 46
   nutriScore:
     grade: A
     points: -5
@@ -126,12 +126,12 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 231.9
-    nr: 241.9
-    lim: 10
+    nrf: 229.3
+    nr: 239.1
+    lim: 9.8
     penalties:
       satFat: 0.7
-      freeSugar: 8
+      freeSugar: 7.8
       sodium: 1.3
     coverage: 1
     energySources:
@@ -140,7 +140,7 @@ nutrition:
       - name: "tomatoes"
         pct: 20
       - name: "romaine lettuce"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

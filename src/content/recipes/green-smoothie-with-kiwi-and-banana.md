@@ -71,19 +71,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1210
+    energyKcal: 287
+    energyKj: 1202
     protein_g: 5.3
     fat_g: 10.1
     satFat_g: 1.1
-    carbs_g: 46.5
+    carbs_g: 44.5
     fiber_g: 4.7
     sugar_g: 23.6
     sodium_mg: 100
-    availableCarb_g: 41.8
+    availableCarb_g: 39.8
   glycemic:
     gi: 61
-    gl: 25
+    gl: 24
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -101,19 +101,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.4
-    nr: 60.3
+    nrf: 54.8
+    nr: 60.7
     lim: 5.9
     penalties:
       satFat: 1.9
-      freeSugar: 2.4
+      freeSugar: 2.5
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 39
+        pct: 40
       - name: "walnuts"
-        pct: 24
+        pct: 25
       - name: "ripe bananas"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
@@ -133,7 +133,7 @@ nutrition:
     phosphorus: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 60.7
+    minimallyProcessedPct: 60.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

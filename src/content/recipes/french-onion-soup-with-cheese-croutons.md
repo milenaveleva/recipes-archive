@@ -79,7 +79,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: whole-wheat flour
-    grams: 8
+    grams: 7.5
     milliliters: 14.7868
     fdcId: 790085
     matchConfidence: medium
@@ -113,16 +113,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 290
-    energyKj: 1214
+    energyKcal: 289
+    energyKj: 1210
     protein_g: 8.4
     fat_g: 14.1
     satFat_g: 4
-    carbs_g: 34.6
+    carbs_g: 34
     fiber_g: 4.6
     sugar_g: 10
     sodium_mg: 1405
-    availableCarb_g: 30
+    availableCarb_g: 29.4
   glycemic:
     gi: 62
     gl: 15
@@ -143,9 +143,9 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4
-    nr: 34.4
-    lim: 30.4
+    nrf: 3.9
+    nr: 34.5
+    lim: 30.5
     penalties:
       satFat: 6.9
       freeSugar: 2.5
@@ -172,7 +172,7 @@ nutrition:
     vitC: 12
     manganese: 12
   processing:
-    minimallyProcessedPct: 56
+    minimallyProcessedPct: 55.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -181,21 +181,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.158
+    load: 27.152
     estimatedShare: 0.044
     ratios:
-      oligos: 27.158
+      oligos: 27.152
       fructose: 1.262
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 5.118
+      fructan_g: 5.116
       gos_g: 0.367
       excessFructose_g: 0.189
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.674
+      total_g: 5.673
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

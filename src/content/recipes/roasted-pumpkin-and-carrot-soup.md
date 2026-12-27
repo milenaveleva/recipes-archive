@@ -131,22 +131,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 201
-    energyKj: 843
+    energyKj: 840
     protein_g: 3.8
     fat_g: 10.1
     satFat_g: 1.5
-    carbs_g: 26.3
+    carbs_g: 25.7
     fiber_g: 5.2
     sugar_g: 11.9
     sodium_mg: 559
-    availableCarb_g: 21.2
+    availableCarb_g: 20.6
   glycemic:
     gi: 42
-    gl: 9
+    gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: 0
@@ -161,18 +161,18 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 146.6
-    nr: 162.8
-    lim: 16.2
+    nrf: 147
+    nr: 163.3
+    lim: 16.3
     penalties:
       satFat: 3.8
       freeSugar: 0.3
       sodium: 12.1
     coverage: 1
     energySources:
-      - name: "carrots"
-        pct: 26
       - name: "pumpkin"
+        pct: 25
+      - name: "carrots"
         pct: 25
       - name: "extra virgin olive oil"
         pct: 20

@@ -142,18 +142,18 @@ nutrition:
     protein_g: 20.4
     fat_g: 7
     satFat_g: 1.2
-    carbs_g: 71.8
+    carbs_g: 69.8
     fiber_g: 18
     sugar_g: 50.6
     sodium_mg: 161
-    availableCarb_g: 52.3
+    availableCarb_g: 50.3
   glycemic:
-    gi: 26
+    gi: 25
     gl: 13
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 69
   nutriScore:
     grade: A
     points: -4
@@ -169,7 +169,7 @@ nutrition:
     score: 9
     band: high
     nrf: 140.1
-    nr: 143.4
+    nr: 143.5
     lim: 3.4
     penalties:
       satFat: 1.6
@@ -181,7 +181,7 @@ nutrition:
         pct: 39
       - name: "zucchini"
         pct: 28
-      - name: "medjool date"
+      - name: "tomatoes"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder

@@ -115,19 +115,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 592
-    energyKj: 2476
+    energyKcal: 594
+    energyKj: 2486
     protein_g: 10.4
     fat_g: 25.6
     satFat_g: 4.8
-    carbs_g: 90.7
+    carbs_g: 90
     fiber_g: 21.3
     sugar_g: 62.5
     sodium_mg: 35
-    availableCarb_g: 69.4
+    availableCarb_g: 68.7
   glycemic:
     gi: 43
-    gl: 28
+    gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -146,9 +146,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 89.8
-    nr: 95.2
-    lim: 5.4
+    nrf: 89.4
+    nr: 94.8
+    lim: 5.3
     penalties:
       satFat: 4
       freeSugar: 1.1
@@ -160,7 +160,7 @@ nutrition:
       - name: "mango"
         pct: 35
       - name: "tomatoes"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

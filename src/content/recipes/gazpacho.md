@@ -111,16 +111,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 169
-    energyKj: 706
+    energyKcal: 171
+    energyKj: 716
     protein_g: 4.5
     fat_g: 7.6
     satFat_g: 1.2
-    carbs_g: 22.6
+    carbs_g: 22.4
     fiber_g: 4.1
     sugar_g: 8.7
     sodium_mg: 72
-    availableCarb_g: 18.4
+    availableCarb_g: 18.2
   glycemic:
     gi: 53
     gl: 10
@@ -142,21 +142,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 99.1
-    nr: 104.6
-    lim: 5.5
+    nrf: 97.7
+    nr: 103.1
+    lim: 5.4
     penalties:
       satFat: 3.6
       freeSugar: 0
-      sodium: 1.9
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 36
+        pct: 35
       - name: "sourdough bread"
         pct: 27
       - name: "ripe red tomatoes"
-        pct: 25
+        pct: 26
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -173,7 +173,7 @@ nutrition:
     thiamin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 72.8
+    minimallyProcessedPct: 73.2
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true

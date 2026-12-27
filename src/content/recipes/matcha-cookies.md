@@ -60,7 +60,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: matcha powder
-    grams: 4
+    grams: 4.2
     milliliters: 9.85784
     fdcId: 81016035
     matchConfidence: high
@@ -121,7 +121,7 @@ nutrition:
     fat_g: 11
     satFat_g: 2.8
     carbs_g: 26.1
-    fiber_g: 2
+    fiber_g: 2.1
     sugar_g: 13.1
     sodium_mg: 107
     availableCarb_g: 24
@@ -146,7 +146,7 @@ nutrition:
     score: 2
     band: poor
     nrf: 0.8
-    nr: 21.4
+    nr: 21.5
     lim: 20.6
     penalties:
       satFat: 6.5

@@ -123,23 +123,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 141
-    energyKj: 592
+    energyKcal: 142
+    energyKj: 595
     protein_g: 2.2
     fat_g: 10.2
     satFat_g: 1.6
-    carbs_g: 13
+    carbs_g: 12.4
     fiber_g: 5.5
     sugar_g: 4.5
     sodium_mg: 180
-    availableCarb_g: 7.4
+    availableCarb_g: 6.8
   glycemic:
     gi: 30
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 31
+    measuredGiPct: 32
   nutriScore:
     grade: A
     points: -4
@@ -154,9 +154,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 103.9
-    nr: 115.7
-    lim: 11.8
+    nrf: 103.4
+    nr: 115.2
+    lim: 11.7
     penalties:
       satFat: 5.8
       freeSugar: 0.4
@@ -166,7 +166,7 @@ nutrition:
       - name: "avocado"
         pct: 43
       - name: "olives"
-        pct: 32
+        pct: 31
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -182,7 +182,7 @@ nutrition:
     niacin: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 68.5
+    minimallyProcessedPct: 68.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

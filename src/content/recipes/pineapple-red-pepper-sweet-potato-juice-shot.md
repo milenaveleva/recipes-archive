@@ -54,16 +54,16 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 80
-    energyKj: 334
+    energyKcal: 79
+    energyKj: 333
     protein_g: 1.5
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 18.4
+    carbs_g: 17.9
     fiber_g: 0.3
     sugar_g: 10
     sodium_mg: 26
-    availableCarb_g: 17.6
+    availableCarb_g: 17.1
   glycemic:
     gi: 45
     gl: 8
@@ -73,28 +73,28 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v7
   balance:
     score: 9
     band: high
-    nrf: 151.5
-    nr: 178.2
-    lim: 26.7
+    nrf: 151.8
+    nr: 178.6
+    lim: 26.8
     penalties:
       satFat: 0.3
-      freeSugar: 25
+      freeSugar: 25.1
       sodium: 1.4
     coverage: 0
     energySources:
       - name: "sweet potato"
-        pct: 44
+        pct: 45
       - name: "pineapple"
         pct: 33
       - name: "red bell pepper"

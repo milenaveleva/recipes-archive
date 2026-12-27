@@ -130,12 +130,12 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 480
-    energyKj: 2009
+    energyKcal: 481
+    energyKj: 2010
     protein_g: 20.7
     fat_g: 23.4
     satFat_g: 7.9
-    carbs_g: 50.2
+    carbs_g: 50.1
     fiber_g: 7
     sugar_g: 6.9
     sodium_mg: 279
@@ -161,7 +161,7 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.7
+    nrf: 28.6
     nr: 39.4
     lim: 10.8
     penalties:
@@ -175,7 +175,7 @@ nutrition:
       - name: "trappista cheese"
         pct: 20
       - name: "extra virgin olive oil"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -200,8 +200,8 @@ nutrition:
     folate: 14
     vitA: 10
   processing:
-    minimallyProcessedPct: 69.4
-    ultraProcessedPct: 23.5
+    minimallyProcessedPct: 69.3
+    ultraProcessedPct: 23.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

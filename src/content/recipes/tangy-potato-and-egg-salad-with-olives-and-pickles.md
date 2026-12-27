@@ -88,7 +88,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: Dijon mustard
-    grams: 10
+    grams: 10.4
     milliliters: 9.85784
     fdcId: 82011013
     matchConfidence: high
@@ -111,19 +111,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 149
-    energyKj: 623
+    energyKcal: 150
+    energyKj: 627
     protein_g: 7.9
     fat_g: 4.6
     satFat_g: 1.4
-    carbs_g: 20.4
+    carbs_g: 19.8
     fiber_g: 2.8
     sugar_g: 2.3
-    sodium_mg: 188
-    availableCarb_g: 17.5
+    sodium_mg: 190
+    availableCarb_g: 16.9
   glycemic:
     gi: 68
-    gl: 12
+    gl: 11
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -142,8 +142,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.3
-    nr: 61.6
+    nrf: 51
+    nr: 61.2
     lim: 10.3
     penalties:
       satFat: 4.8
@@ -152,7 +152,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "small waxy potatoes"
-        pct: 52
+        pct: 51
       - name: "eggs"
         pct: 23
       - name: "Greek yogurt"
@@ -174,7 +174,7 @@ nutrition:
     potassium: 12
     manganese: 10
   processing:
-    minimallyProcessedPct: 88.3
+    minimallyProcessedPct: 88.1
     ultraProcessedPct: 5.1
     band: minimally-processed
     containsUltraProcessed: true

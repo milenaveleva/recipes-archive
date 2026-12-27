@@ -31,7 +31,7 @@ ingredients:
     quantity: 75
     unit: ml
     item: rice vinegar
-    grams: 75
+    grams: 75.5
     milliliters: 75
     fdcId: 81017016
     matchConfidence: high
@@ -159,23 +159,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 543
-    energyKj: 2273
+    energyKcal: 545
+    energyKj: 2282
     protein_g: 28
     fat_g: 16.2
     satFat_g: 2.2
-    carbs_g: 79.7
+    carbs_g: 79.4
     fiber_g: 16
     sugar_g: 16.6
     sodium_mg: 564
-    availableCarb_g: 63.2
+    availableCarb_g: 62.9
   glycemic:
-    gi: 51
-    gl: 32
+    gi: 48
+    gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: 0
@@ -189,8 +189,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 57.2
-    nr: 65.9
+    nrf: 56.9
+    nr: 65.6
     lim: 8.7
     penalties:
       satFat: 2
@@ -201,7 +201,7 @@ nutrition:
       - name: "quinoa"
         pct: 49
       - name: "frozen shelled edamame"
-        pct: 18
+        pct: 17
       - name: "frozen green peas"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)

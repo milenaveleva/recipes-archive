@@ -88,16 +88,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 190
-    energyKj: 795
+    energyKcal: 191
+    energyKj: 800
     protein_g: 4.5
     fat_g: 12
     satFat_g: 2.3
-    carbs_g: 20.4
+    carbs_g: 19.5
     fiber_g: 8.9
     sugar_g: 7.6
     sodium_mg: 107
-    availableCarb_g: 11.5
+    availableCarb_g: 10.6
   glycemic:
     gi: 31
     gl: 3
@@ -118,17 +118,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 89.4
-    nr: 98.2
-    lim: 8.8
+    nrf: 88.8
+    nr: 97.5
+    lim: 8.7
     penalties:
       satFat: 5.9
       freeSugar: 0.4
-      sodium: 2.5
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 65
+        pct: 64
       - name: "tomato"
         pct: 18
       - name: "dulse"

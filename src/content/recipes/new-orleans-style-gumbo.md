@@ -61,7 +61,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: red miso
-    grams: 17
+    grams: 17.2
     milliliters: 14.7868
     fdcId: 81017045
     matchConfidence: high
@@ -319,17 +319,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 218
-    energyKj: 912
+    energyKj: 911
     protein_g: 6.8
     fat_g: 10.5
     satFat_g: 1.7
-    carbs_g: 28.3
+    carbs_g: 28
     fiber_g: 8.3
     sugar_g: 8.8
-    sodium_mg: 670
-    availableCarb_g: 19.9
+    sodium_mg: 672
+    availableCarb_g: 19.6
   glycemic:
-    gi: 43
+    gi: 44
     gl: 8
     giBand: low
     glBand: low
@@ -349,7 +349,7 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 74.4
+    nrf: 74.5
     nr: 92.8
     lim: 18.4
     penalties:
@@ -386,7 +386,7 @@ nutrition:
     zinc: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 82.9
+    minimallyProcessedPct: 83
     ultraProcessedPct: 2.8
     band: minimally-processed
     containsUltraProcessed: true

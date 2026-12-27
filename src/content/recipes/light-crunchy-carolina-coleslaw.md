@@ -105,7 +105,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: Dijon mustard
-    grams: 15
+    grams: 15.6
     milliliters: 14.7868
     fdcId: 82011013
     matchConfidence: high
@@ -144,7 +144,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: 0
@@ -160,7 +160,7 @@ nutrition:
     band: moderate
     nrf: 59.6
     nr: 69.8
-    lim: 10.1
+    lim: 10.2
     penalties:
       satFat: 2.9
       freeSugar: 5.8
@@ -179,7 +179,7 @@ nutrition:
     vitC: 26
     vitK: 20
   processing:
-    minimallyProcessedPct: 99
+    minimallyProcessedPct: 98.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

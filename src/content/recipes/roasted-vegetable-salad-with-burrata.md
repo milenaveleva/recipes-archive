@@ -136,8 +136,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 688
-    energyKj: 2880
+    energyKcal: 692
+    energyKj: 2895
     protein_g: 30.1
     fat_g: 40.5
     satFat_g: 18
@@ -160,24 +160,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.027
   balance:
     score: 7
     band: moderate
-    nrf: 57.8
-    nr: 76.2
-    lim: 18.4
+    nrf: 57.5
+    nr: 75.7
+    lim: 18.3
     penalties:
-      satFat: 13.1
+      satFat: 13
       freeSugar: 0.7
       sodium: 4.6
     coverage: 1
     energySources:
       - name: "burrata"
-        pct: 43
+        pct: 42
       - name: "slices whole-wheat bread"
         pct: 22
       - name: "extra virgin olive oil"
@@ -205,8 +205,8 @@ nutrition:
     zinc: 23
     vitK: 22
   processing:
-    minimallyProcessedPct: 35.1
-    ultraProcessedPct: 22.3
+    minimallyProcessedPct: 35.4
+    ultraProcessedPct: 22.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

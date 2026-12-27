@@ -29,7 +29,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: rice vinegar
-    grams: 30
+    grams: 29.8
     milliliters: 29.5736
     fdcId: 81017016
     matchConfidence: high
@@ -108,19 +108,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 494
-    energyKj: 2069
+    energyKcal: 498
+    energyKj: 2083
     protein_g: 16.8
     fat_g: 12.6
     satFat_g: 2.9
-    carbs_g: 81.6
+    carbs_g: 81.1
     fiber_g: 6.3
     sugar_g: 11.5
     sodium_mg: 238
-    availableCarb_g: 75.2
+    availableCarb_g: 74.8
   glycemic:
-    gi: 67
-    gl: 50
+    gi: 64
+    gl: 47
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -138,17 +138,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45
-    nr: 52.4
-    lim: 7.4
+    nrf: 44.7
+    nr: 52
+    lim: 7.3
     penalties:
       satFat: 2.9
-      freeSugar: 2.4
+      freeSugar: 2.3
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 56
+        pct: 55
       - name: "egg"
         pct: 14
       - name: "sunflower oil"

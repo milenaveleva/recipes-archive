@@ -55,8 +55,8 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 68
-    energyKj: 285
+    energyKcal: 71
+    energyKj: 296
     protein_g: 0.8
     fat_g: 0.2
     satFat_g: 0
@@ -85,19 +85,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 111.5
-    nr: 135.3
-    lim: 23.9
+    nrf: 111.1
+    nr: 134
+    lim: 23
     penalties:
       satFat: 0
-      freeSugar: 23.8
+      freeSugar: 23
       sodium: 0
     coverage: 1
     energySources:
       - name: "strawberries"
-        pct: 52
+        pct: 54
       - name: "sugar"
-        pct: 48
+        pct: 46
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

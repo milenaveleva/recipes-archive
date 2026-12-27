@@ -116,8 +116,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 521
-    energyKj: 2180
+    energyKcal: 526
+    energyKj: 2203
     protein_g: 12.7
     fat_g: 26.9
     satFat_g: 4.3
@@ -146,9 +146,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 71
-    nr: 82.4
-    lim: 11.4
+    nrf: 70.3
+    nr: 81.6
+    lim: 11.3
     penalties:
       satFat: 4.1
       freeSugar: 1.5
@@ -156,7 +156,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "beets"
-        pct: 29
+        pct: 30
       - name: "extra virgin olive oil"
         pct: 23
       - name: "avocado"
@@ -183,7 +183,7 @@ nutrition:
     phosphorus: 23
     calcium: 18
   processing:
-    minimallyProcessedPct: 96.9
+    minimallyProcessedPct: 97
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

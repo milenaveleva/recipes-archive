@@ -101,19 +101,19 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 317.7
-    nr: 331.2
+    nrf: 318.1
+    nr: 331.6
     lim: 13.4
     penalties:
-      satFat: 2.7
+      satFat: 2.8
       freeSugar: 7.9
       sodium: 2.8
-    coverage: 0.6
+    coverage: 0.61
     energySources:
       - name: "oregano"
         pct: 30
       - name: "fennel bulb"
-        pct: 24
+        pct: 23
       - name: "basil"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)

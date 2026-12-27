@@ -140,7 +140,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 168
-    energyKj: 702
+    energyKj: 703
     protein_g: 6.9
     fat_g: 2
     satFat_g: 0.6
@@ -171,8 +171,8 @@ nutrition:
     score: 7
     band: moderate
     nrf: 58.4
-    nr: 65.4
-    lim: 7
+    nr: 65.3
+    lim: 6.9
     penalties:
       satFat: 1.8
       freeSugar: 0.1
@@ -180,7 +180,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "black beans"
-        pct: 48
+        pct: 47
       - name: "grain-free tortillas"
         pct: 36
     version: NRF9.3 (vitamin E, free sugars)

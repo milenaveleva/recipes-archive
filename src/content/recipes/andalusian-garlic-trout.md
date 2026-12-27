@@ -64,7 +64,7 @@ ingredients:
     unit: tbsp
     item: whole-wheat flour
     note: for dredging
-    grams: 16
+    grams: 15
     milliliters: 29.5736
     fdcId: 790085
     matchConfidence: high
@@ -91,22 +91,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 447
-    energyKj: 1871
-    protein_g: 35.6
+    energyKj: 1868
+    protein_g: 35.5
     fat_g: 31.5
     satFat_g: 5.4
-    carbs_g: 6
+    carbs_g: 5.6
     fiber_g: 1.3
     sugar_g: 0.4
     sodium_mg: 313
-    availableCarb_g: 4.7
+    availableCarb_g: 4.3
   glycemic:
-    gi: 67
+    gi: 66
     gl: 2
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: -1
@@ -122,12 +122,12 @@ nutrition:
     score: 6
     band: moderate
     nrf: 37.1
-    nr: 46.4
+    nr: 46.3
     lim: 9.3
     penalties:
       satFat: 6.1
       freeSugar: 0.1
-      sodium: 3
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "whole trout, cleaned"
@@ -141,7 +141,7 @@ nutrition:
     vitK: 147
     vitD: 114
     niacin: 102
-    selenium: 81
+    selenium: 80
     pantothenicAcid: 50
     vitE: 46
     vitB6: 38
@@ -166,21 +166,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.788
+    load: 5.776
     estimatedShare: 0.036
     ratios:
-      oligos: 5.788
+      oligos: 5.776
       fructose: 0.137
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.139
-      gos_g: 0.038
+      fructan_g: 1.136
+      gos_g: 0.037
       excessFructose_g: 0.02
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.197
+      total_g: 1.193
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

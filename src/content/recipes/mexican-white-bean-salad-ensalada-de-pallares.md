@@ -105,16 +105,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 343
-    energyKj: 1433
+    energyKcal: 347
+    energyKj: 1452
     protein_g: 21
     fat_g: 1.5
     satFat_g: 0.3
-    carbs_g: 70.2
+    carbs_g: 69.8
     fiber_g: 18
     sugar_g: 13.9
     sodium_mg: 26
-    availableCarb_g: 52.3
+    availableCarb_g: 51.9
   glycemic:
     gi: 32
     gl: 15
@@ -136,8 +136,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 101.3
-    nr: 102.2
+    nrf: 100
+    nr: 100.9
     lim: 0.9
     penalties:
       satFat: 0.4
@@ -146,11 +146,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "white beans"
-        pct: 69
-      - name: "red onion"
-        pct: 13
+        pct: 68
       - name: "tomatoes"
-        pct: 13
+        pct: 14
+      - name: "red onion"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

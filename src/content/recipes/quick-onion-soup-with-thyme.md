@@ -48,7 +48,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: Dijon mustard
-    grams: 5
+    grams: 5.2
     milliliters: 4.92892
     fdcId: 82011013
     matchConfidence: high
@@ -127,16 +127,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 214
-    energyKj: 896
+    energyKcal: 215
+    energyKj: 898
     protein_g: 6.3
     fat_g: 8.7
     satFat_g: 1.7
-    carbs_g: 30.2
+    carbs_g: 29.9
     fiber_g: 4.9
     sugar_g: 9.8
-    sodium_mg: 1163
-    availableCarb_g: 25.3
+    sodium_mg: 1164
+    availableCarb_g: 25
   glycemic:
     gi: 63
     gl: 13
@@ -160,10 +160,10 @@ nutrition:
     band: low
     nrf: 8.7
     nr: 40.6
-    lim: 32
+    lim: 31.9
     penalties:
       satFat: 4
-      freeSugar: 4.4
+      freeSugar: 4.3
       sodium: 23.6
     coverage: 0.96
     energySources:
@@ -172,7 +172,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 28
       - name: "onions"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -187,7 +187,7 @@ nutrition:
     iron: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 55.7
+    minimallyProcessedPct: 55.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

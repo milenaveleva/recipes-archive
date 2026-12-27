@@ -77,18 +77,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 239
-    energyKj: 1002
+    energyKj: 999
     protein_g: 10
     fat_g: 4.4
     satFat_g: 0.6
-    carbs_g: 43.2
+    carbs_g: 42.4
     fiber_g: 6.6
     sugar_g: 5.2
     sodium_mg: 29
-    availableCarb_g: 36.6
+    availableCarb_g: 35.8
   glycemic:
-    gi: 68
-    gl: 24
+    gi: 67
+    gl: 23
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -107,8 +107,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.6
-    nr: 54.3
+    nrf: 52.7
+    nr: 54.4
     lim: 1.7
     penalties:
       satFat: 1.2
@@ -119,7 +119,7 @@ nutrition:
       - name: "chickpea flour"
         pct: 46
       - name: "potatoes"
-        pct: 43
+        pct: 42
       - name: "extra virgin olive oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)

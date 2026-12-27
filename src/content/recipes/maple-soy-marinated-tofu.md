@@ -29,7 +29,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: rice vinegar
-    grams: 45
+    grams: 44.6
     milliliters: 44.3604
     fdcId: 81017016
     matchConfidence: high
@@ -91,8 +91,8 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 135
-    energyKj: 564
+    energyKcal: 136
+    energyKj: 570
     protein_g: 11.4
     fat_g: 6.4
     satFat_g: 1.1
@@ -102,9 +102,9 @@ nutrition:
     sodium_mg: 499
     availableCarb_g: 7.2
   glycemic:
-    gi: 69
-    gl: 5
-    giBand: medium
+    gi: 48
+    gl: 3
+    giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 64
@@ -122,21 +122,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.2
-    nr: 57.8
-    lim: 26.6
+    nrf: 30.9
+    nr: 57.2
+    lim: 26.3
     penalties:
       satFat: 4
-      freeSugar: 6.5
-      sodium: 16.1
+      freeSugar: 6.4
+      sodium: 15.9
     coverage: 1
     energySources:
       - name: "extra firm tofu"
-        pct: 67
+        pct: 66
       - name: "honey"
         pct: 13
       - name: "toasted sesame oil"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -151,7 +151,7 @@ nutrition:
     phosphorus: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 27.1
+    minimallyProcessedPct: 27.9
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

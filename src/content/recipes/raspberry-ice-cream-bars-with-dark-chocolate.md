@@ -96,23 +96,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 302
-    energyKj: 1265
+    energyKcal: 303
+    energyKj: 1268
     protein_g: 3.4
     fat_g: 20.9
     satFat_g: 14.6
-    carbs_g: 26.2
+    carbs_g: 25.7
     fiber_g: 5.8
     sugar_g: 15.4
     sodium_mg: 6
-    availableCarb_g: 20.3
+    availableCarb_g: 19.9
   glycemic:
     gi: 45
     gl: 9
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: D
     points: 13
@@ -127,16 +127,16 @@ nutrition:
     score: 2
     band: poor
     nrf: 0.5
-    nr: 31
-    lim: 30.6
+    nr: 30.9
+    lim: 30.5
     penalties:
-      satFat: 24.2
+      satFat: 24.1
       freeSugar: 6.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "dark chocolate chips"
-        pct: 41
+        pct: 40
       - name: "coconut cream"
         pct: 35
       - name: "ripe banana"
@@ -151,8 +151,8 @@ nutrition:
     vitC: 13
     zinc: 11
   processing:
-    minimallyProcessedPct: 59.5
-    ultraProcessedPct: 40.5
+    minimallyProcessedPct: 59.6
+    ultraProcessedPct: 40.4
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

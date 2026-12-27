@@ -141,20 +141,20 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 639
-    energyKj: 2674
+    energyKcal: 643
+    energyKj: 2690
     protein_g: 38.7
     fat_g: 20.1
     satFat_g: 3
-    carbs_g: 81.2
+    carbs_g: 80.8
     fiber_g: 10.7
     sugar_g: 11.4
     sodium_mg: 1607
-    availableCarb_g: 70.5
+    availableCarb_g: 70.1
   glycemic:
-    gi: 58
-    gl: 40
-    giBand: medium
+    gi: 52
+    gl: 36
+    giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 92
@@ -172,17 +172,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.2
-    nr: 58.7
+    nrf: 43.9
+    nr: 58.3
     lim: 14.5
     penalties:
-      satFat: 2.4
+      satFat: 2.3
       freeSugar: 1.3
       sodium: 10.9
     coverage: 1
     energySources:
       - name: "soba noodles"
-        pct: 43
+        pct: 42
       - name: "firm tofu"
         pct: 24
       - name: "garlic-infused olive oil"
@@ -210,7 +210,7 @@ nutrition:
     vitE: 13
     vitC: 11
   processing:
-    minimallyProcessedPct: 30.1
+    minimallyProcessedPct: 30.6
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

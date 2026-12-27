@@ -112,15 +112,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 243
-    energyKj: 1019
+    energyKj: 1015
     protein_g: 8.2
     fat_g: 7.6
     satFat_g: 1.1
-    carbs_g: 39.2
+    carbs_g: 37.6
     fiber_g: 7.2
     sugar_g: 4.2
     sodium_mg: 30
-    availableCarb_g: 32
+    availableCarb_g: 30.3
   glycemic:
     gi: 56
     gl: 17
@@ -142,8 +142,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.1
-    nr: 64.2
+    nrf: 61.3
+    nr: 64.4
     lim: 3.1
     penalties:
       satFat: 2.2
@@ -152,7 +152,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "small new potatoes"
-        pct: 50
+        pct: 49
       - name: "tahini"
         pct: 36
       - name: "green peas"

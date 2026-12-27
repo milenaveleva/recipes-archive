@@ -89,8 +89,8 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 361
-    energyKj: 1510
+    energyKcal: 362
+    energyKj: 1514
     protein_g: 20.7
     fat_g: 15.1
     satFat_g: 9.1
@@ -119,8 +119,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 25.8
-    nr: 41.5
+    nrf: 25.7
+    nr: 41.4
     lim: 15.7
     penalties:
       satFat: 12.5
@@ -131,7 +131,7 @@ nutrition:
       - name: "whole-wheat pasta"
         pct: 48
       - name: "mozzarella"
-        pct: 45
+        pct: 44
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -153,7 +153,7 @@ nutrition:
     folate: 12
   processing:
     minimallyProcessedPct: 52
-    ultraProcessedPct: 3.5
+    ultraProcessedPct: 3.6
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

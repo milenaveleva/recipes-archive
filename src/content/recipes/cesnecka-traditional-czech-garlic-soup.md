@@ -88,18 +88,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 106
-    energyKj: 444
+    energyKj: 442
     protein_g: 2.6
     fat_g: 4.1
     satFat_g: 1.1
-    carbs_g: 16.1
+    carbs_g: 15.7
     fiber_g: 2.6
     sugar_g: 1.3
     sodium_mg: 1297
-    availableCarb_g: 13.5
+    availableCarb_g: 13.1
   glycemic:
     gi: 69
-    gl: 9
+    gl: 8
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -118,13 +118,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -12.7
-    nr: 46.6
-    lim: 59.4
+    nrf: -12.8
+    nr: 46.9
+    lim: 59.7
     penalties:
       satFat: 5.1
       freeSugar: 1.2
-      sodium: 53.1
+      sodium: 53.4
     coverage: 0.89
     energySources:
       - name: "all-purpose potatoes"
@@ -141,7 +141,7 @@ nutrition:
     copper: 12
     manganese: 10
   processing:
-    minimallyProcessedPct: 89
+    minimallyProcessedPct: 88.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -27,7 +27,7 @@ ingredients:
     quantity: 100
     unit: ml
     item: plant-based cooking cream
-    grams: 100
+    grams: 101.4
     milliliters: 100
     fdcId: 82011214
     matchConfidence: high
@@ -100,11 +100,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 345
-    energyKj: 1442
+    energyKj: 1445
     protein_g: 16.5
-    fat_g: 16.5
+    fat_g: 16.6
     satFat_g: 4.6
-    carbs_g: 34.5
+    carbs_g: 34.4
     fiber_g: 4
     sugar_g: 4.9
     sodium_mg: 399
@@ -129,7 +129,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.6
+    nrf: 46.5
     nr: 60.3
     lim: 13.8
     penalties:
@@ -167,8 +167,8 @@ nutrition:
     potassium: 11
     vitB6: 10
   processing:
-    minimallyProcessedPct: 23.1
-    ultraProcessedPct: 65.8
+    minimallyProcessedPct: 23
+    ultraProcessedPct: 65.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -179,21 +179,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.741
-    estimatedShare: 0.064
+    load: 1.749
+    estimatedShare: 0.063
     ratios:
-      oligos: 1.741
+      oligos: 1.749
       fructose: 0.111
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.208
-      gos_g: 0.298
+      gos_g: 0.301
       excessFructose_g: 0.017
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.523
+      total_g: 0.525
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

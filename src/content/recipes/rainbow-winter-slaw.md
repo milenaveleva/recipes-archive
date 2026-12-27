@@ -50,7 +50,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: Dijon mustard
-    grams: 5
+    grams: 5.2
     milliliters: 4.92892
     fdcId: 82011013
     matchConfidence: high
@@ -115,16 +115,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 74
+    energyKcal: 75
     energyKj: 312
     protein_g: 0.8
     fat_g: 6.1
     satFat_g: 0.6
-    carbs_g: 4.7
+    carbs_g: 4.6
     fiber_g: 1
     sugar_g: 3.3
     sodium_mg: 21
-    availableCarb_g: 3.7
+    availableCarb_g: 3.6
   glycemic:
     gi: 50
     gl: 2
@@ -146,16 +146,16 @@ nutrition:
     score: 7
     band: moderate
     nrf: 48.6
-    nr: 57.4
+    nr: 57.3
     lim: 8.8
     penalties:
-      satFat: 3.9
+      satFat: 3.8
       freeSugar: 3.7
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "rapeseed oil"
-        pct: 69
+        pct: 68
       - name: "sugar"
         pct: 7
       - name: "lactose-free plain whole-milk yogurt"
@@ -167,7 +167,7 @@ nutrition:
     vitC: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 99.5
+    minimallyProcessedPct: 99.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -124,11 +124,11 @@ nutrition:
     protein_g: 4
     fat_g: 1.4
     satFat_g: 0.2
-    carbs_g: 24.5
+    carbs_g: 24.4
     fiber_g: 10.3
     sugar_g: 9.9
     sodium_mg: 463
-    availableCarb_g: 14.2
+    availableCarb_g: 14.1
   glycemic:
     gi: 35
     gl: 4
@@ -150,7 +150,7 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 101.5
+    nrf: 101.6
     nr: 122.3
     lim: 20.7
     penalties:
@@ -164,7 +164,7 @@ nutrition:
       - name: "lemongrass"
         pct: 14
       - name: "shallot"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

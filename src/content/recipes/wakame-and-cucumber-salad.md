@@ -63,7 +63,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: rice vinegar
-    grams: 15
+    grams: 14.9
     milliliters: 14.7868
     fdcId: 81017016
     matchConfidence: high
@@ -82,7 +82,7 @@ ingredients:
     unit: tsp
     item: white miso
     note: dissolved in 2 tsp water
-    grams: 12
+    grams: 11.5
     milliliters: 9.85784
     fdcId: 81017044
     matchConfidence: medium
@@ -126,17 +126,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 70
-    energyKj: 294
+    energyKj: 295
     protein_g: 2
     fat_g: 2.9
     satFat_g: 0.4
-    carbs_g: 8.8
+    carbs_g: 8.7
     fiber_g: 1.6
     sugar_g: 3.2
-    sodium_mg: 399
-    availableCarb_g: 7.2
+    sodium_mg: 396
+    availableCarb_g: 7.1
   glycemic:
-    gi: 79
+    gi: 73
     gl: 5
     giBand: high
     glBand: low
@@ -157,12 +157,12 @@ nutrition:
     score: 5
     band: moderate
     nrf: 29.7
-    nr: 63
-    lim: 33.3
+    nr: 62.7
+    lim: 33
     penalties:
       satFat: 3
-      freeSugar: 5.7
-      sodium: 24.6
+      freeSugar: 5.6
+      sodium: 24.4
     coverage: 1
     energySources:
       - name: "mirin"
@@ -176,7 +176,7 @@ nutrition:
   micronutrients:
     vitC: 13
   processing:
-    minimallyProcessedPct: 65.2
+    minimallyProcessedPct: 65.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

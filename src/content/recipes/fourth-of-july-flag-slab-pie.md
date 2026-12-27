@@ -201,18 +201,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 297
-    energyKj: 1244
+    energyKcal: 299
+    energyKj: 1252
     protein_g: 3.5
     fat_g: 13.6
     satFat_g: 2.1
-    carbs_g: 41.7
+    carbs_g: 41.5
     fiber_g: 2.9
     sugar_g: 17.1
     sodium_mg: 12
-    availableCarb_g: 38.8
+    availableCarb_g: 38.5
   glycemic:
-    gi: 70
+    gi: 71
     gl: 27
     giBand: high
     glBand: high
@@ -231,12 +231,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27.8
-    nr: 39.2
-    lim: 11.4
+    nrf: 27.6
+    nr: 39
+    lim: 11.3
     penalties:
       satFat: 3.5
-      freeSugar: 7.8
+      freeSugar: 7.7
       sodium: 0.2
     coverage: 1
     energySources:

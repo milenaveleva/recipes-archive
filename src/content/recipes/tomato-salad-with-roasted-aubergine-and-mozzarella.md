@@ -103,8 +103,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 469
-    energyKj: 1960
+    energyKcal: 475
+    energyKj: 1986
     protein_g: 22.5
     fat_g: 34.4
     satFat_g: 15.8
@@ -133,19 +133,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.3
-    nr: 72.3
-    lim: 26
+    nrf: 45.7
+    nr: 71.4
+    lim: 25.7
     penalties:
-      satFat: 16.9
+      satFat: 16.6
       freeSugar: 0
-      sodium: 9.2
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "mozzarella"
-        pct: 55
+        pct: 54
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 25
       - name: "aubergine"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -171,7 +171,7 @@ nutrition:
     thiamin: 14
     selenium: 13
   processing:
-    minimallyProcessedPct: 43.5
+    minimallyProcessedPct: 44.2
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

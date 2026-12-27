@@ -29,7 +29,7 @@ ingredients:
     unit: ml
     item: cranberry juice
     note: unsweetened
-    grams: 749
+    grams: 770
     milliliters: 720
     fdcId: 2003594
     matchConfidence: medium
@@ -96,23 +96,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1362
+    energyKcal: 330
+    energyKj: 1381
     protein_g: 1
     fat_g: 1.6
     satFat_g: 0.1
-    carbs_g: 77.1
+    carbs_g: 76.8
     fiber_g: 0.7
-    sugar_g: 64.1
+    sugar_g: 64.4
     sodium_mg: 39
-    availableCarb_g: 76.4
+    availableCarb_g: 76.1
   glycemic:
     gi: 55
     gl: 42
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 71
   nutriScore:
     grade: E
     points: 11
@@ -126,29 +126,29 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -21.9
+    nrf: -21.5
     nr: 18.1
-    lim: 40
+    lim: 39.7
     penalties:
       satFat: 0.1
-      freeSugar: 39.4
+      freeSugar: 39
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "red grape juice"
         pct: 48
       - name: "cranberry juice"
-        pct: 30
+        pct: 31
       - name: "raw honey"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 62
+    manganese: 63
     vitE: 21
+    magnesium: 11
     potassium: 11
     copper: 11
-    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

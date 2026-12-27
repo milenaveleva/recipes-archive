@@ -100,7 +100,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based cooking cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: high
@@ -149,16 +149,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1577
+    energyKcal: 378
+    energyKj: 1581
     protein_g: 8
-    fat_g: 27.2
+    fat_g: 27.3
     satFat_g: 5.6
-    carbs_g: 26.7
+    carbs_g: 26.5
     fiber_g: 3.3
     sugar_g: 4.7
     sodium_mg: 864
-    availableCarb_g: 23.4
+    availableCarb_g: 23.2
   glycemic:
     gi: 46
     gl: 10
@@ -181,12 +181,12 @@ nutrition:
     score: 3
     band: low
     nrf: 6.6
-    nr: 24.1
-    lim: 17.6
+    nr: 24.2
+    lim: 17.5
     penalties:
       satFat: 7.4
       freeSugar: 0.2
-      sodium: 10
+      sodium: 9.9
     coverage: 0.98
     energySources:
       - name: "sheet whole-wheat puff pastry"
@@ -216,8 +216,8 @@ nutrition:
     potassium: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 32.8
-    ultraProcessedPct: 65.4
+    minimallyProcessedPct: 32.7
+    ultraProcessedPct: 65.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -228,21 +228,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.484
+    load: 9.494
     estimatedShare: 0.071
     ratios:
-      oligos: 9.484
+      oligos: 9.494
       fructose: 0.298
       polyols: 7.196
       lactose: 0.165
     perServing:
-      fructan_g: 1.708
-      gos_g: 0.336
+      fructan_g: 1.709
+      gos_g: 0.339
       excessFructose_g: 0.045
       lactose_g: 0.165
       sorbitol_g: 0.087
       mannitol_g: 1.439
-      total_g: 3.781
+      total_g: 3.784
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

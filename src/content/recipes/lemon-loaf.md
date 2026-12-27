@@ -126,16 +126,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 269
-    energyKj: 1127
+    energyKcal: 270
+    energyKj: 1129
     protein_g: 3.6
     fat_g: 10.6
     satFat_g: 1.8
-    carbs_g: 40.2
+    carbs_g: 40.1
     fiber_g: 0.8
     sugar_g: 24.9
     sodium_mg: 97
-    availableCarb_g: 39.5
+    availableCarb_g: 39.3
   glycemic:
     gi: 69
     gl: 27
@@ -168,7 +168,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 25
       - name: "sugar"
-        pct: 25
+        pct: 24
       - name: "canola oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)

@@ -104,8 +104,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 797
-    energyKj: 3335
+    energyKcal: 799
+    energyKj: 3342
     protein_g: 28.9
     fat_g: 40.7
     satFat_g: 8.3
@@ -134,8 +134,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.3
-    nr: 43.6
+    nrf: 33.2
+    nr: 43.5
     lim: 10.3
     penalties:
       satFat: 5.2

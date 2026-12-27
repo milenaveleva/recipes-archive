@@ -129,16 +129,16 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 163
+    energyKcal: 164
     energyKj: 684
     protein_g: 1.5
     fat_g: 3.3
     satFat_g: 0.6
-    carbs_g: 33.8
+    carbs_g: 33.6
     fiber_g: 3.6
     sugar_g: 28.6
     sodium_mg: 1
-    availableCarb_g: 30
+    availableCarb_g: 29.8
   glycemic:
     gi: 53
     gl: 16
@@ -160,7 +160,7 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 15
+    nrf: 14.9
     nr: 24.5
     lim: 9.6
     penalties:

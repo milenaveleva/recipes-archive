@@ -144,15 +144,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 176
-    energyKj: 736
+    energyKj: 738
     protein_g: 4
     fat_g: 7.2
     satFat_g: 1.2
-    carbs_g: 25
+    carbs_g: 24.7
     fiber_g: 2.3
     sugar_g: 4.4
     sodium_mg: 180
-    availableCarb_g: 22.3
+    availableCarb_g: 22
   glycemic:
     gi: 69
     gl: 15
@@ -174,13 +174,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.5
-    nr: 84.6
+    nrf: 76.3
+    nr: 84.4
     lim: 8.1
     penalties:
       satFat: 3.4
       freeSugar: 0.3
-      sodium: 4.5
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "hulled millet"
@@ -188,7 +188,7 @@ nutrition:
       - name: "olive oil"
         pct: 26
       - name: "tomatoes"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

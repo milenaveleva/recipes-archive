@@ -70,8 +70,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1187
+    energyKcal: 288
+    energyKj: 1203
     protein_g: 15.5
     fat_g: 14.2
     satFat_g: 6.1
@@ -100,17 +100,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 66.5
-    nr: 77.8
-    lim: 11.3
+    nrf: 65.6
+    nr: 76.7
+    lim: 11.1
     penalties:
-      satFat: 10.8
+      satFat: 10.6
       freeSugar: 0
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "semi-skimmed quark"
-        pct: 45
+        pct: 44
       - name: "gluten-free rolled oats"
         pct: 25
       - name: "flaked almonds"

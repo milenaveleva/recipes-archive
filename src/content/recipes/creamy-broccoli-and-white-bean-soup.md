@@ -163,23 +163,23 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: white miso
-    grams: 17
+    grams: 17.2
     milliliters: 14.7868
     fdcId: 81017044
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 316
-    energyKj: 1321
+    energyKcal: 318
+    energyKj: 1329
     protein_g: 24.2
     fat_g: 7.8
     satFat_g: 1.7
-    carbs_g: 46.5
+    carbs_g: 46.2
     fiber_g: 18.5
     sugar_g: 6.8
-    sodium_mg: 1157
-    availableCarb_g: 27.9
+    sodium_mg: 1159
+    availableCarb_g: 27.6
   glycemic:
     gi: 31
     gl: 8
@@ -201,9 +201,9 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 150.2
-    nr: 169.2
-    lim: 19
+    nrf: 149.3
+    nr: 168.3
+    lim: 18.9
     penalties:
       satFat: 2.7
       freeSugar: 0.4
@@ -213,7 +213,7 @@ nutrition:
       - name: "white beans"
         pct: 39
       - name: "broccoli"
-        pct: 23
+        pct: 24
       - name: "pumpkin seeds"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)

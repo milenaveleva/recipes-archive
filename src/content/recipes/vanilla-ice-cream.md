@@ -20,7 +20,7 @@ ingredients:
     quantity: 300
     unit: ml
     item: plant-based cream
-    grams: 300
+    grams: 304.3
     milliliters: 300
     fdcId: 82011214
     matchConfidence: high
@@ -88,14 +88,14 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 214
-    energyKj: 897
+    energyKcal: 215
+    energyKj: 901
     protein_g: 3.4
-    fat_g: 8.9
+    fat_g: 9
     satFat_g: 1.7
     carbs_g: 30.1
     fiber_g: 0
-    sugar_g: 26.1
+    sugar_g: 26.2
     sodium_mg: 39
     availableCarb_g: 30.1
   glycemic:
@@ -118,12 +118,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.7
-    nr: 19
-    lim: 26.7
+    nrf: -7.6
+    nr: 19.1
+    lim: 26.6
     penalties:
       satFat: 4
-      freeSugar: 21.9
+      freeSugar: 21.8
       sodium: 0.8
     coverage: 1
     energySources:
@@ -136,12 +136,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 16
+    vitE: 17
     choline: 13
     selenium: 11
   processing:
-    minimallyProcessedPct: 61.8
-    ultraProcessedPct: 26.8
+    minimallyProcessedPct: 61.5
+    ultraProcessedPct: 27.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -151,21 +151,21 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.833
+    load: 0.843
     estimatedShare: 0
     ratios:
-      oligos: 0.833
+      oligos: 0.843
       fructose: 0
       polyols: 0
       lactose: 0.007
     perServing:
       fructan_g: 0.032
-      gos_g: 0.218
+      gos_g: 0.221
       excessFructose_g: 0
       lactose_g: 0.007
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.257
+      total_g: 0.26
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

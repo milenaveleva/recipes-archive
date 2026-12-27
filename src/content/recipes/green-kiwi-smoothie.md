@@ -73,23 +73,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 107
-    energyKj: 448
+    energyKcal: 106
+    energyKj: 442
     protein_g: 2.2
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 24.8
+    carbs_g: 23.1
     fiber_g: 2.7
     sugar_g: 18
     sodium_mg: 23
-    availableCarb_g: 22.1
+    availableCarb_g: 20.4
   glycemic:
     gi: 52
     gl: 11
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 2
@@ -97,23 +97,23 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v7
   balance:
     score: 8
     band: high
-    nrf: 97
-    nr: 106.8
-    lim: 9.8
+    nrf: 98.5
+    nr: 108.4
+    lim: 10
     penalties:
       satFat: 0.5
-      freeSugar: 8.4
+      freeSugar: 8.5
       sodium: 0.9
     coverage: 1
     energySources:
       - name: "seedless green grapes"
-        pct: 59
+        pct: 60
       - name: "kiwi"
         pct: 20
       - name: "cucumber"

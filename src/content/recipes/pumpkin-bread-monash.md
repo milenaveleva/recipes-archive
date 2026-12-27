@@ -129,7 +129,7 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 295
+    energyKcal: 296
     energyKj: 1236
     protein_g: 4.3
     fat_g: 10.6
@@ -189,7 +189,7 @@ nutrition:
     vitB6: 11
   processing:
     minimallyProcessedPct: 92.1
-    ultraProcessedPct: 0.9
+    ultraProcessedPct: 1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

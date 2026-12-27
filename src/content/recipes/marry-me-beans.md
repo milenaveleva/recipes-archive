@@ -89,7 +89,7 @@ ingredients:
     quantity: 40
     unit: ml
     item: plant-based cooking cream
-    grams: 40
+    grams: 40.6
     milliliters: 40
     fdcId: 82011214
     matchConfidence: high
@@ -104,16 +104,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 317
-    energyKj: 1326
+    energyKcal: 319
+    energyKj: 1334
     protein_g: 19
-    fat_g: 7
+    fat_g: 7.1
     satFat_g: 2.3
-    carbs_g: 50.3
+    carbs_g: 49.5
     fiber_g: 11.8
     sugar_g: 12.5
     sodium_mg: 722
-    availableCarb_g: 38.5
+    availableCarb_g: 37.7
   glycemic:
     gi: 31
     gl: 10
@@ -133,21 +133,21 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 8
-    band: high
-    nrf: 75.3
-    nr: 89.3
-    lim: 14
+    score: 7
+    band: moderate
+    nrf: 74.9
+    nr: 88.8
+    lim: 13.9
     penalties:
       satFat: 3.6
       freeSugar: 0.5
-      sodium: 9.9
+      sodium: 9.8
     coverage: 0.99
     energySources:
       - name: "white beans"
-        pct: 38
+        pct: 37
       - name: "sun-dried tomatoes"
-        pct: 18
+        pct: 17
       - name: "Parmesan"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -174,8 +174,8 @@ nutrition:
     pantothenicAcid: 19
     choline: 13
   processing:
-    minimallyProcessedPct: 66.5
-    ultraProcessedPct: 9.7
+    minimallyProcessedPct: 65.8
+    ultraProcessedPct: 9.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -185,21 +185,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.934
+    load: 19.94
     estimatedShare: 0.024
     ratios:
-      oligos: 19.934
+      oligos: 19.94
       fructose: 10.268
       polyols: 0
       lactose: 0.011
     perServing:
       fructan_g: 3.734
-      gos_g: 0.499
+      gos_g: 0.501
       excessFructose_g: 1.54
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.784
+      total_g: 5.786
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

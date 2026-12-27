@@ -72,22 +72,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 120
-    energyKj: 501
+    energyKj: 500
     protein_g: 5.7
     fat_g: 4.3
     satFat_g: 0.7
-    carbs_g: 17.7
+    carbs_g: 17.1
     fiber_g: 6
     sugar_g: 6.9
     sodium_mg: 759
-    availableCarb_g: 11.6
+    availableCarb_g: 11
   glycemic:
     gi: 35
     gl: 3
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 79
   nutriScore:
     grade: C
     points: 3
@@ -102,13 +102,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.9
-    nr: 86.2
+    nrf: 55
+    nr: 86.4
     lim: 31.4
     penalties:
       satFat: 2.8
       freeSugar: 1
-      sodium: 27.5
+      sodium: 27.6
     coverage: 0.94
     energySources:
       - name: "frozen green peas"

@@ -104,16 +104,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 398
-    energyKj: 1667
+    energyKcal: 399
+    energyKj: 1671
     protein_g: 16.1
     fat_g: 9.9
     satFat_g: 1.4
-    carbs_g: 67.7
+    carbs_g: 67.5
     fiber_g: 11.5
     sugar_g: 5.9
     sodium_mg: 44
-    availableCarb_g: 54.7
+    availableCarb_g: 54.5
   glycemic:
     gi: 46
     gl: 25
@@ -135,8 +135,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.4
-    nr: 51.7
+    nrf: 49.3
+    nr: 51.6
     lim: 2.3
     penalties:
       satFat: 1.8
@@ -149,7 +149,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 15
       - name: "cauliflower"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

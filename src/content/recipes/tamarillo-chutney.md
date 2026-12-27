@@ -100,16 +100,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 145
-    energyKj: 606
+    energyKcal: 148
+    energyKj: 619
     protein_g: 2.9
     fat_g: 3.6
     satFat_g: 0.5
-    carbs_g: 28.4
+    carbs_g: 28.3
     fiber_g: 6.2
     sugar_g: 20.7
     sodium_mg: 4
-    availableCarb_g: 22
+    availableCarb_g: 21.8
   glycemic:
     gi: 53
     gl: 11
@@ -131,12 +131,12 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 50.6
-    nr: 69.4
-    lim: 18.9
+    nrf: 49.5
+    nr: 68
+    lim: 18.5
     penalties:
       satFat: 1.7
-      freeSugar: 17
+      freeSugar: 16.7
       sodium: 0.1
     coverage: 1
     energySources:
@@ -145,7 +145,7 @@ nutrition:
       - name: "tamarillos"
         pct: 23
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

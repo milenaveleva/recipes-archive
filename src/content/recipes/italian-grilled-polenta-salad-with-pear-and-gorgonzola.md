@@ -115,8 +115,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 614
-    energyKj: 2570
+    energyKcal: 616
+    energyKj: 2578
     protein_g: 13.8
     fat_g: 33.3
     satFat_g: 8.3
@@ -157,7 +157,7 @@ nutrition:
       - name: "cornmeal or polenta"
         pct: 36
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 19
       - name: "walnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)

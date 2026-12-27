@@ -27,7 +27,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: mustard powder
-    grams: 4
+    grams: 4.2
     milliliters: 9.85784
     fdcId: 84005972
     matchConfidence: medium
@@ -62,15 +62,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 52
-    energyKj: 218
+    energyKj: 219
     protein_g: 0.2
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 12.4
+    carbs_g: 12
     fiber_g: 0.1
     sugar_g: 11.8
     sodium_mg: 1
-    availableCarb_g: 12.3
+    availableCarb_g: 11.9
   glycemic:
     gi: 59
     gl: 7
@@ -92,19 +92,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -33
-    nr: 12.4
-    lim: 45.4
+    nrf: -32.8
+    nr: 12.5
+    lim: 45.3
     penalties:
       satFat: 0.1
-      freeSugar: 45.2
+      freeSugar: 45.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw honey"
         pct: 89
       - name: "mustard powder"
-        pct: 5
+        pct: 6
       - name: "lemon juice"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)

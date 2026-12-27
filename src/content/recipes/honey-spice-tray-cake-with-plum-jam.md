@@ -99,7 +99,7 @@ ingredients:
     unit: tbsp
     item: whole-wheat flour
     note: for dusting the tin
-    grams: 8
+    grams: 7.5
     milliliters: 14.7868
     fdcId: 790085
     matchConfidence: high
@@ -163,7 +163,7 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 79.1
-    ultraProcessedPct: 18.3
+    ultraProcessedPct: 18.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -176,7 +176,7 @@ nutrition:
     load: 4.325
     estimatedShare: 0
     ratios:
-      oligos: 1.244
+      oligos: 1.243
       fructose: 4.325
       polyols: 0
       lactose: 0

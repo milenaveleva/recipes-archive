@@ -66,7 +66,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: whole-wheat flour
-    grams: 16
+    grams: 15
     milliliters: 29.5736
     fdcId: 790085
     matchConfidence: medium
@@ -85,7 +85,7 @@ ingredients:
     quantity: 100
     unit: ml
     item: plant-based cooking cream
-    grams: 100
+    grams: 101.4
     milliliters: 100
     fdcId: 82011214
     matchConfidence: high
@@ -94,7 +94,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: Dijon mustard
-    grams: 5
+    grams: 5.2
     milliliters: 4.92892
     fdcId: 82011013
     matchConfidence: medium
@@ -129,22 +129,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 897
-    energyKj: 3755
+    energyKj: 3752
     protein_g: 45.9
     fat_g: 47.7
     satFat_g: 21.9
-    carbs_g: 74.1
-    fiber_g: 5.8
+    carbs_g: 73.3
+    fiber_g: 5.7
     sugar_g: 6.2
-    sodium_mg: 1004
-    availableCarb_g: 68.3
+    sodium_mg: 1005
+    availableCarb_g: 67.5
   glycemic:
-    gi: 54
-    gl: 37
+    gi: 53
+    gl: 36
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 97
   nutriScore:
     grade: C
     points: 4
@@ -160,7 +160,7 @@ nutrition:
     band: moderate
     nrf: 18.3
     nr: 35.4
-    lim: 17.1
+    lim: 17.2
     penalties:
       satFat: 12.2
       freeSugar: 0.1
@@ -192,7 +192,7 @@ nutrition:
     pantothenicAcid: 13
     thiamin: 11
   processing:
-    minimallyProcessedPct: 36.8
+    minimallyProcessedPct: 36.7
     ultraProcessedPct: 28.9
     band: highly-processed
     containsUltraProcessed: true
@@ -205,21 +205,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.602
-    estimatedShare: 0.28
+    load: 1.596
+    estimatedShare: 0.281
     ratios:
-      oligos: 1.602
+      oligos: 1.596
       fructose: 0.075
       polyols: 0.005
       lactose: 0.088
     perServing:
-      fructan_g: 0.251
-      gos_g: 0.229
+      fructan_g: 0.248
+      gos_g: 0.23
       excessFructose_g: 0.011
       lactose_g: 0.088
       sorbitol_g: 0.001
       mannitol_g: 0
-      total_g: 0.58
+      total_g: 0.579
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

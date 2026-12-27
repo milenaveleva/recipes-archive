@@ -145,15 +145,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 222
-    energyKj: 929
+    energyKj: 930
     protein_g: 6.2
     fat_g: 7.5
     satFat_g: 1.5
-    carbs_g: 34.9
+    carbs_g: 34.7
     fiber_g: 4.8
     sugar_g: 4.9
     sodium_mg: 1126
-    availableCarb_g: 29.9
+    availableCarb_g: 29.7
   glycemic:
     gi: 61
     gl: 17
@@ -175,13 +175,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 37.1
-    nr: 63
+    nrf: 37
+    nr: 62.9
     lim: 25.9
     penalties:
       satFat: 3.4
       freeSugar: 0.5
-      sodium: 22.1
+      sodium: 22
     coverage: 0.96
     energySources:
       - name: "brown rice"
@@ -208,8 +208,8 @@ nutrition:
     potassium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 88.5
-    ultraProcessedPct: 7.1
+    minimallyProcessedPct: 88.3
+    ultraProcessedPct: 7.3
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -115,8 +115,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 574
-    energyKj: 2404
+    energyKcal: 575
+    energyKj: 2405
     protein_g: 39.7
     fat_g: 25.7
     satFat_g: 4
@@ -152,7 +152,7 @@ nutrition:
     penalties:
       satFat: 3.5
       freeSugar: 1.7
-      sodium: 17.8
+      sodium: 17.7
     coverage: 1
     energySources:
       - name: "whole-wheat focaccia"

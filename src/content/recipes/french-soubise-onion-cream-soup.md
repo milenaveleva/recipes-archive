@@ -62,7 +62,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based cooking cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: high
@@ -103,16 +103,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 283
-    energyKj: 1185
+    energyKcal: 284
+    energyKj: 1186
     protein_g: 5.1
-    fat_g: 16
+    fat_g: 16.1
     satFat_g: 2.6
-    carbs_g: 32
+    carbs_g: 31.5
     fiber_g: 4.5
     sugar_g: 9.7
-    sodium_mg: 1094
-    availableCarb_g: 27.5
+    sodium_mg: 1095
+    availableCarb_g: 27.1
   glycemic:
     gi: 53
     gl: 11
@@ -133,7 +133,7 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 11.2
+    nrf: 11.3
     nr: 33
     lim: 21.7
     penalties:
@@ -147,7 +147,7 @@ nutrition:
       - name: "onions"
         pct: 28
       - name: "plant-based cooking cream"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -162,8 +162,8 @@ nutrition:
     folate: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 76.2
-    ultraProcessedPct: 20.3
+    minimallyProcessedPct: 75.9
+    ultraProcessedPct: 20.6
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -173,21 +173,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 35.882
+    load: 35.892
     estimatedShare: 0.035
     ratios:
-      oligos: 35.882
+      oligos: 35.892
       fructose: 0.007
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 6.64
-      gos_g: 0.61
+      gos_g: 0.613
       excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 7.251
+      total_g: 7.255
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

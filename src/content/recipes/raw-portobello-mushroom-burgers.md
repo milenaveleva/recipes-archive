@@ -174,23 +174,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 382
-    energyKj: 1600
+    energyKcal: 381
+    energyKj: 1594
     protein_g: 17.8
     fat_g: 3.5
     satFat_g: 0.4
-    carbs_g: 77.4
+    carbs_g: 73.1
     fiber_g: 15
     sugar_g: 52.9
     sodium_mg: 128
-    availableCarb_g: 62.4
+    availableCarb_g: 58.1
   glycemic:
     gi: 42
-    gl: 24
+    gl: 23
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: -4
@@ -205,17 +205,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.2
-    nr: 96.9
-    lim: 11.7
+    nrf: 85.5
+    nr: 97.3
+    lim: 11.8
     penalties:
       satFat: 0.5
-      freeSugar: 9.7
+      freeSugar: 9.8
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "sun-dried tomatoes"
-        pct: 40
+        pct: 39
       - name: "portobello mushrooms"
         pct: 22
       - name: "raw honey"

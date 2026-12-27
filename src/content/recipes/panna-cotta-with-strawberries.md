@@ -30,7 +30,7 @@ ingredients:
     quantity: 400
     unit: ml
     item: plant-based cooking cream
-    grams: 400
+    grams: 405.8
     milliliters: 400
     fdcId: 82011214
     matchConfidence: high
@@ -89,16 +89,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 326
-    energyKj: 1363
+    energyKcal: 330
+    energyKj: 1380
     protein_g: 3.9
-    fat_g: 14.8
+    fat_g: 15.1
     satFat_g: 1.7
-    carbs_g: 44.9
+    carbs_g: 45
     fiber_g: 1.6
-    sugar_g: 40.2
+    sugar_g: 40.3
     sodium_mg: 28
-    availableCarb_g: 43.3
+    availableCarb_g: 43.4
   glycemic:
     gi: 57
     gl: 25
@@ -120,11 +120,11 @@ nutrition:
     score: 5
     band: moderate
     nrf: 17.6
-    nr: 41.9
-    lim: 24.3
+    nr: 41.7
+    lim: 24.1
     penalties:
       satFat: 2.5
-      freeSugar: 21.4
+      freeSugar: 21.2
       sodium: 0.4
     coverage: 1
     energySources:
@@ -133,17 +133,17 @@ nutrition:
       - name: "honey"
         pct: 43
       - name: "strawberries"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 57
-    vitE: 36
+    vitE: 37
     manganese: 22
-    copper: 18
+    copper: 19
   processing:
-    minimallyProcessedPct: 52.9
-    ultraProcessedPct: 47.1
+    minimallyProcessedPct: 52.7
+    ultraProcessedPct: 47.3
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -156,18 +156,18 @@ nutrition:
     load: 15.155
     estimatedShare: 0
     ratios:
-      oligos: 1.886
+      oligos: 1.914
       fructose: 15.155
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.031
-      gos_g: 0.535
+      fructan_g: 0.032
+      gos_g: 0.543
       excessFructose_g: 2.273
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.839
+      total_g: 2.847
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

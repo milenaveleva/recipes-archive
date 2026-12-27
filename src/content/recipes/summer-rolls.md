@@ -52,7 +52,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: rice vinegar
-    grams: 15
+    grams: 14.9
     milliliters: 14.7868
     fdcId: 81017016
     matchConfidence: high
@@ -72,7 +72,7 @@ ingredients:
     quantity: 5
     unit: tbsp
     item: rice vinegar
-    grams: 75
+    grams: 74.4
     milliliters: 73.934
     fdcId: 81017016
     matchConfidence: high
@@ -261,7 +261,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 201
-    energyKj: 841
+    energyKj: 843
     protein_g: 5.7
     fat_g: 1.3
     satFat_g: 0.3
@@ -269,9 +269,9 @@ nutrition:
     fiber_g: 1
     sugar_g: 21.5
     sodium_mg: 490
-    availableCarb_g: 41
+    availableCarb_g: 40.9
   glycemic:
-    gi: 62
+    gi: 61
     gl: 25
     giBand: medium
     glBand: high
@@ -304,7 +304,7 @@ nutrition:
       - name: "brown rice vermicelli"
         pct: 24
       - name: "rice paper wrappers"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

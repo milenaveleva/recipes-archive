@@ -180,16 +180,16 @@ ingredients:
     liquid: drained
 nutrition:
   perServing:
-    energyKcal: 579
-    energyKj: 2422
+    energyKcal: 580
+    energyKj: 2428
     protein_g: 25.6
     fat_g: 3.6
     satFat_g: 0.7
-    carbs_g: 121.3
+    carbs_g: 121.2
     fiber_g: 20.6
     sugar_g: 13.2
     sodium_mg: 436
-    availableCarb_g: 100.7
+    availableCarb_g: 100.6
   glycemic:
     gi: 47
     gl: 45
@@ -211,8 +211,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 86.9
-    nr: 90.9
+    nrf: 86.7
+    nr: 90.7
     lim: 3.9
     penalties:
       satFat: 0.6
@@ -221,7 +221,7 @@ nutrition:
     coverage: 0.99
     energySources:
       - name: "whole-wheat pasta"
-        pct: 48
+        pct: 47
       - name: "butternut squash"
         pct: 21
       - name: "cannellini beans"

@@ -139,12 +139,12 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 464
-    energyKj: 1943
+    energyKcal: 466
+    energyKj: 1948
     protein_g: 23.2
     fat_g: 22.4
     satFat_g: 8.1
-    carbs_g: 46.8
+    carbs_g: 46.7
     fiber_g: 8.3
     sugar_g: 7
     sodium_mg: 435
@@ -170,8 +170,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
-    nr: 57.3
+    nrf: 44.4
+    nr: 57.2
     lim: 12.8
     penalties:
       satFat: 8.7
@@ -210,8 +210,8 @@ nutrition:
     choline: 15
     iron: 15
   processing:
-    minimallyProcessedPct: 63.9
-    ultraProcessedPct: 36.1
+    minimallyProcessedPct: 63.8
+    ultraProcessedPct: 36.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

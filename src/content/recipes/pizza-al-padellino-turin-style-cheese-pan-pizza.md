@@ -137,8 +137,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1258
-    energyKj: 5263
+    energyKcal: 1260
+    energyKj: 5272
     protein_g: 60.6
     fat_g: 63.7
     satFat_g: 30.8
@@ -170,7 +170,7 @@ nutrition:
     band: moderate
     nrf: 23.4
     nr: 40.1
-    lim: 16.8
+    lim: 16.7
     penalties:
       satFat: 12.2
       freeSugar: 0.6
@@ -178,7 +178,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 42
+        pct: 41
       - name: "mozzarella"
         pct: 20
       - name: "gouda"
@@ -207,8 +207,8 @@ nutrition:
     potassium: 28
     choline: 12
   processing:
-    minimallyProcessedPct: 55.8
-    ultraProcessedPct: 15.5
+    minimallyProcessedPct: 55.7
+    ultraProcessedPct: 15.4
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -19,7 +19,7 @@ ingredients:
     quantity: 1
     unit: cup
     item: oat flour
-    grams: 92
+    grams: 104
     milliliters: 236.588
     fdcId: 89030190
     matchConfidence: high
@@ -105,16 +105,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 212
-    energyKj: 886
-    protein_g: 2.2
-    fat_g: 7.8
+    energyKcal: 216
+    energyKj: 902
+    protein_g: 2.3
+    fat_g: 7.9
     satFat_g: 1.1
-    carbs_g: 34.7
+    carbs_g: 35.4
     fiber_g: 3
     sugar_g: 14.8
     sodium_mg: 73
-    availableCarb_g: 31.8
+    availableCarb_g: 32.4
   glycemic:
     gi: 62
     gl: 20
@@ -135,28 +135,28 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.9
-    nr: 24.6
-    lim: 15.7
+    nrf: 9.4
+    nr: 24.8
+    lim: 15.4
     penalties:
       satFat: 2.7
-      freeSugar: 11.5
+      freeSugar: 11.3
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 28
       - name: "brown rice flour"
-        pct: 23
+        pct: 22
       - name: "raw honey"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 40
+    manganese: 41
     vitE: 14
     phosphorus: 13
-    copper: 11
+    copper: 12
   processing:
     minimallyProcessedPct: 99
     ultraProcessedPct: 0
@@ -170,18 +170,18 @@ nutrition:
     load: 6.643
     estimatedShare: 0
     ratios:
-      oligos: 0.235
+      oligos: 0.257
       fructose: 6.643
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.034
-      gos_g: 0.034
+      fructan_g: 0.038
+      gos_g: 0.037
       excessFructose_g: 0.996
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.065
+      total_g: 1.071
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

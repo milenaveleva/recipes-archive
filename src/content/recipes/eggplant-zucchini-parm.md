@@ -173,23 +173,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1059
+    energyKcal: 257
+    energyKj: 1073
     protein_g: 10
     fat_g: 1.3
     satFat_g: 0.3
-    carbs_g: 57.8
+    carbs_g: 57.1
     fiber_g: 13.6
     sugar_g: 24.2
     sodium_mg: 50
-    availableCarb_g: 42.9
+    availableCarb_g: 42.3
   glycemic:
     gi: 44
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: A
     points: -4
@@ -204,9 +204,9 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 127.1
-    nr: 132.6
-    lim: 5.5
+    nrf: 125.4
+    nr: 130.8
+    lim: 5.4
     penalties:
       satFat: 0.6
       freeSugar: 4
@@ -214,7 +214,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 32
+        pct: 31
       - name: "eggplant"
         pct: 14
       - name: "cherry tomatoes"

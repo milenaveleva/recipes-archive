@@ -77,7 +77,7 @@ ingredients:
     quantity: 100
     unit: ml
     item: plant-based cooking cream
-    grams: 100
+    grams: 101.4
     milliliters: 100
     fdcId: 82011214
     matchConfidence: high
@@ -105,15 +105,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 140
-    energyKj: 587
+    energyKj: 586
     protein_g: 5
     fat_g: 5.4
     satFat_g: 1.1
-    carbs_g: 19.9
+    carbs_g: 19.3
     fiber_g: 4
     sugar_g: 3
     sodium_mg: 1138
-    availableCarb_g: 15.9
+    availableCarb_g: 15.3
   glycemic:
     gi: 61
     gl: 9
@@ -135,9 +135,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 77.9
-    nr: 117.8
-    lim: 39.9
+    nrf: 78
+    nr: 118
+    lim: 40
     penalties:
       satFat: 3.9
       freeSugar: 0.7
@@ -147,7 +147,7 @@ nutrition:
       - name: "potatoes"
         pct: 40
       - name: "plant-based cooking cream"
-        pct: 27
+        pct: 28
       - name: "baby spinach"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -168,8 +168,8 @@ nutrition:
     riboflavin: 12
     thiamin: 10
   processing:
-    minimallyProcessedPct: 65.7
-    ultraProcessedPct: 27.3
+    minimallyProcessedPct: 65.2
+    ultraProcessedPct: 27.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -179,21 +179,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.755
+    load: 7.762
     estimatedShare: 0.16
     ratios:
-      oligos: 7.755
+      oligos: 7.762
       fructose: 0.187
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 1.394
-      gos_g: 0.204
+      gos_g: 0.206
       excessFructose_g: 0.028
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.626
+      total_g: 1.628
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

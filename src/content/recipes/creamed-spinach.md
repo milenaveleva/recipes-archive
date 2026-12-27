@@ -38,7 +38,7 @@ ingredients:
     quantity: 180
     unit: ml
     item: plant-based cooking cream
-    grams: 180
+    grams: 182.6
     milliliters: 180
     fdcId: 82011214
     matchConfidence: high
@@ -83,13 +83,13 @@ nutrition:
     protein_g: 2.9
     fat_g: 4.6
     satFat_g: 0.8
-    carbs_g: 3
+    carbs_g: 2.8
     fiber_g: 1.6
     sugar_g: 0.5
     sodium_mg: 83
-    availableCarb_g: 1.3
+    availableCarb_g: 1.1
   glycemic:
-    gi: 1
+    gi: 2
     gl: 0
     giBand: low
     glBand: low
@@ -108,8 +108,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 190.1
-    nr: 202.8
+    nrf: 190.2
+    nr: 202.9
     lim: 12.7
     penalties:
       satFat: 6.8
@@ -137,8 +137,8 @@ nutrition:
     riboflavin: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 67.4
-    ultraProcessedPct: 23.7
+    minimallyProcessedPct: 67
+    ultraProcessedPct: 24.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -148,10 +148,10 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.463
-    estimatedShare: 0.515
+    load: 0.466
+    estimatedShare: 0.511
     ratios:
-      oligos: 0.463
+      oligos: 0.466
       fructose: 0.196
       polyols: 0
       lactose: 0.012
@@ -162,7 +162,7 @@ nutrition:
       lactose_g: 0.012
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.152
+      total_g: 0.153
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -39,7 +39,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: Dijon mustard
-    grams: 30
+    grams: 31.1
     milliliters: 29.5736
     fdcId: 82011013
     matchConfidence: high
@@ -122,23 +122,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 192
-    energyKj: 802
+    energyKcal: 193
+    energyKj: 805
     protein_g: 2.7
     fat_g: 16.5
     satFat_g: 2.2
-    carbs_g: 9.5
+    carbs_g: 8.8
     fiber_g: 2.7
     sugar_g: 4.4
-    sodium_mg: 200
-    availableCarb_g: 6.8
+    sodium_mg: 207
+    availableCarb_g: 6
   glycemic:
     gi: 38
     gl: 2
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 35
   nutriScore:
     grade: A
     points: -2
@@ -153,19 +153,19 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 54.7
-    nr: 67.6
-    lim: 12.9
+    nrf: 54.5
+    nr: 67.5
+    lim: 13
     penalties:
       satFat: 5.8
       freeSugar: 2.5
-      sodium: 4.5
+      sodium: 4.7
     coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
-        pct: 63
+        pct: 62
       - name: "salted sunflower seeds"
-        pct: 13
+        pct: 12
       - name: "Dijon mustard"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
@@ -181,7 +181,7 @@ nutrition:
     pantothenicAcid: 12
     vitA: 10
   processing:
-    minimallyProcessedPct: 81.4
+    minimallyProcessedPct: 81.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

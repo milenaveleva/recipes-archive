@@ -103,15 +103,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 251
-    energyKj: 1049
+    energyKj: 1048
     protein_g: 5
     fat_g: 13.4
     satFat_g: 2.5
-    carbs_g: 29.6
+    carbs_g: 29.4
     fiber_g: 4.1
     sugar_g: 10.2
     sodium_mg: 54
-    availableCarb_g: 25.5
+    availableCarb_g: 25.3
   glycemic:
     gi: 61
     gl: 15
@@ -144,7 +144,7 @@ nutrition:
       - name: "rapeseed oil"
         pct: 34
       - name: "whole-wheat flour"
-        pct: 25
+        pct: 26
       - name: "bananas"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)

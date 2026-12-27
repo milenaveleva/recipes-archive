@@ -82,7 +82,7 @@ ingredients:
     quantity: 0.75
     unit: tsp
     item: mustard powder
-    grams: 2
+    grams: 1.6
     milliliters: 3.69669
     fdcId: 84005972
     matchConfidence: medium
@@ -109,16 +109,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 565
-    energyKj: 2364
-    protein_g: 10.6
-    fat_g: 1.8
+    energyKcal: 563
+    energyKj: 2355
+    protein_g: 10.5
+    fat_g: 1.7
     satFat_g: 0.3
-    carbs_g: 130.3
+    carbs_g: 128.9
     fiber_g: 7.6
     sugar_g: 55.7
     sodium_mg: 30
-    availableCarb_g: 122.7
+    availableCarb_g: 121.3
   glycemic:
     gi: 71
     gl: 84
@@ -140,12 +140,12 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17
+    nrf: 16.9
     nr: 36
     lim: 19.1
     penalties:
       satFat: 0.2
-      freeSugar: 18.6
+      freeSugar: 18.7
       sodium: 0.2
     coverage: 1
     energySources:
@@ -166,11 +166,11 @@ nutrition:
     iron: 28
     magnesium: 26
     pantothenicAcid: 25
-    phosphorus: 22
+    phosphorus: 21
     zinc: 16
     riboflavin: 15
     folate: 15
-    selenium: 13
+    selenium: 12
     vitA: 11
     vitE: 10
     choline: 10

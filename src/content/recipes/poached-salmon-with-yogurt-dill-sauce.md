@@ -127,7 +127,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: Dijon mustard
-    grams: 10
+    grams: 10.4
     milliliters: 9.85784
     fdcId: 82011013
     matchConfidence: high
@@ -142,23 +142,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 190
-    energyKj: 794
+    energyKcal: 191
+    energyKj: 797
     protein_g: 18.6
     fat_g: 11.7
     satFat_g: 2.9
-    carbs_g: 2.8
+    carbs_g: 2.7
     fiber_g: 0.3
     sugar_g: 1.6
-    sodium_mg: 110
-    availableCarb_g: 2.5
+    sodium_mg: 112
+    availableCarb_g: 2.4
   glycemic:
     gi: 33
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 49
   nutriScore:
     grade: A
     points: -3
@@ -173,11 +173,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
-    nr: 51.5
+    nrf: 41.2
+    nr: 51.4
     lim: 10.2
     penalties:
-      satFat: 7.7
+      satFat: 7.6
       freeSugar: 0
       sodium: 2.5
     coverage: 1
@@ -202,7 +202,7 @@ nutrition:
     riboflavin: 16
     potassium: 10
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

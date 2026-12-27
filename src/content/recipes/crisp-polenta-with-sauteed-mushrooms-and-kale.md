@@ -127,7 +127,7 @@ nutrition:
     sodium_mg: 590
     availableCarb_g: 13.9
   glycemic:
-    gi: 63
+    gi: 62
     gl: 9
     giBand: medium
     glBand: low

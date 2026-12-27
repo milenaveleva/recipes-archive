@@ -98,16 +98,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 528
-    energyKj: 2209
+    energyKcal: 529
+    energyKj: 2212
     protein_g: 5.4
     fat_g: 17.2
     satFat_g: 6.8
-    carbs_g: 95.1
+    carbs_g: 94.1
     fiber_g: 12.7
     sugar_g: 74.3
     sodium_mg: 18
-    availableCarb_g: 80.3
+    availableCarb_g: 79.3
   glycemic:
     gi: 51
     gl: 40
@@ -138,9 +138,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "apples"
-        pct: 26
+        pct: 27
       - name: "raisins"
-        pct: 25
+        pct: 24
       - name: "walnuts"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)

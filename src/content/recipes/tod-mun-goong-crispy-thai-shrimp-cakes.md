@@ -144,13 +144,13 @@ nutrition:
     protein_g: 58.8
     fat_g: 26.1
     satFat_g: 3.9
-    carbs_g: 120.8
+    carbs_g: 120.6
     fiber_g: 8.6
     sugar_g: 20.4
     sodium_mg: 1235
-    availableCarb_g: 112.3
+    availableCarb_g: 112
   glycemic:
-    gi: 71
+    gi: 70
     gl: 77
     giBand: high
     glBand: high
@@ -180,7 +180,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 30
+        pct: 31
       - name: "whole-wheat panko breadcrumbs"
         pct: 20
       - name: "shrimp"

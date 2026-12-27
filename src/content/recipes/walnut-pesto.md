@@ -99,8 +99,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 608
-    energyKj: 2544
+    energyKcal: 609
+    energyKj: 2549
     protein_g: 8.2
     fat_g: 61.8
     satFat_g: 9.5
@@ -157,7 +157,7 @@ nutrition:
     niacin: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 93.5
+    minimallyProcessedPct: 93.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

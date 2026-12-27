@@ -190,23 +190,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 319
-    energyKj: 1333
+    energyKcal: 321
+    energyKj: 1341
     protein_g: 12.8
     fat_g: 11.9
     satFat_g: 1.8
-    carbs_g: 45.8
+    carbs_g: 45.7
     fiber_g: 11.7
     sugar_g: 11
     sodium_mg: 427
-    availableCarb_g: 34.2
+    availableCarb_g: 34
   glycemic:
     gi: 39
     gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -2
@@ -221,9 +221,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 58.5
-    nr: 68.6
-    lim: 10.1
+    nrf: 58.1
+    nr: 68.2
+    lim: 10
     penalties:
       satFat: 2.8
       freeSugar: 1.4
@@ -235,7 +235,7 @@ nutrition:
       - name: "red kidney beans"
         pct: 21
       - name: "white beans"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -255,7 +255,7 @@ nutrition:
     vitK: 15
     riboflavin: 11
   processing:
-    minimallyProcessedPct: 84.3
+    minimallyProcessedPct: 84.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

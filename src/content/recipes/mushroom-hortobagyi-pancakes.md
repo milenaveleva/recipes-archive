@@ -148,16 +148,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 442
-    energyKj: 1850
+    energyKcal: 444
+    energyKj: 1857
     protein_g: 19
     fat_g: 17.1
     satFat_g: 2.5
-    carbs_g: 58.8
+    carbs_g: 58.6
     fiber_g: 10
     sugar_g: 10.6
     sodium_mg: 107
-    availableCarb_g: 47.2
+    availableCarb_g: 47
   glycemic:
     gi: 62
     gl: 28
@@ -179,21 +179,21 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 52.5
-    nr: 56.4
+    nrf: 52.3
+    nr: 56.1
     lim: 3.8
     penalties:
       satFat: 2.8
       freeSugar: 0
-      sodium: 1.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 39
       - name: "sunflower oil"
         pct: 21
-      - name: "oat milk"
-        pct: 8
+      - name: "plant-based sour cream"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -218,8 +218,8 @@ nutrition:
     vitA: 12
     vitB12: 10
   processing:
-    minimallyProcessedPct: 84
-    ultraProcessedPct: 8.3
+    minimallyProcessedPct: 83.8
+    ultraProcessedPct: 8.5
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -98,7 +98,7 @@ ingredients:
     unit: tbsp
     item: whole-wheat flour
     note: for dusting the tin
-    grams: 8
+    grams: 7.5
     milliliters: 14.7868
     fdcId: 790085
     matchConfidence: medium
@@ -142,7 +142,7 @@ ingredients:
     quantity: 650
     unit: ml
     item: plant-based whipping cream
-    grams: 650
+    grams: 659.4
     milliliters: 650
     fdcId: 82011214
     matchConfidence: medium
@@ -194,10 +194,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 546
-    energyKj: 2286
+    energyKcal: 548
+    energyKj: 2291
     protein_g: 9.6
-    fat_g: 29.4
+    fat_g: 29.5
     satFat_g: 10.8
     carbs_g: 63.8
     fiber_g: 6.3
@@ -224,12 +224,12 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 6.4
+    nrf: 6.5
     nr: 30.1
-    lim: 23.7
+    lim: 23.6
     penalties:
       satFat: 9.9
-      freeSugar: 13.2
+      freeSugar: 13.1
       sodium: 0.6
     coverage: 1
     energySources:
@@ -258,8 +258,8 @@ nutrition:
     vitB12: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 45.4
-    ultraProcessedPct: 54.6
+    minimallyProcessedPct: 45.3
+    ultraProcessedPct: 54.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -274,18 +274,18 @@ nutrition:
     load: 13.377
     estimatedShare: 0.303
     ratios:
-      oligos: 2.037
+      oligos: 2.051
       fructose: 10.092
       polyols: 3.286
       lactose: 0
     perServing:
       fructan_g: 0.23
-      gos_g: 0.32
+      gos_g: 0.324
       excessFructose_g: 1.514
       lactose_g: 0
       sorbitol_g: 0.657
       mannitol_g: 0
-      total_g: 2.721
+      total_g: 2.726
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

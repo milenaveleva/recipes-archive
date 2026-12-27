@@ -194,11 +194,11 @@ nutrition:
     protein_g: 23.5
     fat_g: 9.4
     satFat_g: 1.3
-    carbs_g: 70
+    carbs_g: 69.9
     fiber_g: 15
     sugar_g: 10.9
     sodium_mg: 896
-    availableCarb_g: 55
+    availableCarb_g: 54.9
   glycemic:
     gi: 28
     gl: 15
@@ -227,7 +227,7 @@ nutrition:
       satFat: 1.5
       freeSugar: 0.2
       sodium: 9.1
-    coverage: 0.98
+    coverage: 0.99
     energySources:
       - name: "red lentils"
         pct: 52

@@ -56,8 +56,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 139
-    energyKj: 583
+    energyKcal: 140
+    energyKj: 584
     protein_g: 2.3
     fat_g: 8.7
     satFat_g: 1.4
@@ -98,7 +98,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 45
       - name: "fine rolled oats"
-        pct: 43
+        pct: 42
       - name: "dates"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)

@@ -42,11 +42,11 @@ nutrition:
     protein_g: 1.6
     fat_g: 7.6
     satFat_g: 1.1
-    carbs_g: 6.6
+    carbs_g: 6.5
     fiber_g: 1.2
     sugar_g: 0.3
     sodium_mg: 2
-    availableCarb_g: 5.4
+    availableCarb_g: 5.3
   glycemic:
     gi: 39
     gl: 0
@@ -78,9 +78,9 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 68
+        pct: 69
       - name: "garlic"
-        pct: 32
+        pct: 31
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

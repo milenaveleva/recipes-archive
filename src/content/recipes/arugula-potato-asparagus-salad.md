@@ -114,19 +114,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 264
-    energyKj: 1104
+    energyKcal: 263
+    energyKj: 1099
     protein_g: 9.8
     fat_g: 1
     satFat_g: 0.2
-    carbs_g: 58.8
+    carbs_g: 56.7
     fiber_g: 9.6
     sugar_g: 16.2
     sodium_mg: 36
-    availableCarb_g: 49.1
+    availableCarb_g: 47
   glycemic:
     gi: 57
-    gl: 27
+    gl: 26
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -145,17 +145,17 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 107.3
-    nr: 115
+    nrf: 107.8
+    nr: 115.6
     lim: 7.8
     penalties:
       satFat: 0.4
-      freeSugar: 6.8
+      freeSugar: 6.9
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 61
+        pct: 60
       - name: "raw honey"
         pct: 13
       - name: "Brussels sprouts"

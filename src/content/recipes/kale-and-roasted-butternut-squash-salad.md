@@ -112,7 +112,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: Dijon mustard
-    grams: 15
+    grams: 15.6
     milliliters: 14.7868
     fdcId: 82011013
     matchConfidence: high
@@ -210,18 +210,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 628
-    energyKj: 2629
+    energyKcal: 629
+    energyKj: 2633
     protein_g: 34
     fat_g: 29.4
     satFat_g: 4.5
-    carbs_g: 65.6
+    carbs_g: 64.5
     fiber_g: 17.3
     sugar_g: 19.8
-    sodium_mg: 348
-    availableCarb_g: 48.3
+    sodium_mg: 351
+    availableCarb_g: 47.2
   glycemic:
-    gi: 54
+    gi: 53
     gl: 23
     giBand: low
     glBand: high
@@ -241,8 +241,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 106.5
-    nr: 113.5
+    nrf: 106.3
+    nr: 113.3
     lim: 7
     penalties:
       satFat: 3.6
@@ -251,7 +251,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
-        pct: 25
+        pct: 24
       - name: "butternut squash"
         pct: 21
       - name: "tahini"
@@ -279,7 +279,7 @@ nutrition:
     pantothenicAcid: 41
     vitE: 38
   processing:
-    minimallyProcessedPct: 74.1
+    minimallyProcessedPct: 74
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

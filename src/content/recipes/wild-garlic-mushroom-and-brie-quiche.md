@@ -52,7 +52,7 @@ ingredients:
     quantity: 350
     unit: ml
     item: plant-based cooking cream
-    grams: 350
+    grams: 355
     milliliters: 350
     fdcId: 82011214
     matchConfidence: high
@@ -114,10 +114,10 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 389
-    energyKj: 1628
+    energyKcal: 390
+    energyKj: 1633
     protein_g: 13.1
-    fat_g: 28.3
+    fat_g: 28.4
     satFat_g: 6.3
     carbs_g: 22
     fiber_g: 3
@@ -182,8 +182,8 @@ nutrition:
     iron: 12
     folate: 11
   processing:
-    minimallyProcessedPct: 71.3
-    ultraProcessedPct: 17.2
+    minimallyProcessedPct: 71.1
+    ultraProcessedPct: 17.5
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -196,18 +196,18 @@ nutrition:
     load: 3.362
     estimatedShare: 0.049
     ratios:
-      oligos: 3.086
+      oligos: 3.098
       fructose: 0.166
       polyols: 3.362
       lactose: 0
     perServing:
       fructan_g: 0.496
-      gos_g: 0.322
+      gos_g: 0.325
       excessFructose_g: 0.025
       lactose_g: 0
       sorbitol_g: 0.034
       mannitol_g: 0.672
-      total_g: 1.55
+      total_g: 1.553
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

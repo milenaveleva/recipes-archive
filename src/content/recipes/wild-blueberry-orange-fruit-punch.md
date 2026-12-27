@@ -86,16 +86,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 943
+    energyKcal: 224
+    energyKj: 939
     protein_g: 2.1
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 54.4
+    carbs_g: 52.8
     fiber_g: 2.2
     sugar_g: 44.7
     sodium_mg: 11
-    availableCarb_g: 51.7
+    availableCarb_g: 50.1
   glycemic:
     gi: 53
     gl: 27
@@ -116,17 +116,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.7
-    nr: 68.1
-    lim: 32.5
+    nrf: 35.8
+    nr: 68.5
+    lim: 32.6
     penalties:
       satFat: 0.1
-      freeSugar: 32.1
+      freeSugar: 32.3
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "pure wild blueberry juice"
-        pct: 35
+        pct: 36
       - name: "freshly squeezed orange juice"
         pct: 30
       - name: "raw honey"

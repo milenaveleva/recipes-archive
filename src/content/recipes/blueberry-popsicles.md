@@ -71,18 +71,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 73
-    energyKj: 306
+    energyKcal: 74
+    energyKj: 310
     protein_g: 2.4
     fat_g: 2.4
     satFat_g: 1.2
-    carbs_g: 10.8
+    carbs_g: 10.4
     fiber_g: 0.9
     sugar_g: 7.5
     sodium_mg: 35
-    availableCarb_g: 9.9
+    availableCarb_g: 9.5
   glycemic:
-    gi: 49
+    gi: 48
     gl: 5
     giBand: low
     glBand: low
@@ -101,27 +101,27 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 23.9
-    nr: 37.6
-    lim: 13.8
+    nrf: 23.6
+    nr: 37.1
+    lim: 13.6
     penalties:
-      satFat: 8.4
+      satFat: 8.2
       freeSugar: 3.3
       sodium: 2.1
     coverage: 1
     energySources:
       - name: "lactose-free plain yoghurt"
-        pct: 50
+        pct: 51
       - name: "blueberries"
-        pct: 25
+        pct: 24
       - name: "oat milk"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 11
   processing:
-    minimallyProcessedPct: 84.5
+    minimallyProcessedPct: 84.7
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

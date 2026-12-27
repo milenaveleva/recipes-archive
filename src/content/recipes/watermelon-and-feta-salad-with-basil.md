@@ -99,11 +99,11 @@ nutrition:
     protein_g: 6.2
     fat_g: 13.2
     satFat_g: 5
-    carbs_g: 24.4
+    carbs_g: 23.8
     fiber_g: 1
     sugar_g: 20.8
     sodium_mg: 511
-    availableCarb_g: 22.8
+    availableCarb_g: 22.2
   glycemic:
     gi: 53
     gl: 11
@@ -125,7 +125,7 @@ nutrition:
     score: 4
     band: low
     nrf: 14
-    nr: 38.2
+    nr: 38.1
     lim: 24.1
     penalties:
       satFat: 10.5
@@ -134,7 +134,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "watermelon"
-        pct: 33
+        pct: 32
       - name: "feta"
         pct: 31
       - name: "extra virgin olive oil"

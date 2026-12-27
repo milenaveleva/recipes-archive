@@ -84,7 +84,7 @@ nutrition:
     fiber_g: 2.8
     sugar_g: 5.2
     sodium_mg: 76
-    availableCarb_g: 20.4
+    availableCarb_g: 20.3
   glycemic:
     gi: 66
     gl: 13
@@ -107,7 +107,7 @@ nutrition:
     band: moderate
     nrf: 26.1
     nr: 30.5
-    lim: 4.3
+    lim: 4.4
     penalties:
       satFat: 1.8
       freeSugar: 0.5

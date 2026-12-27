@@ -118,11 +118,11 @@ nutrition:
     protein_g: 3.7
     fat_g: 11
     satFat_g: 1.2
-    carbs_g: 35.6
+    carbs_g: 35.5
     fiber_g: 2.3
     sugar_g: 14
     sodium_mg: 162
-    availableCarb_g: 33.3
+    availableCarb_g: 33.2
   glycemic:
     gi: 69
     gl: 23
@@ -147,7 +147,7 @@ nutrition:
     nr: 21.8
     lim: 14.5
     penalties:
-      satFat: 2.3
+      satFat: 2.4
       freeSugar: 9.4
       sodium: 2.8
     coverage: 1

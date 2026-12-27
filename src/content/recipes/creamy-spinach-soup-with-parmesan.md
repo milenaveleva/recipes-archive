@@ -61,7 +61,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based cooking cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: high
@@ -88,17 +88,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 167
-    energyKj: 698
+    energyKj: 700
     protein_g: 9.1
-    fat_g: 11.1
+    fat_g: 11.2
     satFat_g: 2.2
-    carbs_g: 10
+    carbs_g: 9.5
     fiber_g: 4.8
     sugar_g: 2.2
     sodium_mg: 414
-    availableCarb_g: 5.2
+    availableCarb_g: 4.7
   glycemic:
-    gi: 7
+    gi: 8
     gl: 0
     giBand: low
     glBand: low
@@ -118,8 +118,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 189.4
-    nr: 206.8
+    nrf: 189.2
+    nr: 206.6
     lim: 17.4
     penalties:
       satFat: 6.5
@@ -128,7 +128,7 @@ nutrition:
     coverage: 0.99
     energySources:
       - name: "plant-based cooking cream"
-        pct: 34
+        pct: 35
       - name: "frozen leaf spinach"
         pct: 30
       - name: "extra virgin olive oil"
@@ -154,8 +154,8 @@ nutrition:
     phosphorus: 13
     zinc: 13
   processing:
-    minimallyProcessedPct: 52.3
-    ultraProcessedPct: 34.5
+    minimallyProcessedPct: 51.8
+    ultraProcessedPct: 35
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -165,21 +165,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.073
-    estimatedShare: 0.171
+    load: 5.083
+    estimatedShare: 0.17
     ratios:
-      oligos: 5.073
+      oligos: 5.083
       fructose: 0.547
       polyols: 0
       lactose: 0.045
     perServing:
-      fructan_g: 0.85
-      gos_g: 0.235
+      fructan_g: 0.851
+      gos_g: 0.238
       excessFructose_g: 0.082
       lactose_g: 0.045
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.212
+      total_g: 1.215
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

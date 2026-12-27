@@ -114,22 +114,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 274
-    energyKj: 1147
+    energyKj: 1146
     protein_g: 15.5
     fat_g: 16.2
     satFat_g: 8.4
-    carbs_g: 19.1
+    carbs_g: 18.8
     fiber_g: 5.1
     sugar_g: 10.3
     sodium_mg: 831
-    availableCarb_g: 13.9
+    availableCarb_g: 13.7
   glycemic:
     gi: 54
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 63
   nutriScore:
     grade: C
     points: 5
@@ -153,7 +153,7 @@ nutrition:
     coverage: 0.99
     energySources:
       - name: "roasted peanuts"
-        pct: 32
+        pct: 33
       - name: "shredded coconut"
         pct: 31
       - name: "peeled prawns"

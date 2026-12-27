@@ -95,8 +95,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 870
-    energyKj: 3638
+    energyKcal: 872
+    energyKj: 3647
     protein_g: 21.3
     fat_g: 58.1
     satFat_g: 11.5
@@ -161,7 +161,7 @@ nutrition:
     pantothenicAcid: 11
     selenium: 10
   processing:
-    minimallyProcessedPct: 86.8
+    minimallyProcessedPct: 86.9
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

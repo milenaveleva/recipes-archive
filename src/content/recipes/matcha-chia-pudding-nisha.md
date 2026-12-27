@@ -30,7 +30,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: matcha powder
-    grams: 4
+    grams: 4.2
     milliliters: 9.85784
     fdcId: 81016035
     matchConfidence: high
@@ -79,7 +79,7 @@ ingredients:
     quantity: 1
     unit: tsp
     item: matcha powder
-    grams: 2
+    grams: 2.1
     milliliters: 4.92892
     fdcId: 81016035
     matchConfidence: high
@@ -105,16 +105,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 471
-    energyKj: 1970
-    protein_g: 15.2
-    fat_g: 28.5
+    energyKcal: 472
+    energyKj: 1976
+    protein_g: 15.3
+    fat_g: 28.6
     satFat_g: 3.9
-    carbs_g: 45.9
-    fiber_g: 15.3
+    carbs_g: 45.6
+    fiber_g: 15.4
     sugar_g: 21.6
     sodium_mg: 173
-    availableCarb_g: 30.5
+    availableCarb_g: 30.2
   glycemic:
     gi: 41
     gl: 12
@@ -129,17 +129,17 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 6
     band: moderate
-    nrf: 45.6
-    nr: 53
-    lim: 7.5
+    nrf: 45.7
+    nr: 53.2
+    lim: 7.4
     penalties:
-      satFat: 4.2
+      satFat: 4.1
       freeSugar: 1.7
       sodium: 1.6
     coverage: 1
@@ -155,7 +155,7 @@ nutrition:
   micronutrients:
     copper: 160
     manganese: 103
-    vitK: 85
+    vitK: 89
     magnesium: 61
     phosphorus: 44
     zinc: 40
@@ -163,16 +163,16 @@ nutrition:
     iron: 34
     thiamin: 26
     folate: 20
+    vitB6: 19
     vitE: 18
-    vitB6: 18
     selenium: 18
+    pantothenicAcid: 17
     potassium: 17
-    pantothenicAcid: 16
     calcium: 16
     vitC: 11
-    riboflavin: 10
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 92.5
+    minimallyProcessedPct: 92.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -181,21 +181,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.146
+    load: 6.15
     estimatedShare: 0.821
     ratios:
-      oligos: 6.146
+      oligos: 6.15
       fructose: 1.049
       polyols: 0.451
       lactose: 0.004
     perServing:
-      fructan_g: 0.517
+      fructan_g: 0.518
       gos_g: 1.297
       excessFructose_g: 0.157
       lactose_g: 0.004
       sorbitol_g: 0.09
       mannitol_g: 0.031
-      total_g: 2.096
+      total_g: 2.097
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

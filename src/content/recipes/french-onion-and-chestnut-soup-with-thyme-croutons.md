@@ -111,8 +111,8 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 356
-    energyKj: 1489
+    energyKcal: 357
+    energyKj: 1493
     protein_g: 7.2
     fat_g: 17.3
     satFat_g: 2.7
@@ -143,8 +143,8 @@ nutrition:
     score: 5
     band: moderate
     nrf: 23.9
-    nr: 39.8
-    lim: 15.9
+    nr: 39.7
+    lim: 15.8
     penalties:
       satFat: 3.8
       freeSugar: 0.2
@@ -175,7 +175,7 @@ nutrition:
     pantothenicAcid: 10
     manganese: 10
   processing:
-    minimallyProcessedPct: 37.1
+    minimallyProcessedPct: 37.2
     ultraProcessedPct: 16.2
     band: moderately-processed
     containsUltraProcessed: true

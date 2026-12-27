@@ -71,7 +71,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 21
-    energyKj: 87
+    energyKj: 88
     protein_g: 0.5
     fat_g: 0.1
     satFat_g: 0
@@ -101,12 +101,12 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 134.1
-    nr: 154.4
-    lim: 20.3
+    nrf: 133.8
+    nr: 154
+    lim: 20.2
     penalties:
       satFat: 0.3
-      freeSugar: 19.7
+      freeSugar: 19.6
       sodium: 0.3
     coverage: 1
     energySources:
@@ -114,7 +114,7 @@ nutrition:
         pct: 37
       - name: "fresh red chilies"
         pct: 17
-      - name: "lime juice"
+      - name: "cherry tomatoes"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder

@@ -30,7 +30,7 @@ ingredients:
     quantity: 0.75
     unit: tsp
     item: matcha powder
-    grams: 1.5
+    grams: 1.6
     milliliters: 3.69669
     fdcId: 81016035
     matchConfidence: high
@@ -99,11 +99,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 428
-    energyKj: 1791
+    energyKj: 1792
     protein_g: 20.3
     fat_g: 20.1
     satFat_g: 4.3
-    carbs_g: 45.7
+    carbs_g: 45.8
     fiber_g: 10.3
     sugar_g: 29.7
     sodium_mg: 87
@@ -128,7 +128,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
+    nrf: 42
     nr: 51.9
     lim: 10
     penalties:
@@ -149,22 +149,22 @@ nutrition:
     manganese: 97
     copper: 78
     phosphorus: 45
-    niacin: 43
+    niacin: 44
     magnesium: 41
     vitB12: 38
     vitC: 34
     riboflavin: 33
-    zinc: 28
+    zinc: 29
     selenium: 27
     thiamin: 24
-    vitK: 21
+    vitK: 23
     calcium: 21
     folate: 19
     vitB6: 17
     iron: 17
     pantothenicAcid: 15
     potassium: 14
-    vitE: 10
+    vitE: 11
   processing:
     minimallyProcessedPct: 87.3
     ultraProcessedPct: 0
@@ -178,7 +178,7 @@ nutrition:
     load: 18.426
     estimatedShare: 0
     ratios:
-      oligos: 2.052
+      oligos: 2.053
       fructose: 18.426
       polyols: 0
       lactose: 4.807
@@ -189,7 +189,7 @@ nutrition:
       lactose_g: 4.807
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 8.184
+      total_g: 8.185
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -65,23 +65,23 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 379
-    energyKj: 1585
+    energyKcal: 376
+    energyKj: 1571
     protein_g: 8.2
     fat_g: 2.2
     satFat_g: 0.5
-    carbs_g: 85.3
+    carbs_g: 82
     fiber_g: 7.4
     sugar_g: 72.3
     sodium_mg: 79
-    availableCarb_g: 77.9
+    availableCarb_g: 74.7
   glycemic:
     gi: 48
-    gl: 37
+    gl: 35
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 99
   nutriScore:
     grade: D
     points: 7
@@ -95,17 +95,17 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 117.3
-    nr: 139.1
-    lim: 21.8
+    nrf: 118.3
+    nr: 140.3
+    lim: 21.9
     penalties:
       satFat: 0.6
-      freeSugar: 20.2
+      freeSugar: 20.4
       sodium: 0.9
     coverage: 0.98
     energySources:
       - name: "frozen mango"
-        pct: 55
+        pct: 56
       - name: "orange juice"
         pct: 38
     version: NRF9.3 (vitamin E, free sugars)

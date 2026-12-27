@@ -20,7 +20,7 @@ ingredients:
     quantity: 100
     unit: ml
     item: kefir
-    grams: 103
+    grams: 102.7
     milliliters: 100
     fdcId: 82019865
     matchConfidence: high
@@ -78,16 +78,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 102
-    energyKj: 425
+    energyKcal: 103
+    energyKj: 431
     protein_g: 2.7
     fat_g: 2.1
-    satFat_g: 1.3
-    carbs_g: 18.5
+    satFat_g: 1.2
+    carbs_g: 18.3
     fiber_g: 3.3
     sugar_g: 11.1
     sodium_mg: 27
-    availableCarb_g: 15.2
+    availableCarb_g: 15
   glycemic:
     gi: 44
     gl: 7
@@ -108,21 +108,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 101.7
-    nr: 113.5
-    lim: 11.8
+    nrf: 100.3
+    nr: 111.8
+    lim: 11.6
     penalties:
-      satFat: 6.2
+      satFat: 6.1
       freeSugar: 4.4
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "banana"
-        pct: 37
+        pct: 36
       - name: "kefir"
         pct: 31
       - name: "strawberries"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -141,21 +141,21 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.741
+    load: 1.736
     estimatedShare: 0
     ratios:
       oligos: 0.678
       fructose: 0.506
       polyols: 0.029
-      lactose: 1.741
+      lactose: 1.736
     perServing:
       fructan_g: 0.136
       gos_g: 0
       excessFructose_g: 0.076
-      lactose_g: 1.741
+      lactose_g: 1.736
       sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 1.958
+      total_g: 1.953
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

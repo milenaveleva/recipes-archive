@@ -91,18 +91,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 288
-    energyKj: 1205
+    energyKj: 1203
     protein_g: 9.2
     fat_g: 5.1
     satFat_g: 1.6
-    carbs_g: 53.1
+    carbs_g: 52.7
     fiber_g: 6.3
     sugar_g: 19.9
     sodium_mg: 102
-    availableCarb_g: 46.9
+    availableCarb_g: 46.4
   glycemic:
     gi: 51
-    gl: 24
+    gl: 23
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -121,7 +121,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 31.9
-    nr: 39.9
+    nr: 40
     lim: 8
     penalties:
       satFat: 2.7
@@ -130,7 +130,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 38
+        pct: 39
       - name: "firm banana"
         pct: 36
       - name: "plain low-fat Greek yoghurt"

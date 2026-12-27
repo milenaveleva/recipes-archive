@@ -216,18 +216,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 498
-    energyKj: 2085
+    energyKj: 2083
     protein_g: 26.3
     fat_g: 15.8
     satFat_g: 7.9
-    carbs_g: 70.6
+    carbs_g: 69.4
     fiber_g: 15.7
     sugar_g: 9.8
     sodium_mg: 1587
-    availableCarb_g: 54.9
+    availableCarb_g: 53.7
   glycemic:
     gi: 52
-    gl: 27
+    gl: 26
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -246,13 +246,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
+    nrf: 42.3
     nr: 64.4
-    lim: 22.1
+    lim: 22.2
     penalties:
       satFat: 8
       freeSugar: 0.3
-      sodium: 13.8
+      sodium: 13.9
     coverage: 0.98
     energySources:
       - name: "tempeh"
@@ -286,7 +286,7 @@ nutrition:
     vitE: 11
   processing:
     minimallyProcessedPct: 83.1
-    ultraProcessedPct: 13.7
+    ultraProcessedPct: 13.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

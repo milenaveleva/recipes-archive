@@ -48,7 +48,7 @@ ingredients:
     quantity: 5
     unit: tbsp
     item: whole-wheat flour
-    grams: 40
+    grams: 37.5
     milliliters: 73.934
     fdcId: 790085
     matchConfidence: medium
@@ -160,16 +160,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 740
-    energyKj: 3096
-    protein_g: 40.1
-    fat_g: 25
+    energyKcal: 738
+    energyKj: 3088
+    protein_g: 40
+    fat_g: 24.9
     satFat_g: 8.6
-    carbs_g: 98
-    fiber_g: 18.7
+    carbs_g: 97.2
+    fiber_g: 18.6
     sugar_g: 15.1
     sodium_mg: 790
-    availableCarb_g: 79.3
+    availableCarb_g: 78.5
   glycemic:
     gi: 52
     gl: 38
@@ -195,9 +195,9 @@ nutrition:
     nr: 50.7
     lim: 11.5
     penalties:
-      satFat: 5.8
+      satFat: 5.9
       freeSugar: 1
-      sodium: 4.6
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "white beans"
@@ -209,18 +209,18 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 87
+    manganese: 86
     copper: 73
-    selenium: 62
+    selenium: 61
     riboflavin: 59
     vitB12: 57
-    niacin: 55
+    niacin: 54
     folate: 44
     magnesium: 44
     phosphorus: 43
-    zinc: 42
-    iron: 40
+    zinc: 41
     vitE: 39
+    iron: 39
     vitB6: 38
     calcium: 36
     potassium: 32
@@ -231,8 +231,8 @@ nutrition:
     vitA: 20
     vitC: 18
   processing:
-    minimallyProcessedPct: 67.1
-    ultraProcessedPct: 23.7
+    minimallyProcessedPct: 67
+    ultraProcessedPct: 23.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -242,21 +242,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.885
+    load: 21.855
     estimatedShare: 0
     ratios:
-      oligos: 21.885
+      oligos: 21.855
       fructose: 1.414
       polyols: 0.059
       lactose: 4.008
     perServing:
-      fructan_g: 4.043
-      gos_g: 0.843
+      fructan_g: 4.036
+      gos_g: 0.841
       excessFructose_g: 0.212
       lactose_g: 4.008
       sorbitol_g: 0.012
       mannitol_g: 0
-      total_g: 9.118
+      total_g: 9.109
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

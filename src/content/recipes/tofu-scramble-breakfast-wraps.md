@@ -52,7 +52,7 @@ ingredients:
     quantity: 1.75
     unit: tsp
     item: Dijon mustard
-    grams: 9
+    grams: 9.1
     milliliters: 8.62561
     fdcId: 82011013
     matchConfidence: high
@@ -164,7 +164,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 549
-    energyKj: 2298
+    energyKj: 2299
     protein_g: 19
     fat_g: 37.2
     satFat_g: 14.2
@@ -232,7 +232,7 @@ nutrition:
     potassium: 19
   processing:
     minimallyProcessedPct: 36.2
-    ultraProcessedPct: 43.1
+    ultraProcessedPct: 43
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -64,20 +64,20 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1190
+    energyKcal: 285
+    energyKj: 1191
     protein_g: 10.8
     fat_g: 0.5
     satFat_g: 0.1
-    carbs_g: 60.8
+    carbs_g: 60.6
     fiber_g: 2.5
     sugar_g: 52.5
     sodium_mg: 4141
-    availableCarb_g: 57.8
+    availableCarb_g: 57.6
   glycemic:
-    gi: 62
-    gl: 35
-    giBand: medium
+    gi: 53
+    gl: 30
+    giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 91
@@ -94,13 +94,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -65.8
+    nrf: -65.7
     nr: 29.4
     lim: 95.1
     penalties:
       satFat: 0.1
-      freeSugar: 31.8
-      sodium: 63.3
+      freeSugar: 31.7
+      sodium: 63.2
     coverage: 1
     energySources:
       - name: "honey"

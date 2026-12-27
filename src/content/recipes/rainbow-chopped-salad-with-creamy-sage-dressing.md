@@ -132,22 +132,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 189
-    energyKj: 793
+    energyKj: 792
     protein_g: 9
     fat_g: 8.6
     satFat_g: 1.6
-    carbs_g: 22.3
+    carbs_g: 21.3
     fiber_g: 6.5
     sugar_g: 8.7
     sodium_mg: 131
-    availableCarb_g: 15.4
+    availableCarb_g: 14.5
   glycemic:
-    gi: 25
+    gi: 26
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 52
   nutriScore:
     grade: A
     points: -5
@@ -162,8 +162,8 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 210
-    nr: 217.5
+    nrf: 210.3
+    nr: 217.7
     lim: 7.4
     penalties:
       satFat: 4.1
@@ -176,7 +176,7 @@ nutrition:
       - name: "spinach"
         pct: 16
       - name: "carrot"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

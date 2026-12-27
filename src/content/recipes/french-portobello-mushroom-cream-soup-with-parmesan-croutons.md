@@ -79,7 +79,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based cooking cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: high
@@ -138,16 +138,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 384
-    energyKj: 1608
+    energyKcal: 385
+    energyKj: 1612
     protein_g: 13.4
-    fat_g: 19.8
+    fat_g: 19.9
     satFat_g: 4.2
-    carbs_g: 40.7
+    carbs_g: 40.5
     fiber_g: 5.3
-    sugar_g: 5.5
+    sugar_g: 5.6
     sodium_mg: 1341
-    availableCarb_g: 35.4
+    availableCarb_g: 35.3
   glycemic:
     gi: 67
     gl: 23
@@ -175,11 +175,11 @@ nutrition:
     penalties:
       satFat: 5.5
       freeSugar: 0.3
-      sodium: 15.2
+      sodium: 15.1
     coverage: 0.98
     energySources:
       - name: "whole-wheat baguette"
-        pct: 38
+        pct: 37
       - name: "extra virgin olive oil"
         pct: 23
       - name: "plant-based cooking cream"
@@ -197,14 +197,14 @@ nutrition:
     phosphorus: 27
     vitE: 26
     vitB6: 21
-    zinc: 17
+    zinc: 18
     magnesium: 14
     potassium: 14
     calcium: 13
     manganese: 10
   processing:
     minimallyProcessedPct: 34.8
-    ultraProcessedPct: 15
+    ultraProcessedPct: 15.2
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -214,21 +214,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.976
+    load: 10.987
     estimatedShare: 0.075
     ratios:
-      oligos: 10.976
+      oligos: 10.987
       fructose: 0.348
       polyols: 10.212
       lactose: 0.09
     perServing:
       fructan_g: 1.996
-      gos_g: 0.362
+      gos_g: 0.365
       excessFructose_g: 0.052
       lactose_g: 0.09
       sorbitol_g: 0.105
       mannitol_g: 2.042
-      total_g: 4.647
+      total_g: 4.65
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

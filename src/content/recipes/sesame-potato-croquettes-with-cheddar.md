@@ -79,18 +79,18 @@ nutrition:
     protein_g: 8
     fat_g: 7.7
     satFat_g: 2.8
-    carbs_g: 19.3
+    carbs_g: 18.9
     fiber_g: 3
     sugar_g: 1.6
     sodium_mg: 178
-    availableCarb_g: 16.3
+    availableCarb_g: 15.9
   glycemic:
     gi: 73
-    gl: 12
+    gl: 11
     giBand: high
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 94
   nutriScore:
     grade: B
     points: 2
@@ -118,7 +118,7 @@ nutrition:
       - name: "whole-wheat breadcrumbs"
         pct: 26
       - name: "floury potatoes"
-        pct: 24
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -134,8 +134,8 @@ nutrition:
     thiamin: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 39.4
-    ultraProcessedPct: 60.6
+    minimallyProcessedPct: 39.3
+    ultraProcessedPct: 60.7
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

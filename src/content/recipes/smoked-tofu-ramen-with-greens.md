@@ -111,7 +111,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 409
-    energyKj: 1710
+    energyKj: 1712
     protein_g: 16
     fat_g: 14.9
     satFat_g: 1.9
@@ -141,8 +141,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 33.5
-    nr: 47
+    nrf: 33.4
+    nr: 46.9
     lim: 13.5
     penalties:
       satFat: 2.3
@@ -153,7 +153,7 @@ nutrition:
       - name: "blocks brown rice ramen noodles"
         pct: 57
       - name: "smoked tofu"
-        pct: 20
+        pct: 21
       - name: "avocado oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -173,8 +173,8 @@ nutrition:
     calcium: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 76.8
-    ultraProcessedPct: 1.8
+    minimallyProcessedPct: 76.7
+    ultraProcessedPct: 1.7
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

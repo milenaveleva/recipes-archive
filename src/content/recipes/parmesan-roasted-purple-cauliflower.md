@@ -52,8 +52,8 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 129
-    energyKj: 541
+    energyKcal: 130
+    energyKj: 543
     protein_g: 4.9
     fat_g: 10.9
     satFat_g: 2.9
@@ -83,11 +83,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 48.2
-    nr: 64.9
-    lim: 16.7
+    nrf: 48
+    nr: 64.6
+    lim: 16.6
     penalties:
-      satFat: 11.3
+      satFat: 11.2
       freeSugar: 0
       sodium: 5.4
     coverage: 1
@@ -95,7 +95,7 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 57
       - name: "Parmesan"
-        pct: 29
+        pct: 28
       - name: "purple cauliflower florets"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -107,7 +107,7 @@ nutrition:
     pantothenicAcid: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 71.4
+    minimallyProcessedPct: 71.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

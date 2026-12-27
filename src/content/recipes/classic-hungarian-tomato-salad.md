@@ -91,16 +91,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 242
-    energyKj: 1011
+    energyKcal: 250
+    energyKj: 1044
     protein_g: 2.4
     fat_g: 14.1
     satFat_g: 1.4
-    carbs_g: 27.9
+    carbs_g: 27.7
     fiber_g: 3.2
     sugar_g: 24.2
     sodium_mg: 15
-    availableCarb_g: 24.7
+    availableCarb_g: 24.5
   glycemic:
     gi: 52
     gl: 12
@@ -122,21 +122,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 58.4
-    lim: 17.7
+    nrf: 39.4
+    nr: 56.5
+    lim: 17.1
     penalties:
-      satFat: 3
-      freeSugar: 14.4
+      satFat: 2.9
+      freeSugar: 13.9
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 51
+        pct: 49
       - name: "honey"
-        pct: 29
+        pct: 28
       - name: "tomatoes"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

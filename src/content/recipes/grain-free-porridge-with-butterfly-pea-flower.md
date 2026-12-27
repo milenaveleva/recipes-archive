@@ -97,7 +97,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 407
-    energyKj: 1702
+    energyKj: 1703
     protein_g: 14.9
     fat_g: 31.3
     satFat_g: 2.9

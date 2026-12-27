@@ -120,19 +120,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 297
-    energyKj: 1243
+    energyKcal: 298
+    energyKj: 1246
     protein_g: 11.6
     fat_g: 5.2
     satFat_g: 0.7
-    carbs_g: 56
+    carbs_g: 55.1
     fiber_g: 10.3
     sugar_g: 19.4
     sodium_mg: 502
-    availableCarb_g: 45.7
+    availableCarb_g: 44.7
   glycemic:
     gi: 53
-    gl: 24
+    gl: 23
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -151,13 +151,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 74.1
-    nr: 88.3
-    lim: 14.2
+    nrf: 73.9
+    nr: 88
+    lim: 14.1
     penalties:
       satFat: 1.2
       freeSugar: 5.6
-      sodium: 7.4
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "chickpeas"

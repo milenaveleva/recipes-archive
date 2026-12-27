@@ -63,7 +63,7 @@ ingredients:
     quantity: 200
     unit: ml
     item: plant-based cooking cream
-    grams: 200
+    grams: 202.9
     milliliters: 200
     fdcId: 82011214
     matchConfidence: high
@@ -138,23 +138,23 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 717
-    energyKj: 3000
+    energyKcal: 718
+    energyKj: 3004
     protein_g: 20.3
-    fat_g: 41.3
+    fat_g: 41.4
     satFat_g: 7.4
-    carbs_g: 71.3
+    carbs_g: 70.9
     fiber_g: 10.3
-    sugar_g: 6.7
+    sugar_g: 6.8
     sodium_mg: 476
-    availableCarb_g: 60.8
+    availableCarb_g: 60.4
   glycemic:
     gi: 48
     gl: 27
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 2
@@ -189,12 +189,12 @@ nutrition:
   micronutrients:
     manganese: 129
     selenium: 122
-    vitK: 100
-    vitE: 70
+    vitK: 101
+    vitE: 71
     copper: 60
     vitC: 59
     niacin: 54
-    phosphorus: 33
+    phosphorus: 34
     magnesium: 32
     zinc: 30
     vitB6: 29
@@ -207,8 +207,8 @@ nutrition:
     vitA: 16
     potassium: 10
   processing:
-    minimallyProcessedPct: 81.9
-    ultraProcessedPct: 10.7
+    minimallyProcessedPct: 81.7
+    ultraProcessedPct: 10.9
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -218,21 +218,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.647
+    load: 23.66
     estimatedShare: 0.057
     ratios:
-      oligos: 23.647
+      oligos: 23.66
       fructose: 3.112
       polyols: 1.153
       lactose: 0.244
     perServing:
-      fructan_g: 4.361
-      gos_g: 0.518
+      fructan_g: 4.362
+      gos_g: 0.522
       excessFructose_g: 0.467
       lactose_g: 0.244
       sorbitol_g: 0.231
       mannitol_g: 0
-      total_g: 5.82
+      total_g: 5.825
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

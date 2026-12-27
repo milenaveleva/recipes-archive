@@ -29,7 +29,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: whole-wheat flour
-    grams: 16
+    grams: 15
     milliliters: 29.5736
     fdcId: 790085
     matchConfidence: medium
@@ -83,23 +83,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 151
-    energyKj: 631
+    energyKcal: 150
+    energyKj: 627
     protein_g: 22
     fat_g: 5.6
     satFat_g: 1.7
-    carbs_g: 3.4
+    carbs_g: 3.2
     fiber_g: 0.5
     sugar_g: 0.1
     sodium_mg: 146
-    availableCarb_g: 2.8
+    availableCarb_g: 2.7
   glycemic:
-    gi: 70
+    gi: 69
     gl: 2
-    giBand: high
+    giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: -4
@@ -113,9 +113,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.6
-    nr: 61.5
-    lim: 9.8
+    nrf: 51.7
+    nr: 61.6
+    lim: 9.9
     penalties:
       satFat: 5.6
       freeSugar: 0
@@ -146,21 +146,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.19
+    load: 0.178
     estimatedShare: 0.002
     ratios:
-      oligos: 0.19
+      oligos: 0.178
       fructose: 0
       polyols: 0
       lactose: 0.004
     perServing:
-      fructan_g: 0.043
-      gos_g: 0.014
+      fructan_g: 0.04
+      gos_g: 0.013
       excessFructose_g: 0
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.061
+      total_g: 0.058
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

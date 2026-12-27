@@ -49,7 +49,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based cooking cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: high
@@ -123,16 +123,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 993
-    energyKj: 4155
+    energyKcal: 995
+    energyKj: 4163
     protein_g: 52.5
-    fat_g: 59.7
+    fat_g: 59.9
     satFat_g: 12.9
-    carbs_g: 66
+    carbs_g: 65.3
     fiber_g: 9.2
-    sugar_g: 4.7
-    sodium_mg: 1356
-    availableCarb_g: 56.8
+    sugar_g: 4.8
+    sodium_mg: 1357
+    availableCarb_g: 56.1
   glycemic:
     gi: 47
     gl: 26
@@ -177,14 +177,14 @@ nutrition:
     niacin: 179
     vitB12: 163
     manganese: 136
-    vitE: 88
+    vitE: 89
     vitB6: 75
     copper: 73
     phosphorus: 69
     vitD: 66
     pantothenicAcid: 56
+    magnesium: 51
     thiamin: 50
-    magnesium: 50
     vitA: 47
     riboflavin: 46
     folate: 42
@@ -195,8 +195,8 @@ nutrition:
     calcium: 28
     choline: 24
   processing:
-    minimallyProcessedPct: 79.4
-    ultraProcessedPct: 11.6
+    minimallyProcessedPct: 79.2
+    ultraProcessedPct: 11.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -206,21 +206,21 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.268
-    estimatedShare: 0.322
+    load: 6.289
+    estimatedShare: 0.32
     ratios:
-      oligos: 6.268
+      oligos: 6.289
       fructose: 0.611
       polyols: 0
       lactose: 0.18
     perServing:
-      fructan_g: 1.031
-      gos_g: 0.475
+      fructan_g: 1.032
+      gos_g: 0.481
       excessFructose_g: 0.092
       lactose_g: 0.18
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.778
+      total_g: 1.784
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -48,18 +48,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 163
-    energyKj: 684
+    energyKj: 682
     protein_g: 4.4
     fat_g: 4.9
     satFat_g: 3.9
-    carbs_g: 27.5
+    carbs_g: 27
     fiber_g: 3.4
     sugar_g: 4.5
     sodium_mg: 24
-    availableCarb_g: 23.3
+    availableCarb_g: 22.8
   glycemic:
     gi: 63
-    gl: 15
+    gl: 14
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -77,8 +77,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 73.8
-    nr: 86.3
+    nrf: 73.9
+    nr: 86.5
     lim: 12.6
     penalties:
       satFat: 11.9
@@ -87,7 +87,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 42
+        pct: 41
       - name: "parsley root"
         pct: 33
       - name: "reduced-fat coconut milk"
@@ -105,8 +105,8 @@ nutrition:
     vitE: 12
     niacin: 12
   processing:
-    minimallyProcessedPct: 74.2
-    ultraProcessedPct: 25.8
+    minimallyProcessedPct: 74.1
+    ultraProcessedPct: 25.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

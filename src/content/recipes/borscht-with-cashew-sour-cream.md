@@ -157,7 +157,7 @@ ingredients:
     quantity: 0.25
     unit: tsp
     item: mustard powder
-    grams: 0.6
+    grams: 0.5
     milliliters: 1.23223
     fdcId: 84005972
     matchConfidence: medium
@@ -165,18 +165,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 406
-    energyKj: 1698
+    energyKj: 1701
     protein_g: 13.1
     fat_g: 16.7
     satFat_g: 3.5
-    carbs_g: 56.5
+    carbs_g: 55.3
     fiber_g: 11.3
     sugar_g: 22.4
     sodium_mg: 1647
-    availableCarb_g: 45.2
+    availableCarb_g: 44
   glycemic:
     gi: 53
-    gl: 22
+    gl: 21
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -195,11 +195,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.2
-    nr: 64.8
+    nrf: 40.1
+    nr: 64.7
     lim: 24.6
     penalties:
-      satFat: 4.4
+      satFat: 4.3
       freeSugar: 2.6
       sodium: 17.6
     coverage: 0.97
@@ -209,7 +209,7 @@ nutrition:
       - name: "potatoes"
         pct: 16
       - name: "beetroot"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -157,16 +157,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 609
-    energyKj: 2546
+    energyKcal: 610
+    energyKj: 2551
     protein_g: 22.9
     fat_g: 31.8
     satFat_g: 8.5
-    carbs_g: 62.8
+    carbs_g: 62.1
     fiber_g: 10
     sugar_g: 10.6
     sodium_mg: 925
-    availableCarb_g: 52.7
+    availableCarb_g: 52.1
   glycemic:
     gi: 47
     gl: 24
@@ -188,17 +188,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.9
-    nr: 43.2
-    lim: 14.3
+    nrf: 28.8
+    nr: 43.1
+    lim: 14.2
     penalties:
-      satFat: 7
+      satFat: 6.9
       freeSugar: 0.7
       sodium: 6.6
     coverage: 1
     energySources:
       - name: "whole-wheat pita breads"
-        pct: 27
+        pct: 26
       - name: "feta cheese"
         pct: 17
       - name: "extra virgin olive oil"
@@ -228,7 +228,7 @@ nutrition:
     vitA: 14
     choline: 10
   processing:
-    minimallyProcessedPct: 56.8
+    minimallyProcessedPct: 56.9
     ultraProcessedPct: 26.5
     band: highly-processed
     containsUltraProcessed: true

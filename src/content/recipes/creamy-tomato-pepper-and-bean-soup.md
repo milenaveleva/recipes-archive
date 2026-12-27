@@ -166,7 +166,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: white miso
-    grams: 17
+    grams: 17.2
     milliliters: 14.7868
     fdcId: 81017044
     matchConfidence: high
@@ -174,16 +174,16 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 332
-    energyKj: 1391
+    energyKcal: 334
+    energyKj: 1398
     protein_g: 22.2
     fat_g: 4.7
     satFat_g: 1.1
-    carbs_g: 58
+    carbs_g: 57.5
     fiber_g: 15
     sugar_g: 12
-    sodium_mg: 899
-    availableCarb_g: 42.2
+    sodium_mg: 900
+    availableCarb_g: 41.7
   glycemic:
     gi: 32
     gl: 13
@@ -205,13 +205,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 102.8
-    nr: 116.8
-    lim: 14
+    nrf: 102.3
+    nr: 116.2
+    lim: 13.9
     penalties:
       satFat: 1.7
       freeSugar: 0.5
-      sodium: 11.8
+      sodium: 11.7
     coverage: 0.98
     energySources:
       - name: "cannellini beans"
@@ -244,7 +244,7 @@ nutrition:
     calcium: 12
     choline: 10
   processing:
-    minimallyProcessedPct: 79.7
+    minimallyProcessedPct: 79.5
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

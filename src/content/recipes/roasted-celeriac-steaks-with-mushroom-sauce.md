@@ -55,7 +55,7 @@ ingredients:
     quantity: 200
     unit: ml
     item: plant-based cooking cream
-    grams: 200
+    grams: 202.9
     milliliters: 200
     fdcId: 82011214
     matchConfidence: high
@@ -122,16 +122,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 394
-    energyKj: 1648
+    energyKcal: 395
+    energyKj: 1652
     protein_g: 7.9
-    fat_g: 28.6
+    fat_g: 28.8
     satFat_g: 3.6
-    carbs_g: 31.3
+    carbs_g: 31.1
     fiber_g: 5.9
     sugar_g: 7.5
     sodium_mg: 540
-    availableCarb_g: 19.9
+    availableCarb_g: 19.7
   glycemic:
     gi: 28
     gl: 7
@@ -159,7 +159,7 @@ nutrition:
     penalties:
       satFat: 4.6
       freeSugar: 0.1
-      sodium: 6
+      sodium: 5.9
     coverage: 0.99
     energySources:
       - name: "celeriac roots"
@@ -173,7 +173,7 @@ nutrition:
   micronutrients:
     vitK: 148
     copper: 70
-    vitE: 56
+    vitE: 57
     selenium: 40
     riboflavin: 39
     pantothenicAcid: 39
@@ -190,8 +190,8 @@ nutrition:
     folate: 12
     calcium: 11
   processing:
-    minimallyProcessedPct: 79.9
-    ultraProcessedPct: 19.5
+    minimallyProcessedPct: 79.6
+    ultraProcessedPct: 19.8
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -204,18 +204,18 @@ nutrition:
     load: 34.225
     estimatedShare: 0.051
     ratios:
-      oligos: 8.793
+      oligos: 8.807
       fructose: 3.374
       polyols: 34.225
       lactose: 0
     perServing:
-      fructan_g: 1.47
-      gos_g: 0.383
+      fructan_g: 1.471
+      gos_g: 0.387
       excessFructose_g: 0.506
       lactose_g: 0
       sorbitol_g: 0.371
       mannitol_g: 6.845
-      total_g: 9.575
+      total_g: 9.579
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

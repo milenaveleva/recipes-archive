@@ -28,7 +28,7 @@ ingredients:
     quantity: 240
     unit: ml
     item: rice vinegar
-    grams: 240
+    grams: 241.4
     milliliters: 240
     fdcId: 81017016
     matchConfidence: high
@@ -53,8 +53,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 35
-    energyKj: 148
+    energyKcal: 39
+    energyKj: 164
     protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
@@ -62,11 +62,11 @@ nutrition:
     fiber_g: 0.6
     sugar_g: 5.7
     sodium_mg: 892
-    availableCarb_g: 8.1
+    availableCarb_g: 8
   glycemic:
-    gi: 66
-    gl: 5
-    giBand: medium
+    gi: 39
+    gl: 3
+    giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 72
@@ -83,21 +83,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -48.1
-    nr: 86.5
-    lim: 134.6
+    nrf: -43.2
+    nr: 77.8
+    lim: 121
     penalties:
       satFat: 0.1
-      freeSugar: 24.6
-      sodium: 109.8
+      freeSugar: 22.2
+      sodium: 98.7
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 50
+        pct: 45
       - name: "rice vinegar"
-        pct: 26
+        pct: 33
       - name: "carrots"
-        pct: 25
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

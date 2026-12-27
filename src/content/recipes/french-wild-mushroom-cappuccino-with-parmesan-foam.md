@@ -68,7 +68,7 @@ ingredients:
     quantity: 100
     unit: ml
     item: plant-based cooking cream
-    grams: 100
+    grams: 101.4
     milliliters: 100
     fdcId: 82011214
     matchConfidence: high
@@ -121,7 +121,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 198
-    energyKj: 827
+    energyKj: 830
     protein_g: 7.3
     fat_g: 13.4
     satFat_g: 2.9
@@ -129,7 +129,7 @@ nutrition:
     fiber_g: 3.2
     sugar_g: 5.2
     sodium_mg: 761
-    availableCarb_g: 10.5
+    availableCarb_g: 10.4
   glycemic:
     gi: 41
     gl: 4
@@ -152,7 +152,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 21.4
-    nr: 45.8
+    nr: 45.7
     lim: 24.3
     penalties:
       satFat: 7.3
@@ -163,7 +163,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 30
       - name: "plant-based cooking cream"
-        pct: 19
+        pct: 20
       - name: "Parmesan"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -182,8 +182,8 @@ nutrition:
     vitD: 14
     vitB6: 11
   processing:
-    minimallyProcessedPct: 54.6
-    ultraProcessedPct: 19.4
+    minimallyProcessedPct: 54.4
+    ultraProcessedPct: 19.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -193,21 +193,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.67
+    load: 10.677
     estimatedShare: 0.057
     ratios:
-      oligos: 10.67
+      oligos: 10.677
       fructose: 0.4
       polyols: 7.163
       lactose: 0.008
     perServing:
       fructan_g: 1.997
-      gos_g: 0.193
+      gos_g: 0.195
       excessFructose_g: 0.06
       lactose_g: 0.008
       sorbitol_g: 0.086
       mannitol_g: 1.433
-      total_g: 3.777
+      total_g: 3.779
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

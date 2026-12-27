@@ -164,7 +164,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: rice vinegar
-    grams: 30
+    grams: 29.8
     milliliters: 29.5736
     fdcId: 81017016
     matchConfidence: high
@@ -210,18 +210,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 468
-    energyKj: 1956
+    energyKj: 1960
     protein_g: 33.1
     fat_g: 11.3
     satFat_g: 1.6
-    carbs_g: 63.5
+    carbs_g: 63.4
     fiber_g: 10.2
     sugar_g: 8.2
     sodium_mg: 781
-    availableCarb_g: 53.4
+    availableCarb_g: 53.2
   glycemic:
-    gi: 71
-    gl: 37
+    gi: 70
+    gl: 36
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -240,13 +240,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
-    nr: 53.7
-    lim: 11.1
+    nrf: 42.6
+    nr: 53.6
+    lim: 11
     penalties:
       satFat: 1.7
       freeSugar: 2.1
-      sodium: 7.3
+      sodium: 7.2
     coverage: 0.99
     energySources:
       - name: "whole-wheat flour"

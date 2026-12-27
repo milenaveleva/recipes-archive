@@ -71,23 +71,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 180
-    energyKj: 752
+    energyKcal: 181
+    energyKj: 756
     protein_g: 4.5
     fat_g: 7.2
     satFat_g: 0.6
-    carbs_g: 25.7
+    carbs_g: 24.6
     fiber_g: 8
     sugar_g: 14.9
     sodium_mg: 240
-    availableCarb_g: 17.6
+    availableCarb_g: 16.6
   glycemic:
-    gi: 37
+    gi: 36
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 75
   nutriScore:
     grade: C
     points: 5
@@ -101,9 +101,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.7
-    nr: 93.5
-    lim: 10.8
+    nrf: 82.3
+    nr: 93.1
+    lim: 10.7
     penalties:
       satFat: 1.7
       freeSugar: 3.2
@@ -115,7 +115,7 @@ nutrition:
       - name: "chia seeds"
         pct: 27
       - name: "blueberries"
-        pct: 25
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -129,7 +129,7 @@ nutrition:
     iron: 13
     phosphorus: 12
   processing:
-    minimallyProcessedPct: 72.1
+    minimallyProcessedPct: 72.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

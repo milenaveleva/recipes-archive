@@ -100,19 +100,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1406
+    energyKcal: 337
+    energyKj: 1408
     protein_g: 8.7
     fat_g: 11.5
     satFat_g: 1.6
-    carbs_g: 54.2
+    carbs_g: 52.8
     fiber_g: 9.7
     sugar_g: 11.9
     sodium_mg: 133
-    availableCarb_g: 44.5
+    availableCarb_g: 43.2
   glycemic:
     gi: 71
-    gl: 31
+    gl: 30
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -131,9 +131,9 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 69.9
-    nr: 74
-    lim: 4.2
+    nrf: 69.8
+    nr: 73.9
+    lim: 4.1
     penalties:
       satFat: 2.4
       freeSugar: 0
@@ -141,7 +141,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 45
+        pct: 44
       - name: "extra virgin olive oil"
         pct: 27
       - name: "beetroot"
@@ -167,8 +167,8 @@ nutrition:
     zinc: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 93.8
-    ultraProcessedPct: 6.2
+    minimallyProcessedPct: 93.6
+    ultraProcessedPct: 6.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

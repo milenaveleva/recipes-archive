@@ -123,22 +123,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 103
-    energyKj: 430
+    energyKj: 429
     protein_g: 0.6
     fat_g: 2.2
     satFat_g: 0.3
-    carbs_g: 20.5
+    carbs_g: 20.2
     fiber_g: 0.9
     sugar_g: 17.6
     sodium_mg: 207
-    availableCarb_g: 19.6
+    availableCarb_g: 19.2
   glycemic:
     gi: 64
     gl: 12
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: C
     points: 9
@@ -154,11 +154,11 @@ nutrition:
     band: poor
     nrf: -15.3
     nr: 27.3
-    lim: 42.5
+    lim: 42.6
     penalties:
       satFat: 1.7
-      freeSugar: 32.1
-      sodium: 8.7
+      freeSugar: 32.2
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "low-FODMAP barbecue sauce"

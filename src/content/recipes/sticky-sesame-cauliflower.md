@@ -30,7 +30,7 @@ ingredients:
     quantity: 1.333
     unit: cups
     item: cassava flour
-    grams: 175
+    grams: 173.5
     milliliters: 315.371804
     fdcId: 87006184
     matchConfidence: medium
@@ -173,18 +173,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 428
-    energyKj: 1791
+    energyKj: 1790
     protein_g: 5.6
     fat_g: 3.4
     satFat_g: 0.6
-    carbs_g: 98.8
+    carbs_g: 98.3
     fiber_g: 7.9
     sugar_g: 30.9
     sodium_mg: 1368
-    availableCarb_g: 88.1
+    availableCarb_g: 87.7
   glycemic:
     gi: 60
-    gl: 54
+    gl: 53
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -203,7 +203,7 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.6
+    nrf: 20.5
     nr: 47.4
     lim: 26.8
     penalties:
@@ -250,18 +250,18 @@ nutrition:
     load: 26.996
     estimatedShare: 0
     ratios:
-      oligos: 8.786
+      oligos: 8.752
       fructose: 6.145
       polyols: 26.996
       lactose: 0
     perServing:
-      fructan_g: 1.684
+      fructan_g: 1.677
       gos_g: 0.124
       excessFructose_g: 0.922
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 5.399
-      total_g: 8.13
+      total_g: 8.123
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

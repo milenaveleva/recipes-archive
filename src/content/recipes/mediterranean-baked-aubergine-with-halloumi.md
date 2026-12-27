@@ -121,8 +121,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 434
-    energyKj: 1817
+    energyKcal: 437
+    energyKj: 1828
     protein_g: 15.6
     fat_g: 35.3
     satFat_g: 13.3
@@ -152,19 +152,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.1
-    nr: 48.6
-    lim: 29.5
+    nrf: 19
+    nr: 48.3
+    lim: 29.3
     penalties:
-      satFat: 15.3
+      satFat: 15.2
       freeSugar: 0
-      sodium: 14.2
+      sodium: 14.1
     coverage: 1
     energySources:
       - name: "halloumi"
-        pct: 44
+        pct: 43
       - name: "extra virgin olive oil"
-        pct: 28
+        pct: 27
       - name: "pine nuts"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
@@ -190,7 +190,7 @@ nutrition:
     folate: 11
     vitB12: 11
   processing:
-    minimallyProcessedPct: 51.3
+    minimallyProcessedPct: 51.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

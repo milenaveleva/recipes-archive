@@ -36,7 +36,7 @@ ingredients:
     quantity: 200
     unit: ml
     item: plant-based whipping cream
-    grams: 200
+    grams: 202.9
     milliliters: 200
     fdcId: 82011214
     matchConfidence: medium
@@ -69,16 +69,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 151
-    energyKj: 631
+    energyKcal: 153
+    energyKj: 640
     protein_g: 8.4
-    fat_g: 7.6
+    fat_g: 7.7
     satFat_g: 1
     carbs_g: 12.6
     fiber_g: 1
-    sugar_g: 11.2
-    sodium_mg: 38
-    availableCarb_g: 11.7
+    sugar_g: 11.3
+    sodium_mg: 39
+    availableCarb_g: 11.6
   glycemic:
     gi: 46
     gl: 5
@@ -99,31 +99,31 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 51.4
-    nr: 62.9
-    lim: 11.5
+    nrf: 50.9
+    nr: 62.3
+    lim: 11.4
     penalties:
       satFat: 3.2
-      freeSugar: 7.3
+      freeSugar: 7.2
       sodium: 1.1
     coverage: 1
     energySources:
       - name: "plant-based whipping cream"
         pct: 51
       - name: "low-fat quark"
-        pct: 25
+        pct: 24
       - name: "blossom honey"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 33
-    vitE: 18
+    vitE: 19
     manganese: 12
     niacin: 10
   processing:
-    minimallyProcessedPct: 49.2
-    ultraProcessedPct: 50.8
+    minimallyProcessedPct: 49
+    ultraProcessedPct: 51
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -136,18 +136,18 @@ nutrition:
     load: 2.5
     estimatedShare: 1
     ratios:
-      oligos: 0.943
+      oligos: 0.957
       fructose: 2.457
       polyols: 0
       lactose: 2.5
     perServing:
       fructan_g: 0.016
-      gos_g: 0.267
+      gos_g: 0.271
       excessFructose_g: 0.369
       lactose_g: 2.5
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.152
+      total_g: 3.156
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -22,7 +22,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: Dijon mustard
-    grams: 45
+    grams: 46.7
     milliliters: 44.3604
     fdcId: 82011013
     matchConfidence: high
@@ -125,23 +125,23 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 433
-    energyKj: 1811
-    protein_g: 26
-    fat_g: 18.6
+    energyKcal: 434
+    energyKj: 1816
+    protein_g: 26.1
+    fat_g: 18.7
     satFat_g: 2.7
-    carbs_g: 46.1
+    carbs_g: 43.9
     fiber_g: 11.5
     sugar_g: 15.7
-    sodium_mg: 546
-    availableCarb_g: 34.5
+    sodium_mg: 566
+    availableCarb_g: 32.3
   glycemic:
-    gi: 66
-    gl: 22
+    gi: 67
+    gl: 21
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: 0
@@ -156,19 +156,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.9
-    nr: 97.8
-    lim: 12.9
+    nrf: 84.6
+    nr: 97.7
+    lim: 13.1
     penalties:
       satFat: 3.1
       freeSugar: 4.3
-      sodium: 5.5
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
         pct: 35
       - name: "baby yellow potatoes"
-        pct: 20
+        pct: 19
       - name: "olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -183,7 +183,7 @@ nutrition:
     vitB6: 41
     selenium: 39
     thiamin: 34
-    magnesium: 32
+    magnesium: 33
     iron: 29
     phosphorus: 29
     potassium: 28
@@ -193,7 +193,7 @@ nutrition:
     vitE: 17
     pantothenicAcid: 17
   processing:
-    minimallyProcessedPct: 56.7
+    minimallyProcessedPct: 56.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

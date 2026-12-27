@@ -95,8 +95,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 579
-    energyKj: 2422
+    energyKcal: 581
+    energyKj: 2432
     protein_g: 20.5
     fat_g: 26.7
     satFat_g: 4.7
@@ -126,8 +126,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.8
-    nr: 50
+    nrf: 44.6
+    nr: 49.8
     lim: 5.2
     penalties:
       satFat: 4.1
@@ -136,7 +136,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat pasta (busiate or fusilli)"
-        pct: 48
+        pct: 47
       - name: "extra virgin olive oil"
         pct: 21
       - name: "almonds"

@@ -92,19 +92,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1577
+    energyKcal: 376
+    energyKj: 1573
     protein_g: 8.8
     fat_g: 14.8
     satFat_g: 2.1
-    carbs_g: 55.6
+    carbs_g: 53.9
     fiber_g: 7.2
     sugar_g: 3
     sodium_mg: 39
-    availableCarb_g: 48.4
+    availableCarb_g: 46.7
   glycemic:
     gi: 81
-    gl: 38
+    gl: 37
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -123,8 +123,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 48.9
-    nr: 52.1
+    nrf: 49
+    nr: 52.2
     lim: 3.2
     penalties:
       satFat: 2.8
@@ -133,7 +133,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "small potatoes"
-        pct: 60
+        pct: 59
       - name: "extra virgin olive oil"
         pct: 32
       - name: "plant-based sour cream"
@@ -157,8 +157,8 @@ nutrition:
     folate: 14
     zinc: 11
   processing:
-    minimallyProcessedPct: 93.3
-    ultraProcessedPct: 6.7
+    minimallyProcessedPct: 93.1
+    ultraProcessedPct: 6.9
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

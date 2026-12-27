@@ -116,16 +116,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 319
-    energyKj: 1336
+    energyKcal: 320
+    energyKj: 1341
     protein_g: 3.3
     fat_g: 1.5
     satFat_g: 0.3
-    carbs_g: 80.8
+    carbs_g: 79.8
     fiber_g: 12.6
     sugar_g: 62.7
     sodium_mg: 24
-    availableCarb_g: 65
+    availableCarb_g: 64.1
   glycemic:
     gi: 44
     gl: 28
@@ -147,8 +147,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 88.1
-    nr: 89
+    nrf: 87.8
+    nr: 88.7
     lim: 1
     penalties:
       satFat: 0.5
@@ -157,7 +157,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "red apples"
-        pct: 58
+        pct: 59
       - name: "diced mango"
         pct: 33
     version: NRF9.3 (vitamin E, free sugars)

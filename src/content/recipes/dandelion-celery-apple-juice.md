@@ -43,23 +43,23 @@ ingredients:
     prep: juiced
 nutrition:
   perServing:
-    energyKcal: 273
-    energyKj: 1140
+    energyKcal: 274
+    energyKj: 1147
     protein_g: 4.1
     fat_g: 1.6
     satFat_g: 0.3
-    carbs_g: 63.5
+    carbs_g: 62.3
     fiber_g: 2
     sugar_g: 52.9
     sodium_mg: 160
-    availableCarb_g: 56.5
+    availableCarb_g: 55.3
   glycemic:
     gi: 44
-    gl: 26
+    gl: 25
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: C
     points: 3
@@ -73,13 +73,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.4
-    nr: 70.4
-    lim: 41.9
+    nrf: 28.3
+    nr: 70
+    lim: 41.7
     penalties:
       satFat: 0.6
-      freeSugar: 38.8
-      sodium: 2.6
+      freeSugar: 38.6
+      sodium: 2.5
     coverage: 0
     energySources:
       - name: "apples"

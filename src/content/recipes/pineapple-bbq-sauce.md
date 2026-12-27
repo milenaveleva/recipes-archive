@@ -110,11 +110,11 @@ nutrition:
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
-    carbs_g: 14
+    carbs_g: 13.8
     fiber_g: 0.1
     sugar_g: 13.1
     sodium_mg: 87
-    availableCarb_g: 13.9
+    availableCarb_g: 13.7
   glycemic:
     gi: 67
     gl: 9
@@ -135,12 +135,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -24.8
-    nr: 25.7
-    lim: 50.5
+    nrf: -24.9
+    nr: 25.8
+    lim: 50.6
     penalties:
       satFat: 0
-      freeSugar: 43.8
+      freeSugar: 43.9
       sodium: 6.7
     coverage: 1
     energySources:
@@ -153,7 +153,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 89.3
+    minimallyProcessedPct: 89.5
     ultraProcessedPct: 0.2
     band: minimally-processed
     containsUltraProcessed: true

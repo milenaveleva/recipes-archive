@@ -101,7 +101,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: rice vinegar
-    grams: 45
+    grams: 44.6
     milliliters: 44.3604
     fdcId: 81017016
     matchConfidence: high
@@ -139,8 +139,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 188
-    energyKj: 785
+    energyKcal: 189
+    energyKj: 791
     protein_g: 13.3
     fat_g: 10.5
     satFat_g: 2.5
@@ -148,11 +148,11 @@ nutrition:
     fiber_g: 3.5
     sugar_g: 3.4
     sodium_mg: 1561
-    availableCarb_g: 8.3
+    availableCarb_g: 8.2
   glycemic:
-    gi: 67
-    gl: 5
-    giBand: medium
+    gi: 51
+    gl: 4
+    giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 12
@@ -170,13 +170,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 17.7
-    nr: 61
-    lim: 43.3
+    nrf: 17.6
+    nr: 60.5
+    lim: 43
     penalties:
-      satFat: 6.6
+      satFat: 6.5
       freeSugar: 0.5
-      sodium: 36.2
+      sodium: 35.9
     coverage: 0.95
     energySources:
       - name: "tofu"
@@ -204,7 +204,7 @@ nutrition:
     iron: 14
     magnesium: 12
   processing:
-    minimallyProcessedPct: 55
+    minimallyProcessedPct: 55.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

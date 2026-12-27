@@ -41,7 +41,7 @@ ingredients:
     quantity: 80
     unit: ml
     item: rice vinegar
-    grams: 80
+    grams: 80.5
     milliliters: 80
     fdcId: 81017016
     matchConfidence: high
@@ -150,23 +150,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2158
+    energyKcal: 517
+    energyKj: 2165
     protein_g: 16.9
     fat_g: 29.8
     satFat_g: 4.4
-    carbs_g: 51.9
+    carbs_g: 51.5
     fiber_g: 13.2
     sugar_g: 18.1
-    sodium_mg: 59
-    availableCarb_g: 37.9
+    sodium_mg: 60
+    availableCarb_g: 37.5
   glycemic:
-    gi: 43
-    gl: 16
+    gi: 40
+    gl: 15
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 53
   nutriScore:
     grade: A
     points: -5
@@ -181,8 +181,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.1
-    nr: 85
+    nrf: 78.9
+    nr: 84.7
     lim: 5.9
     penalties:
       satFat: 4.2
@@ -195,7 +195,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 21
       - name: "chickpeas"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

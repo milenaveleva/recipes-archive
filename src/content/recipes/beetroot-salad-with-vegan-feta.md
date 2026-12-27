@@ -108,8 +108,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 319
-    energyKj: 1334
+    energyKcal: 321
+    energyKj: 1342
     protein_g: 4.1
     fat_g: 26.2
     satFat_g: 7
@@ -138,18 +138,18 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 12.7
-    nr: 27.2
-    lim: 14.6
+    nrf: 12.6
+    nr: 27.1
+    lim: 14.5
     penalties:
       satFat: 10.9
       freeSugar: 0.1
       sodium: 3.6
     coverage: 1
     energySources:
-      - name: "pecans"
-        pct: 23
       - name: "walnuts"
+        pct: 22
+      - name: "pecans"
         pct: 22
       - name: "feta"
         pct: 19
@@ -166,8 +166,8 @@ nutrition:
     thiamin: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 80.7
-    ultraProcessedPct: 18.7
+    minimallyProcessedPct: 80.8
+    ultraProcessedPct: 18.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

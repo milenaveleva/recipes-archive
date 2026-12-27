@@ -164,7 +164,7 @@ nutrition:
     copper: 12
   processing:
     minimallyProcessedPct: 43.7
-    ultraProcessedPct: 14.5
+    ultraProcessedPct: 14.6
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

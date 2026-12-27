@@ -100,19 +100,19 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 653
-    energyKj: 2732
+    energyKcal: 650
+    energyKj: 2720
     protein_g: 16.2
     fat_g: 21.6
     satFat_g: 3.2
-    carbs_g: 105.6
+    carbs_g: 102.9
     fiber_g: 14.5
     sugar_g: 5.6
     sodium_mg: 110
-    availableCarb_g: 91.1
+    availableCarb_g: 88.4
   glycemic:
     gi: 81
-    gl: 63
+    gl: 61
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -131,8 +131,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.5
-    nr: 50.8
+    nrf: 47.7
+    nr: 51.1
     lim: 3.4
     penalties:
       satFat: 2.4
@@ -141,11 +141,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "potatoes"
-        pct: 52
+        pct: 51
       - name: "extra virgin olive oil"
         pct: 28
       - name: "garlic"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

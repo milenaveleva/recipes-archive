@@ -90,7 +90,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 424
-    energyKj: 1774
+    energyKj: 1776
     protein_g: 18
     fat_g: 20.2
     satFat_g: 8.1
@@ -145,8 +145,8 @@ nutrition:
     vitE: 10
     thiamin: 10
   processing:
-    minimallyProcessedPct: 86
-    ultraProcessedPct: 14
+    minimallyProcessedPct: 85.9
+    ultraProcessedPct: 14.1
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

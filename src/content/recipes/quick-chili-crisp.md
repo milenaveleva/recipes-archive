@@ -100,16 +100,16 @@ nutrition:
     sodium_mg: 21
     availableCarb_g: 2.4
   glycemic:
-    gi: 28
+    gi: 27
     gl: 1
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 34
   nutriScore:
-    grade: D
-    points: 11
-    category: general
+    grade: B
+    points: 0
+    category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:

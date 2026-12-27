@@ -132,16 +132,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 449
-    energyKj: 1878
+    energyKcal: 450
+    energyKj: 1883
     protein_g: 19.3
     fat_g: 24.2
     satFat_g: 9.9
-    carbs_g: 41.2
+    carbs_g: 41.1
     fiber_g: 5.6
     sugar_g: 7.4
     sodium_mg: 933
-    availableCarb_g: 35.6
+    availableCarb_g: 35.5
   glycemic:
     gi: 55
     gl: 19
@@ -163,8 +163,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.1
-    nr: 54.1
+    nrf: 34
+    nr: 54
     lim: 20
     penalties:
       satFat: 11
@@ -173,7 +173,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "trappista cheese"
-        pct: 33
+        pct: 32
       - name: "brown rice"
         pct: 28
       - name: "sunflower oil"
@@ -203,8 +203,8 @@ nutrition:
     vitK: 15
     choline: 12
   processing:
-    minimallyProcessedPct: 59.3
-    ultraProcessedPct: 40.7
+    minimallyProcessedPct: 59.2
+    ultraProcessedPct: 40.8
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

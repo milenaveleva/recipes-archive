@@ -106,16 +106,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 548
-    energyKj: 2294
+    energyKcal: 549
+    energyKj: 2299
     protein_g: 21.1
     fat_g: 23.9
     satFat_g: 9.1
-    carbs_g: 67.6
+    carbs_g: 67.4
     fiber_g: 10.2
     sugar_g: 8.5
     sodium_mg: 1016
-    availableCarb_g: 56.9
+    availableCarb_g: 56.7
   glycemic:
     gi: 47
     gl: 26
@@ -136,13 +136,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 27
-    nr: 43.3
-    lim: 16.4
+    nrf: 26.9
+    nr: 43.2
+    lim: 16.3
     penalties:
       satFat: 8.3
       freeSugar: 0
-      sodium: 8.1
+      sodium: 8
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -175,7 +175,7 @@ nutrition:
     vitA: 17
     potassium: 13
   processing:
-    minimallyProcessedPct: 74
+    minimallyProcessedPct: 74.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

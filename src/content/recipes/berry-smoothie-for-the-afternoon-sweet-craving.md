@@ -87,48 +87,48 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 253
-    energyKj: 1059
+    energyKcal: 250
+    energyKj: 1047
     protein_g: 5
     fat_g: 2.3
     satFat_g: 0.5
-    carbs_g: 58.1
+    carbs_g: 55
     fiber_g: 10.1
     sugar_g: 32.4
     sodium_mg: 125
-    availableCarb_g: 47.9
+    availableCarb_g: 44.9
   glycemic:
     gi: 49
-    gl: 23
+    gl: 22
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
-    grade: D
-    points: 7
+    grade: C
+    points: 6
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 7
     band: moderate
-    nrf: 68.2
-    nr: 77.5
-    lim: 9.2
+    nrf: 69
+    nr: 78.3
+    lim: 9.3
     penalties:
       satFat: 0.9
-      freeSugar: 6.2
-      sodium: 2.1
+      freeSugar: 6.3
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "frozen or fresh blueberries"
-        pct: 45
+        pct: 44
       - name: "ripe banana"
         pct: 30
       - name: "ground ginger"
@@ -153,7 +153,7 @@ nutrition:
     thiamin: 12
     zinc: 10
   processing:
-    minimallyProcessedPct: 94.3
+    minimallyProcessedPct: 94.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

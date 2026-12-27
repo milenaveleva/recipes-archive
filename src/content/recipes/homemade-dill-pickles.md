@@ -150,23 +150,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 46
-    energyKj: 191
+    energyKcal: 45
+    energyKj: 190
     protein_g: 1.1
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 10.2
+    carbs_g: 9.9
     fiber_g: 1.1
     sugar_g: 6.9
     sodium_mg: 87
-    availableCarb_g: 9.1
+    availableCarb_g: 8.8
   glycemic:
     gi: 46
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 55
   nutriScore:
     grade: A
     points: -4
@@ -180,17 +180,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.8
-    nr: 91.8
-    lim: 26.9
+    nrf: 65.1
+    nr: 92.1
+    lim: 27.1
     penalties:
       satFat: 0.6
-      freeSugar: 18
-      sodium: 8.3
+      freeSugar: 18.1
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "pickling cucumbers"
-        pct: 38
+        pct: 37
       - name: "honey"
         pct: 36
       - name: "carrots"

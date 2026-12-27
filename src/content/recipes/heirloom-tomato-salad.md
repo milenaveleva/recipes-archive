@@ -51,16 +51,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 58
-    energyKj: 242
+    energyKcal: 60
+    energyKj: 249
     protein_g: 1.9
     fat_g: 2.6
     satFat_g: 0.4
-    carbs_g: 7.9
+    carbs_g: 7.8
     fiber_g: 2.5
     sugar_g: 5.3
     sodium_mg: 10
-    availableCarb_g: 5.4
+    availableCarb_g: 5.3
   glycemic:
     gi: 31
     gl: 2
@@ -82,19 +82,19 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 144.5
-    nr: 148.5
-    lim: 4
+    nrf: 140.6
+    nr: 144.5
+    lim: 3.9
     penalties:
-      satFat: 3.2
+      satFat: 3.1
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "heirloom tomatoes"
-        pct: 64
+        pct: 65
       - name: "extra virgin olive oil"
-        pct: 35
+        pct: 34
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

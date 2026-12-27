@@ -189,19 +189,19 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 551
-    energyKj: 2305
+    energyKcal: 549
+    energyKj: 2295
     protein_g: 18.1
     fat_g: 1.4
     satFat_g: 0.3
-    carbs_g: 126.5
+    carbs_g: 122.8
     fiber_g: 20.1
     sugar_g: 12.7
     sodium_mg: 91
-    availableCarb_g: 106.3
+    availableCarb_g: 102.6
   glycemic:
-    gi: 71
-    gl: 72
+    gi: 70
+    gl: 69
     giBand: high
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -213,15 +213,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.04
   balance:
     score: 8
     band: high
-    nrf: 85.8
-    nr: 86.8
+    nrf: 86.1
+    nr: 87.2
     lim: 1.1
     penalties:
       satFat: 0.3
@@ -232,7 +232,7 @@ nutrition:
       - name: "potatoes"
         pct: 61
       - name: "potato"
-        pct: 15
+        pct: 14
       - name: "black beans, dry, soaked and cooked, to serve"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)

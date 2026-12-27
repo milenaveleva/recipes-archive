@@ -47,7 +47,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 251
-    energyKj: 1050
+    energyKj: 1051
     protein_g: 4.4
     fat_g: 1.7
     satFat_g: 0.7
@@ -76,8 +76,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 90.7
-    nr: 110.5
+    nrf: 90.6
+    nr: 110.4
     lim: 19.8
     penalties:
       satFat: 1.4
@@ -88,7 +88,7 @@ nutrition:
       - name: "mango"
         pct: 83
       - name: "coconut water"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

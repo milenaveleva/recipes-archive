@@ -44,7 +44,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: Dijon mustard
-    grams: 10
+    grams: 10.4
     milliliters: 9.85784
     fdcId: 82011013
     matchConfidence: high
@@ -69,22 +69,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 180
-    energyKj: 754
+    energyKj: 753
     protein_g: 5
     fat_g: 13.8
     satFat_g: 4.7
-    carbs_g: 9.2
+    carbs_g: 9
     fiber_g: 0.5
     sugar_g: 0.1
-    sodium_mg: 134
-    availableCarb_g: 8.8
+    sodium_mg: 135
+    availableCarb_g: 8.5
   glycemic:
-    gi: 76
-    gl: 7
+    gi: 75
+    gl: 6
     giBand: high
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 95
   nutriScore:
     grade: E
     points: 22
@@ -104,7 +104,7 @@ nutrition:
     penalties:
       satFat: 13
       freeSugar: 0
-      sodium: 3.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "sharp cheddar"
@@ -122,8 +122,8 @@ nutrition:
     selenium: 11
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 57.5
-    ultraProcessedPct: 42.1
+    minimallyProcessedPct: 57.6
+    ultraProcessedPct: 42
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

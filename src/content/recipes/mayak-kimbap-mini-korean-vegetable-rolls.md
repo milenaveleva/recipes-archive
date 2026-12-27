@@ -144,18 +144,18 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 203
-    energyKj: 847
+    energyKj: 848
     protein_g: 4.9
     fat_g: 5.9
     satFat_g: 0.9
-    carbs_g: 33.9
+    carbs_g: 33.7
     fiber_g: 2.7
     sugar_g: 2.4
     sodium_mg: 406
-    availableCarb_g: 31.1
+    availableCarb_g: 31
   glycemic:
     gi: 66
-    gl: 21
+    gl: 20
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -183,7 +183,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
-        pct: 64
+        pct: 63
       - name: "sesame oil"
         pct: 10
       - name: "extra virgin olive oil"
@@ -199,7 +199,7 @@ nutrition:
     phosphorus: 13
     iron: 10
   processing:
-    minimallyProcessedPct: 94.9
+    minimallyProcessedPct: 94.8
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

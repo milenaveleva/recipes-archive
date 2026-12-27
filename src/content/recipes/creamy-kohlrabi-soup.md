@@ -38,7 +38,7 @@ ingredients:
     quantity: 200
     unit: ml
     item: plant-based cooking cream
-    grams: 200
+    grams: 202.9
     milliliters: 200
     fdcId: 82011214
     matchConfidence: high
@@ -97,26 +97,26 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 276
-    energyKj: 1155
+    energyKcal: 277
+    energyKj: 1159
     protein_g: 6.6
-    fat_g: 20
-    satFat_g: 3
-    carbs_g: 19.9
+    fat_g: 20.1
+    satFat_g: 3.1
+    carbs_g: 19.5
     fiber_g: 4.8
     sugar_g: 6.4
     sodium_mg: 1116
-    availableCarb_g: 14.9
+    availableCarb_g: 14.6
   glycemic:
     gi: 50
     gl: 7
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 44
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -130,11 +130,11 @@ nutrition:
     band: moderate
     nrf: 37.3
     nr: 60.7
-    lim: 23.5
+    lim: 23.4
     penalties:
       satFat: 5.5
       freeSugar: 0.4
-      sodium: 17.6
+      sodium: 17.5
     coverage: 0.96
     energySources:
       - name: "extra virgin olive oil"
@@ -158,8 +158,8 @@ nutrition:
     phosphorus: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 68.7
-    ultraProcessedPct: 27.8
+    minimallyProcessedPct: 68.3
+    ultraProcessedPct: 28.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -169,21 +169,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.61
+    load: 7.624
     estimatedShare: 0.125
     ratios:
-      oligos: 7.61
+      oligos: 7.624
       fructose: 0
       polyols: 0.938
       lactose: 0
     perServing:
       fructan_g: 1.277
-      gos_g: 0.387
+      gos_g: 0.391
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.188
       mannitol_g: 0
-      total_g: 1.851
+      total_g: 1.855
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -84,19 +84,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1146
+    energyKcal: 273
+    energyKj: 1140
     protein_g: 1
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 67.1
+    carbs_g: 65.5
     fiber_g: 0.5
     sugar_g: 57.9
     sodium_mg: 21
-    availableCarb_g: 66.5
+    availableCarb_g: 65
   glycemic:
     gi: 52
-    gl: 35
+    gl: 34
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -114,17 +114,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -28.9
-    nr: 13.8
-    lim: 42.7
+    nrf: -29.1
+    nr: 13.9
+    lim: 43
     penalties:
       satFat: 0.1
-      freeSugar: 42.3
+      freeSugar: 42.5
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "apple juice"
-        pct: 43
+        pct: 42
       - name: "wild blueberry juice"
         pct: 32
       - name: "raw honey"

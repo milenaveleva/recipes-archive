@@ -53,7 +53,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: white miso
-    grams: 11
+    grams: 11.5
     milliliters: 9.85784
     fdcId: 81017044
     matchConfidence: medium
@@ -120,17 +120,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 68
-    energyKj: 283
+    energyKj: 285
     protein_g: 2.7
     fat_g: 0.6
     satFat_g: 0.1
     carbs_g: 15.3
     fiber_g: 5
     sugar_g: 4.4
-    sodium_mg: 140
+    sodium_mg: 146
     availableCarb_g: 10.3
   glycemic:
-    gi: 48
+    gi: 49
     gl: 4
     giBand: low
     glBand: low
@@ -150,13 +150,13 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 154.1
-    nr: 163.8
-    lim: 9.7
+    nrf: 153
+    nr: 163
+    lim: 10
     penalties:
       satFat: 0.7
       freeSugar: 0
-      sodium: 9
+      sodium: 9.4
     coverage: 0.86
     energySources:
       - name: "shallot"
@@ -175,7 +175,7 @@ nutrition:
     vitB6: 16
     iron: 14
   processing:
-    minimallyProcessedPct: 83.2
+    minimallyProcessedPct: 82.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

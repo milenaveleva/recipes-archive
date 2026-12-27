@@ -139,19 +139,19 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 199
-    energyKj: 831
+    energyKj: 834
     protein_g: 12.8
     fat_g: 11.8
     satFat_g: 2.6
-    carbs_g: 11.7
+    carbs_g: 11.6
     fiber_g: 3
     sugar_g: 4
     sodium_mg: 1102
-    availableCarb_g: 8.7
+    availableCarb_g: 8.6
   glycemic:
-    gi: 57
-    gl: 5
-    giBand: medium
+    gi: 54
+    gl: 4
+    giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 33
@@ -169,13 +169,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 31.6
-    nr: 62.8
-    lim: 31.1
+    nrf: 31.5
+    nr: 62.5
+    lim: 31
     penalties:
       satFat: 6.6
       freeSugar: 0.4
-      sodium: 24.1
+      sodium: 24
     coverage: 0.96
     energySources:
       - name: "tofu"
@@ -204,7 +204,7 @@ nutrition:
     magnesium: 12
     potassium: 10
   processing:
-    minimallyProcessedPct: 60.5
+    minimallyProcessedPct: 60.6
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

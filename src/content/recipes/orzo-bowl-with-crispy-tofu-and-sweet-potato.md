@@ -166,12 +166,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 666
-    energyKj: 2788
+    energyKcal: 668
+    energyKj: 2794
     protein_g: 24.1
     fat_g: 32.1
     satFat_g: 4.8
-    carbs_g: 75.6
+    carbs_g: 75.5
     fiber_g: 10.7
     sugar_g: 10.9
     sodium_mg: 27
@@ -197,8 +197,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 34.9
-    nr: 40.4
+    nrf: 34.8
+    nr: 40.3
     lim: 5.5
     penalties:
       satFat: 3.6
@@ -209,7 +209,7 @@ nutrition:
       - name: "whole-wheat orzo"
         pct: 41
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
       - name: "extra-firm tofu"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)

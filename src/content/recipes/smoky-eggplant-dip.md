@@ -87,17 +87,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 67
-    energyKj: 279
+    energyKj: 282
     protein_g: 1.6
     fat_g: 4.5
     satFat_g: 0.7
-    carbs_g: 6.4
+    carbs_g: 6.3
     fiber_g: 3.1
     sugar_g: 3.2
     sodium_mg: 5
-    availableCarb_g: 3.3
+    availableCarb_g: 3.2
   glycemic:
-    gi: 35
+    gi: 36
     gl: 1
     giBand: low
     glBand: low
@@ -117,11 +117,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.8
-    nr: 53.4
-    lim: 5.6
+    nrf: 47.3
+    nr: 52.8
+    lim: 5.5
     penalties:
-      satFat: 5.1
+      satFat: 5
       freeSugar: 0.1
       sodium: 0.3
     coverage: 1
@@ -131,7 +131,7 @@ nutrition:
       - name: "tahini"
         pct: 33
       - name: "eggplant"
-        pct: 30
+        pct: 31
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

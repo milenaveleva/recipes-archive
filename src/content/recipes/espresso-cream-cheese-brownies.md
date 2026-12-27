@@ -175,7 +175,7 @@ nutrition:
     nr: 19.6
     lim: 28.1
     penalties:
-      satFat: 12.1
+      satFat: 12.2
       freeSugar: 14.8
       sodium: 1.1
     coverage: 1
@@ -192,8 +192,8 @@ nutrition:
     copper: 18
     manganese: 16
   processing:
-    minimallyProcessedPct: 80.6
-    ultraProcessedPct: 19.4
+    minimallyProcessedPct: 80.7
+    ultraProcessedPct: 19.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

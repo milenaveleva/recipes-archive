@@ -159,23 +159,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 575
-    energyKj: 2406
+    energyKcal: 576
+    energyKj: 2409
     protein_g: 24.6
     fat_g: 13.9
     satFat_g: 2.3
-    carbs_g: 98.7
+    carbs_g: 98.5
     fiber_g: 18.4
     sugar_g: 9
     sodium_mg: 250
-    availableCarb_g: 76.4
+    availableCarb_g: 76.1
   glycemic:
     gi: 62
     gl: 48
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 76
   nutriScore:
     grade: A
     points: -1
@@ -190,8 +190,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63
-    nr: 66.9
+    nrf: 62.9
+    nr: 66.8
     lim: 3.9
     penalties:
       satFat: 2
@@ -200,7 +200,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 59
+        pct: 58
       - name: "celeriac"
         pct: 12
       - name: "sunflower oil"
@@ -229,8 +229,8 @@ nutrition:
     folate: 19
     calcium: 14
   processing:
-    minimallyProcessedPct: 97.3
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 97.2
+    ultraProcessedPct: 2.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

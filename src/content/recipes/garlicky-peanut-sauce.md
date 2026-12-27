@@ -45,7 +45,7 @@ ingredients:
     quantity: 60
     unit: ml
     item: rice vinegar
-    grams: 60
+    grams: 60.4
     milliliters: 60
     fdcId: 81017016
     matchConfidence: high
@@ -63,7 +63,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: light brown sugar
-    grams: 25.1
+    grams: 27.5
     milliliters: 29.5736
     fdcId: 81003004
     matchConfidence: high
@@ -99,23 +99,23 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 550
-    energyKj: 2301
+    energyKcal: 554
+    energyKj: 2320
     protein_g: 13.7
     fat_g: 46.4
     satFat_g: 8.2
-    carbs_g: 20.9
+    carbs_g: 21.5
     fiber_g: 2.9
-    sugar_g: 11.8
+    sugar_g: 12.4
     sodium_mg: 1005
-    availableCarb_g: 18
+    availableCarb_g: 18.6
   glycemic:
-    gi: 41
-    gl: 7
+    gi: 29
+    gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: E
     points: 22
@@ -130,19 +130,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 4.7
-    nr: 22.4
+    nrf: 4.5
+    nr: 22.2
     lim: 17.7
     penalties:
       satFat: 7.4
-      freeSugar: 2.3
+      freeSugar: 2.5
       sodium: 7.9
     coverage: 1
     energySources:
       - name: "smooth natural peanut butter"
         pct: 57
       - name: "toasted sesame oil"
-        pct: 23
+        pct: 22
       - name: "garlic-infused olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)

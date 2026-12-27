@@ -168,23 +168,23 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 377
-    energyKj: 1576
+    energyKcal: 379
+    energyKj: 1585
     protein_g: 12.2
     fat_g: 12.7
     satFat_g: 2.4
-    carbs_g: 63.1
+    carbs_g: 61.7
     fiber_g: 16.9
     sugar_g: 36.5
     sodium_mg: 203
-    availableCarb_g: 42.8
+    availableCarb_g: 41.4
   glycemic:
     gi: 39
     gl: 18
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: -1
@@ -199,21 +199,21 @@ nutrition:
   balance:
     score: 9
     band: high
-    nrf: 141
-    nr: 156.1
-    lim: 15
+    nrf: 140.2
+    nr: 155.2
+    lim: 14.9
     penalties:
       satFat: 3.2
-      freeSugar: 9.5
+      freeSugar: 9.4
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "avocado"
-        pct: 33
+        pct: 32
       - name: "raw honey"
-        pct: 19
+        pct: 18
       - name: "cauliflower"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

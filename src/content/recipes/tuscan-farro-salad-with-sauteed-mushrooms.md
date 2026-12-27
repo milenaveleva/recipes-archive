@@ -134,16 +134,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 874
-    energyKj: 3655
+    energyKcal: 876
+    energyKj: 3664
     protein_g: 27.8
     fat_g: 53
     satFat_g: 10.2
-    carbs_g: 76.2
+    carbs_g: 76.1
     fiber_g: 9.6
     sugar_g: 15.2
     sodium_mg: 451
-    availableCarb_g: 66.6
+    availableCarb_g: 66.5
   glycemic:
     gi: 58
     gl: 36
@@ -166,18 +166,18 @@ nutrition:
     score: 5
     band: moderate
     nrf: 24.4
-    nr: 32.5
+    nr: 32.4
     lim: 8.1
     penalties:
-      satFat: 5.9
+      satFat: 5.8
       freeSugar: 0
       sodium: 2.2
     coverage: 1
     energySources:
-      - name: "farro (spelt grains)"
-        pct: 31
       - name: "extra virgin olive oil"
         pct: 31
+      - name: "farro (spelt grains)"
+        pct: 30
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -204,7 +204,7 @@ nutrition:
     vitA: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 88.2
+    minimallyProcessedPct: 88.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

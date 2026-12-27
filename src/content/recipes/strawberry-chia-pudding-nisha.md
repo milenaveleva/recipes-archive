@@ -96,18 +96,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 364
-    energyKj: 1524
+    energyKcal: 368
+    energyKj: 1539
     protein_g: 20.7
     fat_g: 16.2
     satFat_g: 3.9
-    carbs_g: 38.5
+    carbs_g: 38.3
     fiber_g: 11.7
     sugar_g: 25.3
     sodium_mg: 43
-    availableCarb_g: 26.8
+    availableCarb_g: 26.6
   glycemic:
-    gi: 43
+    gi: 44
     gl: 11
     giBand: low
     glBand: medium
@@ -126,11 +126,11 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 68.7
-    nr: 74.5
-    lim: 5.9
+    nrf: 68
+    nr: 73.8
+    lim: 5.8
     penalties:
-      satFat: 5.4
+      satFat: 5.3
       freeSugar: 0
       sodium: 0.5
     coverage: 1
@@ -140,7 +140,7 @@ nutrition:
       - name: "chia seeds"
         pct: 27
       - name: "Medjool dates"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

@@ -64,7 +64,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based cooking cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: high
@@ -110,11 +110,11 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 311
-    energyKj: 1300
+    energyKcal: 313
+    energyKj: 1309
     protein_g: 8.1
     fat_g: 21.6
-    satFat_g: 2.9
+    satFat_g: 3
     carbs_g: 25
     fiber_g: 6.4
     sugar_g: 8
@@ -141,14 +141,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 56.4
-    nr: 74
-    lim: 17.6
+    nrf: 56.1
+    nr: 73.6
+    lim: 17.5
     penalties:
       satFat: 4.7
       freeSugar: 0.3
-      sodium: 12.6
-    coverage: 0.97
+      sodium: 12.5
+    coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
         pct: 29
@@ -163,8 +163,8 @@ nutrition:
     vitK: 62
     vitE: 49
     manganese: 45
-    copper: 36
-    folate: 30
+    copper: 37
+    folate: 31
     vitB6: 28
     pantothenicAcid: 20
     magnesium: 19
@@ -178,8 +178,8 @@ nutrition:
     vitA: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 79
-    ultraProcessedPct: 18.5
+    minimallyProcessedPct: 78.8
+    ultraProcessedPct: 18.7
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -189,21 +189,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.962
+    load: 32.972
     estimatedShare: 0.036
     ratios:
-      oligos: 32.962
+      oligos: 32.972
       fructose: 3.438
       polyols: 17.606
       lactose: 0
     perServing:
       fructan_g: 6.272
-      gos_g: 0.415
+      gos_g: 0.418
       excessFructose_g: 0.516
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 3.521
-      total_g: 10.724
+      total_g: 10.727
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

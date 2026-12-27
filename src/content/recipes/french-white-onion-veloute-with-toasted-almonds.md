@@ -72,7 +72,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based whipping cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: medium
@@ -120,16 +120,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 292
-    energyKj: 1222
+    energyKcal: 293
+    energyKj: 1224
     protein_g: 5.5
     fat_g: 22.8
     satFat_g: 3.1
-    carbs_g: 18.4
+    carbs_g: 17.9
     fiber_g: 4.3
     sugar_g: 7.9
     sodium_mg: 877
-    availableCarb_g: 14.1
+    availableCarb_g: 13.6
   glycemic:
     gi: 32
     gl: 3
@@ -157,7 +157,7 @@ nutrition:
     penalties:
       satFat: 5.3
       freeSugar: 0.3
-      sodium: 13.1
+      sodium: 13
     coverage: 0.97
     energySources:
       - name: "extra virgin olive oil"
@@ -177,9 +177,9 @@ nutrition:
     magnesium: 12
     vitC: 11
   processing:
-    minimallyProcessedPct: 77.6
-    ultraProcessedPct: 19.7
-    band: moderately-processed
+    minimallyProcessedPct: 77.3
+    ultraProcessedPct: 20
+    band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
       - "plant-based whipping cream"
@@ -188,21 +188,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 28.545
+    load: 28.556
     estimatedShare: 0.041
     ratios:
-      oligos: 28.545
+      oligos: 28.556
       fructose: 0.048
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 5.285
-      gos_g: 0.518
+      fructan_g: 5.286
+      gos_g: 0.521
       excessFructose_g: 0.007
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 5.811
+      total_g: 5.814
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

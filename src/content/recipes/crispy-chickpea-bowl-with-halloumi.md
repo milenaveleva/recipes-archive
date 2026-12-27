@@ -100,23 +100,23 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 774
-    energyKj: 3238
+    energyKcal: 775
+    energyKj: 3244
     protein_g: 42
     fat_g: 49
     satFat_g: 23.9
-    carbs_g: 45.2
+    carbs_g: 44.8
     fiber_g: 7.9
     sugar_g: 16.8
     sodium_mg: 1290
-    availableCarb_g: 37.2
+    availableCarb_g: 36.8
   glycemic:
     gi: 34
     gl: 12
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: C
     points: 3
@@ -132,10 +132,10 @@ nutrition:
     score: 5
     band: moderate
     nrf: 22.5
-    nr: 45.2
+    nr: 45.1
     lim: 22.7
     penalties:
-      satFat: 15.5
+      satFat: 15.4
       freeSugar: 0
       sodium: 7.2
     coverage: 1
@@ -145,7 +145,7 @@ nutrition:
       - name: "chickpeas"
         pct: 20
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -171,7 +171,7 @@ nutrition:
     iron: 15
     choline: 12
   processing:
-    minimallyProcessedPct: 55.9
+    minimallyProcessedPct: 56
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

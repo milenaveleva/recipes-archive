@@ -33,8 +33,8 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 956
+    energyKcal: 233
+    energyKj: 973
     protein_g: 9.3
     fat_g: 7.6
     satFat_g: 3.7
@@ -63,19 +63,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.9
-    nr: 34.6
-    lim: 13.7
+    nrf: 20.5
+    nr: 34
+    lim: 13.5
     penalties:
-      satFat: 8.2
+      satFat: 8
       freeSugar: 1.1
-      sodium: 4.4
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "sugar-free wholemeal biscuits"
-        pct: 54
+        pct: 53
       - name: "plain yogurt"
-        pct: 46
+        pct: 47
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -87,8 +87,8 @@ nutrition:
     phosphorus: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 46.2
-    ultraProcessedPct: 53.8
+    minimallyProcessedPct: 47.1
+    ultraProcessedPct: 52.9
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

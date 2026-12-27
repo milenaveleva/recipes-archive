@@ -19,7 +19,7 @@ ingredients:
     quantity: 1.75
     unit: cups
     item: oat flour
-    grams: 160
+    grams: 182
     milliliters: 414.029
     fdcId: 89030190
     matchConfidence: high
@@ -114,23 +114,23 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 621
-    energyKj: 2598
-    protein_g: 11.2
-    fat_g: 5
+    energyKcal: 643
+    energyKj: 2690
+    protein_g: 11.9
+    fat_g: 5.4
     satFat_g: 1
-    carbs_g: 138.1
-    fiber_g: 9.8
-    sugar_g: 63.5
-    sodium_mg: 5
-    availableCarb_g: 126.3
+    carbs_g: 141.8
+    fiber_g: 10.3
+    sugar_g: 63.6
+    sodium_mg: 6
+    availableCarb_g: 129.5
   glycemic:
     gi: 63
-    gl: 79
+    gl: 81
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: C
     points: 5
@@ -144,37 +144,37 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 8.9
-    nr: 24.2
-    lim: 15.2
+    nrf: 9.8
+    nr: 24.6
+    lim: 14.8
     penalties:
       satFat: 0.8
-      freeSugar: 14.4
+      freeSugar: 13.9
       sodium: 0
     coverage: 1
     energySources:
-      - name: "raw honey"
-        pct: 28
       - name: "oat flour"
-        pct: 25
+        pct: 27
+      - name: "raw honey"
+        pct: 27
       - name: "brown rice flour"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 142
-    copper: 48
-    selenium: 38
-    magnesium: 33
-    niacin: 29
-    thiamin: 28
-    phosphorus: 28
-    iron: 24
-    zinc: 24
-    vitB6: 21
+    manganese: 150
+    copper: 50
+    selenium: 42
+    magnesium: 35
+    niacin: 31
+    thiamin: 30
+    phosphorus: 30
+    iron: 25
+    zinc: 25
+    vitB6: 22
     pantothenicAcid: 17
-    riboflavin: 13
-    potassium: 13
+    riboflavin: 14
+    potassium: 14
     vitC: 11
   processing:
     minimallyProcessedPct: 100
@@ -189,18 +189,18 @@ nutrition:
     load: 38.329
     estimatedShare: 0.291
     ratios:
-      oligos: 3.073
+      oligos: 3.192
       fructose: 29.305
       polyols: 9.024
       lactose: 0
     perServing:
-      fructan_g: 0.549
-      gos_g: 0.201
+      fructan_g: 0.568
+      gos_g: 0.218
       excessFructose_g: 4.396
       lactose_g: 0
       sorbitol_g: 1.805
       mannitol_g: 0
-      total_g: 6.951
+      total_g: 6.987
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

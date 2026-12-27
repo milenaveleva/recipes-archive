@@ -97,11 +97,11 @@ nutrition:
     protein_g: 2.3
     fat_g: 2.2
     satFat_g: 0.3
-    carbs_g: 9.1
+    carbs_g: 9
     fiber_g: 2
     sugar_g: 2.7
     sodium_mg: 0
-    availableCarb_g: 6.5
+    availableCarb_g: 6.4
   glycemic:
     gi: 32
     gl: 2
@@ -125,7 +125,7 @@ nutrition:
     band: excellent
     nrf: 171.5
     nr: 174.4
-    lim: 2.8
+    lim: 2.9
     penalties:
       satFat: 2.8
       freeSugar: 0

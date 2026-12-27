@@ -102,19 +102,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 251
-    energyKj: 1051
+    energyKcal: 252
+    energyKj: 1056
     protein_g: 9.5
     fat_g: 7.8
     satFat_g: 4.2
-    carbs_g: 39.4
+    carbs_g: 38.3
     fiber_g: 7
     sugar_g: 13.4
     sodium_mg: 233
-    availableCarb_g: 32
+    availableCarb_g: 30.8
   glycemic:
     gi: 57
-    gl: 18
+    gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -132,8 +132,8 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.2
-    nr: 76.7
+    nrf: 63.9
+    nr: 76.4
     lim: 12.5
     penalties:
       satFat: 8.4
@@ -142,7 +142,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "waxy potatoes"
-        pct: 34
+        pct: 33
       - name: "fat-free Greek yogurt"
         pct: 24
       - name: "eggs"
@@ -170,8 +170,8 @@ nutrition:
     zinc: 11
     calcium: 10
   processing:
-    minimallyProcessedPct: 99.1
-    ultraProcessedPct: 0.9
+    minimallyProcessedPct: 98.6
+    ultraProcessedPct: 1.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

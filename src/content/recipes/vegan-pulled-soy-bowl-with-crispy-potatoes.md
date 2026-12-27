@@ -131,20 +131,20 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 676
-    energyKj: 2828
+    energyKcal: 678
+    energyKj: 2835
     protein_g: 29.7
     fat_g: 35
     satFat_g: 9.1
-    carbs_g: 67.8
+    carbs_g: 66.4
     fiber_g: 14.6
     sugar_g: 7.3
     sodium_mg: 719
-    availableCarb_g: 53.3
+    availableCarb_g: 51.8
   glycemic:
-    gi: 70
-    gl: 37
-    giBand: high
+    gi: 69
+    gl: 36
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 98
@@ -162,11 +162,11 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.6
-    nr: 54
-    lim: 11.4
+    nrf: 42.5
+    nr: 53.8
+    lim: 11.3
     penalties:
-      satFat: 6.8
+      satFat: 6.7
       freeSugar: 0
       sodium: 4.6
     coverage: 1
@@ -174,7 +174,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 33
       - name: "baking potatoes"
-        pct: 28
+        pct: 27
       - name: "vegan pulled soy pieces"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
@@ -198,8 +198,8 @@ nutrition:
     calcium: 17
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 62.5
-    ultraProcessedPct: 36.8
+    minimallyProcessedPct: 62.1
+    ultraProcessedPct: 37.2
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

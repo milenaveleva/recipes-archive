@@ -111,8 +111,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1169
+    energyKcal: 280
+    energyKj: 1171
     protein_g: 16.4
     fat_g: 19.1
     satFat_g: 9
@@ -143,8 +143,8 @@ nutrition:
     score: 4
     band: low
     nrf: 12.6
-    nr: 36.8
-    lim: 24.2
+    nr: 36.7
+    lim: 24.1
     penalties:
       satFat: 16.1
       freeSugar: 0
@@ -152,7 +152,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "quark"
-        pct: 34
+        pct: 33
       - name: "sheep's curd cheese"
         pct: 24
       - name: "extra virgin olive oil"
@@ -171,8 +171,8 @@ nutrition:
     zinc: 13
     copper: 12
   processing:
-    minimallyProcessedPct: 70.5
-    ultraProcessedPct: 5.6
+    minimallyProcessedPct: 70.3
+    ultraProcessedPct: 5.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

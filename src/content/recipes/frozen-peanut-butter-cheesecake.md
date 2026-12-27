@@ -21,7 +21,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based cooking cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: high
@@ -129,7 +129,7 @@ ingredients:
     unit: ml
     item: plant-based cooking cream
     note: at room temperature
-    grams: 75
+    grams: 76.1
     milliliters: 75
     fdcId: 82011214
     matchConfidence: high
@@ -149,15 +149,15 @@ nutrition:
     energyKcal: 428
     energyKj: 1790
     protein_g: 9
-    fat_g: 29.9
+    fat_g: 30
     satFat_g: 11.4
-    carbs_g: 31.3
+    carbs_g: 31.1
     fiber_g: 1.8
     sugar_g: 24.2
     sodium_mg: 157
-    availableCarb_g: 29.5
+    availableCarb_g: 29.4
   glycemic:
-    gi: 48
+    gi: 49
     gl: 14
     giBand: low
     glBand: medium
@@ -165,7 +165,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: E
-    points: 23
+    points: 22
     category: general
     version: "2023"
     coverage: 1
@@ -198,12 +198,12 @@ nutrition:
     vitE: 22
     manganese: 17
     copper: 15
-    vitA: 13
+    vitA: 14
     magnesium: 12
     riboflavin: 10
   processing:
-    minimallyProcessedPct: 51
-    ultraProcessedPct: 49
+    minimallyProcessedPct: 50.9
+    ultraProcessedPct: 49.1
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -216,10 +216,10 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.816
-    estimatedShare: 0.783
+    load: 0.818
+    estimatedShare: 0.781
     ratios:
-      oligos: 0.816
+      oligos: 0.818
       fructose: 0.611
       polyols: 0
       lactose: 0.001
@@ -230,7 +230,7 @@ nutrition:
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.337
+      total_g: 0.338
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

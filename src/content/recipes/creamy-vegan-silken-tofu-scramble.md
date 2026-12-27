@@ -87,16 +87,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 699
+    energyKcal: 168
+    energyKj: 705
     protein_g: 11.9
     fat_g: 8.4
     satFat_g: 1.3
-    carbs_g: 12.8
+    carbs_g: 12.7
     fiber_g: 3.7
     sugar_g: 4.8
     sodium_mg: 974
-    availableCarb_g: 9.1
+    availableCarb_g: 9
   glycemic:
     gi: 13
     gl: 1
@@ -118,13 +118,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
-    nr: 70.3
-    lim: 29.1
+    nrf: 40.8
+    nr: 69.7
+    lim: 28.9
     penalties:
-      satFat: 3.8
+      satFat: 3.7
       freeSugar: 0
-      sodium: 25.4
+      sodium: 25.1
     coverage: 1
     energySources:
       - name: "silken tofu"
@@ -151,7 +151,7 @@ nutrition:
     vitE: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 38.1
+    minimallyProcessedPct: 37.7
     ultraProcessedPct: 0
     band: moderately-processed
     containsUltraProcessed: false

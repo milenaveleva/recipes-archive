@@ -45,7 +45,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: Dijon mustard
-    grams: 30
+    grams: 31.1
     milliliters: 29.5736
     fdcId: 82011013
     matchConfidence: high
@@ -102,14 +102,14 @@ nutrition:
     protein_g: 12
     fat_g: 5.2
     satFat_g: 1
-    carbs_g: 21
+    carbs_g: 20.5
     fiber_g: 3.9
     sugar_g: 2.3
-    sodium_mg: 109
-    availableCarb_g: 17.2
+    sodium_mg: 113
+    availableCarb_g: 16.6
   glycemic:
-    gi: 68
-    gl: 12
+    gi: 67
+    gl: 11
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -128,17 +128,17 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.5
+    nrf: 67.4
     nr: 73.2
-    lim: 5.7
+    lim: 5.8
     penalties:
       satFat: 2.9
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "waxy potatoes"
-        pct: 45
+        pct: 44
       - name: "extra firm tofu"
         pct: 39
       - name: "Greek yogurt"
@@ -161,7 +161,7 @@ nutrition:
     riboflavin: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 55.9
+    minimallyProcessedPct: 55.7
     ultraProcessedPct: 1.3
     band: minimally-processed
     containsUltraProcessed: true

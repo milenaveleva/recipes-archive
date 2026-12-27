@@ -67,7 +67,7 @@ ingredients:
     quantity: 150
     unit: ml
     item: plant-based cooking cream
-    grams: 150
+    grams: 152.2
     milliliters: 150
     fdcId: 82011214
     matchConfidence: high
@@ -127,11 +127,11 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 204
-    energyKj: 852
+    energyKcal: 205
+    energyKj: 859
     protein_g: 6
-    fat_g: 15.2
-    satFat_g: 2.3
+    fat_g: 15.3
+    satFat_g: 2.4
     carbs_g: 13.2
     fiber_g: 3.8
     sugar_g: 5.6
@@ -158,13 +158,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.6
-    nr: 66.7
-    lim: 25
+    nrf: 41.4
+    nr: 66.3
+    lim: 24.8
     penalties:
-      satFat: 5.8
+      satFat: 5.7
       freeSugar: 0.4
-      sodium: 18.9
+      sodium: 18.7
     coverage: 0.96
     energySources:
       - name: "extra virgin olive oil"
@@ -193,8 +193,8 @@ nutrition:
     thiamin: 11
     choline: 11
   processing:
-    minimallyProcessedPct: 67.9
-    ultraProcessedPct: 28.3
+    minimallyProcessedPct: 67.7
+    ultraProcessedPct: 28.5
     band: highly-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
@@ -207,18 +207,18 @@ nutrition:
     load: 20.81
     estimatedShare: 0.016
     ratios:
-      oligos: 10.48
+      oligos: 10.491
       fructose: 0.913
       polyols: 20.81
       lactose: 0
     perServing:
       fructan_g: 1.909
-      gos_g: 0.258
+      gos_g: 0.261
       excessFructose_g: 0.137
       lactose_g: 0
       sorbitol_g: 0.069
       mannitol_g: 4.162
-      total_g: 6.535
+      total_g: 6.538
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

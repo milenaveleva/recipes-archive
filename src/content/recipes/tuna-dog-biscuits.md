@@ -49,7 +49,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: whole-wheat flour
-    grams: 8
+    grams: 7.5
     milliliters: 14.7868
     fdcId: 790085
     matchConfidence: medium
@@ -70,7 +70,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 11
-    energyKj: 46
+    energyKj: 45
     protein_g: 1.1
     fat_g: 0.3
     satFat_g: 0.1
@@ -100,7 +100,7 @@ nutrition:
     score: 6
     band: moderate
     nrf: 41.8
-    nr: 49.2
+    nr: 49.3
     lim: 7.4
     penalties:
       satFat: 3
@@ -117,7 +117,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 70.2
+    minimallyProcessedPct: 70.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
@@ -126,10 +126,10 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.045
+    load: 0.044
     estimatedShare: 0
     ratios:
-      oligos: 0.045
+      oligos: 0.044
       fructose: 0
       polyols: 0
       lactose: 0

@@ -182,7 +182,7 @@ ingredients:
     quantity: 2
     unit: tsp
     item: Dijon mustard
-    grams: 10
+    grams: 10.4
     milliliters: 9.85784
     fdcId: 82011013
     matchConfidence: high
@@ -219,16 +219,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1478
+    energyKcal: 354
+    energyKj: 1483
     protein_g: 22.7
     fat_g: 9.5
     satFat_g: 1.1
-    carbs_g: 55
+    carbs_g: 54.5
     fiber_g: 21.2
     sugar_g: 5.2
-    sodium_mg: 591
-    availableCarb_g: 33.3
+    sodium_mg: 593
+    availableCarb_g: 32.8
   glycemic:
     gi: 19
     gl: 6
@@ -250,8 +250,8 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 93.3
-    nr: 102.3
+    nrf: 93
+    nr: 102.1
     lim: 9.1
     penalties:
       satFat: 1.6
@@ -260,11 +260,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "French green lentils"
-        pct: 60
+        pct: 59
       - name: "hemp seeds"
         pct: 13
       - name: "tahini"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -276,7 +276,7 @@ nutrition:
     niacin: 42
     phosphorus: 40
     zinc: 39
-    magnesium: 35
+    magnesium: 36
     thiamin: 33
     vitB6: 28
     folate: 28
@@ -288,7 +288,7 @@ nutrition:
     vitE: 13
     calcium: 10
   processing:
-    minimallyProcessedPct: 97.1
+    minimallyProcessedPct: 97
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

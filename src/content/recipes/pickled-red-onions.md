@@ -107,7 +107,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 20
-    energyKj: 82
+    energyKj: 83
     protein_g: 0.7
     fat_g: 0.1
     satFat_g: 0
@@ -137,19 +137,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76
-    nr: 88.8
-    lim: 12.7
+    nrf: 75.1
+    nr: 87.7
+    lim: 12.6
     penalties:
       satFat: 0.4
-      freeSugar: 11.8
+      freeSugar: 11.6
       sodium: 0.6
     coverage: 1
     energySources:
       - name: "small-medium red onions"
         pct: 66
       - name: "honey"
-        pct: 24
+        pct: 23
       - name: "red chilli pepper"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)

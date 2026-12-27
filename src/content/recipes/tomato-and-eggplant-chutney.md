@@ -111,17 +111,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 28.3
-    nr: 56.5
+    nrf: 28.2
+    nr: 56.4
     lim: 28.2
     penalties:
       satFat: 2.5
-      freeSugar: 25.4
+      freeSugar: 25.3
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "soft brown sugar"
-        pct: 52
+        pct: 51
       - name: "garlic-infused olive oil"
         pct: 25
       - name: "roma tomatoes"
