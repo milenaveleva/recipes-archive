@@ -99,10 +99,10 @@ ingredients:
     liquid: kept
 nutrition:
   perServing:
-    energyKcal: 212
-    energyKj: 886
+    energyKcal: 209
+    energyKj: 875
     protein_g: 13.8
-    fat_g: 0.7
+    fat_g: 0.8
     satFat_g: 0.2
     carbs_g: 40.6
     fiber_g: 7.9
@@ -130,20 +130,20 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 70.5
-    nr: 79.2
-    lim: 8.8
+    nrf: 71.3
+    nr: 80.2
+    lim: 8.9
     penalties:
       satFat: 0.4
       freeSugar: 0.4
-      sodium: 8
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "brown lentils"
-        pct: 80
-      - name: "carrot"
-        pct: 6
+        pct: 81
       - name: "onion"
+        pct: 7
+      - name: "carrot"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
@@ -165,8 +165,8 @@ nutrition:
     choline: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 96
-    ultraProcessedPct: 4
+    minimallyProcessedPct: 97.2
+    ultraProcessedPct: 2.8
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

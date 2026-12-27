@@ -119,28 +119,29 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 114
-    energyKj: 477
+    energyKcal: 106
+    energyKj: 444
     protein_g: 4
     fat_g: 1.4
     satFat_g: 0.2
     carbs_g: 24.5
-    fiber_g: 6.4
-    sugar_g: 8.7
+    fiber_g: 10.3
+    sugar_g: 9.9
     sodium_mg: 463
-    availableCarb_g: 18.1
+    availableCarb_g: 14.2
   glycemic:
-    gi: 26
+    gi: 35
     gl: 4
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 4
+    measuredGiPct: 5
   nutriScore:
-    withheld: true
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.75
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -149,21 +150,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.4
-    nr: 101.9
-    lim: 19.5
+    nrf: 101.5
+    nr: 122.3
+    lim: 20.7
     penalties:
-      satFat: 0.9
-      freeSugar: 0.9
-      sodium: 17.7
-    coverage: 0.8
+      satFat: 1
+      freeSugar: 0.8
+      sodium: 19
+    coverage: 0.86
     energySources:
       - name: "dried red chillies"
-        pct: 42
+        pct: 45
       - name: "lemongrass"
-        pct: 20
+        pct: 14
       - name: "shallot"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
@@ -178,7 +179,7 @@ nutrition:
     potassium: 13
     magnesium: 12
   processing:
-    minimallyProcessedPct: 96.4
+    minimallyProcessedPct: 96.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

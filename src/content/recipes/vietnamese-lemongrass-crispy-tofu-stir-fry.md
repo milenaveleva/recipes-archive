@@ -126,50 +126,50 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 801
-    energyKj: 3353
+    energyKcal: 794
+    energyKj: 3321
     protein_g: 43.4
     fat_g: 33.3
     satFat_g: 4.3
     carbs_g: 86.7
-    fiber_g: 9.2
-    sugar_g: 9.1
+    fiber_g: 13.1
+    sugar_g: 10.3
     sodium_mg: 536
-    availableCarb_g: 77.5
+    availableCarb_g: 73.7
   glycemic:
-    gi: 65
+    gi: 69
     gl: 48
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 83
   nutriScore:
     grade: A
     points: -1
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.021
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 46.9
-    nr: 53.3
+    nrf: 49.1
+    nr: 55.5
     lim: 6.4
     penalties:
       satFat: 2.7
       freeSugar: 0.8
       sodium: 2.9
-    coverage: 0.97
+    coverage: 0.98
     energySources:
       - name: "firm tofu"
-        pct: 38
+        pct: 39
       - name: "brown jasmine rice"
-        pct: 33
+        pct: 34
       - name: "sunflower oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -194,7 +194,7 @@ nutrition:
     potassium: 23
     vitC: 18
   processing:
-    minimallyProcessedPct: 60.5
+    minimallyProcessedPct: 60.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

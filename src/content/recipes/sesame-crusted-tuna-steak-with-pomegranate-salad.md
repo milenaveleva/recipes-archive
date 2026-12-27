@@ -197,7 +197,7 @@ nutrition:
     points: -4
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -206,14 +206,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.7
+    nrf: 47.8
     nr: 58.6
     lim: 10.9
     penalties:
       satFat: 3.1
-      freeSugar: 4.1
+      freeSugar: 4
       sodium: 3.8
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "fresh tuna steaks"
         pct: 47

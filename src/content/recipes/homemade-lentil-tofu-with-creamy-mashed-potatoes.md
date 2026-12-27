@@ -156,10 +156,10 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 532
-    energyKj: 2226
+    energyKcal: 530
+    energyKj: 2216
     protein_g: 21.6
-    fat_g: 15.8
+    fat_g: 15.9
     satFat_g: 2.5
     carbs_g: 80.8
     fiber_g: 11.5
@@ -186,8 +186,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
-    nr: 46.3
+    nrf: 40.6
+    nr: 46.5
     lim: 5.9
     penalties:
       satFat: 2.4
@@ -223,8 +223,8 @@ nutrition:
     vitB12: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 92.8
-    ultraProcessedPct: 1.5
+    minimallyProcessedPct: 93.2
+    ultraProcessedPct: 1.1
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

@@ -130,29 +130,29 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 634
-    energyKj: 2654
+    energyKcal: 629
+    energyKj: 2630
     protein_g: 50.9
     fat_g: 16.2
     satFat_g: 2
     carbs_g: 73.4
-    fiber_g: 4.3
-    sugar_g: 5.7
+    fiber_g: 7.2
+    sugar_g: 6.6
     sodium_mg: 1588
-    availableCarb_g: 69.1
+    availableCarb_g: 66.2
   glycemic:
-    gi: 63
+    gi: 65
     gl: 42
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 89
   nutriScore:
     grade: B
     points: 1
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
@@ -161,21 +161,21 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 35.2
-    nr: 48.1
-    lim: 13
+    nrf: 37.2
+    nr: 50.2
+    lim: 13.1
     penalties:
       satFat: 1.6
       freeSugar: 0.5
-      sodium: 10.9
-    coverage: 0.97
+      sodium: 11
+    coverage: 0.98
     energySources:
       - name: "brown jasmine rice"
         pct: 43
       - name: "cod fillet"
-        pct: 28
+        pct: 29
       - name: "sunflower oil"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:

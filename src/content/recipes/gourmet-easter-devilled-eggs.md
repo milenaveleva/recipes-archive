@@ -86,7 +86,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 44
-    energyKj: 186
+    energyKj: 185
     protein_g: 4.1
     fat_g: 2.8
     satFat_g: 0.9
@@ -115,13 +115,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.8
-    nr: 75.3
-    lim: 28.5
+    nrf: 47
+    nr: 75.7
+    lim: 28.7
     penalties:
-      satFat: 10.1
+      satFat: 10.2
       freeSugar: 0
-      sodium: 18.4
+      sodium: 18.5
     coverage: 1
     energySources:
       - name: "eggs"
@@ -136,8 +136,8 @@ nutrition:
     selenium: 14
     choline: 11
   processing:
-    minimallyProcessedPct: 83.8
-    ultraProcessedPct: 11.7
+    minimallyProcessedPct: 84.2
+    ultraProcessedPct: 11.3
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:

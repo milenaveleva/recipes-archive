@@ -57,6 +57,7 @@ import { loadCofid } from './lib/cofid.mjs';
 import { loadAfcd } from './lib/afcd.mjs';
 import { loadSwiss } from './lib/swiss.mjs';
 import { loadMext } from './lib/mext.mjs';
+import { readTable as readTaiwan } from './lib/tables/taiwan.mjs';
 
 const P = (rel) => fileURLToPath(new URL(rel, import.meta.url));
 const FOODS_PATH = P('../src/data/usda-foods.json');
@@ -259,12 +260,27 @@ const FAT_SCALED = new Set([...FAT_FRACTIONS, 'vitE_mg', 'ala_g', 'epa_g', 'dha_
  *     scales by energy (target kcal ÷ relative kcal), for a label-data food that reports no water,
  *     so a dried or concentrated form follows its relative's solids through their energy.
  *     Marked 'ESTIMATED:<basis>:<SOURCE>:<code>'.
+ *   { ref, values: { field: value }, note } — a published analysis of the same food outside the
+ *     food tables, converted to the record's state in the note: 'ESTIMATED:literature:<ref>'.
+ *   { upperBound: [fields], note } — a sugar no analysis reports, set to the food's available
+ *     carbohydrate (total carbohydrate − fibre − polyols), the most it can be, so the estimate
+ *     never lowers a limit score: 'ESTIMATED:upper-bound:available-carbohydrate'.
  */
 function estimatePass(f, n, fill, est, lookup, byId) {
   const val = (k) => (has(n, k) ? n[k] : fill[k]?.[0]);
   const missing = (k) => !has(n, k) && !fill[k];
   if (est.zero) {
     for (const k of est.zero) if (missing(k)) fill[k] = [0, 'ZERO:reviewed'];
+    return;
+  }
+  if (est.values) {
+    for (const [k, v] of Object.entries(est.values)) if (missing(k)) fill[k] = [sig(v), `ESTIMATED:literature:${est.ref}`];
+    return;
+  }
+  if (est.upperBound) {
+    if (!Number.isFinite(val('carbs_g')) || !Number.isFinite(val('fiber_g'))) throw new Error(`estimate ${f.fdcId}: an upper bound needs carbohydrate and fibre`);
+    const available = val('carbs_g') - val('fiber_g') - (val('polyol_g') ?? 0);
+    for (const k of est.upperBound) if (missing(k)) fill[k] = [sig(Math.max(0, available)), 'ESTIMATED:upper-bound:available-carbohydrate'];
     return;
   }
   // A USDA relative may carry fields as fills of an earlier run (usda-foods.json stores `n`
@@ -303,7 +319,7 @@ function estimatePass(f, n, fill, est, lookup, byId) {
 
 // ---------------------------------------------------------------- main
 
-function main() {
+async function main() {
   const foods = JSON.parse(readFileSync(FOODS_PATH, 'utf8'));
   const crosswalk = JSON.parse(readFileSync(CROSSWALK_PATH, 'utf8'));
   const estimates = JSON.parse(readFileSync(ESTIMATES_PATH, 'utf8'));
@@ -317,6 +333,8 @@ function main() {
   const afcd = loadAfcd({ log });
   const swiss = loadSwiss({ log });
   const japan = loadMext({ log });
+  log('Reading the Taiwan Food Nutrition Database…');
+  const taiwan = new Map((await readTaiwan({ root: P('./data-raw/tables/taiwan/') })).map((r) => [String(r.code), r]));
   const byId = new Map(foods.map((f) => [f.fdcId, f]));
 
   // Identical-description FDC twins of each USDA food (other analyses of the same food).
@@ -338,6 +356,14 @@ function main() {
       if (r) return fdcVector(r).n;
       const f = byId.get(Number(code));
       return f && originals(f);
+    }
+    // A Taiwan food by its own code (letter-led, e.g. E7701001): only its analysed values, and
+    // sums the reader adds up from analysed single sugars or fatty acids.
+    if (source === 'TW-FDA' && !/^\d+$/.test(String(code))) {
+      const r = taiwan.get(String(code));
+      if (!r) return undefined;
+      const SUMS = new Set(['sugar_g', 'satFat_g', 'monoFat_g', 'polyFat_g']);
+      return Object.fromEntries(Object.entries(r.per100g).filter(([k]) => r.quality?.[k] === 'analytical' || (SUMS.has(k) && r.quality?.[k] === 'calculated')));
     }
     // National tables bundled whole into usda-foods.json (no raw reader here): the bundled
     // record's own values, by its fdcId, for estimates only.

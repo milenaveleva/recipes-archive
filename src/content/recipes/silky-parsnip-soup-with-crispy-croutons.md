@@ -183,7 +183,7 @@ nutrition:
     satFat_g: 0.9
     carbs_g: 48.3
     fiber_g: 9.9
-    sugar_g: 11.4
+    sugar_g: 11.5
     sodium_mg: 192
     availableCarb_g: 38.4
   glycemic:
@@ -198,7 +198,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
@@ -213,7 +213,7 @@ nutrition:
       satFat: 1.6
       freeSugar: 0.8
       sodium: 3.1
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "parsnips"
         pct: 27

@@ -753,6 +753,8 @@
    "fv": true
   },
   "168573": {
+   "fs": 0,
+   "fsRule": "intact-plant",
    "fv": true
   },
   "168574": {
@@ -2222,6 +2224,8 @@
    "fv": true
   },
   "170095": {
+   "fs": 0,
+   "fsRule": "intact-plant",
    "fv": true
   },
   "170096": {
@@ -3042,6 +3046,10 @@
    "fs": 0,
    "fsRule": "intact-plant",
    "trans": "natural"
+  },
+  "171322": {
+   "fs": 0,
+   "fsRule": "intact-plant"
   },
   "171323": {
    "fs": 0,
@@ -5619,6 +5627,8 @@
    "fv": true
   },
   "81006105": {
+   "fs": 0,
+   "fsRule": "intact-plant",
    "fv": true
   },
   "81006106": {

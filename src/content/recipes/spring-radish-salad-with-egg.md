@@ -103,7 +103,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -1.1
     band: anti-inflammatory
@@ -118,7 +118,7 @@ nutrition:
       satFat: 8.8
       freeSugar: 0.3
       sodium: 3.6
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "eggs"
         pct: 62

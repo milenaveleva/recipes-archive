@@ -182,7 +182,7 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory

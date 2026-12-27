@@ -113,29 +113,29 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 637
-    energyKj: 2666
+    energyKcal: 633
+    energyKj: 2650
     protein_g: 43.2
     fat_g: 19.9
     satFat_g: 2.8
     carbs_g: 73.2
-    fiber_g: 3.5
-    sugar_g: 8.6
+    fiber_g: 5.5
+    sugar_g: 9.2
     sodium_mg: 2267
-    availableCarb_g: 69.7
+    availableCarb_g: 67.7
   glycemic:
-    gi: 66
+    gi: 68
     gl: 44
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 96
   nutriScore:
     grade: C
     points: 3
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -144,19 +144,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.7
-    nr: 46.5
-    lim: 19.7
+    nrf: 28
+    nr: 47.9
+    lim: 19.8
     penalties:
       satFat: 2.2
       freeSugar: 2.1
-      sodium: 15.5
-    coverage: 0.98
+      sodium: 15.6
+    coverage: 0.99
     energySources:
       - name: "brown jasmine rice"
-        pct: 42
+        pct: 43
       - name: "sea bass fillets"
-        pct: 27
+        pct: 28
       - name: "sunflower oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)

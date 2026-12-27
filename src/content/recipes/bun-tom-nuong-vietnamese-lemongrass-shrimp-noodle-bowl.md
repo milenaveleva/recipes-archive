@@ -157,29 +157,29 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 763
-    energyKj: 3192
+    energyKcal: 760
+    energyKj: 3180
     protein_g: 49.1
     fat_g: 27.2
     satFat_g: 3.2
     carbs_g: 86.8
-    fiber_g: 12.6
-    sugar_g: 18.4
+    fiber_g: 14.1
+    sugar_g: 18.9
     sodium_mg: 2371
-    availableCarb_g: 74.1
+    availableCarb_g: 72.7
   glycemic:
-    gi: 48
+    gi: 49
     gl: 33
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 2
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
@@ -188,14 +188,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 36.3
-    nr: 54.2
-    lim: 17.9
+    nrf: 37.1
+    nr: 55.1
+    lim: 18
     penalties:
       satFat: 2.1
       freeSugar: 2.3
-      sodium: 13.5
-    coverage: 0.98
+      sodium: 13.6
+    coverage: 0.99
     energySources:
       - name: "whole-wheat thin noodles"
         pct: 36

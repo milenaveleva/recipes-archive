@@ -131,7 +131,7 @@ nutrition:
     satFat_g: 7.5
     carbs_g: 49.2
     fiber_g: 7.2
-    sugar_g: 7.5
+    sugar_g: 8.2
     sodium_mg: 388
     availableCarb_g: 42
   glycemic:
@@ -162,7 +162,7 @@ nutrition:
       satFat: 5.6
       freeSugar: 0
       sodium: 2.5
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "potatoes"
         pct: 23
