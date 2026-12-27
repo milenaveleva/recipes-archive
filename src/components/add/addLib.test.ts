@@ -833,3 +833,17 @@ describe('withInferredPrep: juiced lines', () => {
     expect(rows[0].prep).toBe('blended');
   });
 });
+
+describe('reparseRows keeps an edited line in its group', () => {
+  it('gives a rewritten grouped line the group of the row it replaces', () => {
+    const rows = [buildRow('200 g pasta'), { ...buildRow('2 tbsp tahini'), group: 'For the dressing' }, { ...buildRow('1 lemon, juiced'), group: 'For the dressing' }];
+    const next = reparseRows('200 g pasta\n3 tbsp tahini\n1 lemon, juiced', rows);
+    expect(next.map((r) => r.group)).toEqual([undefined, 'For the dressing', 'For the dressing']);
+  });
+
+  it('puts a line added at the end of a group into that group', () => {
+    const rows = [{ ...buildRow('2 tbsp tahini'), group: 'For the dressing' }];
+    const next = reparseRows('2 tbsp tahini\n1 tsp maple syrup', rows);
+    expect(next[1].group).toBe('For the dressing');
+  });
+});

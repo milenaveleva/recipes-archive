@@ -236,7 +236,20 @@ export function reparseRows(text: string, existing: IngredientRow[]): Ingredient
     list.push(r);
     pool.set(r.raw, list);
   }
-  return splitLines(text).map((line) => pool.get(line)?.shift() ?? buildRow(line));
+  const out: IngredientRow[] = [];
+  splitLines(text).forEach((line, i) => {
+    const kept = pool.get(line)?.shift();
+    if (kept) {
+      out.push(kept);
+      return;
+    }
+    // An edited or added line stays in the group of the row it replaces, else of the line above it.
+    const row = buildRow(line);
+    const group = existing[i]?.group ?? out[i - 1]?.group;
+    if (group) row.group = group;
+    out.push(row);
+  });
+  return out;
 }
 
 /** Split a USDA portion label ("2 tablespoon", "0.25 cup", "1 clove") into its
@@ -434,13 +447,17 @@ export function normalizeRows(
   const same = (a: NormalizableLine, b: NormalizableLine) =>
     a.raw === b.raw && (a.fdcId ?? null) === (b.fdcId ?? null) && (a.grams ?? null) === (b.grams ?? null) && !!a.exclude === !!b.exclude;
   const used = new Set<number>();
-  const out = value.ingredients.map((line) => {
-    const i = lines.findIndex((l, k) => !used.has(k) && same(l, line));
+  const out: IngredientRow[] = [];
+  value.ingredients.forEach((line, k) => {
+    const i = lines.findIndex((l, j) => !used.has(j) && same(l, line));
     if (i >= 0) {
       used.add(i);
-      return rows[i];
+      out.push(rows[i]);
+      return;
     }
     const row = buildRow(line.raw);
+    const group = rows[k]?.group ?? out[k - 1]?.group;
+    if (group) row.group = group;
     if (line.fdcId != null) Object.assign(row, selectMatch(row, line.fdcId));
     if (line.grams != null) row.grams = line.grams;
     row.excludeFromNutrition = !!line.exclude;
@@ -451,7 +468,7 @@ export function normalizeRows(
     if (line.proxyOk) row.proxyFdcId = row.selectedFdcId;
     if (line.eatenFraction != null) row.eatenFraction = line.eatenFraction;
     if (line.canned) row.canned = true;
-    return row;
+    out.push(row);
   });
   // The method is written back only when a step changed, so its own line structure survives.
   const stepsChanged = (value.steps ?? []).length !== steps.length || (value.steps ?? []).some((st, i) => st !== steps[i]);
