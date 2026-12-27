@@ -119,7 +119,7 @@ nutrition:
     carbs_g: 31
     fiber_g: 5.3
     sugar_g: 14.7
-    sodium_mg: 44
+    sodium_mg: 23
     availableCarb_g: 25.7
   glycemic:
     gi: 40
@@ -141,13 +141,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 19.1
+    nrf: 19.4
     nr: 30
-    lim: 10.8
+    lim: 10.6
     penalties:
       satFat: 5.4
       freeSugar: 5
-      sodium: 0.4
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "cashews"
@@ -176,7 +176,7 @@ nutrition:
     potassium: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 94.5
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

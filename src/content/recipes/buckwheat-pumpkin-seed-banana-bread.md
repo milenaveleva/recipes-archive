@@ -125,7 +125,7 @@ nutrition:
     carbs_g: 26.6
     fiber_g: 4.7
     sugar_g: 6.1
-    sodium_mg: 147
+    sodium_mg: 139
     availableCarb_g: 21.9
   glycemic:
     gi: 52
@@ -147,13 +147,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.3
+    nrf: 43.4
     nr: 50
-    lim: 6.7
+    lim: 6.6
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 2.7
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
@@ -176,7 +176,7 @@ nutrition:
     potassium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 96.1
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

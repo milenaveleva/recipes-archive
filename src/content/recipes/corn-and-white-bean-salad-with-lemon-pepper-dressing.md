@@ -215,7 +215,7 @@ nutrition:
     carbs_g: 32.3
     fiber_g: 10.1
     sugar_g: 9.3
-    sodium_mg: 18
+    sodium_mg: 9
     availableCarb_g: 22.2
   glycemic:
     gi: 39
@@ -238,13 +238,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.4
+    nrf: 45.5
     nr: 51
-    lim: 5.7
+    lim: 5.6
     penalties:
       satFat: 5.4
       freeSugar: 0.1
-      sodium: 0.2
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "avocados"
@@ -273,7 +273,7 @@ nutrition:
     vitE: 17
     iron: 16
   processing:
-    minimallyProcessedPct: 86.2
+    minimallyProcessedPct: 89.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

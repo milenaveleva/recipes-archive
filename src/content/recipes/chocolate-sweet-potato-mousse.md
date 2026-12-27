@@ -108,7 +108,7 @@ nutrition:
     carbs_g: 60.7
     fiber_g: 8.3
     sugar_g: 24.6
-    sodium_mg: 192
+    sodium_mg: 164
     availableCarb_g: 52.3
   glycemic:
     gi: 47
@@ -130,13 +130,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 64.1
+    nrf: 64.5
     nr: 70.3
-    lim: 6.2
+    lim: 5.9
     penalties:
       satFat: 1.8
       freeSugar: 2.1
-      sodium: 2.2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "sweet potato"
@@ -167,7 +167,7 @@ nutrition:
     folate: 11
     calcium: 11
   processing:
-    minimallyProcessedPct: 81.2
+    minimallyProcessedPct: 89.7
     ultraProcessedPct: 10.3
     band: moderately-processed
     containsUltraProcessed: true

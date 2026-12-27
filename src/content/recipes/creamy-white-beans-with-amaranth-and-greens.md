@@ -201,7 +201,7 @@ nutrition:
     carbs_g: 59.2
     fiber_g: 12
     sugar_g: 5.9
-    sodium_mg: 364
+    sodium_mg: 343
     availableCarb_g: 47.2
   glycemic:
     gi: 44
@@ -224,13 +224,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 55.6
+    nrf: 55.8
     nr: 61.9
-    lim: 6.3
+    lim: 6.1
     penalties:
       satFat: 1.9
       freeSugar: 0.7
-      sodium: 3.7
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "white beans"
@@ -260,7 +260,7 @@ nutrition:
     pantothenicAcid: 17
     calcium: 14
   processing:
-    minimallyProcessedPct: 88.5
+    minimallyProcessedPct: 94
     ultraProcessedPct: 1
     band: minimally-processed
     containsUltraProcessed: true

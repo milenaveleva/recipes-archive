@@ -97,7 +97,7 @@ nutrition:
     carbs_g: 1.2
     fiber_g: 0.1
     sugar_g: 0.9
-    sodium_mg: 11
+    sodium_mg: 8
     availableCarb_g: 1.1
   glycemic:
     gi: 26
@@ -120,13 +120,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 32.6
+    nrf: 33.1
     nr: 45.3
-    lim: 12.7
+    lim: 12.3
     penalties:
       satFat: 10.9
       freeSugar: 0
-      sodium: 1.9
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "Greek yogurt"
@@ -136,7 +136,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 88
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

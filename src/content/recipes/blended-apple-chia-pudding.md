@@ -111,7 +111,7 @@ nutrition:
     carbs_g: 47.7
     fiber_g: 12.9
     sugar_g: 30.6
-    sodium_mg: 39
+    sodium_mg: 11
     availableCarb_g: 34.3
   glycemic:
     gi: 52
@@ -133,13 +133,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.5
+    nrf: 38.8
     nr: 45.8
-    lim: 7.3
+    lim: 6.9
     penalties:
       satFat: 2.7
       freeSugar: 4.1
-      sodium: 0.5
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "chia seeds"
@@ -166,7 +166,7 @@ nutrition:
     vitB6: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 77.2
+    minimallyProcessedPct: 86.1
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

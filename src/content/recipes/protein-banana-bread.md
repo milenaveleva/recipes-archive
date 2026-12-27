@@ -134,7 +134,7 @@ nutrition:
     carbs_g: 46.1
     fiber_g: 5.6
     sugar_g: 19.3
-    sodium_mg: 467
+    sodium_mg: 460
     availableCarb_g: 40.5
   glycemic:
     gi: 52
@@ -156,13 +156,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.7
+    nrf: 38.8
     nr: 49.6
-    lim: 10.9
+    lim: 10.8
     penalties:
       satFat: 4.7
       freeSugar: 0
-      sodium: 6.2
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "pea protein powder"
@@ -186,7 +186,7 @@ nutrition:
     potassium: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 61.4
+    minimallyProcessedPct: 63.5
     ultraProcessedPct: 36.5
     band: highly-processed
     containsUltraProcessed: true

@@ -173,7 +173,7 @@ nutrition:
     carbs_g: 39.9
     fiber_g: 9.4
     sugar_g: 4
-    sodium_mg: 288
+    sodium_mg: 283
     availableCarb_g: 30.5
   glycemic:
     gi: 37
@@ -196,13 +196,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.5
+    nrf: 61.6
     nr: 67.5
-    lim: 6
+    lim: 5.9
     penalties:
       satFat: 1.9
       freeSugar: 0.1
-      sodium: 4
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "large white beans"
@@ -231,7 +231,7 @@ nutrition:
     selenium: 13
     calcium: 10
   processing:
-    minimallyProcessedPct: 94.4
+    minimallyProcessedPct: 96.3
     ultraProcessedPct: 0.9
     band: minimally-processed
     containsUltraProcessed: true

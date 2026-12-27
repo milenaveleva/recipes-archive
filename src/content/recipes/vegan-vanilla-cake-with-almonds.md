@@ -102,7 +102,7 @@ nutrition:
     carbs_g: 43.9
     fiber_g: 2.1
     sugar_g: 10
-    sodium_mg: 14
+    sodium_mg: 3
     availableCarb_g: 41.9
   glycemic:
     gi: 74
@@ -122,15 +122,15 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 16.7
+    score: 5
+    band: moderate
+    nrf: 16.8
     nr: 25.2
-    lim: 8.5
+    lim: 8.4
     penalties:
       satFat: 2.5
       freeSugar: 5.8
-      sodium: 0.2
+      sodium: 0
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -153,7 +153,7 @@ nutrition:
     pantothenicAcid: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 96.3
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

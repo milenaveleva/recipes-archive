@@ -159,7 +159,7 @@ nutrition:
     carbs_g: 44.2
     fiber_g: 11.5
     sugar_g: 6.8
-    sodium_mg: 454
+    sodium_mg: 428
     availableCarb_g: 32.5
   glycemic:
     gi: 40
@@ -170,7 +170,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -182,13 +182,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.6
+    nrf: 80
     nr: 88.4
-    lim: 8.9
+    lim: 8.4
     penalties:
       satFat: 1
       freeSugar: 0
-      sodium: 7.8
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "split yellow mung beans"
@@ -217,7 +217,7 @@ nutrition:
     selenium: 13
     choline: 12
   processing:
-    minimallyProcessedPct: 86.8
+    minimallyProcessedPct: 98.4
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

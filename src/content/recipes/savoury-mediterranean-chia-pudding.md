@@ -124,7 +124,7 @@ nutrition:
     carbs_g: 41.5
     fiber_g: 14.2
     sugar_g: 11.5
-    sodium_mg: 120
+    sodium_mg: 78
     availableCarb_g: 27.3
   glycemic:
     gi: 34
@@ -147,13 +147,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 67.2
+    nrf: 67.6
     nr: 74
-    lim: 6.8
+    lim: 6.5
     penalties:
       satFat: 5.4
       freeSugar: 0.3
-      sodium: 1.1
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "Greek yogurt"
@@ -186,7 +186,7 @@ nutrition:
     choline: 11
     vitA: 10
   processing:
-    minimallyProcessedPct: 88.1
+    minimallyProcessedPct: 98.3
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

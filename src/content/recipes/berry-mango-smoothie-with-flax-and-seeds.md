@@ -182,7 +182,7 @@ nutrition:
     carbs_g: 40.8
     fiber_g: 9.3
     sugar_g: 25.6
-    sodium_mg: 47
+    sodium_mg: 5
     availableCarb_g: 31.5
   glycemic:
     gi: 49
@@ -204,13 +204,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 49.7
+    nrf: 50.3
     nr: 56.8
-    lim: 7.1
+    lim: 6.5
     penalties:
       satFat: 2.6
       freeSugar: 3.8
-      sodium: 0.6
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "soy milk"
@@ -240,7 +240,7 @@ nutrition:
     pantothenicAcid: 13
     vitE: 12
   processing:
-    minimallyProcessedPct: 85
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

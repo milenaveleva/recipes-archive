@@ -100,7 +100,7 @@ nutrition:
     carbs_g: 75.9
     fiber_g: 7.3
     sugar_g: 11.5
-    sodium_mg: 39
+    sodium_mg: 9
     availableCarb_g: 68.6
   glycemic:
     gi: 74
@@ -122,13 +122,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 14.8
+    nrf: 15.1
     nr: 28.9
-    lim: 14.1
+    lim: 13.8
     penalties:
       satFat: 12.2
       freeSugar: 1.6
-      sodium: 0.3
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "hulled millet"
@@ -156,7 +156,7 @@ nutrition:
     riboflavin: 17
     potassium: 12
   processing:
-    minimallyProcessedPct: 93.3
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

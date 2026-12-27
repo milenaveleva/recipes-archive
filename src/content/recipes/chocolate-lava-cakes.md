@@ -105,7 +105,7 @@ nutrition:
     carbs_g: 31.7
     fiber_g: 4.4
     sugar_g: 11.5
-    sodium_mg: 68
+    sodium_mg: 56
     availableCarb_g: 27.2
   glycemic:
     gi: 63
@@ -127,13 +127,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 20.2
+    nrf: 20.4
     nr: 35.8
-    lim: 15.6
+    lim: 15.4
     penalties:
       satFat: 5.8
       freeSugar: 8.6
-      sodium: 1.3
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -156,7 +156,7 @@ nutrition:
     vitE: 11
     thiamin: 10
   processing:
-    minimallyProcessedPct: 82
+    minimallyProcessedPct: 87.6
     ultraProcessedPct: 12.4
     band: moderately-processed
     containsUltraProcessed: true

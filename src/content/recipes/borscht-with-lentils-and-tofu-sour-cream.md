@@ -191,7 +191,7 @@ nutrition:
     carbs_g: 58.8
     fiber_g: 14.2
     sugar_g: 25.4
-    sodium_mg: 927
+    sodium_mg: 922
     availableCarb_g: 44.6
   glycemic:
     gi: 40
@@ -214,13 +214,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 65.6
+    nrf: 65.7
     nr: 81.4
     lim: 15.7
     penalties:
       satFat: 1.8
       freeSugar: 4.6
-      sodium: 9.4
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -250,7 +250,7 @@ nutrition:
     riboflavin: 20
     pantothenicAcid: 14
   processing:
-    minimallyProcessedPct: 58.1
+    minimallyProcessedPct: 59.5
     ultraProcessedPct: 2.8
     band: minimally-processed
     containsUltraProcessed: true

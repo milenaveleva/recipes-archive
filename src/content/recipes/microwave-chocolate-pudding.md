@@ -117,7 +117,7 @@ nutrition:
     carbs_g: 33.2
     fiber_g: 4
     sugar_g: 16.2
-    sodium_mg: 72
+    sodium_mg: 6
     availableCarb_g: 29.1
   glycemic:
     gi: 57
@@ -139,13 +139,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 18.5
+    nrf: 19.6
     nr: 37.8
-    lim: 19.3
+    lim: 18.3
     penalties:
       satFat: 10.2
       freeSugar: 7.9
-      sodium: 1.1
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "dark chocolate"
@@ -172,7 +172,7 @@ nutrition:
     thiamin: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 32
+    minimallyProcessedPct: 58.6
     ultraProcessedPct: 41.4
     band: highly-processed
     containsUltraProcessed: true

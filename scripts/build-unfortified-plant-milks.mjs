@@ -7,7 +7,9 @@
  * soybeans or oats supply, by mass balance: the drink's protein ÷ the source's protein gives
  * the source's share of the drink, and each fortificant becomes the source's content × that
  * share, never more than the drink's measured value. A fortificant the drink was never
- * analysed for stays blank, and so does one the source lacks (a blank is not a zero).
+ * analysed for stays blank, and so does one the source lacks (a blank is not a zero). A milk's
+ * `massBalance` list names further nutrients set the same way: the house soy drink is only
+ * soybeans and water, so its sodium is what the soybeans supply, not the base drink's added salt.
  *
  * Writes the records into src/data/custom-foods.json (the curated-foods file that
  * scripts/merge-tables.mjs merges as a custom record on every food-database rebuild; each carries its `nova`
@@ -35,7 +37,7 @@ const FORTIFICANTS = ['calcium_mg', 'phosphorus_mg', 'potassium_mg', 'vitA_ug', 
 /** Unfortified record ← fortified USDA base drink, with the whole food it is made from. */
 const MILKS = [
   { fdcId: 9000101, base: 174832, source: 170567, description: 'Milk, almond, unsweetened, unfortified', kind: 'almond' },
-  { fdcId: 9000102, base: 1999630, source: 174270, description: 'Milk, soy, unsweetened, unfortified', kind: 'soy', gPerMl: 1.03 },
+  { fdcId: 9000102, base: 1999630, source: 174270, description: 'Milk, soy, unsweetened, unfortified', kind: 'soy', gPerMl: 1.03, massBalance: ['sodium_mg'] },
   { fdcId: 9000103, base: 2257046, source: 169705, description: 'Milk, oat, unsweetened, unfortified', kind: 'oat', gPerMl: 1.03 },
 ];
 /** US cup in ml, for a density given as g/ml. */
@@ -70,13 +72,14 @@ const records = MILKS.map((m) => {
   if (!base.per100g && prior?.portions?.[0]?.label === '1 cup') base.per100g = { cup: r(100 / prior.portions[0].grams, 4) };
   const share = base.n.protein_g / src.n.protein_g;
   const n = { ...base.n };
-  for (const k of FORTIFICANTS) {
+  const balanced = [...FORTIFICANTS, ...(m.massBalance ?? [])];
+  for (const k of balanced) {
     if (base.n[k] == null) continue;
     if (src.n[k] == null) delete n[k];
     else n[k] = r(Math.min(base.n[k], src.n[k] * share), 3);
   }
   log(`  ${m.description}: ${(share * 100).toFixed(1)} % ${src.description.toLowerCase()} by protein; ` +
-    FORTIFICANTS.filter((k) => base.n[k] != null).map((k) => `${k} ${base.n[k]}→${n[k] ?? 'blank'}`).join(', '));
+    balanced.filter((k) => base.n[k] != null).map((k) => `${k} ${base.n[k]}→${n[k] ?? 'blank'}`).join(', '));
   // One volume portion from the base drink's density (per100g.cup = cups per 100 g), or from
   // `gPerMl` when the base record carries no volume portion (the soy and oat drinks, ≈ 1.03 g/ml).
   const gPerCup = base.per100g?.cup ? r(100 / base.per100g.cup, 1) : m.gPerMl ? r(m.gPerMl * CUP_ML, 1) : null;
@@ -90,7 +93,7 @@ const records = MILKS.map((m) => {
       nova: base.nova,
       ...(gPerCup ? { portions: [{ label: '1 cup', grams: gPerCup }] } : {}),
       n,
-      source: `USDA ${m.base} with fortificants (${FORTIFICANTS.join(', ')}) replaced by USDA ${m.source} × ${r(share, 4)} (protein mass balance)`,
+      source: `USDA ${m.base} with fortificants (${FORTIFICANTS.join(', ')})${m.massBalance ? ` and added-salt ${m.massBalance.join(', ')}` : ''} replaced by USDA ${m.source} × ${r(share, 4)} (protein mass balance)`,
     },
     usda: { fdcId: m.fdcId, description: m.description, n, category: base.category, nova: base.nova, ...(per100g ? { per100g } : {}) },
   };

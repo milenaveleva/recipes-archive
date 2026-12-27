@@ -126,7 +126,7 @@ nutrition:
     carbs_g: 36.7
     fiber_g: 7.4
     sugar_g: 22.9
-    sodium_mg: 194
+    sodium_mg: 151
     availableCarb_g: 27.2
   glycemic:
     gi: 39
@@ -149,13 +149,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 63.6
+    nrf: 64.1
     nr: 71.5
-    lim: 7.9
+    lim: 7.4
     penalties:
       satFat: 2.4
       freeSugar: 3.1
-      sodium: 2.4
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "prunes"
@@ -186,7 +186,7 @@ nutrition:
     vitA: 11
     pantothenicAcid: 11
   processing:
-    minimallyProcessedPct: 69.9
+    minimallyProcessedPct: 83.5
     ultraProcessedPct: 16.5
     band: moderately-processed
     containsUltraProcessed: true

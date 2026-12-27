@@ -128,7 +128,7 @@ nutrition:
     carbs_g: 91.1
     fiber_g: 16.2
     sugar_g: 43.2
-    sodium_mg: 83
+    sodium_mg: 6
     availableCarb_g: 74
   glycemic:
     gi: 50
@@ -150,13 +150,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.9
+    nrf: 31.3
     nr: 34.4
-    lim: 3.6
+    lim: 3.1
     penalties:
       satFat: 3.1
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0
     coverage: 1
     energySources:
       - name: "rolled oats"
@@ -185,7 +185,7 @@ nutrition:
     folate: 20
     calcium: 16
   processing:
-    minimallyProcessedPct: 88.2
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

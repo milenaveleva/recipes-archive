@@ -189,7 +189,7 @@ nutrition:
     carbs_g: 36.2
     fiber_g: 7.5
     sugar_g: 4
-    sodium_mg: 559
+    sodium_mg: 552
     availableCarb_g: 28.7
   glycemic:
     gi: 16
@@ -212,13 +212,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 47.8
+    nrf: 47.9
     nr: 59.7
-    lim: 11.9
+    lim: 11.8
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 10
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "split red lentils"
@@ -245,7 +245,7 @@ nutrition:
     potassium: 14
     riboflavin: 13
   processing:
-    minimallyProcessedPct: 96
+    minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

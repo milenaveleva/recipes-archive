@@ -123,7 +123,7 @@ nutrition:
     carbs_g: 54.3
     fiber_g: 11
     sugar_g: 16.8
-    sodium_mg: 44
+    sodium_mg: 7
     availableCarb_g: 42.6
   glycemic:
     gi: 49
@@ -145,13 +145,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
+    nrf: 42.3
     nr: 44.5
-    lim: 2.7
+    lim: 2.3
     penalties:
       satFat: 2.2
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "oat groats"
@@ -178,7 +178,7 @@ nutrition:
     folate: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 89
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

@@ -70,7 +70,7 @@ nutrition:
     carbs_g: 63.2
     fiber_g: 10.3
     sugar_g: 33.3
-    sodium_mg: 58
+    sodium_mg: 2
     availableCarb_g: 52.9
   glycemic:
     gi: 55
@@ -92,13 +92,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 38.3
+    nrf: 38.9
     nr: 40.8
-    lim: 2.5
+    lim: 1.9
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 0.6
+      sodium: 0
     coverage: 1
     energySources:
       - name: "Medjool dates"
@@ -126,7 +126,7 @@ nutrition:
     calcium: 12
     selenium: 12
   processing:
-    minimallyProcessedPct: 84.4
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false

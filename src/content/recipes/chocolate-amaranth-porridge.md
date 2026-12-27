@@ -161,7 +161,7 @@ nutrition:
     carbs_g: 59.7
     fiber_g: 11.1
     sugar_g: 25.9
-    sodium_mg: 40
+    sodium_mg: 5
     availableCarb_g: 48.1
   glycemic:
     gi: 50
@@ -183,13 +183,13 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 48.9
+    nrf: 49.2
     nr: 52.5
-    lim: 3.6
+    lim: 3.2
     penalties:
       satFat: 3.1
       freeSugar: 0
-      sodium: 0.4
+      sodium: 0
     coverage: 1
     energySources:
       - name: "amaranth"
@@ -219,7 +219,7 @@ nutrition:
     calcium: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 91
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     containsUltraProcessed: false
