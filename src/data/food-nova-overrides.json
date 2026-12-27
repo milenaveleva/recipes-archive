@@ -978,5 +978,15 @@
   "96167250": { "nova": 3, "reason": "stracchino: milk, salt, cultures, rennet (processed cheese)" },
   "_doc": "Reviewed NOVA processing group of every food a recipe uses, plus a few curated records, keyed by fdcId, each with its reason. Stamped into usda-foods.json by serializeFoods (scripts/usda-brands.mjs) over the rule-based estimate of scripts/nova.mjs, which only places foods no recipe uses yet; src/core/novaCoverage.test.ts requires an entry here for every recipe food. Method (src/data/README.md, Processing): a record that names its recipe (plain, unsweetened, without salt, in brine, a custom record built from labels) is grouped by those ingredients under the Monteiro 2019 test (any substance of no or rare culinary use, or any cosmetic additive, makes it NOVA 4); a generic retail product with no ingredient list takes the group the majority of matching USDA FDC Branded labels support (scripts/nova-label-survey/survey.mjs), and with fewer than 10 matching labels the definition papers' own example. Added salt is read from a record's sodium against the raw food's. Group: 1 unprocessed or minimally processed, 2 processed culinary ingredient, 3 processed, 4 ultra-processed. NOVA assignment has modest inter-rater agreement; these are estimates.",
   "9000187": { "nova": 3, "reason": "house vegetable stock cube (Alnatura, organic, yeast-free): sea salt, palm oil, wholegrain rice flour, dried vegetables, herbs and spices, no yeast extract, flavouring or other cosmetic additive — group-1 foods with salt and oil added, processed (Monteiro 2019 ingredient test)" },
-  "9000188": { "nova": 3, "reason": "vegetable broth made from the house stock cube (9000187) and water: the cube's group, processed (Monteiro 2019)" }
+  "9000188": { "nova": 3, "reason": "vegetable broth made from the house stock cube (9000187) and water: the cube's group, processed (Monteiro 2019)" },
+  "81005010": { "nova": 1, "reason": "Japanese chestnuts, raw: a whole nut (NOVA 1, Monteiro 2019)" },
+  "82009231": { "nova": 1, "reason": "air-popped maize kernels without oil or salt: grain popped by dry heat with nothing added (NOVA 1, Monteiro 2019)" },
+  "83170061": { "nova": 2, "reason": "demerara sugar: partly refined cane sugar (NOVA 2, as 170674)" },
+  "81003007": { "nova": 2, "reason": "coarse crystal sugar (chuzara): sugar (NOVA 2, as 169655)" },
+  "89000001": { "nova": 2, "reason": "sugar (NOVA 2, as 169655)" },
+  "89000025": { "nova": 2, "reason": "gelatin: a gelling ingredient (NOVA 2, as 91001219)" },
+  "89000471": { "nova": 1, "reason": "pineapple canned in its own juice: fruit in fruit juice with nothing added (NOVA 1, Monteiro 2019)" },
+  "91001875": { "nova": 4, "reason": "dark-chocolate-coated toffee: confectionery of sugar, butter, glucose syrup and chocolate couverture with emulsifiers and flavouring (NOVA 4, Monteiro 2019 lists confectionery)" },
+  "94383025": { "nova": 4, "reason": "coconut milk, canned: USDA FDC Branded label survey: 75 % of 84 plain canned coconut-milk labels carry guar gum or another thickener, or an emulsifier (as 9000104)" },
+  "169662": { "nova": 2, "reason": "sorghum syrup: a syrup boiled down from sorghum cane juice, a sweetener used in home cooking (NOVA 2, as molasses 168820)" }
 }

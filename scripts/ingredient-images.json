@@ -107,6 +107,9 @@
   "169656": {
     "sameAs": "83170062"
   },
+  "169662": {
+    "sameAs": "86001098"
+  },
   "169706": {
     "file": "File:Arborio Rice (3769693295).jpg"
   },
@@ -530,6 +533,9 @@
   "81003004": {
     "sameAs": "168833"
   },
+  "81003007": {
+    "sameAs": "170674"
+  },
   "81006116": {
     "file": "File:Five Zucchini (30066254678).jpg"
   },
@@ -622,6 +628,9 @@
   },
   "83140371": {
     "file": "File:Kiwi aka.jpg"
+  },
+  "83170061": {
+    "sameAs": "170674"
   },
   "83170365": {
     "file": "File:Mostaza de Dijon.jpg"
@@ -716,6 +725,12 @@
   "88969732": {
     "file": "File:Adzuki beans 02.jpg"
   },
+  "89000001": {
+    "sameAs": "169655"
+  },
+  "89000025": {
+    "sameAs": "82011007"
+  },
   "89000158": {
     "file": "File:2014 uncooked Thai glutinous rice.jpg"
   },
@@ -724,6 +739,9 @@
   },
   "89000455": {
     "file": "File:Hippophaë-rhamnoides-fruits2.jpg"
+  },
+  "89000471": {
+    "sameAs": "169124"
   },
   "89000552": {
     "file": "File:Firefly coconut butter 57386.jpg"

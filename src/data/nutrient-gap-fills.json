@@ -1544,7 +1544,7 @@
   "82007615": {"alcohol_g":[0,"ZERO:not-fermented"],"caffeine_mg":[0,"ZERO:no-caffeine-plant"],"vitA_ug":[210.8,"ESTIMATED:solids-scaled:USDA-SR:174987"],"vitC_mg":[0.2047,"ESTIMATED:solids-scaled:USDA-SR:174987"]},
   "82009080": {"caffeine_mg":[0,"ZERO:no-caffeine-plant"]},
   "82009121": {"caffeine_mg":[0,"ZERO:no-caffeine-plant"],"vitD_ug":[0,"ZERO:plant-food"],"vitB12_ug":[0,"ZERO:plant-food"]},
-  "82009231": {"alcohol_g":[0,"ZERO:not-fermented"],"caffeine_mg":[0,"ZERO:no-caffeine-plant"]},
+  "82009231": {"alcohol_g":[0,"ZERO:not-fermented"],"caffeine_mg":[0,"ZERO:no-caffeine-plant"],"phosphorus_mg":[300,"BORROWED:USDA-SR:170246"],"zinc_mg":[3.44,"BORROWED:USDA-SR:170246"],"copper_mg":[0.42,"BORROWED:USDA-SR:170246"],"manganese_mg":[0.943,"BORROWED:USDA-SR:170246"],"selenium_ug":[9.9,"BORROWED:USDA-SR:170246"],"vitC_mg":[0,"BORROWED:USDA-SR:170246"],"thiamin_mg":[0.203,"BORROWED:USDA-SR:170246"],"riboflavin_mg":[0.283,"BORROWED:USDA-SR:170246"],"niacin_mg":[1.94,"BORROWED:USDA-SR:170246"],"vitB6_mg":[0.245,"BORROWED:USDA-SR:170246"],"folate_ug":[23,"BORROWED:USDA-SR:170246"],"folateDfe_ug":[23,"BORROWED:USDA-SR:170246"],"vitB12_ug":[0,"BORROWED:USDA-SR:170246"],"pantothenicAcid_mg":[0.42,"BORROWED:USDA-SR:170246"]},
   "82009232": {"alcohol_g":[0,"ZERO:not-fermented"],"caffeine_mg":[0,"ZERO:no-caffeine-plant"]},
   "82009410": {"caffeine_mg":[0,"ZERO:no-caffeine-plant"],"vitD_ug":[0,"ZERO:plant-food"],"epa_g":[0,"ZERO:plant-food"],"dha_g":[0,"ZERO:plant-food"]},
   "82009415": {"caffeine_mg":[0,"ZERO:no-caffeine-plant"],"vitD_ug":[0,"ZERO:plant-food"],"vitB12_ug":[0,"ZERO:plant-food"]},

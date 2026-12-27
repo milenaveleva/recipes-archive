@@ -43,7 +43,7 @@ import type { FoodRecord } from './match';
 import type { Issue, ValidatableIngredient, ValidatableRecipe } from './validate';
 import { normalizeCourse } from './course';
 import { parseIngredientLine, estimateMetric } from './parse';
-import { canonicalUnit, classifyUnit, isSpoonUnit } from './units';
+import { canonicalUnit, classifyUnit, isSpoonUnit, volumeToMilliliters } from './units';
 import { BLACK_PEPPER_ID, isSaltLine, pepperOfSaltLine, saltFreeMethod, saltLinesToKeep } from './saltFree';
 
 export interface HouseIssue extends Issue {
@@ -1464,6 +1464,11 @@ export function normalizeIngredient(
         set({ raw, grams: o.grams }, 'olive oil in spoons');
         p = parseIngredientLine(cur.raw);
       }
+    } else if (!(cur.grams != null && cur.grams > 0)) {
+      // A spoon line the matched record cannot weigh (no density) weighs at the house spoon.
+      const ml = estimateMetric(p).milliliters;
+      const tbsp = volumeToMilliliters(1, 'tbsp');
+      if (ml != null && ml > 0 && tbsp) set({ grams: round1((ml / tbsp) * OLIVE_OIL_G_PER_TBSP) }, 'olive oil spoon weight');
     }
   }
 

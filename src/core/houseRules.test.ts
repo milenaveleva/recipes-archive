@@ -990,3 +990,12 @@ describe('code-review regressions on the house-rule swaps', () => {
     expect(fix('480 g canned chickpeas').grams).toBe(plain240.grams);
   });
 });
+
+describe('olive oil spoons', () => {
+  it('weighs a spoon line the record cannot weigh at the house 13.5 g tablespoon', () => {
+    expect(normalizeIngredient({ raw: '28 tbsp extra virgin olive oil', fdcId: 92008112, grams: null }, { foodById }).value.grams).toBe(378);
+    expect(normalizeIngredient({ raw: '1 1/2 tbsp extra virgin olive oil', fdcId: 92008112, grams: null }, { foodById }).value.grams).toBe(20.3);
+    // A weighed spoon line keeps its grams.
+    expect(normalizeIngredient({ raw: '2 tbsp extra virgin olive oil', fdcId: 92008112, grams: 27 }, { foodById }).value.grams).toBe(27);
+  });
+});

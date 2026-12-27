@@ -122,6 +122,7 @@
   "81016023": [{"source":null,"note":"MEXT 16023 is synthetic sake (合成清酒), fibre and sugars not measured; refined sake is 16001, a different food"}],
   "81016025": [{"source":null,"note":"Hon-mirin: MEXT reports no fibre; no second analysis (AFCD mirin is borrowed)"}],
   "81017016": [{"source":null,"note":"Japanese rice vinegar (MEXT): no sugars reported; no second analysis (CoFID's vinegar is a malt/cider/wine mix)"}],
+  "82009231": [{"source":"USDA-SR","code":"170246","name":"Snacks, popcorn, air-popped (Unsalted)","match":"exact"}],
   "82020170": [{"source":"USDA-SR","code":"170460","name":"Tomato products, canned, puree, without salt added","match":"exact"}],
   "83120354": [{"source":"DK-FRIDA","code":"138","name":"Cheese, Danish Blue, 50 % fidm.","match":"exact"}],
   "84001929": [{"source":"DK-FRIDA","code":"283","name":"Bulgur, parboiled, raw","match":"exact"}],
