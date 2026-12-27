@@ -8,7 +8,7 @@ import borrow from '../data/flavonoid-borrow.json';
 import bcBorrow from '../../scripts/lib/fii/beta-carotene-borrow.json';
 import olivePhenolics from '../data/olive-phenolics.json';
 
-type Food = { fdcId?: number; description: string };
+type Food = { fdcId?: number; description: string; n?: Record<string, number> };
 type Scoring = { gi?: number; giConfidence?: string; fvl?: boolean };
 
 const FOODS = foods as Food[];
