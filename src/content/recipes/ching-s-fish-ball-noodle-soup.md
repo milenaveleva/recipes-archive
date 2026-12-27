@@ -55,7 +55,7 @@ ingredients:
     item: vegetable broth
     grams: 4.9
     milliliters: 4.92892
-    fdcId: 9000188
+    fdcId: 171583
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -212,14 +212,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 422
-    energyKj: 1764
+    energyKj: 1765
     protein_g: 42.7
     fat_g: 10.5
     satFat_g: 2
     carbs_g: 40
     fiber_g: 1.8
     sugar_g: 3
-    sodium_mg: 1925
+    sodium_mg: 1921
     availableCarb_g: 38.2
   glycemic:
     gi: 60
@@ -281,27 +281,28 @@ nutrition:
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
+      - "vegetable broth"
       - "oyster sauce"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.743
-    estimatedShare: 0.825
+    load: 0.752
+    estimatedShare: 0.827
     ratios:
-      oligos: 0.743
+      oligos: 0.752
       fructose: 0.042
       polyols: 0.215
       lactose: 0.012
     perServing:
-      fructan_g: 0.139
+      fructan_g: 0.14
       gos_g: 0.017
       excessFructose_g: 0.006
       lactose_g: 0.012
       sorbitol_g: 0.043
       mannitol_g: 0
-      total_g: 0.216
+      total_g: 0.218
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

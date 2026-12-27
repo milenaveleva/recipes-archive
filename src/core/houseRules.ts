@@ -1480,9 +1480,14 @@ export function normalizeIngredient(
   }
 
   // A variety, form or namesake the matcher picks for a generic line → the record the line means.
-  const variant = cur.fdcId != null ? VARIANT_RECORDS[cur.fdcId]?.find((v) => (!v.when || v.when.test(cur.raw)) && !(v.unless && v.unless.test(cur.raw))) : undefined;
+  // A low-FODMAP recipe's stock is the low-FODMAP broth, never the house cube (it holds onion and garlic).
+  const cubeStock = (to: number) => to === HOUSE_FOODS.vegetableBroth || to === HOUSE_FOODS.stockCube;
+  const variant = cur.fdcId != null ? VARIANT_RECORDS[cur.fdcId]?.find((v) => (!v.when || v.when.test(cur.raw)) && !(v.unless && v.unless.test(cur.raw)) && !(ctx.lowFodmap && cubeStock(v.to))) : undefined;
   if (variant) set({ fdcId: variant.to }, 'generic record for the line');
-  if (cur.fdcId != null && SAME_FOOD_RECORDS[cur.fdcId] != null) set({ fdcId: SAME_FOOD_RECORDS[cur.fdcId] }, 'one record per food');
+  if (cur.fdcId != null && SAME_FOOD_RECORDS[cur.fdcId] != null) {
+    const to = SAME_FOOD_RECORDS[cur.fdcId];
+    set({ fdcId: ctx.lowFodmap && cubeStock(to) ? HOUSE_FOODS.lowFodmapVegetableBroth : to }, 'one record per food');
+  }
   // An extra virgin olive oil keeps the olive phenolics that refining strips: its own record.
   if (cur.fdcId === HOUSE_FOODS.oliveOil && EXTRA_VIRGIN.test(cur.raw)) set({ fdcId: HOUSE_FOODS.extraVirginOliveOil }, 'extra virgin olive oil record');
 

@@ -999,3 +999,15 @@ describe('olive oil spoons', () => {
     expect(normalizeIngredient({ raw: '2 tbsp extra virgin olive oil', fdcId: 92008112, grams: 27 }, { foodById }).value.grams).toBe(27);
   });
 });
+
+describe('vegetable stock in a low-FODMAP recipe', () => {
+  it('keeps the low-FODMAP broth instead of the house cube broth (which holds onion and garlic)', () => {
+    const line = { raw: '690 ml vegetable stock', fdcId: 171583, grams: 690 };
+    expect(normalizeIngredient(line, { lowFodmap: true }).value.fdcId).toBe(HOUSE_FOODS.lowFodmapVegetableBroth);
+    expect(normalizeIngredient(line, {}).value.fdcId).toBe(HOUSE_FOODS.vegetableBroth);
+  });
+
+  it('sends a reconstituted-broth record to the low-FODMAP broth in a low-FODMAP recipe', () => {
+    expect(normalizeIngredient({ raw: '500 ml vegetable broth', fdcId: 82025948, grams: 500 }, { lowFodmap: true }).value.fdcId).toBe(HOUSE_FOODS.lowFodmapVegetableBroth);
+  });
+});

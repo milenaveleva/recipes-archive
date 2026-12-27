@@ -22,7 +22,7 @@ ingredients:
     item: vegetable stock
     grams: 2000
     milliliters: 2000
-    fdcId: 9000188
+    fdcId: 171583
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -111,26 +111,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 256
-    energyKj: 1070
-    protein_g: 6.7
-    fat_g: 13.1
-    satFat_g: 2.9
-    carbs_g: 30
-    fiber_g: 3.9
-    sugar_g: 1.8
-    sodium_mg: 1184
-    availableCarb_g: 25.7
+    energyKcal: 259
+    energyKj: 1085
+    protein_g: 6.8
+    fat_g: 12.7
+    satFat_g: 2.5
+    carbs_g: 31.3
+    fiber_g: 3.4
+    sugar_g: 2.7
+    sodium_mg: 848
+    availableCarb_g: 27.5
   glycemic:
-    gi: 64
+    gi: 61
     gl: 17
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 82
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -140,16 +140,16 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 3.9
-    nr: 30.1
-    lim: 26.2
+    nrf: 12.5
+    nr: 31.9
+    lim: 19.5
     penalties:
-      satFat: 5.7
+      satFat: 4.8
       freeSugar: 0.5
-      sodium: 20.1
-    coverage: 0.96
+      sodium: 14.2
+    coverage: 1
     energySources:
       - name: "brown arborio rice"
         pct: 42
@@ -160,24 +160,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    manganese: 54
-    niacin: 31
-    copper: 25
-    pantothenicAcid: 23
-    riboflavin: 17
-    vitK: 14
-    thiamin: 14
-    magnesium: 14
+    manganese: 55
+    niacin: 33
+    copper: 28
+    pantothenicAcid: 26
+    riboflavin: 20
+    thiamin: 18
+    vitK: 15
+    magnesium: 15
+    vitB6: 14
     phosphorus: 14
-    vitB6: 13
     vitE: 11
     zinc: 11
   processing:
-    minimallyProcessedPct: 90.9
-    ultraProcessedPct: 0.3
+    minimallyProcessedPct: 89.7
+    ultraProcessedPct: 5.4
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
+      - "vegetable stock"
       - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
@@ -187,18 +188,18 @@ nutrition:
     load: 2.485
     estimatedShare: 0.044
     ratios:
-      oligos: 1.221
+      oligos: 2.156
       fructose: 0.206
       polyols: 2.485
       lactose: 0.028
     perServing:
-      fructan_g: 0.215
-      gos_g: 0.036
+      fructan_g: 0.395
+      gos_g: 0.043
       excessFructose_g: 0.031
       lactose_g: 0.028
       sorbitol_g: 0.039
       mannitol_g: 0.497
-      total_g: 0.846
+      total_g: 1.033
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

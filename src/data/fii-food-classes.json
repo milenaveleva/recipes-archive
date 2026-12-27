@@ -5627,8 +5627,8 @@
    "fv": true
   },
   "81006105": {
-   "fs": 0,
-   "fsRule": "intact-plant",
+   "fs": 1,
+   "fsRule": "reviewed",
    "fv": true
   },
   "81006106": {

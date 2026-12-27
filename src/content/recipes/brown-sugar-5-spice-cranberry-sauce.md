@@ -30,7 +30,7 @@ ingredients:
     item: vegetable broth
     grams: 120
     milliliters: 120
-    fdcId: 9000188
+    fdcId: 171583
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp red wine vinegar
@@ -78,9 +78,9 @@ nutrition:
     fat_g: 0
     satFat_g: 0
     carbs_g: 10.2
-    fiber_g: 0.5
+    fiber_g: 0.4
     sugar_g: 9.3
-    sodium_mg: 23
+    sodium_mg: 16
     availableCarb_g: 9.8
   glycemic:
     gi: 64
@@ -102,46 +102,48 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -30.6
-    nr: 15.3
-    lim: 45.9
+    nrf: -29.5
+    nr: 15.5
+    lim: 45
     penalties:
-      satFat: 0.1
-      freeSugar: 43.3
-      sodium: 2.4
+      satFat: 0
+      freeSugar: 43.2
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "light brown sugar"
-        pct: 87
+        pct: 86
       - name: "cranberries"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   processing:
-    minimallyProcessedPct: 99.5
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 99.3
+    ultraProcessedPct: 0.7
     band: minimally-processed
-    containsUltraProcessed: false
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.021
+    load: 0.039
     estimatedShare: 1
     ratios:
-      oligos: 0.021
+      oligos: 0.039
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.004
+      fructan_g: 0.008
       gos_g: 0
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.004
+      total_g: 0.008
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

@@ -94,7 +94,7 @@ ingredients:
     item: vegetable stock
     grams: 690
     milliliters: 690
-    fdcId: 9000188
+    fdcId: 171583
     matchConfidence: medium
     cooking: boiled
   - raw: 1½ tsp cracked black pepper
@@ -143,26 +143,26 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 443
-    energyKj: 1854
+    energyKcal: 445
+    energyKj: 1864
     protein_g: 11.8
-    fat_g: 14.9
-    satFat_g: 3.1
-    carbs_g: 68.6
-    fiber_g: 6.2
-    sugar_g: 5.7
-    sodium_mg: 759
-    availableCarb_g: 62.2
+    fat_g: 14.7
+    satFat_g: 2.8
+    carbs_g: 69.5
+    fiber_g: 5.8
+    sugar_g: 6.3
+    sodium_mg: 526
+    availableCarb_g: 63.4
   glycemic:
-    gi: 70
+    gi: 69
     gl: 44
-    giBand: high
+    giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -174,66 +174,68 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 30.3
-    nr: 41.5
-    lim: 11.2
+    nrf: 33.6
+    nr: 42.1
+    lim: 8.5
     penalties:
-      satFat: 3.5
-      freeSugar: 0.2
-      sodium: 7.4
-    coverage: 0.98
+      satFat: 3.1
+      freeSugar: 0.3
+      sodium: 5.1
+    coverage: 1
     energySources:
       - name: "brown basmati rice"
-        pct: 64
+        pct: 63
       - name: "extra virgin olive oil"
-        pct: 14
+        pct: 13
       - name: "garlic-infused olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 82
-    niacin: 52
-    copper: 47
-    vitC: 45
-    vitK: 37
+    niacin: 53
+    copper: 49
+    vitC: 46
+    vitK: 38
     selenium: 32
-    magnesium: 29
-    thiamin: 25
-    pantothenicAcid: 25
-    phosphorus: 25
+    magnesium: 30
+    thiamin: 28
+    pantothenicAcid: 27
+    phosphorus: 26
+    iron: 21
     vitE: 20
-    iron: 20
     zinc: 19
-    vitB6: 16
-    riboflavin: 13
+    vitB6: 17
+    riboflavin: 16
     folate: 12
-    potassium: 11
+    potassium: 12
   processing:
-    minimallyProcessedPct: 98.5
-    ultraProcessedPct: 0
+    minimallyProcessedPct: 97.9
+    ultraProcessedPct: 2.1
     band: minimally-processed
-    containsUltraProcessed: false
+    containsUltraProcessed: true
+    ultraProcessedIngredients:
+      - "vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.519
-    estimatedShare: 0.826
+    load: 3.164
+    estimatedShare: 0.861
     ratios:
-      oligos: 2.519
+      oligos: 3.164
       fructose: 1.04
       polyols: 0.045
       lactose: 0
     perServing:
-      fructan_g: 0.462
-      gos_g: 0.059
+      fructan_g: 0.586
+      gos_g: 0.064
       excessFructose_g: 0.156
       lactose_g: 0
       sorbitol_g: 0.009
       mannitol_g: 0
-      total_g: 0.686
+      total_g: 0.815
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

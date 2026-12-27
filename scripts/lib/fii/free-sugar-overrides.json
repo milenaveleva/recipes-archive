@@ -1,6 +1,7 @@
 {
   "_doc": "Hand-classified WHO free-sugar fractions (scripts/build-fii-food-classes.mjs) for sugar-bearing foods the decision tree cannot place from their name and category: label-derived condiments whose sugar source the name does not state. Each entry gives the fraction (fs) and the label or recipe evidence for it; the tree's own rule never overrides these. WHO 2015: free sugars are added sugars plus the sugars naturally present in honey, syrups, fruit juices and fruit juice concentrates.",
   "foods": {
+    "81006105": { "fs": 1, "name": "Ginger, pickled in sweet vinegar (gari)", "reason": "sweet-vinegar pickle: its sugar is added to the pickling vinegar (BLS lists 8.7 g sugar per 100 g); ginger root itself carries under 2 g" },
     "9000002": { "fs": 1, "name": "Gochujang", "reason": "rice or corn syrup and malt-saccharified glutinous rice are its sugar; the chilli powder carries under 1 g per 100 g" },
     "9000003": { "fs": 1, "name": "Feta, plant-based (vegan)", "reason": "a coconut-oil and starch base with no intrinsic sugar; any sugar is added (WHO step 3)" },
     "9000004": { "fs": 0, "name": "Chili oil", "reason": "oil infused with dried chilli; its trace sugar is the chilli's own" },

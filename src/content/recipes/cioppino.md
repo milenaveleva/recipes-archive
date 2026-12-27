@@ -98,7 +98,7 @@ ingredients:
     item: vegetable broth
     grams: 360
     milliliters: 360
-    fdcId: 9000188
+    fdcId: 171583
     matchConfidence: medium
     cooking: boiled
     liquid: kept
@@ -201,22 +201,22 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 322
-    energyKj: 1346
+    energyKj: 1349
     protein_g: 35.4
     fat_g: 10.3
-    satFat_g: 2
-    carbs_g: 23.6
-    fiber_g: 3.5
-    sugar_g: 8.6
-    sodium_mg: 842
-    availableCarb_g: 20
+    satFat_g: 1.9
+    carbs_g: 23.8
+    fiber_g: 3.4
+    sugar_g: 8.8
+    sodium_mg: 781
+    availableCarb_g: 20.4
   glycemic:
-    gi: 64
+    gi: 63
     gl: 13
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 89
   nutriScore:
     grade: A
     points: -1
@@ -231,14 +231,14 @@ nutrition:
   balance:
     score: 7
     band: moderate
-    nrf: 61.5
-    nr: 77.8
-    lim: 16.3
+    nrf: 62.6
+    nr: 78
+    lim: 15.4
     penalties:
-      satFat: 3.1
+      satFat: 2.9
       freeSugar: 1.9
-      sodium: 11.4
-    coverage: 0.99
+      sodium: 10.5
+    coverage: 1
     energySources:
       - name: "whole-wheat sourdough bread"
         pct: 22
@@ -251,15 +251,15 @@ nutrition:
   micronutrients:
     vitB12: 206
     selenium: 122
-    copper: 83
+    copper: 84
     manganese: 76
-    niacin: 63
+    niacin: 64
     vitC: 37
     vitE: 37
     vitB6: 30
-    vitK: 28
-    thiamin: 28
-    pantothenicAcid: 27
+    vitK: 29
+    thiamin: 29
+    pantothenicAcid: 28
     vitD: 26
     zinc: 25
     magnesium: 24
@@ -269,35 +269,36 @@ nutrition:
     choline: 17
     calcium: 16
     riboflavin: 15
+    vitA: 11
     folate: 11
-    vitA: 10
   processing:
-    minimallyProcessedPct: 75.2
-    ultraProcessedPct: 0.5
+    minimallyProcessedPct: 75
+    ultraProcessedPct: 1.2
     band: minimally-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
+      - "vegetable broth"
       - "low-FODMAP vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.114
-    estimatedShare: 0.237
+    load: 2.283
+    estimatedShare: 0.289
     ratios:
-      oligos: 2.114
+      oligos: 2.283
       fructose: 0.759
       polyols: 0.029
       lactose: 0.003
     perServing:
-      fructan_g: 0.383
-      gos_g: 0.074
+      fructan_g: 0.415
+      gos_g: 0.075
       excessFructose_g: 0.114
       lactose_g: 0.003
       sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 0.579
+      total_g: 0.613
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

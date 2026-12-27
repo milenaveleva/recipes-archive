@@ -81,7 +81,7 @@ ingredients:
     item: vegetable broth
     grams: 60
     milliliters: 60
-    fdcId: 9000188
+    fdcId: 171583
     matchConfidence: medium
     cooking: boiled
   - raw: ½ tbsp lemon juice
@@ -285,7 +285,7 @@ nutrition:
     carbs_g: 23.5
     fiber_g: 4.6
     sugar_g: 6.2
-    sodium_mg: 538
+    sodium_mg: 535
     availableCarb_g: 18.8
   glycemic:
     gi: 60
@@ -308,13 +308,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 26.9
+    nrf: 27
     nr: 45.5
-    lim: 18.6
+    lim: 18.5
     penalties:
       satFat: 10.1
       freeSugar: 0
-      sodium: 8.5
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "whole-wheat panko breadcrumbs"
@@ -348,6 +348,7 @@ nutrition:
     band: moderately-processed
     containsUltraProcessed: true
     ultraProcessedIngredients:
+      - "vegetable broth"
       - "whole-wheat panko breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
@@ -357,18 +358,18 @@ nutrition:
     load: 1.566
     estimatedShare: 0.026
     ratios:
-      oligos: 0.642
+      oligos: 0.652
       fructose: 1.566
       polyols: 0.001
       lactose: 0.22
     perServing:
-      fructan_g: 0.116
+      fructan_g: 0.118
       gos_g: 0.047
       excessFructose_g: 0.235
       lactose_g: 0.22
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.617
+      total_g: 0.619
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
