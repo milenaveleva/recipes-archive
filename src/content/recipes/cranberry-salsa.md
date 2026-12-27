@@ -11,7 +11,7 @@ servings: 12
 prepTime: PT15M
 totalTime: PT15M
 cuisine: American
-course: Condiment
+course: Appetizer
 lists:
   - FODMAP Everyday
 ingredients:

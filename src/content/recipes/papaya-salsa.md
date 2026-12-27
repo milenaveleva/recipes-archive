@@ -11,7 +11,7 @@ servings: 16
 prepTime: PT10M
 totalTime: PT10M
 cuisine: Mexican
-course: Condiment
+course: Appetizer
 lists:
   - FODMAP Everyday
 ingredients:

@@ -10,7 +10,7 @@ servings: 4
 prepTime: PT10M
 totalTime: PT10M
 cuisine: Mexican
-course: Sauce
+course: Appetizer
 lists:
   - Medical Medium
 ingredients:

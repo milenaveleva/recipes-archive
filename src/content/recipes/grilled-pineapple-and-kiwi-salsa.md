@@ -12,7 +12,7 @@ prepTime: PT10M
 cookTime: PT8M
 totalTime: PT18M
 cuisine: American
-course: Sauce
+course: Appetizer
 lists:
   - FODMAP Everyday
 ingredients:
