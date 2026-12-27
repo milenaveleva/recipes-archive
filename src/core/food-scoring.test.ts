@@ -154,3 +154,23 @@ describe('phenol-crosswalk.json integrity', () => {
     expect([...new Set(ids.filter((id, i) => ids.indexOf(id) !== i))]).toEqual([]);
   });
 });
+
+describe('flavonoid links for pulses, nuts, chocolate and honey', () => {
+  const P = polyphenols as unknown as Record<string, Record<string, unknown>>;
+  it('carries the R3.3 values of the same food', () => {
+    expect(P['169640'].flavonols_mg).toBe(0.79); // honey ← R3.3 99035
+    expect(P['84008209'].flavonols_mg).toBe(30.72); // chia ← 99602
+    expect(P['89000161'].flavan3ols_mg).toBe(3.8); // buckwheat flour ← 20011
+    expect(P['173734'].anthocyanidins_mg).toBe(44.52); // black beans, raw ← 16014
+  });
+  it('gives every dark chocolate the mean of the two R3.3 dark chocolates', () => {
+    for (const id of ['170273', '94662726', '91006908', '170272', '170271', '95567626', '93000498']) {
+      expect(P[id].flavan3ols_mg, id).toBeCloseTo((108.6 + 53.49) / 2, 1);
+      expect(P[id].borrowed, id).toBe(true);
+    }
+  });
+  it('leaves blanched almond flour and quinoa unknown', () => {
+    expect(P['91006087']).toBeUndefined();
+    expect(P['81001167']).toBeUndefined();
+  });
+});

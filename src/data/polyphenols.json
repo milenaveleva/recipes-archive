@@ -533,6 +533,11 @@
   "flavonols_mg": 10,
   "source": "USDA Flavonoid R3.3 NDB 19165 (Cocoa, dry powder, unsweetened)"
  },
+ "169640": {
+  "flavones_mg": 0.31,
+  "flavonols_mg": 0.79,
+  "source": "USDA Flavonoid R3.3 NDB 99035 (Honey, mixed varieties (samples obtained in Argentina, Australia, Italy, Portugaul and Spain); reviewed: honey → honey, mixed varieties (floral honeys of five countries))"
+ },
  "169910": {
   "anthocyanidins_mg": 0.14,
   "flavan3ols_mg": 1.72,
@@ -788,6 +793,24 @@
   "flavonols_mg": 0.25,
   "source": "USDA Flavonoid R3.3 NDB 11821 (Peppers, sweet, red, raw)"
  },
+ "170162": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 1.94,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 12086 (Nuts, cashew nuts, oil roasted, without salt added); borrowed: raw cashews → cashews, oil roasted, on dry matter: R3.3 measures only the roasted kernel; roasting does not create flavan-3-ols, so the roasted value is a lower bound for the raw kernel",
+  "borrowed": true
+ },
+ "170163": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 1.99,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 12086 (Nuts, cashew nuts, oil roasted, without salt added); borrowed: cashew butter → cashews, oil roasted (the butter is ground roasted kernel)",
+  "borrowed": true
+ },
  "170174": {
   "flavonols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 12119 (Nuts, coconut water (liquid from coconuts))"
@@ -815,6 +838,21 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 12155 (Nuts, walnuts, english)"
+ },
+ "170271": {
+  "flavan3ols_mg": 81.05,
+  "source": "USDA Flavonoid R3.3 NDB 99321 (Candies, dark chocolate (purchased in the Netherlands)) + 99412 (Candies, chocolate, dark); borrowed: dark chocolate → the mean of R3.3's two dark chocolates, US (99412, 108.6 mg flavan-3-ols) and Netherlands (99321, 53.5), neither with a stated cacao content; the cacao percentage on the label is not used to scale it",
+  "borrowed": true
+ },
+ "170272": {
+  "flavan3ols_mg": 81.05,
+  "source": "USDA Flavonoid R3.3 NDB 99321 (Candies, dark chocolate (purchased in the Netherlands)) + 99412 (Candies, chocolate, dark); borrowed: dark chocolate → the mean of R3.3's two dark chocolates, US (99412, 108.6 mg flavan-3-ols) and Netherlands (99321, 53.5), neither with a stated cacao content; the cacao percentage on the label is not used to scale it",
+  "borrowed": true
+ },
+ "170273": {
+  "flavan3ols_mg": 81.05,
+  "source": "USDA Flavonoid R3.3 NDB 99321 (Candies, dark chocolate (purchased in the Netherlands)) + 99412 (Candies, chocolate, dark); borrowed: dark chocolate → the mean of R3.3's two dark chocolates, US (99412, 108.6 mg flavan-3-ols) and Netherlands (99321, 53.5), neither with a stated cacao content; the cacao percentage on the label is not used to scale it",
+  "borrowed": true
  },
  "170283": {
   "flavan3ols_mg": 2.39,
@@ -1278,8 +1316,14 @@
   "source": "USDA Flavonoid R3.3 NDB 16069 (Lentils, raw)"
  },
  "172430": {
-  "isoflavones_mg": 0.51,
-  "source": "Phenol-Explorer isoflavones as aglycones (Peanut)"
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0.63,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 16089 (Peanuts, all types, oil-roasted, with salt); borrowed: raw peanuts → peanuts, oil-roasted, on dry matter: R3.3 measures only the roasted kernel; roasting does not create flavan-3-ols, so the roasted value is a lower bound for the raw kernel; Phenol-Explorer isoflavones as aglycones (Peanut)",
+  "borrowed": true,
+  "isoflavones_mg": 0.51
  },
  "172442": {
   "isoflavones_mg": 45.97,
@@ -1294,6 +1338,24 @@
  "172449": {
   "isoflavones_mg": 23.71,
   "source": "Phenol-Explorer isoflavones as aglycones (Soy, tofu)"
+ },
+ "172469": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0.66,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 16089 (Peanuts, all types, oil-roasted, with salt); borrowed: chunky peanut butter → peanuts, oil-roasted (the butter is ground roasted peanut)",
+  "borrowed": true
+ },
+ "172470": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0.66,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 16089 (Peanuts, all types, oil-roasted, with salt); borrowed: smooth peanut butter → peanuts, oil-roasted (the butter is ground roasted peanut)",
+  "borrowed": true
  },
  "172473": {
   "isoflavones_mg": 1.14,
@@ -1500,6 +1562,11 @@
   "flavonols_mg": 11.46,
   "source": "USDA Flavonoid R3.3 NDB 09083 (Currants, european black, raw)"
  },
+ "174091": {
+  "flavan3ols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 18075 (Bread, whole-wheat, commercially prepared); borrowed: whole-wheat french or vienna bread → whole-wheat bread, commercially prepared, on dry matter",
+  "borrowed": true
+ },
  "174158": {
   "anthocyanidins_mg": 0,
   "flavan3ols_mg": 0,
@@ -1530,6 +1597,10 @@
   "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
+ "174252": {
+  "flavonols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 99643 (Beans, butter, raw; reviewed: large lima beans, mature seeds, raw → butter beans, raw (the mature lima bean))"
+ },
  "174263": {
   "isoflavones_mg": 0.51,
   "source": "Phenol-Explorer isoflavones as aglycones (Peanut)"
@@ -1537,6 +1608,11 @@
  "174284": {
   "flavan3ols_mg": 0.49,
   "source": "USDA Flavonoid R3.3 NDB 16069 (Lentils, raw; reviewed: red lentils, raw → lentils, raw)"
+ },
+ "174288": {
+  "flavan3ols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 16056 (Chickpeas (garbanzo beans, bengal gram), mature seeds, raw); borrowed: chickpea flour → chickpeas, mature seeds, raw: the same seed milled",
+  "borrowed": true
  },
  "174290": {
   "flavones_mg": 0,
@@ -1673,6 +1749,12 @@
  "175189": {
   "isoflavones_mg": 0.2,
   "source": "Phenol-Explorer isoflavones as aglycones (Common bean [Others], whole, raw)"
+ },
+ "175190": {
+  "flavan3ols_mg": 0.1,
+  "flavonols_mg": 3.42,
+  "source": "USDA Flavonoid R3.3 NDB 16049 (Beans, white, mature seeds, raw); borrowed: great northern beans → white beans, mature seeds, raw: the same species (Phaseolus vulgaris), white-seeded",
+  "borrowed": true
  },
  "175193": {
   "anthocyanidins_mg": 6.68,
@@ -1820,6 +1902,14 @@
   "flavonols_mg": 2.63,
   "source": "USDA Flavonoid R3.3 NDB 09070 (Cherries, sweet, raw)"
  },
+ "2515373": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 12078 (Nuts, brazilnuts, dried, unblanched; reviewed: brazil nuts, raw → brazil nuts, dried, unblanched)"
+ },
  "2685572": {
   "flavan3ols_mg": 0,
   "flavones_mg": 0.33,
@@ -1835,6 +1925,21 @@
   "flavones_mg": 3.57,
   "flavonols_mg": 9.4,
   "source": "USDA Flavonoid R3.3 NDB 99115 (identical description)"
+ },
+ "9000123": {
+  "flavan3ols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 16056 (Chickpeas (garbanzo beans, bengal gram), mature seeds, raw); borrowed: rice-shaped chickpea pasta → chickpeas, mature seeds, raw",
+  "borrowed": true
+ },
+ "9000133": {
+  "flavan3ols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 16056 (Chickpeas (garbanzo beans, bengal gram), mature seeds, raw); borrowed: chickpea pasta (chickpea flour, dried) → chickpeas, mature seeds, raw",
+  "borrowed": true
+ },
+ "9000134": {
+  "flavan3ols_mg": 0.49,
+  "source": "USDA Flavonoid R3.3 NDB 16069 (Lentils, raw); borrowed: red lentil pasta (100 % red lentil flour, dried) → lentils, raw, on dry matter",
+  "borrowed": true
  },
  "9000167": {
   "anthocyanidins_mg": 63.32,
@@ -1975,8 +2080,11 @@
   "source": "USDA Flavonoid R3.3 NDB 11547 (Tomato products, canned, puree, without salt added)"
  },
  "82020906": {
-  "isoflavones_mg": 23.71,
-  "source": "Phenol-Explorer isoflavones as aglycones (Soy, tofu)"
+  "flavones_mg": 0,
+  "flavonols_mg": 0.74,
+  "source": "USDA Flavonoid R3.3 NDB 16126 (Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)); borrowed: silken tofu → firm tofu (calcium sulfate and nigari), on dry matter: the same soy curd, unpressed; Phenol-Explorer isoflavones as aglycones (Soy, tofu)",
+  "borrowed": true,
+  "isoflavones_mg": 23.71
  },
  "82030181": {
   "isoflavones_mg": 48.23,
@@ -2085,6 +2193,22 @@
   "isoflavones_mg": 0,
   "source": "Rule: animal-product — no plant matter, so no polyphenols"
  },
+ "84002985": {
+  "flavonols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 99622 (Coconut, immature flesh, raw; reviewed: young coconut flesh → coconut, immature flesh, raw)"
+ },
+ "84005178": {
+  "flavan3ols_mg": 0.49,
+  "source": "USDA Flavonoid R3.3 NDB 16069 (Lentils, raw; reviewed: French lentils, dry → lentils, raw)"
+ },
+ "84006087": {
+  "anthocyanidins_mg": 0,
+  "flavan3ols_mg": 0,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 12078 (Nuts, brazilnuts, dried, unblanched; reviewed: brazil nuts, raw → brazil nuts, dried, unblanched)"
+ },
  "84006099": {
   "anthocyanidins_mg": 0,
   "flavan3ols_mg": 0,
@@ -2106,6 +2230,10 @@
   "flavones_mg": 0,
   "flavonols_mg": 0.99,
   "source": "USDA Flavonoid R3.3 NDB 11298 (Parsnips, raw)"
+ },
+ "84008209": {
+  "flavonols_mg": 30.72,
+  "source": "USDA Flavonoid R3.3 NDB 99602 (Chia seeds, raw; reviewed: chia seeds, dried → chia seeds, raw (the seed is sold dried))"
  },
  "84008749": {
   "flavones_mg": 0.74,
@@ -2180,6 +2308,10 @@
   "flavonols_mg": 3.47,
   "source": "USDA Flavonoid R3.3 NDB 20011 (Buckwheat flour, whole-groat)"
  },
+ "86001804": {
+  "flavan3ols_mg": 0.49,
+  "source": "USDA Flavonoid R3.3 NDB 16069 (Lentils, raw; reviewed: Puy (French green) lentils, dried → lentils, raw)"
+ },
  "87000020": {
   "anthocyanidins_mg": 0,
   "flavan3ols_mg": 0,
@@ -2238,6 +2370,11 @@
   "flavan3ols_mg": 37.41,
   "source": "USDA Flavonoid R3.3 NDB 99686 (identical description)"
  },
+ "89000161": {
+  "flavan3ols_mg": 3.8,
+  "flavonols_mg": 3.47,
+  "source": "USDA Flavonoid R3.3 NDB 20011 (Buckwheat flour, whole-groat; reviewed: buckwheat flour, whole or crushed grains → buckwheat flour, whole-groat)"
+ },
  "89034234": {
   "anthocyanidins_mg": 9.56,
   "flavones_mg": 0.45,
@@ -2255,13 +2392,26 @@
   "tyrosols_mg": 27.5,
   "source": "Phenol-Explorer tyrosols as hydroxytyrosol + tyrosol (Olive, oil, extra virgin)"
  },
+ "91006908": {
+  "flavan3ols_mg": 81.05,
+  "source": "USDA Flavonoid R3.3 NDB 99321 (Candies, dark chocolate (purchased in the Netherlands)) + 99412 (Candies, chocolate, dark); borrowed: dark chocolate → the mean of R3.3's two dark chocolates, US (99412, 108.6 mg flavan-3-ols) and Netherlands (99321, 53.5), neither with a stated cacao content; the cacao percentage on the label is not used to scale it",
+  "borrowed": true
+ },
  "92006866": {
-  "isoflavones_mg": 23.71,
-  "source": "Phenol-Explorer isoflavones as aglycones (Soy, tofu)"
+  "flavones_mg": 0,
+  "flavonols_mg": 1.74,
+  "source": "USDA Flavonoid R3.3 NDB 16126 (Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)); borrowed: smoked tofu → firm tofu (calcium sulfate and nigari), on dry matter: smoking is a surface treatment of the same pressed curd; Phenol-Explorer isoflavones as aglycones (Soy, tofu)",
+  "borrowed": true,
+  "isoflavones_mg": 23.71
  },
  "92008112": {
   "tyrosols_mg": 27.5,
   "source": "Phenol-Explorer tyrosols as hydroxytyrosol + tyrosol (Olive, oil, extra virgin)"
+ },
+ "93000498": {
+  "flavan3ols_mg": 81.05,
+  "source": "USDA Flavonoid R3.3 NDB 99321 (Candies, dark chocolate (purchased in the Netherlands)) + 99412 (Candies, chocolate, dark); borrowed: dark chocolate → the mean of R3.3's two dark chocolates, US (99412, 108.6 mg flavan-3-ols) and Netherlands (99321, 53.5), neither with a stated cacao content; the cacao percentage on the label is not used to scale it",
+  "borrowed": true
  },
  "94402918": {
   "anthocyanidins_mg": 0,
@@ -2273,6 +2423,19 @@
   "isoflavones_mg": 0,
   "source": "Rule: mineral — no plant matter, so no polyphenols"
  },
+ "94413228": {
+  "anthocyanidins_mg": 2.71,
+  "flavan3ols_mg": 0,
+  "flavanones_mg": 0,
+  "flavones_mg": 0,
+  "flavonols_mg": 0,
+  "source": "USDA Flavonoid R3.3 NDB 12155 (Nuts, walnuts, english; reviewed: ground walnuts → walnuts, english)"
+ },
+ "94662726": {
+  "flavan3ols_mg": 81.05,
+  "source": "USDA Flavonoid R3.3 NDB 99321 (Candies, dark chocolate (purchased in the Netherlands)) + 99412 (Candies, chocolate, dark); borrowed: dark chocolate → the mean of R3.3's two dark chocolates, US (99412, 108.6 mg flavan-3-ols) and Netherlands (99321, 53.5), neither with a stated cacao content; the cacao percentage on the label is not used to scale it",
+  "borrowed": true
+ },
  "95139627": {
   "isoflavones_mg": 50.95,
   "source": "Phenol-Explorer isoflavones as aglycones (Soy, yogurt)"
@@ -2281,6 +2444,17 @@
   "flavones_mg": 0,
   "flavonols_mg": 0,
   "source": "USDA Flavonoid R3.3 NDB 99395 (identical description)"
+ },
+ "95567626": {
+  "flavan3ols_mg": 81.05,
+  "source": "USDA Flavonoid R3.3 NDB 99321 (Candies, dark chocolate (purchased in the Netherlands)) + 99412 (Candies, chocolate, dark); borrowed: dark chocolate → the mean of R3.3's two dark chocolates, US (99412, 108.6 mg flavan-3-ols) and Netherlands (99321, 53.5), neither with a stated cacao content; the cacao percentage on the label is not used to scale it",
+  "borrowed": true
+ },
+ "96004200": {
+  "flavan3ols_mg": 0.1,
+  "flavonols_mg": 3.45,
+  "source": "USDA Flavonoid R3.3 NDB 16049 (Beans, white, mature seeds, raw); borrowed: cannellini beans, dried → white beans, mature seeds, raw: the same species (Phaseolus vulgaris), white-seeded",
+  "borrowed": true
  },
  "_doc": "GENERATED by scripts/build-polyphenols.mjs — do not hand-edit. Polyphenol subclass contents (mg aglycone per 100 g) per USDA fdcId, merged into the nutrient vector and read by the inflammation score (src/core/fii.ts): anthocyanidins, flavan-3-ols, flavanones, flavones and flavonols from the USDA Flavonoid Database R3.3, tyrosols (olive phenolics) and isoflavones (soy foods, as aglycone equivalents) from Phenol-Explorer, and rule-based zeros for foods with no plant matter. An entry marked `borrowed` carries the R3.3 values of the same species in another form or state (src/data/flavonoid-borrow.json); every other entry is measured for the food itself."
 }
