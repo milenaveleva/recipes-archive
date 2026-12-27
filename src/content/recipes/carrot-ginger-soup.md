@@ -118,7 +118,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 2
@@ -166,24 +166,24 @@ nutrition:
       - "plain soy yogurt"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.636
-    estimatedShare: 0.913
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.3
+    estimatedShare: 0
     ratios:
-      oligos: 0.597
+      oligos: 0.279
       fructose: 0
-      polyols: 2.636
+      polyols: 0.3
       lactose: 0
     perServing:
-      fructan_g: 0.111
-      gos_g: 0.008
+      fructan_g: 0.052
+      gos_g: 0.003
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.049
-      mannitol_g: 0.527
-      total_g: 0.696
+      sorbitol_g: 0.008
+      mannitol_g: 0.06
+      total_g: 0.123
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

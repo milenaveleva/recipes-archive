@@ -128,7 +128,7 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 98
   nutriScore:
     grade: A
     points: 0
@@ -190,24 +190,24 @@ nutrition:
       - "lactose-free cottage cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 5.119
-    estimatedShare: 0.99
+    load: 1.461
+    estimatedShare: 0.064
     ratios:
-      oligos: 1.254
-      fructose: 0.666
-      polyols: 5.119
+      oligos: 1.461
+      fructose: 0.448
+      polyols: 0.821
       lactose: 0.15
     perServing:
-      fructan_g: 0.259
-      gos_g: 0.047
-      excessFructose_g: 0.1
+      fructan_g: 0.383
+      gos_g: 0.034
+      excessFructose_g: 0.067
       lactose_g: 0.15
-      sorbitol_g: 0.016
-      mannitol_g: 1.024
-      total_g: 1.596
+      sorbitol_g: 0.012
+      mannitol_g: 0.164
+      total_g: 0.812
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

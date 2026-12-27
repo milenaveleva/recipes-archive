@@ -146,24 +146,24 @@ nutrition:
       - "scoops unsweetened protein powder"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.045
-    estimatedShare: 0.303
+    load: 1.79
+    estimatedShare: 0.127
     ratios:
-      oligos: 2.045
+      oligos: 1.79
       fructose: 0.049
       polyols: 0.028
       lactose: 0.005
     perServing:
-      fructan_g: 0.39
-      gos_g: 0.157
+      fructan_g: 0.323
+      gos_g: 0.192
       excessFructose_g: 0.007
       lactose_g: 0.005
       sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 0.564
+      total_g: 0.532
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

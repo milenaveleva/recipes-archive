@@ -83,12 +83,12 @@ nutrition:
     sodium_mg: 307
     availableCarb_g: 26.7
   glycemic:
-    gi: 63
+    gi: 62
     gl: 16
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 87
   nutriScore:
     grade: C
     points: 3
@@ -149,24 +149,24 @@ nutrition:
       - "sliced Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 9.319
+    load: 5.451
     estimatedShare: 0
     ratios:
-      oligos: 9.319
+      oligos: 5.451
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.757
+      fructan_g: 0.983
       gos_g: 0.107
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.864
+      total_g: 1.09
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

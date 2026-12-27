@@ -148,7 +148,7 @@ nutrition:
     sodium_mg: 367
     availableCarb_g: 2
   glycemic:
-    gi: 16
+    gi: 22
     gl: 0
     giBand: low
     glBand: low
@@ -205,24 +205,24 @@ nutrition:
       - "pickled gherkins"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.172
-    estimatedShare: 0.156
+    load: 1.713
+    estimatedShare: 0.299
     ratios:
-      oligos: 2.172
-      fructose: 0.14
-      polyols: 0.007
+      oligos: 1.713
+      fructose: 0.048
+      polyols: 0.001
       lactose: 0.6
     perServing:
-      fructan_g: 0.376
-      gos_g: 0.089
-      excessFructose_g: 0.021
+      fructan_g: 0.257
+      gos_g: 0.11
+      excessFructose_g: 0.007
       lactose_g: 0.6
       sorbitol_g: 0
-      mannitol_g: 0.001
-      total_g: 1.087
+      mannitol_g: 0
+      total_g: 0.974
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

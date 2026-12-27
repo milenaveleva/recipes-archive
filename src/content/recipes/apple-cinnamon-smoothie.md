@@ -152,18 +152,18 @@ nutrition:
     load: 99.622
     estimatedShare: 0
     ratios:
-      oligos: 3
+      oligos: 1.012
       fructose: 91.565
       polyols: 8.057
       lactose: 0
     perServing:
-      fructan_g: 0.6
+      fructan_g: 0.202
       gos_g: 0
       excessFructose_g: 13.735
       lactose_g: 0
       sorbitol_g: 1.611
       mannitol_g: 0
-      total_g: 15.946
+      total_g: 15.548
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:

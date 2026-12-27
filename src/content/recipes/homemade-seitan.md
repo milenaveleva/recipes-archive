@@ -105,7 +105,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 22
+    measuredGiPct: 21
   nutriScore:
     grade: A
     points: -2
@@ -150,24 +150,24 @@ nutrition:
       - "vital wheat gluten"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 6.159
-    estimatedShare: 0.027
+    load: 4.585
+    estimatedShare: 0.024
     ratios:
-      oligos: 6.159
+      oligos: 4.585
       fructose: 0.676
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.259
-      gos_g: 0.101
+      fructan_g: 0.938
+      gos_g: 0.016
       excessFructose_g: 0.101
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.462
+      total_g: 1.055
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

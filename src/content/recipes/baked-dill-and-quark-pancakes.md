@@ -207,24 +207,24 @@ nutrition:
       - "trappista cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 3.053
+    load: 3.528
     estimatedShare: 0
     ratios:
-      oligos: 3.053
+      oligos: 3.528
       fructose: 0
-      polyols: 0
+      polyols: 0.011
       lactose: 2.738
     perServing:
-      fructan_g: 0.57
-      gos_g: 0.345
+      fructan_g: 0.61
+      gos_g: 0.448
       excessFructose_g: 0
       lactose_g: 2.738
-      sorbitol_g: 0
+      sorbitol_g: 0.002
       mannitol_g: 0
-      total_g: 3.653
+      total_g: 3.798
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

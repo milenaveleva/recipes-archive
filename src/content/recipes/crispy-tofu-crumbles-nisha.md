@@ -130,8 +130,8 @@ nutrition:
     sodium_mg: 810
     availableCarb_g: 10.1
   glycemic:
-    gi: 50
-    gl: 4
+    gi: 51
+    gl: 5
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -192,24 +192,24 @@ nutrition:
       - "chili garlic sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.389
-    estimatedShare: 0.13
+    load: 6.248
+    estimatedShare: 0.222
     ratios:
-      oligos: 7.389
-      fructose: 2.151
-      polyols: 0
+      oligos: 6.248
+      fructose: 2.003
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.348
-      gos_g: 0.22
-      excessFructose_g: 0.323
+      fructan_g: 1.061
+      gos_g: 0.265
+      excessFructose_g: 0.301
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.89
+      total_g: 1.627
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

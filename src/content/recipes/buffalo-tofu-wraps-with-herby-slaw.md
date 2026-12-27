@@ -188,24 +188,24 @@ nutrition:
       - "whole-wheat tortillas"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.935
-    estimatedShare: 0.471
+    load: 2.137
+    estimatedShare: 0.48
     ratios:
-      oligos: 2.935
-      fructose: 0.052
-      polyols: 0.142
+      oligos: 2.137
+      fructose: 0.015
+      polyols: 0.163
       lactose: 0.8
     perServing:
-      fructan_g: 0.378
-      gos_g: 0.45
-      excessFructose_g: 0.008
+      fructan_g: 0.297
+      gos_g: 0.336
+      excessFructose_g: 0.002
       lactose_g: 0.8
-      sorbitol_g: 0.028
+      sorbitol_g: 0.033
       mannitol_g: 0
-      total_g: 1.664
+      total_g: 1.468
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

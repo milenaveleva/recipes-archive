@@ -132,7 +132,7 @@ nutrition:
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
     grade: D
     points: 11
@@ -175,24 +175,24 @@ nutrition:
       - "Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.601
-    estimatedShare: 0.161
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.967
+    estimatedShare: 0.213
     ratios:
-      oligos: 1.601
+      oligos: 0.967
       fructose: 0.392
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.307
-      gos_g: 0.014
+      fructan_g: 0.189
+      gos_g: 0.005
       excessFructose_g: 0.059
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.379
+      total_g: 0.252
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

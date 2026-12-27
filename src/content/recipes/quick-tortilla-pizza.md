@@ -219,24 +219,24 @@ nutrition:
       - "grated Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.565
-    estimatedShare: 0.025
+    load: 5.217
+    estimatedShare: 0.024
     ratios:
-      oligos: 6.565
-      fructose: 0.365
+      oligos: 5.217
+      fructose: 0.04
       polyols: 1.979
       lactose: 0.221
     perServing:
-      fructan_g: 1.244
-      gos_g: 0.155
-      excessFructose_g: 0.055
+      fructan_g: 1.055
+      gos_g: 0.067
+      excessFructose_g: 0.006
       lactose_g: 0.221
-      sorbitol_g: 0.033
+      sorbitol_g: 0.025
       mannitol_g: 0.396
-      total_g: 2.103
+      total_g: 1.769
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

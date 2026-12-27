@@ -191,24 +191,24 @@ nutrition:
       - "dairy-free cashew yogurt"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.896
-    estimatedShare: 0.67
+    load: 5.838
+    estimatedShare: 0.266
     ratios:
-      oligos: 6.896
+      oligos: 5.838
       fructose: 1.753
-      polyols: 0
+      polyols: 1.917
       lactose: 0.207
     perServing:
-      fructan_g: 0.89
-      gos_g: 0.73
+      fructan_g: 0.428
+      gos_g: 1.001
       excessFructose_g: 0.263
       lactose_g: 0.207
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 2.089
+      mannitol_g: 0.383
+      total_g: 2.283
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

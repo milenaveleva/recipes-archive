@@ -185,24 +185,24 @@ nutrition:
       - "Worcestershire sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.936
-    estimatedShare: 0.003
+    load: 1.044
+    estimatedShare: 0
     ratios:
-      oligos: 0.965
-      fructose: 1.932
-      polyols: 0.004
+      oligos: 0.641
+      fructose: 1.043
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.183
-      gos_g: 0.01
-      excessFructose_g: 0.29
+      fructan_g: 0.119
+      gos_g: 0.009
+      excessFructose_g: 0.156
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.484
+      total_g: 0.285
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

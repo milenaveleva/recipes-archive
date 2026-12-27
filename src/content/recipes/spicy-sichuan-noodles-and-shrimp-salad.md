@@ -210,7 +210,7 @@ nutrition:
     sodium_mg: 607
     availableCarb_g: 67.4
   glycemic:
-    gi: 69
+    gi: 68
     gl: 46
     giBand: medium
     glBand: high
@@ -276,24 +276,24 @@ nutrition:
       - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.567
-    estimatedShare: 1
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.836
+    estimatedShare: 0.001
     ratios:
-      oligos: 0.75
-      fructose: 1.168
-      polyols: 1.567
+      oligos: 0.494
+      fructose: 0.835
+      polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.12
-      gos_g: 0.058
-      excessFructose_g: 0.175
+      fructan_g: 0.085
+      gos_g: 0.039
+      excessFructose_g: 0.125
       lactose_g: 0
-      sorbitol_g: 0.033
-      mannitol_g: 0.313
-      total_g: 0.7
+      sorbitol_g: 0
+      mannitol_g: 0
+      total_g: 0.25
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

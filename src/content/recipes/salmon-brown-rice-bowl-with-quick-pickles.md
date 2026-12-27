@@ -223,24 +223,24 @@ nutrition:
       - "low-FODMAP hot sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.5
-    estimatedShare: 0.938
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.36
+    estimatedShare: 0
     ratios:
-      oligos: 0.623
+      oligos: 0.347
       fructose: 0.36
-      polyols: 1.5
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.083
-      gos_g: 0.059
+      fructan_g: 0.043
+      gos_g: 0.04
       excessFructose_g: 0.054
       lactose_g: 0
-      sorbitol_g: 0.053
-      mannitol_g: 0.3
-      total_g: 0.549
+      sorbitol_g: 0
+      mannitol_g: 0
+      total_g: 0.137
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

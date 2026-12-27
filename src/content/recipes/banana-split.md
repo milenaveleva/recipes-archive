@@ -202,7 +202,7 @@ nutrition:
     availableCarb_g: 222.8
   glycemic:
     gi: 49
-    gl: 107
+    gl: 108
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -266,24 +266,24 @@ nutrition:
       - "wild blueberry fruit spread"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 11.953
-    estimatedShare: 0.056
+    load: 5.261
+    estimatedShare: 0.18
     ratios:
-      oligos: 11.953
-      fructose: 2.825
-      polyols: 4.219
+      oligos: 4.288
+      fructose: 2.273
+      polyols: 2.988
       lactose: 0
     perServing:
-      fructan_g: 2.368
-      gos_g: 0.023
-      excessFructose_g: 0.424
+      fructan_g: 0.836
+      gos_g: 0.021
+      excessFructose_g: 0.341
       lactose_g: 0
-      sorbitol_g: 0.844
+      sorbitol_g: 0.598
       mannitol_g: 0
-      total_g: 3.658
+      total_g: 1.796
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

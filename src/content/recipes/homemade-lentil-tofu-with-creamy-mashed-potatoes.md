@@ -168,7 +168,7 @@ nutrition:
     availableCarb_g: 68
   glycemic:
     gi: 49
-    gl: 32
+    gl: 33
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -231,24 +231,24 @@ nutrition:
       - "pickled gherkins"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.75
-    estimatedShare: 0.547
+    load: 5.565
+    estimatedShare: 0.013
     ratios:
-      oligos: 6.75
-      fructose: 0.141
-      polyols: 0.024
+      oligos: 5.565
+      fructose: 0
+      polyols: 0
       lactose: 1.5
     perServing:
-      fructan_g: 1.024
-      gos_g: 0.645
-      excessFructose_g: 0.021
+      fructan_g: 0.397
+      gos_g: 1.058
+      excessFructose_g: 0
       lactose_g: 1.5
       sorbitol_g: 0
-      mannitol_g: 0.005
-      total_g: 3.195
+      mannitol_g: 0
+      total_g: 2.956
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -115,7 +115,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
     grade: A
     points: 0
@@ -172,24 +172,24 @@ nutrition:
       - "soy cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.189
+    load: 6.569
     estimatedShare: 0
     ratios:
-      oligos: 6.189
-      fructose: 2.287
-      polyols: 0.016
+      oligos: 6.569
+      fructose: 2.25
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.856
-      gos_g: 0.656
-      excessFructose_g: 0.343
+      fructan_g: 0.54
+      gos_g: 1.232
+      excessFructose_g: 0.337
       lactose_g: 0
-      sorbitol_g: 0.003
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.859
+      total_g: 2.11
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

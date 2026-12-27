@@ -214,14 +214,22 @@ for (const l of lit) {
 }
 /**
  * Median per g dry matter of a pool, preferring uncooked values, with the donors' median dry
- * share; null when empty. `refs` are the independent sources (tables and papers) behind it.
+ * share; null when empty. Each source (a table or a paper) gets one vote: its own values
+ * (several cultivars or ripeness stages) are reduced to their median first, so a paper that
+ * prints many rows of one food does not outweigh the others. `refs` are those sources.
  */
 function pooled(entries) {
   if (!entries?.length) return null;
   const raw = entries.filter((e) => !e.cooked);
   const use = raw.length ? raw : entries;
-  const refs = [...new Set(use.map((e) => e.ref.split(':')[0]))].sort();
-  return { dm: median(use.map((e) => e.dm)), share: median(use.map((e) => e.share)), n: use.length, refs };
+  const bySource = new Map();
+  for (const e of use) {
+    const k = e.ref.split(':')[0];
+    if (!bySource.has(k)) bySource.set(k, []);
+    bySource.get(k).push(e);
+  }
+  const votes = [...bySource.values()].map((es) => ({ dm: median(es.map((e) => e.dm)), share: median(es.map((e) => e.share)) }));
+  return { dm: median(votes.map((v) => v.dm)), share: median(votes.map((v) => v.share)), n: use.length, refs: [...bySource.keys()].sort() };
 }
 /**
  * The donor pair of a fructose + glucose pool: the one donor whose excess fructose per g dry

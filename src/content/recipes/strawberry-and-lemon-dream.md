@@ -157,24 +157,24 @@ nutrition:
       - "ladyfingers"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 8
+    band: high
     lowFodmap: false
-    load: 1.975
-    estimatedShare: 0.125
+    load: 3.918
+    estimatedShare: 0.063
     ratios:
-      oligos: 1.975
-      fructose: 1.372
+      oligos: 3.918
+      fructose: 1.371
       polyols: 0
       lactose: 0.112
     perServing:
-      fructan_g: 0.076
-      gos_g: 0.515
+      fructan_g: 0.043
+      gos_g: 1.133
       excessFructose_g: 0.206
       lactose_g: 0.112
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.908
+      total_g: 1.494
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

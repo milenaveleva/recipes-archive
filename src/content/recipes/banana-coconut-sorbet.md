@@ -128,24 +128,24 @@ nutrition:
       - "reduced-fat coconut milk"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.615
-    estimatedShare: 0.207
+    load: 0.301
+    estimatedShare: 0
     ratios:
-      oligos: 0.615
+      oligos: 0.301
       fructose: 0.028
-      polyols: 0.021
+      polyols: 0.156
       lactose: 0
     perServing:
-      fructan_g: 0.128
+      fructan_g: 0.067
       gos_g: 0.006
       excessFructose_g: 0.004
       lactose_g: 0
-      sorbitol_g: 0.004
+      sorbitol_g: 0.031
       mannitol_g: 0
-      total_g: 0.143
+      total_g: 0.109
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

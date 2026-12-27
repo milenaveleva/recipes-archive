@@ -263,24 +263,24 @@ nutrition:
       - "sweet chilli sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.93
-    estimatedShare: 0.088
+    load: 4.554
+    estimatedShare: 0.112
     ratios:
-      oligos: 4.93
-      fructose: 0.117
-      polyols: 0.071
+      oligos: 4.554
+      fructose: 0.027
+      polyols: 0.087
       lactose: 0
     perServing:
-      fructan_g: 1.028
-      gos_g: 0.14
-      excessFructose_g: 0.017
+      fructan_g: 0.999
+      gos_g: 0.089
+      excessFructose_g: 0.004
       lactose_g: 0
-      sorbitol_g: 0.014
+      sorbitol_g: 0.017
       mannitol_g: 0
-      total_g: 1.2
+      total_g: 1.109
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

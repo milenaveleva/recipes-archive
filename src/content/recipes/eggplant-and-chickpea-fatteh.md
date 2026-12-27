@@ -158,7 +158,7 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 86
   nutriScore:
     grade: A
     points: -2
@@ -220,24 +220,24 @@ nutrition:
       - "whole-wheat pitas"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.069
-    estimatedShare: 0.126
+    load: 6.626
+    estimatedShare: 0.064
     ratios:
-      oligos: 6.069
+      oligos: 6.626
       fructose: 3.489
-      polyols: 0
+      polyols: 1.256
       lactose: 4.008
     perServing:
-      fructan_g: 1.041
-      gos_g: 0.636
+      fructan_g: 1.116
+      gos_g: 0.737
       excessFructose_g: 0.523
       lactose_g: 4.008
-      sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 6.209
+      sorbitol_g: 0.251
+      mannitol_g: 0.041
+      total_g: 6.678
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

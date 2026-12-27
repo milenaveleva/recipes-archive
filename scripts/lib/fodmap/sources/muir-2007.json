@@ -1,0 +1,1217 @@
+{
+ "ref": {
+  "authors": "Muir JG, Shepherd SJ, Rosella O, Rose R, Barrett JS, Gibson PR",
+  "year": 2007,
+  "title": "Fructan and free fructose content of common Australian vegetables and fruit",
+  "journal": "J Agric Food Chem 55(16):6619-6627",
+  "doi": "10.1021/jf070623x",
+  "licence": "© ACS; single values with citation"
+ },
+ "method": "Total fructan by the Megazyme Fructan HK assay (AOAC 999.03 / AACC 32.32; sucrase/maltase then fructanase hydrolysis, HK/PGI/G6P-DH spectrophotometry; a total-fructan assay) in triplicate on freeze-dried samples; free fructose by the Megazyme sucrose/D-fructose/D-glucose kit, g/100 g fw. Sampling per FSANZ protocol: about 500 g edible portion from each of 5 supermarkets and 5 greengrocers in Melbourne, pooled (5 kg), homogenised, freeze-dried; all foods analysed raw. Values are the \"current\" columns of Tables 1 and 2, g/100 g fresh (as eaten) weight; the paper's % dw column gives moisture_g. Results are the average of 2–3 separate extractions (two for ND/trace foods, at least three for foods above 0.9 g/100 g dw), recorded as n 2 or 3 accordingly. Fructan ND = 0–0.4 g/100 g dw (recorded 0); tr = 0.5–0.9 g/100 g dw (not quantified, left out). The tables' \"others\" columns (Van Loo 1995 ranges; Campbell 1997 DP2–4 only) and NUTAB fructose (FSANZ) are other sources and are not recorded as values; rows that carry only those (kidney beans, celery, chicory root, daikon, garlic powder, Welsh, yellow and powdered onion, peas, snap peas, Idaho potato, taro, yam; gooseberry, Bosc and d'Anjou pear, unspecified peach, plantain, rhubarb) are left out. Average DP (Figure 2) is not recorded. Free fructose here is the enzymatic-kit value, which reads well above the HPLC values Muir 2009 measured on the same pooled samples; it is kept in each note and not as fructose_g, so the HPLC pairs of Muir 2009 stand.",
+ "foods": [
+  {
+   "name": "Asparagus",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 84,
+   "fructan_g": 0,
+   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan 0 g/100 g dw. FSANZ NUTAB fructose printed alongside: 0.8 g/100 g fw (not this study's value). Fructan printed as 0 (not ND).; free fructose (enzymatic kit) 0.8 g"
+  },
+  {
+   "name": "Artichoke, globe",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 83,
+   "fructan_g": 1.2,
+   "note": "Dry matter 17 % (moisture_g = 100 − the printed % dw). Fructan 7 g/100 g dw. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.3 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Artichoke, Jerusalem",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 75,
+   "fructan_g": 12.2,
+   "note": "Dry matter 25 % (moisture_g = 100 − the printed % dw). Fructan 48.8 g/100 g dw. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.4 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Beans, green",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 87,
+   "fructan_g": 0,
+   "note": "Dry matter 13 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.2 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Bean sprouts",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 93,
+   "note": "Dry matter 7 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.04–0.06 g/100 g fw at 7 % dry matter); not quantified, so fructan_g is left out. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.5 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Beetroot",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 84,
+   "fructan_g": 0.4,
+   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan 2.3 g/100 g dw. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Bok choy",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 90,
+   "fructan_g": 0,
+   "note": "Dry matter 10 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. FSANZ NUTAB fructose printed alongside: 0.6 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 0.4 g"
+  },
+  {
+   "name": "Broccoli",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 85,
+   "fructan_g": 0,
+   "note": "Dry matter 15 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.2 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Brussels sprouts",
+   "nameOriginal": "Brussel sprouts",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 81,
+   "fructan_g": 0.27,
+   "note": "Dry matter 19 % (moisture_g = 100 − the printed % dw). Fructan 1.4 g/100 g dw. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.8 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Cabbage, common",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 86,
+   "fructan_g": 0,
+   "note": "Dry matter 14 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 1.1 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Cabbage, savoy",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 86,
+   "fructan_g": 0,
+   "note": "Dry matter 14 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 1 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Capsicum, green",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 87,
+   "fructan_g": 0,
+   "note": "Dry matter 13 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.9 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Capsicum, red",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 86,
+   "fructan_g": 0,
+   "note": "Dry matter 14 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 2.1 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Carrot",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 80,
+   "fructan_g": 0,
+   "note": "Dry matter 20 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 1.1 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Cauliflower",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 84,
+   "fructan_g": 0,
+   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.9 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Chicory, leaves",
+   "nameOriginal": "chicory leaves",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 91,
+   "fructan_g": 0,
+   "note": "Dry matter 9 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.4 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Chili, red",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 82,
+   "fructan_g": 0,
+   "note": "Dry matter 18 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 2.3 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Chili, green",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 85,
+   "note": "Dry matter 15 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.08–0.14 g/100 g fw at 15 % dry matter); not quantified, so fructan_g is left out. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.3 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Chives",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 83,
+   "fructan_g": 0,
+   "note": "Dry matter 17 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. FSANZ NUTAB fructose printed alongside: 1.9 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 1.3 g"
+  },
+  {
+   "name": "Choy sum",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 90,
+   "fructan_g": 0,
+   "note": "Dry matter 10 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 0.2 g"
+  },
+  {
+   "name": "Corn, sweet",
+   "nameOriginal": "corn, sweetcorn",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 76,
+   "fructan_g": 0,
+   "note": "Dry matter 24 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.2 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Cucumber, common, peeled",
+   "nameOriginal": "common cucumber, peeled",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 89,
+   "fructan_g": 0,
+   "note": "Dry matter 11 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. FSANZ NUTAB fructose printed alongside: 1.1 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 2.1 g"
+  },
+  {
+   "name": "Cucumber, common, unpeeled",
+   "nameOriginal": "common cucumber, unpeeled",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 89,
+   "fructan_g": 0,
+   "note": "Dry matter 11 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. FSANZ NUTAB fructose printed alongside: 0.6 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 1.7 g"
+  },
+  {
+   "name": "Cucumber, Lebanese, peeled",
+   "nameOriginal": "Lebanese cucumber, peeled",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 88,
+   "fructan_g": 0,
+   "note": "Dry matter 12 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. FSANZ NUTAB fructose printed alongside: 1 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 3.2 g"
+  },
+  {
+   "name": "Cucumber, Lebanese, unpeeled",
+   "nameOriginal": "Lebanese cucumber, unpeeled",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 91,
+   "fructan_g": 0,
+   "note": "Dry matter 9 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Dry matter printed 9 % (peeled 12 %).; free fructose (enzymatic kit) 2 g"
+  },
+  {
+   "name": "Eggplant",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 89,
+   "fructan_g": 0,
+   "note": "Dry matter 11 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 1.1 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Endive",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 90,
+   "note": "Dry matter 10 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.05–0.09 g/100 g fw at 10 % dry matter); not quantified, so fructan_g is left out. FSANZ NUTAB fructose printed alongside: 0.2 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 0.5 g"
+  },
+  {
+   "name": "Endive, baby",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 90,
+   "note": "Dry matter 10 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.05–0.09 g/100 g fw at 10 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 0.3 g"
+  },
+  {
+   "name": "Fennel, bulb",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 88,
+   "fructan_g": 0,
+   "note": "Dry matter 12 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 1.2 g"
+  },
+  {
+   "name": "Fennel, leaves",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 92,
+   "fructan_g": 0,
+   "note": "Dry matter 8 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 0.5 g"
+  },
+  {
+   "name": "Garlic",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 61,
+   "fructan_g": 17.4,
+   "note": "Dry matter 39 % (moisture_g = 100 − the printed % dw). Fructan 45 g/100 g dw. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.6 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Ginger root",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 82,
+   "fructan_g": 0,
+   "note": "Dry matter 18 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.9 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Lettuce, butter",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 85,
+   "fructan_g": 0,
+   "note": "Dry matter 15 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 0.8 g"
+  },
+  {
+   "name": "Lettuce, cos",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 91,
+   "fructan_g": 0,
+   "note": "Dry matter 9 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. FSANZ NUTAB fructose printed alongside: 1 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 1 g"
+  },
+  {
+   "name": "Lettuce, green coral",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 92,
+   "fructan_g": 0,
+   "note": "Dry matter 8 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 0.5 g"
+  },
+  {
+   "name": "Lettuce, iceberg",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 91,
+   "fructan_g": 0,
+   "note": "Dry matter 9 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. FSANZ NUTAB fructose printed alongside: 0.2 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 0.1 g"
+  },
+  {
+   "name": "Lettuce, red coral",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 93,
+   "fructan_g": 0,
+   "note": "Dry matter 7 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 0.1 g"
+  },
+  {
+   "name": "Radicchio",
+   "nameOriginal": "lettuce, radiccio",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 88,
+   "fructan_g": 0,
+   "note": "Dry matter 12 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 1 g"
+  },
+  {
+   "name": "Rocket",
+   "nameOriginal": "lettuce, rocket",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 90,
+   "fructan_g": 0,
+   "note": "Dry matter 10 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 0.3 g"
+  },
+  {
+   "name": "Leek, white bulb",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 74,
+   "fructan_g": 7.1,
+   "note": "Dry matter 26 % (moisture_g = 100 − the printed % dw). Fructan 24 g/100 g dw.; free fructose (enzymatic kit) 3.4 g"
+  },
+  {
+   "name": "Leek, leaves",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 86,
+   "fructan_g": 0,
+   "note": "Dry matter 14 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 0.9 g"
+  },
+  {
+   "name": "Leek, whole",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 91,
+   "fructan_g": 0.5,
+   "note": "Dry matter 9 % (moisture_g = 100 − the printed % dw). Fructan 5.4 g/100 g dw.; free fructose (enzymatic kit) 1.5 g"
+  },
+  {
+   "name": "Mushroom, button",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 89,
+   "fructan_g": 0,
+   "note": "Dry matter 11 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.1 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Okra",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 86,
+   "fructan_g": 0,
+   "note": "Dry matter 14 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study."
+  },
+  {
+   "name": "Onion, white",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 84,
+   "fructan_g": 1.8,
+   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan 11.5 g/100 g dw. FSANZ NUTAB fructose printed alongside: 1.4 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 3.2 g"
+  },
+  {
+   "name": "Onion, brown",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 84,
+   "fructan_g": 2.1,
+   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan 12.6 g/100 g dw. FSANZ NUTAB fructose printed alongside: 1 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 3.2 g"
+  },
+  {
+   "name": "Shallot",
+   "nameOriginal": "onion, Shallot",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 72,
+   "fructan_g": 8.9,
+   "note": "Dry matter 28 % (moisture_g = 100 − the printed % dw). Fructan 33 g/100 g dw. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 1.8 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Onion, Spanish (red)",
+   "nameOriginal": "onion, Spanish",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 82,
+   "fructan_g": 1.8,
+   "note": "Dry matter 18 % (moisture_g = 100 − the printed % dw). Fructan 9.9 g/100 g dw. Spanish onion is the Australian name for the red/purple onion.; free fructose (enzymatic kit) 4 g"
+  },
+  {
+   "name": "Onion, spring, bulb",
+   "nameOriginal": "onion, spring: bulb",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 61,
+   "fructan_g": 6.3,
+   "note": "Dry matter 39 % (moisture_g = 100 − the printed % dw). Fructan 16.1 g/100 g dw.; free fructose (enzymatic kit) 6 g"
+  },
+  {
+   "name": "Onion, spring, leaves",
+   "nameOriginal": "onion, spring: leaves",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 84,
+   "fructan_g": 0,
+   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 0.8 g"
+  },
+  {
+   "name": "Onion, spring, whole",
+   "nameOriginal": "onion, spring: whole",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 86,
+   "fructan_g": 0.18,
+   "note": "Dry matter 14 % (moisture_g = 100 − the printed % dw). Fructan 1.2 g/100 g dw. FSANZ NUTAB fructose printed alongside: 2.3 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 1 g"
+  },
+  {
+   "name": "Parsnip, unpeeled",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 79,
+   "fructan_g": 0,
+   "note": "Dry matter 21 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 0.5 g"
+  },
+  {
+   "name": "Parsnip, peeled",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 79,
+   "fructan_g": 0,
+   "note": "Dry matter 21 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. FSANZ NUTAB fructose printed alongside: 0.8 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 0.4 g"
+  },
+  {
+   "name": "Peas, snow",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 82,
+   "fructan_g": 0,
+   "note": "Dry matter 18 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 0.4 g"
+  },
+  {
+   "name": "Potato, unpeeled",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 80,
+   "fructan_g": 0,
+   "note": "Dry matter 20 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 0.4 g"
+  },
+  {
+   "name": "Potato, peeled",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 77,
+   "fructan_g": 0,
+   "note": "Dry matter 23 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 0.4 g"
+  },
+  {
+   "name": "Sweet potato",
+   "nameOriginal": "potato, sweet",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 76,
+   "fructan_g": 0,
+   "note": "Dry matter 24 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study."
+  },
+  {
+   "name": "Pumpkin, Japanese",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 84,
+   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.08–0.14 g/100 g fw at 16 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 0.9 g"
+  },
+  {
+   "name": "Pumpkin, butternut",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 76,
+   "fructan_g": 0,
+   "note": "Dry matter 24 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. FSANZ NUTAB fructose printed alongside: 0.3 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 0.9 g"
+  },
+  {
+   "name": "Radish",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 92,
+   "fructan_g": 0,
+   "note": "Dry matter 8 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.8 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Tomato",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 91,
+   "fructan_g": 0,
+   "note": "Dry matter 9 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. FSANZ NUTAB fructose printed alongside: 1 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 1.5 g"
+  },
+  {
+   "name": "Tomato, cherry",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 89,
+   "note": "Dry matter 11 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.06–0.1 g/100 g fw at 11 % dry matter); not quantified, so fructan_g is left out. FSANZ NUTAB fructose printed alongside: 1.2 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 2.4 g"
+  },
+  {
+   "name": "Tomato, Roma",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 91,
+   "fructan_g": 0,
+   "note": "Dry matter 9 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 1.8 g"
+  },
+  {
+   "name": "Turnip",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 86,
+   "fructan_g": 0,
+   "note": "Dry matter 14 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 1.3 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Spinach, baby",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 86,
+   "fructan_g": 0.14,
+   "note": "Dry matter 14 % (moisture_g = 100 − the printed % dw). Fructan 1 g/100 g dw. Free fructose not measured in this study."
+  },
+  {
+   "name": "Squash",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 88,
+   "fructan_g": 0,
+   "note": "Dry matter 12 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 1.3 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Swede",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 84,
+   "fructan_g": 0,
+   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 1.3 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Witlof (Belgian endive)",
+   "nameOriginal": "whitlof",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 87,
+   "note": "Dry matter 13 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.07–0.12 g/100 g fw at 13 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 1.2 g"
+  },
+  {
+   "name": "Zucchini",
+   "state": "raw",
+   "table": "Table 1",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 88,
+   "fructan_g": 0.29,
+   "note": "Dry matter 12 % (moisture_g = 100 − the printed % dw). Fructan 2.4 g/100 g dw. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.9 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Apple, Granny Smith, unpeeled",
+   "nameOriginal": "Granny Smith apple, unpeeled",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 82,
+   "note": "Dry matter 18 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.09–0.16 g/100 g fw at 18 % dry matter); not quantified, so fructan_g is left out. FSANZ NUTAB fructose printed alongside: 5.5 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 6.4 g"
+  },
+  {
+   "name": "Apple, Granny Smith, peeled",
+   "nameOriginal": "Granny Smith apple, peeled",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 82,
+   "note": "Dry matter 18 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.09–0.16 g/100 g fw at 18 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 6.9 g"
+  },
+  {
+   "name": "Apple, Jonathan, unpeeled",
+   "nameOriginal": "Jonathan apple, unpeeled",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 82,
+   "note": "Dry matter 18 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.09–0.16 g/100 g fw at 18 % dry matter); not quantified, so fructan_g is left out. FSANZ NUTAB fructose printed alongside: 6.6 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 6.5 g"
+  },
+  {
+   "name": "Apple, Jonathan, peeled",
+   "nameOriginal": "Jonathan apple, peeled",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 84,
+   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.08–0.14 g/100 g fw at 16 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 6.6 g"
+  },
+  {
+   "name": "Apple, Pink Lady, unpeeled",
+   "nameOriginal": "Pink Lady apple, unpeeled",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 79,
+   "fructan_g": 0,
+   "note": "Dry matter 21 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 6.4 g"
+  },
+  {
+   "name": "Apple, Pink Lady, peeled",
+   "nameOriginal": "Pink Lady apple, peeled",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 81,
+   "note": "Dry matter 19 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.1–0.17 g/100 g fw at 19 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 6.3 g"
+  },
+  {
+   "name": "Avocado",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 66,
+   "fructan_g": 0,
+   "note": "Dry matter 34 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 0.1 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Banana, sugar, firm",
+   "nameOriginal": "sugar banana, firm",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 65,
+   "fructan_g": 0,
+   "note": "Dry matter 35 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 2.2 g"
+  },
+  {
+   "name": "Banana, sugar, medium ripeness",
+   "nameOriginal": "sugar banana, medium ripeness",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 64,
+   "fructan_g": 0,
+   "note": "Dry matter 36 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. FSANZ NUTAB fructose printed alongside: 6.4 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 5.4 g"
+  },
+  {
+   "name": "Banana, common, firm",
+   "nameOriginal": "common banana, firm",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 71,
+   "fructan_g": 0,
+   "note": "Dry matter 29 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 2.2 g"
+  },
+  {
+   "name": "Banana, common, medium ripeness",
+   "nameOriginal": "common banana, medium ripeness",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 72,
+   "fructan_g": 0,
+   "note": "Dry matter 28 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. FSANZ NUTAB fructose printed alongside: 3.2 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 2.9 g"
+  },
+  {
+   "name": "Blackberry",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 81,
+   "fructan_g": 0,
+   "note": "Dry matter 19 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 5.1 g"
+  },
+  {
+   "name": "Blueberry",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 78,
+   "fructan_g": 0,
+   "note": "Dry matter 22 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. FSANZ NUTAB fructose printed alongside: 8 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 5.6 g"
+  },
+  {
+   "name": "Cantaloupe (rockmelon)",
+   "nameOriginal": "canteloupe/rockmelon",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 86,
+   "fructan_g": 0.16,
+   "note": "Dry matter 14 % (moisture_g = 100 − the printed % dw). Fructan 1.17 g/100 g dw. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 2.2 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Carambola (starfruit)",
+   "nameOriginal": "carambols, starfruit",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 87,
+   "fructan_g": 0,
+   "note": "Dry matter 13 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. FSANZ NUTAB fructose printed alongside: 2.9 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 2.2 g"
+  },
+  {
+   "name": "Custard apple",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 65,
+   "note": "Dry matter 35 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.18–0.32 g/100 g fw at 35 % dry matter); not quantified, so fructan_g is left out. FSANZ NUTAB fructose printed alongside: 5.6 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 5.6 g"
+  },
+  {
+   "name": "Dragon fruit",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 80,
+   "note": "Dry matter 20 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.1–0.18 g/100 g fw at 20 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 2.8 g"
+  },
+  {
+   "name": "Durian",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 62,
+   "fructan_g": 0,
+   "note": "Dry matter 38 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 1.6 g"
+  },
+  {
+   "name": "Grapes, black muscatel",
+   "nameOriginal": "grapes, black muscateel",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 78,
+   "note": "Dry matter 22 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.11–0.2 g/100 g fw at 22 % dry matter); not quantified, so fructan_g is left out. FSANZ NUTAB fructose printed alongside: 9.5 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 7.7 g"
+  },
+  {
+   "name": "Grapes, Ralli seedless",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 78,
+   "note": "Dry matter 22 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.11–0.2 g/100 g fw at 22 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 8 g"
+  },
+  {
+   "name": "Grapes, Thompson",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 76,
+   "fructan_g": 0,
+   "note": "Dry matter 24 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 8.1 g"
+  },
+  {
+   "name": "Grapes, red globe",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 80,
+   "fructan_g": 0,
+   "note": "Dry matter 20 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 7.6 g"
+  },
+  {
+   "name": "Grapes, red",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 64,
+   "fructan_g": 0,
+   "note": "Dry matter 36 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Dry matter printed 36 %.; free fructose (enzymatic kit) 10 g"
+  },
+  {
+   "name": "Grapefruit",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 83,
+   "fructan_g": 0.23,
+   "note": "Dry matter 17 % (moisture_g = 100 − the printed % dw). Fructan 1.4 g/100 g dw.; free fructose (enzymatic kit) 2.3 g"
+  },
+  {
+   "name": "Kiwi fruit",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 72,
+   "fructan_g": 0,
+   "note": "Dry matter 28 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 4.2 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Lemon juice",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 84,
+   "fructan_g": 0,
+   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. FSANZ NUTAB fructose printed alongside: 0.6 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 1.3 g"
+  },
+  {
+   "name": "Longan",
+   "nameOriginal": "longon",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 77,
+   "fructan_g": 0.46,
+   "note": "Dry matter 23 % (moisture_g = 100 − the printed % dw). Fructan 2.1 g/100 g dw. FSANZ NUTAB fructose printed alongside: 7.6 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 3 g"
+  },
+  {
+   "name": "Lychee",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 85,
+   "fructan_g": 0,
+   "note": "Dry matter 15 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 7.6 g"
+  },
+  {
+   "name": "Mandarin, imperial",
+   "nameOriginal": "mandarins, imperial",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 85,
+   "fructan_g": 0,
+   "note": "Dry matter 15 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. FSANZ NUTAB fructose printed alongside: 2.1 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 1.9 g"
+  },
+  {
+   "name": "Mango",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 81,
+   "fructan_g": 0,
+   "note": "Dry matter 19 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. FSANZ NUTAB fructose printed alongside: 2.9 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 3.1 g"
+  },
+  {
+   "name": "Melon, honeydew",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 88,
+   "fructan_g": 0.21,
+   "note": "Dry matter 12 % (moisture_g = 100 − the printed % dw). Fructan 1.8 g/100 g dw. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 1.9 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Pear, nashi",
+   "nameOriginal": "nashi pear",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 80,
+   "fructan_g": 0,
+   "note": "Dry matter 20 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study."
+  },
+  {
+   "name": "Nectarine",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 83,
+   "fructan_g": 0.21,
+   "note": "Dry matter 17 % (moisture_g = 100 − the printed % dw). Fructan 1.3 g/100 g dw. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 1.3 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Orange, navel",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 84,
+   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.08–0.14 g/100 g fw at 16 % dry matter); not quantified, so fructan_g is left out. FSANZ NUTAB fructose printed alongside: 1.9 g/100 g fw (not this study's value). The current fructan g/serve column prints 0.16 for this row although g/100 g fw is tr.; free fructose (enzymatic kit) 2.5 g"
+  },
+  {
+   "name": "Papaya (paw paw)",
+   "nameOriginal": "paw paw",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 87,
+   "note": "Dry matter 13 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.07–0.12 g/100 g fw at 13 % dry matter); not quantified, so fructan_g is left out. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 3.3 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Pear, Packham, firm, unpeeled",
+   "nameOriginal": "packham pear, firm, unpeeled",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 79,
+   "fructan_g": 0,
+   "note": "Dry matter 21 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. FSANZ NUTAB fructose printed alongside: 7.1 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 8.2 g"
+  },
+  {
+   "name": "Pear, Packham, firm, peeled",
+   "nameOriginal": "packham pear, firm, peeled",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 81,
+   "fructan_g": 0,
+   "note": "Dry matter 19 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 9.7 g"
+  },
+  {
+   "name": "Pear, Packham, ripe, unpeeled",
+   "nameOriginal": "packham pear, ripe, unpeeled",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 76,
+   "fructan_g": 0,
+   "note": "Dry matter 24 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 8.7 g"
+  },
+  {
+   "name": "Pear, Packham, ripe, peeled",
+   "nameOriginal": "packham pear, ripe, peeled",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 83,
+   "fructan_g": 0,
+   "note": "Dry matter 17 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 9.8 g"
+  },
+  {
+   "name": "Peach, clingstone",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 79,
+   "fructan_g": 0,
+   "note": "Dry matter 21 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0.; free fructose (enzymatic kit) 1.9 g"
+  },
+  {
+   "name": "Peach, white",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 81,
+   "fructan_g": 0.4,
+   "note": "Dry matter 19 % (moisture_g = 100 − the printed % dw). Fructan 2.2 g/100 g dw.; free fructose (enzymatic kit) 1.9 g"
+  },
+  {
+   "name": "Peach, yellow",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 84,
+   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.08–0.14 g/100 g fw at 16 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 1.8 g"
+  },
+  {
+   "name": "Prickly pear",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 82,
+   "note": "Dry matter 18 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.09–0.16 g/100 g fw at 18 % dry matter); not quantified, so fructan_g is left out. FSANZ NUTAB fructose printed alongside: 3.9 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 5.7 g"
+  },
+  {
+   "name": "Persimmon",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 84,
+   "fructan_g": 0.33,
+   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan 2 g/100 g dw. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 7.8 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Pineapple",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 81,
+   "note": "Dry matter 19 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.1–0.17 g/100 g fw at 19 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 1.9 g"
+  },
+  {
+   "name": "Plum, red",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 81,
+   "note": "Dry matter 19 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.1–0.17 g/100 g fw at 19 % dry matter); not quantified, so fructan_g is left out. FSANZ NUTAB fructose printed alongside: 2 g/100 g fw (not this study's value).; free fructose (enzymatic kit) 1.6 g"
+  },
+  {
+   "name": "Rambutan",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 77,
+   "fructan_g": 0.36,
+   "note": "Dry matter 23 % (moisture_g = 100 − the printed % dw). Fructan 1.6 g/100 g dw.; free fructose (enzymatic kit) 3 g"
+  },
+  {
+   "name": "Raspberry",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 84,
+   "note": "Dry matter 16 % (moisture_g = 100 − the printed % dw). Fructan \"tr\": trace, 0.5–0.9 g/100 g dry weight (≈ 0.08–0.14 g/100 g fw at 16 % dry matter); not quantified, so fructan_g is left out.; free fructose (enzymatic kit) 3.4 g"
+  },
+  {
+   "name": "Strawberry",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 2,
+   "basis": "fresh",
+   "moisture_g": 89,
+   "fructan_g": 0,
+   "note": "Dry matter 11 % (moisture_g = 100 − the printed % dw). Fructan ND: below 0.4 g/100 g dry weight (Megazyme assay not detectable), recorded as 0. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 1.5 g/100 g fw (not this study's value)."
+  },
+  {
+   "name": "Watermelon, seedless",
+   "state": "raw",
+   "table": "Table 2",
+   "n": 3,
+   "basis": "fresh",
+   "moisture_g": 90,
+   "fructan_g": 0.32,
+   "note": "Dry matter 10 % (moisture_g = 100 − the printed % dw). Fructan 3.2 g/100 g dw. Free fructose not measured in this study. FSANZ NUTAB fructose printed alongside: 1.2 g/100 g fw (not this study's value)."
+  }
+ ]
+}

@@ -201,24 +201,24 @@ nutrition:
       - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.921
-    estimatedShare: 0.708
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.62
+    estimatedShare: 0.003
     ratios:
-      oligos: 0.921
+      oligos: 1.62
       fructose: 0.458
-      polyols: 0.375
+      polyols: 0.38
       lactose: 0
     perServing:
-      fructan_g: 0.206
-      gos_g: 0.048
+      fructan_g: 0.411
+      gos_g: 0.052
       excessFructose_g: 0.069
       lactose_g: 0
-      sorbitol_g: 0.015
-      mannitol_g: 0.075
-      total_g: 0.414
+      sorbitol_g: 0.044
+      mannitol_g: 0.076
+      total_g: 0.652
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

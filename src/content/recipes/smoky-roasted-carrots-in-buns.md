@@ -230,24 +230,24 @@ nutrition:
       - "gluten-free hot-dog buns"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.637
-    estimatedShare: 0.065
+    load: 3.851
+    estimatedShare: 0.021
     ratios:
-      oligos: 5.637
+      oligos: 3.851
       fructose: 0.802
-      polyols: 4.234
+      polyols: 0.044
       lactose: 0
     perServing:
-      fructan_g: 1.065
-      gos_g: 0.172
+      fructan_g: 0.807
+      gos_g: 0.064
       excessFructose_g: 0.12
       lactose_g: 0
-      sorbitol_g: 0.089
-      mannitol_g: 0.847
-      total_g: 2.293
+      sorbitol_g: 0.009
+      mannitol_g: 0
+      total_g: 1
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

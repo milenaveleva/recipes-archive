@@ -92,7 +92,7 @@ nutrition:
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
     grade: B
     points: 1
@@ -147,24 +147,24 @@ nutrition:
       - "fermented soy probiotic drink"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 2.8
-    estimatedShare: 0
+    load: 4.545
+    estimatedShare: 0.165
     ratios:
-      oligos: 2.773
+      oligos: 4.545
       fructose: 2.8
       polyols: 0
       lactose: 0.021
     perServing:
-      fructan_g: 0.243
-      gos_g: 0.589
+      fructan_g: 0.225
+      gos_g: 1.139
       excessFructose_g: 0.42
       lactose_g: 0.021
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.273
+      total_g: 1.805
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

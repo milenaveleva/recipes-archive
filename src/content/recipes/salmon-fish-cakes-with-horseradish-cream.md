@@ -255,24 +255,24 @@ nutrition:
       - "prepared horseradish"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.363
-    estimatedShare: 0.124
+    load: 0.59
+    estimatedShare: 0.07
     ratios:
-      oligos: 0.363
+      oligos: 0.59
       fructose: 0.188
       polyols: 0
       lactose: 0.054
     perServing:
-      fructan_g: 0.019
-      gos_g: 0.078
+      fructan_g: 0.013
+      gos_g: 0.158
       excessFructose_g: 0.028
       lactose_g: 0.054
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.179
+      total_g: 0.253
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

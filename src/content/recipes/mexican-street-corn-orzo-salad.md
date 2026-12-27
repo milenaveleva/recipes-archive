@@ -265,24 +265,24 @@ nutrition:
       - "vegan feta cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.067
-    estimatedShare: 0.118
+    load: 5.081
+    estimatedShare: 0.105
     ratios:
-      oligos: 7.067
-      fructose: 0.843
-      polyols: 2.778
+      oligos: 5.081
+      fructose: 0.484
+      polyols: 2.661
       lactose: 1.067
     perServing:
-      fructan_g: 1.176
-      gos_g: 0.387
-      excessFructose_g: 0.126
+      fructan_g: 0.757
+      gos_g: 0.427
+      excessFructose_g: 0.073
       lactose_g: 1.067
-      sorbitol_g: 0.556
+      sorbitol_g: 0.532
       mannitol_g: 0
-      total_g: 3.311
+      total_g: 2.856
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

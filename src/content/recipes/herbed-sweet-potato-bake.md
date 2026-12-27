@@ -112,7 +112,7 @@ nutrition:
     sodium_mg: 165
     availableCarb_g: 90.2
   glycemic:
-    gi: 87
+    gi: 86
     gl: 76
     giBand: high
     glBand: high
@@ -175,21 +175,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.385
-    estimatedShare: 0
+    load: 7.499
+    estimatedShare: 0.028
     ratios:
-      oligos: 13.385
-      fructose: 0.878
-      polyols: 0.029
+      oligos: 7.499
+      fructose: 0.812
+      polyols: 5.794
       lactose: 0
     perServing:
-      fructan_g: 2.574
-      gos_g: 0.103
-      excessFructose_g: 0.132
+      fructan_g: 1.381
+      gos_g: 0.119
+      excessFructose_g: 0.122
       lactose_g: 0
-      sorbitol_g: 0.006
-      mannitol_g: 0
-      total_g: 2.815
+      sorbitol_g: 0
+      mannitol_g: 1.159
+      total_g: 2.78
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

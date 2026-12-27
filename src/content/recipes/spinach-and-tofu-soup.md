@@ -203,24 +203,24 @@ nutrition:
       - "chili paste"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.659
-    estimatedShare: 0.682
+    load: 1.254
+    estimatedShare: 0.573
     ratios:
-      oligos: 1.659
+      oligos: 1.254
       fructose: 0.313
-      polyols: 1.065
+      polyols: 1.214
       lactose: 0
     perServing:
-      fructan_g: 0.306
-      gos_g: 0.036
+      fructan_g: 0.227
+      gos_g: 0.032
       excessFructose_g: 0.047
       lactose_g: 0
-      sorbitol_g: 0.017
-      mannitol_g: 0.213
-      total_g: 0.62
+      sorbitol_g: 0.027
+      mannitol_g: 0.243
+      total_g: 0.577
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

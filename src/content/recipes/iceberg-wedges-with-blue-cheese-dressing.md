@@ -218,24 +218,24 @@ nutrition:
       - "buttermilk"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.797
-    estimatedShare: 0.031
+    load: 6.203
+    estimatedShare: 0
     ratios:
-      oligos: 6.797
+      oligos: 6.203
       fructose: 2.167
       polyols: 0
       lactose: 1.427
     perServing:
-      fructan_g: 1.219
-      gos_g: 0.181
+      fructan_g: 1.164
+      gos_g: 0.139
       excessFructose_g: 0.325
       lactose_g: 1.427
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.152
+      total_g: 3.055
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

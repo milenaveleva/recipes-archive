@@ -1,0 +1,558 @@
+{
+ "ref": {
+  "authors": "Yao CK, Tan H-L, van Langenberg DR, Barrett JS, Rose R, Liels K, Gibson PR, Muir JG",
+  "year": 2014,
+  "title": "Dietary sorbitol and mannitol: food content and distinct absorption patterns between healthy individuals and patients with irritable bowel syndrome",
+  "journal": "J Hum Nutr Diet 27(Suppl 2):263-275",
+  "doi": "10.1111/jhn.12144",
+  "licence": "© Wiley / British Dietetic Association; single values with citation"
+ },
+ "method": "Australian foods sampled and processed per FSANZ guidelines as in Muir 2009; triplicate extracts analysed for sorbitol and mannitol only by HPLC-ELSD (Waters 2424 ELSD; Muir 2009 chromatography; reanalysed when a replicate differed >5 % from the mean; RSD sorbitol 3.76 %, mannitol 2.85 %). Values g per 100 g edible portion, printed to one decimal; the paper also gives per-serving values (Foodworks v6 serving sizes), not transcribed. Only the \"Present study\" columns are transcribed. Of the 73 foods the paper counts in Table 1, 20 rows carry no present-study value, only the \"Published data\" column reproduced from Muir 2009 (*) or Biesiekierski 2011 (†): asparagus, bok choy, Brussels sprouts, broccoli, cabbage, green capsicum, cauliflower, sweet corn, cucumber, mushrooms, snow peas, sweet potato, lima beans, apple, blackberries, grapes, longan (printed \"Longon\"), nectarine, peach, pear; carrot has only a published/USDA comparison. Those values belong to their source papers and are not repeated here, nor are the USDA comparison columns (noted per food where printed). Preparation state is not described per food; fresh produce is taken as raw.",
+ "foods": [
+  {
+   "name": "Artichoke hearts",
+   "state": "as-sold",
+   "table": "Table 1 (Vegetables), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Preparation (fresh, canned or marinated) not stated. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Celeriac",
+   "state": "raw",
+   "table": "Table 1 (Vegetables), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0.1,
+   "note": "Preparation not stated in the paper. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Celery",
+   "state": "raw",
+   "table": "Table 1 (Vegetables), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 1.5,
+   "note": "Preparation not stated in the paper. USDA comparison column: mannitol 0.2. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Leek",
+   "state": "raw",
+   "table": "Table 1 (Vegetables), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Preparation not stated in the paper. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Lettuce, rocket",
+   "state": "raw",
+   "table": "Table 1 (Vegetables), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Preparation not stated in the paper. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Peas, sugar snap",
+   "nameOriginal": "Sugar snap peas",
+   "state": "raw",
+   "table": "Table 1 (Vegetables), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Preparation not stated in the paper. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Pumpkin, butternut",
+   "state": "raw",
+   "table": "Table 1 (Vegetables), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0.4,
+   "note": "Preparation not stated in the paper. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Parsnip",
+   "state": "raw",
+   "table": "Table 1 (Vegetables), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Preparation not stated in the paper. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Tomatoes, sun-dried",
+   "nameOriginal": "Tomatoes, sundried",
+   "state": "dried",
+   "table": "Table 1 (Vegetables), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Plain or oil-packed not stated. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Radish",
+   "state": "raw",
+   "table": "Table 1 (Vegetables), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Preparation not stated in the paper. USDA comparison column: mannitol 0.1. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Seaweed",
+   "state": "as-sold",
+   "table": "Table 1 (Vegetables), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Seaweed type and form not stated (serving 0.25 cup, 40 g). Printed \"Trace\", recorded as 0: mannitol. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Water chestnuts",
+   "state": "as-sold",
+   "table": "Table 1 (Vegetables), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Fresh or canned not stated. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Beans, green (continental)",
+   "nameOriginal": "Beans, continental",
+   "state": "raw",
+   "table": "Table 1 (Legumes), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Continental (flat green) beans; preparation not stated. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Baked beans",
+   "state": "canned",
+   "table": "Table 1 (Legumes), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Canned baked beans in sauce (as sold); not stated further. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Plum",
+   "state": "raw",
+   "table": "Table 1 (Fruits), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 2.4,
+   "mannitol_g": 0,
+   "note": "USDA comparison column: sorbitol 0.6. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Apricot",
+   "state": "raw",
+   "table": "Table 1 (Fruits), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 1.2,
+   "mannitol_g": 0,
+   "note": "USDA comparison column: sorbitol 0.8. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Boysenberries",
+   "state": "raw",
+   "table": "Table 1 (Fruits), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Preparation not stated in the paper. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Carambola",
+   "state": "raw",
+   "table": "Table 1 (Fruits), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Preparation not stated in the paper. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Cherries",
+   "state": "raw",
+   "table": "Table 1 (Fruits), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0.7,
+   "mannitol_g": 0,
+   "note": "USDA comparison column: sorbitol 1.0-2.1. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Figs",
+   "state": "raw",
+   "table": "Table 1 (Fruits), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Fresh fig (serving 1 fruit, 50 g). Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Pomegranate",
+   "state": "raw",
+   "table": "Table 1 (Fruits), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0.3,
+   "note": "Preparation not stated in the paper. Printed \"Trace\", recorded as 0: sorbitol. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Rhubarb",
+   "state": "raw",
+   "table": "Table 1 (Fruits), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Preparation not stated in the paper. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Strawberries",
+   "state": "raw",
+   "table": "Table 1 (Fruits), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Preparation not stated in the paper. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Tamarillo",
+   "state": "raw",
+   "table": "Table 1 (Fruits), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Preparation not stated in the paper. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Apple, dried",
+   "nameOriginal": "Dried apple",
+   "state": "dried",
+   "table": "Table 1 (Fruits), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 1.9,
+   "mannitol_g": 0,
+   "note": "Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Apricot, dried",
+   "nameOriginal": "Dried apricot",
+   "state": "dried",
+   "table": "Table 1 (Fruits), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 6,
+   "mannitol_g": 0,
+   "note": "Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Coconut, desiccated (dried, shredded)",
+   "nameOriginal": "Dried, shredded coconut",
+   "state": "dried",
+   "table": "Table 1 (Fruits), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0.6,
+   "mannitol_g": 0,
+   "note": "Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Pear, dried",
+   "nameOriginal": "Dried pear",
+   "state": "dried",
+   "table": "Table 1 (Fruits), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 8.1,
+   "mannitol_g": 0,
+   "note": "Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Prunes",
+   "state": "dried",
+   "table": "Table 1 (Fruits), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 10.8,
+   "mannitol_g": 0,
+   "note": "USDA comparison column: sorbitol 12.0, mannitol 0.0. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Bread, pumpernickel",
+   "nameOriginal": "Pumpernickel bread",
+   "state": "as-sold",
+   "table": "Table 1 (Grains and cereals), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Bread, spelt, organic",
+   "nameOriginal": "Spelt bread, organic",
+   "state": "as-sold",
+   "table": "Table 1 (Grains and cereals), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Bread, raisin, toast",
+   "nameOriginal": "Raisin toast",
+   "state": "as-sold",
+   "table": "Table 1 (Grains and cereals), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Raisin bread (serving 1 slice, 75 g); toasted or not not stated. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Bread, naan",
+   "nameOriginal": "Naan bread",
+   "state": "as-sold",
+   "table": "Table 1 (Grains and cereals), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Oat bran",
+   "state": "as-sold",
+   "table": "Table 1 (Grains and cereals), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Wheat bran, processed",
+   "state": "as-sold",
+   "table": "Table 1 (Grains and cereals), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Processed (bran cereal) form not described further. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Wheat bran, unprocessed",
+   "state": "as-sold",
+   "table": "Table 1 (Grains and cereals), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Rice, basmati",
+   "nameOriginal": "Basmati rice",
+   "state": "as-sold",
+   "table": "Table 1 (Grains and cereals), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Cooked or uncooked not stated (serving 1 cup, 137 g). Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Polenta (cornmeal)",
+   "nameOriginal": "Polenta/cornmeal",
+   "state": "as-sold",
+   "table": "Table 1 (Grains and cereals), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Cooked or dry not stated (serving 1 cup, 254 g). Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Almonds",
+   "state": "as-sold",
+   "table": "Table 1 (Nuts), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Raw or roasted not stated. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Cashews",
+   "nameOriginal": "Cashew",
+   "state": "as-sold",
+   "table": "Table 1 (Nuts), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Raw or roasted not stated. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Peanuts",
+   "state": "as-sold",
+   "table": "Table 1 (Nuts), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Raw or roasted not stated. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Apple juice",
+   "state": "as-sold",
+   "table": "Table 1 (Beverages), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0.5,
+   "mannitol_g": 0,
+   "note": "USDA comparison column: sorbitol 1.0. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Orange juice",
+   "state": "as-sold",
+   "table": "Table 1 (Beverages), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Coconut milk",
+   "state": "as-sold",
+   "table": "Table 1 (Beverages), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0.1,
+   "mannitol_g": 0,
+   "note": "Listed under beverages; canned cooking milk or a drink not stated. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Beer",
+   "state": "as-sold",
+   "table": "Table 1 (Beverages), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Gin",
+   "state": "as-sold",
+   "table": "Table 1 (Beverages), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Rum",
+   "state": "as-sold",
+   "table": "Table 1 (Beverages), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Vodka",
+   "state": "as-sold",
+   "table": "Table 1 (Beverages), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Whiskey",
+   "state": "as-sold",
+   "table": "Table 1 (Beverages), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Wine, red",
+   "state": "as-sold",
+   "table": "Table 1 (Beverages), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Wine, white",
+   "state": "as-sold",
+   "table": "Table 1 (Beverages), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 0,
+   "mannitol_g": 0,
+   "note": "Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Chewing gum, sugar-free",
+   "nameOriginal": "‘Sugarless’ chewing gum",
+   "state": "as-sold",
+   "table": "Table 1 (Other food products), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 41.9,
+   "mannitol_g": 0,
+   "note": "Added sorbitol sweetener. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  },
+  {
+   "name": "Horseradish sauce (wasabi)",
+   "state": "as-sold",
+   "table": "Table 1 (Other food products), Present study columns",
+   "n": 1,
+   "basis": "fresh",
+   "sorbitol_g": 11.1,
+   "mannitol_g": 0.3,
+   "note": "Prepared wasabi/horseradish paste or sauce, as sold. Values printed to one decimal (0 = none detected at that precision); per 100 g edible portion. One composite sample, extracts analysed in triplicate."
+  }
+ ]
+}

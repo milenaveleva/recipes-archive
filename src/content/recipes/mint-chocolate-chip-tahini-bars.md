@@ -86,11 +86,11 @@ nutrition:
     availableCarb_g: 39.1
   glycemic:
     gi: 44
-    gl: 17
+    gl: 16
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 71
   nutriScore:
     grade: C
     points: 4
@@ -146,24 +146,24 @@ nutrition:
       - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.646
-    estimatedShare: 0.412
+    load: 5.792
+    estimatedShare: 0.33
     ratios:
-      oligos: 4.646
+      oligos: 5.792
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.614
-      gos_g: 0.78
+      gos_g: 1.124
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.394
+      total_g: 1.738
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -101,24 +101,24 @@ nutrition:
       - "dark chocolate"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.021
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.343
     estimatedShare: 0
     ratios:
-      oligos: 1.021
+      oligos: 0.343
       fructose: 0.019
       polyols: 0.043
       lactose: 0
     perServing:
-      fructan_g: 0.204
+      fructan_g: 0.069
       gos_g: 0
       excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0.009
       mannitol_g: 0
-      total_g: 0.216
+      total_g: 0.08
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -220,12 +220,12 @@ nutrition:
     sodium_mg: 422
     availableCarb_g: 21.1
   glycemic:
-    gi: 40
+    gi: 41
     gl: 8
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -2
@@ -286,24 +286,24 @@ nutrition:
       - "plant-based Greek-style yogurt"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.511
-    estimatedShare: 0.115
+    load: 6.027
+    estimatedShare: 0.159
     ratios:
-      oligos: 7.511
-      fructose: 2.024
-      polyols: 0.71
+      oligos: 6.027
+      fructose: 1.891
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.207
-      gos_g: 0.473
-      excessFructose_g: 0.304
+      fructan_g: 0.747
+      gos_g: 0.673
+      excessFructose_g: 0.284
       lactose_g: 0
-      sorbitol_g: 0.019
-      mannitol_g: 0.142
-      total_g: 2.144
+      sorbitol_g: 0
+      mannitol_g: 0
+      total_g: 1.703
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

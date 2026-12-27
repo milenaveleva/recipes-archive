@@ -191,24 +191,24 @@ nutrition:
       - "reduced-fat cheddar"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 6.597
-    estimatedShare: 1
+    load: 1.695
+    estimatedShare: 0.471
     ratios:
-      oligos: 2.187
+      oligos: 1.209
       fructose: 0.032
-      polyols: 6.597
+      polyols: 1.695
       lactose: 0.023
     perServing:
-      fructan_g: 0.38
-      gos_g: 0.156
+      fructan_g: 0.237
+      gos_g: 0.106
       excessFructose_g: 0.005
       lactose_g: 0.023
-      sorbitol_g: 0.02
-      mannitol_g: 1.319
-      total_g: 1.903
+      sorbitol_g: 0
+      mannitol_g: 0.339
+      total_g: 0.709
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

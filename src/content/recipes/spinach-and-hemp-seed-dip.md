@@ -93,7 +93,7 @@ nutrition:
     sodium_mg: 127
     availableCarb_g: 3.2
   glycemic:
-    gi: 27
+    gi: 28
     gl: 1
     giBand: low
     glBand: low
@@ -155,24 +155,24 @@ nutrition:
       - "plain coconut yogurt"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.999
-    estimatedShare: 0.521
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.213
+    estimatedShare: 0.316
     ratios:
-      oligos: 0.999
+      oligos: 1.213
       fructose: 0.359
       polyols: 0
       lactose: 0.127
     perServing:
-      fructan_g: 0.153
-      gos_g: 0.123
+      fructan_g: 0.155
+      gos_g: 0.185
       excessFructose_g: 0.054
       lactose_g: 0.127
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.457
+      total_g: 0.521
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

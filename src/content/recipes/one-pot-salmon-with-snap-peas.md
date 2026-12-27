@@ -215,24 +215,24 @@ nutrition:
       - "hot pepper sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.551
-    estimatedShare: 0.28
+    load: 0.37
+    estimatedShare: 0.086
     ratios:
-      oligos: 0.551
-      fructose: 0.369
-      polyols: 0.033
+      oligos: 0.37
+      fructose: 0.096
+      polyols: 0.066
       lactose: 0
     perServing:
-      fructan_g: 0.086
-      gos_g: 0.058
-      excessFructose_g: 0.055
+      fructan_g: 0.064
+      gos_g: 0.042
+      excessFructose_g: 0.014
       lactose_g: 0
-      sorbitol_g: 0.007
-      mannitol_g: 0
-      total_g: 0.206
+      sorbitol_g: 0
+      mannitol_g: 0.013
+      total_g: 0.133
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

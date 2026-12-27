@@ -237,24 +237,24 @@ nutrition:
       - "tomato salsa"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.63
-    estimatedShare: 0.299
+    load: 3.304
+    estimatedShare: 0.263
     ratios:
-      oligos: 3.63
-      fructose: 1.128
-      polyols: 0.065
+      oligos: 3.304
+      fructose: 0.71
+      polyols: 0
       lactose: 0.071
     perServing:
-      fructan_g: 0.56
-      gos_g: 0.452
-      excessFructose_g: 0.169
+      fructan_g: 0.53
+      gos_g: 0.399
+      excessFructose_g: 0.107
       lactose_g: 0.071
-      sorbitol_g: 0.013
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.265
+      total_g: 1.106
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

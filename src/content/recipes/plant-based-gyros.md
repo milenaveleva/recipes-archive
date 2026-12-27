@@ -161,7 +161,7 @@ nutrition:
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 73
   nutriScore:
     grade: A
     points: -1
@@ -224,24 +224,24 @@ nutrition:
       - "plant-based yogurt"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 9.306
+    load: 6.329
     estimatedShare: 0
     ratios:
-      oligos: 9.306
-      fructose: 3.092
-      polyols: 0.023
+      oligos: 6.329
+      fructose: 2.908
+      polyols: 0
       lactose: 0.098
     perServing:
-      fructan_g: 1.734
-      gos_g: 0.441
-      excessFructose_g: 0.464
+      fructan_g: 1.132
+      gos_g: 0.361
+      excessFructose_g: 0.436
       lactose_g: 0.098
-      sorbitol_g: 0.005
-      mannitol_g: 0.003
-      total_g: 2.745
+      sorbitol_g: 0
+      mannitol_g: 0
+      total_g: 2.028
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

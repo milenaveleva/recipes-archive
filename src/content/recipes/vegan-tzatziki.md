@@ -133,24 +133,24 @@ nutrition:
       - "plain unsweetened cashew yogurt"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.543
+    load: 0.527
     estimatedShare: 0
     ratios:
-      oligos: 0.543
+      oligos: 0.527
       fructose: 0.441
-      polyols: 0.02
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.107
-      gos_g: 0.002
+      fructan_g: 0.105
+      gos_g: 0
       excessFructose_g: 0.066
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.004
-      total_g: 0.179
+      mannitol_g: 0
+      total_g: 0.172
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

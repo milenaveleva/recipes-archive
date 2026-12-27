@@ -160,24 +160,24 @@ nutrition:
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
-    band: low
-    lowFodmap: true
-    load: 0.7
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.31
     estimatedShare: 0
     ratios:
-      oligos: 0.604
+      oligos: 1.31
       fructose: 0.7
-      polyols: 0
+      polyols: 0.003
       lactose: 0.575
     perServing:
-      fructan_g: 0.094
-      gos_g: 0.086
+      fructan_g: 0.216
+      gos_g: 0.177
       excessFructose_g: 0.105
       lactose_g: 0.575
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 0.86
+      mannitol_g: 0.001
+      total_g: 1.074
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

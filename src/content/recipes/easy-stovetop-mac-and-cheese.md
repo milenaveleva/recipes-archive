@@ -149,24 +149,24 @@ nutrition:
       - "sharp cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.84
-    estimatedShare: 0.533
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.5
+    estimatedShare: 0
     ratios:
-      oligos: 0.84
+      oligos: 1.5
       fructose: 0
-      polyols: 0
+      polyols: 0.005
       lactose: 0.045
     perServing:
-      fructan_g: 0.179
-      gos_g: 0.073
+      fructan_g: 0.374
+      gos_g: 0.076
       excessFructose_g: 0
       lactose_g: 0.045
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 0.297
+      mannitol_g: 0.001
+      total_g: 0.496
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

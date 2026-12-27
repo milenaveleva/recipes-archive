@@ -157,7 +157,7 @@ nutrition:
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: D
     points: 14
@@ -220,24 +220,24 @@ nutrition:
       - "cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.404
-    estimatedShare: 0.248
+    load: 4.481
+    estimatedShare: 0.104
     ratios:
-      oligos: 5.404
+      oligos: 4.481
       fructose: 0.806
       polyols: 0
       lactose: 3.346
     perServing:
-      fructan_g: 0.994
-      gos_g: 0.167
+      fructan_g: 0.928
+      gos_g: 0.04
       excessFructose_g: 0.121
       lactose_g: 3.346
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 4.629
+      total_g: 4.435
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -55,12 +55,12 @@ nutrition:
     sodium_mg: 37
     availableCarb_g: 1.8
   glycemic:
-    gi: 34
+    gi: 35
     gl: 0
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 21
+    measuredGiPct: 24
   nutriScore:
     grade: B
     points: -5
@@ -106,24 +106,24 @@ nutrition:
       - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.838
-    estimatedShare: 0.466
+    load: 2.353
+    estimatedShare: 0.362
     ratios:
-      oligos: 1.838
+      oligos: 2.353
       fructose: 0.204
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.253
-      gos_g: 0.292
+      gos_g: 0.447
       excessFructose_g: 0.031
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.576
+      total_g: 0.73
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

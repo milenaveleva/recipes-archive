@@ -203,24 +203,24 @@ nutrition:
       - "filo pastry"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.867
-    estimatedShare: 0.112
+    load: 3.258
+    estimatedShare: 0.027
     ratios:
-      oligos: 4.867
+      oligos: 3.258
       fructose: 1.17
       polyols: 0
       lactose: 0.011
     perServing:
-      fructan_g: 0.931
-      gos_g: 0.101
+      fructan_g: 0.685
+      gos_g: 0.021
       excessFructose_g: 0.175
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.22
+      total_g: 0.892
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

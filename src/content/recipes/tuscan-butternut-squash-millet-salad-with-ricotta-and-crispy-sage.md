@@ -212,24 +212,24 @@ nutrition:
       - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 7
     band: high
     lowFodmap: false
-    load: 6.438
-    estimatedShare: 1
+    load: 3.179
+    estimatedShare: 0.094
     ratios:
-      oligos: 4.114
+      oligos: 3.179
       fructose: 2.379
-      polyols: 6.438
+      polyols: 1.812
       lactose: 1.609
     perServing:
-      fructan_g: 0.887
-      gos_g: 0.147
+      fructan_g: 0.626
+      gos_g: 0.172
       excessFructose_g: 0.357
       lactose_g: 1.609
       sorbitol_g: 0
-      mannitol_g: 1.288
-      total_g: 4.288
+      mannitol_g: 0.362
+      total_g: 3.126
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

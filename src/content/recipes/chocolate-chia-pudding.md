@@ -159,24 +159,24 @@ nutrition:
       - "cacao nibs"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 2.307
-    estimatedShare: 0.419
+    load: 3.148
+    estimatedShare: 0.275
     ratios:
-      oligos: 2.307
+      oligos: 3.148
       fructose: 0.15
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.293
-      gos_g: 0.399
+      fructan_g: 0.296
+      gos_g: 0.648
       excessFructose_g: 0.022
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.715
+      total_g: 0.967
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

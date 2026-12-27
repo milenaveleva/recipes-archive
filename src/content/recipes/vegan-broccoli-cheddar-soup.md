@@ -133,9 +133,9 @@ nutrition:
     availableCarb_g: 21
   glycemic:
     gi: 53
-    gl: 10
+    gl: 11
     giBand: low
-    glBand: low
+    glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 82
   nutriScore:
@@ -196,24 +196,24 @@ nutrition:
       - "vegan cheddar, shredded"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.752
-    estimatedShare: 0.552
+    load: 5.701
+    estimatedShare: 0.516
     ratios:
-      oligos: 6.752
-      fructose: 0.841
-      polyols: 1.555
+      oligos: 5.701
+      fructose: 0.78
+      polyols: 0.657
       lactose: 0.128
     perServing:
-      fructan_g: 0.772
-      gos_g: 0.711
-      excessFructose_g: 0.126
+      fructan_g: 0.611
+      gos_g: 0.667
+      excessFructose_g: 0.117
       lactose_g: 0.128
-      sorbitol_g: 0.255
-      mannitol_g: 0.311
-      total_g: 2.304
+      sorbitol_g: 0.131
+      mannitol_g: 0
+      total_g: 1.654
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

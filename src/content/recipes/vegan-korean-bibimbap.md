@@ -256,24 +256,24 @@ nutrition:
       - "gochujang"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.804
-    estimatedShare: 0.046
+    load: 6.335
+    estimatedShare: 0.019
     ratios:
-      oligos: 6.804
-      fructose: 3.891
-      polyols: 0.948
+      oligos: 6.335
+      fructose: 3.1
+      polyols: 0.322
       lactose: 0
     perServing:
-      fructan_g: 1.299
-      gos_g: 0.091
-      excessFructose_g: 0.584
+      fructan_g: 1.233
+      gos_g: 0.062
+      excessFructose_g: 0.465
       lactose_g: 0
-      sorbitol_g: 0.033
-      mannitol_g: 0.19
-      total_g: 2.196
+      sorbitol_g: 0.017
+      mannitol_g: 0.064
+      total_g: 1.841
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

@@ -105,12 +105,12 @@ nutrition:
     sodium_mg: 877
     availableCarb_g: 11.7
   glycemic:
-    gi: 54
+    gi: 53
     gl: 6
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 46
   nutriScore:
     grade: B
     points: 1
@@ -168,24 +168,24 @@ nutrition:
       - "slices whole-wheat sandwich bread"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 8.372
-    estimatedShare: 0.196
+    load: 5.675
+    estimatedShare: 0.078
     ratios:
-      oligos: 8.372
+      oligos: 5.675
       fructose: 2.674
-      polyols: 2.306
+      polyols: 1.369
       lactose: 0.264
     perServing:
-      fructan_g: 1.414
-      gos_g: 0.281
+      fructan_g: 0.976
+      gos_g: 0.178
       excessFructose_g: 0.401
       lactose_g: 0.264
-      sorbitol_g: 0.461
+      sorbitol_g: 0.274
       mannitol_g: 0
-      total_g: 2.822
+      total_g: 2.093
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

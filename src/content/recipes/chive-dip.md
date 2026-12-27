@@ -117,24 +117,24 @@ nutrition:
       - "curd cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.495
-    estimatedShare: 0.534
+    load: 1.528
+    estimatedShare: 0
     ratios:
-      oligos: 2.495
+      oligos: 1.528
       fructose: 0.058
       polyols: 0
       lactose: 1.087
     perServing:
-      fructan_g: 0.425
-      gos_g: 0.112
+      fructan_g: 0.139
+      gos_g: 0.25
       excessFructose_g: 0.009
       lactose_g: 1.087
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.633
+      total_g: 1.485
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

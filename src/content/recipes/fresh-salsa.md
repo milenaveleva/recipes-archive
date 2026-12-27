@@ -118,21 +118,21 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.536
-    estimatedShare: 0.004
+    load: 0.52
+    estimatedShare: 0
     ratios:
-      oligos: 0.056
-      fructose: 0.534
-      polyols: 0.002
+      oligos: 0.03
+      fructose: 0.52
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.01
-      gos_g: 0.002
-      excessFructose_g: 0.08
+      fructan_g: 0.006
+      gos_g: 0
+      excessFructose_g: 0.078
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.092
+      total_g: 0.084
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

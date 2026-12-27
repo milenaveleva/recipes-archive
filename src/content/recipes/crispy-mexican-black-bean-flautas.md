@@ -148,11 +148,11 @@ nutrition:
     availableCarb_g: 37.2
   glycemic:
     gi: 39
-    gl: 13
+    gl: 14
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: A
     points: 0
@@ -212,24 +212,24 @@ nutrition:
       - "plant-based sour cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.758
-    estimatedShare: 0.001
+    load: 6.197
+    estimatedShare: 0.002
     ratios:
-      oligos: 7.758
+      oligos: 6.197
       fructose: 0.182
-      polyols: 0.011
+      polyols: 0
       lactose: 0.074
     perServing:
-      fructan_g: 1.374
-      gos_g: 0.35
+      fructan_g: 0.921
+      gos_g: 0.533
       excessFructose_g: 0.027
       lactose_g: 0.074
-      sorbitol_g: 0.002
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.827
+      total_g: 1.554
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

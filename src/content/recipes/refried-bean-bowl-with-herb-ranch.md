@@ -368,24 +368,24 @@ nutrition:
       - "Tajin seasoning"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.075
-    estimatedShare: 0.019
+    load: 5.445
+    estimatedShare: 0.119
     ratios:
-      oligos: 7.075
-      fructose: 1.854
-      polyols: 0.522
+      oligos: 5.445
+      fructose: 0.868
+      polyols: 0.42
       lactose: 2.267
     perServing:
-      fructan_g: 1.283
-      gos_g: 0.28
-      excessFructose_g: 0.278
+      fructan_g: 0.818
+      gos_g: 0.425
+      excessFructose_g: 0.13
       lactose_g: 2.267
-      sorbitol_g: 0.104
+      sorbitol_g: 0.084
       mannitol_g: 0
-      total_g: 4.212
+      total_g: 3.723
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

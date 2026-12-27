@@ -134,24 +134,24 @@ nutrition:
       - "dark chocolate shavings"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
+    rating: 3
     band: low
     lowFodmap: true
-    load: 0.468
-    estimatedShare: 0.064
+    load: 0.957
+    estimatedShare: 0.031
     ratios:
-      oligos: 0.468
+      oligos: 0.957
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.014
-      gos_g: 0.122
+      fructan_g: 0.007
+      gos_g: 0.276
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.136
+      total_g: 0.283
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

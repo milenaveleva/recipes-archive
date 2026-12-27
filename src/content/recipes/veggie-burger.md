@@ -136,7 +136,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: B
     points: 2
@@ -193,24 +193,24 @@ nutrition:
       - "slices pickled cucumber"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 8.149
-    estimatedShare: 0.113
+    load: 4.94
+    estimatedShare: 0.183
     ratios:
-      oligos: 8.149
-      fructose: 0.472
-      polyols: 0.005
+      oligos: 4.94
+      fructose: 0.45
+      polyols: 0
       lactose: 0.6
     perServing:
-      fructan_g: 1.417
-      gos_g: 0.438
-      excessFructose_g: 0.071
+      fructan_g: 0.867
+      gos_g: 0.24
+      excessFructose_g: 0.067
       lactose_g: 0.6
       sorbitol_g: 0
-      mannitol_g: 0.001
-      total_g: 2.528
+      mannitol_g: 0
+      total_g: 1.774
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

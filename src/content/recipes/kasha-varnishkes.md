@@ -170,7 +170,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -226,24 +226,24 @@ nutrition:
       - "low-FODMAP vegetable stock"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.395
-    estimatedShare: 0.221
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.979
+    estimatedShare: 0.04
     ratios:
-      oligos: 1.395
+      oligos: 0.979
       fructose: 0.32
-      polyols: 0.637
+      polyols: 0.603
       lactose: 0
     perServing:
-      fructan_g: 0.284
-      gos_g: 0.016
+      fructan_g: 0.217
+      gos_g: 0.008
       excessFructose_g: 0.048
       lactose_g: 0
-      sorbitol_g: 0.029
-      mannitol_g: 0.127
-      total_g: 0.505
+      sorbitol_g: 0.069
+      mannitol_g: 0.121
+      total_g: 0.463
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

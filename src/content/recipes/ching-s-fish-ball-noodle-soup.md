@@ -227,7 +227,7 @@ nutrition:
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: B
     points: 1
@@ -285,24 +285,24 @@ nutrition:
       - "oyster sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.752
-    estimatedShare: 0.827
+    load: 0.296
+    estimatedShare: 0.643
     ratios:
-      oligos: 0.752
+      oligos: 0.296
       fructose: 0.042
-      polyols: 0.215
+      polyols: 0.197
       lactose: 0.012
     perServing:
-      fructan_g: 0.14
-      gos_g: 0.017
+      fructan_g: 0.056
+      gos_g: 0.011
       excessFructose_g: 0.006
       lactose_g: 0.012
-      sorbitol_g: 0.043
+      sorbitol_g: 0.039
       mannitol_g: 0
-      total_g: 0.218
+      total_g: 0.124
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

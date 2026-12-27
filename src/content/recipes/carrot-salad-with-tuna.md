@@ -220,24 +220,24 @@ nutrition:
       - "whole-wheat bread roll"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 6.354
-    estimatedShare: 0.136
+    load: 4.529
+    estimatedShare: 0
     ratios:
-      oligos: 4.362
-      fructose: 5.684
-      polyols: 5.185
+      oligos: 2.806
+      fructose: 4.475
+      polyols: 0.054
       lactose: 0.8
     perServing:
-      fructan_g: 0.846
-      gos_g: 0.082
-      excessFructose_g: 0.853
+      fructan_g: 0.518
+      gos_g: 0.103
+      excessFructose_g: 0.671
       lactose_g: 0.8
-      sorbitol_g: 0.134
-      mannitol_g: 1.037
-      total_g: 3.752
+      sorbitol_g: 0.011
+      mannitol_g: 0
+      total_g: 2.104
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

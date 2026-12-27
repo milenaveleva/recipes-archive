@@ -195,24 +195,24 @@ nutrition:
       - "sliced Edam"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.798
-    estimatedShare: 0.008
+    load: 4.581
+    estimatedShare: 0
     ratios:
-      oligos: 4.798
+      oligos: 4.581
       fructose: 1.533
-      polyols: 0.894
+      polyols: 0.872
       lactose: 0.012
     perServing:
-      fructan_g: 1.006
-      gos_g: 0.425
+      fructan_g: 1.042
+      gos_g: 0.332
       excessFructose_g: 0.23
       lactose_g: 0.012
-      sorbitol_g: 0.179
-      mannitol_g: 0.007
-      total_g: 1.859
+      sorbitol_g: 0.174
+      mannitol_g: 0
+      total_g: 1.79
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -272,24 +272,24 @@ nutrition:
       - "vegan fish sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 8.957
-    estimatedShare: 0.129
+    load: 5.669
+    estimatedShare: 0.109
     ratios:
-      oligos: 8.957
-      fructose: 1.98
-      polyols: 0.405
+      oligos: 5.669
+      fructose: 1.344
+      polyols: 0.463
       lactose: 0.035
     perServing:
-      fructan_g: 1.618
-      gos_g: 0.233
-      excessFructose_g: 0.297
+      fructan_g: 0.949
+      gos_g: 0.251
+      excessFructose_g: 0.202
       lactose_g: 0.035
-      sorbitol_g: 0.081
-      mannitol_g: 0.021
-      total_g: 2.285
+      sorbitol_g: 0.093
+      mannitol_g: 0.058
+      total_g: 1.587
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

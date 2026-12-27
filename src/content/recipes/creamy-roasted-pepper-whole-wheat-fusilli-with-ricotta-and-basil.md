@@ -115,7 +115,7 @@ nutrition:
     availableCarb_g: 64.5
   glycemic:
     gi: 46
-    gl: 30
+    gl: 29
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -181,24 +181,24 @@ nutrition:
       - "ricotta cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.511
-    estimatedShare: 0.233
+    load: 5.205
+    estimatedShare: 0
     ratios:
-      oligos: 4.511
-      fructose: 2.637
-      polyols: 0.277
+      oligos: 5.205
+      fructose: 0.374
+      polyols: 0.005
       lactose: 3.398
     perServing:
-      fructan_g: 0.935
-      gos_g: 0.06
-      excessFructose_g: 0.396
+      fructan_g: 1.16
+      gos_g: 0.051
+      excessFructose_g: 0.056
       lactose_g: 3.398
-      sorbitol_g: 0.055
-      mannitol_g: 0
-      total_g: 4.843
+      sorbitol_g: 0
+      mannitol_g: 0.001
+      total_g: 4.665
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

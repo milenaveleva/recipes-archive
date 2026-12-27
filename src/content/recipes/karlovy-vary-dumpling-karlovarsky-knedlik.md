@@ -147,24 +147,24 @@ nutrition:
       - "stale whole-wheat bread rolls"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.462
+    load: 3.18
     estimatedShare: 0
     ratios:
-      oligos: 3.462
+      oligos: 3.18
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.597
-      gos_g: 0.441
+      fructan_g: 0.799
+      gos_g: 0.155
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.039
+      total_g: 0.954
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

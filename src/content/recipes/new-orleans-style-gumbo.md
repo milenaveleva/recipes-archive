@@ -329,7 +329,7 @@ nutrition:
     sodium_mg: 672
     availableCarb_g: 19.6
   glycemic:
-    gi: 44
+    gi: 43
     gl: 8
     giBand: low
     glBand: low
@@ -395,24 +395,24 @@ nutrition:
       - "low-FODMAP hot sauce, to serve"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 6.22
-    estimatedShare: 0.709
+    load: 3.272
+    estimatedShare: 0.217
     ratios:
-      oligos: 6.22
-      fructose: 3.945
+      oligos: 2.345
+      fructose: 3.199
       polyols: 0.442
       lactose: 0
     perServing:
-      fructan_g: 1.072
-      gos_g: 0.275
-      excessFructose_g: 0.592
+      fructan_g: 0.317
+      gos_g: 0.254
+      excessFructose_g: 0.48
       lactose_g: 0
-      sorbitol_g: 0.023
+      sorbitol_g: 0.015
       mannitol_g: 0.088
-      total_g: 2.05
+      total_g: 1.154
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

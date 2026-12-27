@@ -181,24 +181,24 @@ nutrition:
       - "slices whole-wheat ciabatta"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 7
     band: high
     lowFodmap: false
-    load: 7.102
-    estimatedShare: 0.081
+    load: 3.06
+    estimatedShare: 0
     ratios:
-      oligos: 1.94
-      fructose: 6.662
-      polyols: 0.44
+      oligos: 1.862
+      fructose: 3.06
+      polyols: 0
       lactose: 0.752
     perServing:
-      fructan_g: 0.367
-      gos_g: 0.08
-      excessFructose_g: 0.999
+      fructan_g: 0.406
+      gos_g: 0.021
+      excessFructose_g: 0.459
       lactose_g: 0.752
-      sorbitol_g: 0.088
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 2.286
+      total_g: 1.637
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

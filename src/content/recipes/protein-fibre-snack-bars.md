@@ -152,24 +152,24 @@ nutrition:
       - "mini semisweet chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 0.972
-    estimatedShare: 0
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.019
+    estimatedShare: 0.073
     ratios:
-      oligos: 0.942
+      oligos: 1.019
       fructose: 0.972
-      polyols: 0
+      polyols: 0.013
       lactose: 0.13
     perServing:
-      fructan_g: 0.205
-      gos_g: 0.074
+      fructan_g: 0.229
+      gos_g: 0.076
       excessFructose_g: 0.146
       lactose_g: 0.13
-      sorbitol_g: 0
+      sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 0.555
+      total_g: 0.583
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

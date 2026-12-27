@@ -179,7 +179,7 @@ nutrition:
     giBand: low
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: C
     points: 5
@@ -240,24 +240,24 @@ nutrition:
       - "slices plant-based cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.134
-    estimatedShare: 0.207
+    load: 1.814
+    estimatedShare: 0.243
     ratios:
-      oligos: 2.134
+      oligos: 1.814
       fructose: 0.067
-      polyols: 0.062
+      polyols: 0.069
       lactose: 0
     perServing:
-      fructan_g: 0.333
-      gos_g: 0.216
+      fructan_g: 0.321
+      gos_g: 0.148
       excessFructose_g: 0.01
       lactose_g: 0
-      sorbitol_g: 0.012
+      sorbitol_g: 0.014
       mannitol_g: 0
-      total_g: 0.571
+      total_g: 0.493
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

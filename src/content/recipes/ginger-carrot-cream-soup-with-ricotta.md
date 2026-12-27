@@ -161,7 +161,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: B
     points: 2
@@ -210,24 +210,24 @@ nutrition:
       - "ricotta"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.906
-    estimatedShare: 0.043
+    load: 2.687
+    estimatedShare: 0
     ratios:
-      oligos: 4.906
+      oligos: 2.687
       fructose: 0.007
-      polyols: 4.537
+      polyols: 0
       lactose: 0.268
     perServing:
-      fructan_g: 0.925
-      gos_g: 0.079
+      fructan_g: 0.487
+      gos_g: 0.073
       excessFructose_g: 0.001
       lactose_g: 0.268
-      sorbitol_g: 0.094
-      mannitol_g: 0.907
-      total_g: 2.275
+      sorbitol_g: 0
+      mannitol_g: 0
+      total_g: 0.83
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -131,24 +131,24 @@ nutrition:
       - "chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.127
-    estimatedShare: 0.328
+    load: 1.745
+    estimatedShare: 0.05
     ratios:
-      oligos: 2.127
+      oligos: 1.745
       fructose: 0
       polyols: 0.032
       lactose: 0
     perServing:
-      fructan_g: 0.44
-      gos_g: 0.122
+      fructan_g: 0.373
+      gos_g: 0.125
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 0.568
+      total_g: 0.504
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

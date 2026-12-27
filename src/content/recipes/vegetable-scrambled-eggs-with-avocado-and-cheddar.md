@@ -142,7 +142,7 @@ nutrition:
     giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 21
+    measuredGiPct: 20
   nutriScore:
     grade: B
     points: 1
@@ -206,24 +206,24 @@ nutrition:
       - "cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.442
-    estimatedShare: 0.011
+    load: 2.026
+    estimatedShare: 0
     ratios:
-      oligos: 3.442
-      fructose: 1.008
-      polyols: 2.242
+      oligos: 2.026
+      fructose: 0.427
+      polyols: 1.856
       lactose: 0.024
     perServing:
-      fructan_g: 0.649
+      fructan_g: 0.366
       gos_g: 0.039
-      excessFructose_g: 0.151
+      excessFructose_g: 0.064
       lactose_g: 0.024
-      sorbitol_g: 0.037
-      mannitol_g: 0.448
-      total_g: 1.349
+      sorbitol_g: 0.023
+      mannitol_g: 0.371
+      total_g: 0.887
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

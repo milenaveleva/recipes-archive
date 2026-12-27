@@ -212,24 +212,24 @@ nutrition:
       - "plain cream cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.662
-    estimatedShare: 0.017
+    load: 1.892
+    estimatedShare: 0
     ratios:
-      oligos: 1.241
-      fructose: 0.184
-      polyols: 0.022
+      oligos: 1.892
+      fructose: 0
+      polyols: 0.005
       lactose: 1.662
     perServing:
-      fructan_g: 0.264
-      gos_g: 0.108
-      excessFructose_g: 0.028
+      fructan_g: 0.463
+      gos_g: 0.104
+      excessFructose_g: 0
       lactose_g: 1.662
-      sorbitol_g: 0.004
-      mannitol_g: 0
-      total_g: 2.066
+      sorbitol_g: 0
+      mannitol_g: 0.001
+      total_g: 2.23
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

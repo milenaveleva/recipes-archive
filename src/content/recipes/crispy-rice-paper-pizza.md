@@ -140,24 +140,24 @@ nutrition:
       - "grated cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.212
-    estimatedShare: 0.021
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.838
+    estimatedShare: 0.253
     ratios:
-      oligos: 1.212
-      fructose: 0.059
+      oligos: 0.838
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.228
-      gos_g: 0.015
-      excessFructose_g: 0.009
+      fructan_g: 0.129
+      gos_g: 0.039
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.251
+      total_g: 0.168
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

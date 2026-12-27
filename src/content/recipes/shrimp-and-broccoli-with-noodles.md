@@ -181,24 +181,24 @@ nutrition:
       - "sambal oelek"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.887
-    estimatedShare: 0.446
+    load: 1.365
+    estimatedShare: 0
     ratios:
-      oligos: 0.537
-      fructose: 1.176
-      polyols: 0.711
+      oligos: 0.382
+      fructose: 0.958
+      polyols: 0.406
       lactose: 0
     perServing:
-      fructan_g: 0.013
-      gos_g: 0.115
-      excessFructose_g: 0.176
+      fructan_g: 0.01
+      gos_g: 0.085
+      excessFructose_g: 0.144
       lactose_g: 0
-      sorbitol_g: 0.142
+      sorbitol_g: 0.081
       mannitol_g: 0
-      total_g: 0.447
+      total_g: 0.32
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

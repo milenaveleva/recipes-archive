@@ -176,24 +176,24 @@ nutrition:
       - "whole-wheat pitas"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 3.472
-    estimatedShare: 0.071
+    load: 1.75
+    estimatedShare: 0
     ratios:
-      oligos: 1.7
-      fructose: 3.285
-      polyols: 0.187
+      oligos: 1.597
+      fructose: 1.75
+      polyols: 0
       lactose: 1.023
     perServing:
-      fructan_g: 0.311
-      gos_g: 0.132
-      excessFructose_g: 0.493
+      fructan_g: 0.377
+      gos_g: 0.036
+      excessFructose_g: 0.263
       lactose_g: 1.023
-      sorbitol_g: 0.037
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.996
+      total_g: 1.698
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

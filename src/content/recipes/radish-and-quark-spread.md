@@ -133,24 +133,24 @@ nutrition:
       - "slices whole-wheat bread"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.821
+    load: 4.575
     estimatedShare: 0
     ratios:
-      oligos: 1.343
+      oligos: 0.827
       fructose: 4.575
-      polyols: 0.247
+      polyols: 0
       lactose: 2.538
     perServing:
-      fructan_g: 0.242
-      gos_g: 0.116
+      fructan_g: 0.215
+      gos_g: 0.032
       excessFructose_g: 0.686
       lactose_g: 2.538
-      sorbitol_g: 0.049
+      sorbitol_g: 0
       mannitol_g: 0
-      total_g: 3.632
+      total_g: 3.471
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

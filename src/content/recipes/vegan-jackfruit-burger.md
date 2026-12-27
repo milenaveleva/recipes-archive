@@ -226,24 +226,24 @@ nutrition:
       - "whole-wheat burger buns"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 7.076
-    estimatedShare: 0.036
+    load: 4.605
+    estimatedShare: 0.048
     ratios:
-      oligos: 7.076
-      fructose: 3.649
-      polyols: 0.145
+      oligos: 4.605
+      fructose: 3.482
+      polyols: 0.082
       lactose: 0
     perServing:
-      fructan_g: 1.317
-      gos_g: 0.217
-      excessFructose_g: 0.547
+      fructan_g: 0.922
+      gos_g: 0.108
+      excessFructose_g: 0.522
       lactose_g: 0
-      sorbitol_g: 0.029
+      sorbitol_g: 0.016
       mannitol_g: 0
-      total_g: 2.11
+      total_g: 1.568
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:

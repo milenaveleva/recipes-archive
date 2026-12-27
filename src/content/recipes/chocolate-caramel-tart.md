@@ -239,24 +239,24 @@ nutrition:
       - "dark chocolate (60–70 % cacao)"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
-    band: low
-    lowFodmap: true
-    load: 0.505
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.057
     estimatedShare: 0
     ratios:
-      oligos: 0.505
+      oligos: 1.057
       fructose: 0
       polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 0.008
-      gos_g: 0.143
+      fructan_g: 0
+      gos_g: 0.317
       excessFructose_g: 0
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.152
+      total_g: 0.318
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-27"
   dataSources:

@@ -210,24 +210,24 @@ nutrition:
       - "cottage cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 9.7
-    estimatedShare: 0.154
+    load: 6.162
+    estimatedShare: 0.145
     ratios:
-      oligos: 9.7
-      fructose: 3.832
-      polyols: 2.074
+      oligos: 6.162
+      fructose: 2.378
+      polyols: 0.008
       lactose: 1.78
     perServing:
-      fructan_g: 1.87
-      gos_g: 0.135
-      excessFructose_g: 0.575
+      fructan_g: 1.156
+      gos_g: 0.155
+      excessFructose_g: 0.357
       lactose_g: 1.78
-      sorbitol_g: 0.08
-      mannitol_g: 0.415
-      total_g: 4.855
+      sorbitol_g: 0.002
+      mannitol_g: 0
+      total_g: 3.448
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

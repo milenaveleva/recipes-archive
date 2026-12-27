@@ -169,24 +169,24 @@ nutrition:
       - "low-FODMAP tomato sauce"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.649
+    load: 2.508
     estimatedShare: 0
     ratios:
-      oligos: 2.649
-      fructose: 0.242
-      polyols: 0.03
+      oligos: 2.508
+      fructose: 0
+      polyols: 0.013
       lactose: 0.423
     perServing:
-      fructan_g: 0.597
-      gos_g: 0.196
-      excessFructose_g: 0.036
+      fructan_g: 0.649
+      gos_g: 0.103
+      excessFructose_g: 0
       lactose_g: 0.423
-      sorbitol_g: 0.006
+      sorbitol_g: 0.003
       mannitol_g: 0
-      total_g: 1.258
+      total_g: 1.178
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

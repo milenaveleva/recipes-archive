@@ -179,24 +179,24 @@ nutrition:
       - "raspberry jam"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 4.975
-    estimatedShare: 0.155
+    load: 2.068
+    estimatedShare: 0
     ratios:
-      oligos: 4.975
+      oligos: 2.068
       fructose: 0
-      polyols: 1.634
+      polyols: 1.934
       lactose: 0
     perServing:
-      fructan_g: 0.994
-      gos_g: 0.047
+      fructan_g: 0.43
+      gos_g: 0.039
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.327
+      sorbitol_g: 0.387
       mannitol_g: 0
-      total_g: 1.369
+      total_g: 0.856
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

@@ -103,24 +103,24 @@ nutrition:
       - "bittersweet chocolate (about 60% cacao)"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.258
+    load: 0.556
     estimatedShare: 0
     ratios:
-      oligos: 0.258
+      oligos: 0.556
       fructose: 0
       polyols: 0
       lactose: 0.047
     perServing:
-      fructan_g: 0.004
-      gos_g: 0.073
+      fructan_g: 0
+      gos_g: 0.167
       excessFructose_g: 0
       lactose_g: 0.047
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.125
+      total_g: 0.214
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

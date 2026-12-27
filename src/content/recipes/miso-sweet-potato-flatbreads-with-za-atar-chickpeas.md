@@ -155,24 +155,24 @@ nutrition:
       - "whole-wheat flatbreads"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.948
-    estimatedShare: 0.008
+    load: 2.371
+    estimatedShare: 0.01
     ratios:
-      oligos: 2.948
+      oligos: 2.371
       fructose: 1.74
-      polyols: 0.072
+      polyols: 1.598
       lactose: 0.008
     perServing:
-      fructan_g: 0.511
-      gos_g: 0.301
+      fructan_g: 0.435
+      gos_g: 0.277
       excessFructose_g: 0.261
       lactose_g: 0.008
-      sorbitol_g: 0.014
-      mannitol_g: 0
-      total_g: 1.095
+      sorbitol_g: 0.017
+      mannitol_g: 0.32
+      total_g: 1.317
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

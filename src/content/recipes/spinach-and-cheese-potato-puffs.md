@@ -132,12 +132,12 @@ nutrition:
     sodium_mg: 167
     availableCarb_g: 20
   glycemic:
-    gi: 67
+    gi: 66
     gl: 13
     giBand: medium
     glBand: medium
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: B
     points: 2
@@ -198,24 +198,24 @@ nutrition:
       - "Edam cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.795
-    estimatedShare: 0.056
+    load: 2.934
+    estimatedShare: 0.122
     ratios:
-      oligos: 4.795
+      oligos: 2.934
       fructose: 0.053
       polyols: 0
       lactose: 0.009
     perServing:
-      fructan_g: 0.913
-      gos_g: 0.094
+      fructan_g: 0.545
+      gos_g: 0.079
       excessFructose_g: 0.008
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.024
+      total_g: 0.641
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

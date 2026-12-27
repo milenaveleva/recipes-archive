@@ -127,12 +127,12 @@ nutrition:
     sodium_mg: 41
     availableCarb_g: 73.6
   glycemic:
-    gi: 56
+    gi: 55
     gl: 39
-    giBand: medium
+    giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 95
   nutriScore:
     grade: A
     points: -1
@@ -193,21 +193,21 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.353
-    estimatedShare: 0.019
+    load: 12.181
+    estimatedShare: 0
     ratios:
-      oligos: 16.353
+      oligos: 12.181
       fructose: 6.315
-      polyols: 0
+      polyols: 1.009
       lactose: 0
     perServing:
-      fructan_g: 3.091
-      gos_g: 0.18
+      fructan_g: 2.298
+      gos_g: 0.138
       excessFructose_g: 0.947
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 4.218
+      mannitol_g: 0.202
+      total_g: 3.585
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

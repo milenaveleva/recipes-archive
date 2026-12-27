@@ -145,24 +145,24 @@ nutrition:
       - "vanilla whey protein powder"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.508
-    estimatedShare: 0.303
+    load: 1.139
+    estimatedShare: 0.742
     ratios:
-      oligos: 1.508
+      oligos: 1.139
       fructose: 0.865
       polyols: 0
       lactose: 1
     perServing:
-      fructan_g: 0.315
-      gos_g: 0.137
+      fructan_g: 0.254
+      gos_g: 0.088
       excessFructose_g: 0.13
       lactose_g: 1
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.582
+      total_g: 1.471
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

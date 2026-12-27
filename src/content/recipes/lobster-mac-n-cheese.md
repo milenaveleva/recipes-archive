@@ -149,7 +149,7 @@ nutrition:
     availableCarb_g: 68
   glycemic:
     gi: 56
-    gl: 38
+    gl: 37
     giBand: medium
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -213,24 +213,24 @@ nutrition:
       - "white cheddar cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.029
-    estimatedShare: 0.453
+    load: 1.703
+    estimatedShare: 0
     ratios:
-      oligos: 1.029
+      oligos: 1.703
       fructose: 0.376
-      polyols: 0
+      polyols: 0.005
       lactose: 0.027
     perServing:
-      fructan_g: 0.216
-      gos_g: 0.093
+      fructan_g: 0.43
+      gos_g: 0.08
       excessFructose_g: 0.056
       lactose_g: 0.027
       sorbitol_g: 0
-      mannitol_g: 0
-      total_g: 0.392
+      mannitol_g: 0.001
+      total_g: 0.595
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

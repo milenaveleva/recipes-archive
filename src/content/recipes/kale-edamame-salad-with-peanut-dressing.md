@@ -232,24 +232,24 @@ nutrition:
       - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 9
     band: high
     lowFodmap: false
-    load: 4.282
-    estimatedShare: 0.462
+    load: 5.029
+    estimatedShare: 0.081
     ratios:
-      oligos: 4.282
+      oligos: 5.029
       fructose: 3.534
-      polyols: 0.117
+      polyols: 0.14
       lactose: 0
     perServing:
-      fructan_g: 0.835
-      gos_g: 0.258
+      fructan_g: 0.894
+      gos_g: 0.431
       excessFructose_g: 0.53
       lactose_g: 0
-      sorbitol_g: 0.023
+      sorbitol_g: 0.028
       mannitol_g: 0
-      total_g: 1.646
+      total_g: 1.883
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:

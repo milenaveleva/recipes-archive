@@ -260,24 +260,24 @@ nutrition:
       - "semisweet chocolate"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
-    band: low
-    lowFodmap: true
-    load: 0.623
-    estimatedShare: 0.175
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.155
+    estimatedShare: 0.083
     ratios:
-      oligos: 0.623
+      oligos: 1.155
       fructose: 0.095
       polyols: 0.001
       lactose: 0.003
     perServing:
-      fructan_g: 0.014
-      gos_g: 0.172
+      fructan_g: 0.005
+      gos_g: 0.341
       excessFructose_g: 0.014
       lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.203
+      total_g: 0.363
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-27"
   dataSources:

@@ -109,7 +109,7 @@ nutrition:
     sodium_mg: 689
     availableCarb_g: 19.5
   glycemic:
-    gi: 52
+    gi: 53
     gl: 10
     giBand: low
     glBand: low
@@ -171,24 +171,24 @@ nutrition:
       - "vegan cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 6.917
-    estimatedShare: 0.289
+    load: 4.217
+    estimatedShare: 0
     ratios:
-      oligos: 5.031
-      fructose: 5.303
-      polyols: 1.614
+      oligos: 3.623
+      fructose: 3.258
+      polyols: 0.959
       lactose: 0.184
     perServing:
-      fructan_g: 0.606
-      gos_g: 0.4
-      excessFructose_g: 0.795
+      fructan_g: 0.362
+      gos_g: 0.363
+      excessFructose_g: 0.489
       lactose_g: 0.184
-      sorbitol_g: 0.323
+      sorbitol_g: 0.192
       mannitol_g: 0
-      total_g: 2.308
+      total_g: 1.589
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:

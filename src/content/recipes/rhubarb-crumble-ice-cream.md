@@ -171,24 +171,24 @@ nutrition:
       - "plant-based whipping cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 1.464
-    estimatedShare: 0.011
+    load: 2.954
+    estimatedShare: 0.005
     ratios:
-      oligos: 1.464
+      oligos: 2.954
       fructose: 0.309
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.051
-      gos_g: 0.386
+      fructan_g: 0.029
+      gos_g: 0.855
       excessFructose_g: 0.046
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 0.483
+      total_g: 0.93
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

@@ -120,7 +120,7 @@ nutrition:
     giBand: medium
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 78
   nutriScore:
     grade: C
     points: 3
@@ -176,24 +176,24 @@ nutrition:
       - "plant-based cooking cream"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.762
-    estimatedShare: 0.16
+    load: 5.984
+    estimatedShare: 0.099
     ratios:
-      oligos: 7.762
+      oligos: 5.984
       fructose: 0.187
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.394
-      gos_g: 0.206
+      fructan_g: 0.928
+      gos_g: 0.372
       excessFructose_g: 0.028
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.628
+      total_g: 1.328
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

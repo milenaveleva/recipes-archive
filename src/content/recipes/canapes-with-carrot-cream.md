@@ -167,24 +167,24 @@ nutrition:
       - "slices whole-wheat toast bread"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.752
-    estimatedShare: 0.129
+    load: 3.377
+    estimatedShare: 0
     ratios:
-      oligos: 1.814
+      oligos: 1.315
       fructose: 3.377
-      polyols: 3.629
+      polyols: 0
       lactose: 2.93
     perServing:
-      fructan_g: 0.321
-      gos_g: 0.135
+      fructan_g: 0.266
+      gos_g: 0.091
       excessFructose_g: 0.506
       lactose_g: 2.93
-      sorbitol_g: 0.075
-      mannitol_g: 0.726
-      total_g: 4.693
+      sorbitol_g: 0
+      mannitol_g: 0
+      total_g: 3.793
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

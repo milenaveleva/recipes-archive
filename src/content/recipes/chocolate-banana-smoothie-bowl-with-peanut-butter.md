@@ -83,7 +83,7 @@ nutrition:
     availableCarb_g: 91.5
   glycemic:
     gi: 50
-    gl: 44
+    gl: 45
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
@@ -145,24 +145,24 @@ nutrition:
       - "dark chocolate (min. 70 %)"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 7
     band: high
     lowFodmap: false
-    load: 7.616
-    estimatedShare: 0.13
+    load: 3.251
+    estimatedShare: 0.032
     ratios:
-      oligos: 7.616
+      oligos: 3.251
       fructose: 0.165
-      polyols: 0.286
+      polyols: 0.434
       lactose: 0
     perServing:
-      fructan_g: 1.56
-      gos_g: 0.047
+      fructan_g: 0.699
+      gos_g: 0.048
       excessFructose_g: 0.025
       lactose_g: 0
-      sorbitol_g: 0.057
+      sorbitol_g: 0.087
       mannitol_g: 0
-      total_g: 1.689
+      total_g: 0.858
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

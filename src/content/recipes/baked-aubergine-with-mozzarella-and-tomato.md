@@ -171,24 +171,24 @@ nutrition:
       - "whole-wheat breadcrumbs"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
+    rating: 8
     band: high
     lowFodmap: false
-    load: 2.707
+    load: 4.038
     estimatedShare: 0
     ratios:
-      oligos: 0.532
+      oligos: 0.417
       fructose: 2.707
-      polyols: 0
+      polyols: 1.331
       lactose: 0.668
     perServing:
-      fructan_g: 0.094
-      gos_g: 0.058
+      fructan_g: 0.109
+      gos_g: 0.016
       excessFructose_g: 0.406
       lactose_g: 0.668
-      sorbitol_g: 0
+      sorbitol_g: 0.266
       mannitol_g: 0
-      total_g: 1.226
+      total_g: 1.465
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
