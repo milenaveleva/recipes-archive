@@ -52,13 +52,15 @@ export type FodmapTable = Record<string, { v: number[]; q: string; c: FodmapFood
  * Variants of one record that the line's own words select, keyed "<fdcId>:<variant>" in the
  * table: a stock, sauce or seasoning the line names low-FODMAP (or onion- or garlic-free) takes
  * the record's values without its onion and garlic share; a bread the line names sourdough takes
- * the sourdough fermentation's values; a dairy food the line names lactose-free takes the
+ * the sourdough fermentation's values; the green part of a leek or spring onion takes the leaves'
+ * values; a dairy food the line names lactose-free takes the
  * lactase-treated product's (scripts/build-fodmap.mjs).
  */
 export const FODMAP_VARIANTS: [string, RegExp][] = [
   ['low-fodmap', /\blow[- ]?fodmap\b|\b(onion|garlic)[- ]free\b/i],
   ['sourdough', /\bsourdough\b/i],
   ['lactose-free', /\blactose[- ]free\b/i],
+  ['greens', /^(?!.*\bwhites?\b).*(\b(leeks?|scallions?|spring onions?|green onions?),? (greens?|tops?|leaves|green (parts?|tops?))\b|\bgreen (parts?|tops?)( only)? of\b)/i],
 ];
 
 /** The table key of a line: a variant its words name when the table has one, else the record. */

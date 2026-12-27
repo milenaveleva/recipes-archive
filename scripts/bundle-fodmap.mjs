@@ -13,7 +13,7 @@
  * 100 g raw food), q: "mbe…" (one letter per value: m measured, l lower bound (a partial
  * measurement), b borrowed from two or more sources, s borrowed from a single source, e estimated),
  * c: class, m: merged fdcId when it differs } }, plus "<fdcId>:<variant>" entries for the variants
- * a line's words select (low-fodmap, sourdough). The count of bundled foods without values goes to stderr.
+ * a line's words select (low-fodmap, sourdough, greens). The count of bundled foods without values goes to stderr.
  */
 import { readFileSync, writeFileSync, writeSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';

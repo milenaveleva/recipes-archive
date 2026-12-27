@@ -181,24 +181,24 @@ nutrition:
       - "low-FODMAP vegetable broth"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.128
-    estimatedShare: 0.001
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.827
+    estimatedShare: 0.257
     ratios:
-      oligos: 1.128
+      oligos: 0.113
       fructose: 0.502
       polyols: 0.467
       lactose: 0
     perServing:
-      fructan_g: 0.229
+      fructan_g: 0.026
       gos_g: 0.006
       excessFructose_g: 0.075
       lactose_g: 0
       sorbitol_g: 0.065
       mannitol_g: 0.093
-      total_g: 0.468
+      total_g: 0.265
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:

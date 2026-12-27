@@ -612,6 +612,17 @@ for (const f of targets) {
   (rec.variants ??= {})['lactose-free'] = { v, q, s, c: rec.c };
 }
 
+// The green part of a leek or spring onion the line asks for ("leek greens"): the leaves hold no
+// detectable fructan or GOS (Muir 2007, 2009), unlike the whole plant the record measures.
+for (const f of targets) {
+  if (!['leek', 'spring-onion'].includes(f.sp?.id)) continue;
+  const rec = out[f.fdcId];
+  const v = { ...rec.v, fructan_g: 0, gos_g: 0 };
+  const q = { ...rec.q, fructan_g: 'estimated', gos_g: 'estimated' };
+  const s = { ...rec.s, fructan_g: 'species:leek-green / spring-onion-green (muir-2007)', gos_g: 'species:leek-green / spring-onion-green' };
+  (rec.variants ??= {}).greens = { v, q, s, c: rec.c };
+}
+
 // A seasoning or powder of the onion family that the line names low-FODMAP is a certified
 // onion- or garlic-free replacer (or an enzyme-treated one): it carries none of the allium's
 // fructans or GOS, its other values those of the record.

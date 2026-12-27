@@ -54,7 +54,9 @@ export const SPECIES = [
   // A whole spring onion (bulb and leaves) borrows the onion bulb's values, never the allium
   // family's, whose median is lifted by garlic, shallot and chives.
   ['spring-onion', 'allium', /\b(spring onions?|scallions?|green onions?|welsh onions?|negi|salad onions?|wakegi)\b|^shallot, peeled, fresh, raw$/, { borrow: ['onion'] }],
-  ['chive', 'allium', /\bchives?\b/],
+  // Chives follow the direct assay, which finds no fructan (Muir 2007) and agrees with their low
+  // Monash rating; the compilation's 6.5 g is the top of a range that starts at not detected.
+  ['chive', 'allium', /\bchives?\b/, { prefer: { fructan_g: ['muir-2007'] }, preferNote: 'the direct assay, in line with the Monash low rating' }],
   ['shallot', 'allium', /\bshallots?\b/],
   ['leek', 'allium', /\bleeks?\b/],
   ['wild-garlic', 'allium', /\b(wild garlic|ramsons|bear'?s garlic|gyoja)\b/],

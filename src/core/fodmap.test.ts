@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { computeFodmap, fodmapKey, fodmapRating, fodmapRetention, CUTOFF, RETENTION, type FodmapPer100, type FodmapLine } from './fodmap';
+import { computeFodmap, fodmapKey, fodmapRating, fodmapRetention, CUTOFF, RETENTION, type FodmapPer100, type FodmapLine, type FodmapTable } from './fodmap';
 
 const zero: FodmapPer100 = { fructan_g: 0, gos_g: 0, fructose_g: 0, glucose_g: 0, lactose_g: 0, sorbitol_g: 0, mannitol_g: 0 };
 const line = (grams: number, f: Partial<FodmapPer100>, over: Partial<FodmapLine> = {}): FodmapLine => ({
@@ -181,6 +181,17 @@ describe('infused aromatics and line variants', () => {
     expect(computeFodmap([{ ...onion, excluded: true, infused: true }], 1)!.perServing.fructan_g).toBeCloseTo(1);
   });
 
+  it('reads leek and spring-onion greens as the leaves, not the whole plant', async () => {
+    const table = (await import('../data/fodmap.json')).default as unknown as FodmapTable;
+    for (const line of ['36 g leek greens, finely chopped', '1 leek, green parts only']) expect(fodmapKey(table, 81006308, line), line).toBe('81006308:greens');
+    for (const line of ['1 spring onion, green part only, thinly sliced', 'green part of 1 spring onion, to garnish']) expect(fodmapKey(table, 170005, line), line).toBe('170005:greens');
+    for (const line of ['2 leeks (white and light green parts)', '125 g leeks, white and light green part, finely chopped', '2 leeks, sliced']) expect(fodmapKey(table, 81006308, line), line).toBe('81006308');
+    expect(fodmapKey(table, 170005, '4 scallions, sliced, whites and greens kept apart')).toBe('170005');
+    expect(table['81006308:greens'].v[0]).toBe(0);
+    // Chives follow the direct assay and their low Monash rating.
+    expect(table['169994'].v[0]).toBe(0);
+  });
+
   it('selects a variant only when the line names it and the table has it', () => {
     const table = {
       '7': { v: [1, 0, 0, 0, 0, 0, 0], q: 'eeeeeee', c: 'other' as const },
@@ -217,7 +228,7 @@ describe('src/data/fodmap.json variants and fresh cheeses', () => {
     const table = (await import('../data/fodmap.json')).default as Record<string, { v: number[]; q: string }>;
     const variants = Object.keys(table).filter((k) => k.includes(':'));
     expect(variants.length).toBeGreaterThan(0);
-    expect(variants.filter((k) => !table[k.split(':')[0]] || !/^\d+:(low-fodmap|sourdough|lactose-free)$/.test(k))).toEqual([]);
+    expect(variants.filter((k) => !table[k.split(':')[0]] || !/^\d+:(low-fodmap|sourdough|lactose-free|greens)$/.test(k))).toEqual([]);
     // A lactose-free dairy line counts no lactose.
     expect(table['171304:lactose-free']?.v[4]).toBe(0);
     // A variant never carries more oligosaccharides than its record.

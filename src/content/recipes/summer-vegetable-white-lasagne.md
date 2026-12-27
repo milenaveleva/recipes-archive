@@ -271,24 +271,24 @@ nutrition:
       - "lactose-free cottage cheese"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.978
-    estimatedShare: 0.571
+    load: 1.473
+    estimatedShare: 0.105
     ratios:
-      oligos: 1.978
+      oligos: 1.302
       fructose: 1.302
       polyols: 0.171
       lactose: 0.172
     perServing:
-      fructan_g: 0.476
+      fructan_g: 0.34
       gos_g: 0.037
       excessFructose_g: 0.195
       lactose_g: 0.172
       sorbitol_g: 0.034
       mannitol_g: 0
-      total_g: 0.914
+      total_g: 0.779
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
