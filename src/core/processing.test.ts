@@ -205,6 +205,7 @@ describe('NOVA text markers', () => {
     expect(promoteNova(3, '2 vegetable stock cubes', 'Stock cube, vegetable, yeast-free, organic (Alnatura)')).toBe(3);
     // A plant-based yogurt line matched to a reviewed soy yogurt keeps the record's group.
     expect(promoteNova(4, '200 g plant-based yogurt', 'Plain fermented soy dessert (yogourt), unsweetened')).toBe(4);
+    expect(promoteNova(3, '200 g plant-based sour cream', 'Soy dessert, plain, no added sugars, not fortified')).toBe(3);
     expect(promoteNova(1, '200 g plant-based yogurt', 'Yogurt, plain, whole milk')).toBe(4);
     // Canned coconut cream matched to the fresh pressed cream is the thickened canned product.
     expect(promoteNova(1, '1 can coconut cream', 'Nuts, coconut cream, raw (liquid expressed from grated meat)')).toBe(4);
@@ -235,7 +236,7 @@ describe('text markers agree with the reviewed food classifications (one source 
    * extract, flavouring or other cosmetic additive, so NOVA 3 by Monteiro 2019's ingredient test) and
    * the broth made from it. A line matched to them takes their reviewed group, as the marker defers.
    */
-  const LABEL_REVIEWED = new Set([9000187, 9000188, 9000189, 9000190]);
+  const LABEL_REVIEWED = new Set([9000187, 9000188, 9000189, 9000190, 82019693, 87006987, 95139627]);
   const containerMarker = NOVA_MARKERS.find((m) => m.byAdditions)!;
 
   it('reading a reviewed food\'s own name never puts it above its reviewed group', () => {

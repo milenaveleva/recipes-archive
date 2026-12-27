@@ -190,6 +190,10 @@ describe('category', () => {
     const creamy = (title: string) => dishNutriScore([line(270, CREAM, { class: 'oil', rule: 'cream' }), line(30, RAISINS)], { course: 'Dessert', title })!.category;
     for (const title of ['Frozen Peanut Butter Cheesecake', 'Frozen Yogurt Drops', 'Banana Frozen Yoghurt Bark', 'Frozen Raspberry Parfait', 'Parfait glacé', 'Iced dessert', 'Kulfi']) expect(creamy(title), title).toBe('general');
     for (const title of ['Frozen herb-butter cubes', 'Whipped Cream Parfait', 'Chicken Liver Parfait', 'Frozen garlic butter']) expect(creamy(title), title).toBe('fat-oil-nut-seed');
+    // Coconut milk or nuts instead of cream: still a frozen dessert; the same mix unfrozen is a nut product.
+    const nutty = (title: string) => dishNutriScore([line(270, PEANUT_BUTTER, { class: 'nut' }), line(30, RAISINS)], { course: 'Dessert', title })!.category;
+    for (const title of ['Coconut Lime Ice Pops', 'Coconut Popsicles', 'Cashew Ice Cream']) expect(nutty(title), title).toBe('general');
+    expect(nutty('Coconut Lime Bars')).toBe('fat-oil-nut-seed');
     expect(isFrozenDessertTitle('Frozen Chocolate Cherry Bonbons')).toBe(true);
     expect(isFrozenDessertTitle('Baked Frozen Tofu')).toBe(false);
     expect(isFrozenDessertTitle('Berry Parfait Cups')).toBe(false);

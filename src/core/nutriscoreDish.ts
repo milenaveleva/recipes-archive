@@ -22,15 +22,19 @@
  *     dough is a baked flour, meal, starch or unbaked ready dough (`dough` in the table), never a
  *     whole grain, pasta or tuber.
  *
- * Category (FAQ V11 pp. 16–21): a Drink is a beverage; a dish more than half nuts, peanuts,
+ * Category (FAQ V11 pp. 16–21). For a recipe the FAQ says only that "the algorithm for general
+ * foods may be used" (p. 11); reading a drink or a fat-rich dish on the algorithm of its food
+ * category, and the 50 % limit for fats, which the FAQ gives for nuts and seeds only, are our own
+ * extension: a Drink is a beverage; a dish more than half nuts, peanuts,
  * oil seeds and their products (coconut included, added oil not counted) is in the fats, oils,
  * nuts and seeds category; the FAQ defines the fats by product type ("fats and oils …
  * including cream, margarines, butters and oils") and leaves "mayonnaise and other cold
  * emulsified sauces" out, so a dish more than half oils, butter, margarine or cream (dairy or
  * plant) by mass is a fat unless it holds an egg or aquafaba emulsifier or is a cold emulsified
  * sauce (a vinaigrette, dressing or mayonnaise: named so in its title, or an uncooked dish with
- * a vinegar, citrus-juice or mustard line) or a frozen dessert (ice cream, which the FAQ grades
- * as a general food); everything else is a general food. `nutriCategory` overrides.
+ * a vinegar, citrus-juice or mustard line). A frozen dessert is a general food whatever it is made
+ * of, cream, nuts or coconut milk (the 2022 committee report lists ice cream, dairy or not, and
+ * sorbet as a food group of its own among the general foods); so is everything else. `nutriCategory` overrides.
  *
  * Flags. A beverage made only of plain water is water (the only beverage graded A); a
  * beverage with a non-nutritive sweetener takes the sweetener penalty (polyols excluded); a
@@ -304,8 +308,9 @@ export function dishNutriScore(lines: NutriLine[], options: NutriDishOptions = {
   let category: NutriCategory;
   if (options.nutriCategory) category = options.nutriCategory;
   else if (course === 'drink') category = 'beverage';
+  else if (isFrozenDessertTitle(options.title)) category = 'general';
   else if (nut / mass > 0.5) category = 'fat-oil-nut-seed';
-  else if (oil / mass > 0.5 && !emulsifier && !isColdEmulsifiedSauce(lines, options.title) && !isFrozenDessertTitle(options.title)) category = 'fat-oil-nut-seed';
+  else if (oil / mass > 0.5 && !emulsifier && !isColdEmulsifiedSauce(lines, options.title)) category = 'fat-oil-nut-seed';
   else category = 'general';
 
   const fvlNumerator = fvlGrams + (category === 'fat-oil-nut-seed' ? oilFvlGrams : 0);

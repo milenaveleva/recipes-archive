@@ -95,7 +95,7 @@ const SEEDS = w('sunflower seeds?|sunflower kernels?|pumpkin seeds?|pumpkin and 
 const NUT_EXCLUDED = w('chestnuts?|water chestnuts?|coconut water|nutmeg|nut ?meg|tiger ?nuts?|nutritional|doughnuts?|donuts?|coconut sugar|coconut aminos|coconut nectar|coconut vinegar|coconut flour|coconut milk beverage|coconut drink|almond milk|milk, almond|cashew milk|milk, cashew|hazelnut milk|walnut milk|nut milk|hemp milk|milk, hemp|oat milk|extract|flavou?r(?:ed|ing)?|essence|liqueur|praline|nougat|marzipan|candies|candy|chocolate|cookies?|biscuits?|bars?|cereal|granola|muesli|cake|bread|crackers?|nut ?cheese|cheese|za.?atar|yogh?urt|dessert|ice cream|spread, (?:chocolate|cocoa)|chocolate spread|hazelnut spread|cocoa|seed oil|sauce|dressing|pesto|soup|beverage|drink');
 // A nut milk is a plant-based drink (a beverage), not a nut product; a coconut flour is
 // defatted coconut (still a nut product, HS 0801 flours qualify).
-const NUT_FLOUR = w('almond flour|almond meal|ground almonds|hazelnut flour|hazelnut meal|ground hazelnuts|coconut flour|peanut flour|chestnut flour|walnut flour|cashew flour|pistachio flour|sunflower seed flour|pumpkin seed flour|sesame flour|flaxseed meal|flax meal|ground flax|hemp flour|chia flour');
+const NUT_FLOUR = w('almond flour|almond meal|ground almonds|hazelnut flour|hazelnut meal|ground hazelnuts|coconut flour|peanut flour|walnut flour|cashew flour|pistachio flour|sunflower seed flour|pumpkin seed flour|sesame flour|flaxseed meal|flax meal|ground flax|hemp flour|chia flour');
 
 // Dairy cheeses; quark and plant-based alternatives are not cheese for Nutri-Score.
 const CHEESE = w('cheese|cheeses|feta|parmesan|parmigiano|mozzarella|ricotta|halloumi|haloumi|paneer|mascarpone|gorgonzola|gouda|edam|cheddar|brie|camembert|pecorino|burrata|emmental|emmentaler|gruyere|manchego|roquefort|stilton|provolone|fontina|taleggio|comte|raclette|reblochon|asiago|grana padano|scamorza|stracchino|cottage|chevre|queso|kashkaval|labane cheese|mizithra|kefalotyri|graviera|bocconcini|boursin|leerdammer|jarlsberg|havarti|monterey|colby|muenster|limburger|tilsit|fromage');
@@ -143,9 +143,13 @@ const SOY_OUT = w('tofu|bean curd|soy ?milk|soymilk|milk, soy|soy beverage|soy d
 const DRIED = w('dried|dry|dehydrated|sun[- ]dried|sundried|raisins?|sultanas?|currants?, (?:zante|dried)|zante currants|prunes?|dried or dehydrated|dessicated|desiccated|semi[- ]dried|figs, dried|apricots, dried|kombu|konbu|nori|laver|wakame|dulse|arame|hijiki|kanten');
 const CONCENTRATE = w('paste|pur[eé]e, concentrated|concentrated pur[eé]e|double concentrated|triple concentrated|concentrate|concentrated|tomato puree, concentrated');
 const JUICE = /\bjuices?\b/i;
-// 100 % juice counts, from concentrate included; juice drinks, nectars (added sugar), frozen or
-// undiluted concentrates and juice-based mixes with non-produce ingredients do not.
-const NOT_PURE_JUICE = /\bjuice\b.*\b(drink|cocktail|beverages?|sweetened|added sugar|sugar added|with sugar|concentrate, frozen|frozen concentrate|undiluted)\b|\b(drink|cocktail|beverages?|nectar|clam)\b|\bconcentrated?\b(?!.*\bfrom\b)|\bjuice concentrate\b/i;
+// 100 % juice counts, also one made from concentrate or a frozen concentrate diluted back to juice
+// strength (FAQ V11 p. 45); juice drinks, frozen or undiluted concentrates and juice-based mixes
+// with non-produce ingredients do not. A nectar's fruit counts less its added sugar, but no record
+// declares the share, so a nectar counts 0.
+const NOT_PURE_JUICE = /\bjuice\b.*\b(drink|cocktail|beverages?|sweetened|added sugar|sugar added|with sugar|concentrate, frozen|frozen concentrate|undiluted|added ingredients)\b|\b(drink|cocktail|beverages?|nectar|clam)\b|\bconcentrated?\b/i;
+// Words that say how a juice was made or restored, not that it still is a concentrate.
+const RECONSTITUTED = /\b(?:includes |not )?from concentrate\b|\bfrozen concentrate\b(?=.*\bdiluted with \d+ volumes? (?:of )?water\b)/gi;
 
 // Composite products with a documented produce share.
 const COMPOSITES = [
@@ -220,7 +224,8 @@ export function classify(f) {
   if (/\b(quinoa|buckwheat|amaranth(?! leaves)|millet|teff|sorghum|rice|wheat|oats?|barley|rye|spelt|farro|bulgur|couscous|pasta|noodles)\b/i.test(d) && !/\bleaves\b/i.test(d)) return { group: 'cereal (excluded)', rule: 'out:cereal' };
 
   if (/\b(spirulina|chlorella)\b/i.test(d)) return { group: '8.55 microalgae, dried powder (excluded)', rule: 'out:algae-powder' };
-  const herb = HERB.test(d) && !HERB_NOT.test(d) && !/\b(root parsley|parsley root|hamburg parsley)\b/i.test(d);
+  // Za'atar is a blend of herbs with sumac, sesame and salt: a seasoning, which does not count.
+  const herb = HERB.test(d) && !HERB_NOT.test(d) && !/\bza.?atar\b/i.test(d) && !/\b(root parsley|parsley root|hamburg parsley)\b/i.test(d);
   if (herb) {
     if (/\b(ground|powder|powdered|rubbed)\b/i.test(d)) return { group: '12.20 herb, ground (powder, excluded)', rule: 'out:herb-ground' };
     if (/\bfreeze[- ]dried\b/i.test(d)) return { group: '12.20 herb, freeze-dried (excluded)', rule: 'out:herb-freeze-dried' };
@@ -239,7 +244,7 @@ export function classify(f) {
   const [code, label] = produce;
 
   if (JUICE.test(d) && !/\bwithout [a-z ]*juice\b/i.test(d) && !PROCESSED_OUT.test(d.replace(/\b(?:canned|packed) in (?:\w+ )?juice\b|\bjuice pack\b|\bjuice\b|\btart(?=,? cherr)|(?<=cherr(?:y|ies)(?: juice)?,? )tart\b/g, ' '))) {
-    if (NOT_PURE_JUICE.test(d)) return { group: `${code} juice drink or concentrate (excluded)`, rule: 'out:juice-not-100' };
+    if (NOT_PURE_JUICE.test(d.replace(RECONSTITUTED, ' '))) return { group: `${code} juice drink or concentrate (excluded)`, rule: 'out:juice-not-100' };
     if (/\b(powder|dehydrated|crystals)\b/i.test(d)) return { group: `${code} powdered juice (excluded)`, rule: 'out:juice-powder' };
     return { fvl: 1, group: `${code} ${label}, 100 % juice`, rule: 'fvl:juice' };
   }

@@ -7,9 +7,8 @@
  * foods no recipe uses yet). Ingredients are classified one by one and home preparation is
  * not counted, as NOVA classifies the items of a culinary preparation (Monteiro 2016). The
  * recipe figure is the share of dish ENERGY in each group, the reference way NOVA is
- * aggregated (Juul 2022; Martínez Steele 2023): it is the metric the dose-response
- * evidence uses, at the cost of giving energy-free additives no share, which the
- * `containsUltraProcessed` flag covers instead.
+ * aggregated in dietary surveys (Juul 2022; Martínez Steele 2023), at the cost of giving
+ * energy-free additives no share, which the `containsUltraProcessed` flag covers instead.
  *
  * The band reads the ultra-processed (NOVA 4) share first:
  *   highly-processed     — UPF share ≥ UPF_HIGH_PCT
@@ -17,10 +16,12 @@
  *   moderately-processed — everything else: some ultra-processed energy below the high
  *                          cut-off, or a dish whose energy is mostly NOVA 3 (canned legumes,
  *                          cheese, bread), processed but not ultra-processed
- * The cut-offs are our design choice, set on the unit the evidence uses: risk rises with
- * every 10 % of energy from ultra-processed food, with no threshold found (type 2 diabetes
- * RR 1.12 per 10 %, Lane 2024, Barbaresko 2025; all-cause mortality HR 1.10 per 10 %, Liang
- * 2025, linear in Suksatan 2021). So "minimally processed" allows less than one 10 % step,
+ * The cut-offs are our design choice, in the 10 % steps the dose-response evidence is reported
+ * in. For the share of energy, risk rises linearly: all-cause mortality HR 1.15 per 10 %
+ * (Suksatan 2021), cardiovascular events RR 1.016 per 10 % (Qu 2024). Most pooled steps are
+ * shares of food weight, or mix weight and energy (all-cause mortality HR 1.10 per 10 %, Liang
+ * 2025; type 2 diabetes RR 1.12 per 10 %, Lane 2024, Barbaresko 2025), and no threshold in the
+ * energy share is known. So "minimally processed" allows less than one 10 % step,
  * "highly processed" starts at two, and a majority of energy from groups 1–2 is the plain
  * meaning of "mostly minimally processed". For scale, the US adult diet draws 57 % of its
  * energy from ultra-processed food and 33 % from groups 1–2 (Juul 2022). The cohort figures

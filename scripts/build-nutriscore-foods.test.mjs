@@ -23,6 +23,8 @@ describe('Nutri-Score food classification', () => {
     expect(c('Seeds, sesame butter, tahini, from roasted and toasted kernels').class).toBe('nut');
     expect(c('Coconut milk').class).toBe('nut');
     expect(c('Chestnuts, european, roasted').class).toBeUndefined();
+    expect(c('Chestnut flour').class).toBeUndefined();
+    expect(c('Almond flour').class).toBe('nut');
     expect(c('Milk, almond, unsweetened').class).toBeUndefined();
   });
 
@@ -47,6 +49,20 @@ describe('Nutri-Score food classification', () => {
     expect(c('Spices, oregano, dried', { water_g: 9 }).fvl).toBe(2);
     expect(c('Basil, dried, ground', { water_g: 9 }).fvl).toBeUndefined();
     expect(c('Parsley, fresh').fvl).toBe(1);
+  });
+
+  it('counts a 100 % juice, from concentrate or not, but no concentrate or juice drink', () => {
+    for (const d of ['Orange juice, from concentrate', 'Orange juice, not from concentrate', 'Orange juice, chilled, includes from concentrate', 'Cranberry juice, not fortified, from concentrate, shelf stable', 'Apple juice, frozen concentrate, unsweetened, diluted with 3 volume water, with added ascorbic acid', 'Pomegranate juice, bottled']) {
+      expect(c(d), d).toMatchObject({ fvl: 1, rule: 'fvl:juice' });
+    }
+    for (const d of ['Orange juice, concentrated', 'Raspberry juice concentrate', 'Apple juice, frozen concentrate, unsweetened, undiluted, with added ascorbic acid', 'Cranberry juice cocktail, from concentrate', 'Pear nectar, from concentrate', 'Tomato juice, with added ingredients, from concentrate, shelf stable']) {
+      expect(c(d).fvl, d).toBeUndefined();
+    }
+  });
+
+  it('reads za\'atar as a seasoning blend, thyme as a herb', () => {
+    expect(c('Za\'atar (thyme, sumac and sesame blend)').fvl).toBeUndefined();
+    expect(c('Thyme, fresh').fvl).toBe(1);
   });
 
   it('counts dried and concentrated produce twice, powders and tubers not', () => {
