@@ -138,10 +138,10 @@ nutrition:
     method: fii v10
     aromaticAdjustment: -0.001
   dietaryAge:
-    rating: 2
+    rating: 3
     band: low
-    cmlPer100kcal: 0.091
-    coverage: 0.66
+    cmlPer100kcal: 0.103
+    coverage: 0.59
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 4

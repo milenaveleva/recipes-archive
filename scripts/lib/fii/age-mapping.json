@@ -1223,16 +1223,6 @@
         ]
       }
     },
-    "9000102": {
-      "food": "Milk, soy, unsweetened, unfortified",
-      "match": "variant",
-      "rows": {
-        "raw": [
-          "Soy milk"
-        ]
-      },
-      "note": "unsweetened; the row does not say whether its soy milk is sweetened"
-    },
     "9000103": {
       "food": "Milk, oat, unsweetened, unfortified",
       "match": "variant",

@@ -154,10 +154,10 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v10
   dietaryAge:
-    rating: 2
+    rating: 3
     band: low
-    cmlPer100kcal: 0.093
-    coverage: 0.7
+    cmlPer100kcal: 0.123
+    coverage: 0.53
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 3

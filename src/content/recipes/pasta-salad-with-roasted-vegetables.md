@@ -151,8 +151,8 @@ nutrition:
   dietaryAge:
     rating: 4
     band: moderate
-    cmlPer100kcal: 0.16
-    coverage: 0.79
+    cmlPer100kcal: 0.166
+    coverage: 0.77
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 7

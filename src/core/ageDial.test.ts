@@ -117,9 +117,21 @@ describe('computeDietaryAge (a dish)', () => {
 
   it('gives no value when under half the energy was measured, whatever the measured part reads', () => {
     expect(AGE_PARAMS.minCoverage).toBe(0.5);
-    // Only the oil (a measured zero) of a mostly unmeasured dish: not a best score.
     expect(computeDietaryAge([food(100, 0), food(300)])).toBeNull();
     expect(computeDietaryAge([food(100, 5), food(300)])).toBeNull();
     expect(computeDietaryAge([food(100, 0), food(100)])).toMatchObject({ rating: 1, coverage: 0.5 });
+  });
+
+  it('never counts pure fat or sugar as measured, and lets them dilute the density', () => {
+    const oil = (cml?: number): FiiItem => ({ grams: 10, nutrients: { energyKcal: 900, protein_g: 0, fat_g: 100, carbs_g: 0, ...(cml === undefined ? {} : { cml_mg: cml }) } });
+    const sugar: FiiItem = { grams: 10, nutrients: { energyKcal: 400, protein_g: 0, fat_g: 0, carbs_g: 100 } };
+    expect(computeDietaryAge([oil(0), food(90)])).toBeNull();
+    expect(computeDietaryAge([oil(0), sugar])).toBeNull();
+    const plain = computeDietaryAge([food(90, 0.9)])!;
+    const oiled = computeDietaryAge([food(90, 0.9), oil(0)])!;
+    expect(oiled.coverage).toBe(1);
+    expect(oiled.cmlPer100kcal).toBeCloseTo(plain.cmlPer100kcal / 2, 3);
+    // Measured or not, the oil reads the same.
+    expect(computeDietaryAge([food(90, 0.9), oil()])).toEqual(oiled);
   });
 });

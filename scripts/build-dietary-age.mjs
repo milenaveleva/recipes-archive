@@ -2,11 +2,11 @@
 /**
  * Build src/data/dietary-age.json: the protein-bound Nε-(carboxymethyl)lysine (CML) of each
  * recipe food in each cooking state Zhang 2024 measured, in mg per 100 g of the food as eaten,
- * which the dietary-AGE adjustment of the inflammatory-potential estimate reads (src/core/fii.ts).
+ * which the dietary-AGE dial reads (src/core/ageDial.ts).
  *
  *   node scripts/build-dietary-age.mjs [--check]
  *
- * Inputs, both committed:
+ * Inputs (the transcription stays local, git-ignored; the mapping is committed):
  *   - scripts/data-raw/age-zhang/age-zhang-2024.json: Zhang 2024 Supplementary Table 1 transcribed cell
  *     for cell (scripts/build-age-zhang.mjs), mg per kg fresh weight;
  *   - scripts/lib/fii/age-mapping.json: the hand-reviewed food × cooking method → row mapping.

@@ -5,7 +5,10 @@
  * each line's CML on its cooked nutrient vector; fii.ts `pooledField` pools it exactly as the
  * inflammation score pools its parameters). An ingredient without a measured value is unknown,
  * never zero: it neither dilutes nor raises the density, and the energy share that does report
- * is kept as the dial's coverage. Below `minCoverage` the dish has no AGE value: the unmeasured
+ * is kept as the dial's coverage. Pure fat and pure sugar hold no protein, so they carry no
+ * protein-bound CML: their energy counts in the dish's density but never as measured coverage, so
+ * a dish cannot look measured because of its oil. The unmeasured protein-bearing foods are taken at
+ * the density of the measured ones. Below `minCoverage` the dish has no AGE value: the unmeasured
  * foods could carry most of its CML, and missing data must never read as a good score.
  *
  * The 1–10 rating (1 = fewest AGEs) is fixed by the two diet arms of Linkens 2022 alone
@@ -33,7 +36,7 @@ export interface AgeDialParameters {
   lowArmRating: number;
   /** The rating a dish at the high-AGE arm's density reads (the first red rating). */
   highArmRating: number;
-  /** Energy share with a measured CML below which the dish gets no value. */
+  /** Measured share of the protein-bearing foods' energy below which the dish gets no value. */
   minCoverage: number;
 }
 
@@ -47,7 +50,7 @@ export interface DietaryAgeResult {
   band: AgeBand;
   /** Pooled CML (mg per 100 kcal) over the ingredients that report it, rounded to 0.001. */
   cmlPer100kcal: number;
-  /** Share of the dish's energy whose food and cooking state have a measured CML (0..1). */
+  /** Measured share of the energy of the dish's protein-bearing foods (0..1). */
   coverage: number;
   method: typeof AGE_METHOD;
 }
@@ -90,17 +93,26 @@ export function ageBandOf(rating: number, params: AgeDialParameters = AGE_PARAMS
   return 'high';
 }
 
+/** Pure fat or pure sugar (oil, table sugar): no protein to bind an AGE to. */
+function isProteinFree({ nutrients: n }: FiiItem): boolean {
+  return !!n && n.protein_g != null && n.protein_g <= 0.1 && ((n.fat_g ?? 0) >= 98 || (n.carbs_g ?? 0) >= 96);
+}
+
+const energyOf = (items: FiiItem[]): number => items.reduce((s, i) => s + (i.grams * (i.nutrients?.energyKcal ?? 0)) / 100, 0);
+
 /**
  * The dish's dietary-AGE dial from its cooked ingredients (the inflammation score's items), or
- * null when foods with a measured CML supply less than `minCoverage` of its energy.
+ * null when foods with a measured CML supply less than `minCoverage` of the energy of its protein-bearing foods.
  */
 export function computeDietaryAge(items: FiiItem[], params: AgeDialParameters = AGE_PARAMS): DietaryAgeResult | null {
-  const r = pooledField(items, params.field);
+  const bearing = items.filter((i) => !isProteinFree(i));
+  const r = pooledField(bearing, params.field);
   if (!r || !Number.isFinite(r.density)) return null;
   const coverage = round(r.coverage, 2);
   if (!(coverage > 0) || coverage < params.minCoverage) return null;
   // Round first and rate the rounded figure, so the stored density and rating always agree.
-  const cmlPer100kcal = round(r.density, 3);
+  const total = energyOf(items);
+  const cmlPer100kcal = round(total > 0 ? r.density * (energyOf(bearing) / total) : r.density, 3);
   const rating = ageRatingOf(cmlPer100kcal, params === AGE_PARAMS ? AGE_BREAKPOINTS : ageBreakpoints(params));
   return { rating, band: ageBandOf(rating, params), cmlPer100kcal, coverage, method: AGE_METHOD };
 }

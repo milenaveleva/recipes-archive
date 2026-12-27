@@ -131,10 +131,10 @@ nutrition:
     band: neutral
     method: fii v10
   dietaryAge:
-    rating: 6
-    band: moderate
-    cmlPer100kcal: 0.296
-    coverage: 0.64
+    rating: 7
+    band: high
+    cmlPer100kcal: 0.365
+    coverage: 0.52
     method: "protein-bound CML per 100 kcal (Zhang 2024; Linkens 2022 arms)"
   balance:
     score: 3
