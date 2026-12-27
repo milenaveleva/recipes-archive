@@ -130,6 +130,8 @@ const DIALS = [
   { key: 'balance', label: 'Balance', bands: (x, y) => [['Balance', x.band, y.band]] },
   { key: 'inflam', label: 'Inflammation', bands: (x, y) => [['Inflammation', x.band, y.band]] },
   { key: 'processing', label: 'Processing', bands: (x, y) => [['Processing', x.band, y.band]] },
+  { key: 'age', label: 'AGEs', bands: (x, y) => [['AGEs', x.band, y.band]] },
+  { key: 'fodmap', label: 'FODMAP', bands: (x, y) => [['FODMAP', x.band, y.band]] },
 ];
 
 /** One recipe's comparable dial values: display text, band and 1–10 rating per dial. */
@@ -153,6 +155,8 @@ function snapshot({ nutrition: n }, { buildScoreDials }) {
       band: n.inflammation?.band, rating: rating.inflam,
     },
     processing: { text: fmt(n.processing?.band), band: n.processing?.band, rating: rating.processing },
+    age: { text: `${fmt(n.dietaryAge?.rating)} (${fmt(n.dietaryAge?.band)}, ${fmt(n.dietaryAge?.cmlPer100kcal)} mg CML)`, band: n.dietaryAge?.band, rating: rating.age },
+    fodmap: { text: `${fmt(n.fodmap?.load)} (${fmt(n.fodmap?.band)})`, band: n.fodmap?.band, rating: rating.fodmap },
   };
 }
 
