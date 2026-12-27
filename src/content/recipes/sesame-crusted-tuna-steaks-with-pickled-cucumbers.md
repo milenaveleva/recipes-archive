@@ -181,9 +181,9 @@ nutrition:
     sodium_mg: 363
     availableCarb_g: 14.7
   glycemic:
-    gi: 62
-    gl: 9
-    giBand: medium
+    gi: 54
+    gl: 8
+    giBand: low
     glBand: low
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)
     measuredGiPct: 70

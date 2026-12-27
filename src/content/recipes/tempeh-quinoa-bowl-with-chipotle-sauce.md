@@ -229,7 +229,7 @@ nutrition:
     availableCarb_g: 68.6
   glycemic:
     gi: 45
-    gl: 31
+    gl: 30
     giBand: low
     glBand: high
     gi_source: Atkinson 2021 / 2008 GI tables by reviewed food identity; carb-weighted composite (estimate)

@@ -100,7 +100,7 @@ nutrition:
     sodium_mg: 21
     availableCarb_g: 2.4
   glycemic:
-    gi: 28
+    gi: 27
     gl: 1
     giBand: low
     glBand: low
