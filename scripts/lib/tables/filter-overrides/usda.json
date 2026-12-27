@@ -406,5 +406,21 @@
   "US-FDC:175036": {
     "keep": false,
     "reason": "corn tortillas with salt (the salted twin of 173241, without added salt): the recipes use unsalted foods only"
+  },
+  "US-FDC:167646": {
+    "keep": false,
+    "reason": "salted: kippered fish"
+  },
+  "US-FDC:167647": {
+    "keep": false,
+    "reason": "salted: kippered fish"
+  },
+  "US-FDC:168024": {
+    "keep": false,
+    "reason": "salted: kippered fish"
+  },
+  "US-FDC:173668": {
+    "keep": false,
+    "reason": "salted: kippered fish"
   }
 }

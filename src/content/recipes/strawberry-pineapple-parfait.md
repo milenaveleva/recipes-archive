@@ -143,7 +143,7 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.558
+    load: 4.557
     estimatedShare: 0.062
     ratios:
       oligos: 2.012

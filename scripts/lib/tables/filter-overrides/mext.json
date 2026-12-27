@@ -854,5 +854,85 @@
   "JP-MEXT:14019": {
     "keep": false,
     "reason": "salted butter: the recipes use unsalted butter only"
+  },
+  "JP-MEXT:06029": {
+    "keep": false,
+    "reason": "salted: salt-pickled"
+  },
+  "JP-MEXT:06040": {
+    "keep": false,
+    "reason": "salted: salt-pickled"
+  },
+  "JP-MEXT:06041": {
+    "keep": false,
+    "reason": "salted: salt-pickled"
+  },
+  "JP-MEXT:06042": {
+    "keep": false,
+    "reason": "salted: salt-pickled"
+  },
+  "JP-MEXT:06053": {
+    "keep": false,
+    "reason": "salted: salt-pickled"
+  },
+  "JP-MEXT:06066": {
+    "keep": false,
+    "reason": "salted: salt-pickled"
+  },
+  "JP-MEXT:06074": {
+    "keep": false,
+    "reason": "salted: salt-pickled"
+  },
+  "JP-MEXT:06091": {
+    "keep": false,
+    "reason": "salted: salt-pickled"
+  },
+  "JP-MEXT:06107": {
+    "keep": false,
+    "reason": "salted: salt-pickled"
+  },
+  "JP-MEXT:06146": {
+    "keep": false,
+    "reason": "salted: salt-pickled"
+  },
+  "JP-MEXT:06195": {
+    "keep": false,
+    "reason": "salted: salt-pickled"
+  },
+  "JP-MEXT:06230": {
+    "keep": false,
+    "reason": "salted: salt-pickled"
+  },
+  "JP-MEXT:06235": {
+    "keep": false,
+    "reason": "salted: salt-pickled"
+  },
+  "JP-MEXT:06242": {
+    "keep": false,
+    "reason": "salted: salt-pickled"
+  },
+  "JP-MEXT:06255": {
+    "keep": false,
+    "reason": "salted: salt-pickled"
+  },
+  "JP-MEXT:06273": {
+    "keep": false,
+    "reason": "salted: salt-pickled"
+  },
+  "JP-MEXT:07020": {
+    "keep": false,
+    "reason": "salted: salt-pickled"
+  },
+  "JP-MEXT:07022": {
+    "keep": false,
+    "reason": "salted: salt-pickled"
+  },
+  "JP-MEXT:06138": {
+    "keep": false,
+    "reason": "salted: salt-pressed"
+  },
+  "JP-MEXT:04048": {
+    "keep": false,
+    "reason": "salted: goto-natto, with rice koji and salt"
   }
 }

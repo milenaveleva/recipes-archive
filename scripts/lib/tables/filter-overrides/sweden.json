@@ -230,5 +230,13 @@
   "SE-SLV:5132": {
     "keep": false,
     "reason": "salted butter: the recipes use unsalted butter only"
+  },
+  "SE-SLV:487": {
+    "keep": false,
+    "reason": "salted: pickled in salt brine"
+  },
+  "SE-SLV:490": {
+    "keep": false,
+    "reason": "salted: pickled in salt brine"
   }
 }

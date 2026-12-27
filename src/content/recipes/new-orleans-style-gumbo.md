@@ -402,7 +402,7 @@ nutrition:
     estimatedShare: 0.709
     ratios:
       oligos: 6.22
-      fructose: 3.946
+      fructose: 3.945
       polyols: 0.442
       lactose: 0
     perServing:

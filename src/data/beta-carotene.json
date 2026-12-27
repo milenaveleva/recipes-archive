@@ -79,14 +79,6 @@
   "betaCarotene_ug": 0,
   "source": "USDA FDC 167645 (nutrient 321)"
  },
- "167646": {
-  "betaCarotene_ug": 0,
-  "source": "USDA FDC 167646 (nutrient 321)"
- },
- "167647": {
-  "betaCarotene_ug": 0,
-  "source": "USDA FDC 167647 (nutrient 321)"
- },
  "167648": {
   "betaCarotene_ug": 0,
   "source": "USDA FDC 167648 (nutrient 321)"
@@ -295,9 +287,6 @@
  },
  "168023": {
   "missing": "no member record publishes beta-carotene: US-FDC 168023 (no value); CA-CNF 5895 (no value)"
- },
- "168024": {
-  "missing": "no member record publishes beta-carotene: US-FDC 168024 (no value); CA-CNF 5896 (no value)"
  },
  "168028": {
   "betaCarotene_ug": 59.5,
@@ -3953,10 +3942,6 @@
  "173664": {
   "missing": "no member record publishes beta-carotene: US-FDC 173664 (no value)"
  },
- "173668": {
-  "betaCarotene_ug": 0,
-  "source": "USDA FDC 173668 (nutrient 321)"
- },
  "173676": {
   "betaCarotene_ug": 0,
   "source": "CNF 2026 3201 (nutrient 321)"
@@ -5875,9 +5860,6 @@
   "betaCarotene_ug": 0,
   "source": "MEXT 2023 04047 (β-カロテン)"
  },
- "81004048": {
-  "missing": "no member record publishes beta-carotene: JP-MEXT 04048 (no value)"
- },
  "81004051": {
   "betaCarotene_ug": 0,
   "source": "MEXT 2023 04051 (β-カロテン)"
@@ -6134,10 +6116,6 @@
   "betaCarotene_ug": 1300,
   "source": "MEXT 2023 06027 (β-カロテン)"
  },
- "81006029": {
-  "betaCarotene_ug": 1300,
-  "source": "MEXT 2023 06029 (β-カロテン)"
- },
  "81006030": {
   "betaCarotene_ug": 3300,
   "source": "MEXT 2023 06030 (β-カロテン)"
@@ -6145,14 +6123,6 @@
  "81006032": {
   "betaCarotene_ug": 520,
   "source": "MEXT 2023 06032 (β-カロテン)"
- },
- "81006040": {
-  "betaCarotene_ug": 1200,
-  "source": "MEXT 2023 06040 (β-カロテン)"
- },
- "81006041": {
-  "betaCarotene_ug": 0,
-  "source": "MEXT 2023 06041 (β-カロテン)"
  },
  "81006043": {
   "betaCarotene_ug": 1600,
@@ -6174,10 +6144,6 @@
   "betaCarotene_ug": 3700,
   "source": "MEXT 2023 06050 (β-カロテン)"
  },
- "81006053": {
-  "betaCarotene_ug": 3000,
-  "source": "MEXT 2023 06053 (β-カロテン)"
- },
  "81006056": {
   "betaCarotene_ug": 0,
   "source": "MEXT 2023 06056 (β-カロテン)"
@@ -6198,10 +6164,6 @@
   "betaCarotene_ug": 36,
   "source": "MEXT 2023 06064 (β-カロテン)"
  },
- "81006066": {
-  "betaCarotene_ug": 210,
-  "source": "MEXT 2023 06066 (β-カロテン)"
- },
  "81006067": {
   "betaCarotene_ug": 570,
   "source": "MEXT 2023 06067 (β-カロテン)"
@@ -6217,10 +6179,6 @@
  "81006072": {
   "betaCarotene_ug": 1300,
   "source": "MEXT 2023 06072 (β-カロテン)"
- },
- "81006074": {
-  "betaCarotene_ug": 1100,
-  "source": "MEXT 2023 06074 (β-カロテン)"
  },
  "81006075": {
   "betaCarotene_ug": 1800,
@@ -6244,10 +6202,6 @@
  "81006089": {
   "betaCarotene_ug": 1200,
   "source": "MEXT 2023 06089 (β-カロテン)"
- },
- "81006091": {
-  "betaCarotene_ug": 1700,
-  "source": "MEXT 2023 06091 (β-カロテン)"
  },
  "81006092": {
   "betaCarotene_ug": 430,
@@ -6292,10 +6246,6 @@
  "81006106": {
   "betaCarotene_ug": 65,
   "source": "MEXT 2023 06106 (β-カロテン)"
- },
- "81006107": {
-  "betaCarotene_ug": 66,
-  "source": "MEXT 2023 06107 (β-カロテン)"
  },
  "81006108": {
   "betaCarotene_ug": 23,
@@ -6369,10 +6319,6 @@
   "betaCarotene_ug": 0,
   "source": "MEXT 2023 06137 (β-カロテン)"
  },
- "81006138": {
-  "betaCarotene_ug": 1,
-  "source": "MEXT 2023 06138 (β-カロテン)"
- },
  "81006139": {
   "betaCarotene_ug": 0,
   "source": "MEXT 2023 06139 (β-カロテン)"
@@ -6400,10 +6346,6 @@
  "81006145": {
   "betaCarotene_ug": 1500,
   "source": "MEXT 2023 06145 (β-カロテン)"
- },
- "81006146": {
-  "betaCarotene_ug": 2100,
-  "source": "MEXT 2023 06146 (β-カロテン)"
  },
  "81006147": {
   "betaCarotene_ug": 2300,
@@ -6501,10 +6443,6 @@
   "betaCarotene_ug": 45,
   "source": "MEXT 2023 06193 (β-カロテン)"
  },
- "81006195": {
-  "betaCarotene_ug": 44,
-  "source": "MEXT 2023 06195 (β-カロテン)"
- },
  "81006196": {
   "betaCarotene_ug": 26,
   "source": "MEXT 2023 06196 (β-カロテン)"
@@ -6573,10 +6511,6 @@
   "betaCarotene_ug": 1200,
   "source": "MEXT 2023 06229 (β-カロテン)"
  },
- "81006230": {
-  "betaCarotene_ug": 1600,
-  "source": "MEXT 2023 06230 (β-カロテン)"
- },
  "81006231": {
   "betaCarotene_ug": 2400,
   "source": "MEXT 2023 06231 (β-カロテン)"
@@ -6584,10 +6518,6 @@
  "81006232": {
   "betaCarotene_ug": 800,
   "source": "MEXT 2023 06232 (β-カロテン)"
- },
- "81006235": {
-  "betaCarotene_ug": 14,
-  "source": "MEXT 2023 06235 (β-カロテン)"
  },
  "81006236": {
   "betaCarotene_ug": 110,
@@ -6604,10 +6534,6 @@
  "81006241": {
   "betaCarotene_ug": 0,
   "source": "MEXT 2023 06241 (β-カロテン)"
- },
- "81006242": {
-  "betaCarotene_ug": 0,
-  "source": "MEXT 2023 06242 (β-カロテン)"
  },
  "81006249": {
   "betaCarotene_ug": 160,
@@ -6628,10 +6554,6 @@
  "81006254": {
   "betaCarotene_ug": 1900,
   "source": "MEXT 2023 06254 (β-カロテン)"
- },
- "81006255": {
-  "betaCarotene_ug": 2100,
-  "source": "MEXT 2023 06255 (β-カロテン)"
  },
  "81006256": {
   "betaCarotene_ug": 49,
@@ -6668,10 +6590,6 @@
  "81006272": {
   "betaCarotene_ug": 2300,
   "source": "MEXT 2023 06272 (β-カロテン)"
- },
- "81006273": {
-  "betaCarotene_ug": 2800,
-  "source": "MEXT 2023 06273 (β-カロテン)"
  },
  "81006274": {
   "betaCarotene_ug": 720,
@@ -6933,16 +6851,9 @@
   "betaCarotene_ug": 220,
   "source": "MEXT 2023 07019 (β-カロテン)"
  },
- "81007020": {
-  "missing": "no member record publishes beta-carotene: JP-MEXT 07020 (no value)"
- },
  "81007021": {
   "betaCarotene_ug": 27,
   "source": "MEXT 2023 07021 (β-カロテン)"
- },
- "81007022": {
-  "betaCarotene_ug": 5,
-  "source": "MEXT 2023 07022 (β-カロテン)"
  },
  "81007023": {
   "betaCarotene_ug": 4,
@@ -16837,10 +16748,6 @@
   "betaCarotene_ug": 608,
   "source": "Livsmedelsverket 462 (CARTBTOT)"
  },
- "91000487": {
-  "betaCarotene_ug": 180,
-  "source": "Livsmedelsverket 487 (CARTBTOT)"
- },
  "91000488": {
   "betaCarotene_ug": 384,
   "source": "Livsmedelsverket 488 (CARTBTOT)"
@@ -16848,10 +16755,6 @@
  "91000489": {
   "betaCarotene_ug": 96,
   "source": "Livsmedelsverket 489 (CARTBTOT)"
- },
- "91000490": {
-  "betaCarotene_ug": 96,
-  "source": "Livsmedelsverket 490 (CARTBTOT)"
  },
  "91000491": {
   "betaCarotene_ug": 90,

@@ -5,11 +5,13 @@
  * review).
  *
  * Order: a salted food (its English or native name says salt was added: "salted", "with salt",
- * "with salt added", "salt added", "added salt", "w/ salt", a trailing ", salt" component, or the
- * native salé, suolattu, gesalzen, saltet, saltad, salgado, salato; never a name that says
- * "unsalted", "without salt", "no salt added", "low salt", "low sodium" or "desalted", never salt
- * itself, and never a food that is merely salty such as soy sauce, miso, cheese or capers) is
- * dropped first, whatever a hand decision says, since the recipes use unsalted foods only; then a
+ * "with salt added", "salt added", "added salt", "w/ salt", "with … and salt", a trailing ", salt"
+ * component, or the native salé, suolattu, gesalzen, saltet, saltad, salgado, salato; a
+ * salt-pickled or salt-pressed vegetable or fruit (umeboshi), a food pickled in salt brine, and a
+ * kippered fish; never a name that says "unsalted", "without salt", "no salt added", "low salt",
+ * "low sodium" or "desalted", never salt itself, never smoked fish or gravlax, and never a food
+ * that is merely salty such as soy sauce, miso, cheese, capers or olives in brine) is dropped
+ * first, whatever a hand decision says, since the recipes use unsalted foods only; then a
  * hand decision in
  * filter-overrides/<table>.json ("<source>:<code>" → { keep, reason }) wins; then the data rules and the land-animal meat categories; then the keep-list of named
  * ingredients (leavening, pectin, plain sweeteners, mayonnaise, whole-wheat buns, plain protein
@@ -165,23 +167,30 @@ export function isBorrowed(food) {
 }
 
 // A salted food: "salted", "lightly salted", "salted and dried", "with salt", "with (added) salt",
-// "salt added", "w/ salt" (SE-SLV), a trailing ", salt" component (Fineli "Nut, cashew nut,
-// salt"), or the native word for salted. "unsalted" and "desalted" have no word boundary before
-// "salted"; a name that says the salt is absent or low stays, and so does a food salted then
-// desalted ("salted, desalted"), most of whose salt is soaked out. Salt itself ("Salt, sea",
-// "Table salt", kala namak) and salt-pickled or salt-pressed foods match none of these.
-const SALTED = /\bsalted\b|\bwith (?:added )?salt\b|\bsalt added\b|\badded salt\b|\bw\/ salt\b|, salt$/i;
+// "with rice koji and salt" (MEXT goto-natto), "salt added", "w/ salt" (SE-SLV), a trailing
+// ", salt" component (Fineli "Nut, cashew nut, salt"), "salt-pickled" and "salt-pressed" (MEXT
+// shiozuke vegetables, takuan, umezuke and umeboshi), "pickled in salt (and sugar) brine" (SE-SLV
+// salted gherkins), "kippered", or the native word for salted. "unsalted" and "desalted" have no
+// word boundary before "salted"; a name that says the salt is absent or low stays, and so does a
+// food salted then desalted ("salted, desalted"), most of whose salt is soaked out. Salt itself
+// ("Salt, sea", "Table salt", kala namak) matches none of these, nor do olives "pickled in brine"
+// or "salt-cured": the native 塩漬 also names brined olives, so the Japanese rule reads the
+// English name only.
+const SALTED = /\bsalted\b|\bwith (?:added )?salt\b|\bwith (?:[\w-]+ )+(?:and|&) salt\b|\bsalt added\b|\badded salt\b|\bw\/ salt\b|, salt$|\bsalt[- ](?:pickled|pressed)\b|\bpickled in salt (?:and \w+ )?brine\b|\bkippered\b/i;
 const SALTED_NATIVE = /(?<!\p{L})(?:sal[ée]e?s?|suolattu|gesalzene?[nrs]?|saltet|saltade?|salgad[oa]s?|salat[oaie])(?!\p{L})/iu;
 const SALT_FREE = /\b(?:unsalted|desalted|without (?:added )?salt|w\/o salt|no salt|no added (?:\w+ (?:or|and|&) )*salt|low[- ](?:salt|sodium))\b|\b(?:non|sans|sem|senza) sal/i;
 
-// Kippered and smoked fish are salted as part of the smoking; only the word "salted" in the
-// English name drops them, never the wider wording ("fumé et salé", "salt added").
-const SMOKED = /\bkippered\b|\bsmoked\b|(?<!\p{L})fum[ée]e?s?(?!\p{L})/iu;
+// Smoked fish (and gravlax, cured with salt) is salted as part of the cure but kept: recipes use
+// smoked salmon and trout, which have no unsalted twin. Only the word "salted" in its English
+// name drops it, never the wider wording ("fumé et salé", "salt added"). Kippered fish is not
+// spared: "kippered" in the English name drops it (SALTED).
+const SMOKED = /\bsmoked\b|(?<!\p{L})fum[ée]e?s?(?!\p{L})/iu;
 
 /** Whether a TableFood's name says salt was added to it. */
 export function isSaltedName(food) {
   const names = [food.name, food.nameNative].filter(Boolean);
   if (names.some((n) => SALT_FREE.test(n))) return false;
+  if (food.name != null && /\bkippered\b/i.test(food.name)) return true;
   if (names.some((n) => SMOKED.test(n))) return food.name != null && /\bsalted\b/i.test(food.name);
   return (food.name != null && SALTED.test(food.name)) || (food.nameNative != null && (SALTED.test(food.nameNative) || SALTED_NATIVE.test(food.nameNative)));
 }

@@ -240,22 +240,6 @@
    "fustolt"
   ]
  },
- "167646": {
-  "any": [
-   "lazac"
-  ],
-  "also": [
-   "fustolt"
-  ]
- },
- "167647": {
-  "any": [
-   "lazac"
-  ],
-  "also": [
-   "fustolt"
-  ]
- },
  "167648": {
   "any": [
    "feher hal"
@@ -840,14 +824,6 @@
   "also": [
    "sozott",
    "pacolt"
-  ]
- },
- "168024": {
-  "any": [
-   "lazac"
-  ],
-  "also": [
-   "fustolt"
   ]
  },
  "168028": {
@@ -12599,14 +12575,6 @@
    "palinka"
   ]
  },
- "173668": {
-  "any": [
-   "hering"
-  ],
-  "also": [
-   "fustolt"
-  ]
- },
  "173676": {
   "any": [
    "ordoghal"
@@ -19589,11 +19557,6 @@
    "natto"
   ]
  },
- "81004048": {
-  "any": [
-   "natto"
-  ]
- },
  "81004051": {
   "any": [
    "okara"
@@ -20418,9 +20381,6 @@
    "kimchi"
   ]
  },
- "81006029": {
-  "any": []
- },
  "81006030": {
   "any": []
  },
@@ -20434,12 +20394,6 @@
    "fagyasztott",
    "gyorsfagyasztott"
   ]
- },
- "81006040": {
-  "any": []
- },
- "81006041": {
-  "any": []
  },
  "81006043": {
   "any": []
@@ -20506,9 +20460,6 @@
    "mirelit"
   ]
  },
- "81006053": {
-  "any": []
- },
  "81006056": {
   "any": []
  },
@@ -20552,18 +20503,6 @@
    "salata"
   ]
  },
- "81006066": {
-  "any": [
-   "uborka"
-  ],
-  "also": [
-   "savanyu",
-   "ecetes",
-   "csemege",
-   "kovaszos",
-   "uveg"
-  ]
- },
  "81006067": {
   "any": [
    "uborka"
@@ -20605,9 +20544,6 @@
    "mibuna"
   ]
  },
- "81006074": {
-  "any": []
- },
  "81006075": {
   "any": [
    "szarzeller",
@@ -20637,11 +20573,6 @@
    "pekingi kel",
    "bok choy",
    "pak choi"
-  ]
- },
- "81006091": {
-  "any": [
-   "kimchi"
   ]
  },
  "81006092": {
@@ -20744,9 +20675,6 @@
   ]
  },
  "81006106": {
-  "any": []
- },
- "81006107": {
   "any": []
  },
  "81006108": {
@@ -20875,19 +20803,6 @@
    "savanyu"
   ]
  },
- "81006138": {
-  "any": [
-   "daikon",
-   "takuan"
-  ],
-  "also": [
-   "savanyitott",
-   "ecetes",
-   "pickled",
-   "takuan",
-   "savanyu"
-  ]
- },
  "81006139": {
   "any": [
    "daikon",
@@ -20954,9 +20869,6 @@
    "pak choy",
    "kinai mangold"
   ]
- },
- "81006146": {
-  "any": []
  },
  "81006147": {
   "any": [
@@ -21255,17 +21167,6 @@
    "konzerv"
   ]
  },
- "81006195": {
-  "any": [
-   "padlizsan"
-  ],
-  "also": [
-   "savanyu",
-   "ecetes",
-   "grill",
-   "marinalt"
-  ]
- },
  "81006196": {
   "any": [
    "padlizsan"
@@ -21421,19 +21322,11 @@
  "81006229": {
   "any": []
  },
- "81006230": {
-  "any": []
- },
  "81006231": {
   "any": []
  },
  "81006232": {
   "any": []
- },
- "81006235": {
-  "any": [
-   "kimchi"
-  ]
  },
  "81006236": {
   "any": [
@@ -21466,11 +21359,6 @@
   ]
  },
  "81006241": {
-  "any": [
-   "chayote"
-  ]
- },
- "81006242": {
   "any": [
    "chayote"
   ]
@@ -21564,9 +21452,6 @@
  "81006254": {
   "any": []
  },
- "81006255": {
-  "any": []
- },
  "81006256": {
   "any": []
  },
@@ -21635,9 +21520,6 @@
   "any": []
  },
  "81006272": {
-  "any": []
- },
- "81006273": {
   "any": []
  },
  "81006274": {
@@ -22349,21 +22231,7 @@
    " ume "
   ]
  },
- "81007020": {
-  "any": [
-   "umeboshi",
-   "ume szilva",
-   " ume "
-  ]
- },
  "81007021": {
-  "any": [
-   "umeboshi",
-   "ume szilva",
-   " ume "
-  ]
- },
- "81007022": {
   "any": [
    "umeboshi",
    "ume szilva",
@@ -60417,18 +60285,6 @@
    "tortilla"
   ]
  },
- "91000487": {
-  "any": [
-   "csemegeuborka",
-   "savanyu uborka",
-   "savanyuuborka",
-   "kovaszos uborka",
-   "ecetes uborka",
-   "kornison",
-   "cornichon",
-   "uborkasavanyusag"
-  ]
- },
  "91000488": {
   "any": [
    "relish",
@@ -60439,18 +60295,6 @@
   "any": [
    "kovaszos uborka",
    "savanyu uborka"
-  ]
- },
- "91000490": {
-  "any": [
-   "csemegeuborka",
-   "savanyu uborka",
-   "savanyuuborka",
-   "kovaszos uborka",
-   "ecetes uborka",
-   "kornison",
-   "cornichon",
-   "uborkasavanyusag"
   ]
  },
  "91000491": {

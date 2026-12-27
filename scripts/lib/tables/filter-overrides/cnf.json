@@ -138,5 +138,13 @@
   "CA-CNF:5307": {
     "keep": false,
     "reason": "salted butter: the recipes use unsalted butter only"
+  },
+  "CA-CNF:3017": {
+    "keep": false,
+    "reason": "salted: kippered fish"
+  },
+  "CA-CNF:5896": {
+    "keep": false,
+    "reason": "salted: kippered fish"
   }
 }

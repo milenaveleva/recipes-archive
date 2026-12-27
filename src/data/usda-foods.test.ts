@@ -84,12 +84,18 @@ describe('usda-foods.json nutrient data', () => {
   });
 
   it('carries no food whose name says salt was added (the recipes use unsalted foods only)', () => {
-    const SALTED = /\bsalted\b|\bwith (?:added )?salt\b|\bsalt added\b|\badded salt\b|\bw\/ salt\b|, salt$/i;
+    const SALTED = /\bsalted\b|\bwith (?:added )?salt\b|\bwith (?:[\w-]+ )+(?:and|&) salt\b|\bsalt added\b|\badded salt\b|\bw\/ salt\b|, salt$|\bsalt[- ](?:pickled|pressed)\b|\bpickled in salt (?:and \w+ )?brine\b|\bkippered\b/i;
     const SALT_FREE = /\b(?:unsalted|desalted|without (?:added )?salt|w\/o salt|no salt|no added (?:\w+ (?:or|and|&) )*salt|low[- ](?:salt|sodium))\b/i;
     const salted = FOODS.filter((f) => SALTED.test(f.description) && !SALT_FREE.test(f.description)).map((f) => `${f.fdcId} ${f.description}`);
     expect(salted).toEqual([]);
-    // Salt itself, salt-pickled foods and merely salty foods stay.
-    for (const keep of ['Salt, black (kala namak)', 'Cucumber, salt-pickled', 'Cod, salted, dried, desalted, raw', 'Butter, plain, no added salt', 'Bulgur, soaked in water, no added fat or salt']) {
+    // The salt-pickled, salt-brined and kippered records are gone; smoked fish, gravlax, olives in
+    // brine, salt itself and merely salty foods stay.
+    const ids = new Set(FOODS.map((f) => f.fdcId));
+    for (const gone of [81006029, 81006040, 81006041, 81006053, 81006066, 81006074, 81006091, 81006107, 81006138, 81006146, 81006195, 81006230, 81006235, 81006242, 81006255, 81006273, 81007020, 81007022, 167646, 167647, 168024, 173668, 91000487, 91000490, 81004048]) {
+      expect(ids.has(gone), String(gone)).toBe(false);
+    }
+    expect(FOODS.some((f) => /\bsmoked\b/i.test(f.description) && /\b(?:salmon|trout)\b/i.test(f.description))).toBe(true);
+    for (const keep of ['Salt, black (kala namak)', 'Fish, salmon, chinook, smoked', 'Olive, green, pickled in brine', 'Cod, salted, dried, desalted, raw', 'Butter, plain, no added salt', 'Bulgur, soaked in water, no added fat or salt']) {
       expect(SALTED.test(keep) && !SALT_FREE.test(keep), keep).toBe(false);
     }
   });
