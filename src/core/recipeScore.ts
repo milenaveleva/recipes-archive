@@ -328,7 +328,7 @@ export function fodmapFor(
   return computeFodmap(lines, servings);
 }
 
-/** Recompute a recipe's macros + seven scores from its stored ingredients + food data. */
+/** Recompute a recipe's macros + eight scores from its stored ingredients + food data. */
 export function scoreRecipe(
   ingredients: StoredScoringIngredient[],
   options: RecipeScoringOptions,
@@ -382,10 +382,8 @@ export const NATIONAL_TABLE_CREDITS: Record<string, string> = {
 export const INFLAMMATION_CREDIT = 'Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer';
 /** Credit line for the aromatic adjustment, emitted only when it applies. */
 export const AROMATIC_CREDIT = 'Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)';
-/** Credit line for the dietary-AGE penalty, emitted only when it applies. */
-export const DIETARY_AGE_CREDIT = 'Dietary AGE penalty (estimate): Zhang 2024 CML database; Linkens 2022 low- and high-AGE diet arms';
-/** Credit line for the ultra-processing penalty, emitted only when it applies. */
-export const UPF_INFLAMMATION_CREDIT = 'Ultra-processing penalty (estimate): NOVA 4 energy share, Millar 2025 quartile anchors';
+/** Credit line for the dietary-AGE dial, emitted when a line has a measured CML. */
+export const DIETARY_AGE_CREDIT = 'Dietary AGEs (estimate): Zhang 2024 CML database; Linkens 2022 low- and high-AGE diet arms';
 
 /** Credit line for the cooking retention + yield tables (cooking.ts). */
 export const FODMAP_CREDIT = 'FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)';
@@ -423,8 +421,7 @@ export function dataSourcesFor(
   if (scores.nutriScore) sources.push('Nutri-Score 2023');
   if (scores.inflammation) sources.push(INFLAMMATION_CREDIT);
   if (scores.inflammation?.aromaticAdjustment) sources.push(AROMATIC_CREDIT);
-  if (scores.inflammation?.ageAdjustment) sources.push(DIETARY_AGE_CREDIT);
-  if (scores.inflammation?.upfAdjustment) sources.push(UPF_INFLAMMATION_CREDIT);
+  if (scores.dietaryAge) sources.push(DIETARY_AGE_CREDIT);
   if (scores.balance) sources.push('Nutrient-Rich Foods Index (NRF9.3)');
   if (scores.processing) sources.push('NOVA food classification (energy-weighted)');
   if (scores.fodmap) sources.push(FODMAP_CREDIT);

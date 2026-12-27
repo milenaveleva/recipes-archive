@@ -2,6 +2,7 @@ import type { CollectionEntry } from 'astro:content';
 import { canonicalUnit, classifyUnit } from '../core/units';
 import { inflammationBandOf } from '../core/inflammation';
 import { MINIMAL_GOOD, UPF_HIGH_PCT, UPF_MINIMAL_MAX_PCT } from '../core/processing';
+import { AGE_PARAMS } from '../core/ageDial';
 
 export type Recipe = CollectionEntry<'recipes'>;
 export type Tone = 'good' | 'mid' | 'bad' | 'unknown';
@@ -346,8 +347,8 @@ function formatMilliliters(ml: number): string {
 }
 
 /* ---- score normalization: every metric → a 1–10 rating ----
- * The seven scores live on different native scales (GI 0–100, GL 0–60+, Nutri A–E,
- * NRF 1–10, inflammation −2…+2, processing %). To read as one coherent wall they
+ * The eight scores live on different native scales (GI 0–100, GL 0–60+, Nutri A–E,
+ * NRF 1–10, inflammation −2…+2, processing %, AGEs mg CML per 100 kcal, FODMAP load). To read as one coherent wall they
  * are each normalized to a 1–10 rating where 1 = healthiest and 10 = least healthy
  * — lower is always better. Each metric's own good/medium/high bands land on
  * 1–3 / 4–6 / 7–10 (inflammation, whose bands do not, sets its tone from the band itself), so the dial colour always agrees with the band word,
@@ -544,7 +545,7 @@ export function tipAlignClass(align: TooltipAlign): string {
 }
 
 export interface ScoreDial {
-  key: 'gi' | 'gl' | 'nutri' | 'balance' | 'inflam' | 'processing' | 'fodmap';
+  key: 'gi' | 'gl' | 'nutri' | 'balance' | 'inflam' | 'processing' | 'age' | 'fodmap';
   label: string;
   /** One-line explanation of what the score measures, shown as a hover/focus tooltip. */
   blurb: string;
@@ -577,6 +578,7 @@ type NutritionLike =
       nutriScore?: { grade?: string | null; coverage?: number | null; category?: string | null; withheld?: boolean | null } | null;
       inflammation?: { score?: number | null; band?: string | null } | null;
       balance?: { score?: number | null; band?: string | null; coverage?: number | null } | null;
+      dietaryAge?: { rating?: number | null; band?: string | null; cmlPer100kcal?: number | null; coverage?: number | null } | null;
       fodmap?: {
         rating?: number | null;
         load?: number | null;
@@ -607,6 +609,9 @@ export const NUTRI_LOW_DATA_COVERAGE = 0.9;
 /** Nutrient-density coverage (share of the dish's energy reporting every scored nutrient)
  *  below which the dial carries the same "low data" note. */
 export const BALANCE_LOW_DATA_COVERAGE = 0.9;
+/** Dietary-AGE coverage (share of the dish's energy with a measured CML) below which the dial
+ *  carries the "low data" note (src/data/age-dial-parameters.json `lowDataCoverage`). */
+export const AGE_LOW_DATA_COVERAGE = AGE_PARAMS.lowDataCoverage;
 
 /** GI display value: an estimate, so rounded to the nearest 5 (no false precision). */
 export function giEstimateLabel(gi: number): string {
@@ -614,7 +619,7 @@ export function giEstimateLabel(gi: number): string {
 }
 
 /**
- * Build the seven score dials from a nutrition block — the single source of the
+ * Build the eight score dials from a nutrition block — the single source of the
  * rating/tone/fill/caption logic shared by the Astro detail page, the React edit
  * preview, and the authoring panel (so the three renderers never drift). Every dial is
  * the same shape: `value` is the metric's 1–10 rating, `fill` is `rating / 10`, `tone`
@@ -627,6 +632,7 @@ export function buildScoreDials(nutrition: NutritionLike): ScoreDial[] {
   const bal = nutrition?.balance ?? undefined;
   const proc = nutrition?.processing ?? undefined;
   const fm = nutrition?.fodmap ?? undefined;
+  const age = nutrition?.dietaryAge ?? undefined;
   const grade = nutri?.grade ?? null;
   const carbs = nutrition?.perServing?.availableCarb_g ?? null;
   const kcal = nutrition?.perServing?.energyKcal ?? null;
@@ -652,6 +658,7 @@ export function buildScoreDials(nutrition: NutritionLike): ScoreDial[] {
   const measured = gly?.measuredGiPct;
   const lowData = nutri?.coverage != null && nutri.coverage < NUTRI_LOW_DATA_COVERAGE;
   const balanceLowData = bal?.coverage != null && bal.coverage < BALANCE_LOW_DATA_COVERAGE;
+  const ageLowData = age?.coverage != null && age.coverage < AGE_LOW_DATA_COVERAGE;
   const inflamBand = inflam?.band ?? (inflam?.score != null ? inflammationBandOf(inflam.score) : null);
 
   return [
@@ -708,7 +715,7 @@ export function buildScoreDials(nutrition: NutritionLike): ScoreDial[] {
       key: 'inflam',
       label: 'Inflammation',
       blurb:
-        'Inflammatory potential (our own estimate, native −2 anti to +2 pro): the whole dish’s cooked composition per 100 kcal — fibre, vitamins C and E, magnesium, omega-3, carotenoids and flavonoids against free sugars, saturated and industrial trans fat — each read in units of a fixed daily reference value (EFSA; Drewnowski 2024 for carotenoids and flavonoids) and weighted by the strength of the trial evidence for it, so the score never depends on which other foods the archive holds. Two capped penalties are added: the dish’s dietary advanced glycation end-products (browning by-products, measured per food and cooking method where a food was measured) and its share of energy from ultra-processed foods. Zero means the protective nutrients of an average diet with none of the limited ones; an average diet itself reads mildly pro. “Anti-inflammatory” means clearly better than that reference, never a clinical claim. Shown as 1 (most anti-inflammatory) to 10 — lower is better. An estimate, not a clinical measure.',
+        'Inflammatory potential (our own estimate, native −2 anti to +2 pro): the whole dish’s cooked composition per 100 kcal — fibre, vitamins C and E, magnesium, omega-3, carotenoids and flavonoids against free sugars, saturated and industrial trans fat — each read in units of a fixed daily reference value (EFSA; Drewnowski 2024 for carotenoids and flavonoids) and weighted by the strength of the trial evidence for it, so the score never depends on which other foods the archive holds. Browning by-products (AGEs) have their own dial and processing its own; neither is counted here. Zero means the protective nutrients of an average diet with none of the limited ones; an average diet itself reads mildly pro. “Anti-inflammatory” means clearly better than that reference, never a clinical claim. Shown as 1 (most anti-inflammatory) to 10 — lower is better. An estimate, not a clinical measure.',
       ...dial(inf, inflamBand ? inflammationCaptionBand(inflamBand) : undefined),
       // The ring sits on the straight-line rating, but its colour is the band's, so it
       // always agrees with the band word beneath it.
@@ -726,6 +733,16 @@ export function buildScoreDials(nutrition: NutritionLike): ScoreDial[] {
         (proc?.unclassified?.length ? ` Not classified (no food match): ${proc.unclassified.join(', ')}.` : '') +
         ' Shown as 1 (least processed) to 10 — lower is better; where a dish sits inside its band is a display choice, the energy shares are the measure. A rough estimate — processing is judged by food type and the ingredient wording.',
       ...dial(pr, proc?.band ? processingCaption(proc) : undefined),
+    },
+    {
+      key: 'age',
+      label: 'AGEs',
+      blurb:
+        'Dietary advanced glycation end-products (AGEs), the browning by-products of cooking and processing: the dish’s protein-bound CML per 100 kcal, from laboratory measurements of each food in the way it is cooked (Zhang 2024), pooled over the ingredients that were measured. The bands are fixed by a feeding trial’s two diets, never by other recipes: a dish at the low-AGE diet’s level reads 4 and at the high-AGE diet’s level 7 (Linkens 2022), with equal steps between and beyond. That trial and the other trials found no effect of dietary AGEs on inflammation markers, so this shows how much of them a dish carries, not a proven health effect. Only some foods have been measured, so coverage is partial.' +
+        (age?.cmlPer100kcal != null ? ` This dish: ${age.cmlPer100kcal} mg CML per 100 kcal` + (age.coverage != null ? `, from the ${Math.round(age.coverage * 100)}% of its calories that were measured.` : '.') : '') +
+        (ageLowData ? ' Low data: under half of the dish’s calories come from measured foods, so the reading is less certain.' : '') +
+        ' Shown as 1 (fewest) to 10 — lower is better. An estimate, not a clinical measure.',
+      ...dial(age?.rating ?? null, age?.band ? `${age.band[0].toUpperCase()}${age.band.slice(1)} AGEs${ageLowData ? ' · low data' : ''}` : undefined),
     },
     {
       key: 'fodmap',
@@ -771,7 +788,7 @@ function fodmapCaptionText(fm: { lowFodmap?: boolean | null; ratios?: Record<str
 }
 
 /** Whether a nutrition block carries any of the scored figures. Gates the detail-page
- *  rail, whose lg grid shows all seven slots (an absent one as an "—" ring). */
+ *  rail, whose lg grid shows all eight slots (an absent one as an "—" ring). */
 export function hasAnyScore(nutrition: NutritionLike): boolean {
   return !!(
     nutrition?.glycemic ||
@@ -779,6 +796,7 @@ export function hasAnyScore(nutrition: NutritionLike): boolean {
     nutrition?.inflammation ||
     nutrition?.balance ||
     nutrition?.processing ||
+    nutrition?.dietaryAge ||
     nutrition?.fodmap
   );
 }

@@ -250,7 +250,8 @@ describe('buildDraft → markdown', () => {
     expect(draft.nutrition?.nutriScore?.grade).toMatch(/^[A-E]$/);
     expect(typeof draft.nutrition?.nutriScore?.points).toBe('number');
     expect(draft.nutrition?.inflammation?.band).toContain('anti'); // fibre-rich lentils + spinach
-    expect(draft.nutrition?.inflammation?.method).toBe('fii v9');
+    expect(draft.nutrition?.inflammation?.method).toBe('fii v10');
+    expect(Object.keys(draft.nutrition?.inflammation ?? {})).not.toContain('ageAdjustment');
     expect(draft.nutrition?.dataSources).toContain('Nutri-Score 2023');
 
     // The score block round-trips into the serialized markdown.

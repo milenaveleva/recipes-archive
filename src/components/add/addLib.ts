@@ -913,8 +913,16 @@ export function buildDraft(
                 ...(scores.inflammation.aromaticAdjustment != null
                   ? { aromaticAdjustment: scores.inflammation.aromaticAdjustment }
                   : {}),
-                ...(scores.inflammation.ageAdjustment != null ? { ageAdjustment: scores.inflammation.ageAdjustment } : {}),
-                ...(scores.inflammation.upfAdjustment != null ? { upfAdjustment: scores.inflammation.upfAdjustment } : {}),
+              }
+            : undefined,
+          // Same key order as the rescorer's serializer (scripts/rescore-recipes.mjs).
+          dietaryAge: scores.dietaryAge
+            ? {
+                rating: scores.dietaryAge.rating,
+                band: scores.dietaryAge.band,
+                cmlPer100kcal: scores.dietaryAge.cmlPer100kcal,
+                coverage: scores.dietaryAge.coverage,
+                method: scores.dietaryAge.method,
               }
             : undefined,
           // Same key order as the rescorer's serializer (scripts/rescore-recipes.mjs).

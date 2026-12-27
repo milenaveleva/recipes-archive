@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Recompute the FULL precomputed nutrition block (perServing macros + all seven scores)
+ * Recompute the FULL precomputed nutrition block (perServing macros + all eight scores)
  * of every recipe from its stored ingredients and the bundled food data, using the
  * REAL compute engine (src/core, compiled to CommonJS on demand) via the shared
  * assembly in src/core/recipeScore.ts. The site is fully prerendered, so recipe scores
@@ -124,8 +124,14 @@ function serializeNutrition(macro, scores, computedAt, sources, storedFodmap = n
     kv(4, 'band', scores.inflammation.band);
     kv(4, 'method', FII_VERSION);
     if (scores.inflammation.aromaticAdjustment != null) kv(4, 'aromaticAdjustment', scores.inflammation.aromaticAdjustment);
-    if (scores.inflammation.ageAdjustment != null) kv(4, 'ageAdjustment', scores.inflammation.ageAdjustment);
-    if (scores.inflammation.upfAdjustment != null) kv(4, 'upfAdjustment', scores.inflammation.upfAdjustment);
+  }
+  if (scores.dietaryAge) {
+    L.push('  dietaryAge:');
+    kv(4, 'rating', scores.dietaryAge.rating);
+    kv(4, 'band', scores.dietaryAge.band);
+    kv(4, 'cmlPer100kcal', scores.dietaryAge.cmlPer100kcal);
+    kv(4, 'coverage', scores.dietaryAge.coverage);
+    kv(4, 'method', JSON.stringify(scores.dietaryAge.method));
   }
   if (scores.balance) {
     L.push('  balance:');

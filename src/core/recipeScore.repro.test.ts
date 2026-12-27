@@ -101,8 +101,15 @@ describe('recipe nutrition blocks reproduce from the engine', () => {
         expect(scores.inflammation?.score).toBe(stored.inflammation.score);
         expect(scores.inflammation?.band).toBe(stored.inflammation.band);
         expect(scores.inflammation?.aromaticAdjustment, 'inflammation.aromaticAdjustment').toBe(stored.inflammation.aromaticAdjustment);
-        expect(scores.inflammation?.ageAdjustment, 'inflammation.ageAdjustment').toBe(stored.inflammation.ageAdjustment);
-        expect(scores.inflammation?.upfAdjustment, 'inflammation.upfAdjustment').toBe(stored.inflammation.upfAdjustment);
+      }
+      // dietary AGEs: present exactly when a line has a measured CML, and reproduced field for field
+      expect(!!stored.dietaryAge, 'dietaryAge present').toBe(!!scores.dietaryAge);
+      if (stored.dietaryAge) {
+        expect(scores.dietaryAge?.rating, 'dietaryAge.rating').toBe(stored.dietaryAge.rating);
+        expect(scores.dietaryAge?.band, 'dietaryAge.band').toBe(stored.dietaryAge.band);
+        expect(scores.dietaryAge?.cmlPer100kcal, 'dietaryAge.cmlPer100kcal').toBe(stored.dietaryAge.cmlPer100kcal);
+        expect(scores.dietaryAge?.coverage, 'dietaryAge.coverage').toBe(stored.dietaryAge.coverage);
+        expect(scores.dietaryAge?.method, 'dietaryAge.method').toBe(stored.dietaryAge.method);
       }
       // balance (NRF9.3)
       if (stored.balance) {

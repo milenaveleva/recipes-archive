@@ -31,6 +31,7 @@ const DIAL_NAME: Record<DialKey, string> = {
   balance: 'nutrient balance',
   inflam: 'inflammation',
   processing: 'processing',
+  age: 'AGE',
   fodmap: 'FODMAP',
 };
 

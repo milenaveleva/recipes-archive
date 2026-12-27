@@ -1,5 +1,5 @@
 /**
- * The recipe page's scores, as two islands on one store: `part="dials"` is the row of seven
+ * The recipe page's scores, as two islands on one store: `part="dials"` is the row of eight
  * equal dials under the photo, and `part="facts"` the
  * per-serving nutrition panel. Server-rendered from the stored nutrition block; once the reader
  * switches an ingredient off (IngredientPanel), both show the live block from the shared store.
@@ -16,8 +16,8 @@ interface Props {
   part: 'dials' | 'facts';
 }
 
-// Dial order on the page: blood sugar, nutrition quality, inflammation & processing, digestion.
-const ORDER: ScoreDialData['key'][] = ['gi', 'gl', 'nutri', 'balance', 'inflam', 'processing', 'fodmap'];
+// Dial order on the page: blood sugar, nutrition quality, inflammation, processing & AGEs, digestion.
+const ORDER: ScoreDialData['key'][] = ['gi', 'gl', 'nutri', 'balance', 'inflam', 'processing', 'age', 'fodmap'];
 
 export default function LiveScores({ nutrition, part }: Props) {
   const s = useLab();
@@ -26,11 +26,11 @@ export default function LiveScores({ nutrition, part }: Props) {
 
   if (part === 'facts') return <NutritionFacts nutrition={live ?? nutrition} />;
 
-  // One row of seven equal dials, evenly spaced.
+  // One row of eight equal dials, evenly spaced.
   const ordered = ORDER.flatMap((k) => dials.filter((d) => d.key === k));
   const last = ordered.length - 1;
   return (
-    <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-7">
+    <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-8">
       {ordered.map((d, i) => (
         <ScoreDial key={d.key} dial={d} caption={false} align={i === 0 ? 'left' : i === last ? 'right' : 'center'} />
       ))}

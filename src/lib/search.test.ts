@@ -18,6 +18,7 @@ function doc(slug: string, over: Partial<SearchDoc> = {}): SearchDoc {
     nutriGrade: null,
     inflammationBand: null,
     balanceBand: null,
+    ageBand: null,
     ...over,
   };
 }

@@ -82,10 +82,14 @@ export interface DraftNutrition {
     method?: string;
     /** Aromatic adjustment included in `score` (aromatics.ts); absent when none applies. */
     aromaticAdjustment?: number;
-    /** Dietary-AGE penalty included in `score` (fii.ts ageAdjustment); absent when none applies. */
-    ageAdjustment?: number;
-    /** Ultra-processing penalty included in `score` (fii.ts upfAdjustment); absent when none applies. */
-    upfAdjustment?: number;
+  };
+  /** Dietary AGEs (ageDial.ts): 1–10 rating, band, CML per 100 kcal, measured energy share. */
+  dietaryAge?: {
+    rating: number;
+    band: 'low' | 'moderate' | 'high';
+    cmlPer100kcal: number;
+    coverage: number;
+    method?: string;
   };
   balance?: {
     score: number;

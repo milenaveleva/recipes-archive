@@ -2,10 +2,9 @@
  * Recipe inflammatory-potential estimate: the score of the dish's pooled, cooked composition
  * (fii.ts scoreComposition — every ingredient's nutrients summed and read per 100 kcal, the
  * way the energy-adjusted DII scores a whole diet), plus the aromatic term (aromatics.ts) for
- * the spices whose bioactives no composition column carries, plus two capped penalties for the
- * dish's dietary advanced glycation end-products and its ultra-processed energy share (fii.ts
- * ageAdjustment, upfAdjustment), all on the same weighted-sum scale and outside the parameter
- * table, so none of them changes another term's push.
+ * the spices whose bioactives no composition column carries. Dietary advanced glycation
+ * end-products are shown on their own dial (ageDial.ts) and ultra-processing on the processing
+ * dial (processing.ts); neither enters this score.
  *
  * The five bands are fixed edges on the score axis (fii-parameters.json `bands`), symmetric
  * about its zero point: protective nutrients at the average diet's density (Shivappa 2014
@@ -17,7 +16,7 @@
  * not a prediction of anyone's CRP.
  */
 import { round, clamp } from './num';
-import { scoreComposition, bundledReference, ageAdjustment, upfAdjustment, PARAMS, type FiiItem, type FiiReference, type FiiParameters, type ParamContribution } from './fii';
+import { scoreComposition, bundledReference, PARAMS, type FiiItem, type FiiReference, type FiiParameters, type ParamContribution } from './fii';
 
 /** The five band edges on the score axis (fii-parameters.json `bands`). */
 export interface InflammationBandEdges {
@@ -43,25 +42,14 @@ export interface Inflammation {
   band: InflammationBand;
   /** The aromatic adjustment already included in `score` (score units, < 0); absent when 0. */
   aromaticAdjustment?: number;
-  /** The dietary-AGE penalty already included in `score` (score units, > 0); absent when 0. */
-  ageAdjustment?: number;
-  /** The ultra-processing penalty already included in `score` (score units, > 0); absent when 0. */
-  upfAdjustment?: number;
 }
 
 /** A dish score with the per-parameter breakdown behind it, for explanation and diagnostics. */
 export interface InflammationDetail extends Inflammation {
   contributions: ParamContribution[];
-  /** The composition score before the aromatic term and the penalties (fii.ts scoreComposition). */
+  /** The composition score before the aromatic term (fii.ts scoreComposition). */
   composition: number;
   coverage: number;
-  /** Share of the dish's energy whose food and cooking state have a measured CML (0 when none). */
-  ageCoverage: number;
-}
-
-/** What the dish's processing contributes to the estimate: its NOVA 4 energy share (processing.ts). */
-export interface InflammationContext {
-  ultraProcessedPct?: number | null;
 }
 
 /**
@@ -77,8 +65,7 @@ export function inflammationBandOf(score: number): InflammationBand {
 
 /**
  * The dish's inflammatory-potential estimate from its cooked ingredients plus the recipe's
- * aromatic adjustment (aromatics.ts, ≤ 0) and the dietary-AGE and ultra-processing penalties
- * (≥ 0), with the per-parameter breakdown; null when no ingredient can be scored. `ref` and
+ * aromatic adjustment (aromatics.ts, ≤ 0), with the per-parameter breakdown; null when no ingredient can be scored. `ref` and
  * `params` default to the shipped ones (the sensitivity script passes alternatives).
  */
 export function computeInflammationDetail(
@@ -86,37 +73,27 @@ export function computeInflammationDetail(
   aromaticAdjustment = 0,
   ref: FiiReference = bundledReference(),
   params: FiiParameters = PARAMS,
-  context: InflammationContext = {},
 ): InflammationDetail | null {
   const s = scoreComposition(items, ref, params);
   if (!s) return null;
   const adj = Number.isFinite(aromaticAdjustment) && aromaticAdjustment < 0 ? aromaticAdjustment : 0;
-  const age = ageAdjustment(items, params);
-  const upf = upfAdjustment(context.ultraProcessedPct, params);
-  const ageDelta = age?.delta ?? 0;
-  const upfDelta = upf?.delta ?? 0;
-  const score = clamp(round(s.composition + adj + ageDelta + upfDelta, 1), -2, 2) || 0;
+  const score = clamp(round(s.composition + adj, 1), -2, 2) || 0;
   const result: InflammationDetail = {
     score,
     band: inflammationBandOf(score),
     contributions: s.contributions,
     composition: s.composition,
     coverage: s.coverage,
-    ageCoverage: age?.coverage ?? 0,
   };
   if (adj < 0) result.aromaticAdjustment = adj;
-  if (ageDelta > 0) result.ageAdjustment = ageDelta;
-  if (upfDelta > 0) result.upfAdjustment = upfDelta;
   return result;
 }
 
-/** The stored inflammation block for a dish (score, band, the adjustments that apply), or null. */
-export function computeInflammation(items: FiiItem[], aromaticAdjustment = 0, context: InflammationContext = {}): Inflammation | null {
-  const d = computeInflammationDetail(items, aromaticAdjustment, undefined, undefined, context);
+/** The stored inflammation block for a dish (score, band, the aromatic adjustment when it applies), or null. */
+export function computeInflammation(items: FiiItem[], aromaticAdjustment = 0): Inflammation | null {
+  const d = computeInflammationDetail(items, aromaticAdjustment);
   if (!d) return null;
   const result: Inflammation = { score: d.score, band: d.band };
   if (d.aromaticAdjustment != null) result.aromaticAdjustment = d.aromaticAdjustment;
-  if (d.ageAdjustment != null) result.ageAdjustment = d.ageAdjustment;
-  if (d.upfAdjustment != null) result.upfAdjustment = d.upfAdjustment;
   return result;
 }

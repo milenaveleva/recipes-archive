@@ -23,7 +23,7 @@ import type { ScoreResult } from '../core/score';
 import type { MacroComputation } from '../core/nutrition';
 import { processingLevel, type IngredientAmountSource } from './recipe';
 
-export const DIAL_KEYS = ['gi', 'gl', 'nutri', 'balance', 'inflam', 'processing', 'fodmap'] as const;
+export const DIAL_KEYS = ['gi', 'gl', 'nutri', 'balance', 'inflam', 'processing', 'age', 'fodmap'] as const;
 export type DialKey = (typeof DIAL_KEYS)[number];
 
 /** Short dial names for the per-ingredient chips. */
@@ -34,6 +34,7 @@ export const DIAL_SHORT: Record<DialKey, string> = {
   balance: 'Balance',
   inflam: 'Inflam',
   processing: 'Proc',
+  age: 'AGE',
   fodmap: 'FODMAP',
 };
 
@@ -63,7 +64,7 @@ export function scaleAmount<T extends IngredientAmountSource>(ing: T, factor: nu
 /**
  * Each dial as a continuous value that rises as the dial worsens, read from a score result:
  * the unrounded GI and GL, the Nutri-Score points, the negated NRF9.3, the inflammation score,
- * the processing dial position and the FODMAP load. Null when the dish has no such score.
+ * the processing dial position, the CML per 100 kcal and the FODMAP load. Null when the dish has no such score.
  * The attribution reads these rather than the whole-number dials, so a small ingredient's
  * share is not lost to rounding; percentages make the differing units irrelevant.
  *
@@ -82,16 +83,17 @@ export function dialMetrics(scores: ScoreResult, { shown = false }: { shown?: bo
     balance: scores.balance ? -scores.balance.nrf : null,
     inflam: scores.inflammation?.score ?? null,
     processing: p ? processingLevel(p.minimallyProcessedPct, p.ultraProcessedPct, p.band) : null,
+    age: scores.dietaryAge?.cmlPer100kcal ?? null,
     fodmap: scores.fodmap?.load ?? null,
   };
 }
 
-/** The empty dish's value per dial: nothing eaten carries no glycaemic, FODMAP, Nutri-Score or
- *  inflammation load, no nutrient density and nothing processed. */
-const BASELINE: Record<DialKey, number> = { gi: 0, gl: 0, nutri: 0, balance: 0, inflam: 0, processing: 1, fodmap: 0 };
+/** The empty dish's value per dial: nothing eaten carries no glycaemic, FODMAP, Nutri-Score,
+ *  inflammation or AGE load, no nutrient density and nothing processed. */
+const BASELINE: Record<DialKey, number> = { gi: 0, gl: 0, nutri: 0, balance: 0, inflam: 0, processing: 1, age: 0, fodmap: 0 };
 
 /** Below this much total rise a dial has nothing worth apportioning, so it shows no shares. */
-const MIN_RISE: Record<DialKey, number> = { gi: 1, gl: 0.5, nutri: 0.5, balance: 1, inflam: 0.05, processing: 0.1, fodmap: 0.05 };
+const MIN_RISE: Record<DialKey, number> = { gi: 1, gl: 0.5, nutri: 0.5, balance: 1, inflam: 0.05, processing: 0.1, age: 0.01, fodmap: 0.05 };
 
 const vectorOf = (scores: ScoreResult): number[] => {
   const m = dialMetrics(scores);
@@ -143,6 +145,7 @@ export function liveNutrition({ macro, scores }: LabResult) {
     glycemic: scores.glycemic,
     nutriScore: scores.nutriScore,
     inflammation: scores.inflammation,
+    dietaryAge: scores.dietaryAge,
     balance: scores.balance,
     micronutrients: scores.micronutrients,
     processing: scores.processing,

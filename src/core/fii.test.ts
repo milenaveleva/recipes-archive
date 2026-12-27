@@ -10,9 +10,6 @@ import {
   PARAMS,
   MIN_KCAL_PER_100G,
   totalWeight,
-  ageAdjustment,
-  ageAnchors,
-  upfAdjustment,
   type FiiItem,
 } from './fii';
 import { computeInflammationDetail } from './inflammation';
@@ -362,93 +359,27 @@ describe('zero point', () => {
   });
 });
 
-describe('dietary-AGE and ultra-processing penalties (outside the parameter table)', () => {
-  const W = totalWeight();
-  const age = PARAMS.adjustments.dietaryAge;
-  const upf = PARAMS.adjustments.ultraProcessing;
-  /** A 100 g food of `kcal` kcal/100 g carrying `cml` mg CML per 100 g (undefined = not measured). */
-  const food = (kcal: number, cml?: number, grams = 100): FiiItem => ({
-    grams,
-    nutrients: { energyKcal: kcal, fat_g: kcal / 9, satFat_g: kcal / 90, ...(cml === undefined ? {} : { cml_mg: cml }) },
+describe('no dietary-AGE or ultra-processing term (AGEs have their own dial)', () => {
+  const food = (cml?: number): FiiItem => ({
+    grams: 100,
+    nutrients: { energyKcal: 200, fat_g: 20, satFat_g: 2, fiber_g: 3, ...(cml === undefined ? {} : { cml_mg: cml }) },
   });
 
-  it('anchors on the Linkens 2022 arms: 2.63 mg/day at 2,004 kcal and 7.02 mg/day at 2,138 kcal', () => {
-    const { center, unit } = ageAnchors();
-    expect(center).toBeCloseTo((2.63 * 100) / 2004, 10);
-    expect(center).toBeCloseTo(0.131, 3);
-    expect(unit).toBeCloseTo((7.02 * 100) / 2138 - (2.63 * 100) / 2004, 10);
-    expect(unit).toBeCloseTo(0.197, 3);
-  });
-
-  it('leaves the table’s total weight to the table: the penalties are not parameters', () => {
-    expect(W).toBe(PARAMS.parameters.reduce((s, p) => s + p.weight, 0));
-    expect(W).toBe(6);
+  it('keeps no penalty outside the parameter table, and no AGE or processing parameter in it', () => {
+    expect(Object.keys(PARAMS)).not.toContain('adjustments');
     expect(PARAMS.parameters.map((p) => p.key)).not.toContain('dietaryAge');
-    expect(PARAMS.parameters.map((p) => p.key)).not.toContain('ultraProcessing');
+    expect(PARAMS.parameters.flatMap((p) => Object.keys(p.fields))).not.toContain('cml_mg');
+    expect(totalWeight()).toBe(PARAMS.parameters.reduce((s, p) => s + p.weight, 0));
   });
 
-  it('is zero at and below the low-AGE arm, and null when no ingredient reports CML', () => {
-    const { center } = ageAnchors();
-    expect(ageAdjustment([food(100, 0)])!.delta).toBe(0);
-    expect(ageAdjustment([food(100, center)])!.delta).toBe(0);
-    expect(ageAdjustment([food(100, center * 0.5)])!.z).toBe(0);
-    expect(ageAdjustment([food(100)])).toBeNull();
+  it('scores a dish alike whatever CML its cooking adds', () => {
+    const none = computeInflammationDetail([food()])!;
+    const high = computeInflammationDetail([food(50)])!;
+    expect(high.score).toBe(none.score);
+    expect(high.composition).toBe(none.composition);
+    expect(Object.keys(high)).not.toContain('ageAdjustment');
+    expect(Object.keys(high)).not.toContain('upfAdjustment');
   });
-
-  it('grows with the CML density above the anchor and stops at its cap (largest effect ≈ 0.21)', () => {
-    const { center, unit } = ageAnchors();
-    const one = ageAdjustment([food(100, center + unit)])!;
-    expect(one.z).toBeCloseTo(1, 10);
-    expect(one.delta).toBeCloseTo(age.weight / (W * PARAMS.rawScale), 3);
-    const capped = ageAdjustment([food(100, center + 10 * unit)])!;
-    expect(capped.z).toBe(age.cap);
-    expect(capped.delta).toBeCloseTo((age.weight * age.cap) / (W * PARAMS.rawScale), 3);
-    expect(capped.delta).toBeGreaterThan(0.2);
-    expect(capped.delta).toBeLessThan(0.22);
-  });
-
-  it('weights the penalty by the energy share of the ingredients that report CML (unknown, not zero)', () => {
-    const { center, unit } = ageAnchors();
-    const hi = center + unit; // z = 1 over the reporting ingredient
-    const alone = ageAdjustment([food(100, hi)])!;
-    const withUnknown = ageAdjustment([food(100, hi), food(100)])!;
-    const withZero = ageAdjustment([food(100, hi), food(100, 0)])!;
-    expect(withUnknown.coverage).toBeCloseTo(0.5, 10);
-    expect(withUnknown.z).toBeCloseTo(alone.z, 10);
-    expect(withUnknown.delta).toBeCloseTo(alone.delta / 2, 2);
-    // A measured zero dilutes the density instead: the reporting pool now holds twice the energy.
-    expect(withZero.coverage).toBe(1);
-    expect(withZero.z).toBeCloseTo((hi / 2 - center) / unit, 10);
-  });
-
-  it('reads the ultra-processed energy share linearly from 25 % to 55 %, zero below and capped above', () => {
-    const at = (pct: number) => upfAdjustment(pct)!;
-    expect(upf.lowPct).toBe(25);
-    expect(upf.highPct).toBe(55);
-    expect(at(0).delta).toBe(0);
-    expect(at(25).delta).toBe(0);
-    expect(at(40).z).toBeCloseTo(upf.cap / 2, 10);
-    expect(at(55).z).toBe(upf.cap);
-    expect(at(100).z).toBe(upf.cap);
-    expect(at(40).delta).toBeCloseTo((upf.weight * upf.cap) / 2 / (W * PARAMS.rawScale), 3);
-    expect(at(100).delta).toBeCloseTo((upf.weight * upf.cap) / (W * PARAMS.rawScale), 3);
-    expect(at(100).delta).toBeLessThan(0.22);
-    expect(upfAdjustment(null)).toBeNull();
-  });
-
-  it('adds both penalties to the dish score and leaves the composition score alone', () => {
-    const { center, unit } = ageAnchors();
-    const items = [food(200, center + 10 * unit)];
-    const plain = computeInflammationDetail(items.map((i) => ({ ...i, nutrients: { ...i.nutrients, cml_mg: undefined } })))!;
-    const both = computeInflammationDetail(items, 0, undefined, undefined, { ultraProcessedPct: 100 })!;
-    expect(both.composition).toBeCloseTo(plain.composition, 10);
-    expect(both.ageAdjustment).toBeGreaterThan(0);
-    expect(both.upfAdjustment).toBeGreaterThan(0);
-    expect(both.score).toBeCloseTo(Math.round((plain.composition + both.ageAdjustment! + both.upfAdjustment!) * 10) / 10, 10);
-    expect(plain.ageAdjustment).toBeUndefined();
-    expect(plain.upfAdjustment).toBeUndefined();
-  });
-
   it('reaches the engine through the cooked nutrient vector: measured pairs only, unknown otherwise', () => {
     const foods = (ageData as unknown as { foods: Record<string, Record<string, number>> }).foods;
     const egg = byDesc('Egg, whole, raw, fresh').fdcId!;

@@ -516,3 +516,36 @@ describe('fodmapCaption', () => {
     expect(fodmapCaption({ lowFodmap: true, ratios: { oligos: 0.5 }, estimatedShare: 0.49 })).toBe('Low FODMAP');
   });
 });
+
+describe('dietary-AGE dial', () => {
+  const ageDial = (dietaryAge: Record<string, unknown> | undefined) => buildScoreDials({ dietaryAge } as never).find((d) => d.key === 'age')!;
+
+  it('shows the stored 1–10 rating, its band caption and the shared tone', () => {
+    const d = ageDial({ rating: 5, band: 'moderate', cmlPer100kcal: 0.214, coverage: 0.8 });
+    expect(d.value).toBe('5');
+    expect(d.present).toBe(true);
+    expect(d.tone).toBe('mid');
+    expect(d.caption).toBe('Moderate AGEs');
+    expect(d.blurb).toContain('0.214 mg CML per 100 kcal');
+    expect(d.blurb).toContain('no effect of dietary AGEs on inflammation markers');
+    expect(d.blurb).toContain('not a clinical measure');
+  });
+
+  it('carries a low-data note when under half the energy was measured', () => {
+    const d = ageDial({ rating: 1, band: 'low', cmlPer100kcal: 0, coverage: 0.2 });
+    expect(d.caption).toBe('Low AGEs · low data');
+    expect(d.blurb).toContain('Low data');
+    expect(ageDial({ rating: 1, band: 'low', cmlPer100kcal: 0, coverage: 0.5 }).caption).toBe('Low AGEs');
+  });
+
+  it('shows no value when no ingredient was measured', () => {
+    const d = ageDial(undefined);
+    expect(d.present).toBe(false);
+    expect(d.value).toBe('—');
+    expect(d.caption).toBeUndefined();
+  });
+
+  it('counts as a score for the rail', () => {
+    expect(hasAnyScore({ dietaryAge: { rating: 3, band: 'low', cmlPer100kcal: 0.1, coverage: 1 } })).toBe(true);
+  });
+});

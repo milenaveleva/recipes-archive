@@ -7,8 +7,8 @@
  * (gi.ts); Nutri-Score is the 2023 algorithm in its general, beverage or fats/oils/nuts/seeds
  * variant, on the dish's per-100 g composition as eaten (nutriscoreDish.ts, nutriscore.ts);
  * inflammation scores the dish's pooled cooked composition per 100 kcal (fii.ts +
- * inflammation.ts) plus a bounded aromatic adjustment (aromatics.ts) and the capped dietary-AGE and
- * ultra-processing penalties (fii.ts). All figures are estimates.
+ * inflammation.ts) plus a bounded aromatic adjustment (aromatics.ts); the dietary-AGE dial reads the
+ * same pooled cooked composition's CML per 100 kcal (ageDial.ts). All figures are estimates.
  *
  * Nutri-Score's basis is the whole dish as eaten, retained water included (nutriscoreDish.ts).
  * NRF9.3 reads ratios per 100 kcal over the nutrition-contributing mass (`basisGrams`, the
@@ -25,6 +25,7 @@ import { dishNutriScore, MIN_COVERAGE, negligibleZero, type NutriDishResult, typ
 import { computeInflammation, type Inflammation } from './inflammation';
 import { freeSugarFraction, type FiiItem, type Prep } from './fii';
 import { aromaticAdjustment } from './aromatics';
+import { computeDietaryAge, type DietaryAgeResult } from './ageDial';
 import { computeBalance, type BalanceResult } from './balance';
 import { computeProcessing, promoteNova, type ProcessingItem, type ProcessingResult, type NovaGroup } from './processing';
 import type { NutrientVector } from './types';
@@ -106,6 +107,8 @@ export interface ScoreResult {
   /** Nutri-Score plus `coverage`; no grade (`withheld`) when coverage is under MIN_COVERAGE. */
   nutriScore?: NutriScoreBlock;
   inflammation?: Inflammation;
+  /** Dietary AGEs: CML per 100 kcal over the measured ingredients, rated 1–10 (ageDial.ts). */
+  dietaryAge?: DietaryAgeResult;
   balance?: BalanceDetail;
   processing?: ProcessingResult;
   /** Per-serving %DV of each vitamin and mineral at or above the good-source threshold (micronutrients.ts). */
@@ -323,12 +326,12 @@ export function computeScores(
       .map((ing) => ({ fdcId: ing.fdcId, grams: ing.rawGrams ?? ing.grams })),
     servings,
   );
-  // The processing dial's NOVA 4 energy share also drives the inflammation estimate's
-  // ultra-processing penalty (fii.ts upfAdjustment).
+  const inflammation = computeInflammation(inflammationItems, aromatic);
+  if (inflammation) result.inflammation = inflammation;
+  const dietaryAge = computeDietaryAge(inflammationItems);
+  if (dietaryAge) result.dietaryAge = dietaryAge;
   const processing = computeProcessing(processingItems);
   if (processing) result.processing = processing;
-  const inflammation = computeInflammation(inflammationItems, aromatic, { ultraProcessedPct: processing?.ultraProcessedPct ?? null });
-  if (inflammation) result.inflammation = inflammation;
 
   const micronutrients = micronutrientHighlights(micros, servings);
   if (Object.keys(micronutrients).length) result.micronutrients = micronutrients;

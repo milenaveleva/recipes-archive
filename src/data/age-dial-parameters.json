@@ -1,0 +1,16 @@
+{
+  "_doc": "Parameters of the dietary-AGE dial (src/core/ageDial.ts): the dish's protein-bound Nε-(carboxymethyl)lysine (CML) per 100 kcal, pooled over the ingredients whose food and cooking state Zhang 2024 measured by isotope-dilution UHPLC-MS/MS (src/data/dietary-age.json, merged into the cooked nutrient vector as `field` by src/core/dietaryAge.ts; a food or cooking state with no defensible row is unknown, never zero). The 1–10 bands come from the two diet arms of the Linkens 2022 double-blind trial alone, never from the archive's recipes or foods: the low-AGE arm's CML density (2.63 mg/day at 2,004 kcal = 0.131 mg/100 kcal) is the green/amber edge (a dish at or above it reads 4) and the high-AGE arm's (7.02 mg/day at 2,138 kcal = 0.328 mg/100 kcal) the amber/red edge (a dish at or above it reads 7). The nine breakpoints are geometric: the ratio between the arms (2.50×) is split into equal steps, one per rating from `lowArmRating` to `highArmRating` (three steps of 1.358×, the amber ratings 4, 5 and 6), and the same step continues two below the low arm (ratings 1–3) and three above the high arm (ratings 7–10, the top breakpoint at 6.26× the low arm). Geometric because CML densities spread over orders of magnitude (plain vegetables near 0, browned meat and baked goods far above the high arm), the way the nutrient-density ladder steps in half octaves. That trial's 4-week contrast changed no inflammation marker (inflammation z-score +0.18 SD, −0.08 to 0.44), the CRP pool of low-AGE-diet RCTs is null (4 of 17 trials; Baye 2017) and a cooking-method-only crossover changed no CRP or Olink inflammation protein (Wellens 2025), and a review found no convincing causal evidence for dietary glycation compounds (Hellwig 2024), so the dial shows how much of these browning by-products a dish carries, not a health effect. The anchors come from the Maastricht UPLC-MS/MS database (Scheijen 2016) behind Linkens' intakes, the food values from Zhang's laboratory; both hydrolyse the protein fraction, but on the overlapping foods Scheijen reports, Zhang reads higher (peanut butter 22.5 vs 14.8 mg/kg, cornflakes 11.4 vs 7.2 mg/kg), so a dish may read high. AGE values ELISA databases report (Uribarri 2010) are not used: they rank butter and oils above grilled meat, which mass spectrometry contradicts. `lowDataCoverage`: below this share of the dish's energy carrying a measured CML the dial carries a low-data note, because the reading rests on fewer than half of the dish's calories; with no measured ingredient at all the dial has no value.",
+  "field": "cml_mg",
+  "lowArm": {
+    "cmlMgPerDay": 2.63,
+    "kcalPerDay": 2004
+  },
+  "highArm": {
+    "cmlMgPerDay": 7.02,
+    "kcalPerDay": 2138
+  },
+  "lowArmRating": 4,
+  "highArmRating": 7,
+  "lowDataCoverage": 0.5,
+  "cite": "Linkens 2022 Table 2: CML intake 2.63 ± 0.68 vs 7.02 ± 1.60 mg/day and energy 2,004 ± 478 vs 2,138 ± 600 kcal/day on the low- vs high-AGE diet (two 5-day food records each, Maastricht UPLC-MS/MS AGE database); inflammation z-score null. Food values: Zhang 2024 Supplementary Table 1 (protein-bound CML, mg/kg as eaten)."
+}

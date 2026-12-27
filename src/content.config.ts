@@ -195,13 +195,22 @@ const nutrition = z.object({
     .object({
       score: z.number(),
       band: inflammationBand,
-      method: z.string().default('fii v9'),
+      method: z.string().default('fii v10'),
       /** The aromatic adjustment included in `score` (src/core/aromatics.ts); absent when none applies. */
       aromaticAdjustment: z.number().optional(),
-      /** The dietary-AGE penalty included in `score` (src/core/fii.ts ageAdjustment); absent when none applies. */
-      ageAdjustment: z.number().optional(),
-      /** The ultra-processing penalty included in `score` (src/core/fii.ts upfAdjustment); absent when none applies. */
-      upfAdjustment: z.number().optional(),
+    })
+    .optional(),
+  /** Dietary AGEs (src/core/ageDial.ts): protein-bound CML per 100 kcal over the ingredients whose
+   *  food and cooking state were measured, its 1–10 rating (1 = fewest) and band from the Linkens
+   *  2022 diet arms, and the share of the dish's energy carrying a measured value. Absent when no
+   *  ingredient was measured. */
+  dietaryAge: z
+    .object({
+      rating: z.number().int().min(1).max(10),
+      band: z.enum(['low', 'moderate', 'high']),
+      cmlPer100kcal: z.number().min(0),
+      coverage: z.number().min(0).max(1),
+      method: z.string().optional(),
     })
     .optional(),
   /** Nutrient-balance score (NRF9.3 nutrient density, 1–10, higher = healthier; src/core/balance.ts). */

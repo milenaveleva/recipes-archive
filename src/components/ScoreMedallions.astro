@@ -18,6 +18,8 @@ const abbrev = (d: (typeof dials)[number]) =>
       ? 'Proc'
       : d.key === 'fodmap'
         ? 'FODMAP'
+      : d.key === 'age'
+        ? 'AGE'
       : d.label
           .split(' ')
           .map((w) => w[0])
