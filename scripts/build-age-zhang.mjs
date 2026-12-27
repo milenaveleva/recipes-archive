@@ -1,11 +1,12 @@
 #!/usr/bin/env node
 /**
  * Transcribe Supplementary Table 1 of Zhang 2024 (Food Science and Human Wellness 13(4):1917,
- * doi 10.26599/FSHW.2022.9250159, CC BY-NC-ND 4.0) into scripts/lib/fii/age-zhang-2024.json:
+ * doi 10.26599/FSHW.2022.9250159, CC BY-NC-ND 4.0) into scripts/data-raw/age-zhang/age-zhang-2024.json:
  * the ten protein-bound advanced glycation end-products of 334 foods, in mg per kg of the food
  * as eaten (fresh weight; prepared by the label instructions or bought cooked from a
  * restaurant, inedible parts removed), by isotope-dilution UHPLC-QqQ-MS/MS after acid
- * hydrolysis of the protein fraction.
+ * hydrolysis of the protein fraction. The output stays in the git-ignored folder (the licence allows no
+ * committed adapted copy); only the mapped per-food values of src/data/dietary-age.json are committed.
  *
  *   node scripts/build-age-zhang.mjs [--check]
  *
@@ -13,7 +14,7 @@
  * of the .docx itself (word/document.xml, read with `unzip -p`) and its plain-text export
  * (esm.txt: one cell per line, a blank line between foods, the category name on the line before
  * a category's first food). The first column of the table names the category only on the first
- * food of its block; every food carries it here. `--check` compares the committed file with a
+ * food of its block; every food carries it here. `--check` compares the written file with a
  * fresh transcription and writes nothing.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -23,7 +24,7 @@ import { dirname, join } from 'node:path';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const RAW = join(ROOT, 'scripts/data-raw/age-zhang');
-const OUT = join(ROOT, 'scripts/lib/fii/age-zhang-2024.json');
+const OUT = join(ROOT, 'scripts/data-raw/age-zhang/age-zhang-2024.json');
 const COLUMNS = ['CML', 'CEL', 'GOLD', 'G-H1', 'MOLD', 'MG-H2', 'MG-H1/3', 'Pentosidine', 'Argpyrimidine'];
 const log = (...a) => process.stderr.write(a.join(' ') + '\n');
 const NUM = /^\d+(\.\d+)?$/;
@@ -100,10 +101,10 @@ const compact = json.replace(/"values": \[\n\s+([\s\S]*?)\n\s+\]/g, (_, v) => `"
 if (process.argv.includes('--check')) {
   const current = readFileSync(OUT, 'utf8');
   if (current !== compact) {
-    log('✗ scripts/lib/fii/age-zhang-2024.json differs from a fresh transcription');
+    log('✗ scripts/data-raw/age-zhang/age-zhang-2024.json differs from a fresh transcription');
     process.exit(1);
   }
-  log('✓ scripts/lib/fii/age-zhang-2024.json matches the supplement');
+  log('✓ scripts/data-raw/age-zhang/age-zhang-2024.json matches the supplement');
 } else {
   writeFileSync(OUT, compact);
   log(`✓ wrote ${OUT.replace(ROOT + '/', '')}`);
