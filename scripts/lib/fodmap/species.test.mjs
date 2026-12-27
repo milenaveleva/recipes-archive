@@ -36,13 +36,13 @@ describe('FODMAP species resolution', () => {
     expect(id('Leek, bulb and leaves, raw')).toBe('leek');
   });
 
-  it('limits the ripe-banana rule to the raw, ripe fruit, in one species', () => {
+  it('limits the ripe-banana rule to the ripe fruit, raw or dried, in one species', () => {
     const prefer = (name) => speciesOf(name).prefer?.fructan_g ?? null;
-    for (const name of ['Bananas, raw', 'Bananas, ripe and slightly ripe, raw', 'Banana']) {
+    for (const name of ['Bananas, raw', 'Bananas, ripe and slightly ripe, raw', 'Banana', 'Banana, dried', 'Bananas, dehydrated, or banana powder', 'Banana, maçã (apple banana), raw']) {
       expect(id(name)).toBe('banana');
       expect(prefer(name), name).toEqual(['neyrinck-2020']);
     }
-    for (const name of ['Plantains, yellow, raw', 'Banana, dried', 'Banana chip', 'Bananas, dehydrated, or banana powder', 'Banana flour', 'Banana, common, firm', 'Green banana', 'Unripe bananas']) {
+    for (const name of ['Plantains, yellow, raw', 'Plantain dried', 'Banana chip', 'Banana flour', 'Banana, common, firm', 'Green banana', 'Unripe bananas']) {
       expect(id(name), name).toBe('banana');
       expect(prefer(name), name).toBeNull();
     }

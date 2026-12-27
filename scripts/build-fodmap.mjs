@@ -13,9 +13,10 @@
  *                  species (scripts/lib/fodmap/species.mjs): the table values of the merged foods
  *                  of that species and the literature values of scripts/lib/fodmap/sources/,
  *                  scaled to this food's dry matter, so dried, fresh and flour forms share one
- *                  measurement; a compilation has a vote only where none of the papers it draws
- *                  on has a value (scripts/lib/fodmap/pool.mjs). Literature values on cooked or canned food count only for
- *                  species with no uncooked value (cooking water leaches GOS and fructans).
+ *                  measurement; a compilation row that repeats a paper it draws on has no vote
+ *                  (scripts/lib/fodmap/pool.mjs). Literature values on cooked or canned food count
+ *                  only for species with no uncooked value above 0 (cooking water leaches GOS and
+ *                  fructans, and makes none).
  *   3. borrowed  — the same median over the species' botanical family (then the family's
  *                  fallback family), times the species' processing factor.
  *   4. estimated — none by nature: lactose outside dairy foods, and every plant-only component
@@ -52,7 +53,7 @@ import { fileURLToPath } from 'node:url';
 import { speciesOf, FAMILY_FALLBACK, SPECIES } from './lib/fodmap/species.mjs';
 import { compositeOf, INGREDIENTS } from './lib/fodmap/composites.mjs';
 import { freezeCategoryDefaults, categoryDefault, categoryKey, serializeCategoryDefaults } from './lib/fodmap/category.mjs';
-import { median, supersededBy, pooled, borrowQuality, floorHolds, hasDirect, FRACTION } from './lib/fodmap/pool.mjs';
+import { median, COOKED_STATES, supersededBy, pooled, borrowQuality, floorHolds, hasDirect, FRACTION } from './lib/fodmap/pool.mjs';
 import { SOURCES } from './lib/tables/contract.mjs';
 
 const HERE = fileURLToPath(new URL('.', import.meta.url));
@@ -144,9 +145,6 @@ log(`  ${lit.length} literature foods, ${lit.filter((l) => l.sp).length} resolve
 
 // --- water per species and state class, to put literature values on a dry-matter basis
 const DRY_STATES = new Set(['dried', 'flour', 'roasted']);
-// A food whose preparation the paper does not state counts, like a cooked one, only for a species
-// with no value known to be uncooked.
-const COOKED_STATES = new Set(['cooked', 'cooked-drained', 'canned', 'unknown']);
 // Drinks, oils, pastes and sauces made from a species are not the species itself: they take its
 // values but lend none, and their water says nothing about the plain food's.
 const DERIVED = /\b(drink|beverage|milk|juice|nectar|oil|butter|paste|sauce|spread|syrup|molasses|jam|marmalade|jelly|soup|broth|stock|dashi|tea|vinegar|wine|beer|liqueur|cider|tsukudani)\b/i;

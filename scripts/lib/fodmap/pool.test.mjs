@@ -17,14 +17,27 @@ describe('votes of a FODMAP pool', () => {
     expect(pooled(undefined)).toBeNull();
   });
 
-  it('gives a compilation a vote only where none of its papers has the species and field', () => {
+  it('takes the vote of a compilation row only when it repeats a row of its papers', () => {
     const sp = { id: 'x' }, other = { id: 'y' };
-    const rows = [{ ref: 'paper', sp, v: { fructan_g: 1 } }, { ref: 'comp', sp, v: { fructan_g: 1, gos_g: 2 } }, { ref: 'comp', sp: other, v: { fructan_g: 3 } }];
+    const row = (ref, state, v, of = sp) => ({ ref, sp: of, state, v });
+    const rows = [row('paper', 'raw', { fructan_g: 1.2, gos_g: 0 }), row('paper', 'cooked', { fructan_g: 0.73 }),
+      row('comp', 'raw', { fructan_g: 1.2, gos_g: 2 }), row('comp', 'as-sold', { fructan_g: 0.73 }), row('comp', 'raw', { fructan_g: 1.2 }, other),
+      row('comp', 'cooked-drained', { fructan_g: 0.73 }), row('third', 'raw', { fructan_g: 1.2 })];
     const superseded = supersededBy(rows, { comp: ['paper'] });
-    expect(superseded(rows[1], 'fructan_g')).toBe(true);
-    expect(superseded(rows[1], 'gos_g')).toBe(false);
-    expect(superseded(rows[2], 'fructan_g')).toBe(false);
+    expect(superseded(rows[2], 'fructan_g')).toBe(true);
+    expect(superseded(rows[2], 'gos_g')).toBe(false); // another value rests on another paper
+    expect(superseded(rows[3], 'fructan_g')).toBe(false); // a raw food is no copy of a cooked one
+    expect(superseded(rows[4], 'fructan_g')).toBe(false); // nor is another species
+    expect(superseded(rows[5], 'fructan_g')).toBe(true);
+    expect(superseded(rows[6], 'fructan_g')).toBe(false); // a paper the compilation does not draw on
     expect(superseded(rows[0], 'fructan_g')).toBe(false);
+  });
+
+  it('lets cooked values vote beside uncooked ones that are all 0', () => {
+    const zero = entry('raw-paper', 0), cooked = entry('cooked-paper', 0.6, { cooked: true });
+    expect(pooled([zero, cooked])).toMatchObject({ dm: 0.3, refs: ['cooked-paper', 'raw-paper'] });
+    expect(pooled([zero, entry('b', 0.2), cooked])).toMatchObject({ dm: 0.1, refs: ['b', 'raw-paper'] });
+    expect(pooled([zero, entry('c', 0, { cooked: true })])).toMatchObject({ dm: 0, refs: ['raw-paper'] });
   });
 
   it('counts independent sources only for the quality letter', () => {
@@ -84,13 +97,27 @@ describe('src/data/fodmap.json follows the vote rules', () => {
     expect(fructan(169738)).toBeGreaterThan(1.2);
     expect(fructan(172688)).toBeGreaterThan(fructan(87004066));
   });
-  it('gives chickpeas and lentils no inulin floor, and spring-onion greens the measured 0', () => {
-    for (const id of [173756, 84005178, 84005181, 170006]) expect(fructan(id), String(id)).toBe(0);
+  it('gives spring-onion greens the measured 0', () => {
+    expect(fructan(170006)).toBe(0);
   });
-  it('keeps the ripe-banana policy off plantain and dried banana', () => {
+  it('reads chickpeas and lentils from the cooked assays too, without the inulin floor', () => {
+    for (const id of [173756, 172420, 174284, 84005178, 84005181]) {
+      expect(fructan(id), String(id)).toBeGreaterThan(0.1);
+      expect(fructan(id), String(id)).toBeLessThan(0.5);
+    }
+  });
+  it('rests asparagus and globe artichoke on more than one source', () => {
+    for (const id of [168389, 169205]) expect(table[id].q[0], String(id)).toBe('b');
+    expect(fructan(168389)).toBeGreaterThan(0.5);
+    expect(fructan(169205)).toBeGreaterThan(2);
+  });
+  it('gives the ripe-banana policy to dried banana, not to plantain or chips', () => {
+    const perDry = (id, dry) => fructan(id) / dry;
     expect(fructan(173944)).toBeGreaterThan(0.5);
+    expect(fructan(93000178)).toBeGreaterThan(0.5);
+    expect(fructan(81007108)).toBeGreaterThan(1.5);
     expect(fructan(169130)).toBeLessThan(0.25);
-    expect(fructan(81007108)).toBeLessThan(0.5);
+    expect(perDry(89011505, 95)).toBeLessThan(perDry(173944, 25) / 2);
   });
   it('classes mature French and flageolet beans as pulses', () => {
     expect(table[173738].c).toBe('pulse');

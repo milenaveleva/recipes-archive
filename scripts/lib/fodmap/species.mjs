@@ -199,7 +199,7 @@ export const SPECIES = [
   ['wakame', 'brown-seaweed', /\b(wakame|mekabu|hijiki|arame|mozuku|alaria)\b/],
   ['seaweed', 'seaweed', /\b(seaweed|nori|dulse|laver|aonori)\b/],
   // Fruit
-  ['apple', 'pome', /\bapples?\b(?!.*\b(custard|rose|wood|star|sugar|cashew)\b)(?<!(custard|rose|wood|star|sugar|cashew)[- ]apples?)/],
+  ['apple', 'pome', /\bapples?\b(?! bananas?\b)(?!.*\b(custard|rose|wood|star|sugar|cashew)\b)(?<!(custard|rose|wood|star|sugar|cashew)[- ]apples?)/],
   ['pear', 'pome', /\bpears?\b(?!.*prickly)/],
   ['quince', 'pome', /\bquinces?\b/],
   ['prune', 'stone', /\bprunes?\b/],
@@ -228,9 +228,10 @@ export const SPECIES = [
   ['raisin', 'dried-fruit', /\b(raisins?|sultanas?|currants?,? (dried|zante))\b/],
   ['grape', 'other-fruit', /\bgrapes?\b(?!fruit)/],
   // Banana fructan: the owner's policy is to follow Monash's rating of a ripe banana as high in
-  // fructans, above what most direct assays find (0.1–0.2 g per 100 g). It holds for the raw, ripe
-  // fruit only: plantain, firm or unripe, dried, chipped and powdered banana take every source.
-  ['banana', 'other-fruit', /\bplantains?\b|\bbananas?\b.*\b(dried|dry|dehydrated|chips?|flour|powder|firm|unripe|underripe|green)\b|\b(dried|dehydrated|firm|unripe|underripe|green) bananas?\b/],
+  // fructans, above what most direct assays find (0.1–0.2 g per 100 g). It holds for the ripe
+  // fruit, raw or dried (the same fruit without its water); plantain, firm or unripe banana, chips
+  // and flour, which are made of unripe fruit, take every source.
+  ['banana', 'other-fruit', /\bplantains?\b|\bbananas?\b.*\b(chips?|flour|firm|unripe|underripe|green)\b|\b(firm|unripe|underripe|green) bananas?\b/],
   ['banana', 'other-fruit', /\bbananas?\b/, { prefer: { fructan_g: ['neyrinck-2020'] }, preferNote: 'owner policy: the ripe fruit follows the Monash high-fructan rating' }],
   ['mango', 'other-fruit', /\bmangos?(es)?\b/],
   ['persimmon', 'other-fruit', /\b(persimmons?|kaki)\b/],

@@ -13,17 +13,26 @@ export const median = (xs) => {
 
 const sourceId = (ref) => ref.split(':')[0];
 
+/** States that count as cooked: a food whose preparation the paper does not state counts so too. */
+export const COOKED_STATES = new Set(['cooked', 'cooked-drained', 'canned', 'unknown']);
+
+/** Printed values within this many g per 100 g are one value (the coarser table's last digit). */
+const SAME_VALUE = 0.0101;
+
 /**
  * The compilation rows that carry no independent vote: a literature compilation (a source file
- * that lists the source files it draws on in `compiles`) repeats its primary papers, so its value
- * for a species and field stands only when none of those papers has one of its own.
- * `rows` are { ref, sp, v: { field: value } }; `compiles` maps a compilation's id to its primaries'.
- * Returns a test (row, field) → superseded.
+ * that lists the source files it draws on in `compiles`) repeats some rows of its primary papers,
+ * so a row whose value equals, within rounding, a primary's value of the same species in the same
+ * state (cooked or not) counts once, for the primary. Any other row rests on papers that have no
+ * source file of their own and is an independent vote.
+ * `rows` are { ref, sp, state, basis, v: { field: value } }; `compiles` maps a compilation's id to
+ * its primaries'. Returns a test (row, field) → superseded.
  */
 export function supersededBy(rows, compiles) {
-  const key = (ref, sp, field) => `${ref}|${sp.id}|${field}`;
-  const measured = new Set(rows.filter((r) => r.sp).flatMap((r) => Object.keys(r.v).map((field) => key(r.ref, r.sp, field))));
-  return (row, field) => !!row.sp && (compiles[row.ref] ?? []).some((primary) => measured.has(key(primary, row.sp, field)));
+  const cooked = (r) => COOKED_STATES.has(r.state);
+  return (row, field) => !!row.sp && !!compiles[row.ref] && rows.some((p) => compiles[row.ref].includes(p.ref)
+    && p.sp?.id === row.sp.id && p.v[field] != null && cooked(p) === cooked(row) && (p.basis ?? 'fresh') === (row.basis ?? 'fresh')
+    && Math.abs(p.v[field] - row.v[field]) <= SAME_VALUE);
 }
 
 /**
@@ -31,14 +40,16 @@ export function supersededBy(rows, compiles) {
  * share; null when empty. Each source (a table or a paper) gets one vote: its own values
  * (several cultivars or ripeness stages) are reduced to their median first, so a paper that
  * prints many rows of one food does not outweigh the others, and a superseded compilation value
- * has none. `only` limits the pool to the named sources (a species' `prefer`), compilations
- * included. `refs` are the voting sources, each independent of the others.
+ * has none. Cooked values vote beside the uncooked ones when every uncooked value is 0 and a
+ * cooked one is not: cooking takes these sugars out and never makes them, so the zeros are not
+ * the whole evidence. `only` limits the pool to the named sources (a species' `prefer`),
+ * compilations included. `refs` are the voting sources, each independent of the others.
  */
 export function pooled(entries, only = null) {
   const live = (entries ?? []).filter((e) => (only ? only.includes(sourceId(e.ref)) : !e.superseded));
   if (!live.length) return null;
   const raw = live.filter((e) => !e.cooked);
-  const use = raw.length ? raw : live;
+  const use = raw.some((e) => e.dm > 0) || live.every((e) => e.dm === 0) ? (raw.length ? raw : live) : live;
   const bySource = new Map();
   for (const e of use) {
     const k = sourceId(e.ref);
