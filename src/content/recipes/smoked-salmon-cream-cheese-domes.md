@@ -55,7 +55,7 @@ ingredients:
     unit: tbsp
     item: chopped fresh dill
     note: plus extra for garnish
-    grams: 0.6
+    grams: 3.8
     milliliters: 14.7868
     fdcId: 172233
     matchConfidence: medium

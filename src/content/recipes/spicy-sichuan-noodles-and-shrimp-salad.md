@@ -51,7 +51,7 @@ ingredients:
     quantity: 75
     unit: ml
     item: low-sodium soy sauce
-    grams: 68.5
+    grams: 80.8
     milliliters: 75
     fdcId: 172473
     matchConfidence: medium
@@ -71,7 +71,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: low-FODMAP vegetable stock
-    grams: 27.6
+    grams: 29.6
     milliliters: 29.5736
     fdcId: 171583
     matchConfidence: medium
@@ -144,7 +144,7 @@ ingredients:
     unit: tbsp
     item: low-FODMAP vegetable stock
     note: for the marinade
-    grams: 27.6
+    grams: 29.6
     milliliters: 29.5736
     fdcId: 171583
     matchConfidence: medium

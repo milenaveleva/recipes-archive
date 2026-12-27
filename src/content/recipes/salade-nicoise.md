@@ -72,7 +72,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: low-FODMAP vegetable stock
-    grams: 41.4
+    grams: 44.4
     milliliters: 44.3604
     fdcId: 171583
     matchConfidence: medium

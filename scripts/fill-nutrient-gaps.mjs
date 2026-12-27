@@ -140,15 +140,18 @@ export function isPlant(f) {
 const ANIMAL_CATS = new Set(['Finfish and Shellfish Products', 'Fish and Shellfish', 'Dairy and Egg Products']);
 const NOT_PLAIN = /\b(fruit|berr\w*|strawberr\w*|vanilla|chocolate|cocoa|coffee|with|sauce|breaded|batter|cereal|flavou?red|sweetened|honey|nuts?|spread|dessert|pudding|substitute|imitation|mix)\b/i;
 export const isPlainAnimal = (f) => ANIMAL_CATS.has(f.category) && !NOT_PLAIN.test(f.description || '');
-// Plant foods that can carry B12 (seaweeds, ferments, fortified products) or vitamin D
+// Plant foods that can carry B12 (seaweeds, ferments, fortified products, and the chanterelle and
+// black trumpet, which hold considerable amounts, Watanabe 2012) or vitamin D
 // (UV-exposed mushrooms, fortified products) — never zeroed.
-const B12_SOURCE = /\b(seaweed|nori|laver|kelp|wakame|kombu|hijiki|spirulina|alga\w*|tempeh|natto|miso|fermented|fortified|vitamin|yeast|sauerkraut|kimchi|soy sauce|tamari)\b/i;
+const B12_SOURCE = /\b(seaweed|nori|laver|kelp|wakame|kombu|hijiki|spirulina|alga\w*|tempeh|natto|miso|fermented|fortified|vitamin|yeast|sauerkraut|kimchi|soy sauce|tamari|chanterelles?|black trumpets?|horn of plenty)\b/i;
 const ALGAL_SOURCE = /\b(seaweed|nori|laver|kelp|wakame|kombu|hijiki|spirulina|chlorella|alga\w*)\b/i;
 const VITD_SOURCE = /\b(mushrooms?|shiitake|maitake|chanterelles?|morels?|enoki|shimeji|fortified|vitamin|yeast)\b/i;
 const CAFFEINE_SOURCE = /\b(coffee|espresso|tea|matcha|cocoa|cacao|chocolate|cola|guarana|mate|yerba|kola|energy)\b/i;
 // Ethanol occurs in alcoholic drinks and in fermented foods (yeast/bacterial
 // fermentation leaves traces), and in extracts made with alcohol.
 const ETHANOL_SOURCE = /\b(alcohol\w*|wine|beer|ale|lager|sake|mirin|liqueur|spirits?|rum|vodka|whiske?y|brandy|cognac|gin|sherry|vermouth|cider|kombucha|kefir|kvass|miso|soy sauce|tamari|shoyu|extract|fermented|vinegar|yeast|bread|sourdough|yogurt|cheese|sauerkraut|kimchi|pickle[sd]?|tempeh|natto|cocoa|cacao|chocolate|vanilla|fish sauce|gochujang|doenjang|buttermilk|cr[eè]me fra[iî]che|sour cream)\b/i;
+
+const TRANS_FAT_ZEROS = JSON.parse(readFileSync(fileURLToPath(new URL('./trans-fat-zeros.json', import.meta.url)), 'utf8'));
 
 /**
  * field → [[rule name, predicate(food, originalValues)]]: the field is zero when any
@@ -162,7 +165,9 @@ export const ZERO_RULES = {
   satFat_g: [['fat-free', (f, n) => n.fat_g === 0]],
   monoFat_g: [['fat-free', (f, n) => n.fat_g === 0]],
   polyFat_g: [['fat-free', (f, n) => n.fat_g === 0]],
-  transFat_g: [['fat-free', (f, n) => n.fat_g === 0]],
+  // Trans fat forms in ruminants, hydrogenation and oil refining: none in the reviewed plant
+  // foods made without refined fat (scripts/trans-fat-zeros.json).
+  transFat_g: [['fat-free', (f, n) => n.fat_g === 0], ['unrefined-plant', (f) => Object.hasOwn(TRANS_FAT_ZEROS, String(f.fdcId))]],
   fa4_0_g: [['fat-free', (f, n) => n.fat_g === 0]],
   fa6_0_g: [['fat-free', (f, n) => n.fat_g === 0]],
   fa8_0_g: [['fat-free', (f, n) => n.fat_g === 0]],

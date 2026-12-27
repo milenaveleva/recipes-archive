@@ -2872,7 +2872,8 @@
  },
  "173734": {
   "anthocyanidins_mg": 44.52,
-  "source": "USDA Flavonoid R3.3 NDB 16014 (Beans, black, mature seeds, raw)"
+  "source": "USDA Flavonoid R3.3 NDB 16014 (Beans, black, mature seeds, raw); Phenol-Explorer isoflavones as aglycones (Common bean [Black], whole, raw)",
+  "isoflavones_mg": 1.4
  },
  "173741": {
   "flavan3ols_mg": 2.01,
@@ -3647,7 +3648,8 @@
  },
  "175186": {
   "anthocyanidins_mg": 44.52,
-  "source": "USDA Flavonoid R3.3 NDB 16014 (Beans, black, mature seeds, raw; reviewed: black turtle beans, mature seeds, raw → black beans, mature seeds, raw)"
+  "source": "USDA Flavonoid R3.3 NDB 16014 (Beans, black, mature seeds, raw; reviewed: black turtle beans, mature seeds, raw → black beans, mature seeds, raw); Phenol-Explorer isoflavones as aglycones (Common bean [Black], whole, raw)",
+  "isoflavones_mg": 1.4
  },
  "175189": {
   "isoflavones_mg": 0.2,
@@ -5404,8 +5406,8 @@
   "source": "Assumed zero (logical zero, not measured; Bhagwat 2015, Schakel 1997): rule dairy"
  },
  "82019693": {
-  "isoflavones_mg": 50.95,
-  "source": "Phenol-Explorer isoflavones as aglycones (Soy, yogurt)"
+  "isoflavones_mg": 10.21,
+  "source": "Phenol-Explorer isoflavones as aglycones (Soy, yogurt, after hydrolysis)"
  },
  "82019724": {
   "anthocyanidins_mg": 0,
@@ -9060,8 +9062,8 @@
   "source": "Assumed zero (logical zero, not measured; Bhagwat 2015, Schakel 1997): rule dairy"
  },
  "87006987": {
-  "isoflavones_mg": 50.95,
-  "source": "Phenol-Explorer isoflavones as aglycones (Soy, yogurt)"
+  "isoflavones_mg": 10.21,
+  "source": "Phenol-Explorer isoflavones as aglycones (Soy, yogurt, after hydrolysis)"
  },
  "87006999": {
   "anthocyanidins_mg": 0,
@@ -11182,7 +11184,7 @@
   "source": "Assumed zero (logical zero, not measured; Bhagwat 2015, Schakel 1997): rule refined-oil-soy-or-blend"
  },
  "91004659": {
-  "tyrosols_mg": 27.5,
+  "tyrosols_mg": 24.58,
   "source": "Phenol-Explorer tyrosols as hydroxytyrosol + tyrosol (Olive, oil, extra virgin)"
  },
  "91006113": {
@@ -11620,7 +11622,7 @@
   "source": "Assumed zero (logical zero, not measured; Bhagwat 2015, Schakel 1997): rule refined-oil-soy-or-blend"
  },
  "92008112": {
-  "tyrosols_mg": 27.5,
+  "tyrosols_mg": 24.58,
   "source": "Phenol-Explorer tyrosols as hydroxytyrosol + tyrosol (Olive, oil, extra virgin)"
  },
  "92008252": {
@@ -12197,8 +12199,8 @@
   "source": "Assumed zero (logical zero, not measured; Bhagwat 2015, Schakel 1997): rule dairy"
  },
  "95139627": {
-  "isoflavones_mg": 50.95,
-  "source": "Phenol-Explorer isoflavones as aglycones (Soy, yogurt)"
+  "isoflavones_mg": 10.21,
+  "source": "Phenol-Explorer isoflavones as aglycones (Soy, yogurt, after hydrolysis)"
  },
  "95154811": {
   "anthocyanidins_mg": 0,

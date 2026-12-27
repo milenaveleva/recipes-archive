@@ -100,7 +100,7 @@ ingredients:
     unit: tbsp
     item: cilantro
     note: fresh, chopped
-    grams: 1
+    grams: 3.8
     milliliters: 14.7868
     fdcId: 169997
     matchConfidence: medium

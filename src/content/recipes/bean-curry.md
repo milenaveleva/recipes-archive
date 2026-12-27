@@ -150,7 +150,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: chopped cilantro
-    grams: 2
+    grams: 7.5
     milliliters: 29.5736
     fdcId: 169997
     matchConfidence: medium

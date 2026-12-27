@@ -167,6 +167,20 @@
     "boiled": 1
    }
   },
+  "173734": {
+   "anthocyanidins_mg": {
+    "boiled": 0.07,
+    "steamed": 0.03
+   },
+   "flavan3ols_mg": {
+    "steamed": 0.33,
+    "boiled": 0.47
+   },
+   "flavonols_mg": {
+    "boiled": 0.42,
+    "steamed": 0.27
+   }
+  },
   "173744": {
    "flavonols_mg": {
     "boiled": 0.3,
@@ -177,6 +191,20 @@
    "isoflavones_mg": {
     "fried": 0.91,
     "boiled": 1
+   }
+  },
+  "175186": {
+   "anthocyanidins_mg": {
+    "boiled": 0.07,
+    "steamed": 0.03
+   },
+   "flavan3ols_mg": {
+    "steamed": 0.33,
+    "boiled": 0.47
+   },
+   "flavonols_mg": {
+    "boiled": 0.42,
+    "steamed": 0.27
    }
   },
   "175189": {
@@ -191,10 +219,26 @@
     "fried": 0.57
    }
   },
+  "2346403": {
+   "flavonols_mg": {
+    "boiled": 0.36,
+    "steamed": 0.54,
+    "microwaved": 0.39,
+    "fried": 0.39
+   }
+  },
   "82020906": {
    "isoflavones_mg": {
     "fried": 0.91,
     "boiled": 1
+   }
+  },
+  "83130489": {
+   "flavonols_mg": {
+    "boiled": 0.36,
+    "steamed": 0.54,
+    "microwaved": 0.39,
+    "fried": 0.39
    }
   },
   "84008749": {

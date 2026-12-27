@@ -114,7 +114,7 @@ ingredients:
     unit: ml
     item: low-sodium soy sauce
     note: 15 ml for the filling, 50 ml for the dip
-    grams: 59.3
+    grams: 70.1
     milliliters: 65
     fdcId: 172473
     matchConfidence: medium

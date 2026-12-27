@@ -9,14 +9,15 @@
  *
  * Retention factors (src/data/retention-factors.json) come from the USDA Table of
  * Nutrient Retention Factors Release 6 (2007) for the vitamins and minerals it tabulates,
- * and from Bognár 2002 Part 2 for protein, fat, carbohydrate and dietary fibre and the
+ * and from Bognár 2002 Part 2 for protein, fat, carbohydrate, dietary fibre and organic acids and the
  * vitamins and trace minerals Release 6 does not tabulate; yield factors
  * (src/data/cooking-yields.json) come from Bognár 2002 weight-yield tables or USDA
  * raw/cooked record pairs. Both are built by scripts/build-retention.mjs. The fat factor
  * also applies to every fat fraction (fatty acids, EPA, DHA, ALA, cholesterol), the
  * carbohydrate factor to the available carbohydrate, sugars and polyols, and energy is
  * recomputed from the retained macronutrients with the Regulation (EU) 1169/2011 factors.
- * Polyphenols take the Phenol-Explorer retention factors (polyphenolRetention). The mass
+ * Polyphenols take the Phenol-Explorer retention factors (polyphenolRetention) in every heated
+ * food, also one with no factor group (olive oil, cocoa, fresh herbs, tofu, honey). The mass
  * change is booked as water, and never below zero water: a food cannot lose more water
  * than it has.
  *
@@ -72,8 +73,8 @@ export function isCookingMethod(v: unknown): v is CookingMethod {
 
 /**
  * Factor groups of retention-factors.json / cooking-yields.json, plus `none` — foods with
- * no cooking factors (fats and oils, spices, sweets, beverages, baked products, sauces,
- * soy products), which pass through unchanged.
+ * no vitamin, mineral or yield factors (fats and oils, spices, sweets, beverages, baked products,
+ * sauces, soy products), which keep everything but their polyphenols.
  *
  * There is no meat or poultry group: the bundled food dataset carries no land meat (beef,
  * pork, lamb, poultry, sausages), so the factor tables hold none either. A meat-category
@@ -115,7 +116,12 @@ const CITRUS = /\b(oranges?|lemons?|limes?|grapefruits?|tangerines?|mandarins?|c
 const PASTA = /\b(pasta|noodles?|spaghetti|macaroni|lasagna|lasagne|vermicelli|udon|soba|ramen|somen|orzo|gnocchi|fettuccine|linguine|penne|fusilli|harusame|kuzukiri|bean threads?)\b/i;
 /** Starch noodles filed under vegetables or legumes (glass noodles, harusame, kuzukiri, bean threads). */
 const STARCH_NOODLE = /\b(noodles?|vermicelli|harusame|kuzukiri|bean threads?)\b/i;
-const FLOUR = /\b(flour|meal|bran|germ|starch|semolina|cornmeal|masa|breadcrumbs?)\b/i;
+const FLOUR = /\b(flour|meal|bran|germ|starch|cornstarch|semolina|cornmeal|masa|breadcrumbs?|wheat gluten|dough|rice paper)\b/i;
+/**
+ * Cereal foods that are ready to eat, or already hold their water: baked, popped or puffed
+ * grain, pastry, seitan and set polenta take up no cooking water, so they carry no factors.
+ */
+const READY_CEREAL = /\b(pastry|gingersnaps?|cookies?|biscuits?|crackers?|taco shells?|corn ?flakes|puffed|popcorn|unpopped|seitan|polenta, hydrated)\b/i;
 /** A plant drink (oat, soy, almond … milk or drink), heated like milk. */
 const PLANT_MILK = /\b(almond|oat|soy|soya|rice|coconut|cashew|hazelnut|hemp|pea|macadamia|spelt|quinoa)[- ]?(based )?(milk|drink|beverage)s?\b|\b(milk|drink|beverage)s?, (almond|oat|soy|soya|rice|coconut|cashew|hazelnut|hemp|pea|macadamia)\b|\bsoymilk\b/i;
 const NOT_PLANT_DRINK = /\b(canned|cream|powder|condensed|yogh?urt|dessert|cheese)\b/i;
@@ -159,6 +165,7 @@ export function cookingGroupOf(food: CookableFood | null | undefined): CookingGr
     return /\b(mature seeds|dry|dried|raw|lentils?|split)\b/i.test(d) ? 'legume-dry' : 'none';
   }
   if (/Cereal Grains/.test(c)) {
+    if (READY_CEREAL.test(d)) return 'none';
     if (PASTA.test(d)) return 'pasta';
     if (/\boats?\b|\boatmeal\b/i.test(d) && !FLOUR.test(d)) return 'oats';
     if (FLOUR.test(d)) return 'flour';
@@ -264,10 +271,12 @@ type PolyRetention = {
 const POLY_RF = polyphenolRetentionData as unknown as PolyRetention;
 
 /**
- * Retention of one polyphenol subclass when a food is cooked by a method, in the tiers
- * Rothwell 2015 recommends (src/data/polyphenol-retention.json, from the Phenol-Explorer
- * retention-factor tables): the factor measured for this food, else the subclass × method
- * median across foods, else the median domestic-cooking retention (0.45–0.70, midpoint).
+ * Retention of one polyphenol subclass when a food is cooked by a method, in three tiers
+ * (src/data/polyphenol-retention.json, from the Phenol-Explorer retention-factor tables): the
+ * factor measured for this food, the match on food and polyphenol Rothwell 2015 asks for; where
+ * there is none, our own extension: the subclass × method median across foods, else the median
+ * domestic-cooking retention (0.45–0.70, midpoint 0.575). For extra virgin olive oil the last
+ * agrees with the 0.60 of its phenolics left at 120 °C; at 170 °C 0.25 is left (Lozano-Castellón 2020).
  */
 export function polyphenolRetention(fdcId: number | null | undefined, field: string, method: CookingMethod): number {
   if (method === 'raw') return 1;
@@ -338,7 +347,7 @@ export interface CookedIngredient {
 /**
  * Apply a cooking method to one ingredient: per-nutrient retention on the totals, the
  * group's (or the food's name-specific) yield on the mass. `raw`, a missing method, a
- * `none`-group food and an already-prepared food record are the identity.
+ * already-prepared food record are the identity; a `none`-group food only loses polyphenols.
  */
 /**
  * Whether cooking factors actually change a food: a cooked method on a food that has a
@@ -354,6 +363,11 @@ export function cookingApplies(
   return cookingGroupOf(food) !== 'none' || fryingFatApplies(food, method);
 }
 
+/** Whether a line's polyphenols are heated: any cooked food whose record is not already the cooked form. */
+export function heatsPolyphenols(food: CookableFood | null | undefined, method: CookingMethod | null | undefined): boolean {
+  return !!food && !!method && method !== 'raw' && !isPreparedFood(food.description);
+}
+
 export function applyCooking(
   grams: number,
   per100Raw: NutrientVector,
@@ -366,7 +380,7 @@ export function applyCooking(
   const rf: Partial<Record<RetainedField, number>> = { ...retentionFor(group, m, retentionVariant(food, group, m, ctx)) };
   // Folate as DFE takes the folate factor (the tables tabulate folate once).
   if (rf.folate_ug != null && rf.folateDfe_ug == null) rf.folateDfe_ug = rf.folate_ug;
-  if (m !== 'raw' && group !== 'none') {
+  if (heatsPolyphenols(food, m)) {
     for (const f of POLYPHENOL_FIELDS) if (per100Raw[f] != null) rf[f] = polyphenolRetention(food?.fdcId, f, m);
   }
   // The eaten share of a frying fat loses part of its vitamin E at frying heat.
@@ -444,7 +458,7 @@ const FAT_FRACTIONS = [
 /** The proximate solids (g / 100 g) besides water, for the no-negative-water floor. */
 const MASS_FIELDS: ReadonlySet<RetainedField> = new Set(['protein_g', 'fat_g', 'carbs_g', 'alcohol_g']);
 
-/** Energy (kcal, kJ per 100 g raw) of the protein, fat, available carbohydrate and fibre a cooking step lost. */
+/** Energy (kcal, kJ per 100 g raw) of the protein, fat, available carbohydrate, fibre and organic acids a cooking step lost. */
 function macroEnergyLost(raw: NutrientVector, kept: NutrientVector): { kcal: number; kj: number } {
   const d = (k: RetainedField) => {
     const a = raw[k];
@@ -455,9 +469,10 @@ function macroEnergyLost(raw: NutrientVector, kept: NutrientVector): { kcal: num
   const availLost = Math.max(0, d('carbs_g') - fibreLost);
   const protein = d('protein_g');
   const fat = d('fat_g');
+  const acids = d('organicAcids_g');
   return {
-    kcal: protein * 4 + fat * 9 + availLost * 4 + fibreLost * 2,
-    kj: protein * 17 + fat * 37 + availLost * 17 + fibreLost * 8,
+    kcal: protein * 4 + fat * 9 + availLost * 4 + fibreLost * 2 + acids * 3,
+    kj: protein * 17 + fat * 37 + availLost * 17 + fibreLost * 8 + acids * 13,
   };
 }
 

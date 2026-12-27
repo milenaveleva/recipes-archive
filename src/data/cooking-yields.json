@@ -2160,6 +2160,15 @@
   {
    "group": "pasta",
    "method": "boiled",
+   "match": "\\bgnocchi\\b.*\\braw\\b",
+   "yield": 1,
+   "basis": "assumed",
+   "source": "raw gnocchi are a moist dough: they swell in the water without the weight gain of dry pasta",
+   "note": "raw gnocchi are a moist dough: they swell in the water without the weight gain of dry pasta"
+  },
+  {
+   "group": "pasta",
+   "method": "boiled",
    "match": "\\bfresh\\b",
    "yield": 2.197,
    "basis": "usda-pair",
@@ -2256,6 +2265,16 @@
   {
    "group": "pasta",
    "method": "steamed",
+   "match": "\\bgnocchi\\b.*\\braw\\b",
+   "yield": 1,
+   "basis": "assumed",
+   "source": "raw gnocchi are a moist dough: they swell in the water without the weight gain of dry pasta",
+   "note": "raw gnocchi are a moist dough: they swell in the water without the weight gain of dry pasta",
+   "proxyOf": "boiled"
+  },
+  {
+   "group": "pasta",
+   "method": "steamed",
    "match": "\\bfresh\\b",
    "yield": 2.197,
    "basis": "usda-pair",
@@ -2364,6 +2383,16 @@
   {
    "group": "pasta",
    "method": "baked",
+   "match": "\\bgnocchi\\b.*\\braw\\b",
+   "yield": 1,
+   "basis": "assumed",
+   "source": "raw gnocchi are a moist dough: they swell in the water without the weight gain of dry pasta",
+   "note": "raw gnocchi are a moist dough: they swell in the water without the weight gain of dry pasta",
+   "proxyOf": "boiled"
+  },
+  {
+   "group": "pasta",
+   "method": "baked",
    "match": "\\bfresh\\b",
    "yield": 2.197,
    "basis": "usda-pair",
@@ -2472,6 +2501,16 @@
   {
    "group": "pasta",
    "method": "grilled",
+   "match": "\\bgnocchi\\b.*\\braw\\b",
+   "yield": 1,
+   "basis": "assumed",
+   "source": "raw gnocchi are a moist dough: they swell in the water without the weight gain of dry pasta",
+   "note": "raw gnocchi are a moist dough: they swell in the water without the weight gain of dry pasta",
+   "proxyOf": "boiled"
+  },
+  {
+   "group": "pasta",
+   "method": "grilled",
    "match": "\\bfresh\\b",
    "yield": 2.197,
    "basis": "usda-pair",
@@ -2580,6 +2619,16 @@
   {
    "group": "pasta",
    "method": "fried",
+   "match": "\\bgnocchi\\b.*\\braw\\b",
+   "yield": 1,
+   "basis": "assumed",
+   "source": "raw gnocchi are a moist dough: they swell in the water without the weight gain of dry pasta",
+   "note": "raw gnocchi are a moist dough: they swell in the water without the weight gain of dry pasta",
+   "proxyOf": "boiled"
+  },
+  {
+   "group": "pasta",
+   "method": "fried",
    "match": "\\bfresh\\b",
    "yield": 2.197,
    "basis": "usda-pair",
@@ -2688,6 +2737,16 @@
   {
    "group": "pasta",
    "method": "blanched",
+   "match": "\\bgnocchi\\b.*\\braw\\b",
+   "yield": 1,
+   "basis": "assumed",
+   "source": "raw gnocchi are a moist dough: they swell in the water without the weight gain of dry pasta",
+   "note": "raw gnocchi are a moist dough: they swell in the water without the weight gain of dry pasta",
+   "proxyOf": "boiled"
+  },
+  {
+   "group": "pasta",
+   "method": "blanched",
    "match": "\\bfresh\\b",
    "yield": 2.197,
    "basis": "usda-pair",
@@ -2791,6 +2850,16 @@
    "yield": 2.6,
    "basis": "bognar",
    "source": "Bognár 2002 Part 1 Table 30 \"Noodles, wheat flour with egg, boiled\" 2.6 (n=239)",
+   "proxyOf": "boiled"
+  },
+  {
+   "group": "pasta",
+   "method": "microwaved",
+   "match": "\\bgnocchi\\b.*\\braw\\b",
+   "yield": 1,
+   "basis": "assumed",
+   "source": "raw gnocchi are a moist dough: they swell in the water without the weight gain of dry pasta",
+   "note": "raw gnocchi are a moist dough: they swell in the water without the weight gain of dry pasta",
    "proxyOf": "boiled"
   },
   {

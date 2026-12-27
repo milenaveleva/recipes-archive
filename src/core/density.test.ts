@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { densityFor } from './density';
+import { choppedDensityFor, densityFor } from './density';
 import densityData from '../data/food-density.json';
 import sourcesData from '../data/food-density-sources.json';
 import foodsData from '../data/usda-foods.json';
@@ -42,6 +42,22 @@ describe('density table', () => {
 
   it('weighs olive oil at the house 13.5 g per tablespoon', () => {
     expect(densityFor(92008112)!.gPerMl * 14.7868).toBeCloseTo(13.5, 2);
+  });
+
+  it('weighs chopped dill and coriander as a chopped herb, whole sprigs by their own record', () => {
+    for (const id of [172233, 169997]) {
+      expect(choppedDensityFor(id, '2 tbsp chopped fresh dill')!.gPerMl).toBeCloseTo(60 / 236.588, 3);
+      expect(choppedDensityFor(id, '2 tbsp, minced')!.confidence).toBe('low');
+      expect(choppedDensityFor(id, '1 cup fresh sprigs')).toBeNull();
+    }
+    expect(choppedDensityFor(170416, '1 cup chopped parsley')).toBeNull();
+  });
+
+  it('gives no water-based sauce or broth a density below water', () => {
+    // g per ml from the record's cup volume per 100 g.
+    const own = (id: number) => 100 / ((foods.get(id)!.per100g as { cup: number }).cup * 236.588);
+    expect(own(172473)).toBeCloseTo(1.078, 3);
+    expect(own(171583)).toBeCloseTo(1, 3);
   });
 
   it('has nothing for an unknown food', () => {

@@ -7,7 +7,7 @@
  */
 import { parseIngredientLine, estimateMetric } from '../../core/parse';
 import { canonicalUnit, classifyUnit, volumeToMilliliters } from '../../core/units';
-import { densityFor } from '../../core/density';
+import { choppedDensityFor, densityFor } from '../../core/density';
 import { searchFoods, type FoodRecord, type FoodMatch, type MatchConfidence } from '../../core/match';
 import { computeMacros, type MacroComputation } from '../../core/nutrition';
 import { computeScores, type ScoredIngredient, type ScoreResult, type ScoreOptions } from '../../core/score';
@@ -309,6 +309,8 @@ export function initialGrams(
   // density (the volume 100 g occupies). Volume↔volume is exact, so a "1 cup"
   // portion can weigh "2 tbsp" — still the food's own USDA data, not a guess.
   if (classifyUnit(want) === 'volume' && est.milliliters != null && est.milliliters > 0 && food?.per100g) {
+    const cut = choppedDensityFor(food.fdcId, `${parsed.raw} ${parsed.note ?? ''}`);
+    if (cut) return round1(est.milliliters * cut.gPerMl);
     const mlPer100g = volumeToMilliliters(food.per100g.cup, 'cup');
     if (mlPer100g != null && mlPer100g > 0) return round1((est.milliliters * 100) / mlPer100g);
   }

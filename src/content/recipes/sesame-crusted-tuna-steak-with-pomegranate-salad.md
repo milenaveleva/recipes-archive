@@ -29,7 +29,7 @@ ingredients:
     quantity: 100
     unit: ml
     item: low-sodium soy sauce
-    grams: 91.3
+    grams: 107.8
     milliliters: 100
     fdcId: 172473
     matchConfidence: medium

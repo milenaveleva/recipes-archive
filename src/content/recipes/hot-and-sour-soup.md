@@ -51,7 +51,7 @@ ingredients:
     quantity: 2
     unit: L
     item: low-FODMAP vegetable stock
-    grams: 1868.2
+    grams: 2000
     milliliters: 2000
     fdcId: 171583
     matchConfidence: medium
@@ -62,7 +62,7 @@ ingredients:
     quantity: 1.5
     unit: tbsp
     item: low-sodium soy sauce
-    grams: 20.3
+    grams: 23.9
     milliliters: 22.1802
     fdcId: 172473
     matchConfidence: medium

@@ -50,7 +50,7 @@ ingredients:
     quantity: 1
     unit: tbsp
     item: low-sodium soy sauce
-    grams: 13.5
+    grams: 15.9
     milliliters: 14.7868
     fdcId: 172473
     matchConfidence: medium
@@ -177,7 +177,7 @@ ingredients:
     quantity: 2
     unit: tbsp
     item: chopped fresh cilantro
-    grams: 2
+    grams: 7.5
     milliliters: 29.5736
     fdcId: 169997
     matchConfidence: medium

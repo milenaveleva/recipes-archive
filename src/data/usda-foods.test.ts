@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import foods from './usda-foods.json';
 import fills from './nutrient-gap-fills.json';
 import estimates from '../../scripts/nutrient-gap-estimates.json';
+import transZeros from '../../scripts/trans-fat-zeros.json';
 
 // Data contract for the bundled food table and its gap fills (scripts/fill-nutrient-gaps.mjs):
 // every value is a finite non-negative number, every non-original value carries
@@ -115,6 +116,23 @@ describe('usda-foods.json nutrient data', () => {
       }
     }
     expect(bad).toEqual([]);
+  });
+
+  it('zeroes trans fat only in the reviewed plant foods made without refined fat', () => {
+    const listed = Object.entries(transZeros).filter(([id]) => id !== '_doc');
+    const byId = new Map(FOODS.map((f) => [f.fdcId, f]));
+    for (const [id, name] of listed) {
+      const f = byId.get(Number(id));
+      expect(f?.description, id).toBe(name);
+      expect(f!.n.transFat_g, name).toBe(0);
+      expect(name).not.toMatch(/\b(oil roasted|in oil|deep-fried|soy "?cream|pastry|biscuits?|margarine|sauce|cheese|butter, (chunk|smooth))\b/i);
+    }
+    for (const f of FOODS) if (f.gapFill?.transFat_g === 'ZERO:unrefined-plant') expect(Object.hasOwn(transZeros, String(f.fdcId)), f.description).toBe(true);
+    expect(byId.get(82011214)!.n.transFat_g).toBeUndefined(); // soy cream: made with refined oil
+  });
+
+  it('assumes no vitamin B12 zero for chanterelles, which hold some (Watanabe 2012)', () => {
+    for (const f of FOODS.filter((x) => /chanterelle|black trumpet/i.test(x.description))) expect(f.gapFill?.vitB12_ug, f.description).not.toBe('ZERO:plant-food');
   });
 
   it('keeps the fills file free of imputed values', () => {

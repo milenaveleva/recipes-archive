@@ -109,7 +109,7 @@ ingredients:
     unit: ml
     item: low-sodium soy sauce
     note: 1 tbsp for the tofu, 50 ml for the sauce
-    grams: 54.8
+    grams: 64.7
     milliliters: 60
     fdcId: 172473
     matchConfidence: medium

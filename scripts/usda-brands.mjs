@@ -272,6 +272,12 @@ const DENSITY_OVERRIDES = new Map([
   // cream (~36% fat) is a fluid ~0.994 g/ml ≈ 235 g/cup (USDA SR "Cream, fluid, heavy
   // whipping" 170859; engineeringtoolbox); use the fluid density, not the whipped one.
   [2346386, 0.994],
+  // Low-sodium soy sauce (172473): its first volume portion, "1 tsp = 4.5 g" (0.913 g/ml), is
+  // lighter than water; the same record's "1 cup = 255 g" gives 1.078.
+  [172473, 1.078],
+  // Vegetable broth, ready to serve (171583): "1 cup = 221 g" (0.934 g/ml) is lighter than water.
+  // A broth is water with about 2 % solids (FAO/INFOODS lists vegetable soup at 0.99).
+  [171583, 1.0],
 ]);
 
 /**

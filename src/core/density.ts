@@ -3,7 +3,8 @@
  * generated src/data/food-density.json (scripts/build-food-density.mjs): the food's own Fineli
  * household measure, else a reviewed USDA FoodData Central portion of the same food, else the
  * FAO/INFOODS Density Database 2.0. A cut, grated or whole-piece solid poured into a cup is
- * low-confidence (Partridge 2018).
+ * low-confidence (Partridge 2018). Chopped fresh dill and coriander, whose own density was measured
+ * on whole sprigs or leaves, have one for lines that say chopped (`choppedDensityFor`).
  */
 import densityData from '../data/food-density.json';
 
@@ -20,6 +21,15 @@ interface DensityEntry extends FoodDensity {
 const POST_MEASURE = new Set(['sifted']);
 
 const TABLE = densityData as unknown as Record<string, DensityEntry | string>;
+
+const CHOPPED = (densityData as unknown as { _chopped: Record<string, FoodDensity> })._chopped;
+const CHOPPED_WORD = /\b(chopped|minced)\b/i;
+
+/** The density of a chopped herb whose own density is that of whole sprigs, when the line says chopped or minced; else null. */
+export function choppedDensityFor(fdcId: number | null | undefined, text: string): FoodDensity | null {
+  const e = fdcId == null ? undefined : CHOPPED[String(fdcId)];
+  return e && CHOPPED_WORD.test(text) ? { gPerMl: e.gPerMl, confidence: e.confidence, source: e.source } : null;
+}
 
 /**
  * The density of a food for a line, or null when the table has none. A preparation word the

@@ -6,7 +6,7 @@
  *   - src/data/retention-factors.json — per cooking group × method, the fraction of
  *     each nutrient left after cooking (true retention). Primary source: the USDA Table
  *     of Nutrient Retention Factors, Release 6 (2007); the nutrients Release 6 does not
- *     tabulate (protein, fat, carbohydrate, dietary fibre, vitamins D, E, K, pantothenic
+ *     tabulate (protein, fat, carbohydrate, dietary fibre, organic acids, vitamins D, E, K, pantothenic
  *     acid, Mn, Se) come from the Bognár 2002 Part 2 tables; any nutrient neither covers
  *     stays at 1.0 (Bognár's own recommendation for constituents without data). Each group
  *     may also carry `kept` cells (the cooking liquid is eaten: USDA "water used" codes and
@@ -88,6 +88,7 @@ const BOGNAR_NUTRIENTS = {
   pantothenicAcid_mg: 'pantothenicAcid_mg',
   manganese_mg: 'otherMinerals',
   selenium_ug: 'otherMinerals',
+  organicAcids_g: 'organicAcids_g',
 };
 
 async function ensureRaw() {

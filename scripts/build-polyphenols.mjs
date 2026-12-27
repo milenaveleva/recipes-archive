@@ -218,6 +218,10 @@ const PHENOL_EQ = {
   'p-HPEA-EA': TY / 362.37, 'Ligstroside-aglycone': TY / 362.37, 'p-HPEA-EDA': TY / 304.34,
   Ligstroside: TY / 524.51, 'p-HPEA-AC': TY / 180.2,
 };
+// One compound under two names: the aldehydic aglycone of oleuropein is 3,4-DHPEA-EA and that of
+// ligstroside p-HPEA-EA. The two rows of an oil rest on different papers, so they are one mean over
+// all their samples, never a sum.
+const SAME_COMPOUND = { 'Oleuropein-aglycone': '3,4-DHPEA-EA', 'Ligstroside-aglycone': 'p-HPEA-EA' };
 log('→ reading Phenol-Explorer tyrosols…');
 const crosswalk = read('src/data/phenol-crosswalk.json');
 const betaCarotene = read('src/data/beta-carotene.json');
@@ -225,13 +229,20 @@ let tyrosolFoods = 0;
 if (existsSync(PE_CSV)) {
   const num = (s) => parseFloat(String(s).replace(',', '.'));
   const tyr = new Map();
+  const compounds = new Map(); // food → compound → [samples, sum of mean × samples]
   for (const r of parseCSV(readFileSync(PE_CSV, 'utf8'))) {
     if (r.compound_sub_group !== 'Tyrosols' || r.experimental_method_group !== 'Chromatography') continue;
     if (!/mg\/100\s*(g|ml)/i.test(r.units) || /dry/i.test(r.units)) continue;
     const f = PHENOL_EQ[r.compound];
     const v = num(r.mean);
-    if (f != null && Number.isFinite(v)) tyr.set(r.food, (tyr.get(r.food) ?? 0) + v * f);
+    if (f == null || !Number.isFinite(v)) continue;
+    const name = SAME_COMPOUND[r.compound] ?? r.compound;
+    const of = compounds.get(r.food) ?? compounds.set(r.food, new Map()).get(r.food);
+    const n = num(r.n) || 1;
+    const [n0, sum] = of.get(name) ?? [0, 0];
+    of.set(name, [n0 + n, sum + v * f * n]);
   }
+  for (const [food, of] of compounds) tyr.set(food, [...of.values()].reduce((t, [n, sum]) => t + sum / n, 0));
   for (const [food, mg] of tyr) {
     for (const id of [crosswalk[food] ?? []].flat()) {
       const key = String(id);
@@ -262,13 +273,16 @@ const AGLYCONE = {
   "6''-O-Malonyldaidzin": 254.24 / 502.43, "6''-O-Malonylgenistin": 270.24 / 518.42, "6''-O-Malonylglycitin": 284.26 / 532.45,
   "6''-O-Acetyldaidzin": 254.24 / 458.42, "6''-O-Acetylgenistin": 270.24 / 474.41, "6''-O-Acetylglycitin": 284.26 / 488.44,
 };
+// Soy yogurt is read from the rows measured after hydrolysis (Thompson 2006): its glycoside rows sum
+// to 51 mg per 100 g, nearly five times the soy milk of the same protein content it is made from.
+const HYDROLYSED = new Set(['Soy, yogurt']);
 log('→ reading Phenol-Explorer isoflavones…');
 let isoFoods = 0;
 if (existsSync(PE_CSV)) {
   const num = (s) => parseFloat(String(s).replace(',', '.'));
   const iso = new Map();
   for (const r of parseCSV(readFileSync(PE_CSV, 'utf8'))) {
-    if (r.compound_sub_group !== 'Isoflavonoids' || r.experimental_method_group !== 'Chromatography') continue;
+    if (r.compound_sub_group !== 'Isoflavonoids' || r.experimental_method_group !== (HYDROLYSED.has(r.food) ? 'Chromatography after hydrolysis' : 'Chromatography')) continue;
     if (!/mg\/100\s*(g|ml)/i.test(r.units) || /dry/i.test(r.units)) continue;
     const f = AGLYCONE[r.compound];
     const v = num(r.mean);
@@ -278,7 +292,7 @@ if (existsSync(PE_CSV)) {
     for (const id of [crosswalk[food] ?? []].flat()) {
       const key = String(id);
       if (!corpus.has(Number(id))) continue;
-      out[key] = { ...(out[key] ?? {}), isoflavones_mg: round(mg), source: [out[key]?.source, `Phenol-Explorer isoflavones as aglycones (${food})`].filter(Boolean).join('; ') };
+      out[key] = { ...(out[key] ?? {}), isoflavones_mg: round(mg), source: [out[key]?.source, `Phenol-Explorer isoflavones as aglycones (${food}${HYDROLYSED.has(food) ? ', after hydrolysis' : ''})`].filter(Boolean).join('; ') };
       isoFoods++;
     }
   }

@@ -47,7 +47,7 @@ ingredients:
     unit: ml
     item: low-FODMAP vegetable broth
     note: chilled
-    grams: 672.6
+    grams: 720
     milliliters: 720
     fdcId: 171583
     matchConfidence: medium
@@ -56,7 +56,7 @@ ingredients:
     quantity: 3
     unit: tbsp
     item: low-sodium soy sauce
-    grams: 40.5
+    grams: 47.8
     milliliters: 44.3604
     fdcId: 172473
     matchConfidence: medium

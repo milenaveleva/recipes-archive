@@ -57,7 +57,7 @@ ingredients:
     unit: tbsp
     item: dill
     note: fresh, finely chopped
-    grams: 0.6
+    grams: 3.8
     milliliters: 14.7868
     fdcId: 172233
     matchConfidence: high

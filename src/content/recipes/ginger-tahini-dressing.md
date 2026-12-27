@@ -48,7 +48,7 @@ ingredients:
     quantity: 20
     unit: ml
     item: low-sodium soy sauce
-    grams: 18.3
+    grams: 21.6
     milliliters: 20
     fdcId: 172473
     matchConfidence: medium

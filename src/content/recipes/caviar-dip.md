@@ -36,7 +36,7 @@ ingredients:
     unit: tbsp
     item: dill
     note: fresh, minced, plus sprigs to garnish
-    grams: 1.1
+    grams: 7.5
     milliliters: 29.5736
     fdcId: 172233
     matchConfidence: high

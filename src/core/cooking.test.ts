@@ -72,7 +72,52 @@ describe('applyCooking', () => {
     expect(c.nutrientsTotal.carbs_g).toBeCloseTo(avail * 0.9 + b.n.fiber_g! * 0.93, 10);
     // Energy loses exactly what the lost macronutrients carry (EU 1169/2011 factors).
     const lost = b.n.protein_g! * 0.1 * 4 + b.n.fat_g! * 0.1 * 9 + avail * 0.1 * 4 + b.n.fiber_g! * 0.07 * 2;
-    expect(c.nutrientsTotal.energyKcal).toBeCloseTo(b.n.energyKcal! - lost, 8);
+    // Table 28, boil A: organic acids 0.50, at 3 kcal per g.
+    const acids = b.n.organicAcids_g ?? 0;
+    expect(c.nutrientsTotal.organicAcids_g ?? 0).toBeCloseTo(acids * 0.5, 10);
+    expect(c.nutrientsTotal.energyKcal).toBeCloseTo(b.n.energyKcal! - lost - acids * 0.5 * 3, 8);
+  });
+
+  it('keeps organic acids in a dish that eats its cooking liquid, and loses them to poured-off water (Bognár Tables 26–36)', () => {
+    const lost = (desc: RegExp, method: 'boiled' | 'steamed' | 'baked', liquid?: 'kept') => {
+      const f = foods.find((x) => desc.test(x.description) && (x.n.organicAcids_g ?? 0) > 0 && !isPreparedFood(x.description))!;
+      return applyCooking(100, f.n, f, method, { liquid }).nutrientsTotal.organicAcids_g! / f.n.organicAcids_g!;
+    };
+    expect(lost(/^Carrots?, raw/, 'boiled')).toBeCloseTo(0.5, 10);
+    expect(lost(/^Carrots?, raw/, 'steamed')).toBeCloseTo(0.85, 10);
+    expect(lost(/^Carrots?, raw/, 'baked')).toBe(1);
+    expect(lost(/^Carrots?, raw/, 'boiled', 'kept')).toBe(1);
+    expect(lost(/^Potato(es)?,.*raw/, 'boiled')).toBeCloseTo(0.7, 10);
+  });
+
+  it('heats the polyphenols of foods with no factor group (olive oil, cocoa, tofu), and nothing else in them', () => {
+    const oil = food(92008112);
+    const raw = { ...oil.n, tyrosols_mg: 20 };
+    for (const m of ['fried', 'baked'] as const) {
+      const c = applyCooking(100, raw, oil, m);
+      expect(c.nutrientsTotal.tyrosols_mg).toBeCloseTo(20 * 0.575, 8);
+      expect(c.nutrientsTotal.fat_g).toBeCloseTo(oil.n.fat_g!, 8);
+      expect(c.cookedGrams).toBe(100);
+    }
+    expect(applyCooking(100, raw, oil, 'raw').nutrientsTotal.tyrosols_mg).toBe(20);
+    const cooked = foods.find((f) => isPreparedFood(f.description))!;
+    expect(applyCooking(100, { ...cooked.n, flavonols_mg: 5 }, cooked, 'boiled').nutrientsTotal.flavonols_mg).toBe(5);
+  });
+
+  it('takes the factor Phenol-Explorer measured for black beans, not the class median', () => {
+    const b = food(175186);
+    const c = applyCooking(100, { ...b.n, anthocyanidins_mg: 10, flavonols_mg: 10 }, b, 'boiled');
+    expect(c.nutrientsTotal.anthocyanidins_mg).toBeCloseTo(0.7, 8);
+    expect(c.nutrientsTotal.flavonols_mg).toBeCloseTo(4.2, 8);
+  });
+
+  it('gives starch, dough, pastry, popcorn, seitan, set polenta and raw gnocchi no cooking water of their own', () => {
+    for (const id of [169698, 95021788, 95748661, 81001169, 89000167, 82025598, 83110905, 92005198, 92005382, 82032014, 2779248, 168147, 82026264]) {
+      const f = food(id);
+      for (const m of ['boiled', 'baked', 'fried', 'steamed'] as const) expect(yieldFor(f, cookingGroupOf(f), m), `${f.description} ${m}`).toBe(1);
+    }
+    expect(yieldFor(food(169703), 'grain', 'boiled')).toBeGreaterThan(2);
+    expect(yieldFor(food(169738), 'pasta', 'boiled')).toBeGreaterThan(2);
   });
 
   it('takes the fat factor for every fat fraction of a baked fatty fish (Bognár Table 22, 0.80)', () => {

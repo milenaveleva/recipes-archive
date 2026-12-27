@@ -46,7 +46,7 @@ ingredients:
     quantity: 60
     unit: ml
     item: low-FODMAP vegetable broth
-    grams: 56
+    grams: 60
     milliliters: 60
     fdcId: 171583
     matchConfidence: medium

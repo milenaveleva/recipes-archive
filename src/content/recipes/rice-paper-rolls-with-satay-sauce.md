@@ -112,7 +112,7 @@ ingredients:
     quantity: 4
     unit: tbsp
     item: low-sodium soy sauce
-    grams: 54
+    grams: 63.8
     milliliters: 59.1472
     fdcId: 172473
     matchConfidence: medium

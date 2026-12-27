@@ -56,7 +56,7 @@ ingredients:
     quantity: 1080
     unit: ml
     item: low-FODMAP vegetable broth
-    grams: 1008.8
+    grams: 1080
     milliliters: 1080
     fdcId: 171583
     matchConfidence: medium
