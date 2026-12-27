@@ -149,24 +149,24 @@ nutrition:
       - "plain plant-based yogurt"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.524
-    estimatedShare: 0.394
+    load: 2.516
+    estimatedShare: 0.395
     ratios:
-      oligos: 2.524
+      oligos: 2.516
       fructose: 0.505
       polyols: 0.029
       lactose: 0.072
     perServing:
       fructan_g: 0.351
-      gos_g: 0.29
+      gos_g: 0.287
       excessFructose_g: 0.076
       lactose_g: 0.072
       sorbitol_g: 0.006
       mannitol_g: 0
-      total_g: 0.794
+      total_g: 0.791
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

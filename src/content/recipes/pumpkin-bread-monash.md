@@ -199,10 +199,10 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.498
+    load: 0.497
     estimatedShare: 0.165
     ratios:
-      oligos: 0.498
+      oligos: 0.497
       fructose: 0.007
       polyols: 0
       lactose: 0.012

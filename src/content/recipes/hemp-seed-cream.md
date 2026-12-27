@@ -74,7 +74,7 @@ nutrition:
     sodium_mg: 52
     availableCarb_g: 1.4
   glycemic:
-    gi: 79
+    gi: 78
     gl: 1
     giBand: high
     glBand: low
@@ -126,16 +126,16 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.372
+    load: 1.37
     estimatedShare: 0.217
     ratios:
-      oligos: 1.372
+      oligos: 1.37
       fructose: 0.102
       polyols: 0
       lactose: 0.007
     perServing:
       fructan_g: 0.207
-      gos_g: 0.139
+      gos_g: 0.138
       excessFructose_g: 0.015
       lactose_g: 0.007
       sorbitol_g: 0

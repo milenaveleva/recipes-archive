@@ -8,6 +8,7 @@ author: Kifli Kukták
 servings: 6
 cuisine: Hungarian
 course: Dessert
+nutriCategory: general
 lists:
   - Kifli favourites
 ingredients:

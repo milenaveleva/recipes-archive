@@ -162,7 +162,9 @@ export const SPECIES = [
   ['fennel', 'other-veg', /\bfennel\b/],
   ['okra', 'other-veg', /\bokra\b/],
   // Ginger and rhubarb stand alone: no other food lends to or borrows from them.
-  ['ginger', 'ginger', /\bginger\b(?!,? ?(ale|beer|bread|snaps?|nuts?|cookies?|biscuits?|cake|candied|crystallized|pickled|sweet vinegar))(?!.*\b(ale|beer|bread|snaps?|cookies?|biscuits?|cake)\b)/],
+  // Candied, crystallised, pickled, preserved, stem (in syrup) and sushi ginger are sugar- or
+  // vinegar-cured products, and a ginger sauce or dressing is mostly other things: none is the root.
+  ['ginger', 'ginger', /^(?!.*\b(candied|crystalli[sz]ed|pickled|preserved|stem|sushi) ginger\b)(?!.*\b(sauces?|dressings?)\b).*\bginger\b(?!,? ?(ale|beer|bread|snaps?|nuts?|cookies?|biscuits?|cake|candied|crystalli[sz]ed|pickled|preserved|in syrup|sweet vinegar))(?!.*\b(ale|beer|bread|snaps?|cookies?|biscuits?|cake)\b)/],
   ['rhubarb', 'rhubarb', /\brhubarb\b/],
   ['chicory-leaf', 'other-veg', /\b(radicchio|endive|chicory|witlof|whitlof)\b/],
   // Kabocha and the other dense Cucurbita maxima squashes (Hokkaido, red kuri, Japanese pumpkin)
@@ -173,7 +175,7 @@ export const SPECIES = [
   ['bitter-gourd', 'other-veg', /\b(bitter (gourd|melon)|karela)\b/],
   ['zucchini', 'squash', /\b(zucchini|courgettes?|summer squash|squash,? summer|marrows?|chayote|pattypan)\b/],
   ['pumpkin', 'squash', /\b(pumpkins?(?! pie spice)|squash|kabocha|hokkaido|red kuri|gourd)\b/],
-  ['tomato', 'nightshade', /\btomato(es)?\b/],
+  ['tomato', 'nightshade', /(?<!tree[- ])\btomato(es)?\b/],
   ['pepper', 'nightshade', /(?<!(black|white|pink|long|sichuan|szechuan|sansho) )\b(peppers?|capsicum|paprika|chil(l)?i(es)?|jalape\w+|pimiento)\b(?!corn|,? (black|white|pink|sichuan|szechuan|long)\b)/, { cat: /Vegetables|Spices/ }],
   ['eggplant', 'nightshade', /\b(eggplants?|aubergines?|brinjal)\b/],
   ['cucumber', 'other-veg', /\b(cucumbers?|gherkins?)\b/],
@@ -184,7 +186,7 @@ export const SPECIES = [
   ['wakame', 'brown-seaweed', /\b(wakame|mekabu|hijiki|arame|mozuku|alaria)\b/],
   ['seaweed', 'seaweed', /\b(seaweed|nori|dulse|laver|aonori)\b/],
   // Fruit
-  ['apple', 'pome', /\bapples?\b(?!.*\b(custard|rose|wood|star|sugar|cashew)\b)(?<!(custard|rose|wood|star|sugar|cashew) apples?)/],
+  ['apple', 'pome', /\bapples?\b(?!.*\b(custard|rose|wood|star|sugar|cashew)\b)(?<!(custard|rose|wood|star|sugar|cashew)[- ]apples?)/],
   ['pear', 'pome', /\bpears?\b(?!.*prickly)/],
   ['quince', 'pome', /\bquinces?\b/],
   ['prune', 'stone', /\bprunes?\b/],
@@ -202,10 +204,10 @@ export const SPECIES = [
   ['durian', 'other-fruit', /\bdurians?\b/],
   ['carambola', 'other-fruit', /\b(carambolas?|star ?fruit)\b/],
   ['dragon-fruit', 'other-fruit', /\b(dragon ?fruit|pitaya|pitahaya)\b/],
-  ['custard-apple', 'other-fruit', /\b(custard apples?|cherimoyas?|sugar[- ]apples?|sweetsops?)\b/],
+  ['custard-apple', 'other-fruit', /\b(custard[- ]apples?|cherimoyas?|sugar[- ]apples?|sweetsops?)\b/],
   ['mulberry', 'other-fruit', /\bmulberr(y|ies)\b/],
   ['medlar', 'pome', /\bmedlars?\b/],
-  ['tamarillo', 'nightshade', /\b(tamarillos?|tree tomato)\b/],
+  ['tamarillo', 'nightshade', /\b(tamarillos?|tree[- ]tomato(es)?)\b/],
   ['watermelon', 'melon', /\bwatermelons?\b/],
   ['melon', 'melon', /\b(melons?|cantaloupe|honeydew)\b/],
   ['date', 'dried-fruit', /\bdates?\b/, { cat: /Fruit/ }],

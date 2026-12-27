@@ -170,24 +170,24 @@ nutrition:
       - "dark chocolate chips"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.436
-    estimatedShare: 0.207
+    load: 3.423
+    estimatedShare: 0.208
     ratios:
-      oligos: 3.436
+      oligos: 3.423
       fructose: 0.001
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.592
-      gos_g: 0.439
+      gos_g: 0.435
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-      total_g: 1.031
+      total_g: 1.027
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

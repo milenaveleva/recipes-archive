@@ -187,7 +187,7 @@ nutrition:
     sodium_mg: 287
     availableCarb_g: 55.1
   glycemic:
-    gi: 34
+    gi: 33
     gl: 18
     giBand: low
     glBand: medium
@@ -249,24 +249,24 @@ nutrition:
       - "sriracha"
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.599
-    estimatedShare: 0.06
+    load: 5.784
+    estimatedShare: 0.07
     ratios:
-      oligos: 6.599
+      oligos: 5.784
       fructose: 0.394
       polyols: 0.225
       lactose: 0
     perServing:
       fructan_g: 0.6
-      gos_g: 1.182
+      gos_g: 0.937
       excessFructose_g: 0.059
       lactose_g: 0
       sorbitol_g: 0.023
       mannitol_g: 0.045
-      total_g: 1.908
+      total_g: 1.664
     method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
